@@ -233,19 +233,24 @@ def parse_json(text):
 
 
 def ai_gemini(prompt, cfg):
-    model = cfg.get("gemini_model", "gemini-3.5-flash-lite")
-    r = requests.post(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-        headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()},
-        json={
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7},
-        },
-        timeout=60,
-    )
-    if r.status_code != 200:
-        raise RuntimeError(f"Gemini {r.status_code}: {r.text[:300]}")
-    return parse_json(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+    models = [cfg.get("gemini_model", "gemini-3.5-flash-lite")] + list(cfg.get("gemini_fallback_models") or [])
+    last = ""
+    for model in models:  # ถ้าโมเดลแรกคนใช้เยอะ (503/429) ลองโมเดลสำรอง
+        r = requests.post(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+            headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()},
+            json={
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7},
+            },
+            timeout=60,
+        )
+        if r.status_code == 200:
+            return parse_json(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+        last = f"Gemini {model} {r.status_code}: {r.text[:150]}"
+        if r.status_code not in (404, 429, 500, 503):
+            break
+    raise RuntimeError(last)
 
 
 def ai_anthropic(prompt, cfg):
@@ -280,13 +285,13 @@ def write_post(item, cfg, page_cfg):
         print(f"[!] ไม่มี {key} — ใช้พาดหัวเดิมแทน")
         return fallback, False
     prompt = build_prompt(item, fetch_article_text(item), page_cfg)
-    for attempt in range(2):
+    for attempt in range(3):
         try:
             fn = ai_gemini if provider == "gemini" else ai_anthropic
             return fn(prompt, cfg), True
         except Exception as e:
-            print(f"[!] AI ผิดพลาด ({e})")
-            time.sleep(5)
+            print(f"[!] AI ผิดพลาด ({' '.join(str(e).split())[:200]})")
+            time.sleep(10 * (attempt + 1))
     return fallback, False
 
 
@@ -525,11 +530,29 @@ def clean_token(raw):
 
 
 def load_tokens():
-    tokens = {}
+    """อ่าน token จาก Secrets แล้วถาม Facebook ว่าแต่ละ token เป็นของเพจไหน
+    (จึงไม่สำคัญว่าใส่ FB_PAGE_ID กับ FB_PAGE_TOKEN คู่กันถูกหรือไม่)"""
+    tokens, pairs = {}, []
     for suffix in ["", "_2", "_3", "_4", "_5"]:
         pid = re.sub(r"\D", "", os.environ.get("FB_PAGE_ID" + suffix) or "")
         tok = clean_token(os.environ.get("FB_PAGE_TOKEN" + suffix))
-        if pid and tok:
+        if tok:
+            pairs.append((pid, tok))
+    for pid, tok in pairs:
+        real = None
+        try:
+            r = requests.get(f"{GRAPH}/me", params={"fields": "id,name", "access_token": tok}, timeout=30)
+            data = r.json()
+            real = data.get("id")
+            if real:
+                print(f"token ใช้ได้: {data.get('name')} ({real})")
+            else:
+                print(f"[!] token ใช้ไม่ได้: {(data.get('error') or {}).get('message')}")
+        except Exception as e:
+            print(f"[!] ตรวจ token ไม่ได้: {e}")
+        if real:
+            tokens[real] = tok
+        elif pid and pid not in tokens:
             tokens[pid] = tok
     return tokens
 

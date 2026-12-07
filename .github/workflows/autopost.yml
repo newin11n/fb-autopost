@@ -2,8 +2,8 @@ name: Facebook News AutoPost
 
 on:
   schedule:
-    # เวลาเป็น UTC (ไทย = UTC+7) — รันทุก 2 ชั่วโมง ช่วง 06:00–22:00 น. เวลาไทย
-    - cron: "0 23,1,3,5,7,9,11,13,15 * * *"
+    # เวลาเป็น UTC (ไทย = UTC+7) — รันทุกชั่วโมง ช่วง 06:00–23:00 น. เวลาไทย
+    - cron: "0 23,0-16 * * *"
   workflow_dispatch: {}   # กดรันเองได้จากแท็บ Actions
 
 permissions:
@@ -18,9 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip

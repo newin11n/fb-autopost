@@ -1,51 +1,92 @@
 # ===== ตั้งค่าระบบโพสต์ข่าวอัตโนมัติ =====
 # แก้ไฟล์นี้ได้เลย ไม่ต้องแตะโค้ด
+# แหล่งข่าวมี 2 แบบ:
+#   url: ลิงก์ RSS ของเว็บข่าวโดยตรง
+#   google: คำค้นใน Google News (ใช้กับเว็บที่ไม่มี RSS เช่น "site:amarintv.com")
+#   include: (ไม่ใส่ก็ได้) เอาเฉพาะข่าวที่พาดหัวมีคำเหล่านี้
 
-page_name: "วินดิสต้า - windista"   # ชื่อเพจหลัก (บอก AI ให้เขียนในนามเพจ)
-
-# ชื่อที่แสดงบนการ์ดภาพของแต่ละเพจ (ไอดีเพจ: ชื่อ)
-pages:
-  "498481313357999": "วินดิสต้า - windista"
-  "533904023765526": "เต่าติดเทอร์โบ"
-
-# แหล่งข่าว (RSS) — เพิ่ม/ลบได้
-feeds:
-  - name: ข่าวสด
-    url: https://www.khaosod.co.th/feed
-  - name: มติชน
-    url: https://www.matichon.co.th/feed
-  - name: ไทยรัฐ
-    url: https://www.thairath.co.th/rss/news
-  - name: ประชาชาติธุรกิจ
-    url: https://www.prachachat.net/feed
-
-# กรองข่าว (เว้นว่าง [] = เอาทุกข่าว)
-include_keywords: []          # ต้องมีคำใดคำหนึ่งในพาดหัว เช่น ["ฟุตบอล", "บอลไทย"]
-exclude_keywords: ["หวย", "ดวง", "เลขเด็ด"]
-
-max_posts_per_run: 2          # โพสต์สูงสุดกี่ข่าวต่อการรัน 1 ครั้ง
-max_age_hours: 6              # เอาเฉพาะข่าวที่ใหม่กว่ากี่ชั่วโมง
-
-# รูปแบบโพสต์
-#   link = โพสต์แคปชัน + ลิงก์ข่าว (Facebook ดึงภาพพรีวิวจากเว็บข่าวเอง) ← ปลอดภัยเรื่องลิขสิทธิ์
-#   card = ทำการ์ดภาพพาดหัวข่าวสไตล์เพจเอง แล้วโพสต์เป็นรูป + ใส่ลิงก์ที่มาในแคปชัน
-post_mode: card
-
-# AI ที่ใช้เรียบเรียงข่าว: gemini (มีโควตาฟรี) | anthropic (Claude) | none (ใช้พาดหัวเดิม ไม่ใช้ AI)
+# AI ที่ใช้เรียบเรียงข่าว: gemini (มีโควตาฟรี) | anthropic (Claude) | none
 ai_provider: gemini
-gemini_model: gemini-2.5-flash
+gemini_model: gemini-3.5-flash-lite
 anthropic_model: claude-haiku-5-5
 
-# สไตล์การเขียนของเพจ (บอก AI)
-writing_style: >
-  เขียนกระชับ อ่านง่าย เป็นกลาง ไม่ใส่ความเห็นส่วนตัว ไม่พาดหัวเกินจริง
-  ใช้อีโมจิได้เล็กน้อย 1-2 ตัว
+min_title_length: 25          # ตัดหัวข้อสั้นๆ ที่มักเป็นหน้ารายการ/คลิป ไม่ใช่ข่าว
 
-hashtags: ["#ข่าววันนี้", "#ข่าวด่วน"]
+# รูปแบบโพสต์: card = การ์ดพาดหัว + ลิงก์ในแคปชัน | link = โพสต์ลิงก์ให้ Facebook ดึงภาพพรีวิวเอง
+post_mode: card
 
-# สีการ์ดภาพ (โหมด card)
 card:
   bg_top: "#0F172A"
   bg_bottom: "#1E3A8A"
   accent: "#FACC15"
   text: "#FFFFFF"
+
+pages:
+  # ---------------- เต่าติดเทอร์โบ: กระแสสังคม / การเมือง / ไวรัล ----------------
+  "533904023765526":
+    name: "เต่าติดเทอร์โบ"
+    card_layout: square       # ภาพครึ่งบน พาดหัวบนพื้นดำด้านล่าง
+    prefer_photo: true        # เลือกข่าวที่มีภาพก่อน
+    allow_text_cards: false   # โพสต์เฉพาะข่าวที่มีรูป
+    page_target: 50           # เป้ารวมทั้งเพจต่อวัน (GitHub + การ์ด X จากคอม) ห้ามเกิน
+    daily_limit: 35           # ส่วนของ GitHub ปกติ (อีก 15 เป็นการ์ดรูปจาก X ที่โพสต์จากคอม)
+    fill_after_hour: 20       # ตั้งแต่ 20:00 ถ้ายอดบนเพจยังไม่ถึง 50 ให้ GitHub เติมจนครบ
+    max_posts_per_run: 3      # ต่อการรัน 1 ครั้ง (รันทุกชั่วโมง 06:00–23:00)
+    max_age_hours: 4
+    hashtags: ["#ข่าววันนี้", "#เต่าติดเทอร์โบ"]
+    exclude_keywords: ["หวย", "เลขเด็ด", "ดูดวง", "ดวงชะตา", "โปรโมชั่น", "รายการ", "คลิปเต็ม", "ไลฟ์สด"]
+    writing_style: >
+      เพจข่าวกระแสสังคม การเมือง ไวรัล เขียนกระชับ อ่านง่าย เป็นกลาง
+      ข่าวการเมืองต้องแยกให้ชัดว่าส่วนไหนเป็น "ข้อกล่าวหา" และใส่คำชี้แจงของอีกฝ่ายถ้ามีในข่าว
+      ห้ามแต่งตัวเลขหรือคำพูดเอง ใช้อีโมจินำหน้าแคปชัน 1 ตัว
+    feeds:
+      - { name: ข่าวสด, url: "https://www.khaosod.co.th/feed" }
+      - { name: มติชน, url: "https://www.matichon.co.th/feed" }
+      - { name: THE STANDARD, url: "https://thestandard.co/feed/" }
+      - { name: ไทยโพสต์, url: "https://www.thaipost.net/feed/" }
+      - { name: ประชาชาติธุรกิจ, url: "https://www.prachachat.net/feed" }
+      - { name: ไทยรัฐ, google: "site:thairath.co.th" }
+      - { name: อมรินทร์ทีวี, google: "site:amarintv.com" }
+      - { name: PPTV, google: "site:pptvhd36.com" }
+      - { name: ช่อง 3, google: "site:ch3plus.com" }
+      - { name: เดลินิวส์, google: "site:dailynews.co.th" }
+      - { name: Sanook, google: "site:sanook.com" }
+      - { name: Thai PBS, google: "site:thaipbs.or.th" }
+      - { name: TNN, google: "site:tnnthailand.com" }
+      - { name: เนชั่นทีวี, google: "site:nationtv.tv" }
+      - { name: workpoint TODAY, google: "site:workpointtoday.com" }
+      - { name: กรุงเทพธุรกิจ, google: "site:bangkokbiznews.com" }
+      - { name: ช่องวัน31, google: "site:one31.net" }
+      - { name: ผู้จัดการออนไลน์, google: "site:mgronline.com" }
+      - { name: แนวหน้า, google: "site:naewna.com" }
+
+  # ---------------- วินดิสต้า: แฟนเพจ Real Madrid ----------------
+  "498481313357999":
+    name: "วินดิสต้า - windista"
+    card_layout: portrait     # 4:5 ภาพเต็ม พาดหัวล่างภาพ แบบเพจบอล
+    prefer_photo: true
+    allow_text_cards: false   # โพสต์เฉพาะข่าวที่มีรูป
+    page_target: 20           # เป้ารวมทั้งเพจต่อวัน ห้ามเกิน
+    daily_limit: 12           # ส่วนของ GitHub ปกติ (อีก 8 เป็นการ์ดรูปจาก X ที่โพสต์จากคอม)
+    fill_after_hour: 23       # 23:00 ถ้ายอดบนเพจยังไม่ถึง 20 ให้ GitHub เติมจนครบ
+    max_posts_per_run: 2
+    max_age_hours: 18
+    block_sources: ["Vietnam.vn", "Head Topics", "懂球帝", "球迷世界", "Yahoo", "MSN", "Newsnow"]
+    hashtags: ["#RealMadrid", "#HalaMadrid", "#วินดิสต้า"]
+    exclude_keywords: ["Castilla", "baloncesto", "basketball", "Femenino", "บาสเกตบอล", "En Español", "รายชื่อตัวจริง"]
+    writing_style: >
+      แฟนเพจเรอัล มาดริดภาษาไทย แปลและเรียบเรียงเป็นภาษาไทยที่แฟนบอลอ่านแล้วเข้าใจทันที
+      ใช้ชื่อนักเตะ/สโมสรแบบที่สื่อไทยใช้ (เช่น เอ็มบัปเป้, วินิซิอุส, เบลลิงแฮม)
+      ถ้าเป็นข่าวลือหรือข่าวซื้อขายที่ยังไม่ทางการ ต้องเขียนว่า "ข่าวลือ" หรือ "รายงานจาก <สื่อ>" ให้ชัด
+      ใช้อีโมจิ ⚪️ หรือ 🔥 นำหน้าแคปชัน 1 ตัว
+    feeds:
+      - { name: Marca, url: "https://www.marca.com/en/rss/football/real-madrid.xml" }
+      - { name: Managing Madrid, url: "https://www.managingmadrid.com/rss/index.xml" }
+      - { name: AS, url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/subsection/primera/", include: ["Real Madrid"] }
+      - { name: ข่าวสด, url: "https://www.khaosod.co.th/sports/feed", include: ["เรอัล มาดริด", "ราชันชุดขาว", "มาดริด"] }
+      - { name: Google News ไทย, google: "\"เรอัล มาดริด\"", include: ["เรอัล", "มาดริด", "ราชันชุดขาว"] }
+      - { name: The Athletic, google: "\"Real Madrid\" site:nytimes.com", lang: en, include: ["Real Madrid"] }
+      - { name: ESPN, google: "\"Real Madrid\" site:espn.com", lang: en, include: ["Real Madrid"] }
+      - { name: AS English, google: "\"Real Madrid\" site:en.as.com", lang: en, include: ["Real Madrid"] }
+      - { name: Relevo, google: "\"Real Madrid\" site:relevo.com", lang: en, include: ["Real Madrid"] }
+      - { name: Sky Sports, google: "\"Real Madrid\" site:skysports.com", lang: en, include: ["Real Madrid"] }

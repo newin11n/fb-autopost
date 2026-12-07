@@ -1,14 +1,14 @@
 """
-ระบบโพสต์ข่าวลงเพจ Facebook อัตโนมัติ
-ดึงข่าวจาก RSS -> ให้ AI เรียบเรียงใหม่ -> (ทำการ์ดภาพ) -> โพสต์ผ่าน Facebook Graph API
+ระบบโพสต์ข่าวลงเพจ Facebook อัตโนมัติ (หลายเพจ แต่ละเพจมีแหล่งข่าวของตัวเอง)
+ดึงข่าวจาก RSS / Google News -> ให้ AI เรียบเรียงใหม่ -> ทำการ์ดภาพ -> โพสต์ผ่าน Facebook Graph API
 
 ตัวแปรแวดล้อม (ใส่ใน GitHub Secrets):
-  FB_PAGE_ID         ไอดีเพจ
-  FB_PAGE_TOKEN      Page Access Token (แบบไม่หมดอายุ)
-  FB_PAGE_ID_2 / FB_PAGE_TOKEN_2   เพจที่ 2 (ไม่ใส่ก็ได้)
+  FB_PAGE_ID / FB_PAGE_TOKEN           เพจที่ 1
+  FB_PAGE_ID_2 / FB_PAGE_TOKEN_2       เพจที่ 2 (ไม่ใส่ก็ได้)
   GEMINI_API_KEY     ถ้าใช้ ai_provider: gemini
   ANTHROPIC_API_KEY  ถ้าใช้ ai_provider: anthropic
   DRY_RUN=1          ทดสอบ ไม่โพสต์จริง (บันทึกผลไว้ในโฟลเดอร์ output/)
+การตั้งค่าแต่ละเพจ (แหล่งข่าว, โควตา, สไตล์) อยู่ใน config.yaml หัวข้อ pages
 """
 
 import calendar
@@ -18,7 +18,8 @@ import os
 import re
 import sys
 import time
-from datetime import datetime, timezone
+import urllib.parse
+from datetime import datetime, timedelta, timezone
 
 import feedparser
 import requests
@@ -31,6 +32,7 @@ STATE_FILE = os.path.join(BASE, "posted.json")
 OUTPUT_DIR = os.path.join(BASE, "output")
 GRAPH = "https://graph.facebook.com/v27.0"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; NewsAutoPost/1.0)"}
+BKK = timezone(timedelta(hours=7))
 
 
 # ---------------- ตั้งค่า / สถานะ ----------------
@@ -43,13 +45,18 @@ def load_config():
 def load_state():
     try:
         with open(STATE_FILE, encoding="utf-8") as f:
-            return json.load(f)
+            state = json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):
-        return {"posted": []}
+        state = {}
+    state.setdefault("posted", [])
+    state.setdefault("daily", {})
+    return state
 
 
 def save_state(state):
-    state["posted"] = state["posted"][-3000:]
+    state["posted"] = state["posted"][-5000:]
+    today = datetime.now(BKK).strftime("%Y-%m-%d")
+    state["daily"] = {today: state["daily"].get(today, {})}
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=0)
 
@@ -61,77 +68,158 @@ def clean_text(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
-def fetch_items(cfg):
+def feed_url(feed):
+    if feed.get("url"):
+        return feed["url"]
+    q = feed["google"] + " when:1d"
+    if feed.get("lang") == "en":
+        return "https://news.google.com/rss/search?q=" + urllib.parse.quote(q) + "&hl=en-US&gl=US&ceid=US:en"
+    return "https://news.google.com/rss/search?q=" + urllib.parse.quote(q) + "&hl=th&gl=TH&ceid=TH:th"
+
+
+def fetch_items(page_cfg, cfg):
     items = []
     now = time.time()
-    max_age = cfg.get("max_age_hours", 6) * 3600
-    for feed in cfg["feeds"]:
+    max_age = page_cfg.get("max_age_hours", 6) * 3600
+    min_len = cfg.get("min_title_length", 0)
+    for feed in page_cfg.get("feeds", []):
+        if not feed.get("url"):
+            time.sleep(1.5)  # เว้นจังหวะ ไม่ให้ Google News บล็อก (429)
         try:
-            r = requests.get(feed["url"], headers=UA, timeout=20)
+            r = requests.get(feed_url(feed), headers=UA, timeout=20)
             r.raise_for_status()
             parsed = feedparser.parse(r.content)
         except Exception as e:
-            print(f"[!] ดึง RSS ไม่ได้: {feed['name']} ({e})")
+            print(f"[!] ดึงข่าวไม่ได้: {feed['name']} ({e})")
             continue
+        inc = feed.get("include") or []
+        is_google = "google" in feed and not feed.get("url")
         for e in parsed.entries:
             ts = e.get("published_parsed") or e.get("updated_parsed")
             ts = calendar.timegm(ts) if ts else now
             if now - ts > max_age:
                 continue
+            title = clean_text(e.get("title"))
+            source = feed["name"]
+            if is_google:
+                src = (e.get("source") or {}).get("title") or ""
+                if src:
+                    title = re.sub(r"\s+-\s+" + re.escape(src) + r"\s*$", "", title)
+                    if "site:" not in feed["google"]:
+                        source = src
+                summary = ""  # Google News ไม่มีเนื้อข่าวให้
+            else:
+                summary = clean_text(e.get("summary"))
+                summary = re.split(r"\s*(…|\.\.\.)?\s*(อ่านข่าวต้นฉบับ|The post .* appeared first)", summary)[0][:1500]
+            if len(title) < min_len:
+                continue
+            if inc and not any(k.lower() in title.lower() for k in inc):
+                continue
+            media = ""
+            for m in (e.get("media_content") or []) + (e.get("media_thumbnail") or []):
+                if m.get("url") and m.get("medium", "image") == "image":
+                    media = m["url"]
+                    break
+            if not media:
+                for l in e.get("links") or []:
+                    if l.get("rel") == "enclosure" and str(l.get("type", "")).startswith("image"):
+                        media = l.get("href", "")
+                        break
             items.append({
+                "media": media,
                 "id": e.get("id") or e.get("link"),
-                "title": clean_text(e.get("title")),
+                "title": title,
                 "link": e.get("link"),
-                "summary": clean_text(e.get("summary"))[:1500],
-                "source": feed["name"],
+                "summary": summary,
+                "source": source,
+                "google": is_google,
                 "ts": ts,
             })
     items.sort(key=lambda x: x["ts"], reverse=True)
     return items
 
 
-def keep(item, cfg):
+def keep(item, page_cfg):
     title = item["title"]
-    inc = cfg.get("include_keywords") or []
-    exc = cfg.get("exclude_keywords") or []
-    if inc and not any(k in title for k in inc):
+    exc = page_cfg.get("exclude_keywords") or []
+    if any(k.lower() in title.lower() for k in exc):
         return False
-    if any(k in title for k in exc):
+    blocked = page_cfg.get("block_sources") or []
+    if any(b.lower() in item["source"].lower() for b in blocked):
+        return False
+    if re.search(r"[\u3040-\u30ff\u4e00-\u9fff\u0600-\u06ff]", title):  # จีน/ญี่ปุ่น/อาหรับ
         return False
     return bool(title and item["link"])
 
 
-def fetch_article_text(url):
-    """ดึงเนื้อหาข่าวไว้ให้ AI อ่านเพื่อสรุป (ไม่ได้นำไปโพสต์ตรงๆ)"""
+def fetch_article(item):
+    """อ่านหน้าข่าว 1 ครั้ง: เก็บเนื้อหา (ให้ AI อ่าน) และลิงก์ภาพหลักของข่าว (og:image)"""
+    if "_text" in item:
+        return
+    item["_text"], item["_og"] = "", ""
+    if item.get("google"):
+        return
     try:
-        r = requests.get(url, headers=UA, timeout=20)
+        r = requests.get(item["link"], headers=UA, timeout=20)
         r.raise_for_status()
         soup = BeautifulSoup(r.text, "html.parser")
+        m = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "twitter:image"})
+        item["_og"] = (m.get("content") or "") if m else ""
         for t in soup(["script", "style", "nav", "header", "footer", "aside"]):
             t.decompose()
         root = soup.find("article") or soup
         paras = [p.get_text(" ", strip=True) for p in root.find_all("p")]
         text = " ".join(p for p in paras if len(p) > 40)
-        return re.sub(r"\s+", " ", text)[:4000]
+        item["_text"] = re.sub(r"\s+", " ", text)[:4000]
     except Exception as e:
-        print(f"[!] อ่านเนื้อข่าวไม่ได้ ({e})")
-        return ""
+        print(f"  [!] อ่านหน้าข่าวไม่ได้ ({str(e)[:80]})")
+
+
+def fetch_article_text(item):
+    fetch_article(item)
+    return item["_text"]
+
+
+def get_photo(item, min_width=700):
+    """คืนภาพข่าว (PIL) จาก RSS หรือ og:image ถ้าไม่มี/เล็กเกินไป คืน None"""
+    if "_photo" in item:
+        return item["_photo"]
+    item["_photo"] = None
+    if item.get("google"):
+        return None
+    urls = [item.get("media")]
+    fetch_article(item)
+    urls.append(item.get("_og"))
+    for u in urls:
+        if not u:
+            continue
+        try:
+            r = requests.get(u, headers={**UA, "Referer": item["link"]}, timeout=20)
+            r.raise_for_status()
+            im = Image.open(io.BytesIO(r.content)).convert("RGB")
+            if im.width >= min_width and im.height >= 400:
+                item["_photo"] = im
+                return im
+        except Exception:
+            continue
+    return None
 
 
 # ---------------- AI เรียบเรียง ----------------
 
-def build_prompt(item, body, cfg):
-    return f"""คุณคือแอดมินเพจข่าว "{cfg['page_name']}" บน Facebook
-เรียบเรียงข่าวด้านล่างใหม่ด้วยภาษาของคุณเอง ห้ามคัดลอกประโยคจากต้นฉบับ
-ห้ามแต่งข้อมูลเพิ่มที่ไม่มีในข่าว ถ้าข้อมูลไม่ชัดให้เขียนเท่าที่มี
+def build_prompt(item, body, page_cfg):
+    return f"""คุณคือแอดมินเพจ "{page_cfg['name']}" บน Facebook
+เรียบเรียงข่าวด้านล่างเป็นภาษาไทยด้วยสำนวนของคุณเอง (ถ้าต้นฉบับเป็นภาษาอื่นให้แปล) ห้ามคัดลอกประโยคจากต้นฉบับ
+ห้ามแต่งข้อมูลเพิ่มที่ไม่มีในข่าว ถ้าข้อมูลมีแค่พาดหัว ให้เขียนเท่าที่รู้ ไม่ต้องเดา
+ห้ามใส่ประโยคชวนคอมเมนต์ ชวนโหวต หรือชวนแชร์ แค่เสนอข่าว
 
-สไตล์: {cfg.get('writing_style', '')}
+สไตล์ของเพจ: {page_cfg.get('writing_style', '')}
 
 ให้ตอบเป็น JSON เท่านั้น รูปแบบ:
-{{"headline": "พาดหัวสั้น ไม่เกิน 60 ตัวอักษร สำหรับใส่บนภาพ",
-  "caption": "แคปชันโพสต์ 3-5 บรรทัดสั้นๆ สรุปใจความสำคัญ (ไม่ต้องใส่แฮชแท็กและลิงก์)"}}
+{{"headline": "พาดหัวภาษาไทยสั้น ไม่เกิน 60 ตัวอักษร สำหรับใส่บนภาพ (ห้ามมีอีโมจิ)",
+  "caption": "แคปชันโพสต์ 2-5 บรรทัดสั้นๆ สรุปใจความสำคัญ (ไม่ต้องใส่แฮชแท็กและลิงก์)"}}
 
---- ข่าวต้นฉบับ ---
+--- ข่าวต้นฉบับ (จาก {item['source']}) ---
 พาดหัว: {item['title']}
 เกริ่น: {item['summary']}
 เนื้อหา: {body}
@@ -145,11 +233,10 @@ def parse_json(text):
 
 
 def ai_gemini(prompt, cfg):
-    key = os.environ["GEMINI_API_KEY"]
-    model = cfg.get("gemini_model", "gemini-2.5-flash")
+    model = cfg.get("gemini_model", "gemini-3.5-flash-lite")
     r = requests.post(
         f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-        headers={"x-goog-api-key": key},
+        headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()},
         json={
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7},
@@ -165,7 +252,7 @@ def ai_anthropic(prompt, cfg):
     r = requests.post(
         "https://api.anthropic.com/v1/messages",
         headers={
-            "x-api-key": os.environ["ANTHROPIC_API_KEY"],
+            "x-api-key": os.environ["ANTHROPIC_API_KEY"].strip(),
             "anthropic-version": "2023-06-01",
             "content-type": "application/json",
         },
@@ -181,24 +268,26 @@ def ai_anthropic(prompt, cfg):
     return parse_json(r.json()["content"][0]["text"])
 
 
-def write_post(item, cfg):
+def write_post(item, cfg, page_cfg):
+    """คืนค่า (post, ai_ok)"""
     provider = (cfg.get("ai_provider") or "none").lower()
     summary = re.sub(r"\s*\[(…|\.\.\.)\]\s*$", "", item["summary"])[:280]
     fallback = {"headline": item["title"], "caption": summary or item["title"]}
     if provider == "none":
-        return fallback
-    if provider == "gemini" and not os.environ.get("GEMINI_API_KEY"):
-        print("[!] ไม่มี GEMINI_API_KEY — ใช้พาดหัวเดิมแทน")
-        return fallback
-    if provider == "anthropic" and not os.environ.get("ANTHROPIC_API_KEY"):
-        print("[!] ไม่มี ANTHROPIC_API_KEY — ใช้พาดหัวเดิมแทน")
-        return fallback
-    prompt = build_prompt(item, fetch_article_text(item["link"]), cfg)
-    try:
-        return ai_gemini(prompt, cfg) if provider == "gemini" else ai_anthropic(prompt, cfg)
-    except Exception as e:
-        print(f"[!] AI ผิดพลาด ({e}) — ใช้พาดหัวเดิมแทน")
-        return fallback
+        return fallback, True
+    key = "GEMINI_API_KEY" if provider == "gemini" else "ANTHROPIC_API_KEY"
+    if not os.environ.get(key):
+        print(f"[!] ไม่มี {key} — ใช้พาดหัวเดิมแทน")
+        return fallback, False
+    prompt = build_prompt(item, fetch_article_text(item), page_cfg)
+    for attempt in range(2):
+        try:
+            fn = ai_gemini if provider == "gemini" else ai_anthropic
+            return fn(prompt, cfg), True
+        except Exception as e:
+            print(f"[!] AI ผิดพลาด ({e})")
+            time.sleep(5)
+    return fallback, False
 
 
 # ---------------- การ์ดภาพ ----------------
@@ -209,7 +298,6 @@ def tokenize(text):
         from pythainlp.tokenize import word_tokenize
         return word_tokenize(text, engine="newmm", keep_whitespace=True)
     except Exception:
-        # สำรอง: ตัดเป็นกลุ่มตัวอักษร ไม่แยกสระ/วรรณยุกต์ออกจากพยัญชนะ
         no_start = set("ะัาำิีึืฺุู็่้๊๋์ํ๎ๅ")
         no_end = set("เแโใไ")
         toks = []
@@ -241,8 +329,11 @@ def hex_rgb(h):
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 
-def make_card(headline, source, cfg, page_name=None):
-    c = cfg.get("card", {})
+def make_card(headline, source, cfg, page):
+    # ฟอนต์ไม่มีอีโมจิ ตัดออกจากการ์ด (อีโมจิอยู่ในแคปชันแทน)
+    headline = re.sub(r"[\U00010000-\U0010FFFF\u2600-\u27BF\uFE0F\u200D]", "", headline).strip()
+    c = dict(cfg.get("card", {}))
+    c.update(page.get("card") or {})
     W = H = 1080
     top, bot = hex_rgb(c.get("bg_top", "#0F172A")), hex_rgb(c.get("bg_bottom", "#1E3A8A"))
     accent, fg = hex_rgb(c.get("accent", "#FACC15")), hex_rgb(c.get("text", "#FFFFFF"))
@@ -257,14 +348,21 @@ def make_card(headline, source, cfg, page_name=None):
     reg = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")
     pad = 90
 
-    # หัวการ์ด: ชื่อเพจ
-    f_brand = ImageFont.truetype(bold, 44)
-    d.rectangle([pad, pad, pad + 14, pad + 60], fill=accent)
-    d.text((pad + 34, pad - 2), page_name or cfg.get("page_name", ""), font=f_brand, fill=accent)
+    # หัวการ์ด: โลโก้เพจ (logos/<page_id>.png) หรือชื่อเพจ
+    logo_path = os.path.join(BASE, "logos", f"{page['id']}.png")
+    if os.path.exists(logo_path):
+        logo = Image.open(logo_path).convert("RGBA")
+        lh = 64
+        logo = logo.resize((int(logo.width * lh / logo.height), lh), Image.LANCZOS)
+        img.paste(logo, (pad, pad - 6), logo)
+    else:
+        f_brand = ImageFont.truetype(bold, 44)
+        d.rectangle([pad, pad, pad + 14, pad + 60], fill=accent)
+        d.text((pad + 34, pad - 2), page["name"], font=f_brand, fill=accent)
 
     # พาดหัว: ลดขนาดฟอนต์จนพอดี
     max_w = W - pad * 2
-    for size in range(96, 40, -4):
+    for size in range(88, 40, -4):
         f = ImageFont.truetype(bold, size)
         lines = wrap(headline, f, max_w)
         line_h = int(size * 1.45)
@@ -278,12 +376,113 @@ def make_card(headline, source, cfg, page_name=None):
     # ท้ายการ์ด: ที่มา + วันที่
     f_foot = ImageFont.truetype(reg, 34)
     d.line([(pad, H - pad - 70), (W - pad, H - pad - 70)], fill=accent, width=3)
-    date = datetime.now(timezone.utc).astimezone().strftime("%d/%m/%Y")
+    date = datetime.now(BKK).strftime("%d/%m/%Y")
     d.text((pad, H - pad - 48), f"ที่มา: {source}", font=f_foot, fill=fg)
     d.text((W - pad, H - pad - 48), date, font=f_foot, fill=fg, anchor="ra")
 
     buf = io.BytesIO()
     img.save(buf, "PNG")
+    return buf.getvalue()
+
+
+def strip_emoji(s):
+    return re.sub(r"[\U00010000-\U0010FFFF☀-➿️‍]", "", s).strip()
+
+
+def cover(im, w, h, focus_y=0.3):
+    """ย่อ/ขยายภาพให้เต็มกรอบ แล้วครอป (เอียงไปด้านบนเพื่อให้เห็นหน้าคน)"""
+    scale = max(w / im.width, h / im.height)
+    im = im.resize((max(w, round(im.width * scale)), max(h, round(im.height * scale))), Image.LANCZOS)
+    x = (im.width - w) // 2
+    y = int((im.height - h) * focus_y)
+    return im.crop((x, y, x + w, y + h))
+
+
+def fit_headline(headline, font_path, max_w, max_lines, start, stop):
+    for size in range(start, stop - 1, -4):
+        f = ImageFont.truetype(font_path, size)
+        lines = wrap(headline, f, max_w)
+        if len(lines) <= max_lines:
+            return f, lines, size
+    return f, lines[:max_lines], size
+
+
+def paste_brand(img, page, x, y, height):
+    """โลโก้เพจ (logos/<page_id>.png) หรือชื่อเพจในป้ายเล็ก"""
+    logo_path = os.path.join(BASE, "logos", f"{page['id']}.png")
+    if os.path.exists(logo_path):
+        logo = Image.open(logo_path).convert("RGBA")
+        logo = logo.resize((int(logo.width * height / logo.height), height), Image.LANCZOS)
+        img.paste(logo, (x, y), logo)
+        return
+    f = ImageFont.truetype(os.path.join(BASE, "fonts", "Kanit-Bold.ttf"), 30)
+    d = ImageDraw.Draw(img)
+    w = int(f.getlength(page["name"]))
+    d.rounded_rectangle([x, y, x + w + 36, y + 52], radius=12, fill=(0, 0, 0))
+    d.text((x + 18, y + 4), page["name"], font=f, fill=(250, 204, 21))
+
+
+def make_photo_card(headline, source, photo, cfg, page):
+    headline = strip_emoji(headline)
+    bold = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")
+    reg = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")
+    date = datetime.now(BKK).strftime("%d/%m/%Y")
+    pad = 60
+
+    if page.get("card_layout") == "portrait":
+        # แบบเพจบอล 4:5 — ภาพเต็มกรอบ ไล่เงาดำด้านล่าง พาดหัวขาวล่างภาพ
+        W, H = 1080, 1350
+        if photo.width / photo.height > 0.95:
+            # ภาพแนวนอน: วางเต็มความกว้างด้านบน (ซูมน้อย ไม่แตก) แล้วไล่เป็นพื้นดำด้านล่าง
+            ph = 900
+            img = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+            img.paste(cover(photo, W, ph, 0.3), (0, 0))
+            start, end = int(ph * 0.45), ph
+        else:
+            img = cover(photo, W, H, 0.25).convert("RGBA")
+            start, end = int(H * 0.38), int(H * 0.8)
+        shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(shade)
+        for y in range(start, H):
+            a = 250 if y >= end else int(250 * ((y - start) / (end - start)) ** 0.9)
+            sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
+        img = Image.alpha_composite(img, shade)
+        paste_brand(img, page, pad, pad - 10, 58)
+        d = ImageDraw.Draw(img)
+        f, lines, size = fit_headline(headline, bold, W - pad * 2, 4, 84, 48)
+        line_h = int(size * 1.38)
+        y = H - 110 - len(lines) * line_h
+        for ln in lines:
+            d.text((pad + 3, y + 3), ln, font=f, fill=(0, 0, 0, 160))
+            d.text((pad, y), ln, font=f, fill=(255, 255, 255))
+            y += line_h
+        f_foot = ImageFont.truetype(reg, 28)
+        d.text((pad, H - 72), f"ภาพ/ที่มา: {source}", font=f_foot, fill=(210, 210, 210))
+        d.text((W - pad, H - 72), date, font=f_foot, fill=(210, 210, 210), anchor="ra")
+        img = img.convert("RGB")
+    else:
+        # แบบเพจข่าว 1:1 — ภาพครึ่งบน (ไม่มีตัวหนังสือทับหน้า) พาดหัวบนพื้นดำด้านล่าง
+        W, H = 1080, 1080
+        ph = 610
+        img = Image.new("RGB", (W, H), (10, 10, 10))
+        img.paste(cover(photo, W, ph, 0.3), (0, 0))
+        paste_brand(img, page, 36, 30, 56)
+        d = ImageDraw.Draw(img)
+        accent = hex_rgb((page.get("card") or {}).get("accent", "#FACC15"))
+        d.rectangle([0, ph, W, ph + 8], fill=accent)
+        f, lines, size = fit_headline(headline, bold, W - pad * 2, 3, 70, 42)
+        line_h = int(size * 1.38)
+        block = len(lines) * line_h
+        y = ph + 8 + (H - ph - 8 - 70 - block) // 2
+        for ln in lines:
+            d.text((pad, y), ln, font=f, fill=(255, 255, 255))
+            y += line_h
+        f_foot = ImageFont.truetype(reg, 26)
+        d.text((pad, H - 58), f"ภาพ/ที่มา: {source}", font=f_foot, fill=(170, 170, 170))
+        d.text((W - pad, H - 58), date, font=f_foot, fill=(170, 170, 170), anchor="ra")
+
+    buf = io.BytesIO()
+    img.save(buf, "JPEG", quality=90)
     return buf.getvalue()
 
 
@@ -302,97 +501,173 @@ def post_link(page_id, token, message, link):
     return fb_check(r)
 
 
-def post_photo(page_id, token, message, png):
+def post_photo(page_id, token, message, card):
+    name, ctype = ("card.jpg", "image/jpeg") if card[:2] == b"\xff\xd8" else ("card.png", "image/png")
     r = requests.post(f"{GRAPH}/{page_id}/photos",
                       data={"caption": message, "published": "true", "access_token": token},
-                      files={"source": ("card.png", png, "image/png")}, timeout=120)
+                      files={"source": (name, card, ctype)}, timeout=120)
     return fb_check(r)
+
+
+def render_card(post, item, cfg, page):
+    photo = None if item.get("google") else get_photo(item)
+    if photo is not None:
+        return make_photo_card(post["headline"], item["source"], photo, cfg, page)
+    return make_card(post["headline"], item["source"], cfg, page)
 
 
 # ---------------- main ----------------
 
-def get_pages(cfg):
-    """อ่านเพจจาก FB_PAGE_ID/FB_PAGE_TOKEN และ FB_PAGE_ID_2/FB_PAGE_TOKEN_2 ..."""
-    names = {str(k): v for k, v in (cfg.get("pages") or {}).items()}
-    pages = []
+def clean_token(raw):
+    """ตัดเครื่องหมายคำพูด/ลูกน้ำ/คำว่า access_token ที่อาจติดมาตอนวาง"""
+    m = re.search(r"EAA[A-Za-z0-9]+", raw or "")
+    return m.group(0) if m else (raw or "").strip().strip('",\' ')
+
+
+def load_tokens():
+    tokens = {}
     for suffix in ["", "_2", "_3", "_4", "_5"]:
-        pid = (os.environ.get("FB_PAGE_ID" + suffix) or "").strip()
-        tok = (os.environ.get("FB_PAGE_TOKEN" + suffix) or "").strip()
+        pid = re.sub(r"\D", "", os.environ.get("FB_PAGE_ID" + suffix) or "")
+        tok = clean_token(os.environ.get("FB_PAGE_TOKEN" + suffix))
         if pid and tok:
-            pages.append({"id": pid, "token": tok, "name": names.get(pid, cfg.get("page_name", ""))})
-    return pages
+            tokens[pid] = tok
+    return tokens
+
+
+def page_posts_today(page_id, token):
+    """นับโพสต์บนเพจตั้งแต่เที่ยงคืน (เวลาไทย) รวมโพสต์จากทุกระบบ คืน None ถ้าดึงไม่ได้"""
+    since = int(datetime.now(BKK).replace(hour=0, minute=0, second=0, microsecond=0).timestamp())
+    url = f"{GRAPH}/{page_id}/published_posts"
+    params = {"since": since, "limit": 100, "fields": "id", "access_token": token}
+    count = 0
+    try:
+        for _ in range(5):
+            r = requests.get(url, params=params, timeout=30)
+            data = r.json()
+            if "error" in data:
+                print(f"  (นับโพสต์บนเพจไม่ได้: {data['error'].get('message')})")
+                return None
+            count += len(data.get("data", []))
+            nxt = (data.get("paging") or {}).get("next")
+            if not nxt:
+                break
+            url, params = nxt, None
+        return count
+    except Exception as e:
+        print(f"  (นับโพสต์บนเพจไม่ได้: {e})")
+        return None
 
 
 def main():
     cfg = load_config()
     state = load_state()
     posted = set(state["posted"])
-    pages = get_pages(cfg)
-    dry = os.environ.get("DRY_RUN") == "1" or not pages
+    today = datetime.now(BKK).strftime("%Y-%m-%d")
+    daily = state["daily"].setdefault(today, {})
+    tokens = load_tokens()
+    dry = os.environ.get("DRY_RUN") == "1" or not tokens
     if dry:
         print("== โหมดทดสอบ (DRY RUN): ไม่โพสต์จริง ==")
         os.makedirs(OUTPUT_DIR, exist_ok=True)
-        if not pages:
-            pages = [{"id": str(k), "token": "", "name": v} for k, v in (cfg.get("pages") or {}).items()] \
-                    or [{"id": "test", "token": "", "name": cfg.get("page_name", "")}]
-    print("เพจ: " + ", ".join(p["name"] for p in pages))
 
-    def done(page, item):
-        return f"{page['id']}|{item['id']}" in posted
-
-    items = [i for i in fetch_items(cfg)
-             if keep(i, cfg) and not all(done(p, i) for p in pages)]
-    # กันข่าวพาดหัวซ้ำจากหลายสำนัก
-    seen_titles, unique = set(), []
-    for i in items:
-        key = re.sub(r"\W", "", i["title"])[:40]
-        if key not in seen_titles:
-            seen_titles.add(key)
-            unique.append(i)
-    todo = unique[: cfg.get("max_posts_per_run", 2)]
-    print(f"พบข่าวใหม่ {len(unique)} ข่าว จะโพสต์ {len(todo)} ข่าว")
-
-    mode = cfg.get("post_mode", "link")
-    tags = " ".join(cfg.get("hashtags") or [])
+    mode = cfg.get("post_mode", "card")
     attempts = failures = 0
-    for n, item in enumerate(todo, 1):
-        print(f"\n[{n}] {item['source']}: {item['title']}")
-        post = write_post(item, cfg)
-        if mode == "card":
-            message = f"{post['caption']}\n\n{tags}\n\nที่มา: {item['source']}\n{item['link']}"
-        else:
-            message = f"{post['caption']}\n\n{tags}\n\nที่มา: {item['source']}"
+    seen_titles = set()
 
-        for pi, page in enumerate(pages, 1):
-            if done(page, item):
+    for page_id, page_cfg in (cfg.get("pages") or {}).items():
+        page_id = str(page_id)
+        page = dict(page_cfg, id=page_id)
+        token = tokens.get(page_id)
+        print(f"\n========== {page['name']} ==========")
+        if not dry and not token:
+            print("[!] ไม่มี token ของเพจนี้ใน Secrets — ข้าม")
+            continue
+        left_today = page.get("daily_limit", 999) - daily.get(page_id, 0)
+        quota = min(page.get("max_posts_per_run", 2), left_today)
+        target = page.get("page_target")
+        if target:
+            on_page = None if dry else page_posts_today(page_id, token)
+            if on_page is not None:
+                left_page = target - on_page
+                print(f"บนเพจวันนี้มีแล้ว {on_page}/{target} โพสต์ (รวมทุกระบบ)")
+                if datetime.now(BKK).hour >= page.get("fill_after_hour", 24):
+                    # ช่วงท้ายวัน: ถ้าระบบอื่น (การ์ด X จากคอม) โพสต์ไม่ครบ ให้เติมให้ถึงเป้า
+                    quota = max(quota, min(page.get("fill_max_per_run", 5), left_page))
+                quota = min(quota, left_page)
+        if quota <= 0:
+            print("ครบโควตาวันนี้แล้ว")
+            continue
+
+        items = [i for i in fetch_items(page, cfg)
+                 if keep(i, page) and f"{page_id}|{i['id']}" not in posted]
+        unique = []
+        for i in items:  # กันข่าวพาดหัวซ้ำจากหลายสำนัก
+            key = page_id + re.sub(r"\W", "", i["title"])[:40]
+            if key not in seen_titles:
+                seen_titles.add(key)
+                unique.append(i)
+        todo = []
+        if page.get("prefer_photo", True):
+            # เลือกข่าวที่มีภาพก่อน (เช็กไม่เกิน 25 ข่าวล่าสุด) ถ้าไม่พอค่อยใช้การ์ดตัวหนังสือ
+            checked = 0
+            for i in unique:
+                if len(todo) >= quota or checked >= page.get("photo_check_limit", 40):
+                    break
+                if i["google"]:
+                    continue
+                checked += 1
+                if get_photo(i) is not None:
+                    todo.append(i)
+            if page.get("allow_text_cards", True):
+                for i in unique:
+                    if len(todo) >= quota:
+                        break
+                    if i not in todo:
+                        todo.append(i)
+        else:
+            todo = unique[:quota]
+        print(f"ข่าวใหม่ {len(unique)} ข่าว | วันนี้โพสต์แล้ว {daily.get(page_id, 0)} | รอบนี้จะโพสต์ {len(todo)}")
+
+        tags = " ".join(page.get("hashtags") or [])
+        for n, item in enumerate(todo, 1):
+            print(f"\n[{n}] {item['source']}: {item['title']}")
+            post, ai_ok = write_post(item, cfg, page)
+            if not ai_ok and not re.search(r"[฀-๿]", item["title"]):
+                print("  ข้าม: AI ใช้ไม่ได้และข่าวไม่ใช่ภาษาไทย")
                 continue
+            if mode == "card":
+                message = f"{post['caption']}\n\nที่มา: {item['source']}\n{item['link']}\n\n{tags}"
+            else:
+                message = f"{post['caption']}\n\nที่มา: {item['source']}\n\n{tags}"
+
             if dry:
-                base = os.path.join(OUTPUT_DIR, f"post{n}_page{pi}")
+                base = os.path.join(OUTPUT_DIR, f"{page_id}_{n}")
                 with open(base + ".txt", "w", encoding="utf-8") as f:
                     f.write(f"PAGE: {page['name']}\nHEADLINE: {post['headline']}\nLINK: {item['link']}\n\n{message}\n")
                 if mode == "card":
-                    with open(base + ".png", "wb") as f:
-                        f.write(make_card(post["headline"], item["source"], cfg, page["name"]))
-                print(f"  [{page['name']}]\n{message}")
+                    card = render_card(post, item, cfg, page)
+                    with open(base + (".jpg" if card[:2] == b"\xff\xd8" else ".png"), "wb") as f:
+                        f.write(card)
+                print(message)
                 continue
 
             attempts += 1
             try:
                 if mode == "card":
-                    png = make_card(post["headline"], item["source"], cfg, page["name"])
-                    res = post_photo(page["id"], page["token"], message, png)
+                    res = post_photo(page_id, token, message, render_card(post, item, cfg, page))
                 else:
-                    res = post_link(page["id"], page["token"], message, item["link"])
-                print(f"  ✓ [{page['name']}] โพสต์แล้ว id={res.get('post_id') or res.get('id')}")
-                key = f"{page['id']}|{item['id']}"
+                    res = post_link(page_id, token, message, item["link"])
+                print(f"  ✓ โพสต์แล้ว id={res.get('post_id') or res.get('id')}")
+                key = f"{page_id}|{item['id']}"
                 posted.add(key)
                 state["posted"].append(key)
+                daily[page_id] = daily.get(page_id, 0) + 1
                 save_state(state)
             except Exception as e:
                 failures += 1
-                print(f"  ✗ [{page['name']}] โพสต์ไม่สำเร็จ: {e}")
-        if not dry and n < len(todo):
-            time.sleep(20)
+                print(f"  ✗ โพสต์ไม่สำเร็จ: {e}")
+            if n < len(todo):
+                time.sleep(15)
 
     if attempts and failures == attempts:
         sys.exit(1)

@@ -79,7 +79,9 @@ def save_state(state):
 # ---------------- อ่านข้อมูลแมตช์ ----------------
 
 def tname(name):
-    return THAI_TEAM.get(name, name)
+    """ชื่อทีม/นักเตะเป็นภาษาไทยตาม thai_names.yaml (ไม่มีในรายการ = คงชื่ออังกฤษ)"""
+    from autopost import thai_name
+    return THAI_TEAM.get(name) or thai_name(name)
 
 
 def match_info(summary, league_slug):
@@ -113,7 +115,7 @@ def madrid_lineup(summary):
         if r["team"]["id"] == TEAM_ID:
             xi = [p for p in r.get("roster", []) if p.get("starter")]
             if len(xi) >= 11:
-                return r.get("formation") or "", [p["athlete"]["displayName"] for p in xi]
+                return r.get("formation") or "", [tname(p["athlete"]["displayName"]) for p in xi]
     return None
 
 
@@ -215,8 +217,9 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
     W, H = 2048, 2560
     S = W / 1080
     z = lambda v: round(v * S)
-    bold = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")
-    reg = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")
+    bold = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")
+    med = os.path.join(BASE, "fonts", "NotoSansThai-Medium.ttf")
+    reg = os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf")
     gold, white, grey = (212, 175, 55), (255, 255, 255), (185, 190, 205)
     top, bot = (8, 12, 40), (52, 20, 90)       # กรมท่าไล่ม่วง (โทนชุดเยือนมาดริด)
     bg = lambda y: tuple(int(top[i] + (bot[i] - top[i]) * y / H) for i in range(3))
@@ -289,7 +292,7 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
     avail = H - z(110) - y
     rows = (n + 1) // 2 if n > 8 else n
     size = max(min(size, int(avail / (max(rows, 1) * 1.45))), z(22))
-    f_l = ImageFont.truetype(bold, size)
+    f_l = ImageFont.truetype(med, size)
     if n > 8:   # รายชื่อยาว (11 ตัวจริง) แบ่ง 2 คอลัมน์
         half = (n + 1) // 2
         for x, col in ((z(90), lines[:half]), (W // 2 + z(20), lines[half:])):
@@ -301,7 +304,7 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
         for ln in lines:
             f = f_l
             while f.getlength(ln) > W - z(120) and f.size > z(22):
-                f = ImageFont.truetype(bold, f.size - 2)
+                f = ImageFont.truetype(med, f.size - 2)
             d.text((W // 2, y), ln, font=f, fill=white, anchor="ma")
             y += int(size * 1.45)
 
@@ -367,7 +370,7 @@ def build_posts(summary, info, done, first_seen, ft_seen=None):
             continue
         minute = (k.get("clock") or {}).get("displayValue", "")
         team = (k.get("team") or {}).get("displayName", "")
-        people = [p["athlete"]["displayName"] for p in k.get("participants") or []]
+        people = [tname(p["athlete"]["displayName"]) for p in k.get("participants") or []]
         if typ == "kickoff" and (k.get("period") or {}).get("number", 1) == 1:
             if now - info["kickoff"] > timedelta(minutes=20):
                 done.append(key)   # เริ่มไปนานแล้ว ไม่ต้องโพสต์
@@ -447,7 +450,7 @@ def scorer_lines(events, upto=None):
         if k is upto:
             break
         if k.get("scoringPlay"):
-            people = [p["athlete"]["displayName"] for p in k.get("participants") or []]
+            people = [tname(p["athlete"]["displayName"]) for p in k.get("participants") or []]
             team = tname((k.get("team") or {}).get("displayName", ""))
             minute = (k.get("clock") or {}).get("displayValue", "")
             out.append(f"{people[0] if people else team} {minute} ({team})")

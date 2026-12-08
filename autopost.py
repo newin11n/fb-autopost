@@ -18,6 +18,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
@@ -218,11 +219,76 @@ def get_photo(item, min_width=800):
 
 # ---------------- AI เรียบเรียง ----------------
 
+# ---------------- ชื่อเฉพาะภาษาไทย ----------------
+
+_GLOSSARY = None
+
+
+def norm_name(s):
+    """ตัดเครื่องหมายบนตัวอักษร + ตัวเล็ก (Mbappé -> mbappe)"""
+    s = unicodedata.normalize("NFKD", s or "")
+    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+
+
+def glossary():
+    """คืน (ชื่อทั้งหมด, คำแก้คำผิด, ชื่อคน)"""
+    global _GLOSSARY
+    if _GLOSSARY is None:
+        try:
+            with open(os.path.join(BASE, "thai_names.yaml"), encoding="utf-8") as f:
+                g = yaml.safe_load(f) or {}
+        except FileNotFoundError:
+            g = {}
+        people = {norm_name(k): v for k, v in (g.get("people") or {}).items()}
+        names = {norm_name(k): v for k, v in (g.get("names") or {}).items()}
+        names.update(people)
+        _GLOSSARY = (names, g.get("fix") or {}, people)
+    return _GLOSSARY
+
+
+def thai_name(name):
+    """ชื่ออังกฤษ -> ไทย ตามรายการ (ไม่เจอคืนชื่อเดิม)"""
+    return glossary()[0].get(norm_name(name), name)
+
+
+_COMMON = {"junior", "garcia", "silva", "diaz", "perez", "alonso", "alvarez", "rodriguez", "fernandez"}
+
+
+def names_in(text):
+    """ชื่อในรายการที่ปรากฏในข้อความ: สโมสรต้องเจอชื่อเต็ม คนเจอแค่นามสกุลก็ได้"""
+    names, _, people = glossary()
+    t = norm_name(text)
+    has = lambda w: re.search(r"\b" + re.escape(w) + r"\b", t)
+    found = {}
+    for en, th in names.items():
+        parts = en.split()
+        key = None
+        if en in people and len(parts) > 1:
+            key = parts[-1] if parts[-1] not in _COMMON else parts[0]
+        if has(en) or (key and len(key) >= 4 and has(key)):
+            found[en] = th
+    return found
+
+
+def fix_thai(text):
+    fixes = glossary()[1]
+    for bad, good in fixes.items():
+        text = text.replace(bad, good)
+    return text
+
+
 def build_prompt(item, body, page_cfg):
-    return f"""คุณคือแอดมินเพจ "{page_cfg['name']}" บน Facebook
+    found = names_in(f"{item['title']} {item['summary']} {body}")
+    names_block = ""
+    if found:
+        names_block = ("\nชื่อเฉพาะในข่าวนี้ ต้องเขียนเป็นภาษาไทยตามนี้เท่านั้น:\n"
+                       + "\n".join(f"- {en.title()} = {th}" for en, th in found.items()) + "\n")
+    return names_block + f"""คุณคือแอดมินเพจ "{page_cfg['name']}" บน Facebook
 เรียบเรียงข่าวด้านล่างเป็นภาษาไทยด้วยสำนวนของคุณเอง (ถ้าต้นฉบับเป็นภาษาอื่นให้แปล) ห้ามคัดลอกประโยคจากต้นฉบับ
 ห้ามแต่งข้อมูลเพิ่มที่ไม่มีในข่าว ถ้าข้อมูลมีแค่พาดหัว ให้เขียนเท่าที่รู้ ไม่ต้องเดา
 ห้ามใส่ประโยคชวนคอมเมนต์ ชวนโหวต หรือชวนแชร์ แค่เสนอข่าว
+ชื่อคน/สโมสร/สถานที่ต่างประเทศ: ใช้ตามรายการชื่อเฉพาะ (ถ้ามี) ถ้าไม่อยู่ในรายการให้ทับศัพท์ตามเสียงภาษาต้นทางแบบที่สื่อไทยใช้
+(เช่น Como = โคโม่ ไม่ใช่ โกโม่) ถ้าไม่แน่ใจตัวสะกดไทย ให้คงชื่อภาษาอังกฤษไว้ ดีกว่าสะกดผิด
 
 สไตล์ของเพจ: {page_cfg.get('writing_style', '')}
 
@@ -299,7 +365,8 @@ def write_post(item, cfg, page_cfg):
     for attempt in range(3):
         try:
             fn = ai_gemini if provider == "gemini" else ai_anthropic
-            return fn(prompt, cfg), True
+            post = fn(prompt, cfg)
+            return {k: fix_thai(v) if isinstance(v, str) else v for k, v in post.items()}, True
         except Exception as e:
             print(f"[!] AI ผิดพลาด ({' '.join(str(e).split())[:200]})")
             time.sleep(10 * (attempt + 1))
@@ -360,8 +427,8 @@ def make_card(headline, source, cfg, page):
         t = y / H
         d.line([(0, y), (W, y)], fill=tuple(int(top[i] + (bot[i] - top[i]) * t) for i in range(3)))
 
-    bold = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")
-    reg = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")
+    bold = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")
+    reg = os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf")
     pad = 90
 
     # หัวการ์ด: โลโก้เพจ (logos/<page_id>.png) หรือชื่อเพจ
@@ -431,7 +498,7 @@ def paste_brand(img, page, x, y, height, S=1.0):
         logo = logo.resize((int(logo.width * height / logo.height), height), Image.LANCZOS)
         img.paste(logo, (x, y), logo)
         return
-    f = ImageFont.truetype(os.path.join(BASE, "fonts", "Kanit-Bold.ttf"), round(30 * S))
+    f = ImageFont.truetype(os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf"), round(30 * S))
     d = ImageDraw.Draw(img)
     w = int(f.getlength(page["name"]))
     d.rounded_rectangle([x, y, x + w + round(36 * S), y + round(52 * S)], radius=round(12 * S), fill=(0, 0, 0))
@@ -451,8 +518,8 @@ def sharpen_if_upscaled(im, w):
 
 def make_photo_card(headline, source, photo, cfg, page):
     headline = strip_emoji(headline)
-    bold = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")
-    reg = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")
+    bold = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")
+    reg = os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf")
     date = datetime.now(BKK).strftime("%d/%m/%Y")
     S = OUT_W / 1080
     z = lambda v: round(v * S)
@@ -461,29 +528,33 @@ def make_photo_card(headline, source, photo, cfg, page):
     if page.get("card_layout") == "portrait":
         # แบบเพจบอล 4:5 — ภาพเต็มกรอบ ไล่เงาดำด้านล่าง พาดหัวขาวล่างภาพ
         W, H = z(1080), z(1350)
+        # วัดพาดหัวก่อน แล้วไล่เงาเฉพาะช่วงที่มีตัวหนังสือ ภาพด้านบนจะได้ไม่โดนบัง
+        f, lines, size = fit_headline(headline, bold, W - pad * 2, 4, z(80), z(46))
+        line_h = int(size * 1.4)
+        text_top = H - z(110) - len(lines) * line_h
         if photo.width / photo.height > 0.95:
-            # ภาพแนวนอน: วางเต็มความกว้างด้านบน (ซูมน้อย ไม่แตก) แล้วไล่เป็นพื้นดำด้านล่าง
-            ph = z(900)
+            # ภาพแนวนอน: วางเต็มความกว้างด้านบน (ซูมน้อย ไม่แตก) ใต้ภาพเป็นพื้นดำ
+            ph = min(z(900), text_top + z(40))
             img = Image.new("RGBA", (W, H), (0, 0, 0, 255))
             img.paste(sharpen_if_upscaled(cover(photo, W, ph, 0.3), photo.width), (0, 0))
-            start, end = int(ph * 0.45), ph
+            start, end = ph - z(150), ph
         else:
             img = sharpen_if_upscaled(cover(photo, W, H, 0.25), photo.width).convert("RGBA")
-            start, end = int(H * 0.38), int(H * 0.8)
+            start, end = text_top - z(170), text_top + z(60)
         shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         sd = ImageDraw.Draw(shade)
-        for y in range(start, H):
-            a = 250 if y >= end else int(250 * ((y - start) / (end - start)) ** 0.9)
+        for y in range(0, z(150)):                     # เงาบางๆ ด้านบนให้โลโก้อ่านชัด
+            sd.line([(0, y), (W, y)], fill=(0, 0, 0, int(110 * (1 - y / z(150)))))
+        for y in range(max(start, 0), H):
+            a = 235 if y >= end else int(235 * ((y - start) / (end - start)) ** 1.4)
             sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
         img = Image.alpha_composite(img, shade)
         paste_brand(img, page, pad, pad - z(10), z(58), S)
         d = ImageDraw.Draw(img)
-        f, lines, size = fit_headline(headline, bold, W - pad * 2, 4, z(84), z(48))
-        line_h = int(size * 1.38)
-        y = H - z(110) - len(lines) * line_h
+        y = text_top
         for ln in lines:
-            d.text((pad + z(3), y + z(3)), ln, font=f, fill=(0, 0, 0, 160))
-            d.text((pad, y), ln, font=f, fill=(255, 255, 255))
+            d.text((pad, y), ln, font=f, fill=(255, 255, 255),
+                   stroke_width=z(2), stroke_fill=(0, 0, 0))
             y += line_h
         f_foot = ImageFont.truetype(reg, z(28))
         d.text((pad, H - z(72)), f"ภาพ/ที่มา: {source}", font=f_foot, fill=(210, 210, 210))

@@ -617,15 +617,17 @@ def main():
                 if hour >= page.get("fill_after_hour", 24):
                     # ช่วงท้ายวัน: ถ้าระบบอื่น (การ์ด X จากคอม) โพสต์ไม่ครบ ให้เติมให้ถึงเป้า
                     quota = max(quota, min(page.get("fill_max_per_run", 5), left_page))
-                # ตามหลังเป้า (เช่น บางรอบไม่ได้รัน หรือคอมปิด): ค่อยๆ เติมให้ทัน
+                # กระจายโพสต์ให้เท่าๆ กันทั้งวัน: เทียบยอดบนเพจกับที่ควรมีถึงตอนนี้
+                # ถ้าตามหลัง (บางรอบไม่ได้รัน/คอมปิด) เติมให้ทัน ถ้านำอยู่ ข้ามรอบนี้
+                now = datetime.now(BKK)
                 start, end = cfg.get("start_hour", 6), cfg.get("end_hour", 23)
-                runs_total = end - start + 1
-                runs_done = min(max(hour - start + 1, 0), runs_total)
-                expected = -(-target * runs_done // runs_total)  # ปัดขึ้น
+                span = (end - start + 1) * 60
+                done = min(max(now.hour * 60 + now.minute - start * 60 + 30, 0), span)
+                expected = -(-target * done // span)  # ปัดขึ้น
                 behind = expected - on_page
-                if behind > quota:
-                    quota = min(page.get("catchup_max_per_run", 6), behind)
-                    print(f"ตามหลังเป้า {behind} โพสต์ (ควรมี ~{expected}) — รอบนี้เติม {quota}")
+                quota = max(quota if hour >= page.get("fill_after_hour", 24) else 0,
+                            min(page.get("catchup_max_per_run", 6), behind))
+                print(f"ควรมีถึงตอนนี้ ~{expected} โพสต์ → รอบนี้โพสต์ {max(quota, 0)}")
                 quota = min(quota, left_page)
         if quota <= 0:
             print("ครบโควตาวันนี้แล้ว")

@@ -1,0 +1,54 @@
+name: Real Madrid Live
+
+on:
+  # cron-job.org สั่งรันทุก 5 นาที ตลอด 24 ชม. — ไม่มีแมตช์ก็จบใน ~10 วินาที
+  workflow_dispatch: {}
+
+permissions:
+  contents: write         # บันทึก live_state.json (กันโพสต์ซ้ำ)
+
+concurrency:
+  group: live
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: มีแมตช์ของเรอัลตอนนี้ไหม
+        id: gate
+        run: python3 live.py --gate
+
+      - uses: actions/setup-python@v6
+        if: steps.gate.outputs.match == 'yes'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        if: steps.gate.outputs.match == 'yes'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libraqm0
+          pip install -r requirements.txt
+
+      - name: Post live updates
+        if: steps.gate.outputs.match == 'yes'
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
+          FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
+        run: python live.py
+
+      - name: Save live state
+        if: always() && steps.gate.outputs.match == 'yes'
+        run: |
+          git config user.name "autopost-bot"
+          git config user.email "autopost-bot@users.noreply.github.com"
+          git add live_state.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "update live state"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

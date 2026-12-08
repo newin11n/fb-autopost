@@ -1,7 +1,7 @@
 name: Facebook News AutoPost
 
 on:
-  # GitHub ไม่ยอมรันตามเวลาเองให้ repo นี้ — ใช้ cron-job.org สั่งรันแทน (ทุกชั่วโมง 06:17–23:17 น.)
+  # ใช้ cron-job.org สั่งรันทุกชั่วโมง ตลอด 24 ชม. (เพจเต่าข้ามช่วง 00–06 เอง)
   workflow_dispatch: {}   # cron-job.org สั่งรันผ่านตัวนี้ / กดรันเองได้จากแท็บ Actions
 
 permissions:
@@ -46,4 +46,6 @@ jobs:
           git config user.name "autopost-bot"
           git config user.email "autopost-bot@users.noreply.github.com"
           git add posted.json
-          git diff --cached --quiet || (git commit -m "update posted list" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "update posted list"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

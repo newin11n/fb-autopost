@@ -659,6 +659,11 @@ def main():
         if not dry and not token:
             print("[!] ไม่มี token ของเพจนี้ใน Secrets — ข้าม")
             continue
+        hour_now = datetime.now(BKK).hour
+        night = hour_now < cfg.get("start_hour", 6)
+        if night and not page.get("post_at_night"):
+            print("ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม")
+            continue
         left_today = page.get("daily_limit", 999) - daily.get(page_id, 0)
         quota = min(page.get("max_posts_per_run", 2), left_today)
         target = page.get("page_target")
@@ -683,6 +688,8 @@ def main():
                             min(page.get("catchup_max_per_run", 6), behind))
                 # โพสต์ขั้นต่ำทุกรอบ (ทุกชั่วโมง) แม้นำหน้าเป้าอยู่ เพจจะได้ไม่เงียบนาน
                 quota = max(quota, page.get("min_per_run", 0))
+                if night:   # ช่วงดึก: โพสต์เบาๆ รอบละ night_per_run (บอลยุโรปเตะตรงกับดึกไทย)
+                    quota = page.get("night_per_run", 1)
                 print(f"ควรมีถึงตอนนี้ ~{expected} โพสต์ → รอบนี้โพสต์ {max(min(quota, left_page), 0)}")
                 quota = min(quota, left_page)
         if quota <= 0:

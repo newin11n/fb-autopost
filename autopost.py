@@ -294,7 +294,8 @@ def build_prompt(item, body, page_cfg):
 
 ให้ตอบเป็น JSON เท่านั้น รูปแบบ:
 {{"headline": "พาดหัวภาษาไทยสั้น ไม่เกิน 60 ตัวอักษร สำหรับใส่บนภาพ (ห้ามมีอีโมจิ)",
-  "caption": "แคปชันโพสต์ 2-5 บรรทัดสั้นๆ สรุปใจความสำคัญ (ไม่ต้องใส่แฮชแท็กและลิงก์)"}}
+  "caption": "แคปชันโพสต์ 2-5 บรรทัดสั้นๆ สรุปใจความสำคัญ (ไม่ต้องใส่แฮชแท็กและลิงก์)",
+  "label": "OFFICIAL ถ้าเป็นประกาศทางการจากสโมสร/องค์กร | BREAKING ถ้าเป็นข่าวด่วนสำคัญมาก (เจ็บหนัก ปลดโค้ช ดีลจบ ผลตัดสินสำคัญ) | เว้นว่าง ถ้าเป็นข่าวทั่วไป ข่าวลือ หรือบทวิเคราะห์"}}
 
 --- ข่าวต้นฉบับ (จาก {item['source']}) ---
 พาดหัว: {item['title']}
@@ -516,7 +517,7 @@ def sharpen_if_upscaled(im, w):
     return im
 
 
-def make_photo_card(headline, source, photo, cfg, page):
+def make_photo_card(headline, source, photo, cfg, page, label=""):
     headline = strip_emoji(headline)
     bold = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")
     reg = os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf")
@@ -540,7 +541,7 @@ def make_photo_card(headline, source, photo, cfg, page):
             start, end = ph - z(150), ph
         else:
             img = sharpen_if_upscaled(cover(photo, W, H, 0.25), photo.width).convert("RGBA")
-            start, end = text_top - z(170), text_top + z(60)
+            start, end = text_top - z(250), text_top + z(60)
         shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         sd = ImageDraw.Draw(shade)
         for y in range(0, z(150)):                     # เงาบางๆ ด้านบนให้โลโก้อ่านชัด
@@ -551,6 +552,16 @@ def make_photo_card(headline, source, photo, cfg, page):
         img = Image.alpha_composite(img, shade)
         paste_brand(img, page, pad, pad - z(10), z(58), S)
         d = ImageDraw.Draw(img)
+        label = (label or "").strip().upper()
+        if label in ("BREAKING", "OFFICIAL") and page.get("labels", False):
+            # ป้ายข่าวด่วน/ทางการ เหนือพาดหัว
+            f_lb = ImageFont.truetype(bold, z(34))
+            lw = int(f_lb.getlength(label))
+            ly = text_top - z(78)
+            color = (225, 29, 42) if label == "BREAKING" else (212, 175, 55)
+            d.rounded_rectangle([pad, ly, pad + lw + z(40), ly + z(56)], radius=z(10), fill=color)
+            d.text((pad + z(20), ly + z(28)), label, font=f_lb,
+                   fill=(255, 255, 255) if label == "BREAKING" else (15, 15, 15), anchor="lm")
         y = text_top
         for ln in lines:
             d.text((pad, y), ln, font=f, fill=(255, 255, 255),
@@ -630,7 +641,7 @@ def schedule_slots(n, spread_min=55, first_min=11):
 def render_card(post, item, cfg, page):
     photo = None if item.get("google") else get_photo(item)
     if photo is not None:
-        return make_photo_card(post["headline"], item["source"], photo, cfg, page)
+        return make_photo_card(post["headline"], item["source"], photo, cfg, page, post.get("label", ""))
     return make_card(post["headline"], item["source"], cfg, page)
 
 

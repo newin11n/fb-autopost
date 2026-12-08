@@ -67,6 +67,7 @@ pages:
   "498481313357999":
     name: "วินดิสต้า - windista"
     card_layout: portrait     # 4:5 ภาพเต็ม พาดหัวล่างภาพ แบบเพจบอล
+    labels: true              # ป้าย BREAKING / OFFICIAL บนการ์ดข่าวด่วน/ประกาศทางการ (AI เป็นคนเลือก)
     prefer_photo: true
     allow_text_cards: false   # โพสต์เฉพาะข่าวที่มีรูป
     page_target: 26           # เป้ารวมทั้งเพจต่อวัน (รวมช่วงดึก 6 โพสต์) — โพสต์สดตอนแข่งไม่นับเป้านี้

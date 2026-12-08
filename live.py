@@ -110,15 +110,6 @@ def match_info(summary, league_slug):
     }
 
 
-def madrid_lineup(summary):
-    for r in summary.get("rosters") or []:
-        if r["team"]["id"] == TEAM_ID:
-            xi = [p for p in r.get("roster", []) if p.get("starter")]
-            if len(xi) >= 11:
-                return r.get("formation") or "", [tname(p["athlete"]["displayName"]) for p in xi]
-    return None
-
-
 def score_from_text(text, info):
     """ข้อความ ESPN แบบ 'Goal! AEK Athens 1, Real Madrid 0.' -> (สกอร์เจ้าบ้าน, สกอร์ทีมเยือน) ณ ตอนนั้น"""
     m = re.search(r"(\d+),\s.*?(\d+)\.", text or "")
@@ -321,6 +312,237 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
     return buf.getvalue()
 
 
+# ---------------- การ์ด 11 ตัวจริง (ผังแผนการเล่น) ----------------
+
+ROW_OF = {
+    "G": 0,
+    "CD": 1, "CD-L": 1, "CD-R": 1, "LB": 1, "RB": 1, "LWB": 1, "RWB": 1, "D": 1, "SW": 1,
+    "DM": 2, "DM-L": 2, "DM-R": 2, "CM": 2, "CM-L": 2, "CM-R": 2, "LM": 2, "RM": 2, "M": 2,
+    "AM": 3, "AM-L": 3, "AM-R": 3, "LW": 3, "RW": 3,
+    "F": 4, "CF": 4, "CF-L": 4, "CF-R": 4, "LF": 4, "RF": 4, "ST": 4,
+}
+
+
+def side_of(pos):
+    """ซ้าย(-) / กลาง(0) / ขวา(+) ของตำแหน่ง มองจากหลังทีมที่บุกขึ้นด้านบน"""
+    if pos in ("LB", "LWB", "LM", "LW", "LF"):
+        return -2
+    if pos in ("RB", "RWB", "RM", "RW", "RF"):
+        return 2
+    if pos.endswith("-L"):
+        return -1
+    if pos.endswith("-R"):
+        return 1
+    return 0
+
+
+def short_name(en, th):
+    """ชื่อสั้นบนการ์ด: ปกติใช้นามสกุล แต่ถ้านามสกุลเป็นคำกลางๆ (Junior, Silva, Díaz…) ใช้ชื่อต้น"""
+    from autopost import _COMMON, norm_name
+    parts_en, parts_th = norm_name(en).split(), th.split()
+    if len(parts_th) > 1 and parts_en and parts_en[-1] in _COMMON:
+        return parts_th[0]
+    return parts_th[-1]
+
+
+def madrid_xi(summary):
+    """[{name, short, jersey, pos}] 11 ตัวจริง + แผน หรือ None"""
+    for r in summary.get("rosters") or []:
+        if r["team"]["id"] == TEAM_ID:
+            xi = [p for p in r.get("roster", []) if p.get("starter")]
+            if len(xi) < 11:
+                return None
+            out = []
+            for p in xi:
+                a = p["athlete"]
+                th = tname(a["displayName"])
+                short = short_name(a["displayName"], th) if th != a["displayName"] else \
+                    (a.get("lastName") or a.get("shortName") or th)
+                out.append({"name": th, "short": short, "jersey": p.get("jersey", ""),
+                            "pos": (p.get("position") or {}).get("abbreviation", "M"),
+                            "place": int(p.get("formationPlace") or 0)})
+            return r.get("formation") or "", out
+    return None
+
+
+def make_lineup_card(info, formation, xi, page, photo=None, photo_src=None):
+    from PIL import Image, ImageDraw, ImageFont, ImageFilter
+    from autopost import paste_brand, cover
+
+    W, H = 2048, 2560
+    S = W / 1080
+    z = lambda v: round(v * S)
+    semi = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")
+    reg = os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf")
+    gold, white = (212, 175, 55), (255, 255, 255)
+
+    # พื้นหลัง: ภาพแมตช์เบลอมืด หรือไล่สีกรมท่า
+    if photo is not None:
+        img = cover(photo, W, H, 0.3).filter(ImageFilter.GaussianBlur(z(14))).convert("RGBA")
+        img = Image.alpha_composite(img, Image.new("RGBA", (W, H), (6, 10, 30, 200)))
+    else:
+        img = Image.new("RGBA", (W, H), (10, 14, 40, 255))
+    d = ImageDraw.Draw(img)
+
+    paste_brand(img, page, z(60), z(50), z(58), S)
+    f_comp = ImageFont.truetype(reg, z(32))
+    d.text((W - z(60), z(62)), info["comp"], font=f_comp, fill=gold, anchor="ra")
+    f_title = ImageFont.truetype(semi, z(88))
+    d.text((W // 2, z(150)), "11 ตัวจริง", font=f_title, fill=white, anchor="ma")
+    f_sub = ImageFont.truetype(reg, z(38))
+    opp = tname(opponent(info)["name"])
+    sub = f"พบ {opp}" + (f"  •  แผน {formation}" if formation else "")
+    d.text((W // 2, z(262)), sub, font=f_sub, fill=gold, anchor="ma")
+
+    # สนาม
+    x0, x1, y0, y1 = z(70), W - z(70), z(340), H - z(130)
+    line = (255, 255, 255, 70)
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    od.rounded_rectangle([x0, y0, x1, y1], radius=z(24), fill=(22, 74, 48, 200))
+    img = Image.alpha_composite(img, ov)
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    for i in range(1, 8, 2):   # แถบหญ้าอ่อนๆ
+        yy = y0 + (y1 - y0) * i // 8
+        od.rectangle([x0 + z(3), yy, x1 - z(3), yy + (y1 - y0) // 8], fill=(255, 255, 255, 12))
+    od.rounded_rectangle([x0, y0, x1, y1], radius=z(24), outline=line, width=z(3))
+    midy = (y0 + y1) // 2
+    od.line([(x0, midy), (x1, midy)], fill=line, width=z(3))
+    od.ellipse([W // 2 - z(110), midy - z(110), W // 2 + z(110), midy + z(110)], outline=line, width=z(3))
+    bw, bh = z(420), z(150)
+    od.rectangle([W // 2 - bw // 2, y1 - bh, W // 2 + bw // 2, y1], outline=line, width=z(3))
+    od.rectangle([W // 2 - bw // 2, y0, W // 2 + bw // 2, y0 + bh], outline=line, width=z(3))
+    img = Image.alpha_composite(img, ov)
+    d = ImageDraw.Draw(img)
+
+    # จัดแถว: ประตู (ล่าง) -> กองหน้า (บน)
+    rows = {}
+    for p in xi:
+        rows.setdefault(ROW_OF.get(p["pos"], 2), []).append(p)
+    keys = sorted(rows)
+    n = len(keys)
+    f_num = ImageFont.truetype(semi, z(40))
+    r = z(46)
+    for idx, k in enumerate(keys):
+        y = y1 - z(110) - (y1 - y0 - z(230)) * idx // max(n - 1, 1)
+        ps = sorted(rows[k], key=lambda p: (side_of(p["pos"]), p["place"]))
+        m = len(ps)
+        for j, p in enumerate(ps):
+            x = x0 + (x1 - x0) * (j + 1) // (m + 1)
+            d.ellipse([x - r, y - r, x + r, y + r], fill=white, outline=gold, width=z(4))
+            d.text((x, y), str(p["jersey"]), font=f_num, fill=(12, 18, 50), anchor="mm")
+            f_nm = ImageFont.truetype(semi, z(34))
+            while f_nm.getlength(p["short"]) > (x1 - x0) / (m + 0.4) and f_nm.size > z(20):
+                f_nm = ImageFont.truetype(semi, f_nm.size - 2)
+            d.text((x, y + r + z(10)), p["short"], font=f_nm, fill=white, anchor="ma",
+                   stroke_width=z(2), stroke_fill=(0, 0, 0))
+
+    f_foot = ImageFont.truetype(reg, z(26))
+    credit = "ข้อมูล: ESPN" + (f" • ภาพ: {photo_src}" if photo is not None and photo_src else "")
+    d.text((z(60), H - z(80)), credit, font=f_foot, fill=(190, 195, 210))
+    d.text((W - z(60), H - z(80)), info["kickoff"].astimezone(BKK).strftime("%d/%m/%Y"),
+           font=f_foot, fill=(190, 195, 210), anchor="ra")
+    buf = io.BytesIO()
+    img.convert("RGB").save(buf, "JPEG", quality=95, subsampling=0, optimize=True)
+    return buf.getvalue()
+
+
+# ---------------- การ์ดจบเกม (ภาพเต็ม + กล่องสกอร์) ----------------
+
+def team_scorers(events, team_name):
+    out = []
+    for k in events:
+        if not k.get("scoringPlay"):
+            continue
+        txt = k.get("text") or ""
+        own = "own" in (k.get("type") or {}).get("type", "") or "Own Goal" in txt
+        team = (k.get("team") or {}).get("displayName", "")
+        if (team == team_name) == own:   # ทำเข้าประตูตัวเอง นับให้อีกฝั่ง
+            continue
+        en = [p["athlete"]["displayName"] for p in k.get("participants") or []]
+        nm = ""
+        if en:
+            th = tname(en[0])
+            nm = short_name(en[0], th) if th != en[0] else en[0].split()[-1]
+        minute = (k.get("clock") or {}).get("displayValue", "")
+        tag = " (OG)" if own else " (P)" if "penalty" in txt.lower() else ""
+        out.append(f"{nm} {minute}{tag}".strip())
+    return out
+
+
+def make_ft_card(info, events, title, page, photo, photo_src, result_color=None):
+    from PIL import Image, ImageDraw, ImageFont
+    from autopost import paste_brand, cover, sharpen_if_upscaled
+
+    W, H = 2048, 2560
+    S = W / 1080
+    z = lambda v: round(v * S)
+    semi = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")
+    med = os.path.join(BASE, "fonts", "NotoSansThai-Medium.ttf")
+    reg = os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf")
+    gold, white = (212, 175, 55), (255, 255, 255)
+
+    hs = team_scorers(events, info["home"]["name"])
+    as_ = team_scorers(events, info["away"]["name"])
+    rows = max(len(hs), len(as_), 1)
+    f_sc = ImageFont.truetype(med, z(32) if rows <= 4 else z(26))
+    row_h = int(f_sc.size * 1.4)
+    panel_h = z(420) + rows * row_h
+    py0, py1 = H - z(60) - panel_h, H - z(60)
+
+    img = sharpen_if_upscaled(cover(photo, W, H, 0.25), photo.width).convert("RGBA")
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(sh)
+    for y in range(0, z(150)):
+        sd.line([(0, y), (W, y)], fill=(0, 0, 0, int(110 * (1 - y / z(150)))))
+    start = py0 - z(200)
+    for y in range(start, H):
+        a = min(int(200 * ((y - start) / (py1 - start)) ** 1.2), 200)
+        sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
+    sd.rounded_rectangle([z(50), py0, W - z(50), py1], radius=z(26),
+                         fill=(10, 14, 34, 170), outline=(255, 255, 255, 90), width=z(2))
+    img = Image.alpha_composite(img, sh)
+    paste_brand(img, page, z(60), z(50), z(58), S)
+    d = ImageDraw.Draw(img)
+
+    f_comp = ImageFont.truetype(med, z(28))
+    d.text((W // 2, py0 + z(34)), info["comp"], font=f_comp, fill=(220, 220, 220), anchor="ma")
+    cy = py0 + z(175)
+    for side, cx in (("home", z(230)), ("away", W - z(230))):
+        t = info[side]
+        logo = fetch_image(t["logo"])
+        if logo is not None:
+            logo.thumbnail((z(150), z(150)), Image.LANCZOS)
+            img.alpha_composite(logo, (cx - logo.width // 2, cy - logo.height // 2))
+        f_t = ImageFont.truetype(semi, z(28))
+        nm = tname(t["name"])
+        while f_t.getlength(nm) > z(330) and f_t.size > z(18):
+            f_t = ImageFont.truetype(semi, f_t.size - 2)
+        d.text((cx, cy + z(92)), nm, font=f_t, fill=white, anchor="ma")
+    f_score = ImageFont.truetype(semi, z(130))
+    d.text((W // 2, cy - z(10)), f"{info['home']['score']} - {info['away']['score']}",
+           font=f_score, fill=white, anchor="mm")
+    f_ft = ImageFont.truetype(semi, z(34))
+    d.text((W // 2, cy + z(80)), title, font=f_ft, fill=result_color or gold, anchor="ma")
+
+    y = py0 + z(380)
+    d.line([(z(110), y - z(20)), (W - z(110), y - z(20))], fill=(255, 255, 255), width=1)
+    for i in range(rows):
+        if i < len(hs):
+            d.text((z(110), y), hs[i], font=f_sc, fill=white)
+        if i < len(as_):
+            d.text((W - z(110), y), as_[i], font=f_sc, fill=white, anchor="ra")
+        y += row_h
+
+    f_foot = ImageFont.truetype(reg, z(22))
+    d.text((W - z(60), H - z(40)), f"ภาพ: {photo_src} • ข้อมูล: ESPN" if photo_src else "ข้อมูล: ESPN",
+           font=f_foot, fill=(200, 200, 200), anchor="rm")
+    buf = io.BytesIO()
+    img.convert("RGB").save(buf, "JPEG", quality=95, subsampling=0, optimize=True)
+    return buf.getvalue()
+
+
 # ---------------- สร้างโพสต์จากเหตุการณ์ ----------------
 
 def vs_line(info):
@@ -351,13 +573,13 @@ def build_posts(summary, info, done, first_seen, ft_seen=None):
         out.append(("preview", "แมตช์เดย์!", lines, None, None, cap))
 
     # 11 ตัวจริง
-    lu = madrid_lineup(summary)
+    lu = madrid_xi(summary)
     if lu and "lineup" not in done and (not started or now - info["kickoff"] < timedelta(minutes=10)):
         formation, xi = lu
         title = f"11 ตัวจริง ({formation})" if formation else "11 ตัวจริง"
         cap = (f"📋 11 ตัวจริง เรอัล มาดริด พบ {opp}" + (f" (แผน {formation})" if formation else "") + "\n\n"
-               + "\n".join(f"• {p}" for p in xi))
-        out.append(("lineup", title, xi, None, None, cap))
+               + "\n".join(f"{p['jersey']}. {p['name']}" for p in xi))
+        out.append(("lineup", title, [p["name"] for p in xi], None, None, cap))
 
     # เหตุการณ์ระหว่างเกม
     events = summary.get("keyEvents") or []
@@ -527,7 +749,13 @@ def main():
         print(f"ภาพแมตช์: {src or 'ไม่พบ — ใช้การ์ดโลโก้'}")
     for key, title, lines, score, hl, cap in posts:
         print(f"\n[{key}] {title} | {' / '.join(lines)}")
-        card = make_live_card(info, title, lines, score, hl, page, photo, src)
+        if key == "lineup" and madrid_xi(summary):
+            formation, xi = madrid_xi(summary)
+            card = make_lineup_card(info, formation, xi, page, photo, src)
+        elif key == "fulltime" and photo is not None:
+            card = make_ft_card(info, summary.get("keyEvents") or [], title, page, photo, src, hl)
+        else:
+            card = make_live_card(info, title, lines, score, hl, page, photo, src)
         message = f"{cap}\n\n{tags} #{re.sub(r'[^A-Za-z]', '', opponent(info)['name'])}"
         if dry:
             base = os.path.join(OUTPUT_DIR, f"live_{eid}_{re.sub(r'[^A-Za-z0-9]', '_', key)}")

@@ -33,6 +33,7 @@ pages:
     daily_limit: 35           # ส่วนของ GitHub ปกติ (อีก 15 เป็นการ์ดรูปจาก X ที่โพสต์จากคอม)
     fill_after_hour: 20       # ตั้งแต่ 20:00 ถ้ายอดบนเพจยังไม่ถึง 50 ให้ GitHub เติมจนครบ
     max_posts_per_run: 3      # ต่อการรัน 1 ครั้ง (รันทุกชั่วโมง 06:00–23:00)
+    catchup_max_per_run: 6    # ถ้าตามหลังเป้า เติมได้สูงสุดรอบละเท่านี้
     max_age_hours: 4
     hashtags: ["#ข่าววันนี้", "#เต่าติดเทอร์โบ"]
     exclude_keywords: ["หวย", "เลขเด็ด", "ดูดวง", "ดวงชะตา", "โปรโมชั่น", "รายการ", "คลิปเต็ม", "ไลฟ์สด"]
@@ -71,6 +72,7 @@ pages:
     daily_limit: 12           # ส่วนของ GitHub ปกติ (อีก 8 เป็นการ์ดรูปจาก X ที่โพสต์จากคอม)
     fill_after_hour: 23       # 23:00 ถ้ายอดบนเพจยังไม่ถึง 20 ให้ GitHub เติมจนครบ
     max_posts_per_run: 2
+    catchup_max_per_run: 4    # ถ้าตามหลังเป้า เติมได้สูงสุดรอบละเท่านี้
     max_age_hours: 18
     block_sources: ["Vietnam.vn", "Head Topics", "懂球帝", "球迷世界", "Yahoo", "MSN", "Newsnow"]
     hashtags: ["#RealMadrid", "#HalaMadrid", "#วินดิสต้า"]

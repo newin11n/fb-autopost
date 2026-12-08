@@ -613,9 +613,19 @@ def main():
             if on_page is not None:
                 left_page = target - on_page
                 print(f"บนเพจวันนี้มีแล้ว {on_page}/{target} โพสต์ (รวมทุกระบบ)")
-                if datetime.now(BKK).hour >= page.get("fill_after_hour", 24):
+                hour = datetime.now(BKK).hour
+                if hour >= page.get("fill_after_hour", 24):
                     # ช่วงท้ายวัน: ถ้าระบบอื่น (การ์ด X จากคอม) โพสต์ไม่ครบ ให้เติมให้ถึงเป้า
                     quota = max(quota, min(page.get("fill_max_per_run", 5), left_page))
+                # ตามหลังเป้า (เช่น บางรอบไม่ได้รัน หรือคอมปิด): ค่อยๆ เติมให้ทัน
+                start, end = cfg.get("start_hour", 6), cfg.get("end_hour", 23)
+                runs_total = end - start + 1
+                runs_done = min(max(hour - start + 1, 0), runs_total)
+                expected = -(-target * runs_done // runs_total)  # ปัดขึ้น
+                behind = expected - on_page
+                if behind > quota:
+                    quota = min(page.get("catchup_max_per_run", 6), behind)
+                    print(f"ตามหลังเป้า {behind} โพสต์ (ควรมี ~{expected}) — รอบนี้เติม {quota}")
                 quota = min(quota, left_page)
         if quota <= 0:
             print("ครบโควตาวันนี้แล้ว")

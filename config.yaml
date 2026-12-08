@@ -77,7 +77,7 @@ pages:
     fill_after_hour: 23       # 23:00 ถ้ายอดบนเพจยังไม่ถึง 20 ให้ GitHub เติมจนครบ
     max_posts_per_run: 2
     catchup_max_per_run: 4    # ถ้าตามหลังเป้า เติมได้สูงสุดรอบละเท่านี้
-    max_age_hours: 18
+    max_age_hours: 24
     block_sources: ["Vietnam.vn", "Head Topics", "懂球帝", "球迷世界", "Yahoo", "MSN", "Newsnow"]
     hashtags: ["#RealMadrid", "#HalaMadrid", "#วินดิสต้า"]
     exclude_keywords: ["Castilla", "baloncesto", "basketball", "Femenino", "บาสเกตบอล", "En Español", "รายชื่อตัวจริง"]
@@ -89,6 +89,9 @@ pages:
     feeds:
       - { name: Marca, url: "https://www.marca.com/en/rss/football/real-madrid.xml" }
       - { name: Managing Madrid, url: "https://www.managingmadrid.com/rss/index.xml" }
+      - { name: Madrid Universal, url: "https://www.madriduniversal.com/feed/" }
+      - { name: Marca, url: "https://e00-marca.uecdn.es/rss/futbol/real-madrid.xml" }
+      - { name: Mundo Deportivo, url: "https://www.mundodeportivo.com/rss/futbol/real-madrid", include: ["Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Florentino", "Bernab"] }
       - { name: AS, url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/subsection/primera/", include: ["Real Madrid"] }
       - { name: ข่าวสด, url: "https://www.khaosod.co.th/sports/feed", include: ["เรอัล มาดริด", "ราชันชุดขาว", "มาดริด"] }
       - { name: Google News ไทย, google: "\"เรอัล มาดริด\"", include: ["เรอัล", "มาดริด", "ราชันชุดขาว"] }

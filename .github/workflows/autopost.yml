@@ -1,11 +1,8 @@
 name: Facebook News AutoPost
 
 on:
-  schedule:
-    # เวลาเป็น UTC (ไทย = UTC+7) — รันทุกชั่วโมง ช่วง 06:00–23:00 น. เวลาไทย
-    - cron: "17 23,0-16 * * *"
-    - cron: "47 23,0-16 * * *"
-  workflow_dispatch: {}   # กดรันเองได้จากแท็บ Actions
+  # GitHub ไม่ยอมรันตามเวลาเองให้ repo นี้ — ใช้ cron-job.org สั่งรันแทน (ทุกชั่วโมง 06:17–23:17 น.)
+  workflow_dispatch: {}   # cron-job.org สั่งรันผ่านตัวนี้ / กดรันเองได้จากแท็บ Actions
 
 permissions:
   contents: write         # เพื่อบันทึก posted.json (กันโพสต์ซ้ำ)

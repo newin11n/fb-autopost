@@ -90,6 +90,7 @@ def match_info(summary, league_slug):
         logo = (t.get("logos") or [{}])[0].get("href") or t.get("logo") or \
             f"https://a.espncdn.com/i/teamlogos/soccer/500/{t['id']}.png"
         teams[c["homeAway"]] = {"id": t["id"], "name": t["displayName"], "logo": logo,
+                                "short": t.get("shortDisplayName") or "",
                                 "score": str(c.get("score") or "0")}
     status = comp["status"]["type"]
     league = summary["header"].get("league") or {}
@@ -137,10 +138,79 @@ def fetch_image(url):
         return None
 
 
-def make_live_card(info, title, lines, score=None, highlight=None, page=None):
-    """การ์ด 4:5 (2048x2560): โลโก้ 2 ทีม + สกอร์ตรงกลาง, หัวข้อใหญ่, รายละเอียดด้านล่าง"""
+def match_keywords(info):
+    """คำที่ใช้หาข่าวของแมตช์นี้ (ชื่อทีมคู่แข่ง)"""
+    t = info["away"] if info["madrid_home"] else info["home"]
+    generic = {"real", "club", "city", "united", "madrid", "football", "sporting", "athletic", "de", "cf", "fc"}
+    kw = {t["name"], t.get("short") or ""}
+    kw |= {w for w in re.split(r"[\s.]+", t["name"]) if len(w) >= 3 and w.lower() not in generic}
+    return [k for k in kw if k]
+
+
+def match_photo(summary, info, page, cfg, prefer_recap=False):
+    """ภาพจากแมตช์จริง คืน (ภาพ PIL, แหล่งภาพ) หรือ (None, None)
+    1) ภาพจากบทความสรุปผลของ ESPN (หลังจบเกม)
+    2) ภาพข่าวล่าสุดเกี่ยวกับแมตช์นี้จาก Marca / Managing Madrid / AS (ข่าวที่มีชื่อคู่แข่งในพาดหัว)
+    3) ภาพจากบทความพรีวิวของ ESPN"""
+    import requests
+    from PIL import Image
+    from autopost import fetch_items, get_photo, UA
+
+    def espn_article_photo(recap_only):
+        a = summary.get("article") or {}
+        if not a:
+            return None
+        pub = a.get("published") or ""
+        is_recap = a.get("type") == "Recap" or (pub and parse_time(pub) > info["kickoff"])
+        if recap_only and not is_recap:
+            return None
+        for im in sorted(a.get("images") or [], key=lambda i: -(i.get("width") or 0)):
+            if (im.get("width") or 0) >= 800 and im.get("url"):
+                try:
+                    r = requests.get(im["url"], headers=UA, timeout=20)
+                    r.raise_for_status()
+                    return Image.open(io.BytesIO(r.content)).convert("RGB")
+                except Exception:
+                    continue
+        return None
+
+    ph = espn_article_photo(recap_only=True)
+    if ph is not None:
+        return ph, "ESPN"
+
+    # ข่าวจากเว็บ (เฉพาะ RSS ตรง ไม่ใช้ Google News) ตั้งแต่ 1 วันก่อนเตะ เลือกข่าวใหม่สุดก่อน
+    hours = max((datetime.now(timezone.utc) - info["kickoff"]).total_seconds() / 3600 + 24, 24)
+    feeds = [f for f in page.get("feeds", []) if f.get("url")]
+    kws = [k.lower() for k in match_keywords(info)]
+    try:
+        items = fetch_items(dict(page, feeds=feeds, max_age_hours=hours), cfg)
+    except Exception as e:
+        print(f"  (ดึงข่าวหาภาพไม่ได้: {e})")
+        items = []
+    checked = 0
+    for it in items:
+        text = (it["title"] + " " + it.get("summary", "")).lower()
+        if not any(k in text for k in kws):
+            continue
+        checked += 1
+        if checked > 6:
+            break
+        ph = get_photo(it, min_width=900)
+        if ph is not None:
+            return ph, it["source"]
+
+    ph = espn_article_photo(recap_only=False)
+    if ph is not None:
+        return ph, "ESPN"
+    return None, None
+
+
+def make_live_card(info, title, lines, score=None, highlight=None, page=None, photo=None, photo_src=None):
+    """การ์ด 4:5 (2048x2560)
+    มีภาพแมตช์: ภาพด้านบน > โลโก้ 2 ทีม + สกอร์ > หัวข้อใหญ่ > รายละเอียด
+    ไม่มีภาพ:   โลโก้ใหญ่ + สกอร์ตรงกลาง > หัวข้อใหญ่ > รายละเอียด"""
     from PIL import Image, ImageDraw, ImageFont
-    from autopost import paste_brand, fit_headline
+    from autopost import paste_brand, fit_headline, cover, sharpen_if_upscaled
 
     W, H = 2048, 2560
     S = W / 1080
@@ -148,77 +218,100 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None):
     bold = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")
     reg = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")
     gold, white, grey = (212, 175, 55), (255, 255, 255), (185, 190, 205)
+    top, bot = (8, 12, 40), (52, 20, 90)       # กรมท่าไล่ม่วง (โทนชุดเยือนมาดริด)
+    bg = lambda y: tuple(int(top[i] + (bot[i] - top[i]) * y / H) for i in range(3))
 
     img = Image.new("RGB", (W, H))
     d = ImageDraw.Draw(img)
-    top, bot = (8, 12, 40), (52, 20, 90)       # กรมท่าไล่ม่วง (โทนชุดเยือนมาดริด)
     for y in range(H):
-        t = y / H
-        d.line([(0, y), (W, y)], fill=tuple(int(top[i] + (bot[i] - top[i]) * t) for i in range(3)))
+        d.line([(0, y), (W, y)], fill=bg(y))
     img = img.convert("RGBA")
+
+    if photo is not None:
+        ph_h = z(600)
+        img.paste(sharpen_if_upscaled(cover(photo, W, ph_h, 0.35), photo.width).convert("RGBA"), (0, 0))
+        shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(shade)
+        for y in range(0, z(170)):                     # เงาด้านบนให้โลโก้เพจอ่านชัด
+            sd.line([(0, y), (W, y)], fill=(0, 0, 0, int(150 * (1 - y / z(170)))))
+        fade = int(ph_h * 0.6)
+        for y in range(fade, ph_h + 1):                # ไล่ภาพลงเป็นพื้นหลัง
+            a = int(255 * ((y - fade) / (ph_h - fade)) ** 1.3)
+            sd.line([(0, y), (W, y)], fill=bg(y) + (a,))
+        img = Image.alpha_composite(img, shade)
+        cy, logo_size, score_size, name_size = z(665), z(150), z(120), z(30)
+        divider = z(830)
+    else:
+        cy, logo_size, score_size, name_size = z(380), z(250), z(150), z(36)
+        divider = z(700)
+
     if page:
         paste_brand(img, page, z(60), z(50), z(58), S)
     d = ImageDraw.Draw(img)
-
     f_comp = ImageFont.truetype(reg, z(34))
-    d.text((W - z(60), z(62)), info["comp"], font=f_comp, fill=gold, anchor="ra")
+    d.text((W - z(60), z(62)), info["comp"], font=f_comp, fill=gold, anchor="ra",
+           stroke_width=z(2) if photo is not None else 0, stroke_fill=(0, 0, 0))
 
     # โลโก้ + สกอร์
-    cy, logo_size = z(380), z(250)
-    for side, cx in (("home", z(230)), ("away", W - z(230))):
+    off = z(200) if photo is not None else z(230)
+    for side, cx in (("home", off), ("away", W - off)):
         t = info[side]
         logo = fetch_image(t["logo"])
         if logo is not None:
             logo.thumbnail((logo_size, logo_size), Image.LANCZOS)
             img.alpha_composite(logo, (cx - logo.width // 2, cy - logo.height // 2))
-        f_team = ImageFont.truetype(bold, z(36))
+        f_team = ImageFont.truetype(bold, name_size)
         nm = tname(t["name"])
-        while f_team.getlength(nm) > z(380) and f_team.size > z(22):
+        while f_team.getlength(nm) > z(380) and f_team.size > z(20):
             f_team = ImageFont.truetype(bold, f_team.size - 2)
-        d.text((cx, cy + logo_size // 2 + z(30)), nm, font=f_team, fill=white, anchor="ma")
+        d.text((cx, cy + logo_size // 2 + z(18)), nm, font=f_team, fill=white, anchor="ma")
     if score:
-        f_score = ImageFont.truetype(bold, z(150))
+        f_score = ImageFont.truetype(bold, score_size)
         d.text((W // 2, cy), f"{score[0]} - {score[1]}", font=f_score, fill=white, anchor="mm")
     else:
-        f_vs = ImageFont.truetype(bold, z(90))
+        f_vs = ImageFont.truetype(bold, int(score_size * 0.6))
         d.text((W // 2, cy), "VS", font=f_vs, fill=gold, anchor="mm")
 
     # หัวข้อใหญ่
-    y = z(700)
+    y = divider
     d.line([(z(60), y), (W - z(60), y)], fill=gold, width=z(4))
-    f_t, t_lines, size = fit_headline(title, bold, W - z(120), 2, z(110), z(60))
-    y += z(50)
+    f_t, t_lines, size = fit_headline(title, bold, W - z(120), 2,
+                                      z(100) if photo is not None else z(110), z(56))
+    y += z(36)
     for ln in t_lines:
         d.text((W // 2, y), ln, font=f_t, fill=highlight or gold, anchor="ma")
         y += int(size * 1.3)
 
     # รายละเอียด
-    y += z(30)
+    y += z(20)
     n = len(lines)
     size = z(50) if n <= 4 else z(42) if n <= 8 else z(34)
-    avail = H - z(140) - y
+    avail = H - z(110) - y
     rows = (n + 1) // 2 if n > 8 else n
-    size = max(min(size, int(avail / (max(rows, 1) * 1.45))), z(24))
+    size = max(min(size, int(avail / (max(rows, 1) * 1.45))), z(22))
     f_l = ImageFont.truetype(bold, size)
     if n > 8:   # รายชื่อยาว (11 ตัวจริง) แบ่ง 2 คอลัมน์
         half = (n + 1) // 2
-        cols = [(z(90), lines[:half]), (W // 2 + z(20), lines[half:])]
-        for x, col in cols:
+        for x, col in ((z(90), lines[:half]), (W // 2 + z(20), lines[half:])):
             yy = y
             for ln in col:
                 d.text((x, yy), ln, font=f_l, fill=white)
                 yy += int(size * 1.45)
     else:
         for ln in lines:
-            while f_l.getlength(ln) > W - z(120) and f_l.size > z(26):
-                f_l = ImageFont.truetype(bold, f_l.size - 2)
-            d.text((W // 2, y), ln, font=f_l, fill=white, anchor="ma")
-            y += int(f_l.size * 1.45)
+            f = f_l
+            while f.getlength(ln) > W - z(120) and f.size > z(22):
+                f = ImageFont.truetype(bold, f.size - 2)
+            d.text((W // 2, y), ln, font=f, fill=white, anchor="ma")
+            y += int(size * 1.45)
 
-    f_foot = ImageFont.truetype(reg, z(28))
+    f_foot = ImageFont.truetype(reg, z(26))
     ko = info["kickoff"].astimezone(BKK)
-    d.text((z(60), H - z(80)), f"ข้อมูล: ESPN • {info['venue']}"[:70], font=f_foot, fill=grey)
-    d.text((W - z(60), H - z(80)), ko.strftime("%d/%m/%Y"), font=f_foot, fill=grey, anchor="ra")
+    credit = (f"ภาพ: {photo_src} • " if photo is not None and photo_src else "") + "ข้อมูล: ESPN"
+    if info["venue"]:
+        credit += f" • {info['venue']}"
+    d.text((z(60), H - z(72)), credit[:80], font=f_foot, fill=grey)
+    d.text((W - z(60), H - z(72)), ko.strftime("%d/%m/%Y"), font=f_foot, fill=grey, anchor="ra")
 
     buf = io.BytesIO()
     img.convert("RGB").save(buf, "JPEG", quality=95, subsampling=0, optimize=True)
@@ -235,7 +328,7 @@ def opponent(info):
     return info["away"] if info["madrid_home"] else info["home"]
 
 
-def build_posts(summary, info, done, first_seen):
+def build_posts(summary, info, done, first_seen, ft_seen=None):
     """คืนรายการ (key, title, lines, score, highlight, caption) ที่ยังไม่เคยโพสต์ เรียงตามเวลา"""
     out = []
     now = datetime.now(timezone.utc)
@@ -312,11 +405,16 @@ def build_posts(summary, info, done, first_seen):
             out.append((key, "ใบแดง!", [who, f"นาที {minute}"], cur, (255, 90, 90), cap))
         elif typ == "halftime":
             sc = halftime_score(events, k, info)
-            cap = f"⏸ จบครึ่งแรก\n\n{score_line(info, sc)}\n\n{scorers_text(events)}".strip()
-            out.append((key, "จบครึ่งแรก", scorer_lines(events) or [info["comp"]], sc, None, cap))
+            cap = f"⏸ จบครึ่งแรก\n\n{score_line(info, sc)}\n\n{scorers_text(events, k)}".strip()
+            out.append((key, "จบครึ่งแรก", scorer_lines(events, k) or [info["comp"]], sc, None, cap))
 
     # จบเกม
-    if info["completed"] and "fulltime" not in done:
+    recap = (summary.get("article") or {}).get("type") == "Recap"
+    ft_wait = info["completed"] and not recap and ft_seen is not None and \
+        now - ft_seen < timedelta(minutes=25)
+    if ft_wait:
+        print("จบเกมแล้ว รอภาพสรุปผลจาก ESPN (ไม่เกิน 25 นาที)")
+    if info["completed"] and "fulltime" not in done and not ft_wait:
         mad, opp_sc = (cur[0], cur[1]) if info["madrid_home"] else (cur[1], cur[0])
         res = "ชนะ" if int(mad) > int(opp_sc) else "เสมอ" if mad == opp_sc else "แพ้"
         if "PEN" in info["status_name"] or "Pens" in info["detail"]:
@@ -343,9 +441,11 @@ def halftime_score(events, ht, info):
     return sc
 
 
-def scorer_lines(events):
+def scorer_lines(events, upto=None):
     out = []
     for k in events:
+        if k is upto:
+            break
         if k.get("scoringPlay"):
             people = [p["athlete"]["displayName"] for p in k.get("participants") or []]
             team = tname((k.get("team") or {}).get("displayName", ""))
@@ -354,8 +454,8 @@ def scorer_lines(events):
     return out[:10]
 
 
-def scorers_text(events):
-    lines = scorer_lines(events)
+def scorers_text(events, upto=None):
+    lines = scorer_lines(events, upto)
     return ("⚽️ ผู้ทำประตู\n" + "\n".join(lines)) if lines else ""
 
 
@@ -401,7 +501,10 @@ def main():
     if test:   # ทดสอบย้อนหลัง: ทำเหมือนเฝ้ามาตั้งแต่ก่อนเตะ แสดงทุกเหตุการณ์
         first_seen, done = info["kickoff"] - timedelta(minutes=60), []
 
-    posts = build_posts(summary, info, done, first_seen)
+    if info["completed"] and "ft_seen" not in st:
+        st["ft_seen"] = datetime.now(timezone.utc).isoformat()
+    ft_seen = None if test else parse_time(st["ft_seen"]) if "ft_seen" in st else None
+    posts = build_posts(summary, info, done, first_seen, ft_seen)
     if len(posts) > MAX_POSTS_PER_RUN and not test:
         # ค้างเยอะ (เช่นระบบล่ม) — โพสต์เฉพาะล่าสุด ที่เหลือข้าม
         for p in posts[:-MAX_POSTS_PER_RUN]:
@@ -415,9 +518,13 @@ def main():
         print("== โหมดทดสอบ: ไม่โพสต์จริง ==")
         os.makedirs(OUTPUT_DIR, exist_ok=True)
 
+    photo = src = None
+    if posts:
+        photo, src = match_photo(summary, info, page, cfg)
+        print(f"ภาพแมตช์: {src or 'ไม่พบ — ใช้การ์ดโลโก้'}")
     for key, title, lines, score, hl, cap in posts:
         print(f"\n[{key}] {title} | {' / '.join(lines)}")
-        card = make_live_card(info, title, lines, score, hl, page)
+        card = make_live_card(info, title, lines, score, hl, page, photo, src)
         message = f"{cap}\n\n{tags} #{re.sub(r'[^A-Za-z]', '', opponent(info)['name'])}"
         if dry:
             base = os.path.join(OUTPUT_DIR, f"live_{eid}_{re.sub(r'[^A-Za-z0-9]', '_', key)}")

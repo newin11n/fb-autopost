@@ -25,7 +25,7 @@ import feedparser
 import requests
 import yaml
 from bs4 import BeautifulSoup
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageFilter, ImageDraw, ImageFont
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(BASE, "posted.json")
@@ -180,29 +180,40 @@ def fetch_article_text(item):
     return item["_text"]
 
 
-def get_photo(item, min_width=700):
-    """คืนภาพข่าว (PIL) จาก RSS หรือ og:image ถ้าไม่มี/เล็กเกินไป คืน None"""
+def bigger_url(u):
+    """ขอภาพขนาดใหญ่สุดจากลิงก์ภาพข่าว (ตัดขนาดย่อของ WordPress/พารามิเตอร์ย่อภาพ)"""
+    u = re.sub(r"-\d{2,4}x\d{2,4}(?=\.(jpe?g|png|webp)\b)", "", u, flags=re.I)
+    u = re.sub(r"([?&])(w|width|resize|fit)=[^&]+&?", r"\1", u).rstrip("?&")
+    return u
+
+
+def get_photo(item, min_width=800):
+    """คืนภาพข่าว (PIL) ที่ใหญ่ที่สุดจาก RSS / og:image ถ้าไม่มีหรือเล็กเกินไป คืน None"""
     if "_photo" in item:
         return item["_photo"]
     item["_photo"] = None
     if item.get("google"):
         return None
-    urls = [item.get("media")]
     fetch_article(item)
-    urls.append(item.get("_og"))
-    for u in urls:
-        if not u:
-            continue
+    urls = []
+    for u in (item.get("_og"), item.get("media")):
+        if u:
+            urls += [bigger_url(u), u]
+    best = None
+    for u in dict.fromkeys(urls):
         try:
             r = requests.get(u, headers={**UA, "Referer": item["link"]}, timeout=20)
             r.raise_for_status()
             im = Image.open(io.BytesIO(r.content)).convert("RGB")
-            if im.width >= min_width and im.height >= 400:
-                item["_photo"] = im
-                return im
+            if best is None or im.width * im.height > best.width * best.height:
+                best = im
+            if best.width >= 1600:
+                break
         except Exception:
             continue
-    return None
+    if best is not None and best.width >= min_width and best.height >= 450:
+        item["_photo"] = best
+    return item["_photo"]
 
 
 # ---------------- AI เรียบเรียง ----------------
@@ -412,7 +423,7 @@ def fit_headline(headline, font_path, max_w, max_lines, start, stop):
     return f, lines[:max_lines], size
 
 
-def paste_brand(img, page, x, y, height):
+def paste_brand(img, page, x, y, height, S=1.0):
     """โลโก้เพจ (logos/<page_id>.png) หรือชื่อเพจในป้ายเล็ก"""
     logo_path = os.path.join(BASE, "logos", f"{page['id']}.png")
     if os.path.exists(logo_path):
@@ -420,11 +431,22 @@ def paste_brand(img, page, x, y, height):
         logo = logo.resize((int(logo.width * height / logo.height), height), Image.LANCZOS)
         img.paste(logo, (x, y), logo)
         return
-    f = ImageFont.truetype(os.path.join(BASE, "fonts", "Kanit-Bold.ttf"), 30)
+    f = ImageFont.truetype(os.path.join(BASE, "fonts", "Kanit-Bold.ttf"), round(30 * S))
     d = ImageDraw.Draw(img)
     w = int(f.getlength(page["name"]))
-    d.rounded_rectangle([x, y, x + w + 36, y + 52], radius=12, fill=(0, 0, 0))
-    d.text((x + 18, y + 4), page["name"], font=f, fill=(250, 204, 21))
+    d.rounded_rectangle([x, y, x + w + round(36 * S), y + round(52 * S)], radius=round(12 * S), fill=(0, 0, 0))
+    d.text((x + round(18 * S), y + round(4 * S)), page["name"], font=f, fill=(250, 204, 21))
+
+
+# Facebook เก็บรูปได้กว้างสุด 2048px — วาดการ์ดที่ขนาดนี้ รูปบนเพจจะคมกว่า 1080
+OUT_W = 2048
+
+
+def sharpen_if_upscaled(im, w):
+    """ภาพต้นฉบับเล็กกว่าที่ต้องใช้ → ขยายแล้วเพิ่มความคมเล็กน้อย"""
+    if im.width < w:
+        return im.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+    return im
 
 
 def make_photo_card(headline, source, photo, cfg, page):
@@ -432,19 +454,21 @@ def make_photo_card(headline, source, photo, cfg, page):
     bold = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")
     reg = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")
     date = datetime.now(BKK).strftime("%d/%m/%Y")
-    pad = 60
+    S = OUT_W / 1080
+    z = lambda v: round(v * S)
+    pad = z(60)
 
     if page.get("card_layout") == "portrait":
         # แบบเพจบอล 4:5 — ภาพเต็มกรอบ ไล่เงาดำด้านล่าง พาดหัวขาวล่างภาพ
-        W, H = 1080, 1350
+        W, H = z(1080), z(1350)
         if photo.width / photo.height > 0.95:
             # ภาพแนวนอน: วางเต็มความกว้างด้านบน (ซูมน้อย ไม่แตก) แล้วไล่เป็นพื้นดำด้านล่าง
-            ph = 900
+            ph = z(900)
             img = Image.new("RGBA", (W, H), (0, 0, 0, 255))
-            img.paste(cover(photo, W, ph, 0.3), (0, 0))
+            img.paste(sharpen_if_upscaled(cover(photo, W, ph, 0.3), photo.width), (0, 0))
             start, end = int(ph * 0.45), ph
         else:
-            img = cover(photo, W, H, 0.25).convert("RGBA")
+            img = sharpen_if_upscaled(cover(photo, W, H, 0.25), photo.width).convert("RGBA")
             start, end = int(H * 0.38), int(H * 0.8)
         shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         sd = ImageDraw.Draw(shade)
@@ -452,42 +476,42 @@ def make_photo_card(headline, source, photo, cfg, page):
             a = 250 if y >= end else int(250 * ((y - start) / (end - start)) ** 0.9)
             sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
         img = Image.alpha_composite(img, shade)
-        paste_brand(img, page, pad, pad - 10, 58)
+        paste_brand(img, page, pad, pad - z(10), z(58), S)
         d = ImageDraw.Draw(img)
-        f, lines, size = fit_headline(headline, bold, W - pad * 2, 4, 84, 48)
+        f, lines, size = fit_headline(headline, bold, W - pad * 2, 4, z(84), z(48))
         line_h = int(size * 1.38)
-        y = H - 110 - len(lines) * line_h
+        y = H - z(110) - len(lines) * line_h
         for ln in lines:
-            d.text((pad + 3, y + 3), ln, font=f, fill=(0, 0, 0, 160))
+            d.text((pad + z(3), y + z(3)), ln, font=f, fill=(0, 0, 0, 160))
             d.text((pad, y), ln, font=f, fill=(255, 255, 255))
             y += line_h
-        f_foot = ImageFont.truetype(reg, 28)
-        d.text((pad, H - 72), f"ภาพ/ที่มา: {source}", font=f_foot, fill=(210, 210, 210))
-        d.text((W - pad, H - 72), date, font=f_foot, fill=(210, 210, 210), anchor="ra")
+        f_foot = ImageFont.truetype(reg, z(28))
+        d.text((pad, H - z(72)), f"ภาพ/ที่มา: {source}", font=f_foot, fill=(210, 210, 210))
+        d.text((W - pad, H - z(72)), date, font=f_foot, fill=(210, 210, 210), anchor="ra")
         img = img.convert("RGB")
     else:
         # แบบเพจข่าว 1:1 — ภาพครึ่งบน (ไม่มีตัวหนังสือทับหน้า) พาดหัวบนพื้นดำด้านล่าง
-        W, H = 1080, 1080
-        ph = 610
+        W, H = z(1080), z(1080)
+        ph = z(610)
         img = Image.new("RGB", (W, H), (10, 10, 10))
-        img.paste(cover(photo, W, ph, 0.3), (0, 0))
-        paste_brand(img, page, 36, 30, 56)
+        img.paste(sharpen_if_upscaled(cover(photo, W, ph, 0.3), photo.width), (0, 0))
+        paste_brand(img, page, z(36), z(30), z(56), S)
         d = ImageDraw.Draw(img)
         accent = hex_rgb((page.get("card") or {}).get("accent", "#FACC15"))
-        d.rectangle([0, ph, W, ph + 8], fill=accent)
-        f, lines, size = fit_headline(headline, bold, W - pad * 2, 3, 70, 42)
+        d.rectangle([0, ph, W, ph + z(8)], fill=accent)
+        f, lines, size = fit_headline(headline, bold, W - pad * 2, 3, z(70), z(42))
         line_h = int(size * 1.38)
         block = len(lines) * line_h
-        y = ph + 8 + (H - ph - 8 - 70 - block) // 2
+        y = ph + z(8) + (H - ph - z(8) - z(70) - block) // 2
         for ln in lines:
             d.text((pad, y), ln, font=f, fill=(255, 255, 255))
             y += line_h
-        f_foot = ImageFont.truetype(reg, 26)
-        d.text((pad, H - 58), f"ภาพ/ที่มา: {source}", font=f_foot, fill=(170, 170, 170))
-        d.text((W - pad, H - 58), date, font=f_foot, fill=(170, 170, 170), anchor="ra")
+        f_foot = ImageFont.truetype(reg, z(26))
+        d.text((pad, H - z(58)), f"ภาพ/ที่มา: {source}", font=f_foot, fill=(170, 170, 170))
+        d.text((W - pad, H - z(58)), date, font=f_foot, fill=(170, 170, 170), anchor="ra")
 
     buf = io.BytesIO()
-    img.save(buf, "JPEG", quality=90)
+    img.save(buf, "JPEG", quality=95, subsampling=0, optimize=True)
     return buf.getvalue()
 
 

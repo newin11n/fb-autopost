@@ -530,12 +530,30 @@ def post_link(page_id, token, message, link):
     return fb_check(r)
 
 
-def post_photo(page_id, token, message, card):
+def post_photo(page_id, token, message, card, when=None):
+    """โพสต์ภาพ ถ้ามี when (unix time) ให้ Facebook ตั้งเวลาโพสต์ (ต้องห่างจากตอนนี้ 10 นาทีขึ้นไป)"""
     name, ctype = ("card.jpg", "image/jpeg") if card[:2] == b"\xff\xd8" else ("card.png", "image/png")
-    r = requests.post(f"{GRAPH}/{page_id}/photos",
-                      data={"caption": message, "published": "true", "access_token": token},
+    data = {"caption": message, "published": "true", "access_token": token}
+    if when:
+        data.update(published="false", scheduled_publish_time=str(int(when)))
+    r = requests.post(f"{GRAPH}/{page_id}/photos", data=data,
                       files={"source": (name, card, ctype)}, timeout=120)
+    if when and r.status_code >= 400:
+        print(f"  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {r.text[:150]})")
+        return post_photo(page_id, token, message, card)
     return fb_check(r)
+
+
+def schedule_slots(n, spread_min=55, first_min=11):
+    """เวลาโพสต์ n โพสต์ กระจายเท่าๆ กันในช่วง spread_min นาทีข้างหน้า (ไม่เลยเที่ยงคืน)"""
+    now = datetime.now(BKK)
+    end_of_day = now.replace(hour=23, minute=58, second=0, microsecond=0)
+    step = max(spread_min - first_min, 0) / max(n, 1)
+    slots = []
+    for i in range(n):
+        t = min(now + timedelta(minutes=first_min + i * step), end_of_day)
+        slots.append(t.timestamp() if t - now >= timedelta(minutes=10) else None)
+    return slots
 
 
 def render_card(post, item, cfg, page):
@@ -599,6 +617,18 @@ def page_posts_today(page_id, token):
             if not nxt:
                 break
             url, params = nxt, None
+        # โพสต์ที่ตั้งเวลาไว้แล้ว (จะขึ้นภายในวันนี้) นับรวมด้วย กันโพสต์เกินเป้า
+        try:
+            end = since + 86400
+            r = requests.get(f"{GRAPH}/{page_id}/scheduled_posts",
+                             params={"fields": "scheduled_publish_time", "limit": 100, "access_token": token}, timeout=30)
+            for p in r.json().get("data", []):
+                t = p.get("scheduled_publish_time")
+                t = int(t) if str(t).isdigit() else int(datetime.fromisoformat(str(t).replace("+0000", "+00:00")).timestamp()) if t else 0
+                if since <= t < end:
+                    count += 1
+        except Exception as e:
+            print(f"  (นับโพสต์ที่ตั้งเวลาไว้ไม่ได้: {e})")
         return count
     except Exception as e:
         print(f"  (นับโพสต์บนเพจไม่ได้: {e})")
@@ -688,6 +718,8 @@ def main():
         print(f"ข่าวใหม่ {len(unique)} ข่าว | วันนี้โพสต์แล้ว {daily.get(page_id, 0)} | รอบนี้จะโพสต์ {len(todo)}")
 
         tags = " ".join(page.get("hashtags") or [])
+        # กระจายโพสต์ทั้งรอบให้ห่างกันเท่าๆ กันในชั่วโมงถัดไป แทนการโพสต์รวดเดียว
+        slots = schedule_slots(len(todo), cfg.get("spread_minutes", 55))
         for n, item in enumerate(todo, 1):
             print(f"\n[{n}] {item['source']}: {item['title']}")
             post, ai_ok = write_post(item, cfg, page)
@@ -713,7 +745,10 @@ def main():
             attempts += 1
             try:
                 if mode == "card":
-                    res = post_photo(page_id, token, message, render_card(post, item, cfg, page))
+                    when = slots[n - 1] if cfg.get("spread_posts", True) else None
+                    res = post_photo(page_id, token, message, render_card(post, item, cfg, page), when)
+                    if when:
+                        print(f"  ตั้งเวลาโพสต์ {datetime.fromtimestamp(when, BKK):%H:%M}")
                 else:
                     res = post_link(page_id, token, message, item["link"])
                 print(f"  ✓ โพสต์แล้ว id={res.get('post_id') or res.get('id')}")
@@ -725,7 +760,7 @@ def main():
             except Exception as e:
                 failures += 1
                 print(f"  ✗ โพสต์ไม่สำเร็จ: {e}")
-            if n < len(todo):
+            if n < len(todo) and not cfg.get("spread_posts", True):
                 time.sleep(15)
 
     if attempts and failures == attempts:

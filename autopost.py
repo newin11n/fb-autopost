@@ -681,7 +681,9 @@ def main():
                 behind = expected - on_page
                 quota = max(quota if hour >= page.get("fill_after_hour", 24) else 0,
                             min(page.get("catchup_max_per_run", 6), behind))
-                print(f"ควรมีถึงตอนนี้ ~{expected} โพสต์ → รอบนี้โพสต์ {max(quota, 0)}")
+                # โพสต์ขั้นต่ำทุกรอบ (ทุกชั่วโมง) แม้นำหน้าเป้าอยู่ เพจจะได้ไม่เงียบนาน
+                quota = max(quota, page.get("min_per_run", 0))
+                print(f"ควรมีถึงตอนนี้ ~{expected} โพสต์ → รอบนี้โพสต์ {max(min(quota, left_page), 0)}")
                 quota = min(quota, left_page)
         if quota <= 0:
             print("ครบโควตาวันนี้แล้ว")

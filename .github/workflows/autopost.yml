@@ -3,7 +3,8 @@ name: Facebook News AutoPost
 on:
   schedule:
     # เวลาเป็น UTC (ไทย = UTC+7) — รันทุกชั่วโมง ช่วง 06:00–23:00 น. เวลาไทย
-    - cron: "0 23,0-16 * * *"
+    - cron: "17 23,0-16 * * *"
+    - cron: "47 23,0-16 * * *"
   workflow_dispatch: {}   # กดรันเองได้จากแท็บ Actions
 
 permissions:

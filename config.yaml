@@ -84,14 +84,14 @@ pages:
     labels: true              # ป้าย BREAKING / OFFICIAL บนการ์ดข่าวด่วน/ประกาศทางการ (AI เป็นคนเลือก)
     prefer_photo: true
     allow_text_cards: false   # โพสต์เฉพาะข่าวที่มีรูป
-    page_target: 26           # เป้ารวมทั้งเพจต่อวัน (รวมช่วงดึก 6 โพสต์) — โพสต์สดตอนแข่งไม่นับเป้านี้
+    page_target: 40           # เป้ารวมทั้งเพจต่อวัน (ขึ้นจาก 26 เพราะเพจเงียบเกินไป) — โพสต์สดตอนแข่งไม่นับเป้านี้
     post_at_night: true       # โพสต์ช่วง 00:00–06:00 ด้วย (เพจเต่าไม่โพสต์ช่วงนี้)
-    night_per_run: 1          # ช่วงดึกโพสต์ชั่วโมงละ 1
-    min_per_run: 1            # กลางวันโพสต์อย่างน้อยชั่วโมงละ 1 เพจจะไม่เงียบ
-    daily_limit: 12           # ส่วนของ GitHub ปกติ (อีก 8 เป็นการ์ดรูปจาก X ที่โพสต์จากคอม)
+    night_per_run: 2          # ช่วงดึกโพสต์ชั่วโมงละ 2 (บอลยุโรปเตะดึกไทย แฟนตื่นดู)
+    min_per_run: 2            # โพสต์อย่างน้อยชั่วโมงละ 2 เพจจะไม่เงียบ
+    daily_limit: 40           # GitHub ทำทั้งหมด (ระบบการ์ด X จากคอมไม่มีแล้ว)
     fill_after_hour: 23       # 23:00 ถ้ายอดบนเพจยังไม่ถึง 20 ให้ GitHub เติมจนครบ
-    max_posts_per_run: 2
-    catchup_max_per_run: 4    # ถ้าตามหลังเป้า เติมได้สูงสุดรอบละเท่านี้
+    max_posts_per_run: 3
+    catchup_max_per_run: 5    # ถ้าตามหลังเป้า เติมได้สูงสุดรอบละเท่านี้
     max_age_hours: 24
     block_sources: ["Vietnam.vn", "Head Topics", "懂球帝", "球迷世界", "Yahoo", "MSN", "Newsnow"]
     hashtags: ["#RealMadrid", "#HalaMadrid", "#วินดิสต้า"]

@@ -90,7 +90,6 @@ pages:
     feeds:
       - { name: Marca, url: "https://www.marca.com/en/rss/football/real-madrid.xml" }
       - { name: Managing Madrid, url: "https://www.managingmadrid.com/rss/index.xml" }
-      - { name: Madrid Universal, url: "https://www.madriduniversal.com/feed/" }
       - { name: Marca, url: "https://e00-marca.uecdn.es/rss/futbol/real-madrid.xml" }
       - { name: Mundo Deportivo, url: "https://www.mundodeportivo.com/rss/futbol/real-madrid", include: ["Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Florentino", "Bernab"] }
       - { name: AS, url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/subsection/primera/", include: ["Real Madrid"] }

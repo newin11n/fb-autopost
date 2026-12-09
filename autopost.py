@@ -166,6 +166,8 @@ def fetch_article(item):
         soup = BeautifulSoup(r.text, "html.parser")
         m = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "twitter:image"})
         item["_og"] = (m.get("content") or "") if m else ""
+        mt = soup.find("meta", property="og:title")
+        item["_title"] = (mt.get("content") or "").strip() if mt else ""
         for t in soup(["script", "style", "nav", "header", "footer", "aside"]):
             t.decompose()
         root = soup.find("article") or soup

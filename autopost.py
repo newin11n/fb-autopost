@@ -191,7 +191,7 @@ def bigger_url(u):
     return u
 
 
-def get_photo(item, min_width=800):
+def get_photo(item, min_width=800, page_cfg=None):
     """คืนภาพข่าว (PIL) ที่ใหญ่ที่สุดจาก RSS / og:image ถ้าไม่มีหรือเล็กเกินไป คืน None"""
     if "_photo" in item:
         return item["_photo"]
@@ -219,7 +219,7 @@ def get_photo(item, min_width=800):
         r = best.width / best.height
         if not 0.5 <= r <= 2.4:
             print(f"  ข้ามภาพ (สัดส่วนแปลก ภาพแบนเนอร์/ยาวเกิน) {item['title'][:50]}")
-        elif photo_looks_good(best, item):
+        elif photo_looks_good(best, item, page_cfg or {}):
             item["_photo"] = best
     return item["_photo"]
 
@@ -227,7 +227,7 @@ def get_photo(item, min_width=800):
 _CFG = None
 
 
-def photo_looks_good(im, item):
+def photo_looks_good(im, item, page_cfg):
     """ให้ AI ดูภาพก่อนใช้: ต้องเป็นภาพถ่ายจริง คมชัด สวย ไม่มีตัวหนังสือ/กราฟิก/ลายน้ำของสำนักอื่นทับ
     ถ้า AI ใช้ไม่ได้ ให้ผ่าน (ไม่ให้ระบบหยุดโพสต์)"""
     global _CFG
@@ -241,7 +241,8 @@ def photo_looks_good(im, item):
     prompt = """ดูภาพนี้ที่จะใช้เป็นภาพประกอบโพสต์ข่าวบน Facebook (เราจะใส่พาดหัวของเราเองทับด้านล่างภาพ)
 ตอบเป็น JSON เท่านั้น:
 {"photo": true ถ้าเป็นภาพถ่ายจริง / false ถ้าเป็นกราฟิก โลโก้ อินโฟกราฟิก ภาพหน้าจอ หรือภาพปกที่ออกแบบมาแล้ว,
- "text_overlay": true ถ้ามีตัวหนังสือ/พาดหัว/แบนเนอร์/ลายน้ำใหญ่ของสำนักข่าวทับอยู่บนภาพ (ตัวหนังสือเล็กๆ บนเสื้อ ป้ายในฉาก ไม่นับ),
+ "text_overlay": true ถ้ามีพาดหัว/ข้อความยาว/แบนเนอร์/กราฟิกตัวหนังสือใหญ่ทับอยู่บนภาพ (โลโก้สำนักข่าวที่มุมภาพ ตัวหนังสือบนเสื้อ ป้ายในฉาก ไม่นับ),
+ "watermark": true ถ้ามีลายน้ำหรือโลโก้ของสำนักข่าว/ช่องทีวีอยู่บนภาพ (เช่น มุมภาพ),
  "score": 1-10 ความสวยและคมชัดของภาพ (เบลอ แตก มืด ภาพเล็กต่อกันหลายรูป = ต่ำ)}"""
     models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
     for model in models:
@@ -258,9 +259,13 @@ def photo_looks_good(im, item):
                 continue
             m = re.search(r"\{.*\}", r.json()["candidates"][0]["content"]["parts"][0]["text"], re.S)
             v = json.loads(m.group(0))
+            wm = bool(v.get("watermark", False))
+            item["_wm"] = wm
             ok = v.get("photo", True) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
+            if wm and page_cfg.get("photo_watermark") == "avoid":
+                ok = False
             if not ok:
-                print(f"  ข้ามภาพ (ภาพไม่สวย/มีตัวหนังสือทับ: {v}) {item.get('title', '')[:50]}")
+                print(f"  ข้ามภาพ (ภาพไม่ผ่าน: {v}) {item.get('title', '')[:50]}")
             return ok
         except Exception:
             continue
@@ -737,7 +742,7 @@ def schedule_slots(n, spread_min=55, first_min=11):
 
 
 def render_card(post, item, cfg, page):
-    photo = None if item.get("google") else get_photo(item)
+    photo = None if item.get("google") else get_photo(item, page_cfg=page)
     if photo is not None:
         return make_photo_card(post["headline"], item["source"], photo, cfg, page, post.get("label", ""))
     return make_card(post["headline"], item["source"], cfg, page)
@@ -891,14 +896,22 @@ def main():
         if page.get("prefer_photo", True):
             # เลือกข่าวที่มีภาพก่อน (เช็กไม่เกิน 25 ข่าวล่าสุด) ถ้าไม่พอค่อยใช้การ์ดตัวหนังสือ
             checked = 0
+            prefer_wm = page.get("photo_watermark") == "prefer"
+            limit = page.get("photo_check_limit", 40)
+            if prefer_wm:   # ดูเผื่อเพิ่ม เพื่อหาภาพที่มีลายน้ำสำนักข่าว แต่ไม่เกินรอบละ ~4 เท่าของโควตา
+                limit = min(limit, quota * 4 + 4)
             for i in unique:
-                if len(todo) >= quota or checked >= page.get("photo_check_limit", 40):
+                good = [t for t in todo if t.get("_wm")] if prefer_wm else todo
+                if len(good) >= quota or checked >= limit:
                     break
                 if i["google"]:
                     continue
                 checked += 1
-                if get_photo(i) is not None:
+                if get_photo(i, page_cfg=page) is not None:
                     todo.append(i)
+            if prefer_wm:   # ภาพมีลายน้ำขึ้นก่อน (ยังเรียงตามความน่าสนใจ) ไม่พอค่อยใช้ภาพไม่มีลายน้ำ
+                todo = ([t for t in todo if t.get("_wm")] + [t for t in todo if not t.get("_wm")])[:quota]
+                print(f"ภาพมีลายน้ำสำนักข่าว {sum(1 for t in todo if t.get('_wm'))}/{len(todo)} ข่าว")
             if page.get("allow_text_cards", True):
                 for i in unique:
                     if len(todo) >= quota:

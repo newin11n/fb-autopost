@@ -299,6 +299,7 @@ def build_prompt(item, body, page_cfg):
 ให้ตอบเป็น JSON เท่านั้น รูปแบบ:
 {{"headline": "พาดหัวภาษาไทยสั้น ไม่เกิน 60 ตัวอักษร สำหรับใส่บนภาพ (ห้ามมีอีโมจิ)",
   "caption": "เนื้อข่าวฉบับเต็มสำหรับแคปชัน ให้คนอ่านจบในโพสต์โดยไม่ต้องกดลิงก์: บรรทัดแรกเป็นพาดหัวนำ 1 บรรทัด (มีอีโมจิ 1 ตัว) เว้นบรรทัด แล้วเล่าเนื้อหาข่าว 2-4 ย่อหน้าสั้น ครอบคลุม ใคร ทำอะไร ที่ไหน เมื่อไร เพราะอะไร ตัวเลข/คำพูดสำคัญ และความเป็นมาที่อยู่ในข่าว ยาวประมาณ 400-900 ตัวอักษร (ถ้าต้นฉบับมีข้อมูลน้อย เขียนเท่าที่มี ห้ามเติมเอง) ไม่ต้องใส่แฮชแท็กและลิงก์",
+  "tags": ["แฮชแท็กที่เกี่ยวกับข่าวนี้ 3-5 อัน เช่น ชื่อคน ทีม องค์กร สถานที่ หรือประเด็นหลัก ขึ้นต้นด้วย # เขียนติดกันไม่มีเว้นวรรค ใช้ภาษาไทยหรืออังกฤษตามที่คนไทยค้นหาจริง เช่น #เอ็มบัปเป้ #UCL #ราคาน้ำมัน"],
   "label": "OFFICIAL ถ้าเป็นประกาศทางการจากสโมสร/องค์กร | BREAKING ถ้าเป็นข่าวด่วนสำคัญมาก (เจ็บหนัก ปลดโค้ช ดีลจบ ผลตัดสินสำคัญ) | เว้นว่าง ถ้าเป็นข่าวทั่วไป ข่าวลือ หรือบทวิเคราะห์"}}
 
 --- ข่าวต้นฉบับ (จาก {item['source']}) ---
@@ -312,8 +313,13 @@ def parse_json(text):
     m = re.search(r"\{.*\}", text, re.S)
     data = json.loads(m.group(0) if m else text)
     label = str(data.get("label") or "").strip().upper()
+    tags = []
+    for t in data.get("tags") or []:
+        t = "#" + re.sub(r"[^\w\u0E00-\u0E7F]", "", str(t).lstrip("#"))
+        if 2 < len(t) <= 40 and t.lower().replace("_", "") not in [x.lower().replace("_", "") for x in tags]:
+            tags.append(t)
     return {"headline": data["headline"].strip(), "caption": data["caption"].strip(),
-            "label": label if label in ("OFFICIAL", "BREAKING") else ""}
+            "label": label if label in ("OFFICIAL", "BREAKING") else "", "tags": tags[:5]}
 
 
 def ai_gemini(prompt, cfg):
@@ -357,6 +363,15 @@ def ai_anthropic(prompt, cfg):
     return parse_json(r.json()["content"][0]["text"])
 
 
+def hashtags(page_cfg, post):
+    """แฮชแท็กประจำเพจ + แฮชแท็กตามเนื้อข่าวที่ AI เลือก (ไม่ซ้ำกัน)"""
+    out = []
+    for t in list(page_cfg.get("hashtags") or []) + list(post.get("tags") or []):
+        if t.lower().replace("_", "") not in [x.lower().replace("_", "") for x in out]:
+            out.append(t)
+    return " ".join(out)
+
+
 def write_post(item, cfg, page_cfg):
     """คืนค่า (post, ai_ok)"""
     provider = (cfg.get("ai_provider") or "none").lower()
@@ -376,7 +391,9 @@ def write_post(item, cfg, page_cfg):
             if re.search(r"[\u0600-\u06FF\u0400-\u04FF\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]",
                          post.get("caption", "") + post.get("headline", "")):
                 raise RuntimeError("AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่")
-            return {k: fix_thai(v) if isinstance(v, str) else v for k, v in post.items()}, True
+            post = {k: fix_thai(v) if isinstance(v, str) else v for k, v in post.items()}
+            post["tags"] = [fix_thai(t) for t in post.get("tags") or []]
+            return post, True
         except Exception as e:
             print(f"[!] AI ผิดพลาด ({' '.join(str(e).split())[:200]})")
             time.sleep(10 * (attempt + 1))
@@ -829,9 +846,9 @@ def main():
                 print("  ข้าม: AI ใช้ไม่ได้และข่าวไม่ใช่ภาษาไทย")
                 continue
             if mode == "card":
-                message = f"{post['caption']}\n\nที่มา: {item['source']}\n{item['link']}\n\n{tags}"
+                message = f"{post['caption']}\n\nที่มา: {item['source']}\n{item['link']}\n\n{hashtags(page, post)}"
             else:
-                message = f"{post['caption']}\n\nที่มา: {item['source']}\n\n{tags}"
+                message = f"{post['caption']}\n\nที่มา: {item['source']}\n\n{hashtags(page, post)}"
 
             if dry:
                 base = os.path.join(OUTPUT_DIR, f"{page_id}_{n}")

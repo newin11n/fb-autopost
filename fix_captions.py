@@ -94,7 +94,7 @@ def main():
             if not ok or len(new) <= len(old):
                 print(f"- ข้าม (เขียนใหม่ไม่ได้ดีกว่าเดิม) {p['id']} {item['title'][:50]}")
                 continue
-            message = f"{new}\n\nที่มา: {source}\n{link}\n\n{tags}"
+            message = f"{new}\n\nที่มา: {source}\n{link}\n\n{a.hashtags(page, post)}"
             print(f"\n[{p['id']}] {item['title'][:70]}\n  เดิม {len(old)} ตัวอักษร -> ใหม่ {len(new)} ตัวอักษร")
             print("  " + (new if dry else new[:300]).replace("\n", "\n  "))
             if dry:

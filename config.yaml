@@ -124,7 +124,7 @@ pages:
       - { name: ข่าวสด, url: "https://www.khaosod.co.th/sports/feed", include: ["เรอัล มาดริด", "ราชันชุดขาว", "มาดริด"] }
       - { name: Google News ไทย, google: "\"เรอัล มาดริด\"", include: ["เรอัล", "มาดริด", "ราชันชุดขาว"] }
       - { name: The Athletic, google: "\"Real Madrid\" site:nytimes.com", lang: en, include: ["Real Madrid"] }
-      - { name: ESPN, google: "\"Real Madrid\" site:espn.com", lang: en, include: ["Real Madrid"] }
+      - { name: ESPN, url: "https://www.espn.com/espn/rss/soccer/news", include: ["Madrid", "Mbapp", "Vinicius", "Vini ", "Bellingham", "Mourinho", "Valverde", "Courtois", "Arda G", "Huijsen", "Endrick"] }
       - { name: AS English, google: "\"Real Madrid\" site:en.as.com", lang: en, include: ["Real Madrid"] }
       - { name: Relevo, google: "\"Real Madrid\" site:relevo.com", lang: en, include: ["Real Madrid"] }
-      - { name: Sky Sports, google: "\"Real Madrid\" site:skysports.com", lang: en, include: ["Real Madrid"] }
+      - { name: Sky Sports, url: "https://www.skysports.com/rss/11095", include: ["Madrid", "Mbapp", "Vinicius", "Vini ", "Bellingham", "Mourinho", "Valverde", "Courtois", "Arda G", "Huijsen", "Endrick"] }

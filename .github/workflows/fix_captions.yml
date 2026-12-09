@@ -6,13 +6,13 @@ on:
     inputs:
       since:
         description: "แก้โพสต์ตั้งแต่วันที่ (YYYY-MM-DD)"
-        default: "2026-12-08"
+        default: "2026-12-07"
         required: true
       mode:
         description: "แก้อะไร"
         type: choice
-        options: [tags, captions]
-        default: tags
+        options: [links, tags, captions]
+        default: links
       dry:
         description: "ทดสอบก่อน ไม่แก้จริง"
         type: boolean

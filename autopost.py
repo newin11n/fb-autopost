@@ -999,10 +999,8 @@ def main():
             if not ai_ok and not re.search(r"[฀-๿]", item["title"]):
                 print("  ข้าม: AI ใช้ไม่ได้และข่าวไม่ใช่ภาษาไทย")
                 continue
-            if mode == "card":
-                message = f"{post['caption']}\n\nที่มา: {item['source']}\n{item['link']}\n\n{hashtags(page, post)}"
-            else:
-                message = f"{post['caption']}\n\nที่มา: {item['source']}\n\n{hashtags(page, post)}"
+            # ไม่แนบลิงก์ต้นทางในโพสต์ (Facebook ลดการมองเห็นโพสต์ที่มีลิงก์ออกนอกเว็บ) บอกแค่ชื่อสำนักข่าว
+            message = f"{post['caption']}\n\nที่มา: {item['source']}\n\n{hashtags(page, post)}"
 
             if dry:
                 base = os.path.join(OUTPUT_DIR, f"{page_id}_{n}")

@@ -88,6 +88,7 @@ def main():
     args = sys.argv[1:]
     dry = "--dry" in args or os.environ.get("DRY_RUN") == "1"
     tags_only = "--tags" in args or os.environ.get("MODE") == "tags"
+    links_only = "--links" in args or os.environ.get("MODE") == "links"
     since = args[args.index("--since") + 1] if "--since" in args else datetime.now(a.BKK).strftime("%Y-%m-%d")
     since_ts = int(datetime.strptime(since, "%Y-%m-%d").replace(tzinfo=a.BKK).timestamp())
     with open(os.path.join(BASE, "config.yaml"), encoding="utf-8") as f:
@@ -114,6 +115,17 @@ def main():
             if host(link) not in hosts:
                 continue                       # ลิงก์ไม่ได้มาจากแหล่งข่าว RSS ของระบบนี้ (เช่นการ์ดจาก X)
             total += 1
+            if links_only:   # เอาลิงก์ต้นทางออก เหลือแค่ "ที่มา: <สำนักข่าว>" (ไม่แตะเนื้อข่าว/แฮชแท็ก)
+                msg = p["message"]
+                message = msg.replace(f"ที่มา: {source}\n{link}", f"ที่มา: {source}", 1)
+                print(f"[{p['id']}] {old.split(chr(10))[0][:60]}")
+                if dry:
+                    shown += 1
+                    if shown >= 5:
+                        break
+                    continue
+                fixed += edit(p["id"], message, token)
+                continue
             if tags_only:
                 page_tags = [t.lower() for t in page.get("hashtags") or []]
                 cur = re.findall(r"#\S+", p["message"][p["message"].index(link) + len(link):])

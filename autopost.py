@@ -353,6 +353,7 @@ def build_prompt(item, body, page_cfg):
 {{"headline": "พาดหัวภาษาไทยสั้น ไม่เกิน 60 ตัวอักษร สำหรับใส่บนภาพ (ห้ามมีอีโมจิ)",
   "caption": "เนื้อข่าวฉบับเต็มสำหรับแคปชัน ให้คนอ่านจบในโพสต์โดยไม่ต้องกดลิงก์: บรรทัดแรกเป็นพาดหัวนำ 1 บรรทัด (มีอีโมจิ 1 ตัว) เว้นบรรทัด แล้วเล่าเนื้อหาข่าว 2-4 ย่อหน้าสั้น ครอบคลุม ใคร ทำอะไร ที่ไหน เมื่อไร เพราะอะไร ตัวเลข/คำพูดสำคัญ และความเป็นมาที่อยู่ในข่าว ยาวประมาณ 400-900 ตัวอักษร (ถ้าต้นฉบับมีข้อมูลน้อย เขียนเท่าที่มี ห้ามเติมเอง) ไม่ต้องใส่แฮชแท็กและลิงก์",
   "tags": ["แฮชแท็กที่เกี่ยวกับข่าวนี้ 3-5 อัน เช่น ชื่อคน ทีม องค์กร สถานที่ หรือประเด็นหลัก ขึ้นต้นด้วย # เขียนติดกันไม่มีเว้นวรรค ใช้ภาษาไทยหรืออังกฤษตามที่คนไทยค้นหาจริง เช่น #เอ็มบัปเป้ #UCL #ราคาน้ำมัน"],
+  "highlight": ["คำสำคัญ 1-2 คำที่ต้องเด่นที่สุดในพาดหัว (ต้องเป็นคำที่อยู่ในพาดหัวตรงตัว เช่น ชื่อคน หรือคำแรงๆ) จะทำเป็นสีเด่นบนภาพ"],
   "label": "OFFICIAL ถ้าเป็นประกาศทางการจากสโมสร/องค์กร | BREAKING ถ้าเป็นข่าวด่วนสำคัญมาก (เจ็บหนัก ปลดโค้ช ดีลจบ ผลตัดสินสำคัญ) | เว้นว่าง ถ้าเป็นข่าวทั่วไป ข่าวลือ หรือบทวิเคราะห์"}}
 
 --- ข่าวต้นฉบับ (จาก {item['source']}) ---
@@ -372,7 +373,8 @@ def parse_json(text):
         if 2 < len(t) <= 40 and t.lower().replace("_", "") not in [x.lower().replace("_", "") for x in tags]:
             tags.append(t)
     return {"headline": data["headline"].strip(), "caption": data["caption"].strip(),
-            "label": label if label in ("OFFICIAL", "BREAKING") else "", "tags": tags[:5]}
+            "label": label if label in ("OFFICIAL", "BREAKING") else "", "tags": tags[:5],
+            "highlight": [str(h).strip() for h in (data.get("highlight") or []) if str(h).strip()][:2]}
 
 
 def ai_gemini(prompt, cfg, raw=False):
@@ -629,86 +631,134 @@ def sharpen_if_upscaled(im, w):
     return im
 
 
-def make_photo_card(headline, source, photo, cfg, page, label=""):
-    """การ์ดข่าว: ใช้ภาพตามสัดส่วนเดิมของภาพ (ไม่ยืด ไม่ขยายเกินจริง ไม่เติมพื้นดำ)
-    พาดหัวตัวธรรมดา (ไม่หนา) สีขาวบนแถบพื้นเข้มทีละบรรทัด ตัวหนังสือไม่กลืนกับภาพ
-    — ครอปเฉพาะภาพที่ยาว/แบนเกินที่ Facebook แสดงได้"""
-    headline = strip_emoji(headline)
-    bold = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")      # ใช้กับป้าย BREAKING/OFFICIAL
-    regular = os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf")    # พาดหัว: ตัวธรรมดา อ่านง่าย
+def draw_rich_line(d, xy, line, font, color, hl_color, highlight, **kw):
+    """วาดพาดหัว 1 บรรทัด โดยทำคำสำคัญ (highlight) เป็นสีเด่น"""
+    spans = []
+    for h in highlight or []:
+        for m in re.finditer(re.escape(h), line):
+            spans.append((m.start(), m.end()))
+    x, y = xy
+    pos = 0
+    for a, b in sorted(spans) + [(len(line), len(line))]:
+        if a < pos:
+            continue
+        for seg, col in ((line[pos:a], color), (line[a:b], hl_color)):
+            if seg:
+                d.text((x, y), seg, font=font, fill=col, **kw)
+                x += font.getlength(seg)
+        pos = b
 
-    # Facebook แสดงภาพในฟีดได้ตั้งแต่ 4:5 (ตั้ง) ถึง 1.91:1 (นอน) — ภาพในช่วงนี้ใช้ทั้งภาพ ไม่ตัด
+
+def fit_photo(photo):
+    """ใช้ภาพตามสัดส่วนเดิม (ไม่ยืด ไม่ขยายเกินจริง ไม่เติมพื้นดำ) ตัดเฉพาะภาพที่ยาว/แบนเกินที่ Facebook แสดงได้"""
     r = photo.width / photo.height
-    if r < 0.8:      # ตั้งเกิน: ตัดล่าง/บนเล็กน้อย (เก็บช่วงบนที่มักเป็นหน้าคน)
+    if r < 0.8:      # ตั้งเกิน 4:5: ตัดบน/ล่างเล็กน้อย (เก็บช่วงบนที่มักเป็นหน้าคน)
         h = round(photo.width / 0.8)
         y = int((photo.height - h) * 0.25)
         photo = photo.crop((0, y, photo.width, y + h))
-    elif r > 1.91:   # นอนเกิน: ตัดซ้ายขวาเท่ากัน
+    elif r > 1.91:   # นอนเกิน 1.91:1: ตัดซ้ายขวาเท่ากัน
         w = round(photo.height * 1.91)
         x = (photo.width - w) // 2
         photo = photo.crop((x, 0, x + w, photo.height))
     W = min(photo.width, OUT_W)                       # ย่อได้ แต่ไม่ขยายภาพเล็กให้แตก
     H = round(W * photo.height / photo.width)
-    img = photo.resize((W, H), Image.LANCZOS).convert("RGBA")
+    return photo.resize((W, H), Image.LANCZOS).convert("RGBA")
 
+
+def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None):
+    """การ์ดข่าวบนภาพ แต่ละเพจคนละสไตล์ (card_style ใน config)
+    thai_news: แบบเพจข่าวไทย — พาดหัวบนแถบดำทึบ คำสำคัญสีเหลือง แถบเหลืองข้าง ป้าย "ด่วน" สีแดง
+    football:  แบบเพจบอลต่างประเทศ — เงาดำเข้มล่างภาพ พาดหัวขาวมีเงา คำสำคัญสีทอง แถบ BREAKING แดงเต็มความกว้าง"""
+    headline = strip_emoji(headline)
+    head_font = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")       # พาดหัว: ตัวไม่หนา แต่เส้นชัด อ่านง่าย
+    tag_font = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")           # ป้ายสั้นๆ (ด่วน / BREAKING)
+    img = fit_photo(photo)
+    W, H = img.size
     S = W / 1080
     z = lambda v: round(v * S)
-    pad = z(56)
+    pad = z(54)
     tall = H / W >= 1.0
-    bx = z(18)                                        # ระยะขอบแถบพื้นหลังรอบตัวหนังสือ
-    f, lines, size = fit_headline(headline, regular, W - pad * 2 - bx * 2, 4 if tall else 3,
-                                  z(76 if tall else 54), z(44 if tall else 34))
-    line_h = int(size * 1.62)
-    credit = page.get("photo_credit", False)          # บางเพจต้องบอกที่มาของภาพในภาพ
-    bottom = z(96) if credit else z(56)
-    text_top = H - bottom - len(lines) * line_h
+    style = page.get("card_style", "football")
     label = (label or "").strip().upper()
-    show_label = label in ("BREAKING", "OFFICIAL") and page.get("labels", False)
-    top = text_top - (z(80) if show_label else z(30))
+    if not page.get("labels", False) or label not in ("BREAKING", "OFFICIAL"):
+        label = ""
+    credit = page.get("photo_credit", False)
 
-    # เงา: บางๆ ด้านบนให้โลโก้อ่านชัด + ไล่ดำเฉพาะช่วงพาดหัวด้านล่าง ภาพส่วนบนสว่างเหมือนเดิม
     shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shade)
-    for y in range(0, z(140)):
+    for y in range(0, z(140)):                         # เงาบางๆ ด้านบนให้โลโก้เพจอ่านชัด
         sd.line([(0, y), (W, y)], fill=(0, 0, 0, int(90 * (1 - y / z(140)))))
-    start, end = max(top - z(150 if tall else 90), 0), top + z(40)
-    for y in range(start, H):   # เงาเบาๆ (ตัวหนังสืออ่านชัดด้วยแถบพื้นอยู่แล้ว ภาพจะได้ไม่มืด)
-        a = 130 if y >= end else int(130 * ((y - start) / max(end - start, 1)) ** 1.5)
-        sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
-    img = Image.alpha_composite(img, shade)
-    paste_brand(img, page, pad, pad - z(16), z(54), S)
-    d = ImageDraw.Draw(img)
 
-    accent = (page.get("card") or {}).get("accent")
-    if show_label:
-        f_lb = ImageFont.truetype(bold, z(32))
-        lw = int(f_lb.getlength(label))
-        ly = text_top - z(72)
-        color = (225, 29, 42) if label == "BREAKING" else (212, 175, 55)
-        d.rounded_rectangle([pad, ly, pad + lw + z(36), ly + z(52)], radius=z(10), fill=color)
-        d.text((pad + z(18), ly + z(26)), label, font=f_lb,
-               fill=(255, 255, 255) if label == "BREAKING" else (15, 15, 15), anchor="lm")
-    elif accent:   # ขีดสีประจำเพจเหนือพาดหัว
-        d.rectangle([pad, text_top - z(22), pad + z(96), text_top - z(13)], fill=hex_rgb(accent))
-    # แถบพื้นเข้มหลังพาดหัวทีละบรรทัด (กว้างตามความยาวบรรทัด) ให้ตัวหนังสือตัดกับภาพเสมอ
-    box = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    bd = ImageDraw.Draw(box)
-    for n, ln in enumerate(lines):
-        y = text_top + n * line_h
-        bd.rectangle([pad, y, pad + int(f.getlength(ln)) + bx * 2, y + line_h], fill=(12, 12, 12, 215))
-    img = Image.alpha_composite(img, box)
-    d = ImageDraw.Draw(img)
-    for n, ln in enumerate(lines):
-        d.text((pad + bx, text_top + n * line_h + line_h // 2), ln, font=f, fill=(255, 255, 255), anchor="lm")
-    if credit:
-        f_foot = ImageFont.truetype(regular, z(26))
-        txt = f"ภาพ/ที่มา: {source}"
-        cb = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        ImageDraw.Draw(cb).rectangle([pad, H - z(70), pad + int(f_foot.getlength(txt)) + z(24), H - z(28)],
-                                     fill=(12, 12, 12, 200))
-        img = Image.alpha_composite(img, cb)
+    if style == "thai_news":
+        bx = z(20)
+        f, lines, size = fit_headline(headline, head_font, W - pad * 2 - bx * 2 - z(12), 3,
+                                      z(80 if tall else 60), z(46 if tall else 38))
+        line_h = int(size * 1.55)
+        bottom = z(100) if credit else z(54)
+        text_top = H - bottom - len(lines) * line_h
+        for y in range(max(text_top - z(140), 0), H):   # เงาเบาๆ ใต้แถบ
+            a = min(140, int(140 * (y - (text_top - z(140))) / z(140)))
+            sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
+        img = Image.alpha_composite(img, shade)
+        box = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        bd = ImageDraw.Draw(box)
+        for n, ln in enumerate(lines):                  # แถบดำทึบหลังพาดหัวทีละบรรทัด
+            y = text_top + n * line_h
+            bd.rectangle([pad + z(12), y, pad + z(12) + int(f.getlength(ln)) + bx * 2, y + line_h],
+                         fill=(8, 8, 8, 240))
+        bd.rectangle([pad, text_top, pad + z(12), text_top + len(lines) * line_h], fill=(255, 204, 0, 255))
+        img = Image.alpha_composite(img, box)
         d = ImageDraw.Draw(img)
-        d.text((pad + z(12), H - z(49)), txt, font=f_foot, fill=(235, 235, 235), anchor="lm")
+        for n, ln in enumerate(lines):
+            draw_rich_line(d, (pad + z(12) + bx, text_top + n * line_h + line_h // 2), ln, f,
+                           (255, 255, 255), (255, 204, 0), highlight, anchor="lm")
+        if label == "BREAKING":                         # ป้าย "ด่วน" สีแดง เหนือพาดหัว
+            f_lb = ImageFont.truetype(tag_font, z(44))
+            txt = "ข่าวด่วน"
+            lw = int(f_lb.getlength(txt))
+            ly = text_top - z(78)
+            d.rectangle([pad, ly, pad + lw + z(44), ly + z(70)], fill=(225, 18, 30))
+            d.text((pad + z(22), ly + z(35)), txt, font=f_lb, fill=(255, 255, 255), anchor="lm")
+        if credit:
+            f_foot = ImageFont.truetype(os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf"), z(26))
+            txt = f"ภาพ/ที่มา: {source}"
+            cb = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            ImageDraw.Draw(cb).rectangle([pad, H - z(74), pad + int(f_foot.getlength(txt)) + z(24), H - z(32)],
+                                         fill=(8, 8, 8, 215))
+            img = Image.alpha_composite(img, cb)
+            d = ImageDraw.Draw(img)
+            d.text((pad + z(12), H - z(53)), txt, font=f_foot, fill=(235, 235, 235), anchor="lm")
+        paste_brand(img, page, pad, pad - z(16), z(54), S)
+    else:
+        f, lines, size = fit_headline(headline, head_font, W - pad * 2, 4 if tall else 3,
+                                      z(84 if tall else 62), z(48 if tall else 38))
+        line_h = int(size * 1.42)
+        text_top = H - z(58) - len(lines) * line_h
+        bar_h = z(72) if label else 0
+        top = text_top - bar_h - z(20)
+        start = max(top - z(260 if tall else 150), 0)
+        for y in range(start, H):                        # เงาดำเข้มล่างภาพ ให้ตัวขาวเด่น
+            a = 238 if y >= top + z(30) else int(238 * ((y - start) / max(top + z(30) - start, 1)) ** 1.3)
+            sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
+        img = Image.alpha_composite(img, shade)
+        # เงาของตัวหนังสือ (ฟุ้งๆ) ให้ลอยจากภาพ
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(glow)
+        for n, ln in enumerate(lines):
+            gd.text((pad + z(3), text_top + n * line_h + z(4)), ln, font=f, fill=(0, 0, 0, 255))
+        img = Image.alpha_composite(img, glow.filter(ImageFilter.GaussianBlur(z(6))))
+        d = ImageDraw.Draw(img)
+        for n, ln in enumerate(lines):
+            draw_rich_line(d, (pad, text_top + n * line_h), ln, f, (255, 255, 255), (242, 193, 78), highlight)
+        if label:   # แถบ BREAKING แดง / OFFICIAL ทอง เต็มความกว้าง เหนือพาดหัว
+            ly = text_top - bar_h - z(16)
+            color, fg = ((225, 18, 30), (255, 255, 255)) if label == "BREAKING" else ((242, 193, 78), (12, 12, 12))
+            d.rectangle([0, ly, W, ly + bar_h], fill=color)
+            f_lb = ImageFont.truetype(tag_font, z(42))
+            txt = "BREAKING NEWS" if label == "BREAKING" else "OFFICIAL"
+            d.ellipse([pad, ly + bar_h // 2 - z(10), pad + z(20), ly + bar_h // 2 + z(10)], fill=fg)
+            d.text((pad + z(36), ly + bar_h // 2), txt, font=f_lb, fill=fg, anchor="lm")
+        paste_brand(img, page, pad, pad - z(16), z(54), S)
 
     buf = io.BytesIO()
     img.convert("RGB").save(buf, "JPEG", quality=95, subsampling=0, optimize=True)
@@ -759,7 +809,8 @@ def schedule_slots(n, spread_min=55, first_min=11):
 def render_card(post, item, cfg, page):
     photo = None if item.get("google") else get_photo(item, page_cfg=page)
     if photo is not None:
-        return make_photo_card(post["headline"], item["source"], photo, cfg, page, post.get("label", ""))
+        return make_photo_card(post["headline"], item["source"], photo, cfg, page, post.get("label", ""),
+                               post.get("highlight"))
     return make_card(post["headline"], item["source"], cfg, page)
 
 

@@ -396,7 +396,7 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
 
     f_foot = ImageFont.truetype(reg, z(26))
     ko = info["kickoff"].astimezone(BKK)
-    credit = (f"ภาพ: {photo_src} • " if photo is not None and photo_src else "") + "ข้อมูล: ESPN"
+    credit = "ข้อมูล: ESPN"
     if info["venue"] and not any(tname(info["venue"]) in ln for ln in lines):   # ไม่ซ้ำกับที่บอกในการ์ดแล้ว
         credit += f" • {tname(info['venue'])}"
     d.text((z(60), H - z(72)), credit[:80], font=f_foot, fill=grey)
@@ -534,7 +534,7 @@ def make_lineup_card(info, formation, xi, page, photo=None, photo_src=None):
                    stroke_width=z(2), stroke_fill=(0, 0, 0))
 
     f_foot = ImageFont.truetype(reg, z(26))
-    credit = "ข้อมูล: ESPN" + (f" • ภาพ: {photo_src}" if photo is not None and photo_src else "")
+    credit = "ข้อมูล: ESPN"
     d.text((z(60), H - z(80)), credit, font=f_foot, fill=(190, 195, 210))
     d.text((W - z(60), H - z(80)), info["kickoff"].astimezone(BKK).strftime("%d/%m/%Y"),
            font=f_foot, fill=(190, 195, 210), anchor="ra")
@@ -628,7 +628,7 @@ def make_ft_card(info, events, title, page, photo, photo_src, result_color=None)
         y += row_h
 
     f_foot = ImageFont.truetype(reg, z(22))
-    d.text((W - z(60), H - z(40)), f"ภาพ: {photo_src} • ข้อมูล: ESPN" if photo_src else "ข้อมูล: ESPN",
+    d.text((W - z(60), H - z(40)), "ข้อมูล: ESPN",
            font=f_foot, fill=(200, 200, 200), anchor="rm")
     buf = io.BytesIO()
     img.convert("RGB").save(buf, "JPEG", quality=95, subsampling=0, optimize=True)

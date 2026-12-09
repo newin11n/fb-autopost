@@ -11,6 +11,7 @@
 การตั้งค่าแต่ละเพจ (แหล่งข่าว, โควตา, สไตล์) อยู่ใน config.yaml หัวข้อ pages
 """
 
+import base64
 import calendar
 import io
 import json
@@ -215,8 +216,55 @@ def get_photo(item, min_width=800):
         except Exception:
             continue
     if best is not None and best.width >= min_width and best.height >= 450:
-        item["_photo"] = best
+        r = best.width / best.height
+        if not 0.5 <= r <= 2.4:
+            print(f"  ข้ามภาพ (สัดส่วนแปลก ภาพแบนเนอร์/ยาวเกิน) {item['title'][:50]}")
+        elif photo_looks_good(best, item):
+            item["_photo"] = best
     return item["_photo"]
+
+
+_CFG = None
+
+
+def photo_looks_good(im, item):
+    """ให้ AI ดูภาพก่อนใช้: ต้องเป็นภาพถ่ายจริง คมชัด สวย ไม่มีตัวหนังสือ/กราฟิก/ลายน้ำของสำนักอื่นทับ
+    ถ้า AI ใช้ไม่ได้ ให้ผ่าน (ไม่ให้ระบบหยุดโพสต์)"""
+    global _CFG
+    if not os.environ.get("GEMINI_API_KEY"):
+        return True
+    _CFG = _CFG or load_config()
+    small = im.copy()
+    small.thumbnail((640, 640))
+    buf = io.BytesIO()
+    small.save(buf, "JPEG", quality=80)
+    prompt = """ดูภาพนี้ที่จะใช้เป็นภาพประกอบโพสต์ข่าวบน Facebook (เราจะใส่พาดหัวของเราเองทับด้านล่างภาพ)
+ตอบเป็น JSON เท่านั้น:
+{"photo": true ถ้าเป็นภาพถ่ายจริง / false ถ้าเป็นกราฟิก โลโก้ อินโฟกราฟิก ภาพหน้าจอ หรือภาพปกที่ออกแบบมาแล้ว,
+ "text_overlay": true ถ้ามีตัวหนังสือ/พาดหัว/แบนเนอร์/ลายน้ำใหญ่ของสำนักข่าวทับอยู่บนภาพ (ตัวหนังสือเล็กๆ บนเสื้อ ป้ายในฉาก ไม่นับ),
+ "score": 1-10 ความสวยและคมชัดของภาพ (เบลอ แตก มืด ภาพเล็กต่อกันหลายรูป = ต่ำ)}"""
+    models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
+    for model in models:
+        try:
+            r = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()},
+                json={"contents": [{"parts": [
+                    {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}},
+                    {"text": prompt}]}],
+                    "generationConfig": {"responseMimeType": "application/json", "temperature": 0}},
+                timeout=40)
+            if r.status_code != 200:
+                continue
+            m = re.search(r"\{.*\}", r.json()["candidates"][0]["content"]["parts"][0]["text"], re.S)
+            v = json.loads(m.group(0))
+            ok = v.get("photo", True) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
+            if not ok:
+                print(f"  ข้ามภาพ (ภาพไม่สวย/มีตัวหนังสือทับ: {v}) {item.get('title', '')[:50]}")
+            return ok
+        except Exception:
+            continue
+    return True
 
 
 # ---------------- AI เรียบเรียง ----------------
@@ -577,82 +625,73 @@ def sharpen_if_upscaled(im, w):
 
 
 def make_photo_card(headline, source, photo, cfg, page, label=""):
+    """การ์ดข่าว: ใช้ภาพตามสัดส่วนเดิมของภาพ (ไม่ยืด ไม่ขยายเกินจริง ไม่เติมพื้นดำ)
+    พาดหัวสีขาวทับด้านล่างของภาพ บนเงาไล่สีดำ — ครอปเฉพาะภาพที่ยาว/แบนเกินที่ Facebook แสดงได้"""
     headline = strip_emoji(headline)
     bold = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")
-    reg = os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf")
-    date = datetime.now(BKK).strftime("%d/%m/%Y")
-    S = OUT_W / 1080
-    z = lambda v: round(v * S)
-    pad = z(60)
 
-    if page.get("card_layout") == "portrait":
-        # แบบเพจบอล 4:5 — ภาพเต็มกรอบ ไล่เงาดำด้านล่าง พาดหัวขาวล่างภาพ
-        W, H = z(1080), z(1350)
-        # วัดพาดหัวก่อน แล้วไล่เงาเฉพาะช่วงที่มีตัวหนังสือ ภาพด้านบนจะได้ไม่โดนบัง
-        f, lines, size = fit_headline(headline, bold, W - pad * 2, 4, z(80), z(46))
-        line_h = int(size * 1.4)
-        text_top = H - z(110) - len(lines) * line_h
-        if photo.width / photo.height > 0.95:
-            # ภาพแนวนอน: วางเต็มความกว้างด้านบน (ซูมน้อย ไม่แตก) ใต้ภาพเป็นพื้นดำ
-            ph = min(z(900), text_top + z(40))
-            img = Image.new("RGBA", (W, H), (0, 0, 0, 255))
-            img.paste(sharpen_if_upscaled(cover(photo, W, ph, 0.3), photo.width), (0, 0))
-            start, end = ph - z(150), ph
-        else:
-            img = sharpen_if_upscaled(cover(photo, W, H, 0.25), photo.width).convert("RGBA")
-            start, end = text_top - z(250), text_top + z(60)
-        shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        sd = ImageDraw.Draw(shade)
-        for y in range(0, z(150)):                     # เงาบางๆ ด้านบนให้โลโก้อ่านชัด
-            sd.line([(0, y), (W, y)], fill=(0, 0, 0, int(110 * (1 - y / z(150)))))
-        for y in range(max(start, 0), H):
-            a = 235 if y >= end else int(235 * ((y - start) / (end - start)) ** 1.4)
-            sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
-        img = Image.alpha_composite(img, shade)
-        paste_brand(img, page, pad, pad - z(10), z(58), S)
-        d = ImageDraw.Draw(img)
-        label = (label or "").strip().upper()
-        if label in ("BREAKING", "OFFICIAL") and page.get("labels", False):
-            # ป้ายข่าวด่วน/ทางการ เหนือพาดหัว
-            f_lb = ImageFont.truetype(bold, z(34))
-            lw = int(f_lb.getlength(label))
-            ly = text_top - z(78)
-            color = (225, 29, 42) if label == "BREAKING" else (212, 175, 55)
-            d.rounded_rectangle([pad, ly, pad + lw + z(40), ly + z(56)], radius=z(10), fill=color)
-            d.text((pad + z(20), ly + z(28)), label, font=f_lb,
-                   fill=(255, 255, 255) if label == "BREAKING" else (15, 15, 15), anchor="lm")
-        y = text_top
-        for ln in lines:
-            d.text((pad, y), ln, font=f, fill=(255, 255, 255),
-                   stroke_width=z(2), stroke_fill=(0, 0, 0))
-            y += line_h
-        f_foot = ImageFont.truetype(reg, z(28))
-        d.text((pad, H - z(72)), f"ภาพ/ที่มา: {source}", font=f_foot, fill=(210, 210, 210))
-        d.text((W - pad, H - z(72)), date, font=f_foot, fill=(210, 210, 210), anchor="ra")
-        img = img.convert("RGB")
-    else:
-        # แบบเพจข่าว 1:1 — ภาพครึ่งบน (ไม่มีตัวหนังสือทับหน้า) พาดหัวบนพื้นดำด้านล่าง
-        W, H = z(1080), z(1080)
-        ph = z(610)
-        img = Image.new("RGB", (W, H), (10, 10, 10))
-        img.paste(sharpen_if_upscaled(cover(photo, W, ph, 0.3), photo.width), (0, 0))
-        paste_brand(img, page, z(36), z(30), z(56), S)
-        d = ImageDraw.Draw(img)
-        accent = hex_rgb((page.get("card") or {}).get("accent", "#FACC15"))
-        d.rectangle([0, ph, W, ph + z(8)], fill=accent)
-        f, lines, size = fit_headline(headline, bold, W - pad * 2, 3, z(70), z(42))
-        line_h = int(size * 1.38)
-        block = len(lines) * line_h
-        y = ph + z(8) + (H - ph - z(8) - z(70) - block) // 2
-        for ln in lines:
-            d.text((pad, y), ln, font=f, fill=(255, 255, 255))
-            y += line_h
-        f_foot = ImageFont.truetype(reg, z(26))
-        d.text((pad, H - z(58)), f"ภาพ/ที่มา: {source}", font=f_foot, fill=(170, 170, 170))
-        d.text((W - pad, H - z(58)), date, font=f_foot, fill=(170, 170, 170), anchor="ra")
+    # Facebook แสดงภาพในฟีดได้ตั้งแต่ 4:5 (ตั้ง) ถึง 1.91:1 (นอน) — ภาพในช่วงนี้ใช้ทั้งภาพ ไม่ตัด
+    r = photo.width / photo.height
+    if r < 0.8:      # ตั้งเกิน: ตัดล่าง/บนเล็กน้อย (เก็บช่วงบนที่มักเป็นหน้าคน)
+        h = round(photo.width / 0.8)
+        y = int((photo.height - h) * 0.25)
+        photo = photo.crop((0, y, photo.width, y + h))
+    elif r > 1.91:   # นอนเกิน: ตัดซ้ายขวาเท่ากัน
+        w = round(photo.height * 1.91)
+        x = (photo.width - w) // 2
+        photo = photo.crop((x, 0, x + w, photo.height))
+    W = min(photo.width, OUT_W)                       # ย่อได้ แต่ไม่ขยายภาพเล็กให้แตก
+    H = round(W * photo.height / photo.width)
+    img = photo.resize((W, H), Image.LANCZOS).convert("RGBA")
+
+    S = W / 1080
+    z = lambda v: round(v * S)
+    pad = z(56)
+    tall = H / W >= 1.0
+    f, lines, size = fit_headline(headline, bold, W - pad * 2, 4 if tall else 3,
+                                  z(80 if tall else 56), z(46 if tall else 36))
+    line_h = int(size * 1.36)
+    credit = page.get("photo_credit", False)          # บางเพจต้องบอกที่มาของภาพในภาพ
+    bottom = z(96) if credit else z(56)
+    text_top = H - bottom - len(lines) * line_h
+    label = (label or "").strip().upper()
+    show_label = label in ("BREAKING", "OFFICIAL") and page.get("labels", False)
+    top = text_top - (z(80) if show_label else z(30))
+
+    # เงา: บางๆ ด้านบนให้โลโก้อ่านชัด + ไล่ดำเฉพาะช่วงพาดหัวด้านล่าง ภาพส่วนบนสว่างเหมือนเดิม
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(shade)
+    for y in range(0, z(140)):
+        sd.line([(0, y), (W, y)], fill=(0, 0, 0, int(90 * (1 - y / z(140)))))
+    start, end = max(top - z(150 if tall else 90), 0), top + z(40)
+    for y in range(start, H):
+        a = 225 if y >= end else int(225 * ((y - start) / max(end - start, 1)) ** 1.5)
+        sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
+    img = Image.alpha_composite(img, shade)
+    paste_brand(img, page, pad, pad - z(16), z(54), S)
+    d = ImageDraw.Draw(img)
+
+    accent = (page.get("card") or {}).get("accent")
+    if show_label:
+        f_lb = ImageFont.truetype(bold, z(32))
+        lw = int(f_lb.getlength(label))
+        ly = text_top - z(72)
+        color = (225, 29, 42) if label == "BREAKING" else (212, 175, 55)
+        d.rounded_rectangle([pad, ly, pad + lw + z(36), ly + z(52)], radius=z(10), fill=color)
+        d.text((pad + z(18), ly + z(26)), label, font=f_lb,
+               fill=(255, 255, 255) if label == "BREAKING" else (15, 15, 15), anchor="lm")
+    elif accent:   # ขีดสีประจำเพจเหนือพาดหัว
+        d.rectangle([pad, text_top - z(22), pad + z(96), text_top - z(13)], fill=hex_rgb(accent))
+    y = text_top
+    for ln in lines:
+        d.text((pad, y), ln, font=f, fill=(255, 255, 255), stroke_width=z(2), stroke_fill=(0, 0, 0))
+        y += line_h
+    if credit:
+        f_foot = ImageFont.truetype(os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf"), z(26))
+        d.text((pad, H - z(62)), f"ภาพ/ที่มา: {source}", font=f_foot, fill=(215, 215, 215))
 
     buf = io.BytesIO()
-    img.save(buf, "JPEG", quality=95, subsampling=0, optimize=True)
+    img.convert("RGB").save(buf, "JPEG", quality=95, subsampling=0, optimize=True)
     return buf.getvalue()
 
 

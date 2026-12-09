@@ -128,12 +128,17 @@
 "533904023765526|https://www.thaipost.net/?p=1125167",
 "533904023765526|https://www.khaosod.co.th/?p=10498726",
 "533904023765526|https://www.thaipost.net/?p=1125161",
-"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260622/once-probable-real-madrid-arsenal.html"
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260622/once-probable-real-madrid-arsenal.html",
+"533904023765526|https://www.matichon.co.th/?p=6008967",
+"533904023765526|https://www.khaosod.co.th/?p=10498758",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/09/vinicius-estrella-sonada-arsenal-quebradero-cabeza-madrid.html",
+"498481313357999|https://www.managingmadrid.com/?p=116125",
+"498481313357999|https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o#0"
 ],
 "daily": {
 "2026-12-09": {
-"498481313357999": 26,
-"533904023765526": 44
+"498481313357999": 29,
+"533904023765526": 45
 }
 },
 "stories": {
@@ -149,6 +154,10 @@
 "vorapak-rome-dispute": {
 "ts": 1796822438.783713,
 "title": "“วรภัค” โพสต์โต้ “โรม” อภิปรายพาดพิงเอี่ยวอาชญากรรมข้ามชาติ ยันไม่ใช่นอมินี-ไม่ได้รับสินบนคริปโต"
+},
+"sutin-parliament-defense": {
+"ts": 1796829646.3393705,
+"title": "รมว.กลาโหม โต้รบไร้แผน ชี้ชายแดนเปราะบาง ลั่นรับไม่ได้ถูกกล่าวหายิงพวกเดียวกันเอง"
 }
 },
 "498481313357999": {

@@ -2,64 +2,66 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 54/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 5
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing hig) — ใช้ลำดับเดิม
-  [!] อ่านหน้าข่าวไม่ได้ (Exceeded 30 redirects.)
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': True, 'watermark': True, 'bottom_clear': True, 'score': 8}) เอกนิติ ชู 3 ยาแก้เศรษฐกิจ ย้ำ ‘ไทยช่วยไทยพลัส’ พย
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': False, 'watermark': True, 'bottom_clear': True, 'score': 5}) คุมเพลิงได้แล้ว ไฟไหม้ ส่วนจัดแสดง หน้าพารากอน ห้า
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': False, 'watermark': True, 'bottom_clear': False, 'score': 6}) “อนุทิน” บอก “หนู- หนิม” ทำงานเข้าขา มั่นใจ ‘เพื่อ
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': False, 'text_overlay': True, 'watermark': True, 'bottom_clear': True, 'score': 6}) “อนุทิน” บอก “หนู- หนิม” ทำงานเข้าขา มั่นใจ ‘เพื่อ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': True, 'watermark': False, 'bottom_clear': True, 'score': 8}) เซ็นทรัล เอ็มบาสซี ปรับโฉม OPEN HOUSE ดึง 12 ร้านใ
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': False, 'watermark': False, 'bottom_clear': False, 'score': 6}) เซ็นทรัล เอ็มบาสซี ปรับโฉม OPEN HOUSE ดึง 12 ร้านใ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': True, 'watermark': True, 'bottom_clear': False, 'score': 6}) บุรีรัมย์ ไม่พลาดบุกถล่ม บางกอก เอฟซี ลิ่ว 16 ทีม 
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': True, 'watermark': True, 'bottom_clear': True, 'score': 6}) บุรีรัมย์ ไม่พลาดบุกถล่ม บางกอก เอฟซี ลิ่ว 16 ทีม 
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-ภาพมีลายน้ำสำนักข่าว 0/5 ข่าว
-ข่าวใหม่ 310 ข่าว | วันนี้โพสต์แล้ว 39 | รอบนี้จะโพสต์ 5
+บนเพจวันนี้มีแล้ว 59/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~56 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: TNN (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: HTTPSConnectionPool(host='generativelanguage.googleapis.com')
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jompalang-dsi) สะใจทั้งสตูฯ! “กรรชัย” เปิดคลิป “พุทธ อภิวรรณ” ฟาดชาวเน็ตหาเ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-debate-general) "รุทธพล" โต้กลับ "โรม" ใช้ข้อมูล​ "จับแพะชนแกะ" ศึกซักฟอก​
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-debate-general) "โรม" ลุกโต้ "รุทธพล" ยันไม่ได้จับแพะชนแกะ ประกาศพร้อมถูกฟ้อ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-debate-general) ทิ้งหมัดเข้ามุม – อาฟเตอร์ช็อก หลังศึกซักฟอก
+  รวมเป็นโพสต์เดียว (sutin-parliament-defense): รมว.กลาโหม โต้รบไร้แผน ชี้ชายแดนเปราะบาง ลั่นรับไม + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (gun-shooting-condo-klongluang): สาว ม.ดัง ถูกกระสุนดับคาคอนโด แฟนหนุ่มอ้างหยิบปืนเ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (fire-siam-paragon): คุมเพลิงได้แล้ว! ไฟไหม้หน้าสยามพารากอน ไร้ผู้บาดเจ + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (bangkok-fc-buriram-incident): เดือดไฟลุก! ประธานบางกอก เอฟซี สุดทนแจก กล้วย กรรม + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (anutin-facebook-post-conflict): หมายถึงใคร? "อนุทิน" โพสต์เฟซบุ๊ก ’ขัดแย้งไม่ยุ่ง  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (surasak-motogp-parliament): สุรศักดิ์ ปัดเอี่ยวฮั้ว ส.ว. ยันจัด MotoGP คุ้มค่า + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (eknit-parliament-economy): "เอกนิติ" ชี้เศรษฐกิจไทยพ้นหล่ม ลุยแก้ปัญหาด้วยสูต + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (tiger-chiang-mai-doi-saket): เสือโคร่ง โผล่ป่าชุมชนตลาดขี้เหล็ก เชียงใหม่ กรมอุ + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 6/10)
+  8/10 รมว.กลาโหม โต้รบไร้แผน ชี้ชายแดนเปราะบาง ลั่นรับไม่ได้ถูกกล่าวหายิงพวก
+  8/10 นาทีเดือดยิงถล่มล่าเครือข่ายยา พ่อบังกระสุนให้ลูกดับ
+  8/10 สาว ม.ดัง ถูกกระสุนดับคาคอนโด แฟนหนุ่มอ้างหยิบปืนเล่นแล้วลั่น
+  8/10 คุมเพลิงได้แล้ว! ไฟไหม้หน้าสยามพารากอน ไร้ผู้บาดเจ็บ-เปิดบริการปกติ
+  7/10 เดือดไฟลุก! ประธานบางกอก เอฟซี สุดทนแจก กล้วย กรรมการออกไมค์ลั่นสนาม ห
+  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': True, 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) รมว.กลาโหม โต้รบไร้แผน ชี้ชายแดนเปราะบาง ลั่นรับไม
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+ภาพมีลายน้ำสำนักข่าว 0/1 ข่าว
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 44 | รอบนี้จะโพสต์ 1
 
-[1] ข่าวสด: บทบรรณาธิการ – ฟ้องแพ่งคดียิงสส.
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-  ตั้งเวลาโพสต์ 21:31
-  ✓ โพสต์แล้ว id=1016081748236930
-
-[2] ประชาชาติธุรกิจ: เซ็นทรัล เอ็มบาสซี ปรับโฉม OPEN HOUSE ดึง 12 ร้านใหม่ ขยายเวลาเปิดถึงตี 1
-  ตั้งเวลาโพสต์ 21:40
-  ✓ โพสต์แล้ว id=1016081821570256
-
-[3] ไทยโพสต์: เอ๊ะ! นายกฯ หมายถึงใคร โพสต์ ‘ขัดแย้งไม่ยุ่ง มุ่งสร้างฐานเสียง’
-  ตั้งเวลาโพสต์ 21:49
-  ✓ โพสต์แล้ว id=1016081941570244
-
-[4] ข่าวสด: ผบช.น.ประชุมมอบนโยบายตำรวจ รองผบก.-สว. 1,086 ตำแหน่ง ต้องทำงานทันที
-[!] AI ผิดพลาด (HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60))
-  ตั้งเวลาโพสต์ 21:58
-  ✓ โพสต์แล้ว id=1016083281570110
-
-[5] ไทยโพสต์: ‘เอกนิติ’ ตอบฝ่ายค้าน ยันเศรษฐกิจไทยพ้นหล่ม ชูสูตร STI รักษาโรคเรื้อรัง ลั่นไม่หย่อนวินัยการคลัง-ไม่นิ่งเฉยทุนเทา
-  ตั้งเวลาโพสต์ 22:07
-  ✓ โพสต์แล้ว id=1016083554903416
+[1] มติชน: รมว.กลาโหม โต้รบไร้แผน ชี้ชายแดนเปราะบาง ลั่นรับไม่ได้ถูกกล่าวหายิงพวกเดียวกันเอง
+  ตั้งเวลาโพสต์ 22:31
+  ✓ โพสต์แล้ว id=1016137988231306
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 33/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 4
+บนเพจวันนี้มีแล้ว 34/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~39 โพสต์ → รอบนี้โพสต์ 5
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: HTTPSConnectionPool(host='generativelanguage.googleapis.com')
   รวมเป็นโพสต์เดียว (mourinho-presser-pre-arsenal): Mourinho points his finger and delivers a fiery fi + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (arteta-mourinho-pre-arsenal-madrid): "อาร์เตต้า" พูดถึง "มูรินโญ่" กับเรื่องเมื่อตอนอาย + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (florentino-perez-surgery-arsenal): "เรอัล มาดริด" ยืนยัน "ฟลอเรนติโน่ เปเรซ" รักษาเอ็ + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 22/45 ข่าว (เกณฑ์ 4/10)
+  รวมเป็นโพสต์เดียว (arteta-mourinho-pre-arsenal-madrid): "อาร์เตต้า" พูดถึง "มูรินโญ่" กับเรื่องเมื่อตอนอาย + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (arsenal-real-madrid-preview-group): วิเคราะห์บอล อาร์เซน่อล พบ เรอัล มาดริด 9 ธ.ค. 69  + อีก 7 ข่าว
+  รวมเป็นโพสต์เดียว (arsenal-real-madrid-tv-schedule): Arsenal - Real Madrid: a qué hora es, horario y dó + อีก 5 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 22/43 ข่าว (เกณฑ์ 4/10)
   9/10 Mourinho points his finger and delivers a fiery final message before A
+  8/10 Vinicius, de estrella soñada del Arsenal a quebradero de cabeza en el 
   8/10 Will Kylian Mbappé play for Real Madrid against Arsenal in the Champio
-  8/10 คลิปซ้อมประตูของมาดริดกลายเป็นไวรัล ใช้หุ่นมายืนเบียดไว้ 3 ตัวก่อนเจออ
-  8/10 "อาร์เตต้า" พูดถึง "มูรินโญ่" กับเรื่องเมื่อตอนอายุ 15 ปี ก่อน "อาร์เซ
-  8/10 หลังเกมพูดว่าทีมไร้ซุปตาร์, AS: แอตเลติโก มาดริด ไม่พอใจอย่างมากกับคำพ
-ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 25 | รอบนี้จะโพสต์ 1
+  8/10 How Real Madrid snatched Fede Valverde right from under Arsenal’s nose
+  8/10 Arteta meets Mourinho having won in England the 'Jose way'
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'photo': True, 'text_overlay': False, 'watermark': False, 'face_bottom': 1.0, 'bottom_clear': True, 'score': 6}) Arteta meets Mourinho having won in England the 'J
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'photo': False, 'text_overlay': False, 'watermark': False, 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Arteta meets Mourinho having won in England the 'J
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'photo': True, 'text_overlay': False, 'watermark': False, 'face_bottom': 0.53, 'bottom_clear': False, 'score': 6}) Kylian Mbappé turns into a school teacher when he 
+ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 26 | รอบนี้จะโพสต์ 3
 
-[1] Mundo Deportivo: Este es el once probable del Real Madrid ante el Arsenal
-  ตั้งเวลาโพสต์ 21:34
-  ✓ โพสต์แล้ว id=122212192424769030
+[1] Marca: Vinicius, de estrella soñada del Arsenal a quebradero de cabeza en el Madrid
+  ตั้งเวลาโพสต์ 22:34
+  ✓ โพสต์แล้ว id=122212196690769030
+
+[2] Managing Madrid: Real Madrid’s Dominant Second Half vs PSV Revisited: 4.63 xG Blueprint for Champions League Glory
+  ตั้งเวลาโพสต์ 22:49
+  ✓ โพสต์แล้ว id=122212196906769030
+
+[3] BBC Sport: How Bellingham is building a brand beyond the game
+[!] AI ผิดพลาด (HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60))
+  ตั้งเวลาโพสต์ 23:03
+  ✓ โพสต์แล้ว id=122212197290769030

@@ -360,7 +360,25 @@ def build_prompt(item, body, page_cfg):
 พาดหัว: {item['title']}
 เกริ่น: {item['summary']}
 เนื้อหา: {body}
-"""
+""" + extra_block(item)
+
+
+def extra_block(item):
+    """ข่าวอื่นที่เป็นบทสัมภาษณ์/เหตุการณ์เดียวกัน — ให้ AI รวมเป็นโพสต์เดียว"""
+    extras = (item.get("_extra") or [])[:3]
+    if not extras:
+        return ""
+    out = ["""
+=== ข่าวด้านล่างนี้เป็นบทสัมภาษณ์/เหตุการณ์เดียวกันจากสำนักอื่น ===
+ให้รวมทั้งหมดเป็น "โพสต์เดียว" เล่าให้ครบทุกประเด็นและคำพูดสำคัญ (ไม่ต้องซ้ำประเด็นที่เหมือนกัน)
+แคปชันยาวได้ถึงประมาณ 1500 ตัวอักษร พาดหัวให้สรุปภาพรวมของบทสัมภาษณ์/เหตุการณ์นี้"""]
+    for e in extras:
+        try:
+            body = fetch_article_text(e)[:1500]
+        except Exception:
+            body = ""
+        out.append(f"--- (จาก {e['source']}) ---\nพาดหัว: {e['title']}\nเกริ่น: {e['summary'][:600]}\nเนื้อหา: {body}")
+    return "\n".join(out) + "\n"
 
 
 def parse_json(text):
@@ -419,31 +437,61 @@ def ai_anthropic(prompt, cfg):
     return parse_json(r.json()["content"][0]["text"])
 
 
-def rank_items(items, page_cfg, cfg):
-    """ให้ AI ให้คะแนนความน่าสนใจของพาดหัว (1-10) ตามแนวเพจ ตัดข่าวคนสนใจน้อยทิ้ง แล้วเรียงข่าวแรงสุดขึ้นก่อน"""
+def rank_items(items, page_cfg, cfg, stories=None):
+    """ให้ AI ให้คะแนนความน่าสนใจของพาดหัว (1-10) ตามแนวเพจ ตัดข่าวคนสนใจน้อยทิ้ง แล้วเรียงข่าวแรงสุดขึ้นก่อน
+    และจับกลุ่มข่าวที่เป็น "บทสัมภาษณ์/แถลงข่าวของคนเดียวกันในเหตุการณ์เดียวกัน" ให้รวมเป็นโพสต์เดียว
+    (stories = เรื่องที่โพสต์ไปแล้วใน 36 ชม. {key: title} — ข่าวที่เป็นเรื่องเดิมจะไม่โพสต์ซ้ำ)"""
     focus = page_cfg.get("interest_focus")
+    stories = stories if stories is not None else {}
     if not focus or not items:
         return items
     cand = items[:60]
     lines = "\n".join(f"{n}. {i['title']}" for n, i in enumerate(cand))
+    done = "\n".join(f"- {k}: {t}" for k, t in stories.items()) or "(ยังไม่มี)"
     prompt = f"""คุณคือบรรณาธิการเพจ "{page_cfg['name']}" บน Facebook
 ให้คะแนนพาดหัวข่าวแต่ละข่าว 1-10 ว่าคนดูเพจนี้จะสนใจ กดอ่าน คอมเมนต์ แชร์ มากแค่ไหน
 แนวที่คนดูเพจนี้ชอบ (คะแนนสูง): {focus}
 แนวที่คนสนใจน้อย (คะแนนต่ำ 1-4): {page_cfg.get('low_interest', '')}
-ข่าวเรื่องเดียวกันซ้ำหลายสำนัก ให้คะแนนสูงแค่ข่าวเดียว ที่เหลือให้ 1
 
-ตอบเป็น JSON เท่านั้น: {{"scores": [{{"n": 0, "s": 7}}, ...]}} ครบทุกข่าว
+จับกลุ่มเรื่อง (k): ข่าวที่เป็นบทสัมภาษณ์/แถลงข่าว/คำพูดของ "คนเดียวกัน ในเหตุการณ์เดียวกัน"
+(เช่น มูรินโญ่แถลงข่าวก่อนเกมอาร์เซนอล หลายสำนักหยิบคนละประโยค = เรื่องเดียวกัน, จู๊ด เบลลิงแฮม ให้สัมภาษณ์หลังเกม = อีกเรื่อง)
+หรือข่าวเหตุการณ์เดียวกันเป๊ะจากหลายสำนัก ให้ใส่ k เป็นชื่อเรื่องภาษาอังกฤษสั้นๆ เหมือนกัน เช่น "mourinho-presser-pre-arsenal"
+ข่าวที่ไม่ซ้ำกับข่าวไหน ให้ k เป็น "" (คนเดียวกันแต่คนละเหตุการณ์/คนละวัน = คนละเรื่อง)
+เรื่องที่เพจโพสต์ไปแล้ว (ถ้าข่าวไหนเป็นเรื่องเดียวกับในนี้ ให้ใช้ k เดิมตรงตัว):
+{done}
+
+ตอบเป็น JSON เท่านั้น: {{"scores": [{{"n": 0, "s": 7, "k": ""}}, ...]}} ครบทุกข่าว
 
 พาดหัว:
 {lines}"""
     try:
         m = re.search(r"\{.*\}", ai_gemini(prompt, cfg, raw=True), re.S)
-        scores = {int(x["n"]): int(x["s"]) for x in json.loads(m.group(0))["scores"]}
+        data = json.loads(m.group(0))["scores"]
+        scores = {int(x["n"]): int(x["s"]) for x in data}
+        keys = {int(x["n"]): re.sub(r"[^a-z0-9-]", "", str(x.get("k") or "").lower())[:60] for x in data}
     except Exception as e:
         print(f"[!] ให้คะแนนข่าวไม่ได้ ({str(e)[:120]}) — ใช้ลำดับเดิม")
         return items
     floor = page_cfg.get("min_interest", 6)
     ranked = sorted(((scores.get(n, 0), n, i) for n, i in enumerate(cand)), key=lambda x: (-x[0], x[1]))
+    # รวมข่าวเรื่องเดียวกัน: ข่าวคะแนนสูงสุดเป็นตัวหลัก ที่เหลือแนบเป็นข้อมูลเสริม (ไม่โพสต์แยก)
+    groups, out = {}, []
+    for sc, n, i in ranked:
+        k = keys.get(n, "")
+        i["_story"] = k
+        if k and k in stories:
+            print(f"  ข้าม (เรื่องนี้โพสต์ไปแล้ว: {k}) {i['title'][:60]}")
+            continue
+        if k and k in groups:
+            groups[k].setdefault("_extra", []).append(i)
+            continue
+        if k:
+            groups[k] = i
+        out.append((sc, n, i))
+    for k, g in groups.items():
+        if g.get("_extra"):
+            print(f"  รวมเป็นโพสต์เดียว ({k}): {g['title'][:50]} + อีก {len(g['_extra'])} ข่าว")
+    ranked = out
     keep_items = [i for sc, n, i in ranked if sc >= floor]
     print(f"คัดข่าวตามความน่าสนใจ: ผ่าน {len(keep_items)}/{len(cand)} ข่าว (เกณฑ์ {floor}/10)")
     for sc, n, i in ranked[:5]:
@@ -957,7 +1005,11 @@ def main():
             if key not in seen_titles:
                 seen_titles.add(key)
                 unique.append(i)
-        unique = rank_items(unique, page, cfg)
+        now_ts = time.time()
+        stories = state.setdefault("stories", {}).setdefault(page_id, {})
+        for k in [k for k, v in stories.items() if now_ts - v.get("ts", 0) > 36 * 3600]:
+            del stories[k]
+        unique = rank_items(unique, page, cfg, {k: v.get("title", "") for k, v in stories.items()})
         todo = []
         if page.get("prefer_photo", True):
             # เลือกข่าวที่มีภาพก่อน (เช็กไม่เกิน 25 ข่าวล่าสุด) ถ้าไม่พอค่อยใช้การ์ดตัวหนังสือ
@@ -1023,9 +1075,12 @@ def main():
                 else:
                     res = post_link(page_id, token, message, item["link"])
                 print(f"  ✓ โพสต์แล้ว id={res.get('post_id') or res.get('id')}")
-                key = f"{page_id}|{item['id']}"
-                posted.add(key)
-                state["posted"].append(key)
+                for it in [item] + (item.get("_extra") or []):   # ข่าวที่รวมไว้ในโพสต์นี้ ไม่ต้องโพสต์แยกอีก
+                    key = f"{page_id}|{it['id']}"
+                    posted.add(key)
+                    state["posted"].append(key)
+                if item.get("_story"):
+                    stories[item["_story"]] = {"ts": time.time(), "title": item["title"][:100]}
                 daily[page_id] = daily.get(page_id, 0) + 1
                 save_state(state)
             except Exception as e:

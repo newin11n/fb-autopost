@@ -262,7 +262,7 @@ def photo_looks_good(im, item, page_cfg):
             wm = bool(v.get("watermark", False))
             item["_wm"] = wm
             ok = v.get("photo", True) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
-            if wm and page_cfg.get("photo_watermark") == "avoid":
+            if wm and page_cfg.get("photo_watermark") == "never":
                 ok = False
             if not ok:
                 print(f"  ข้ามภาพ (ภาพไม่ผ่าน: {v}) {item.get('title', '')[:50]}")
@@ -896,12 +896,14 @@ def main():
         if page.get("prefer_photo", True):
             # เลือกข่าวที่มีภาพก่อน (เช็กไม่เกิน 25 ข่าวล่าสุด) ถ้าไม่พอค่อยใช้การ์ดตัวหนังสือ
             checked = 0
-            prefer_wm = page.get("photo_watermark") == "prefer"
+            wm_mode = page.get("photo_watermark")      # prefer = เอาภาพมีลายน้ำก่อน | avoid = พยายามเลี่ยงภาพมีลายน้ำ
+            sort_wm = wm_mode in ("prefer", "avoid")
+            want = wm_mode == "prefer"
             limit = page.get("photo_check_limit", 40)
-            if prefer_wm:   # ดูเผื่อเพิ่ม เพื่อหาภาพที่มีลายน้ำสำนักข่าว แต่ไม่เกินรอบละ ~4 เท่าของโควตา
+            if sort_wm:   # ดูเผื่อเพิ่ม เพื่อหาภาพแบบที่ต้องการ แต่ไม่เกินรอบละ ~4 เท่าของโควตา
                 limit = min(limit, quota * 4 + 4)
             for i in unique:
-                good = [t for t in todo if t.get("_wm")] if prefer_wm else todo
+                good = [t for t in todo if bool(t.get("_wm")) == want] if sort_wm else todo
                 if len(good) >= quota or checked >= limit:
                     break
                 if i["google"]:
@@ -909,8 +911,8 @@ def main():
                 checked += 1
                 if get_photo(i, page_cfg=page) is not None:
                     todo.append(i)
-            if prefer_wm:   # ภาพมีลายน้ำขึ้นก่อน (ยังเรียงตามความน่าสนใจ) ไม่พอค่อยใช้ภาพไม่มีลายน้ำ
-                todo = ([t for t in todo if t.get("_wm")] + [t for t in todo if not t.get("_wm")])[:quota]
+            if sort_wm:   # ภาพแบบที่ต้องการขึ้นก่อน (ยังเรียงตามความน่าสนใจ) ไม่พอค่อยใช้อีกแบบ เพจจะได้ไม่ขาดโพสต์
+                todo = ([t for t in todo if bool(t.get("_wm")) == want] + [t for t in todo if bool(t.get("_wm")) != want])[:quota]
                 print(f"ภาพมีลายน้ำสำนักข่าว {sum(1 for t in todo if t.get('_wm'))}/{len(todo)} ข่าว")
             if page.get("allow_text_cards", True):
                 for i in unique:

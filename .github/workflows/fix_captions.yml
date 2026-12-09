@@ -8,6 +8,11 @@ on:
         description: "แก้โพสต์ตั้งแต่วันที่ (YYYY-MM-DD)"
         default: "2026-12-08"
         required: true
+      mode:
+        description: "แก้อะไร"
+        type: choice
+        options: [tags, captions]
+        default: tags
       dry:
         description: "ทดสอบก่อน ไม่แก้จริง"
         type: boolean
@@ -40,6 +45,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DRY_RUN: ${{ inputs.dry && '1' || '0' }}
+          MODE: ${{ inputs.mode }}
         shell: bash
         run: |
           set -o pipefail

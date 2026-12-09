@@ -53,9 +53,41 @@ def split_message(msg):
     return msg[:m.start()].strip(), m.group(1).strip(), m.group(2).strip()
 
 
+def edit(post_id, message, token):
+    r = requests.post(f"{a.GRAPH}/{post_id}", data={"message": message, "access_token": token}, timeout=60)
+    res = r.json()
+    time.sleep(3)
+    if res.get("success") or res.get("id"):
+        print("  ✓ แก้แล้ว")
+        return 1
+    print(f"  [!] แก้ไม่ได้: {(res.get('error') or {}).get('message', res)}")
+    return 0
+
+
+def ai_tags(text, cfg):
+    """ให้ AI เลือกแฮชแท็กตามเนื้อข่าว 3-5 อัน (ไม่แตะเนื้อข่าว)"""
+    prompt = (
+        'อ่านข่าวด้านล่าง แล้วเลือกแฮชแท็กที่เกี่ยวข้อง 3-5 อัน เช่น ชื่อคน ทีม องค์กร สถานที่ หรือประเด็นหลัก '
+        'ขึ้นต้นด้วย # เขียนติดกันไม่มีเว้นวรรค ใช้ภาษาไทยหรืออังกฤษตามที่คนไทยค้นหาจริง\n'
+        'ตอบเป็น JSON เท่านั้น: {"headline": "", "caption": "", "tags": ["#...", "#..."]}\n\n' + text[:3000])
+    for attempt in range(3):
+        try:
+            tags = []
+            for t in a.ai_gemini(prompt, cfg).get("tags") or []:
+                t = "#" + re.sub(r"[^\w\u0E00-\u0E7F]", "", a.fix_thai(str(t)).lstrip("#"))
+                if 2 < len(t) <= 40 and t.lower() not in [x.lower() for x in tags]:
+                    tags.append(t)
+            return tags[:5]
+        except Exception as e:
+            print(f"  [!] AI ผิดพลาด ({str(e)[:120]})")
+            time.sleep(10 * (attempt + 1))
+    return []
+
+
 def main():
     args = sys.argv[1:]
     dry = "--dry" in args or os.environ.get("DRY_RUN") == "1"
+    tags_only = "--tags" in args or os.environ.get("MODE") == "tags"
     since = args[args.index("--since") + 1] if "--since" in args else datetime.now(a.BKK).strftime("%Y-%m-%d")
     since_ts = int(datetime.strptime(since, "%Y-%m-%d").replace(tzinfo=a.BKK).timestamp())
     with open(os.path.join(BASE, "config.yaml"), encoding="utf-8") as f:
@@ -82,6 +114,25 @@ def main():
             if host(link) not in hosts:
                 continue                       # ลิงก์ไม่ได้มาจากแหล่งข่าว RSS ของระบบนี้ (เช่นการ์ดจาก X)
             total += 1
+            if tags_only:
+                page_tags = [t.lower() for t in page.get("hashtags") or []]
+                cur = re.findall(r"#\S+", p["message"][p["message"].index(link) + len(link):])
+                if any(t.lower() not in page_tags for t in cur):
+                    print(f"- ข้าม (มีแฮชแท็กข่าวแล้ว) {p['id']}")
+                    continue
+                new_tags = ai_tags(old, cfg)
+                if not new_tags:
+                    print(f"- ข้าม (AI เลือกแฮชแท็กไม่ได้) {p['id']}")
+                    continue
+                message = f"{old}\n\nที่มา: {source}\n{link}\n\n{a.hashtags(page, {'tags': new_tags})}"
+                print(f"[{p['id']}] {old.split(chr(10))[0][:60]}\n  + {' '.join(new_tags)}")
+                if dry:
+                    shown += 1
+                    if shown >= 5:
+                        break
+                    continue
+                fixed += edit(p["id"], message, token)
+                continue
             if len(old) >= MIN_OK:
                 print(f"- ข้าม (ยาวพออยู่แล้ว) {p['id']}")
                 continue
@@ -102,14 +153,7 @@ def main():
                 if shown >= 3:   # ทดสอบ: ดูตัวอย่างเพจละ 3 โพสต์พอ ไม่เปลืองโควตา AI
                     break
                 continue
-            r = requests.post(f"{a.GRAPH}/{p['id']}", data={"message": message, "access_token": token}, timeout=60)
-            res = r.json()
-            if res.get("success") or res.get("id"):
-                fixed += 1
-                print("  ✓ แก้แล้ว")
-            else:
-                print(f"  [!] แก้ไม่ได้: {(res.get('error') or {}).get('message', res)}")
-            time.sleep(3)
+            fixed += edit(p["id"], message, token)
     print(f"\nสรุป: โพสต์ข่าวที่เข้าข่าย {total} | แก้แล้ว {fixed}")
 
 

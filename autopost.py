@@ -830,6 +830,15 @@ def fit_photo(photo):
     return photo.resize((W, H), Image.LANCZOS).convert("RGBA")
 
 
+def fit_in_box(headline, font_path, max_w, max_lines, start, stop, line_k, max_h):
+    """เลือกขนาดตัวหนังสือที่ใหญ่สุด ที่พาดหัวทั้งก้อนสูงไม่เกิน max_h (ไม่ให้พาดหัวกินภาพ)"""
+    for st in range(start, stop - 1, -4):
+        f, lines, size = fit_headline(headline, font_path, max_w, max_lines, st, stop)
+        if len(lines) * int(size * line_k) <= max_h:
+            return f, lines, size
+    return f, lines, size
+
+
 def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None):
     """การ์ดข่าวบนภาพ แต่ละเพจคนละสไตล์ (card_style ใน config)
     thai_news: แบบเพจข่าวไทย — พาดหัวบนแถบดำทึบ คำสำคัญสีเหลือง แถบเหลืองข้าง ป้าย "ด่วน" สีแดง
@@ -856,8 +865,8 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
 
     if style == "thai_news":
         bx = z(20)
-        f, lines, size = fit_headline(headline, head_font, W - pad * 2 - bx * 2 - z(12), 3,
-                                      z(80 if tall else 60), z(46 if tall else 38))
+        f, lines, size = fit_in_box(headline, head_font, W - pad * 2 - bx * 2 - z(12), 3,
+                                    z(80 if tall else 56), z(46 if tall else 30), 1.55, int(H * (0.30 if tall else 0.26)))
         line_h = int(size * 1.55)
         bottom = z(100) if credit else z(54)
         text_top = H - bottom - len(lines) * line_h
@@ -878,12 +887,13 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
             draw_rich_line(d, (pad + z(12) + bx, text_top + n * line_h + line_h // 2), ln, f,
                            (255, 255, 255), (255, 204, 0), highlight, anchor="lm")
         if label == "BREAKING":                         # ป้าย "ด่วน" สีแดง เหนือพาดหัว
-            f_lb = ImageFont.truetype(tag_font, z(44))
+            th = z(70) if tall else z(54)
+            f_lb = ImageFont.truetype(tag_font, z(44) if tall else z(34))
             txt = "ข่าวด่วน"
             lw = int(f_lb.getlength(txt))
-            ly = text_top - z(78)
-            d.rectangle([pad, ly, pad + lw + z(44), ly + z(70)], fill=(225, 18, 30))
-            d.text((pad + z(22), ly + z(35)), txt, font=f_lb, fill=(255, 255, 255), anchor="lm")
+            ly = text_top - th - z(8)
+            d.rectangle([pad, ly, pad + lw + z(40), ly + th], fill=(225, 18, 30))
+            d.text((pad + z(20), ly + th // 2), txt, font=f_lb, fill=(255, 255, 255), anchor="lm")
         if credit:
             f_foot = ImageFont.truetype(os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf"), z(26))
             txt = f"ภาพ/ที่มา: {source}"
@@ -895,13 +905,15 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
             d.text((pad + z(12), H - z(53)), txt, font=f_foot, fill=(235, 235, 235), anchor="lm")
         paste_brand(img, page, pad, pad - z(16), z(54), S)
     else:
-        f, lines, size = fit_headline(headline, head_font, W - pad * 2, 4 if tall else 3,
-                                      z(84 if tall else 62), z(48 if tall else 38))
+        bar_h = (z(72) if tall else z(48)) if label else 0
+        # พาดหัว (+แถบป้าย) กินพื้นที่ไม่เกิน ~1/3 ของภาพ ภาพแนวนอนจะได้ไม่ถูกบังเกือบหมด
+        f, lines, size = fit_in_box(headline, head_font, W - pad * 2, 4 if tall else 3,
+                                    z(84 if tall else 62), z(48 if tall else 34), 1.42,
+                                    int(H * (0.32 if tall else 0.30)) - bar_h)
         line_h = int(size * 1.42)
-        text_top = H - z(58) - len(lines) * line_h
-        bar_h = z(72) if label else 0
+        text_top = H - z(58 if tall else 44) - len(lines) * line_h
         top = text_top - bar_h - z(20)
-        start = max(top - z(260 if tall else 150), 0)
+        start = max(top - z(260 if tall else 70), 0)
         for y in range(start, H):                        # เงาดำเข้มล่างภาพ ให้ตัวขาวเด่น
             a = 238 if y >= top + z(30) else int(238 * ((y - start) / max(top + z(30) - start, 1)) ** 1.3)
             sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
@@ -919,7 +931,7 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
             ly = text_top - bar_h - z(16)
             color, fg = ((225, 18, 30), (255, 255, 255)) if label == "BREAKING" else ((242, 193, 78), (12, 12, 12))
             d.rectangle([0, ly, W, ly + bar_h], fill=color)
-            f_lb = ImageFont.truetype(tag_font, z(42))
+            f_lb = ImageFont.truetype(tag_font, z(42) if tall else z(30))
             txt = "BREAKING NEWS" if label == "BREAKING" else "OFFICIAL"
             d.ellipse([pad, ly + bar_h // 2 - z(10), pad + z(20), ly + bar_h // 2 + z(10)], fill=fg)
             d.text((pad + z(36), ly + bar_h // 2), txt, font=f_lb, fill=fg, anchor="lm")

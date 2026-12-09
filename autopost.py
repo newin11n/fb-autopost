@@ -172,6 +172,15 @@ def fetch_article(item):
         for t in soup(["script", "style", "nav", "header", "footer", "aside"]):
             t.decompose()
         root = soup.find("article") or soup
+        imgs = []                       # ภาพอื่นในเนื้อข่าว (ไว้เลือกแทน ถ้าภาพหลักไม่เหมาะ)
+        for im in root.find_all("img"):
+            src = im.get("data-src") or im.get("data-lazy-src") or im.get("src") or ""
+            if im.get("srcset"):
+                src = im["srcset"].split(",")[-1].strip().split(" ")[0] or src
+            src = urllib.parse.urljoin(item["link"], src)
+            if src.startswith("http") and not re.search(r"logo|icon|avatar|banner|\.svg|\.gif|data:", src, re.I):
+                imgs.append(src)
+        item["_imgs"] = list(dict.fromkeys(imgs))[:6]
         paras = [p.get_text(" ", strip=True) for p in root.find_all("p")]
         text = " ".join(p for p in paras if len(p) > 40)
         item["_text"] = re.sub(r"\s+", " ", text)[:4000]
@@ -191,36 +200,58 @@ def bigger_url(u):
     return u
 
 
+def download_image(u, referer):
+    try:
+        r = requests.get(u, headers={**UA, "Referer": referer}, timeout=20)
+        r.raise_for_status()
+        return Image.open(io.BytesIO(r.content)).convert("RGB")
+    except Exception:
+        return None
+
+
 def get_photo(item, min_width=800, page_cfg=None):
-    """คืนภาพข่าว (PIL) ที่ใหญ่ที่สุดจาก RSS / og:image ถ้าไม่มีหรือเล็กเกินไป คืน None"""
+    """เลือกภาพข่าว (PIL): ภาพหลัก (og:image/RSS) ก่อน ถ้าไม่ผ่าน (เล็ก เบลอ พาดหัวจะบังหน้า ฯลฯ)
+    ลองภาพอื่นในเนื้อข่าวอีกไม่เกิน 3 ภาพ ไม่มีภาพที่เหมาะ คืน None"""
     if "_photo" in item:
         return item["_photo"]
     item["_photo"] = None
     if item.get("google"):
         return None
     fetch_article(item)
+    # ภาพหลัก: เอาขนาดใหญ่สุดจาก og:image / RSS
     urls = []
     for u in (item.get("_og"), item.get("media")):
         if u:
             urls += [bigger_url(u), u]
     best = None
     for u in dict.fromkeys(urls):
-        try:
-            r = requests.get(u, headers={**UA, "Referer": item["link"]}, timeout=20)
-            r.raise_for_status()
-            im = Image.open(io.BytesIO(r.content)).convert("RGB")
-            if best is None or im.width * im.height > best.width * best.height:
-                best = im
-            if best.width >= 1600:
-                break
-        except Exception:
+        im = download_image(u, item["link"])
+        if im is not None and (best is None or im.width * im.height > best.width * best.height):
+            best = im
+        if best is not None and best.width >= 1600:
+            break
+    cands = [best] if best is not None else []
+    seen = set(urls)
+    for u in item.get("_imgs") or []:
+        if len(cands) >= 4:
+            break
+        if u in seen or bigger_url(u) in seen:
             continue
-    if best is not None and best.width >= min_width and best.height >= 450:
-        r = best.width / best.height
+        seen.add(u)
+        im = download_image(bigger_url(u), item["link"]) or download_image(u, item["link"])
+        if im is not None:
+            cands.append(im)
+    for n, im in enumerate(cands):
+        if im.width < min_width or im.height < 450:
+            continue
+        r = im.width / im.height
         if not 0.5 <= r <= 2.4:
-            print(f"  ข้ามภาพ (สัดส่วนแปลก ภาพแบนเนอร์/ยาวเกิน) {item['title'][:50]}")
-        elif photo_looks_good(best, item, page_cfg or {}):
-            item["_photo"] = best
+            continue
+        if photo_looks_good(im, item, page_cfg or {}):
+            if n:
+                print(f"  ใช้ภาพอื่นในข่าว (ภาพที่ {n + 1}) แทนภาพหลัก")
+            item["_photo"] = im
+            break
     return item["_photo"]
 
 
@@ -243,7 +274,9 @@ def photo_looks_good(im, item, page_cfg):
 {"photo": true ถ้าเป็นภาพถ่ายจริง / false ถ้าเป็นกราฟิก โลโก้ อินโฟกราฟิก ภาพหน้าจอ หรือภาพปกที่ออกแบบมาแล้ว,
  "text_overlay": true ถ้ามีพาดหัว/ข้อความยาว/แบนเนอร์/กราฟิกตัวหนังสือใหญ่ทับอยู่บนภาพ (โลโก้สำนักข่าวที่มุมภาพ ตัวหนังสือบนเสื้อ ป้ายในฉาก ไม่นับ),
  "watermark": true ถ้ามีลายน้ำหรือโลโก้ของสำนักข่าว/ช่องทีวีอยู่บนภาพ (เช่น มุมภาพ),
- "score": 1-10 ความสวยและคมชัดของภาพ (เบลอ แตก มืด ภาพเล็กต่อกันหลายรูป = ต่ำ)}"""
+ "bottom_clear": true ถ้าช่วง 40% ล่างของภาพ (ที่จะวางพาดหัวทับ) ไม่มีใบหน้าคน และไม่ใช่จุดสำคัญของภาพ
+   (เช่น ท่าทางยิงประตู ฉลองประตู มือที่กำลังชี้/ชูถ้วย สีหน้า) — ถ้ามีแค่ลำตัว ขา พื้นสนาม ฉากหลัง โต๊ะ ถือว่า true,
+ "score": 1-10 ความสวยและคมชัดของภาพ และความเหมาะกับการเป็นภาพข่าวที่มีพาดหัว (เบลอ แตก มืด ภาพเล็กต่อกันหลายรูป ซูมไกลจนเห็นคนเล็กนิดเดียว = ต่ำ)}"""
     models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
     for model in models:
         try:
@@ -261,7 +294,8 @@ def photo_looks_good(im, item, page_cfg):
             v = json.loads(m.group(0))
             wm = bool(v.get("watermark", False))
             item["_wm"] = wm
-            ok = v.get("photo", True) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
+            ok = (v.get("photo", True) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
+                  and v.get("bottom_clear", True))
             if wm and page_cfg.get("photo_watermark") == "never":
                 ok = False
             if not ok:
@@ -1102,7 +1136,7 @@ def main():
             want = wm_mode == "prefer"
             limit = page.get("photo_check_limit", 40)
             if sort_wm:   # ดูเผื่อเพิ่ม เพื่อหาภาพแบบที่ต้องการ แต่ไม่เกินรอบละ ~4 เท่าของโควตา
-                limit = min(limit, quota * 4 + 4)
+                limit = min(limit, quota * 6 + 8)
             for i in unique:
                 good = [t for t in todo if bool(t.get("_wm")) == want] if sort_wm else todo
                 if len(good) >= quota or checked >= limit:

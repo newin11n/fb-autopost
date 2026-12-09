@@ -259,12 +259,34 @@ def get_photo(item, min_width=800, page_cfg=None):
         if photo_looks_good(im, item, page_cfg or {}):
             if n:
                 print(f"  ใช้ภาพอื่นในข่าว (ภาพที่ {n + 1}) แทนภาพหลัก")
+            if (page_cfg or {}).get("photo_crop") == "portrait":
+                im = portrait_crop(im, item)
             item["_photo"] = im
             break
     return item["_photo"]
 
 
 _CFG = None
+
+
+def portrait_crop(im, item):
+    """ภาพแนวนอน → ตัดเป็นแนวตั้ง 4:5 ให้คนในภาพอยู่กลาง (ใช้ตำแหน่งคนที่ AI บอก)
+    ถ้าคนกระจายกว้างเกินกรอบ (ภาพหมู่/ฉลองหลายคน) หรือ AI ไม่บอกตำแหน่ง → ใช้ภาพแนวนอนเดิม"""
+    W, H = im.size
+    if W / H <= 1.05 or not item.get("_subj"):
+        return im
+    a, b = item["_subj"]
+    cw = round(H * 0.8)
+    if (b - a) * W > cw * 0.95:
+        print("  คนในภาพกระจายกว้าง → ใช้ภาพแนวนอนเดิม")
+        return im
+    x = int((a + b) / 2 * W - cw / 2)
+    x = max(0, min(W - cw, x))
+    out = im.crop((x, 0, x + cw, H))
+    if out.width < 1080:                      # ภาพตัดแล้วเล็ก: ขยายให้คมพอบนมือถือ
+        out = out.resize((1080, round(1080 * out.height / out.width)), Image.LANCZOS)
+    print(f"  ตัดเป็นภาพแนวตั้ง 4:5 (คนอยู่ช่วง {a:.2f}-{b:.2f} ของภาพ)")
+    return out
 
 
 def photo_looks_good(im, item, page_cfg):
@@ -274,6 +296,7 @@ def photo_looks_good(im, item, page_cfg):
     if not os.environ.get("GEMINI_API_KEY"):
         return True
     _CFG = _CFG or load_config()
+    item.pop("_subj", None)
     small = im.copy()
     small.thumbnail((640, 640))
     buf = io.BytesIO()
@@ -283,6 +306,7 @@ def photo_looks_good(im, item, page_cfg):
 {"photo": true ถ้าเป็นภาพถ่ายจริง / false ถ้าเป็นกราฟิก โลโก้ อินโฟกราฟิก ภาพหน้าจอ หรือภาพปกที่ออกแบบมาแล้ว,
  "text_overlay": true ถ้ามีพาดหัว/ข้อความยาว/แบนเนอร์/กราฟิกตัวหนังสือใหญ่ทับอยู่บนภาพ (โลโก้สำนักข่าวที่มุมภาพ ตัวหนังสือบนเสื้อ ป้ายในฉาก ไม่นับ),
  "watermark": true ถ้ามีลายน้ำหรือโลโก้ของสำนักข่าว/ช่องทีวีอยู่บนภาพ (เช่น มุมภาพ),
+ "people_x": [ซ้าย, ขวา] ตัวเลข 0-1 = ขอบซ้ายสุดและขวาสุด (แนวนอน) ของบุคคลสำคัญ/แอ็กชันหลักทั้งหมดในภาพ รวมแขนขาที่กำลังทำท่า (0 = ซ้ายสุด, 1 = ขวาสุด) ถ้าไม่มีคนตอบ [0.3, 0.7],
  "face_bottom": ตัวเลข 0-1 = ตำแหน่งขอบล่างของ "ใบหน้าที่อยู่ต่ำที่สุด" ในภาพ วัดจากด้านบน (0 = บนสุด, 1 = ล่างสุด) ถ้าไม่มีใบหน้าเลยตอบ 0,
  "bottom_clear": true ถ้าช่วง 40% ล่างของภาพ (ที่จะวางพาดหัวทับ) ไม่มีใบหน้าคน และไม่ใช่จุดสำคัญของภาพ
    (เช่น ท่าทางยิงประตู ฉลองประตู มือที่กำลังชี้/ชูถ้วย สีหน้า) — ถ้ามีแค่ลำตัว ขา พื้นสนาม ฉากหลัง โต๊ะ ถือว่า true,
@@ -304,6 +328,12 @@ def photo_looks_good(im, item, page_cfg):
             v = json.loads(m.group(0))
             wm = bool(v.get("watermark", False))
             item["_wm"] = wm
+            try:
+                a, b = (float(x) for x in v.get("people_x") or [])
+                if 0 <= a < b <= 1:
+                    item["_subj"] = (a, b)
+            except Exception:
+                pass
             ok = (v.get("photo", True) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
                   and v.get("bottom_clear", True) and float(v.get("face_bottom") or 0) <= 0.58)
             if wm and page_cfg.get("photo_watermark") == "never":

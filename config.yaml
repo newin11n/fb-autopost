@@ -81,6 +81,7 @@ pages:
     name: "วินดิสต้า - windista"
     # การ์ดข่าว: ใช้ภาพตามสัดส่วนเดิม พาดหัวทับด้านล่างภาพ ไม่ใส่ที่มาของภาพ
     card_style: football      # การ์ดแบบเพจบอลต่างประเทศ: เงาดำเข้ม คำสำคัญสีทอง แถบ BREAKING NEWS แดงเต็มกว้าง
+    photo_crop: portrait        # ภาพแนวนอน → ตัดเป็น 4:5 ให้คนอยู่กลาง
     labels: true              # ป้าย BREAKING / OFFICIAL บนการ์ดข่าวด่วน/ประกาศทางการ (AI เป็นคนเลือก)
     prefer_photo: true
     allow_text_cards: false   # โพสต์เฉพาะข่าวที่มีรูป

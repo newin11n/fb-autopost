@@ -2,47 +2,40 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 33/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~36 โพสต์ → รอบนี้โพสต์ 3
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: PPTV (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่อง 3 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Sanook (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Thai PBS (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: TNN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เนชั่นทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: workpoint TODAY (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: กรุงเทพธุรกิจ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abangkokbiznews.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่องวัน31 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: แนวหน้า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-ข่าวใหม่ 149 ข่าว | วันนี้โพสต์แล้ว 25 | รอบนี้จะโพสต์ 3
+บนเพจวันนี้มีแล้ว 40/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 2
+คัดข่าวตามความน่าสนใจ: ผ่าน 28/60 ข่าว (เกณฑ์ 6/10)
+  9/10 หวิดปะทะรอบใหม่! ทหารไทยเผชิญหน้าเขมร
+  9/10 "โรม" โต้ "อนุทิน" ตัดสินใจพลาดที่ยกมือให้โจรเป็นนายกฯ | จับข่าวคุย | 
+  9/10 วิธีคำนวณบำนาญสูตร CARE ประกันสังคม ม.33 ม.39 เริ่มใช้ 1 ก.ย. 70
+  9/10 พิทักษ์เดช โชว์ยันต์ไล่หนู ชูนิ้วโป้งคว่ำ กลางสภา ชี้หมดศรัทธา ลั่น ยั
+  9/10 อภิสิทธิ์ ขย่มเขากระโดง ท้าทายอำนาจตุลาการมาก
+ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 28 | รอบนี้จะโพสต์ 2
 
-[1] ไทยโพสต์: นายกฯ จี้ ‘สส.กังฟู’ รับผิดชอบ ชี้อภิปรายความเท็จมากกว่าความจริง ย้ำสัมพันธ์กัมพูชาไร้ปัญหา
-  ตั้งเวลาโพสต์ 16:30
-  ✓ โพสต์แล้ว id=1015819881596450
+[1] มติชน: พิทักษ์เดช โชว์ยันต์ไล่หนู ชูนิ้วโป้งคว่ำ กลางสภา ชี้หมดศรัทธา ลั่น ยักหายควายจะงอกปอกลอกประเทศ
+[!] AI ผิดพลาด (HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60))
+[!] AI ผิดพลาด (HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60))
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"A-brMDr68qPm3DSndRtcDh)
+  ตั้งเวลาโพสต์ 17:29
+  ✓ โพสต์แล้ว id=533904023765526_1015871201591318
 
-[2] ประชาชาติธุรกิจ: ‘อนุทิน’ ไฟเขียว ภท. สอบกลับ ‘ขบวนการสีแสด’ โยงฮั้ว สว.สีส้ม
-  ตั้งเวลาโพสต์ 16:45
-  ✓ โพสต์แล้ว id=1015819964929775
-
-[3] ไทยโพสต์: ‘คลัง’ เร่งเครื่องปฏิรูประบบสวัสดิการรัฐ คาดปี70ลุยเก็บข้อมูลรายได้เข้าระบบNIT
-  ตั้งเวลาโพสต์ 17:00
-  ✓ โพสต์แล้ว id=1015820031596435
+[2] มติชน: แก้วตา แฮชแท็กแรง ‘ไอ้กระจอก’ ท้า ปชน. อยากแก้ประกันสังคมนอกระบบ ก็ชนะเป็นนายก
+  ตั้งเวลาโพสต์ 17:51
+  ✓ โพสต์แล้ว id=1015871368257968
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 20/26 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~19 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: ESPN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aespn.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Sky Sports (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Askysports.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 1
+บนเพจวันนี้มีแล้ว 21/26 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: Relevo (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Sky Sports (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Askysports.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+คัดข่าวตามความน่าสนใจ: ผ่าน 35/56 ข่าว (เกณฑ์ 4/10)
+  9/10 Mourinho points his finger and delivers a fiery final message before A
+  8/10 เรอัล มาดริด รั้งเอ็นดริคไว้ แม้มีข่าวอยากย้ายเดือนมกราคม
+  8/10 Arteta, con MARCA: "Perder la final de la pasada Champions me dejó toc
+  8/10 Vinicius Jr, Real Madrid and Arsenal: Who got better deal after summer
+  8/10 "อาร์เตต้า" พูดถึง "มูรินโญ่" กับเรื่องเมื่อตอนอายุ 15 ปี ก่อน "อาร์เซ
+ข่าวใหม่ 35 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 1
 
-[1] Marca: David Raya, la resistencia española
-  ตั้งเวลาโพสต์ 16:32
-  ✓ โพสต์แล้ว id=122212164182769030
+[1] Marca: Arteta, con MARCA: "Perder la final de la pasada Champions me dejó tocado"
+  ตั้งเวลาโพสต์ 17:32
+  ✓ โพสต์แล้ว id=122212169912769030

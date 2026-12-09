@@ -38,14 +38,18 @@ jobs:
           FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python autopost.py
+        shell: bash
+        run: |
+          set -o pipefail
+          # เก็บ log ของรอบล่าสุดไว้ในรีโป (ปิดรหัสทุกชนิดก่อน) จะได้ดูย้อนหลังได้โดยไม่ต้องล็อกอิน
+          python -u autopost.py 2>&1 | sed -E 's/(access_token=)[^&" ]+/\1***/g; s/EAA[A-Za-z0-9]{20,}/***/g; s/AIza[0-9A-Za-z_-]{20,}/***/g; s/sk-ant-[0-9A-Za-z_-]+/***/g' | tee run_log.txt
 
       - name: Save posted list
         if: always()
         run: |
           git config user.name "autopost-bot"
           git config user.email "autopost-bot@users.noreply.github.com"
-          git add posted.json
+          git add posted.json run_log.txt 2>/dev/null || git add posted.json
           git diff --cached --quiet && exit 0
           git commit -m "update posted list"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

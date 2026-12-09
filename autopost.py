@@ -322,7 +322,7 @@ def parse_json(text):
             "label": label if label in ("OFFICIAL", "BREAKING") else "", "tags": tags[:5]}
 
 
-def ai_gemini(prompt, cfg):
+def ai_gemini(prompt, cfg, raw=False):
     models = [cfg.get("gemini_model", "gemini-3.5-flash-lite")] + list(cfg.get("gemini_fallback_models") or [])
     last = ""
     for model in models:  # ถ้าโมเดลแรกคนใช้เยอะ (503/429) ลองโมเดลสำรอง
@@ -336,7 +336,8 @@ def ai_gemini(prompt, cfg):
             timeout=60,
         )
         if r.status_code == 200:
-            return parse_json(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+            text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            return text if raw else parse_json(text)
         last = f"Gemini {model} {r.status_code}: {r.text[:150]}"
         if r.status_code not in (404, 429, 500, 503):
             break
@@ -361,6 +362,38 @@ def ai_anthropic(prompt, cfg):
     if r.status_code != 200:
         raise RuntimeError(f"Anthropic {r.status_code}: {r.text[:300]}")
     return parse_json(r.json()["content"][0]["text"])
+
+
+def rank_items(items, page_cfg, cfg):
+    """ให้ AI ให้คะแนนความน่าสนใจของพาดหัว (1-10) ตามแนวเพจ ตัดข่าวคนสนใจน้อยทิ้ง แล้วเรียงข่าวแรงสุดขึ้นก่อน"""
+    focus = page_cfg.get("interest_focus")
+    if not focus or not items:
+        return items
+    cand = items[:60]
+    lines = "\n".join(f"{n}. {i['title']}" for n, i in enumerate(cand))
+    prompt = f"""คุณคือบรรณาธิการเพจ "{page_cfg['name']}" บน Facebook
+ให้คะแนนพาดหัวข่าวแต่ละข่าว 1-10 ว่าคนดูเพจนี้จะสนใจ กดอ่าน คอมเมนต์ แชร์ มากแค่ไหน
+แนวที่คนดูเพจนี้ชอบ (คะแนนสูง): {focus}
+แนวที่คนสนใจน้อย (คะแนนต่ำ 1-4): {page_cfg.get('low_interest', '')}
+ข่าวเรื่องเดียวกันซ้ำหลายสำนัก ให้คะแนนสูงแค่ข่าวเดียว ที่เหลือให้ 1
+
+ตอบเป็น JSON เท่านั้น: {{"scores": [{{"n": 0, "s": 7}}, ...]}} ครบทุกข่าว
+
+พาดหัว:
+{lines}"""
+    try:
+        m = re.search(r"\{.*\}", ai_gemini(prompt, cfg, raw=True), re.S)
+        scores = {int(x["n"]): int(x["s"]) for x in json.loads(m.group(0))["scores"]}
+    except Exception as e:
+        print(f"[!] ให้คะแนนข่าวไม่ได้ ({str(e)[:120]}) — ใช้ลำดับเดิม")
+        return items
+    floor = page_cfg.get("min_interest", 6)
+    ranked = sorted(((scores.get(n, 0), n, i) for n, i in enumerate(cand)), key=lambda x: (-x[0], x[1]))
+    keep_items = [i for sc, n, i in ranked if sc >= floor]
+    print(f"คัดข่าวตามความน่าสนใจ: ผ่าน {len(keep_items)}/{len(cand)} ข่าว (เกณฑ์ {floor}/10)")
+    for sc, n, i in ranked[:5]:
+        print(f"  {sc}/10 {i['title'][:70]}")
+    return keep_items
 
 
 def hashtags(page_cfg, post):
@@ -814,6 +847,7 @@ def main():
             if key not in seen_titles:
                 seen_titles.add(key)
                 unique.append(i)
+        unique = rank_items(unique, page, cfg)
         todo = []
         if page.get("prefer_photo", True):
             # เลือกข่าวที่มีภาพก่อน (เช็กไม่เกิน 25 ข่าวล่าสุด) ถ้าไม่พอค่อยใช้การ์ดตัวหนังสือ

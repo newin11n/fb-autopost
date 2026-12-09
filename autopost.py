@@ -409,6 +409,14 @@ def fix_thai(text):
     return re.sub(r"([\u0E48-\u0E4B])[\u0E48-\u0E4B]+", r"\1", text)   # วรรณยุกต์ซ้อนกัน เหลือตัวแรก
 
 
+LABEL_HELP = ("OFFICIAL ถ้าเป็นประกาศทางการจากสโมสร/องค์กร | BREAKING ถ้าเป็นข่าวด่วนสำคัญมาก "
+              "(เจ็บหนัก ปลดโค้ช ดีลจบ ผลตัดสินสำคัญ) | เว้นว่าง ถ้าเป็นข่าวทั่วไป ข่าวลือ หรือบทวิเคราะห์")
+LABEL_HELP_X = ("เลือก 1 คำ: OFFICIAL = ประกาศทางการ | BREAKING = ข่าวด่วนสำคัญมาก (เจ็บหนัก ปลดโค้ช ดีลจบ) | "
+                "REPORT = ข่าวจากสื่อ/ข่าววงใน | RUMOR = ข่าวลือซื้อขาย | STAT = ข่าวสถิติ/ตัวเลข | "
+                "QUOTE = บทสัมภาษณ์/คำพูด | MATCH = ข่าวเกี่ยวกับนัดแข่ง (พรีวิว ผล รายชื่อ)")
+CARD_LABELS = ("OFFICIAL", "BREAKING", "REPORT", "RUMOR", "STAT", "QUOTE", "MATCH")
+
+
 def build_prompt(item, body, page_cfg):
     found = names_in(f"{item['title']} {item['summary']} {body}")
     names_block = ""
@@ -426,11 +434,11 @@ def build_prompt(item, body, page_cfg):
 สไตล์ของเพจ: {page_cfg.get('writing_style', '')}
 
 ให้ตอบเป็น JSON เท่านั้น รูปแบบ:
-{{"headline": "พาดหัวภาษาไทยสั้น ไม่เกิน 60 ตัวอักษร สำหรับใส่บนภาพ (ห้ามมีอีโมจิ) เว้นวรรคระหว่างวลีแบบพาดหัวข่าวไทย เช่น 'เอ็มบัปเป้ซัดเบิ้ล เรอัล มาดริด ถล่มอาร์เซนอล' (ระบบจะขึ้นบรรทัดใหม่ตรงเว้นวรรค)",
+{{"headline": "พาดหัวภาษาไทยสั้น ไม่เกิน {page_cfg.get('headline_max', 60)} ตัวอักษร สำหรับใส่บนภาพ (ห้ามมีอีโมจิ) เว้นวรรคระหว่างวลีแบบพาดหัวข่าวไทย เช่น 'เอ็มบัปเป้ซัดเบิ้ล เรอัล มาดริด ถล่มอาร์เซนอล' (ระบบจะขึ้นบรรทัดใหม่ตรงเว้นวรรค)",
   "caption": "เนื้อข่าวฉบับเต็มสำหรับแคปชัน ให้คนอ่านจบในโพสต์โดยไม่ต้องกดลิงก์: บรรทัดแรกเป็นพาดหัวนำ 1 บรรทัด (มีอีโมจิ 1 ตัว) เว้นบรรทัด แล้วเล่าเนื้อหาข่าว 2-4 ย่อหน้าสั้น ครอบคลุม ใคร ทำอะไร ที่ไหน เมื่อไร เพราะอะไร ตัวเลข/คำพูดสำคัญ และความเป็นมาที่อยู่ในข่าว ยาวประมาณ 400-900 ตัวอักษร (ถ้าต้นฉบับมีข้อมูลน้อย เขียนเท่าที่มี ห้ามเติมเอง) ไม่ต้องใส่แฮชแท็กและลิงก์",
   "tags": ["แฮชแท็กที่เกี่ยวกับข่าวนี้ 3-5 อัน เช่น ชื่อคน ทีม องค์กร สถานที่ หรือประเด็นหลัก ขึ้นต้นด้วย # เขียนติดกันไม่มีเว้นวรรค ใช้ภาษาไทยหรืออังกฤษตามที่คนไทยค้นหาจริง เช่น #เอ็มบัปเป้ #UCL #ราคาน้ำมัน"],
   "highlight": ["คำสำคัญ 1-2 คำที่ต้องเด่นที่สุดในพาดหัว (ต้องเป็นคำที่อยู่ในพาดหัวตรงตัว เช่น ชื่อคน หรือคำแรงๆ) จะทำเป็นสีเด่นบนภาพ"],
-  "label": "OFFICIAL ถ้าเป็นประกาศทางการจากสโมสร/องค์กร | BREAKING ถ้าเป็นข่าวด่วนสำคัญมาก (เจ็บหนัก ปลดโค้ช ดีลจบ ผลตัดสินสำคัญ) | เว้นว่าง ถ้าเป็นข่าวทั่วไป ข่าวลือ หรือบทวิเคราะห์"}}
+  "label": "{LABEL_HELP_X if page_cfg.get('card_style') == 'windista_x' else LABEL_HELP}"}}
 
 --- ข่าวต้นฉบับ (จาก {item['source']}) ---
 พาดหัว: {item['title']}
@@ -467,7 +475,7 @@ def parse_json(text):
         if 2 < len(t) <= 40 and t.lower().replace("_", "") not in [x.lower().replace("_", "") for x in tags]:
             tags.append(t)
     return {"headline": data["headline"].strip(), "caption": data["caption"].strip(),
-            "label": label if label in ("OFFICIAL", "BREAKING") else "", "tags": tags[:5],
+            "label": label if label in CARD_LABELS else "", "tags": tags[:5],
             "highlight": [str(h).strip() for h in (data.get("highlight") or []) if str(h).strip()][:2]}
 
 
@@ -906,7 +914,7 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
     tall = H / W >= 1.0
     style = page.get("card_style", "football")
     label = (label or "").strip().upper()
-    if not page.get("labels", False) or label not in ("BREAKING", "OFFICIAL"):
+    if not page.get("labels", False) or label not in (CARD_LABELS if style == "windista_x" else ("BREAKING", "OFFICIAL")):
         label = ""
     credit = page.get("photo_credit", False)
 
@@ -915,7 +923,39 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
     for y in range(0, z(140)):                         # เงาบางๆ ด้านบนให้โลโก้เพจอ่านชัด
         sd.line([(0, y), (W, y)], fill=(0, 0, 0, int(90 * (1 - y / z(140)))))
 
-    if style == "thai_news":
+    if style == "windista_x":
+        # แบบการ์ด X ที่ผู้ใช้ชอบ: พาดหัวตัวใหญ่กึ่งกลาง ป้ายเหลืองมน (REPORT/STAT/...) คำสำคัญสีแดง เงาดำล่างภาพ
+        semi = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")
+        pill_h = z(64) if label else 0
+        f, lines, size = fit_in_box(headline, semi, W - z(80) * 2, 3,
+                                    z(108 if tall else 74), z(60 if tall else 40), 1.22,
+                                    int(H * (0.34 if tall else 0.32)) - pill_h)
+        line_h = int(size * 1.22)
+        text_top = H - z(70 if tall else 48) - len(lines) * line_h
+        top = text_top - (pill_h + z(22) if label else 0) - z(20)
+        start = max(top - z(300 if tall else 90), 0)
+        for y in range(start, H):                        # เงาดำล่างภาพ
+            a = 225 if y >= top + z(40) else int(225 * ((y - start) / max(top + z(40) - start, 1)) ** 1.4)
+            sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
+        img = Image.alpha_composite(img, shade)
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(glow)
+        for n, ln in enumerate(lines):
+            gd.text(((W - f.getlength(ln)) / 2, text_top + n * line_h + z(5)), ln, font=f, fill=(0, 0, 0, 255))
+        img = Image.alpha_composite(img, glow.filter(ImageFilter.GaussianBlur(z(12))))
+        d = ImageDraw.Draw(img)
+        for n, ln in enumerate(lines):
+            draw_rich_line(d, ((W - f.getlength(ln)) / 2, text_top + n * line_h), ln, f,
+                           (255, 255, 255), (255, 30, 30), highlight)
+        if label:
+            f_lb = ImageFont.truetype(semi, z(38))
+            lw = int(f_lb.getlength(label)) + z(52)
+            lx, ly = (W - lw) // 2, text_top - pill_h - z(22)
+            bg, fg = ((225, 18, 30), (255, 255, 255)) if label == "BREAKING" else ((255, 230, 0), (17, 17, 17))
+            d.rounded_rectangle([lx, ly, lx + lw, ly + pill_h], radius=z(12), fill=bg)
+            d.text((W // 2, ly + pill_h // 2), label, font=f_lb, fill=fg, anchor="mm")
+        paste_brand(img, page, pad, pad - z(16), z(54), S)
+    elif style == "thai_news":
         bx = z(20)
         f, lines, size = fit_in_box(headline, head_font, W - pad * 2 - bx * 2 - z(12), 3,
                                     z(80 if tall else 56), z(46 if tall else 30), 1.55, int(H * (0.30 if tall else 0.26)))

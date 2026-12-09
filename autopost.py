@@ -204,7 +204,12 @@ def download_image(u, referer):
     try:
         r = requests.get(u, headers={**UA, "Referer": referer}, timeout=20)
         r.raise_for_status()
-        return Image.open(io.BytesIO(r.content)).convert("RGB")
+        im = Image.open(io.BytesIO(r.content))
+        im.draft("RGB", (3000, 3000))          # ภาพใหญ่มาก (8000px) โหลดแบบย่อ เร็วขึ้น
+        im = im.convert("RGB")
+        if im.width > 3000:
+            im.thumbnail((3000, 3000))
+        return im
     except Exception:
         return None
 
@@ -230,18 +235,22 @@ def get_photo(item, min_width=800, page_cfg=None):
             best = im
         if best is not None and best.width >= 1600:
             break
-    cands = [best] if best is not None else []
-    seen = set(urls)
-    for u in item.get("_imgs") or []:
-        if len(cands) >= 4:
-            break
-        if u in seen or bigger_url(u) in seen:
-            continue
-        seen.add(u)
-        im = download_image(bigger_url(u), item["link"]) or download_image(u, item["link"])
-        if im is not None:
-            cands.append(im)
-    for n, im in enumerate(cands):
+    def candidates():            # ดาวน์โหลดภาพสำรองในข่าวทีละภาพ เฉพาะเมื่อภาพก่อนหน้าไม่ผ่าน
+        if best is not None:
+            yield best
+        seen, n = set(urls), 0
+        for u in item.get("_imgs") or []:
+            if n >= 3:
+                return
+            if u in seen or bigger_url(u) in seen:
+                continue
+            seen.add(u)
+            im = download_image(bigger_url(u), item["link"]) or download_image(u, item["link"])
+            if im is not None:
+                n += 1
+                yield im
+
+    for n, im in enumerate(candidates()):
         if im.width < min_width or im.height < 450:
             continue
         r = im.width / im.height
@@ -503,13 +512,23 @@ def rank_items(items, page_cfg, cfg, stories=None):
 พาดหัว:
 {lines}"""
     try:
-        m = re.search(r"\{.*\}", ai_gemini(prompt, cfg, raw=True), re.S)
+        for attempt in range(3):      # AI คนใช้เยอะ (503) ลองใหม่ ไม่งั้นข่าวไม่ผ่านคัดจะหลุดไปโพสต์
+            try:
+                text = ai_gemini(prompt, cfg, raw=True)
+                break
+            except Exception as e:
+                if attempt == 2:
+                    raise
+                print(f"  (ให้คะแนนข่าวไม่ได้ ลองใหม่: {str(e)[:60]})")
+                time.sleep(20 * (attempt + 1))
+        m = re.search(r"\{.*\}", text, re.S)
         data = json.loads(m.group(0))["scores"]
         scores = {int(x["n"]): int(x["s"]) for x in data}
         keys = {int(x["n"]): re.sub(r"[^a-z0-9-]", "", str(x.get("k") or "").lower())[:60] for x in data}
     except Exception as e:
-        print(f"[!] ให้คะแนนข่าวไม่ได้ ({str(e)[:120]}) — ใช้ลำดับเดิม")
-        return items
+        # AI ใช้ไม่ได้จริงๆ: ข้ามรอบนี้ไปก่อน ดีกว่าโพสต์ข่าวที่ไม่ผ่านการคัด (รอบหน้าค่อยไล่ตามเป้า)
+        print(f"[!] ให้คะแนนข่าวไม่ได้ ({str(e)[:120]}) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด")
+        return []
     floor = page_cfg.get("min_interest", 6)
     ranked = sorted(((scores.get(n, 0), n, i) for n, i in enumerate(cand)), key=lambda x: (-x[0], x[1]))
     # รวมข่าวเรื่องเดียวกัน: ข่าวคะแนนสูงสุดเป็นตัวหลัก ที่เหลือแนบเป็นข้อมูลเสริม (ไม่โพสต์แยก)

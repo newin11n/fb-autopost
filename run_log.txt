@@ -5,28 +5,6 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 15/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 2
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: athletic-bilbao-real-madrid-dispute) Athletic’s harsh attack on Real Madrid: "Greatness is not me
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: fabregas-joan-martinez-la-fabrica) เรอัล มาดริด และ เชลซี เปิดศึกแย่งตัวกองหลังดาวรุ่งจาก โคโม!
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-build-up-arsenal) "อาร์เตต้า" พูดถึง "มูรินโญ่" กับเรื่องเมื่อตอนอายุ 15 ปี ก่
-  รวมเป็นโพสต์เดียว (mourinho-presser-pre-arsenal): Mourinho points his finger and delivers a fiery fi + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (arsenal-real-madrid-lineups): CONFIRMED lineups: Arsenal vs Real Madrid, 2026 Ch + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 20/42 ข่าว (เกณฑ์ 4/10)
-  9/10 Mourinho deja a Vinicius en el banquillo ante el Arsenal
-  9/10 Mourinho points his finger and delivers a fiery final message before A
-  8/10 เรอัล มาดริด เสมอ แอธเลติก บิลเบา 1-1 ตามจ่าฝูงห่าง 8 แต้ม
-  8/10 เรอัล มาดริด รั้งเอ็นดริคไว้ แม้มีข่าวอยากย้ายเดือนมกราคม
-  7/10 Davor Suker analyzes the clash between his old clubs: “There’s so much
-  คนในภาพกระจายกว้าง → ใช้ภาพแนวนอนเดิม
-  คนในภาพกระจายกว้าง → ใช้ภาพแนวนอนเดิม
-ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 2
-
-[1] Mundo Deportivo: Mourinho deja a Vinicius en el banquillo ante el Arsenal
-  ตั้งเวลาโพสต์ 02:28
-  ✓ โพสต์แล้ว id=122212218086769030
-
-[2] Managing Madrid: CONFIRMED lineups: Arsenal vs Real Madrid, 2026 Champions League
-  ตั้งเวลาโพสต์ 02:50
-  ✓ โพสต์แล้ว id=122212218140769030
+บนเพจวันนี้มีแล้ว 42/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 0
+ครบโควตาวันนี้แล้ว

@@ -350,7 +350,7 @@ def build_prompt(item, body, page_cfg):
 สไตล์ของเพจ: {page_cfg.get('writing_style', '')}
 
 ให้ตอบเป็น JSON เท่านั้น รูปแบบ:
-{{"headline": "พาดหัวภาษาไทยสั้น ไม่เกิน 60 ตัวอักษร สำหรับใส่บนภาพ (ห้ามมีอีโมจิ)",
+{{"headline": "พาดหัวภาษาไทยสั้น ไม่เกิน 60 ตัวอักษร สำหรับใส่บนภาพ (ห้ามมีอีโมจิ) เว้นวรรคระหว่างวลีแบบพาดหัวข่าวไทย เช่น 'เอ็มบัปเป้ซัดเบิ้ล เรอัล มาดริด ถล่มอาร์เซนอล' (ระบบจะขึ้นบรรทัดใหม่ตรงเว้นวรรค)",
   "caption": "เนื้อข่าวฉบับเต็มสำหรับแคปชัน ให้คนอ่านจบในโพสต์โดยไม่ต้องกดลิงก์: บรรทัดแรกเป็นพาดหัวนำ 1 บรรทัด (มีอีโมจิ 1 ตัว) เว้นบรรทัด แล้วเล่าเนื้อหาข่าว 2-4 ย่อหน้าสั้น ครอบคลุม ใคร ทำอะไร ที่ไหน เมื่อไร เพราะอะไร ตัวเลข/คำพูดสำคัญ และความเป็นมาที่อยู่ในข่าว ยาวประมาณ 400-900 ตัวอักษร (ถ้าต้นฉบับมีข้อมูลน้อย เขียนเท่าที่มี ห้ามเติมเอง) ไม่ต้องใส่แฮชแท็กและลิงก์",
   "tags": ["แฮชแท็กที่เกี่ยวกับข่าวนี้ 3-5 อัน เช่น ชื่อคน ทีม องค์กร สถานที่ หรือประเด็นหลัก ขึ้นต้นด้วย # เขียนติดกันไม่มีเว้นวรรค ใช้ภาษาไทยหรืออังกฤษตามที่คนไทยค้นหาจริง เช่น #เอ็มบัปเป้ #UCL #ราคาน้ำมัน"],
   "highlight": ["คำสำคัญ 1-2 คำที่ต้องเด่นที่สุดในพาดหัว (ต้องเป็นคำที่อยู่ในพาดหัวตรงตัว เช่น ชื่อคน หรือคำแรงๆ) จะทำเป็นสีเด่นบนภาพ"],
@@ -539,11 +539,62 @@ def write_post(item, cfg, page_cfg):
 
 # ---------------- การ์ดภาพ ----------------
 
+_TOK = None
+
+
+def _tok_setup():
+    """พจนานุกรมตัดคำ = คำไทยมาตรฐาน + ชื่อเฉพาะใน thai_names.yaml (ชื่อนักเตะ/ทีม/สนาม จะได้ไม่ถูกหั่นกลางคำ)"""
+    global _TOK
+    if _TOK is None:
+        from pythainlp.corpus.common import thai_words
+        from pythainlp.util import dict_trie
+        names = {v for v in glossary()[0].values() if isinstance(v, str)}
+        names |= {"เรอัล มาดริด", "ราชันชุดขาว", "แชมเปียนส์ลีก", "ลาลีกา", "พรีเมียร์ลีก", "แอสซิสต์", "นายกฯ"}
+        words = set(thai_words())
+        for n in names:
+            words.add(n.replace(" ", ""))
+            words.update(n.split())
+        multi = sorted((n for n in names if " " in n), key=len, reverse=True)
+        _TOK = (dict_trie(words), words, multi)
+    return _TOK
+
+
 def tokenize(text):
-    """ตัดคำภาษาไทยเพื่อขึ้นบรรทัดใหม่ได้สวย"""
+    """ตัดคำภาษาไทยเพื่อขึ้นบรรทัดใหม่ได้สวย: ไม่หั่นกลางคำ และชื่อหลายคำ (เช่น เรอัล มาดริด) อยู่บรรทัดเดียวกัน"""
     try:
         from pythainlp.tokenize import word_tokenize
-        return word_tokenize(text, engine="newmm", keep_whitespace=True)
+        trie, words, multi = _tok_setup()
+        # ชื่อหลายคำ: แทนช่องว่างในชื่อด้วยอักษรพิเศษชั่วคราว ให้ถือเป็นก้อนเดียว
+        keep = {}
+        for n in multi:
+            if n in text:
+                ph = n.replace(" ", "\u2060")
+                keep[ph] = n
+                text = text.replace(n, ph)
+        toks = []
+        for part in re.split(r"(\s+)", text):
+            if not part:
+                continue
+            if part.isspace() or "\u2060" in part and part in keep:
+                toks.append(part)
+                continue
+            for ph in keep:       # ชื่อหลายคำที่ติดกับคำอื่น
+                part = part.replace(ph, f"\x00{ph}\x00")
+            for chunk in part.split("\x00"):
+                if not chunk:
+                    continue
+                if chunk in keep:
+                    toks.append(chunk)
+                    continue
+                prev_unknown = False
+                for t in word_tokenize(chunk, custom_dict=trie, engine="newmm", keep_whitespace=True):
+                    unknown = bool(re.fullmatch(r"[\u0E00-\u0E7F]+", t)) and t not in words
+                    if unknown and prev_unknown and toks:
+                        toks[-1] += t        # คำทับศัพท์ที่ไม่อยู่ในพจนานุกรม (ถูกหั่นเป็นพยางค์) → รวมกลับเป็นคำเดียว
+                    else:
+                        toks.append(t)
+                    prev_unknown = unknown
+        return [keep[t] if t in keep else t.replace("\u2060", " ") for t in toks]
     except Exception:
         no_start = set("ะัาำิีึืฺุู็่้๊๋์ํ๎ๅ")
         no_end = set("เแโใไ")
@@ -557,17 +608,41 @@ def tokenize(text):
         return toks
 
 
-def wrap(text, font, max_w):
-    lines, cur = [], ""
+def wrap(text, font, max_w, phrases_only=False):
+    """ตัดบรรทัด: phrases_only=True ขึ้นบรรทัดใหม่เฉพาะตรงเว้นวรรค (ระหว่างวลี) ถ้าวลีไหนยาวเกินบรรทัด คืน None"""
+    if phrases_only:
+        try:
+            for n in _tok_setup()[2]:      # ชื่อหลายคำ (เรอัล มาดริด) ห้ามแยกบรรทัด
+                text = text.replace(n, n.replace(" ", "\u00a0"))
+        except Exception:
+            pass
+        lines, cur = [], ""
+        for ph in re.split(r"[ \t\n]+", text.strip()):
+            if font.getlength(ph) > max_w:
+                return None
+            trial = f"{cur} {ph}" if cur else ph
+            if cur and font.getlength(trial) > max_w:
+                lines.append(cur)
+                cur = ph
+            else:
+                cur = trial
+        return [l.replace("\u00a0", " ") for l in lines + ([cur] if cur else [])]
+    # คำที่ต้องติดกับคำถัดไป ห้ามค้างท้ายบรรทัด (เช่น "ไม่ | ลืม" → ขึ้นบรรทัดใหม่พร้อมกัน)
+    glue = {"ไม่", "จะ", "ที่", "ของ", "และ", "ก็", "กับ", "ให้", "ถูก", "โดน", "เพื่อ", "ยัง", "ต้อง", "คือ", "เป็น", "อย่าง", "แบบ"}
+    lines, cur = [], []
     for tok in tokenize(text):
-        trial = cur + tok
+        trial = "".join(cur) + tok
         if cur and font.getlength(trial) > max_w:
-            lines.append(cur.strip())
-            cur = tok.lstrip()
+            carry = []
+            while len(cur) > 1 and cur[-1].strip() in glue:
+                carry.insert(0, cur.pop())
+            lines.append("".join(cur).strip())
+            cur = [t for t in carry + [tok]]
+            cur[0] = cur[0].lstrip()
         else:
-            cur = trial
-    if cur.strip():
-        lines.append(cur.strip())
+            cur.append(tok)
+    if "".join(cur).strip():
+        lines.append("".join(cur).strip())
     return lines
 
 
@@ -646,6 +721,13 @@ def cover(im, w, h, focus_y=0.3):
 
 
 def fit_headline(headline, font_path, max_w, max_lines, start, stop):
+    # 1) พยายามให้ขึ้นบรรทัดใหม่เฉพาะระหว่างวลี (ตรงเว้นวรรค) วลี/ชื่อจะไม่ขาดครึ่ง
+    for size in range(start, max(stop, (start + stop) // 2) - 1, -4):   # ไม่ย่อตัวหนังสือเล็กเกินไปเพื่อการนี้
+        f = ImageFont.truetype(font_path, size)
+        lines = wrap(headline, f, max_w, phrases_only=True)
+        if lines and len(lines) <= max_lines:
+            return f, lines, size
+    # 2) ไม่ได้จริงๆ ค่อยตัดระหว่างคำ (ไม่หั่นกลางคำ/ชื่อ)
     for size in range(start, stop - 1, -4):
         f = ImageFont.truetype(font_path, size)
         lines = wrap(headline, f, max_w)

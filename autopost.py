@@ -275,8 +275,9 @@ def names_in(text):
 def fix_thai(text):
     fixes = glossary()[1]
     for bad, good in fixes.items():
-        text = text.replace(bad, good)
-    return text
+        # ไม่แก้ถ้าตัวถัดไปเป็นสระ/วรรณยุกต์ (กันกรณี "มูรินโญ" ไปเจอใน "มูรินโญ่" แล้วกลายเป็น "มูรินโญ่่")
+        text = re.sub(re.escape(bad) + r"(?![\u0E31\u0E34-\u0E3A\u0E47-\u0E4E])", good, text)
+    return re.sub(r"([\u0E48-\u0E4B])[\u0E48-\u0E4B]+", r"\1", text)   # วรรณยุกต์ซ้อนกัน เหลือตัวแรก
 
 
 def build_prompt(item, body, page_cfg):
@@ -372,6 +373,9 @@ def write_post(item, cfg, page_cfg):
         try:
             fn = ai_gemini if provider == "gemini" else ai_anthropic
             post = fn(prompt, cfg)
+            if re.search(r"[\u0600-\u06FF\u0400-\u04FF\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]",
+                         post.get("caption", "") + post.get("headline", "")):
+                raise RuntimeError("AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่")
             return {k: fix_thai(v) if isinstance(v, str) else v for k, v in post.items()}, True
         except Exception as e:
             print(f"[!] AI ผิดพลาด ({' '.join(str(e).split())[:200]})")

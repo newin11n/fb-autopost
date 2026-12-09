@@ -631,9 +631,11 @@ def sharpen_if_upscaled(im, w):
 
 def make_photo_card(headline, source, photo, cfg, page, label=""):
     """การ์ดข่าว: ใช้ภาพตามสัดส่วนเดิมของภาพ (ไม่ยืด ไม่ขยายเกินจริง ไม่เติมพื้นดำ)
-    พาดหัวสีขาวทับด้านล่างของภาพ บนเงาไล่สีดำ — ครอปเฉพาะภาพที่ยาว/แบนเกินที่ Facebook แสดงได้"""
+    พาดหัวตัวธรรมดา (ไม่หนา) สีขาวบนแถบพื้นเข้มทีละบรรทัด ตัวหนังสือไม่กลืนกับภาพ
+    — ครอปเฉพาะภาพที่ยาว/แบนเกินที่ Facebook แสดงได้"""
     headline = strip_emoji(headline)
-    bold = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")
+    bold = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")      # ใช้กับป้าย BREAKING/OFFICIAL
+    regular = os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf")    # พาดหัว: ตัวธรรมดา อ่านง่าย
 
     # Facebook แสดงภาพในฟีดได้ตั้งแต่ 4:5 (ตั้ง) ถึง 1.91:1 (นอน) — ภาพในช่วงนี้ใช้ทั้งภาพ ไม่ตัด
     r = photo.width / photo.height
@@ -653,9 +655,10 @@ def make_photo_card(headline, source, photo, cfg, page, label=""):
     z = lambda v: round(v * S)
     pad = z(56)
     tall = H / W >= 1.0
-    f, lines, size = fit_headline(headline, bold, W - pad * 2, 4 if tall else 3,
-                                  z(80 if tall else 56), z(46 if tall else 36))
-    line_h = int(size * 1.36)
+    bx = z(18)                                        # ระยะขอบแถบพื้นหลังรอบตัวหนังสือ
+    f, lines, size = fit_headline(headline, regular, W - pad * 2 - bx * 2, 4 if tall else 3,
+                                  z(76 if tall else 54), z(44 if tall else 34))
+    line_h = int(size * 1.62)
     credit = page.get("photo_credit", False)          # บางเพจต้องบอกที่มาของภาพในภาพ
     bottom = z(96) if credit else z(56)
     text_top = H - bottom - len(lines) * line_h
@@ -669,8 +672,8 @@ def make_photo_card(headline, source, photo, cfg, page, label=""):
     for y in range(0, z(140)):
         sd.line([(0, y), (W, y)], fill=(0, 0, 0, int(90 * (1 - y / z(140)))))
     start, end = max(top - z(150 if tall else 90), 0), top + z(40)
-    for y in range(start, H):
-        a = 225 if y >= end else int(225 * ((y - start) / max(end - start, 1)) ** 1.5)
+    for y in range(start, H):   # เงาเบาๆ (ตัวหนังสืออ่านชัดด้วยแถบพื้นอยู่แล้ว ภาพจะได้ไม่มืด)
+        a = 130 if y >= end else int(130 * ((y - start) / max(end - start, 1)) ** 1.5)
         sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
     img = Image.alpha_composite(img, shade)
     paste_brand(img, page, pad, pad - z(16), z(54), S)
@@ -687,13 +690,25 @@ def make_photo_card(headline, source, photo, cfg, page, label=""):
                fill=(255, 255, 255) if label == "BREAKING" else (15, 15, 15), anchor="lm")
     elif accent:   # ขีดสีประจำเพจเหนือพาดหัว
         d.rectangle([pad, text_top - z(22), pad + z(96), text_top - z(13)], fill=hex_rgb(accent))
-    y = text_top
-    for ln in lines:
-        d.text((pad, y), ln, font=f, fill=(255, 255, 255), stroke_width=z(2), stroke_fill=(0, 0, 0))
-        y += line_h
+    # แถบพื้นเข้มหลังพาดหัวทีละบรรทัด (กว้างตามความยาวบรรทัด) ให้ตัวหนังสือตัดกับภาพเสมอ
+    box = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(box)
+    for n, ln in enumerate(lines):
+        y = text_top + n * line_h
+        bd.rectangle([pad, y, pad + int(f.getlength(ln)) + bx * 2, y + line_h], fill=(12, 12, 12, 215))
+    img = Image.alpha_composite(img, box)
+    d = ImageDraw.Draw(img)
+    for n, ln in enumerate(lines):
+        d.text((pad + bx, text_top + n * line_h + line_h // 2), ln, font=f, fill=(255, 255, 255), anchor="lm")
     if credit:
-        f_foot = ImageFont.truetype(os.path.join(BASE, "fonts", "NotoSansThai-Regular.ttf"), z(26))
-        d.text((pad, H - z(62)), f"ภาพ/ที่มา: {source}", font=f_foot, fill=(215, 215, 215))
+        f_foot = ImageFont.truetype(regular, z(26))
+        txt = f"ภาพ/ที่มา: {source}"
+        cb = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(cb).rectangle([pad, H - z(70), pad + int(f_foot.getlength(txt)) + z(24), H - z(28)],
+                                     fill=(12, 12, 12, 200))
+        img = Image.alpha_composite(img, cb)
+        d = ImageDraw.Draw(img)
+        d.text((pad + z(12), H - z(49)), txt, font=f_foot, fill=(235, 235, 235), anchor="lm")
 
     buf = io.BytesIO()
     img.convert("RGB").save(buf, "JPEG", quality=95, subsampling=0, optimize=True)

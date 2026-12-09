@@ -762,6 +762,8 @@ def main():
                 # ถ้าตามหลัง (บางรอบไม่ได้รัน/คอมปิด) เติมให้ทัน ถ้านำอยู่ ข้ามรอบนี้
                 now = datetime.now(BKK)
                 start, end = cfg.get("start_hour", 6), cfg.get("end_hour", 23)
+                if page.get("post_at_night"):   # เพจที่โพสต์กลางคืนด้วย: กระจายเป้าทั้ง 24 ชม. (โพสต์ดึกไม่ไปกินโควตากลางวัน)
+                    start = 0
                 span = (end - start + 1) * 60
                 done = min(max(now.hour * 60 + now.minute - start * 60 + 30, 0), span)
                 expected = -(-target * done // span)  # ปัดขึ้น

@@ -73,6 +73,7 @@ def main():
             continue
         tags = " ".join(page.get("hashtags") or [])
         hosts = {host(f["url"]) for f in page.get("feeds", []) if f.get("url")}
+        shown = 0
         for p in page_posts(page_id, token, since_ts):
             parts = split_message(p.get("message"))
             if not parts:
@@ -95,8 +96,11 @@ def main():
                 continue
             message = f"{new}\n\nที่มา: {source}\n{link}\n\n{tags}"
             print(f"\n[{p['id']}] {item['title'][:70]}\n  เดิม {len(old)} ตัวอักษร -> ใหม่ {len(new)} ตัวอักษร")
-            print("  " + new[:300].replace("\n", "\n  "))
+            print("  " + (new if dry else new[:300]).replace("\n", "\n  "))
             if dry:
+                shown += 1
+                if shown >= 3:   # ทดสอบ: ดูตัวอย่างเพจละ 3 โพสต์พอ ไม่เปลืองโควตา AI
+                    break
                 continue
             r = requests.post(f"{a.GRAPH}/{p['id']}", data={"message": message, "access_token": token}, timeout=60)
             res = r.json()

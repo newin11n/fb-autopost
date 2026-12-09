@@ -274,6 +274,7 @@ def photo_looks_good(im, item, page_cfg):
 {"photo": true ถ้าเป็นภาพถ่ายจริง / false ถ้าเป็นกราฟิก โลโก้ อินโฟกราฟิก ภาพหน้าจอ หรือภาพปกที่ออกแบบมาแล้ว,
  "text_overlay": true ถ้ามีพาดหัว/ข้อความยาว/แบนเนอร์/กราฟิกตัวหนังสือใหญ่ทับอยู่บนภาพ (โลโก้สำนักข่าวที่มุมภาพ ตัวหนังสือบนเสื้อ ป้ายในฉาก ไม่นับ),
  "watermark": true ถ้ามีลายน้ำหรือโลโก้ของสำนักข่าว/ช่องทีวีอยู่บนภาพ (เช่น มุมภาพ),
+ "face_bottom": ตัวเลข 0-1 = ตำแหน่งขอบล่างของ "ใบหน้าที่อยู่ต่ำที่สุด" ในภาพ วัดจากด้านบน (0 = บนสุด, 1 = ล่างสุด) ถ้าไม่มีใบหน้าเลยตอบ 0,
  "bottom_clear": true ถ้าช่วง 40% ล่างของภาพ (ที่จะวางพาดหัวทับ) ไม่มีใบหน้าคน และไม่ใช่จุดสำคัญของภาพ
    (เช่น ท่าทางยิงประตู ฉลองประตู มือที่กำลังชี้/ชูถ้วย สีหน้า) — ถ้ามีแค่ลำตัว ขา พื้นสนาม ฉากหลัง โต๊ะ ถือว่า true,
  "score": 1-10 ความสวยและคมชัดของภาพ และความเหมาะกับการเป็นภาพข่าวที่มีพาดหัว (เบลอ แตก มืด ภาพเล็กต่อกันหลายรูป ซูมไกลจนเห็นคนเล็กนิดเดียว = ต่ำ)}"""
@@ -295,11 +296,13 @@ def photo_looks_good(im, item, page_cfg):
             wm = bool(v.get("watermark", False))
             item["_wm"] = wm
             ok = (v.get("photo", True) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
-                  and v.get("bottom_clear", True))
+                  and v.get("bottom_clear", True) and float(v.get("face_bottom") or 0) <= 0.58)
             if wm and page_cfg.get("photo_watermark") == "never":
                 ok = False
             if not ok:
-                print(f"  ข้ามภาพ (ภาพไม่ผ่าน: {v}) {item.get('title', '')[:50]}")
+                why = ("พาดหัวจะบังหน้า/ท่าทางคน" if not v.get("bottom_clear", True) or float(v.get("face_bottom") or 0) > 0.58
+                       else "มีตัวหนังสือทับ" if v.get("text_overlay") else "ภาพไม่สวย/ไม่ชัด")
+                print(f"  ข้ามภาพ ({why}: {v}) {item.get('title', '')[:50]}")
             return ok
         except Exception:
             continue

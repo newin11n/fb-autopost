@@ -2,28 +2,47 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 30/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~33 โพสต์ → รอบนี้โพสต์ 3
-[!] ดึงข่าวไม่ได้: มติชน (502 Server Error: Bad Gateway for url: https://www.matichon.co.th/feed)
-ข่าวใหม่ 311 ข่าว | วันนี้โพสต์แล้ว 22 | รอบนี้จะโพสต์ 3
+บนเพจวันนี้มีแล้ว 33/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~36 โพสต์ → รอบนี้โพสต์ 3
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: PPTV (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ช่อง 3 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: Sanook (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: Thai PBS (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: TNN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: เนชั่นทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: workpoint TODAY (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: กรุงเทพธุรกิจ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abangkokbiznews.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ช่องวัน31 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: แนวหน้า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+ข่าวใหม่ 149 ข่าว | วันนี้โพสต์แล้ว 25 | รอบนี้จะโพสต์ 3
 
-[1] ไทยโพสต์: รฟท.ลุยอัปเกรดรถไฟชั้น 3 ติดแอร์ 40 คัน ปักธงให้บริการปี2570
-  ตั้งเวลาโพสต์ 15:29
-  ✓ โพสต์แล้ว id=1015772774934494
+[1] ไทยโพสต์: นายกฯ จี้ ‘สส.กังฟู’ รับผิดชอบ ชี้อภิปรายความเท็จมากกว่าความจริง ย้ำสัมพันธ์กัมพูชาไร้ปัญหา
+  ตั้งเวลาโพสต์ 16:30
+  ✓ โพสต์แล้ว id=1015819881596450
 
-[2] ไทยโพสต์: เบย์ คอมพิวติ้ง แนะองค์กรไทยยกระดับการรับมือภัยไซเบอร์ยึดหลัก NIST
-  ตั้งเวลาโพสต์ 15:43
-  ✓ โพสต์แล้ว id=1015772864934485
+[2] ประชาชาติธุรกิจ: ‘อนุทิน’ ไฟเขียว ภท. สอบกลับ ‘ขบวนการสีแสด’ โยงฮั้ว สว.สีส้ม
+  ตั้งเวลาโพสต์ 16:45
+  ✓ โพสต์แล้ว id=1015819964929775
 
-[3] ไทยโพสต์: 🔴LIVE เจาะลึกศึกซักฟอก’ 69 | น้ำเงินโต้กลับ
-  ตั้งเวลาโพสต์ 15:58
-  ✓ โพสต์แล้ว id=1015772954934476
+[3] ไทยโพสต์: ‘คลัง’ เร่งเครื่องปฏิรูประบบสวัสดิการรัฐ คาดปี70ลุยเก็บข้อมูลรายได้เข้าระบบNIT
+  ตั้งเวลาโพสต์ 17:00
+  ✓ โพสต์แล้ว id=1015820031596435
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 19/26 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~18 โพสต์ → รอบนี้โพสต์ 1
-ข่าวใหม่ 64 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 1
+บนเพจวันนี้มีแล้ว 20/26 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~19 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: ESPN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aespn.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Sky Sports (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Askysports.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 1
 
-[1] Managing Madrid: Arsenal vs Real Madrid, 2026 Champions League: Predicted lineups
-  ตั้งเวลาโพสต์ 15:29
-  ✓ โพสต์แล้ว id=122212160186769030
+[1] Marca: David Raya, la resistencia española
+  ตั้งเวลาโพสต์ 16:32
+  ✓ โพสต์แล้ว id=122212164182769030

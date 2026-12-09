@@ -2,91 +2,64 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 49/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~50 โพสต์ → รอบนี้โพสต์ 5
-  รวมเป็นโพสต์เดียว (parliament-debate-general): รุทธพลเปิดแฟ้มคดีคน ปชน. บอกฝ่ายค้านจับแพะชนแกะ ด้ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (anutin-abhisit-clash): ‘อภิสิทธิ์’ ฉะเดือด ‘อนุทิน’ เล่นบท หนูไม่รู้ร้อน  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (suppachot-solar-nuu): ศุภโชติ แฉ กลุ่มหนูปล้นชาติ ล็อกสเปกโซลาร์ ดันโรงไ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (vorapak-rome-dispute): “วรภัค” โพสต์โต้ “โรม” อภิปรายพาดพิงเอี่ยวอาชญากรร + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (kan-jompalang-dsi): ทนายนรเศรษฐ์ ร้องดีเอสไอ สอบเพิ่มสาวคนสนิทเช่าตึกเ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (ekrat-changlao-court): ฎีกาไม่ให้ประกัน หวั่นหนี! อุทธรณ์แก้คุก 5 ปี 57 เ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (doi-saket-tiger): ผวา! เสือโคร่งตัวใหญ่โผล่ใกล้ชุมชน เตือนชาวบ้านให้ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (badminton-world-tour-finals): "บาส+เฟม" พ่ายคู่ 1 โลก "วิว-หมิว" ปราชัย นัดเปิดส + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (hero-rider-launch): ‘ไรเดอร์ อินชัวร์รันส์’ เปิดตัว HERO Rider ตั้งเป้ + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
-  8/10 รุทธพลเปิดแฟ้มคดีคน ปชน. บอกฝ่ายค้านจับแพะชนแกะ ด้านโรมสวนข้อมูลไม่ตีเ
-  8/10 รวบไรเดอร์หื่น พาผู้โดยสารเมาปักหมุดผิด เข้าโรงแรมขืนใจ
-  8/10 ‘อภิสิทธิ์’ ฉะเดือด ‘อนุทิน’ เล่นบท หนูไม่รู้ร้อน สถาปนา ระบอบ น.หนู
-  8/10 ศุภโชติ แฉ กลุ่มหนูปล้นชาติ ล็อกสเปกโซลาร์ ดันโรงไฟฟ้าก๊าซ ทำค่าไฟพุ่ง
-  7/10 คุก 6 เดือน ตร.หัวหิน ละเมิดอำนาจศาล รีดเงินจำเลย 2 หมื่นในศาล แลกพักห
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': True, 'watermark': True, 'score': 5}) รวบไรเดอร์หื่น พาผู้โดยสารเมาปักหมุดผิด เข้าโรงแรม
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': False, 'watermark': True, 'score': 5}) ศุภโชติ แฉ กลุ่มหนูปล้นชาติ ล็อกสเปกโซลาร์ ดันโรงไ
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': True, 'watermark': True, 'score': 6}) คุก 6 เดือน ตร.หัวหิน ละเมิดอำนาจศาล รีดเงินจำเลย 
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': False, 'text_overlay': True, 'watermark': True, 'score': 6}) ยัน แมนยู เดินหน้าสร้าง รังเหย้าใหม่ ความจุ 1 แสนค
-  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': False, 'watermark': True, 'score': 3}) ระทึก สัปเหร่อจุดดอกไม้จันทน์หย่อนเข้าเตาเผา ก่อนร
-ภาพมีลายน้ำสำนักข่าว 3/5 ข่าว
-ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 34 | รอบนี้จะโพสต์ 5
+บนเพจวันนี้มีแล้ว 54/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 5
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing hig) — ใช้ลำดับเดิม
+  [!] อ่านหน้าข่าวไม่ได้ (Exceeded 30 redirects.)
+  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': True, 'watermark': True, 'bottom_clear': True, 'score': 8}) เอกนิติ ชู 3 ยาแก้เศรษฐกิจ ย้ำ ‘ไทยช่วยไทยพลัส’ พย
+  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': False, 'watermark': True, 'bottom_clear': True, 'score': 5}) คุมเพลิงได้แล้ว ไฟไหม้ ส่วนจัดแสดง หน้าพารากอน ห้า
+  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': False, 'watermark': True, 'bottom_clear': False, 'score': 6}) “อนุทิน” บอก “หนู- หนิม” ทำงานเข้าขา มั่นใจ ‘เพื่อ
+  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': False, 'text_overlay': True, 'watermark': True, 'bottom_clear': True, 'score': 6}) “อนุทิน” บอก “หนู- หนิม” ทำงานเข้าขา มั่นใจ ‘เพื่อ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': True, 'watermark': False, 'bottom_clear': True, 'score': 8}) เซ็นทรัล เอ็มบาสซี ปรับโฉม OPEN HOUSE ดึง 12 ร้านใ
+  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': False, 'watermark': False, 'bottom_clear': False, 'score': 6}) เซ็นทรัล เอ็มบาสซี ปรับโฉม OPEN HOUSE ดึง 12 ร้านใ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': True, 'watermark': True, 'bottom_clear': False, 'score': 6}) บุรีรัมย์ ไม่พลาดบุกถล่ม บางกอก เอฟซี ลิ่ว 16 ทีม 
+  ข้ามภาพ (ภาพไม่ผ่าน: {'photo': True, 'text_overlay': True, 'watermark': True, 'bottom_clear': True, 'score': 6}) บุรีรัมย์ ไม่พลาดบุกถล่ม บางกอก เอฟซี ลิ่ว 16 ทีม 
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+ภาพมีลายน้ำสำนักข่าว 0/5 ข่าว
+ข่าวใหม่ 310 ข่าว | วันนี้โพสต์แล้ว 39 | รอบนี้จะโพสต์ 5
 
-[1] ประชาชาติธุรกิจ: เมินวลี “ระบอบสีแสด” ยันไม่มีปูนบำเหน็จ สว. ชี้ถ้าผู้นํารับเป็นโจรก็ต้องดึงให้พ้นตําแหน่ง
-  ตั้งเวลาโพสต์ 20:30
-  ✓ โพสต์แล้ว id=1016024821575956
-
-[2] ไทยโพสต์: ทนายนรเศรษฐ์ ร้องดีเอสไอ สอบเพิ่มสาวคนสนิทเช่าตึกเขมร-ตู้คีบแลกโทเคน โยง ‘กัน จอมพลัง’
+[1] ข่าวสด: บทบรรณาธิการ – ฟ้องแพ่งคดียิงสส.
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
-  ตั้งเวลาโพสต์ 20:39
-  ✓ โพสต์แล้ว id=1016025484909223
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
+  ตั้งเวลาโพสต์ 21:31
+  ✓ โพสต์แล้ว id=1016081748236930
 
-[3] THE STANDARD: รุทธพลเปิดแฟ้มคดีคน ปชน. บอกฝ่ายค้านจับแพะชนแกะ ด้านโรมสวนข้อมูลไม่ตีเก๊ พร้อมถูกดำเนินคดีเพื่อชาติ สภาวุ่นประธานสั่งห้ามเอ่ยชื่อพรรค
-  ตั้งเวลาโพสต์ 20:48
-  ✓ โพสต์แล้ว id=1016025564909215
+[2] ประชาชาติธุรกิจ: เซ็นทรัล เอ็มบาสซี ปรับโฉม OPEN HOUSE ดึง 12 ร้านใหม่ ขยายเวลาเปิดถึงตี 1
+  ตั้งเวลาโพสต์ 21:40
+  ✓ โพสต์แล้ว id=1016081821570256
 
-[4] ข่าวสด: “วรภัค” โพสต์โต้ “โรม” อภิปรายพาดพิงเอี่ยวอาชญากรรมข้ามชาติ ยันไม่ใช่นอมินี-ไม่ได้รับสินบนคริปโต
-  ตั้งเวลาโพสต์ 20:56
-  ✓ โพสต์แล้ว id=1016025644909207
+[3] ไทยโพสต์: เอ๊ะ! นายกฯ หมายถึงใคร โพสต์ ‘ขัดแย้งไม่ยุ่ง มุ่งสร้างฐานเสียง’
+  ตั้งเวลาโพสต์ 21:49
+  ✓ โพสต์แล้ว id=1016081941570244
 
-[5] THE STANDARD: คริสเตียน อีริกเซน ประกาศแขวนสตั๊ดในวัย 34 ปี
-  ตั้งเวลาโพสต์ 21:05
-  ✓ โพสต์แล้ว id=1016025721575866
+[4] ข่าวสด: ผบช.น.ประชุมมอบนโยบายตำรวจ รองผบก.-สว. 1,086 ตำแหน่ง ต้องทำงานทันที
+[!] AI ผิดพลาด (HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60))
+  ตั้งเวลาโพสต์ 21:58
+  ✓ โพสต์แล้ว id=1016083281570110
+
+[5] ไทยโพสต์: ‘เอกนิติ’ ตอบฝ่ายค้าน ยันเศรษฐกิจไทยพ้นหล่ม ชูสูตร STI รักษาโรคเรื้อรัง ลั่นไม่หย่อนวินัยการคลัง-ไม่นิ่งเฉยทุนเทา
+  ตั้งเวลาโพสต์ 22:07
+  ✓ โพสต์แล้ว id=1016083554903416
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 28/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 5
-  รวมเป็นโพสต์เดียว (mourinho-pre-arsenal-presser): Mourinho points his finger and delivers a fiery fi + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (arteta-mourinho-pre-match-presser): อาร์เตต้า ลั่นเป้าหมายโค่น เรอัล มาดริด ไม่ใช่เอาช + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (florentino-perez-surgery-news): "เรอัล มาดริด" ยืนยัน "ฟลอเรนติโน่ เปเรซ" รักษาเอ็ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (vinicius-jr-arsenal-match-feature): Vinicius Jr, Real Madrid and Arsenal - The New Yor + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (real-madrid-tactical-analysis-post-clasico): Why Real Madrid’s post-Clasico bubble has burst: M + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (arsenal-real-madrid-stats-preview): มีทีมข่มมิด สถิติ อาร์เซนอล พบ เรอัล มาดริด ก่อนบู + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (arsenal-real-madrid-general-preview): อาร์เซน่อลฟอร์มแผ่วช่วงหลัง มาดริดมีลุ้นบุกมาไม่แพ + อีก 5 ข่าว
-  รวมเป็นโพสต์เดียว (real-madrid-squad-list-arsenal): Real Madrid announce squad for Champions League ma + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (arsenal-real-madrid-broadcast-info): Arsenal vs Real Madrid 2026 live stream: Time, TV  + อีก 5 ข่าว
-  รวมเป็นโพสต์เดียว (champions-league-fixtures-broadcast): Partidos de hoy, miércoles 9 de diciembre, de Cham + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/50 ข่าว (เกณฑ์ 4/10)
-  8/10 Mourinho points his finger and delivers a fiery final message before A
+บนเพจวันนี้มีแล้ว 33/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 4
+  รวมเป็นโพสต์เดียว (mourinho-presser-pre-arsenal): Mourinho points his finger and delivers a fiery fi + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (arteta-mourinho-pre-arsenal-madrid): "อาร์เตต้า" พูดถึง "มูรินโญ่" กับเรื่องเมื่อตอนอาย + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (florentino-perez-surgery-arsenal): "เรอัล มาดริด" ยืนยัน "ฟลอเรนติโน่ เปเรซ" รักษาเอ็ + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 22/45 ข่าว (เกณฑ์ 4/10)
+  9/10 Mourinho points his finger and delivers a fiery final message before A
+  8/10 Will Kylian Mbappé play for Real Madrid against Arsenal in the Champio
+  8/10 คลิปซ้อมประตูของมาดริดกลายเป็นไวรัล ใช้หุ่นมายืนเบียดไว้ 3 ตัวก่อนเจออ
+  8/10 "อาร์เตต้า" พูดถึง "มูรินโญ่" กับเรื่องเมื่อตอนอายุ 15 ปี ก่อน "อาร์เซ
   8/10 หลังเกมพูดว่าทีมไร้ซุปตาร์, AS: แอตเลติโก มาดริด ไม่พอใจอย่างมากกับคำพ
-  8/10 อาร์เตต้า ลั่นเป้าหมายโค่น เรอัล มาดริด ไม่ใช่เอาชนะ มูรินโญ่
-  8/10 Arteta: "Nunca he vivido una atmósfera como ante el Real Madrid"
-  7/10 คลิปซ้อมประตูของมาดริดกลายเป็นไวรัล ใช้หุ่นมายืนเบียดไว้ 3 ตัวก่อนเจออ
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 5
+ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 25 | รอบนี้จะโพสต์ 1
 
-[1] Mundo Deportivo: Arteta: "Nunca he vivido una atmósfera como ante el Real Madrid"
-  ตั้งเวลาโพสต์ 20:32
-  ✓ โพสต์แล้ว id=122212186394769030
-
-[2] Sky Sports: How Bellingham has improved under Mourinho explained
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-  ตั้งเวลาโพสต์ 20:41
-  ✓ โพสต์แล้ว id=122212186490769030
-
-[3] Marca: Fàbregas pone el ojo en 'La Fábrica': "Cesc quiere a Joan Martínez, pero la Bundesliga también le sigue"
-  ตั้งเวลาโพสต์ 20:49
-  ✓ โพสต์แล้ว id=122212186550769030
-
-[4] Marca: Cucurella: "Todos sabemos las cosas que pasan"
-  ตั้งเวลาโพสต์ 20:58
-  ✓ โพสต์แล้ว id=122212186622769030
-
-[5] Managing Madrid: Real Madrid announce squad for Champions League match against Arsenal
-  ตั้งเวลาโพสต์ 21:07
-  ✓ โพสต์แล้ว id=122212186808769030
+[1] Mundo Deportivo: Este es el once probable del Real Madrid ante el Arsenal
+  ตั้งเวลาโพสต์ 21:34
+  ✓ โพสต์แล้ว id=122212192424769030

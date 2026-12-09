@@ -41,6 +41,7 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           FB_PAGE_ID_2: ${{ secrets.FB_PAGE_ID_2 }}
           FB_PAGE_TOKEN_2: ${{ secrets.FB_PAGE_TOKEN_2 }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python live.py
 
       - name: Save live state
@@ -48,7 +49,7 @@ jobs:
         run: |
           git config user.name "autopost-bot"
           git config user.email "autopost-bot@users.noreply.github.com"
-          git add live_state.json 2>/dev/null || true
+          git add live_state.json names_cache.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "update live state"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

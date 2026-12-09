@@ -77,6 +77,15 @@ names:
   "Club Brugge": "คลับ บรูจจ์"
   "Ferencvaros": "เฟเรนซ์วารอส"
 
+  "Emirates Stadium": "เอมิเรตส์ สเตเดียม"
+  "San Mamés": "ซาน มาเมส"
+  "Estadio de Mestalla": "เมสตายา"
+  "Riyadh Air Metropolitano": "เมโทรโปลิตาโน่"
+  "Spotify Camp Nou": "คัมป์ นู"
+  "Anfield": "แอนฟิลด์"
+  "Etihad Stadium": "เอติฮัด สเตเดียม"
+  "Allianz Arena": "อลิอันซ์ อารีน่า"
+  "Parc des Princes": "ปาร์ก เดส์ แปรงซ์"
 
 # คน: จับได้ทั้งชื่อเต็มและนามสกุล (เช่น "Mbappé" อย่างเดียวก็เจอ)
 people:
@@ -135,6 +144,28 @@ people:
   "Fabrizio Romano": "ฟาบริซิโอ โรมาโน่"
 
 # ตัวสะกดผิดที่ AI ชอบเขียน -> แก้อัตโนมัติหลัง AI เขียนเสร็จ
+  # อาร์เซนอล (คู่แข่ง UCL 10 ธ.ค. 2026)
+  "Kepa Arrizabalaga": "เกปา อาร์ริซาบาลากา"
+  "David Raya": "ดาบิด ราย่า"
+  "Gabriel Magalhães": "กาเบรียล มากัลไญส์"
+  "Ben White": "เบน ไวท์"
+  "William Saliba": "วิลเลียม ซาลิบา"
+  "Jurriën Timber": "ยูร์เรียน ทิมเบอร์"
+  "Piero Hincapié": "ปิเอโร่ อินคาปิเอ"
+  "Riccardo Calafiori": "ริคคาร์โด้ คาลาฟิโอรี่"
+  "Cristhian Mosquera": "คริสเตียน มอสเกรา"
+  "Myles Lewis-Skelly": "ไมลส์ ลูอิส-สเกลลี่"
+  "Martin Ødegaard": "มาร์ติน เออเดอกอร์"
+  "Mikel Merino": "มิเกล เมริโน่"
+  "Eberechi Eze": "เอเบเรชี เอเซ่"
+  "Martín Zubimendi": "มาร์ติน ซูบิเมนดี้"
+  "Kai Havertz": "ไค ฮาแวร์ตซ์"
+  "Viktor Gyökeres": "วิคตอร์ เยิเคเรส"
+  "Noni Madueke": "โนนี่ มาดูเอเก้"
+  "Max Dowman": "แม็กซ์ ดาวแมน"
+  "Aymeric Laporte": "อายเมอริก ลาปอร์ต"
+
+
 fix:
   "โกโม่": "โคโม่"
   "เรียล มาดริด": "เรอัล มาดริด"

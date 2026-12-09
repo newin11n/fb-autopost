@@ -17,6 +17,7 @@ from datetime import datetime, timedelta, timezone
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 STATE_FILE = os.path.join(BASE, "live_state.json")
+NAMES_FILE = os.path.join(BASE, "names_cache.json")   # ชื่อไทยที่ AI ถอดให้ (ชื่อที่ไม่มีใน thai_names.yaml)
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer/all"
 TEAM_ID = "86"                    # Real Madrid ใน ESPN
 PAGE_ID = "498481313357999"       # วินดิสต้า
@@ -78,10 +79,74 @@ def save_state(state):
 
 # ---------------- อ่านข้อมูลแมตช์ ----------------
 
+_NAMES = None
+
+
+def names_cache():
+    global _NAMES
+    if _NAMES is None:
+        try:
+            with open(NAMES_FILE, encoding="utf-8") as f:
+                _NAMES = json.load(f)
+        except Exception:
+            _NAMES = {}
+    return _NAMES
+
+
 def tname(name):
-    """ชื่อทีม/นักเตะเป็นภาษาไทยตาม thai_names.yaml (ไม่มีในรายการ = คงชื่ออังกฤษ)"""
+    """ชื่อทีม/นักเตะ/สนามเป็นภาษาไทย: thai_names.yaml ก่อน แล้วค่อยใช้ชื่อที่ AI ถอดไว้ (names_cache.json)"""
     from autopost import thai_name
-    return THAI_TEAM.get(name) or thai_name(name)
+    if not name:
+        return name
+    th = THAI_TEAM.get(name) or thai_name(name)
+    if th == name:
+        th = names_cache().get(name, name)
+    return th
+
+
+def summary_names(summary, info):
+    """ชื่อทุกชื่อที่อาจขึ้นบนการ์ด: ทีม สนาม ผู้ทำประตู/แอสซิสต์/ใบแดง และ 11 ตัวจริง"""
+    out = [info["home"]["name"], info["away"]["name"], info["venue"]]
+    for k in summary.get("keyEvents") or []:
+        for p in k.get("participants") or []:
+            out.append(((p.get("athlete") or {}).get("displayName")) or "")
+    for r in summary.get("rosters") or []:
+        for p in r.get("roster") or []:
+            if p.get("starter"):
+                out.append(((p.get("athlete") or {}).get("displayName")) or "")
+    return [n for n in dict.fromkeys(out) if n]
+
+
+def prepare_names(summary, info, cfg):
+    """ชื่อที่ยังเป็นภาษาอังกฤษ ให้ AI ถอดเป็นไทยแบบที่สื่อกีฬาไทยใช้ครั้งเดียว แล้วจำไว้ใช้ทุกการ์ด"""
+    missing = [n for n in summary_names(summary, info) if tname(n) == n]
+    if not missing or not os.environ.get("GEMINI_API_KEY"):
+        return
+    from autopost import ai_gemini
+    prompt = (
+        "ถอดชื่อเฉพาะด้านฟุตบอลต่อไปนี้เป็นภาษาไทย แบบที่สื่อกีฬาไทย (เช่น สยามกีฬา, เพจบอลไทย) ใช้กันจริง\n"
+        "- ชื่อคนให้ถอดตามเสียงภาษาต้นทางของคนนั้น (สเปน/ฝรั่งเศส/โปรตุเกส ฯลฯ) ใส่ทั้งชื่อต้นและนามสกุล\n"
+        "- ชื่อสนามให้ถอดเสียงทั้งชื่อ เช่น Emirates Stadium = เอมิเรตส์ สเตเดียม\n"
+        "- ห้ามแปลความหมาย ห้ามเติมคำอื่น\n"
+        'ตอบเป็น JSON object เท่านั้น {"ชื่ออังกฤษ": "ชื่อไทย", ...}\n\n'
+        + "\n".join(missing)
+    )
+    try:
+        got = ai_gemini(prompt, cfg)
+    except Exception as e:
+        print(f"  (ถอดชื่อไทยไม่ได้: {e})")
+        return
+    cache = names_cache()
+    added = 0
+    for en, th in (got or {}).items():
+        th = str(th or "").strip()
+        if en in missing and re.search(r"[\u0E00-\u0E7F]", th) and not re.search(r"[A-Za-z]", th):
+            cache[en] = th
+            added += 1
+    if added:
+        print(f"  ถอดชื่อไทยเพิ่ม {added} ชื่อ")
+        with open(NAMES_FILE, "w", encoding="utf-8") as f:
+            json.dump(cache, f, ensure_ascii=False, indent=1, sort_keys=True)
 
 
 def match_info(summary, league_slug):
@@ -129,6 +194,35 @@ def fetch_image(url):
     except Exception as e:
         print(f"  (โหลดโลโก้ไม่ได้: {e})")
         return None
+
+
+def draw_logo(img, t, cx, cy, size):
+    """วางโลโก้ทีมกึ่งกลางที่ (cx, cy): โลโก้สีเข้มมีวงกลมขาวรองให้เห็นชัด / โหลดไม่ได้ใช้วงกลมอักษรย่อแทน"""
+    from PIL import Image, ImageDraw, ImageFont, ImageStat
+    logo = fetch_image(t["logo"])
+    d = ImageDraw.Draw(img)
+    if logo is None:
+        r = size // 2
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, 235))
+        ini = "".join(w[0] for w in re.findall(r"[A-Za-z]+", t["name"]) if w.lower() not in ("fc", "cf", "de"))[:3].upper()
+        f = ImageFont.truetype(font_path("SemiBold"), int(size * 0.32))
+        d.text((cx, cy), ini or "?", font=f, fill=(30, 30, 60), anchor="mm")
+        return
+    bbox = logo.getbbox()
+    if bbox:
+        logo = logo.crop(bbox)          # ตัดขอบใสออก โลโก้ทุกทีมจะได้ขนาดเท่ากันจริง
+    logo.thumbnail((size, size), Image.LANCZOS)
+    alpha = logo.getchannel("A")
+    lum = ImageStat.Stat(logo.convert("L"), mask=alpha.point(lambda a: 255 if a > 128 else 0)).mean[0]
+    if lum < 80:                        # โลโก้ดำ/เข้ม บนพื้นมืดจะมองไม่เห็น: วางบนวงกลมขาวขนาดเท่าโลโก้ปกติ
+        r = size // 2
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, 240))
+        logo.thumbnail((int(size * 0.62), int(size * 0.62)), Image.LANCZOS)
+    img.alpha_composite(logo, (cx - logo.width // 2, cy - logo.height // 2))
+
+
+def font_path(weight):
+    return os.path.join(BASE, "fonts", f"NotoSansThai-{weight}.ttf")
 
 
 def match_keywords(info):
@@ -250,10 +344,7 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
     off = z(200) if photo is not None else z(230)
     for side, cx in (("home", off), ("away", W - off)):
         t = info[side]
-        logo = fetch_image(t["logo"])
-        if logo is not None:
-            logo.thumbnail((logo_size, logo_size), Image.LANCZOS)
-            img.alpha_composite(logo, (cx - logo.width // 2, cy - logo.height // 2))
+        draw_logo(img, t, cx, cy, logo_size)
         f_team = ImageFont.truetype(bold, name_size)
         nm = tname(t["name"])
         while f_team.getlength(nm) > z(380) and f_team.size > z(20):
@@ -272,6 +363,10 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
     f_t, t_lines, size = fit_headline(title, bold, W - z(120), 2,
                                       z(100) if photo is not None else z(110), z(56))
     y += z(36)
+    if 0 < len(lines) <= 8:   # จัดหัวข้อ+รายละเอียดให้อยู่กลางพื้นที่ ไม่ให้ด้านล่างโล่ง
+        ls = z(50) if len(lines) <= 4 else z(42)
+        block = len(t_lines) * int(size * 1.3) + z(20) + len(lines) * int(ls * 1.45)
+        y += max(0, (H - z(110) - y - block) // 2)
     for ln in t_lines:
         d.text((W // 2, y), ln, font=f_t, fill=highlight or gold, anchor="ma")
         y += int(size * 1.3)
@@ -302,8 +397,8 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
     f_foot = ImageFont.truetype(reg, z(26))
     ko = info["kickoff"].astimezone(BKK)
     credit = (f"ภาพ: {photo_src} • " if photo is not None and photo_src else "") + "ข้อมูล: ESPN"
-    if info["venue"]:
-        credit += f" • {info['venue']}"
+    if info["venue"] and not any(tname(info["venue"]) in ln for ln in lines):   # ไม่ซ้ำกับที่บอกในการ์ดแล้ว
+        credit += f" • {tname(info['venue'])}"
     d.text((z(60), H - z(72)), credit[:80], font=f_foot, fill=grey)
     d.text((W - z(60), H - z(72)), ko.strftime("%d/%m/%Y"), font=f_foot, fill=grey, anchor="ra")
 
@@ -511,10 +606,7 @@ def make_ft_card(info, events, title, page, photo, photo_src, result_color=None)
     cy = py0 + z(175)
     for side, cx in (("home", z(230)), ("away", W - z(230))):
         t = info[side]
-        logo = fetch_image(t["logo"])
-        if logo is not None:
-            logo.thumbnail((z(150), z(150)), Image.LANCZOS)
-            img.alpha_composite(logo, (cx - logo.width // 2, cy - logo.height // 2))
+        draw_logo(img, t, cx, cy, z(150))
         f_t = ImageFont.truetype(semi, z(28))
         nm = tname(t["name"])
         while f_t.getlength(nm) > z(330) and f_t.size > z(18):
@@ -567,7 +659,7 @@ def build_posts(summary, info, done, first_seen, ft_seen=None):
         when = "คืนนี้" if ko_th.hour >= 18 or ko_th.hour < 6 else "วันนี้"
         lines = [f"เตะ {ko_th:%H:%M} น. (เวลาไทย)", info["comp"]]
         if info["venue"]:
-            lines.append(f"สนาม {info['venue']}")
+            lines.append(f"สนาม {tname(info['venue'])}")
         cap = (f"⚪️ {when}ราชันชุดขาวลงสนาม! {vs_line(info)}\n"
                f"🏆 {info['comp']}\n⏰ {ko_th:%H:%M} น. (เวลาไทย)\n\nเชียร์สดไปด้วยกัน อัปเดตสกอร์ที่เพจนี้ตลอดเกม 🔥")
         out.append(("preview", "แมตช์เดย์!", lines, None, None, cap))
@@ -730,6 +822,11 @@ def main():
         st["ft_seen"] = datetime.now(timezone.utc).isoformat()
     ft_seen = None if test else parse_time(st["ft_seen"]) if "ft_seen" in st else None
     posts = build_posts(summary, info, done, first_seen, ft_seen)
+    if posts:   # มีอะไรจะโพสต์: ถอดชื่อที่ยังเป็นภาษาอังกฤษเป็นไทยก่อน แล้วสร้างข้อความใหม่
+        before = len(names_cache())
+        prepare_names(summary, info, cfg)
+        if len(names_cache()) != before:
+            posts = build_posts(summary, info, done, first_seen, ft_seen)
     if len(posts) > MAX_POSTS_PER_RUN and not test:
         # ค้างเยอะ (เช่นระบบล่ม) — โพสต์เฉพาะล่าสุด ที่เหลือข้าม
         for p in posts[:-MAX_POSTS_PER_RUN]:

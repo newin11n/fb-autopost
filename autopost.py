@@ -357,8 +357,10 @@ _GLOSSARY = None
 
 def norm_name(s):
     """ตัดเครื่องหมายบนตัวอักษร + ตัวเล็ก (Mbappé -> mbappe)"""
-    s = unicodedata.normalize("NFKD", s or "")
-    return "".join(c for c in s if not unicodedata.combining(c)).lower()
+    s = (s or "").translate(str.maketrans({"ø": "o", "Ø": "O", "æ": "ae", "ß": "ss", "ł": "l", "Ł": "L", "đ": "d", "ı": "i"}))
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    return re.sub(r"(?<=\w)\.(?=\s|$)", "", s)   # Jr. -> jr
 
 
 def glossary():
@@ -409,6 +411,98 @@ def fix_thai(text):
     return re.sub(r"([\u0E48-\u0E4B])[\u0E48-\u0E4B]+", r"\1", text)   # วรรณยุกต์ซ้อนกัน เหลือตัวแรก
 
 
+NAMES_CACHE = os.path.join(BASE, "names_cache.json")   # ชื่อไทยที่ AI ถอดไว้ (ใช้ร่วมกับ live.py)
+_PH = re.compile(r"\[\[([^\[\]]{1,80})\]\]")
+_IDX = None
+
+
+def _cache():
+    try:
+        with open(NAMES_CACHE, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def name_index():
+    """ชื่ออังกฤษ (ตัวเล็ก ไม่มีเครื่องหมาย) -> ไทย: ชื่อเต็ม + นามสกุล/ชื่อต้นของคน + ชื่อที่ AI ถอดไว้"""
+    global _IDX
+    if _IDX is None:
+        names, _, people = glossary()
+        idx = dict(names)
+        for en, th in people.items():
+            e, t = en.replace("-", " - ").split(), th.replace("-", " - ").split()
+            if len(e) > 1 and len(e) == len(t):
+                for a, b in zip(e, t):
+                    if a != "-":
+                        idx.setdefault(a, b)
+            elif len(e) > 1:
+                idx.setdefault(e[-1], t[-1])
+                idx.setdefault(e[0], t[0])
+        for en, th in _cache().items():
+            idx.setdefault(norm_name(en), th)
+        _IDX = idx
+    return _IDX
+
+
+def _lookup(en):
+    idx = name_index()
+    k = norm_name(en).strip()
+    if k in idx:
+        return idx[k]
+    parts = k.replace("-", " - ").split()
+    if len(parts) > 1 and all(p == "-" or p in idx for p in parts):
+        return " ".join(p if p == "-" else idx[p] for p in parts).replace(" - ", "-")
+    return None
+
+
+def transliterate(names, cfg):
+    """ชื่อที่ยังไม่รู้ ให้ AI ถอดเป็นไทยครั้งเดียว แล้วจำไว้ใน names_cache.json"""
+    global _IDX
+    if not names or not os.environ.get("GEMINI_API_KEY"):
+        return
+    prompt = (
+        "ถอดชื่อเฉพาะด้านฟุตบอลต่อไปนี้เป็นภาษาไทย แบบที่สื่อกีฬาไทย (สยามกีฬา, Goal Thailand) ใช้กันจริง\n"
+        "- ชื่อคนให้ถอดตามเสียงภาษาต้นทางของคนนั้น (สเปน/ฝรั่งเศส/โปรตุเกส ฯลฯ) ถ้าให้มาแค่นามสกุลก็ถอดแค่นามสกุล\n"
+        "- ห้ามแปลความหมาย ห้ามเติมคำอื่น\n"
+        "- ถ้าเป็นชื่อสื่อ แบรนด์ หรือตัวย่อ ให้ตอบเป็นภาษาอังกฤษเดิม\n"
+        'ตอบเป็น JSON object เท่านั้น {"ชื่ออังกฤษ": "ชื่อไทย", ...}\n\n' + "\n".join(sorted(names)))
+    try:
+        got = ai_gemini(prompt, cfg, raw=True)
+        got = json.loads(re.search(r"\{.*\}", got, re.S).group(0))
+    except Exception as e:
+        print(f"  (ถอดชื่อไทยไม่ได้: {e})")
+        return
+    cache = _cache()
+    for en, th in got.items():
+        th = " ".join(str(th or "").split())
+        if en in names and th and len(th) <= 60:
+            cache[en] = th
+    with open(NAMES_CACHE, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=1, sort_keys=True)
+    _IDX = None
+    print(f"  ถอดชื่อไทยใหม่ {len(got)} ชื่อ")
+
+
+def resolve_names(post, cfg):
+    """แปลง [[English]] ในพาดหัว/แคปชัน/highlight/แฮชแท็ก เป็นชื่อไทยตาม thai_names.yaml"""
+    fields = [post.get("headline", ""), post.get("caption", "")] + list(post.get("highlight") or []) + list(post.get("tags") or [])
+    unknown = {m.group(1).strip() for f in fields for m in _PH.finditer(f) if _lookup(m.group(1)) is None}
+    if unknown:
+        transliterate(unknown, cfg)
+    sub = lambda t: _PH.sub(lambda m: _lookup(m.group(1)) or m.group(1).strip(), t or "")
+    post["headline"] = sub(post.get("headline"))
+    post["caption"] = sub(post.get("caption"))
+    post["highlight"] = [sub(h) for h in post.get("highlight") or []]
+    tags = []
+    for t in post.get("tags") or []:
+        t = "#" + re.sub(r"[^\w\u0E00-\u0E7F]", "", sub(t).lstrip("#"))
+        if 2 < len(t) <= 40 and t.lower() not in [x.lower() for x in tags]:
+            tags.append(t)
+    post["tags"] = tags
+    return post
+
+
 LABEL_HELP = ("OFFICIAL ถ้าเป็นประกาศทางการจากสโมสร/องค์กร | BREAKING ถ้าเป็นข่าวด่วนสำคัญมาก "
               "(เจ็บหนัก ปลดโค้ช ดีลจบ ผลตัดสินสำคัญ) | เว้นว่าง ถ้าเป็นข่าวทั่วไป ข่าวลือ หรือบทวิเคราะห์")
 LABEL_HELP_X = ("เลือก 1 คำ: OFFICIAL = ประกาศทางการ | BREAKING = ข่าวด่วนสำคัญมาก (เจ็บหนัก ปลดโค้ช ดีลจบ) | "
@@ -421,15 +515,16 @@ def build_prompt(item, body, page_cfg):
     found = names_in(f"{item['title']} {item['summary']} {body}")
     names_block = ""
     if found:
-        names_block = ("\nชื่อเฉพาะในข่าวนี้ ต้องเขียนเป็นภาษาไทยตามนี้เท่านั้น:\n"
-                       + "\n".join(f"- {en.title()} = {th}" for en, th in found.items()) + "\n")
+        names_block = ""   # ชื่อทุกชื่อเขียนเป็น [[English]] แล้วระบบแปลงเอง (resolve_names)
     return names_block + f"""คุณคือแอดมินเพจ "{page_cfg['name']}" บน Facebook
 เรียบเรียงข่าวด้านล่างเป็นภาษาไทยด้วยสำนวนของคุณเอง (ถ้าต้นฉบับเป็นภาษาอื่นให้แปล) ห้ามคัดลอกประโยคจากต้นฉบับ
 ห้ามแต่งข้อมูลเพิ่มที่ไม่มีในข่าว ถ้าข้อมูลมีแค่พาดหัว ให้เขียนเท่าที่รู้ ไม่ต้องเดา
 แคปชันต้องเป็น "เนื้อข่าว" ที่อ่านแล้วได้ข้อมูลครบ ไม่ใช่แค่พาดหัวซ้ำ ใช้ข้อมูลจาก "เกริ่น" และ "เนื้อหา" ให้มากที่สุด
 ห้ามใส่ประโยคชวนคอมเมนต์ ชวนโหวต หรือชวนแชร์ แค่เสนอข่าว
-ชื่อคน/สโมสร/สถานที่ต่างประเทศ: ใช้ตามรายการชื่อเฉพาะ (ถ้ามี) ถ้าไม่อยู่ในรายการให้ทับศัพท์ตามเสียงภาษาต้นทางแบบที่สื่อไทยใช้
-(เช่น Como = โคโม่ ไม่ใช่ โกโม่) ถ้าไม่แน่ใจตัวสะกดไทย ให้คงชื่อภาษาอังกฤษไว้ ดีกว่าสะกดผิด
+ชื่อคน/สโมสร/สนามต่างประเทศ: ห้ามสะกดเป็นภาษาไทยเอง ให้เขียนเป็นภาษาอังกฤษในวงเล็บเหลี่ยมคู่ ระบบจะแปลงเป็นชื่อไทยที่ถูกต้องให้
+เช่น [[Kylian Mbappe]] ครั้งแรก แล้วครั้งต่อไปใช้นามสกุล [[Mbappe]] / [[Real Madrid]] / [[Emirates Stadium]]
+ใช้ทั้งในพาดหัว แคปชัน highlight และแฮชแท็ก (แฮชแท็กชื่อคนใช้นามสกุล เช่น #[[Mbappe]])
+ชื่อสื่อ/แบรนด์/ตัวย่อ (Marca, AS, TNT Sports, UEFA) ไม่ต้องใส่วงเล็บ ชื่อเล่นภาษาไทยที่คุ้นกัน (วินี่, ราชันชุดขาว, ปืนใหญ่) เขียนไทยได้เลย
 
 สไตล์ของเพจ: {page_cfg.get('writing_style', '')}
 
@@ -471,7 +566,7 @@ def parse_json(text):
     label = str(data.get("label") or "").strip().upper()
     tags = []
     for t in data.get("tags") or []:
-        t = "#" + re.sub(r"[^\w\u0E00-\u0E7F]", "", str(t).lstrip("#"))
+        t = "#" + (str(t).strip().lstrip("#") if "[[" in str(t) else re.sub(r"[^\w\u0E00-\u0E7F]", "", str(t).lstrip("#")))
         if 2 < len(t) <= 40 and t.lower().replace("_", "") not in [x.lower().replace("_", "") for x in tags]:
             tags.append(t)
     return {"headline": data["headline"].strip(), "caption": data["caption"].strip(),
@@ -618,7 +713,7 @@ def write_post(item, cfg, page_cfg):
     for attempt in range(3):
         try:
             fn = ai_gemini if provider == "gemini" else ai_anthropic
-            post = fn(prompt, cfg)
+            post = resolve_names(fn(prompt, cfg), cfg)
             if re.search(r"[\u0600-\u06FF\u0400-\u04FF\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]",
                          post.get("caption", "") + post.get("headline", "")):
                 raise RuntimeError("AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่")
@@ -789,7 +884,11 @@ def make_card(headline, source, cfg, page):
         d.text((pad, y), ln, font=f, fill=fg)
         y += line_h
 
-    # ท้ายการ์ด: ที่มา + วันที่
+    # ท้ายการ์ด: ที่มา + วันที่ (เฉพาะเพจที่ต้องการเครดิต วินดิสต้าไม่ใส่)
+    if not page.get("photo_credit", False):
+        buf = io.BytesIO()
+        img.save(buf, "PNG")
+        return buf.getvalue()
     f_foot = ImageFont.truetype(reg, 34)
     d.line([(pad, H - pad - 70), (W - pad, H - pad - 70)], fill=accent, width=3)
     date = datetime.now(BKK).strftime("%d/%m/%Y")

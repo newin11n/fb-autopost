@@ -394,13 +394,7 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
             d.text((W // 2, y), ln, font=f, fill=white, anchor="ma")
             y += int(size * 1.45)
 
-    f_foot = ImageFont.truetype(reg, z(26))
-    ko = info["kickoff"].astimezone(BKK)
-    credit = "ข้อมูล: ESPN"
-    if info["venue"] and not any(tname(info["venue"]) in ln for ln in lines):   # ไม่ซ้ำกับที่บอกในการ์ดแล้ว
-        credit += f" • {tname(info['venue'])}"
-    d.text((z(60), H - z(72)), credit[:80], font=f_foot, fill=grey)
-    d.text((W - z(60), H - z(72)), ko.strftime("%d/%m/%Y"), font=f_foot, fill=grey, anchor="ra")
+    # ไม่ใส่ที่มาและวันเวลาบนการ์ด (ผู้ใช้สั่ง 2026-12-10: คนดูเกมอยู่แล้ว)
 
     buf = io.BytesIO()
     img.convert("RGB").save(buf, "JPEG", quality=95, subsampling=0, optimize=True)
@@ -533,11 +527,6 @@ def make_lineup_card(info, formation, xi, page, photo=None, photo_src=None):
             d.text((x, y + r + z(10)), p["short"], font=f_nm, fill=white, anchor="ma",
                    stroke_width=z(2), stroke_fill=(0, 0, 0))
 
-    f_foot = ImageFont.truetype(reg, z(26))
-    credit = "ข้อมูล: ESPN"
-    d.text((z(60), H - z(80)), credit, font=f_foot, fill=(190, 195, 210))
-    d.text((W - z(60), H - z(80)), info["kickoff"].astimezone(BKK).strftime("%d/%m/%Y"),
-           font=f_foot, fill=(190, 195, 210), anchor="ra")
     buf = io.BytesIO()
     img.convert("RGB").save(buf, "JPEG", quality=95, subsampling=0, optimize=True)
     return buf.getvalue()
@@ -627,9 +616,6 @@ def make_ft_card(info, events, title, page, photo, photo_src, result_color=None)
             d.text((W - z(110), y), as_[i], font=f_sc, fill=white, anchor="ra")
         y += row_h
 
-    f_foot = ImageFont.truetype(reg, z(22))
-    d.text((W - z(60), H - z(40)), "ข้อมูล: ESPN",
-           font=f_foot, fill=(200, 200, 200), anchor="rm")
     buf = io.BytesIO()
     img.convert("RGB").save(buf, "JPEG", quality=95, subsampling=0, optimize=True)
     return buf.getvalue()
@@ -657,7 +643,7 @@ def build_posts(summary, info, done, first_seen, ft_seen=None):
     # ก่อนเตะ
     if "preview" not in done and not started:
         when = "คืนนี้" if ko_th.hour >= 18 or ko_th.hour < 6 else "วันนี้"
-        lines = [f"เตะ {ko_th:%H:%M} น. (เวลาไทย)", info["comp"]]
+        lines = [info["comp"]]          # เวลาเตะบอกในแคปชัน ไม่ใส่บนภาพ
         if info["venue"]:
             lines.append(f"สนาม {tname(info['venue'])}")
         cap = (f"⚪️ {when}ราชันชุดขาวลงสนาม! {vs_line(info)}\n"

@@ -150,12 +150,22 @@
 "533904023765526|https://www.thaipost.net/?p=1125343",
 "533904023765526|https://www.thaipost.net/?p=1125326",
 "498481313357999|https://www.marca.com/futbol/champions-league/2026/12/10/mbappe-criticas-quieren-ti-personalmente-quieren-hacerte-dano.html",
-"498481313357999|https://www.marca.com/futbol/champions-league/2026/12/10/venganza-bellingham-previa-vimos-faltas-rice.html"
+"498481313357999|https://www.marca.com/futbol/champions-league/2026/12/10/venganza-bellingham-previa-vimos-faltas-rice.html",
+"533904023765526|https://www.prachachat.net/?p=2109209",
+"533904023765526|CBMiTEFVX3lxTFBkdktKODJDbThvbzF3QUpvSENKYlJ5Vm5MNkExSWFfNFY3cU1pZkZWUFpNaTNYS1dTMnlUNm1vYTFETGItZXhrZDdlcWQ",
+"533904023765526|https://www.thaipost.net/?p=1125379",
+"498481313357999|https://www.managingmadrid.com/?p=116511",
+"498481313357999|https://www.skysports.com/football/news/11095/13622142/arsenal-2-4-real-madrid-jose-mourinho-says-his-team-exploited-arsenals-dna-as-jude-bellingham-praises-manager-masterclass",
+"498481313357999|https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o#0",
+"498481313357999|https://www.marca.com/en/football/champions-league/2026/12/09/mbappe-s-strike-sinks-arsenal.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261190/mbappe-henry-locura-emirates.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/09/mbappe-desata-estampida-victima-camiseta-rota-gol-planeta.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261165/mbappe-disfraza-ronaldo-nazario-marcar-goles-champions.html"
 ],
 "daily": {
 "2026-12-10": {
-"498481313357999": 8,
-"533904023765526": 2
+"498481313357999": 10,
+"533904023765526": 4
 }
 },
 "stories": {
@@ -175,6 +185,10 @@
 "sutin-parliament-defense": {
 "ts": 1796829646.3393705,
 "title": "รมว.กลาโหม โต้รบไร้แผน ชี้ชายแดนเปราะบาง ลั่นรับไม่ได้ถูกกล่าวหายิงพวกเดียวกันเอง"
+},
+"oil-price-today": {
+"ts": 1796865499.6951988,
+"title": "ราคาน้ำมันวันนี้ (10 ธ.ค. 69) เช็กราคาดีเซล-แก๊สโซฮอล์ล่าสุด"
 }
 },
 "498481313357999": {
@@ -213,6 +227,14 @@
 "arsenal-real-madrid-lineups": {
 "ts": 1796843889.9642355,
 "title": "CONFIRMED lineups: Arsenal vs Real Madrid, 2026 Champions League"
+},
+"mourinho-post-match-arsenal-madrid": {
+"ts": 1796865528.5854557,
+"title": "Jose Mourinho: “Our players are just too talented”"
+},
+"mbappe-performance-arsenal-madrid": {
+"ts": 1796865534.2102485,
+"title": "'King of Europe' - Mbappe stars under 'classic Mourinho'"
 }
 }
 }

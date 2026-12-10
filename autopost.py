@@ -406,14 +406,16 @@ def photo_looks_good(im, item, page_cfg):
             item["_face_bottom"] = fbot
             face_lim = 0.62
             ok = (v.get("relevant", True) and v.get("photo", True)
-                  and not (strict and (v.get("collage") or v.get("head_cut") or "_face" not in item)) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
+                  and not (strict and (v.get("collage") or v.get("head_cut") or "_face" not in item
+                                       or (item["_face"][1] - item["_face"][0]) < 0.07))   # คนเล็กเกินไปในภาพ and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
                   and (v.get("bottom_clear", True) or fbot <= 0.55) and fbot <= face_lim)
             if wm and page_cfg.get("photo_watermark") == "never":
                 ok = False
             if not ok:
                 why = ("ภาพไม่ตรงกับข่าว" if not v.get("relevant", True)
                        else "ภาพต่อกัน/แบ่งครึ่ง" if v.get("collage")
-                       else "หัวขาด/ไม่เห็นหน้าคนหลัก" if strict and (v.get("head_cut") or "_face" not in item) else "มีลายน้ำ/โลโก้ตัดออกไม่ได้" if wm and page_cfg.get("photo_watermark") == "never"
+                       else "หัวขาด/ไม่เห็นหน้าคนหลัก" if strict and (v.get("head_cut") or "_face" not in item)
+                       else "คนในภาพเล็กเกินไป" if strict and (item["_face"][1] - item["_face"][0]) < 0.07 else "มีลายน้ำ/โลโก้ตัดออกไม่ได้" if wm and page_cfg.get("photo_watermark") == "never"
                        else "พาดหัวจะบังหน้า/ท่าทางคน" if (not v.get("bottom_clear", True) and fbot > 0.55) or fbot > face_lim
                        else "มีตัวหนังสือทับ" if v.get("text_overlay") else "ภาพไม่สวย/ไม่ชัด")
                 print(f"  ข้ามภาพ ({why}: {v}) {item.get('title', '')[:50]}")

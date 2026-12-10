@@ -165,12 +165,20 @@
 "533904023765526|https://www.matichon.co.th/?p=6009059",
 "533904023765526|https://www.thaipost.net/?p=1125418",
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/09/tchouameni-mbappe-mejor-mundo-juega-nivel.html",
-"498481313357999|https://www.marca.com/en/football/2026/12/10/real-madrid-s-team-bus-crashes-into-hotel-wall-in-an-embarrassing-arrival-in-london-video.html"
+"498481313357999|https://www.marca.com/en/football/2026/12/10/real-madrid-s-team-bus-crashes-into-hotel-wall-in-an-embarrassing-arrival-in-london-video.html",
+"533904023765526|https://www.thaipost.net/?p=1125459",
+"533904023765526|CBMiU0FVX3lxTE9mb3VQcjhESjdRS3BYMlJwUVZOZHhWRmVsZV9LSnE5UmFBT3NqVUxacnI1Y01NU2k3SVpQcWdIWXl4TFdZR2FncEVqY2dCdjhOZFZB",
+"533904023765526|https://www.matichon.co.th/?p=6009067",
+"533904023765526|https://www.khaosod.co.th/?p=10498929",
+"533904023765526|https://thestandard.co/?p=1287754",
+"498481313357999|https://www.marca.com/futbol/champions-league/2026/12/09/pique-bernardo-silva-grada-emirates-vio.html",
+"498481313357999|https://www.managingmadrid.com/?p=116484",
+"498481313357999|https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
 ],
 "daily": {
 "2026-12-10": {
-"498481313357999": 12,
-"533904023765526": 6
+"498481313357999": 14,
+"533904023765526": 8
 }
 },
 "stories": {
@@ -198,6 +206,10 @@
 "achariya-wife-arrest": {
 "ts": 1796869143.725742,
 "title": "บุกจับ ภรรยาของ อัจฉริยะ คาบ้าน หลังขยายผลเส้นเงินเว็บพนันมวย"
+},
+"glatham-withdraw-no-confidence": {
+"ts": 1796872714.1725752,
+"title": "‘กล้าธรรม’ ไม่ซักฟอกแล้ว! เก็บโควตา 2 ชั่วโมง จับตาลงมติพรุ่งนี้"
 }
 },
 "498481313357999": {
@@ -252,6 +264,14 @@
 "real-madrid-team-bus-accident-london": {
 "ts": 1796869186.81117,
 "title": "Real Madrid’s team bus crashes into a hotel wall in an embarrassing arrival in London"
+},
+"bernardo-silva-emirates-pique": {
+"ts": 1796872841.7623856,
+"title": "El pique de Bernardo Silva con la grada del Emirates que no se vio"
+},
+"stats-arsenal-madrid-ucl": {
+"ts": 1796872849.4589403,
+"title": "6 stats from Arsenal 2-4 Real Madrid"
 }
 }
 }

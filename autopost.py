@@ -322,6 +322,8 @@ def photo_looks_good(im, item, page_cfg):
    / false ถ้าเป็นภาพของเรื่องอื่น (เช่น ภาพจากข่าวอื่นในหน้าเว็บ ภาพโฆษณา ภาพที่ไม่เกี่ยวกับคนหรือเหตุการณ์ในข่าว),
  "photo": true ถ้าเป็นภาพถ่ายจริง / false ถ้าเป็นกราฟิก โลโก้ อินโฟกราฟิก ภาพหน้าจอ หรือภาพปกที่ออกแบบมาแล้ว,
  "text_overlay": true ถ้ามีพาดหัว/ข้อความยาว/แบนเนอร์/กราฟิกตัวหนังสือใหญ่ทับอยู่บนภาพ (โลโก้สำนักข่าวที่มุมภาพ ตัวหนังสือบนเสื้อ ป้ายในฉาก ไม่นับ),
+ "text_bottom": true ถ้าครึ่งล่างของภาพมีตัวหนังสือที่พิมพ์/ทำกราฟิกทับลงบนภาพ ไม่ว่าเล็กหรือใหญ่ จางหรือชัด
+   (พาดหัวข่าวของสำนักอื่น แถบสี คำบรรยายภาพ ตัวหนังสือตัวใหญ่) — ไม่นับป้ายที่อยู่ในฉากจริง ตัวหนังสือบนเสื้อ โลโก้บนไมค์,
  "watermark": true ถ้ามีลายน้ำหรือโลโก้ของสำนักข่าว/ช่องทีวีอยู่บนภาพ (เช่น มุมภาพ),
  "watermark_box": [x0, y0, x1, y1] ตัวเลข 0-1 = กรอบที่ครอบลายน้ำ/โลโก้ทั้งหมด (ซ้าย บน ขวา ล่าง) ถ้าไม่มีตอบ null,
  "main_face_x": [ซ้าย, ขวา] ตัวเลข 0-1 = ขอบซ้าย-ขวาของ "ศีรษะ/ใบหน้าของคนหลักในข่าว" (คนที่สำคัญที่สุดในภาพ) ถ้าไม่เห็นหน้าคนหลักเลยตอบ null,
@@ -405,7 +407,7 @@ def photo_looks_good(im, item, page_cfg):
                     item["_wm"] = False
             item["_face_bottom"] = fbot
             face_lim = 0.62
-            ok = (v.get("relevant", True) and v.get("photo", True)
+            ok = (v.get("relevant", True) and v.get("photo", True) and not v.get("text_bottom", False)
                   and not (strict and (v.get("collage") or v.get("head_cut") or "_face" not in item
                                        or (item["_face"][1] - item["_face"][0]) < 0.07))   # คนเล็กเกินไปในภาพ and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
                   and (v.get("bottom_clear", True) or fbot <= 0.55) and fbot <= face_lim)
@@ -417,7 +419,7 @@ def photo_looks_good(im, item, page_cfg):
                        else "หัวขาด/ไม่เห็นหน้าคนหลัก" if strict and (v.get("head_cut") or "_face" not in item)
                        else "คนในภาพเล็กเกินไป" if strict and (item["_face"][1] - item["_face"][0]) < 0.07 else "มีลายน้ำ/โลโก้ตัดออกไม่ได้" if wm and page_cfg.get("photo_watermark") == "never"
                        else "พาดหัวจะบังหน้า/ท่าทางคน" if (not v.get("bottom_clear", True) and fbot > 0.55) or fbot > face_lim
-                       else "มีตัวหนังสือทับ" if v.get("text_overlay") else "ภาพไม่สวย/ไม่ชัด")
+                       else "มีตัวหนังสือทับ" if v.get("text_overlay") or v.get("text_bottom") else "ภาพไม่สวย/ไม่ชัด")
                 print(f"  ข้ามภาพ ({why}: {v}) {item.get('title', '')[:50]}")
             return ok
         except Exception:

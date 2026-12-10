@@ -261,6 +261,8 @@ def get_photo(item, min_width=800, page_cfg=None):
                 print(f"  ใช้ภาพอื่นในข่าว (ภาพที่ {n + 1}) แทนภาพหลัก")
             if (page_cfg or {}).get("photo_crop") == "portrait":
                 im = portrait_crop(im, item)
+                if im is None:          # ตัดแนวตั้งแล้วหน้าคนหลุดกรอบ → ลองภาพถัดไป
+                    continue
             item["_photo"] = im
             break
     return item["_photo"]
@@ -270,19 +272,30 @@ _CFG = None
 
 
 def portrait_crop(im, item):
-    """ภาพแนวนอน → ตัดเป็นแนวตั้ง 4:5 ให้คนในภาพอยู่กลาง (ใช้ตำแหน่งคนที่ AI บอก)
-    ถ้าคนกระจายกว้างเกินกรอบ (ภาพหมู่/ฉลองหลายคน) หรือ AI ไม่บอกตำแหน่ง → ใช้ภาพแนวนอนเดิม"""
+    """ตัดภาพเป็นแนวตั้ง 4:5 โดยให้ "หน้าคนหลัก" อยู่ในกรอบเต็มๆ (ผู้ใช้สั่ง 2026-12-10: ห้ามหัวขาด/หน้าขาด)
+    ถ้าไม่รู้ตำแหน่งหน้า หรือหน้าคนหลักใส่กรอบไม่ได้ → คืน None ให้ไปลองภาพอื่น"""
     W, H = im.size
     if W / H <= 0.8:
         return im
-    a, b = item.get("_subj") or (0.35, 0.65)
+    face = item.get("_face")
+    if not face:
+        print("  ไม่รู้ตำแหน่งหน้าคนหลัก → ไม่ตัดภาพนี้ ลองภาพอื่น")
+        return None
+    fa, fb = face
     cw = round(H * 0.8)
-    x = int((a + b) / 2 * W - cw / 2)
+    margin = 0.04 * W
+    if (fb - fa) * W + 2 * margin > cw:
+        print("  หน้าคนหลักกว้างเกินกรอบแนวตั้ง → ลองภาพอื่น")
+        return None
+    x = int((fa + fb) / 2 * W - cw / 2)
     x = max(0, min(W - cw, x))
+    if fa * W - margin < x - 1 or fb * W + margin > x + cw + 1:
+        print("  ตัดแล้วหน้าคนหลักหลุดขอบ → ลองภาพอื่น")
+        return None
     out = im.crop((x, 0, x + cw, H))
-    if out.width < 1080:                      # ภาพตัดแล้วเล็ก: ขยายให้คมพอบนมือถือ
+    if out.width < 1080:
         out = out.resize((1080, round(1080 * out.height / out.width)), Image.LANCZOS)
-    print(f"  ตัดเป็นภาพแนวตั้ง 4:5 (คนอยู่ช่วง {a:.2f}-{b:.2f} ของภาพ)")
+    print(f"  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง {fa:.2f}-{fb:.2f})")
     return out
 
 
@@ -306,6 +319,9 @@ def photo_looks_good(im, item, page_cfg):
  "photo": true ถ้าเป็นภาพถ่ายจริง / false ถ้าเป็นกราฟิก โลโก้ อินโฟกราฟิก ภาพหน้าจอ หรือภาพปกที่ออกแบบมาแล้ว,
  "text_overlay": true ถ้ามีพาดหัว/ข้อความยาว/แบนเนอร์/กราฟิกตัวหนังสือใหญ่ทับอยู่บนภาพ (โลโก้สำนักข่าวที่มุมภาพ ตัวหนังสือบนเสื้อ ป้ายในฉาก ไม่นับ),
  "watermark": true ถ้ามีลายน้ำหรือโลโก้ของสำนักข่าว/ช่องทีวีอยู่บนภาพ (เช่น มุมภาพ),
+ "main_face_x": [ซ้าย, ขวา] ตัวเลข 0-1 = ขอบซ้าย-ขวาของ "ศีรษะ/ใบหน้าของคนหลักในข่าว" (คนที่สำคัญที่สุดในภาพ) ถ้าไม่เห็นหน้าคนหลักเลยตอบ null,
+ "head_cut": true ถ้าศีรษะของคนหลักถูกขอบภาพตัดขาด หรือเห็นแค่ลำตัว/ขา ไม่เห็นหน้า,
+ "collage": true ถ้าเป็นภาพหลายภาพต่อกัน/แบ่งครึ่งจอ/ภาพเปรียบเทียบสองฝั่ง/ภาพตัดต่อ,
  "people_x": [ซ้าย, ขวา] ตัวเลข 0-1 = ขอบซ้ายสุดและขวาสุด (แนวนอน) ของบุคคลสำคัญ/แอ็กชันหลักทั้งหมดในภาพ รวมแขนขาที่กำลังทำท่า (0 = ซ้ายสุด, 1 = ขวาสุด) ถ้าไม่มีคนตอบ [0.3, 0.7],
  "face_bottom": ตัวเลข 0-1 = ตำแหน่งขอบล่างของ "ใบหน้าที่อยู่ต่ำที่สุด" ในภาพ วัดจากด้านบน (0 = บนสุด, 1 = ล่างสุด) ถ้าไม่มีใบหน้าเลยตอบ 0,
  "bottom_clear": true ถ้าช่วง 40% ล่างของภาพ (ที่จะวางพาดหัวทับ) ไม่มีใบหน้าคน และไม่ใช่จุดสำคัญของภาพ
@@ -334,12 +350,23 @@ def photo_looks_good(im, item, page_cfg):
                     item["_subj"] = (a, b)
             except Exception:
                 pass
-            ok = (v.get("relevant", True) and v.get("photo", True) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
+            item.pop("_face", None)
+            try:
+                a, b = (float(x) for x in v.get("main_face_x") or [])
+                if 0 <= a < b <= 1:
+                    item["_face"] = (a, b)
+            except Exception:
+                pass
+            strict = page_cfg.get("card_style") == "windista_x"
+            ok = (v.get("relevant", True) and v.get("photo", True)
+                  and not (strict and (v.get("collage") or v.get("head_cut") or "_face" not in item)) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
                   and v.get("bottom_clear", True) and float(v.get("face_bottom") or 0) <= (0.55 if page_cfg.get("card_style") == "windista_x" else 0.58))
             if wm and page_cfg.get("photo_watermark") == "never":
                 ok = False
             if not ok:
-                why = ("ภาพไม่ตรงกับข่าว" if not v.get("relevant", True) else "พาดหัวจะบังหน้า/ท่าทางคน" if not v.get("bottom_clear", True) or float(v.get("face_bottom") or 0) > (0.55 if page_cfg.get("card_style") == "windista_x" else 0.58)
+                why = ("ภาพไม่ตรงกับข่าว" if not v.get("relevant", True)
+                       else "ภาพต่อกัน/แบ่งครึ่ง" if v.get("collage")
+                       else "หัวขาด/ไม่เห็นหน้าคนหลัก" if strict and (v.get("head_cut") or "_face" not in item) else "พาดหัวจะบังหน้า/ท่าทางคน" if not v.get("bottom_clear", True) or float(v.get("face_bottom") or 0) > (0.55 if page_cfg.get("card_style") == "windista_x" else 0.58)
                        else "มีตัวหนังสือทับ" if v.get("text_overlay") else "ภาพไม่สวย/ไม่ชัด")
                 print(f"  ข้ามภาพ ({why}: {v}) {item.get('title', '')[:50]}")
             return ok

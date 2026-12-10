@@ -66,6 +66,13 @@ pages:
       - { name: ประชาชาติธุรกิจ, url: "https://www.prachachat.net/feed" }
       - { name: ไทยรัฐ, url: "https://www.thairath.co.th/rss/news" }
       - { name: ช่องวัน31, url: "https://www.one31.net/rss" }
+      - { name: ข่าวสด, url: "https://www.khaosod.co.th/entertainment/feed" }
+      - { name: ข่าวสด, url: "https://www.khaosod.co.th/crime/feed" }
+      - { name: ข่าวสด, url: "https://www.khaosod.co.th/around-thailand/feed" }
+      - { name: มติชน, url: "https://www.matichon.co.th/entertainment/feed" }
+      - { name: มติชน, url: "https://www.matichon.co.th/local/crime/feed" }
+      - { name: มติชน, url: "https://www.matichon.co.th/region/feed" }
+      - { name: มติชน, url: "https://www.matichon.co.th/social/feed" }
       - { name: ไทยรัฐ, google: "site:thairath.co.th" }
       - { name: อมรินทร์ทีวี, google: "site:amarintv.com" }
       - { name: PPTV, google: "site:pptvhd36.com" }

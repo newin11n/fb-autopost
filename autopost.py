@@ -299,8 +299,11 @@ def photo_looks_good(im, item, page_cfg):
     buf = io.BytesIO()
     small.save(buf, "JPEG", quality=80)
     prompt = """ดูภาพนี้ที่จะใช้เป็นภาพประกอบโพสต์ข่าวบน Facebook (เราจะใส่พาดหัวของเราเองทับด้านล่างภาพ)
+ข่าวนี้คือ: """ + (item.get("title") or "")[:200] + """
 ตอบเป็น JSON เท่านั้น:
-{"photo": true ถ้าเป็นภาพถ่ายจริง / false ถ้าเป็นกราฟิก โลโก้ อินโฟกราฟิก ภาพหน้าจอ หรือภาพปกที่ออกแบบมาแล้ว,
+{"relevant": true ถ้าภาพนี้เป็นภาพของเหตุการณ์/บุคคล/สถานที่ในข่าวนี้ หรือเป็นภาพประกอบที่เข้ากับเรื่องนี้ได้ชัดเจน
+   / false ถ้าเป็นภาพของเรื่องอื่น (เช่น ภาพจากข่าวอื่นในหน้าเว็บ ภาพโฆษณา ภาพที่ไม่เกี่ยวกับคนหรือเหตุการณ์ในข่าว),
+ "photo": true ถ้าเป็นภาพถ่ายจริง / false ถ้าเป็นกราฟิก โลโก้ อินโฟกราฟิก ภาพหน้าจอ หรือภาพปกที่ออกแบบมาแล้ว,
  "text_overlay": true ถ้ามีพาดหัว/ข้อความยาว/แบนเนอร์/กราฟิกตัวหนังสือใหญ่ทับอยู่บนภาพ (โลโก้สำนักข่าวที่มุมภาพ ตัวหนังสือบนเสื้อ ป้ายในฉาก ไม่นับ),
  "watermark": true ถ้ามีลายน้ำหรือโลโก้ของสำนักข่าว/ช่องทีวีอยู่บนภาพ (เช่น มุมภาพ),
  "people_x": [ซ้าย, ขวา] ตัวเลข 0-1 = ขอบซ้ายสุดและขวาสุด (แนวนอน) ของบุคคลสำคัญ/แอ็กชันหลักทั้งหมดในภาพ รวมแขนขาที่กำลังทำท่า (0 = ซ้ายสุด, 1 = ขวาสุด) ถ้าไม่มีคนตอบ [0.3, 0.7],
@@ -331,12 +334,12 @@ def photo_looks_good(im, item, page_cfg):
                     item["_subj"] = (a, b)
             except Exception:
                 pass
-            ok = (v.get("photo", True) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
-                  and v.get("bottom_clear", True) and float(v.get("face_bottom") or 0) <= (0.5 if page_cfg.get("card_style") == "windista_x" else 0.58))
+            ok = (v.get("relevant", True) and v.get("photo", True) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
+                  and v.get("bottom_clear", True) and float(v.get("face_bottom") or 0) <= (0.55 if page_cfg.get("card_style") == "windista_x" else 0.58))
             if wm and page_cfg.get("photo_watermark") == "never":
                 ok = False
             if not ok:
-                why = ("พาดหัวจะบังหน้า/ท่าทางคน" if not v.get("bottom_clear", True) or float(v.get("face_bottom") or 0) > 0.58
+                why = ("ภาพไม่ตรงกับข่าว" if not v.get("relevant", True) else "พาดหัวจะบังหน้า/ท่าทางคน" if not v.get("bottom_clear", True) or float(v.get("face_bottom") or 0) > (0.55 if page_cfg.get("card_style") == "windista_x" else 0.58)
                        else "มีตัวหนังสือทับ" if v.get("text_overlay") else "ภาพไม่สวย/ไม่ชัด")
                 print(f"  ข้ามภาพ ({why}: {v}) {item.get('title', '')[:50]}")
             return ok

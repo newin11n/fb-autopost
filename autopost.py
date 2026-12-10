@@ -273,13 +273,10 @@ def portrait_crop(im, item):
     """ภาพแนวนอน → ตัดเป็นแนวตั้ง 4:5 ให้คนในภาพอยู่กลาง (ใช้ตำแหน่งคนที่ AI บอก)
     ถ้าคนกระจายกว้างเกินกรอบ (ภาพหมู่/ฉลองหลายคน) หรือ AI ไม่บอกตำแหน่ง → ใช้ภาพแนวนอนเดิม"""
     W, H = im.size
-    if W / H <= 1.05 or not item.get("_subj"):
+    if W / H <= 0.8:
         return im
-    a, b = item["_subj"]
+    a, b = item.get("_subj") or (0.35, 0.65)
     cw = round(H * 0.8)
-    if (b - a) * W > cw * 0.95:
-        print("  คนในภาพกระจายกว้าง → ใช้ภาพแนวนอนเดิม")
-        return im
     x = int((a + b) / 2 * W - cw / 2)
     x = max(0, min(W - cw, x))
     out = im.crop((x, 0, x + cw, H))
@@ -335,7 +332,7 @@ def photo_looks_good(im, item, page_cfg):
             except Exception:
                 pass
             ok = (v.get("photo", True) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
-                  and v.get("bottom_clear", True) and float(v.get("face_bottom") or 0) <= 0.58)
+                  and v.get("bottom_clear", True) and float(v.get("face_bottom") or 0) <= (0.5 if page_cfg.get("card_style") == "windista_x" else 0.58))
             if wm and page_cfg.get("photo_watermark") == "never":
                 ok = False
             if not ok:
@@ -494,6 +491,8 @@ def resolve_names(post, cfg):
     post["headline"] = sub(post.get("headline"))
     post["caption"] = sub(post.get("caption"))
     post["highlight"] = [sub(h) for h in post.get("highlight") or []]
+    post["speaker"] = sub(post.get("speaker"))
+    post["said_to"] = sub(post.get("said_to"))
     tags = []
     for t in post.get("tags") or []:
         t = "#" + re.sub(r"[^\w\u0E00-\u0E7F]", "", sub(t).lstrip("#"))
@@ -535,7 +534,9 @@ def build_prompt(item, body, page_cfg):
   "caption": "เนื้อข่าวฉบับเต็มสำหรับแคปชัน ให้คนอ่านจบในโพสต์โดยไม่ต้องกดลิงก์: บรรทัดแรกเป็นพาดหัวนำ 1 บรรทัด (มีอีโมจิ 1 ตัว) เว้นบรรทัด แล้วเล่าเนื้อหาข่าว 2-4 ย่อหน้าสั้น ครอบคลุม ใคร ทำอะไร ที่ไหน เมื่อไร เพราะอะไร ตัวเลข/คำพูดสำคัญ และความเป็นมาที่อยู่ในข่าว ยาวประมาณ 400-900 ตัวอักษร (ถ้าต้นฉบับมีข้อมูลน้อย เขียนเท่าที่มี ห้ามเติมเอง) ไม่ต้องใส่แฮชแท็กและลิงก์",
   "tags": ["แฮชแท็กที่เกี่ยวกับข่าวนี้ 3-5 อัน เช่น ชื่อคน ทีม องค์กร สถานที่ หรือประเด็นหลัก ขึ้นต้นด้วย # เขียนติดกันไม่มีเว้นวรรค ใช้ภาษาไทยหรืออังกฤษตามที่คนไทยค้นหาจริง เช่น #เอ็มบัปเป้ #UCL #ราคาน้ำมัน"],
   "highlight": ["คำสำคัญ 1-2 คำที่ต้องเด่นที่สุดในพาดหัว (ต้องเป็นคำที่อยู่ในพาดหัวตรงตัว เช่น ชื่อคน หรือคำแรงๆ) จะทำเป็นสีเด่นบนภาพ"],
-  "label": "{LABEL_HELP_X if page_cfg.get('card_style') == 'windista_x' else LABEL_HELP}"}}
+  "label": "{LABEL_HELP_X if page_cfg.get('card_style') == 'windista_x' else LABEL_HELP}",
+  "speaker": "ถ้าพาดหัวเป็นคำพูดของใคร ใส่ชื่อคนพูด เช่น [[Jude Bellingham]] ถ้าไม่ใช่คำพูด ให้เว้นว่าง",
+  "said_to": "ถ้าเป็นคำพูด พูดกับสื่อไหน/ที่ไหน เช่น TNT Sports, แถลงข่าวหลังเกม ถ้าไม่รู้ให้เว้นว่าง"}}
 
 --- ข่าวต้นฉบับ (จาก {item['source']}) ---
 พาดหัว: {item['title']}
@@ -573,7 +574,8 @@ def parse_json(text):
             tags.append(t)
     return {"headline": data["headline"].strip(), "caption": data["caption"].strip(),
             "label": label if label in CARD_LABELS else "", "tags": tags[:5],
-            "highlight": [str(h).strip() for h in (data.get("highlight") or []) if str(h).strip()][:2]}
+            "highlight": [str(h).strip() for h in (data.get("highlight") or []) if str(h).strip()][:2],
+            "speaker": str(data.get("speaker") or "").strip(), "said_to": str(data.get("said_to") or "").strip()}
 
 
 def ai_gemini(prompt, cfg, raw=False):
@@ -1010,6 +1012,20 @@ def draw_rich_line(d, xy, line, font, color, hl_color, highlight, **kw):
         pos = b
 
 
+def exact_45(im):
+    """ตัดกลางภาพให้เป็น 4:5 พอดี แล้วทำเป็น 1080x1350 (ภาพแนวนอนถูกตัดให้คนอยู่กลางแล้วใน portrait_crop)"""
+    W, H = im.size
+    if W / H > 0.8:
+        cw = round(H * 0.8)
+        x = (W - cw) // 2
+        im = im.crop((x, 0, x + cw, H))
+    elif W / H < 0.8:
+        ch = round(W / 0.8)
+        y = int((H - ch) * 0.2)
+        im = im.crop((0, y, W, y + ch))
+    return im.resize((1080, 1350), Image.LANCZOS).convert("RGBA")
+
+
 def portrait_canvas(photo):
     """ภาพแนวนอน → การ์ดแนวตั้ง 4:5: ภาพจริงเต็มความกว้างชิดบน พื้นหลังเป็นภาพเดิมเบลอมืด
     พื้นที่ด้านล่างภาพไว้ใส่พาดหัว (พาดหัวไม่ทับคนในภาพเลย)"""
@@ -1056,7 +1072,7 @@ def fit_in_box(headline, font_path, max_w, max_lines, start, stop, line_k, max_h
     return f, lines, size
 
 
-def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None):
+def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None, speaker="", said_to=""):
     """การ์ดข่าวบนภาพ แต่ละเพจคนละสไตล์ (card_style ใน config)
     thai_news: แบบเพจข่าวไทย — พาดหัวบนแถบดำทึบ คำสำคัญสีเหลือง แถบเหลืองข้าง ป้าย "ด่วน" สีแดง
     football:  แบบเพจบอลต่างประเทศ — เงาดำเข้มล่างภาพ พาดหัวขาวมีเงา คำสำคัญสีทอง แถบ BREAKING แดงเต็มความกว้าง"""
@@ -1064,8 +1080,8 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
     head_font = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")       # พาดหัว: ตัวไม่หนา แต่เส้นชัด อ่านง่าย
     tag_font = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")           # ป้ายสั้นๆ (ด่วน / BREAKING)
     img = fit_photo(photo)
-    if page.get("card_style") == "windista_x" and img.width / img.height > 1.05:
-        img = portrait_canvas(img)     # ภาพแนวนอน: วางภาพเต็มกว้างด้านบน พาดหัวอยู่ใต้ภาพ ไม่ทับหน้าคน
+    if page.get("card_style") == "windista_x":
+        img = exact_45(img)            # วินดิสต้า: ภาพเต็มกรอบแนวตั้ง 1080x1350 ทุกใบ
     W, H = img.size
     S = W / 1080
     z = lambda v: round(v * S)
@@ -1083,34 +1099,58 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
         sd.line([(0, y), (W, y)], fill=(0, 0, 0, int(90 * (1 - y / z(140)))))
 
     if style == "windista_x":
-        # แบบการ์ด X ที่ผู้ใช้ชอบ: พาดหัวตัวใหญ่กึ่งกลาง ป้ายเหลืองมน (REPORT/STAT/...) คำสำคัญสีแดง เงาดำล่างภาพ
-        semi = os.path.join(BASE, "fonts", "NotoSansThai-SemiBold.ttf")
-        pill_h = z(64) if label else 0
-        f, lines, size = fit_in_box(headline, semi, W - z(80) * 2, 4,
-                                    z(108 if tall else 74), z(60 if tall else 40), 1.22,
-                                    int(H * (0.34 if tall else 0.32)) - pill_h)
-        line_h = int(size * 1.22)
-        text_top = H - z(70 if tall else 48) - len(lines) * line_h
-        top = text_top - (pill_h + z(22) if label else 0) - z(20)
-        start = max(top - z(300 if tall else 90), 0)
+        # การ์ดแนวตั้งเต็มภาพ (แบบการ์ดคำพูดเพจบอลต่างประเทศ): เงาดำล่าง เครื่องหมายคำพูดสีเหลือง
+        # พาดหัวตัวหนาสีขาวกึ่งกลาง ชื่อคนพูดสีเหลือง + พูดกับสื่อไหน / ข่าวทั่วไปใช้ป้ายสีแทนเครื่องหมายคำพูด
+        bold = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")
+        med = os.path.join(BASE, "fonts", "NotoSansThai-Medium.ttf")
+        yellow, white = (255, 230, 0), (255, 255, 255)
+        speaker = strip_emoji(speaker or "").strip()
+        said_to = strip_emoji(said_to or "").strip()
+        is_quote = bool(speaker) or label == "QUOTE"
+        f_sp = ImageFont.truetype(bold, z(50))
+        f_to = ImageFont.truetype(med, z(32))
+        foot = 0
+        if speaker:
+            foot += z(66)
+        if said_to:
+            foot += z(46)
+        f, lines, size = fit_in_box(headline, bold, W - z(70) * 2, 5, z(86), z(50), 1.18, int(H * 0.30))
+        line_h = int(size * 1.18)
+        bottom = H - z(64)
+        text_top = bottom - foot - (z(16) if foot else 0) - len(lines) * line_h
+        mark_h = z(110) if is_quote else (z(64) + z(22) if label else 0)
+        top = text_top - mark_h - z(20)
+        start = max(top - z(320), 0)
         for y in range(start, H):                        # เงาดำล่างภาพ
-            a = 225 if y >= top + z(40) else int(225 * ((y - start) / max(top + z(40) - start, 1)) ** 1.4)
+            a = 235 if y >= top + z(60) else int(235 * ((y - start) / max(top + z(60) - start, 1)) ** 1.5)
             sd.line([(0, y), (W, y)], fill=(0, 0, 0, a))
         img = Image.alpha_composite(img, shade)
         glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         gd = ImageDraw.Draw(glow)
         for n, ln in enumerate(lines):
-            gd.text(((W - f.getlength(ln)) / 2, text_top + n * line_h + z(5)), ln, font=f, fill=(0, 0, 0, 255))
-        img = Image.alpha_composite(img, glow.filter(ImageFilter.GaussianBlur(z(12))))
+            gd.text(((W - f.getlength(ln)) / 2, text_top + n * line_h + z(4)), ln, font=f, fill=(0, 0, 0, 255))
+        img = Image.alpha_composite(img, glow.filter(ImageFilter.GaussianBlur(z(10))))
         d = ImageDraw.Draw(img)
         for n, ln in enumerate(lines):
             draw_rich_line(d, ((W - f.getlength(ln)) / 2, text_top + n * line_h), ln, f,
-                           (255, 255, 255), (255, 30, 30), highlight)
-        if label:
-            f_lb = ImageFont.truetype(semi, z(38))
+                           white, yellow, highlight)
+        y = text_top + len(lines) * line_h + z(16)
+        if speaker:
+            d.text((W // 2, y), speaker, font=f_sp, fill=yellow, anchor="ma")
+            y += z(66)
+        if said_to:
+            d.text((W // 2, y), said_to if said_to.startswith(("ให้สัมภาษณ์", "ผ่าน", "กับ", "ใน", "หลัง", "แถลง")) else f"ให้สัมภาษณ์กับ {said_to}",
+                   font=f_to, fill=white, anchor="ma")
+        if is_quote:                                     # เครื่องหมายคำพูดสีเหลืองตัวใหญ่
+            f_q = ImageFont.truetype(bold, z(230))
+            d.text((W // 2, text_top + z(70)), "\u201c\u201d", font=f_q, fill=yellow, anchor="mb",
+                   stroke_width=z(3), stroke_fill=yellow)
+        elif label:
+            pill_h = z(64)
+            f_lb = ImageFont.truetype(bold, z(36))
             lw = int(f_lb.getlength(label)) + z(52)
             lx, ly = (W - lw) // 2, text_top - pill_h - z(22)
-            bg, fg = ((225, 18, 30), (255, 255, 255)) if label == "BREAKING" else ((255, 230, 0), (17, 17, 17))
+            bg, fg = ((225, 18, 30), white) if label == "BREAKING" else (yellow, (17, 17, 17))
             d.rounded_rectangle([lx, ly, lx + lw, ly + pill_h], radius=z(12), fill=bg)
             d.text((W // 2, ly + pill_h // 2), label, font=f_lb, fill=fg, anchor="mm")
         paste_brand(img, page, pad, pad - z(16), z(54), S)
@@ -1238,7 +1278,7 @@ def render_card(post, item, cfg, page):
     photo = None if item.get("google") else get_photo(item, page_cfg=page)
     if photo is not None:
         return make_photo_card(post["headline"], item["source"], photo, cfg, page, post.get("label", ""),
-                               post.get("highlight"))
+                               post.get("highlight"), post.get("speaker", ""), post.get("said_to", ""))
     return make_card(post["headline"], item["source"], cfg, page)
 
 

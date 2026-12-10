@@ -1640,6 +1640,16 @@ def main():
                 checked += 1
                 if get_photo(i, page_cfg=page) is not None:
                     todo.append(i)
+                    continue
+                # ภาพของสำนักนี้ใช้ไม่ได้ → ลองภาพจากสำนักอื่นที่ลงข่าวเดียวกัน
+                for alt in [e for e in i.get("_extra") or [] if not e.get("google")][:3]:
+                    if get_photo(alt, page_cfg=page) is not None:
+                        alt["_extra"] = [e for e in i.get("_extra") or [] if e is not alt] + [dict(i, _extra=None)]
+                        alt["_story"] = i.get("_story", "")
+                        unique[unique.index(i)] = alt
+                        print(f"  ใช้ภาพจากข่าวเดียวกันของ {alt['source']} แทน")
+                        todo.append(alt)
+                        break
             if sort_wm:   # ภาพแบบที่ต้องการขึ้นก่อน (ยังเรียงตามความน่าสนใจ) ไม่พอค่อยใช้อีกแบบ เพจจะได้ไม่ขาดโพสต์
                 todo = ([t for t in todo if bool(t.get("_wm")) == want] + [t for t in todo if bool(t.get("_wm")) != want])[:quota + page.get("qc_spares", 3)]
                 print(f"ภาพมีลายน้ำสำนักข่าว {sum(1 for t in todo if t.get('_wm'))}/{len(todo)} ข่าว")

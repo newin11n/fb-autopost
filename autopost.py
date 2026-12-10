@@ -1112,8 +1112,6 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
         foot = 0
         if speaker:
             foot += z(66)
-        if said_to:
-            foot += z(46)
         f, lines, size = fit_in_box(headline, bold, W - z(70) * 2, 5, z(86), z(50), 1.18, int(H * 0.30))
         line_h = int(size * 1.18)
         bottom = H - z(64)
@@ -1138,9 +1136,6 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
         if speaker:
             d.text((W // 2, y), speaker, font=f_sp, fill=yellow, anchor="ma")
             y += z(66)
-        if said_to:
-            d.text((W // 2, y), said_to if said_to.startswith(("ให้สัมภาษณ์", "ผ่าน", "กับ", "ใน", "หลัง", "แถลง")) else f"ให้สัมภาษณ์กับ {said_to}",
-                   font=f_to, fill=white, anchor="ma")
         if is_quote:                                     # เครื่องหมายคำพูดสีเหลืองตัวใหญ่
             f_q = ImageFont.truetype(bold, z(230))
             d.text((W // 2, text_top + z(70)), "\u201c\u201d", font=f_q, fill=yellow, anchor="mb",

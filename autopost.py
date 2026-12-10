@@ -1443,6 +1443,8 @@ def main():
         left_today = page.get("daily_limit", 999) - daily.get(page_id, 0)
         quota = min(page.get("max_posts_per_run", 2), left_today)
         target = page.get("page_target")
+        if target and page.get("match_target") and page.get("match_focus") and post_match_day():
+            target = page["match_target"]      # วันหลังแข่ง: เป้าสูงขึ้น
         if target:
             on_page = None if dry else page_posts_today(page_id, token)
             if on_page is not None:

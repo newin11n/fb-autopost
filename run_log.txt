@@ -2,106 +2,154 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 33/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 39/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: glatham-withdraw-no-confidence) "พรรคกล้าธรรม" ถอนตัวไม่อภิปราย! ทีเด็ด! "ไม่ยกเวลา 2 ชั่วโม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jompalang-dsi) "เอก สายไหม" มอง DSI ทำคดี "กัน จอมพลัง" ช้า เสี่ยงหลักฐานเป
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jompalang-dsi) "กฤตนัย-คณิชา"รับแล้ว ให้"กัน จอมพลัง"ใช้บัญชี | เข้มข่าวค่ำ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: sutin-parliament-defense) "ม็อบเจนZ" เปิดสภาจำลองซักฟอกรัฐบาล ชูแคมเปญ "อย่าไว้ใจหนู" 
-  รวมเป็นโพสต์เดียว (air-force-fuel-theft): UPDATE: เอกราชเปิดขบวนการลักน้ำมัน F-16 ชี้ ‘อดุลย + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (siripong-parliament-debate): สิริพงษ์ ซัด "รักชนก" เล่นดราม่าการศึกษา ลั่นโกรธม + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (chada-kamolsak-shooting): "ชาดา" ลุกโต้กลางสภาฯ ซัดฝ่ายค้านพาดพิงปมลอบยิงกมล + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (siripong-meenchayanant-dispute): สิริพงศ์ แฉกลับ! อาณาจักรสีแสด โยงตระกูลมีนชัยนันท + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (pipat-parliament-defense): พิพัฒน์ ไล่ตอบซักฟอกฝ่ายค้าน ‘ตือ’ กู้ 115 ล้านยัง + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (genz-parliament-simulation): ถึงกับต้องหาม! ขอปิดสภาฯ(จำลอง) เพราะฝ่ายรัฐบาลหิว + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (suvarnabhumi-immigration-queue): ผบช.สตม.ลงสุวรรณภูมิ เร่งแก้คิวขาเข้า เสริมกำลัง 5 + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
-  9/10 UPDATE: เอกราชเปิดขบวนการลักน้ำมัน F-16 ชี้ ‘อดุลย์’ ปล่อยทุจริตซ้ำซาก
-  8/10 สิริพงษ์ ซัด "รักชนก" เล่นดราม่าการศึกษา ลั่นโกรธมาก ฝ่ายค้านบิดเบือนข
-  8/10 "ชาดา" ลุกโต้กลางสภาฯ ซัดฝ่ายค้านพาดพิงปมลอบยิงกมลศักดิ์ ยันไม่เกี่ยว
-  8/10 ช็อก! นึกว่าจะประกาศโบนัส ที่ไหนได้ เลิกจ้างสายฟ้าแลบกว่า 200 ชีวิต
-  8/10 ครอบครัวรับศพ “น้องมายด์” ไม่เชื่อแฟนหนุ่มอ้างปืนลั่น จี้ตำรวจเอาผิดถึ
-  ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.34, 0.99, 0.15], 'main_face_x': [0.63, 0.83], 'head_cut': False, 'collage': True, 'people_x': [0.15, 0.98], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) ทอ.แจงปมขโมยน้ำมันกองทัพ ยันจับจริง 2 ครั้ง สั่งขั
-  ใช้ข่าวเดียวกันจาก ไทยโพสต์ แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.34, 0.69, 0.16, 0.98], 'main_face_x': [0.46, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.62], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) พิพัฒน์ ไล่ตอบซักฟอกฝ่ายค้าน ‘ตือ’ กู้ 115 ล้านยัง
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.046, 0.992, 0.169], 'main_face_x': [0.149, 0.301], 'head_cut': False, 'collage': True, 'people_x': [0.012, 0.835], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 6}) ถึงกับต้องหาม! ขอปิดสภาฯ(จำลอง) เพราะฝ่ายรัฐบาลหิว
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 6}) ถึงกับต้องหาม! ขอปิดสภาฯ(จำลอง) เพราะฝ่ายรัฐบาลหิว
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 0.25], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.9, 'bottom_clear': False, 'score': 6}) ถึงกับต้องหาม! ขอปิดสภาฯ(จำลอง) เพราะฝ่ายรัฐบาลหิว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-chaos-fight) สภาเดือด! "ศุภชัย" ลั่นหุบปากก่อน! หลัง "ปกรณ์วุฒิ" ขอให้ไล่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: glatham-withdraw-no-confidence) สัญญาณร่วมรัฐบาล? "กล้าธรรม" ถอนตัวไม่ร่วมซักฟอก รมต. | เข้ม
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: siripong-meenchayanant-dispute) สิริพงษ์ ซัด "รักชนก" เล่นดราม่าการศึกษา ลั่นโกรธมาก ฝ่ายค้า
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: genz-parliament-simulation) ม็อบ Gen Z รวมตัวหน้ารัฐสภา จัดกิจกรรม ‘อย่าไว้ใจหนู’ เปิดสภ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: genz-parliament-simulation) Gen Z เปิดสภาจำลองซัดรัฐบาล เมินปัญหาการศึกษา เด็กหลุดระบบ-เ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jompalang-dsi) DSI เปิดผลสอบ "คณิชา-กฤตนัย" รับให้ "กัน จอมพลัง" ยืมใช้บัญช
+  รวมเป็นโพสต์เดียว (suchart-parliament-defense): ‘สุชาติ’ ลั่นกลางสภา ไม่รู้จะตายวันตายพรุ่ง ขอทำเพ + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (supamas-parliament-defense): ศุภมาส ซัด ฝ่ายค้าน ข้อมูลมั่วยิ่งกว่านิยาย ยันหลา + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (pipat-parliament-defense): ‘พิพัฒน์’ โต้ทุกข้อกล่าวหาฝ่ายค้าน ยันไม่รู้จัก ‘อ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (airforce-fuel-theft-debate): เดือด! สส.ส้มแฉลักน้ำมันในค่ายทหาร ดูดจาก F-16 จี้ + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (ukraine-russia-war-dec10): ยูเครน ถล่มรัสเซียคืน ที่เมืองตากันร็อก ตาย8 เจ็บ7 + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
+  9/10 **อึ้ง! ธนบดีแฉ สื่อบางรายยอมขายอุดมการณ์ แลกเงินหลักล้าน จากปกป้องชาต
+  8/10 ‘สุชาติ’ ลั่นกลางสภา ไม่รู้จะตายวันตายพรุ่ง ขอทำเพื่อลูกหลาน ฟันไม่เลี
+  8/10 ศุภมาส ซัด ฝ่ายค้าน ข้อมูลมั่วยิ่งกว่านิยาย ยันหลายโครงการเกิดก่อนนั่ง
+  8/10 สั่งปลด พระอาจารย์อ๊อด วัดหูช้าง เจ้าตำรับจารมืออาบน้ำมนต์พ้นวัด เซ่นค
+  8/10 ‘พิพัฒน์’ โต้ทุกข้อกล่าวหาฝ่ายค้าน ยันไม่รู้จัก ‘อาม่าสุนีย์’ กว้านซื้
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [279, 418], 'head_cut': False, 'collage': False, 'people_x': [147, 900], 'face_bottom': 0.638, 'bottom_clear': True, 'score': 8}) ‘สุชาติ’ ลั่นกลางสภา ไม่รู้จะตายวันตายพรุ่ง ขอทำเพ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.73, 0.985, 0.165], 'main_face_x': [0.354, 0.579], 'head_cut': False, 'collage': False, 'people_x': [0.045, 0.95], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 7}) เสียหายหลัก10 ล้าน! บ.อีเวนต์แจ้งความคู่สัญญาไม่ส่
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ มติชน แทน
+  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.046, 0.963, 0.104], 'main_face_x': [0.665, 0.796], 'head_cut': False, 'collage': False, 'people_x': [0.322, 0.941], 'face_bottom': 0.992, 'bottom_clear': False, 'score': 7}) สั่งปลด พระอาจารย์อ๊อด วัดหูช้าง เจ้าตำรับจารมืออา
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.963, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) ทอ.แจงยิบ หลังถูก สส.พรรคประชาชน แฉขบวนการขโมยน้ำม
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.033, 0.985, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) ทอ.แจงยิบ หลังถูก สส.พรรคประชาชน แฉขบวนการขโมยน้ำม
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.08], 'main_face_x': [0.38, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.21, 0.82], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 3}) ทอ.แจงยิบ หลังถูก สส.พรรคประชาชน แฉขบวนการขโมยน้ำม
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.05, 0.98, 0.16], 'main_face_x': [0.3, 0.98], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 1.0, 'bottom_clear': False, 'score': 3}) ทอ.แจงยิบ หลังถูก สส.พรรคประชาชน แฉขบวนการขโมยน้ำม
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.912, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.043, 0.988], 'face_bottom': 0.697, 'bottom_clear': False, 'score': 3}) ทอ.แจงยิบ หลังถูก สส.พรรคประชาชน แฉขบวนการขโมยน้ำม
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.916, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ทอ.แจงยิบ หลังถูก สส.พรรคประชาชน แฉขบวนการขโมยน้ำม
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.032, 0.931, 0.134], 'main_face_x': [0.395, 0.46], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.793], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 5}) รวยไม่ไหว! ปชช.รุมเขียนป้ายผ้า ระบายความในใจ จี้ เ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) รวยไม่ไหว! ปชช.รุมเขียนป้ายผ้า ระบายความในใจ จี้ เ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.23, 0.63], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) รวยไม่ไหว! ปชช.รุมเขียนป้ายผ้า ระบายความในใจ จี้ เ
   ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 25 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.041, 0.963, 0.144], 'main_face_x': [0.019, 0.228], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.968], 'face_bottom': 0.771, 'bottom_clear': False, 'score': 6}) เปิดพฤติการณ์ คนไทยถูกหลอกไปทำงานรัสเซีย อ้างได้เด
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.24, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.99], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) เปิดพฤติการณ์ คนไทยถูกหลอกไปทำงานรัสเซีย อ้างได้เด
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 28 | รอบนี้จะโพสต์ 6 (สำรอง 0)
 
-[1] ไทยโพสต์: ‘สิริพงศ์’ ดับเครื่องชนโต้ปมล็อบบี้! เปิดตัวเลขรับงานก่อสร้างกรมทางหลวง ‘สีแสด’ ได้เยอะกว่าสีน้ำเงิน
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1017025038142601
+[1] มติชน: เสียหายหลัก10 ล้าน! บ.อีเวนต์แจ้งความคู่สัญญาไม่ส่งมอบบัตร Tomorrowland กระทบลูกค้าหลายร้อยราย
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ✓ โพสต์แล้ว id=533904023765526_1017083671470071
 
-[2] มติชน: ถึงกับต้องหาม! ขอปิดสภาฯ(จำลอง) เพราะฝ่ายรัฐบาลหิวข้าว – ส.ส.ประชาชน แวะส่องม็อบเจน Z
-  ถอดชื่อไทยใหม่ 5 ชื่อ
-  ตั้งเวลาโพสต์ 19:29
-  ✓ โพสต์แล้ว id=1017025204809251
+[2] ข่าวสด: “ศุภมาส” สวนฝ่ายค้าน ขุดอดีตก่อนเป็น รมว.อว.มาซักฟอก ตัดพ้อต้องตอบคำถามลูกถูกกล่าวหาว่าแม่โกง
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 20:30
+  ✓ โพสต์แล้ว id=1017083928136712
 
-[3] ประชาชาติธุรกิจ: บ้านมือสองค้างตลาด 2.25 แสนหน่วย บ้านเดี่ยวโคราชแห่ขายมากสุด ยอดโอนลดทั่วประเทศ
-  ตั้งเวลาโพสต์ 19:51
-  ✓ โพสต์แล้ว id=1017025291475909
+[3] ข่าวสด: สั่งปลด พระอาจารย์อ๊อด วัดหูช้าง เจ้าตำรับจารมืออาบน้ำมนต์พ้นวัด เซ่นคลิปเสียงสยิวกับสีกา
+  ตั้งเวลาโพสต์ 20:39
+  ✓ โพสต์แล้ว id=1017084138136691
+
+[4] ไทยโพสต์: ‘พิพัฒน์’ โต้ทุกข้อกล่าวหาฝ่ายค้าน ยันไม่รู้จัก ‘อาม่าสุนีย์’ กว้านซื้อที่ดินเก็งกำไร
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ตั้งเวลาโพสต์ 20:48
+  ✓ โพสต์แล้ว id=1017084521469986
+
+[5] มติชน: รวยไม่ไหว! ปชช.รุมเขียนป้ายผ้า ระบายความในใจ จี้ เขียนรัฐธรรมนูญใหม่ด่วนๆ
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 20:56
+  ✓ โพสต์แล้ว id=1017084868136618
+
+[6] มติชน: เปิดพฤติการณ์ คนไทยถูกหลอกไปทำงานรัสเซีย อ้างได้เดือนละแสน สุดท้ายให้เป็นทหารรับจ้าง
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 21:05
+  ✓ โพสต์แล้ว id=1017085401469898
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 40/50 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~42 โพสต์ → รอบนี้โพสต์ 2
+บนเพจวันนี้มีแล้ว 45/50 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 2
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho: ‘We Knew How to Exploit Arsenal’s DNA’
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-build-up-arsenal) ‘Exploit Arsenal’s DNA’—Jose Mourinho Rubs Salt in Gunners’ 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) 'Where are you going?!' - Thierry Henry tears into Arsenal t
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Real Madrid’s Champions League win at Arsenal proves Jose Mo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-build-up-arsenal) Mourinho: ‘We Knew How to Exploit Arsenal’s DNA’
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Here is what football legends had to say about Real Madrid’s
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-post-match-arsenal) Bellingham, el primero en ofrecerse a Mou y el último en dej
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal vs. Real Madrid - Final Score - December 09, 2026
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Clever plan: how Mourinho set the 'Emirates trap' to end Rea
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) The Special One is back: Why Real Madrid can win the Champio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) How Real Madrid exploited a Premier League obsession to humi
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal don’t look like Arsenal. Their defence was torn apar
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Thierry Henry rips into three Arsenal stars and Mikel Arteta
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) José Mourinho on 'crazy' Kylian Mbappé goal for Real Madrid 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho reflects on Real Madrid’s “spectacular” Arsenal win
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) 'It's not normal!' – Jose Mourinho blown away by Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Jamie Carragher points the blame as Real Madrid and Kylian M
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho says Real Madrid exploited Arsenal's weakness 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho issues verdict after ‘not normal’ Real Madrid win v
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Real Madrid boss Jose Mourinho raves over Kylian Mbappe's 'i
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mbappe leaves Arsenal reeling with brilliant brace as Mourin
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Here is what football legends had to say about Real Madrid’s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-post-match-arsenal) Bellingham, el primero en ofrecerse a Mou y el último en dej
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) ‘I’m so proud’ – Wholesome moment Jose Mourinho gives his Re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) How Real Madrid exploited a Premier League obsession to humi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Arsenal don’t look like Arsenal. Their defence was torn apar
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) José Mourinho on 'crazy' Kylian Mbappé goal for Real Madrid 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) Mbappé rompe un récord de Messi y va a por Cristiano Ronaldo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Henry rips into three Arsenal stars after Real Madrid humbli
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho says Real Madrid exploited Arsenal's weakness 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Jose Mourinho forced to apologise to Real Madrid stars as Vi
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho issues verdict after ‘not normal’ Real Madrid win v
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal 2-4 Real Madrid: Jose Mourinho gives honest verdict 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Real Madrid boss Jose Mourinho raves over Kylian Mbappe's 'i
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Henry slams Arsenal star's display against Real Madrid: 'Whe
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Real Madrid: Mourinho offers rare apology to Arsenal target 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho praises Mbappe after Real Madrid’s 4-2 win over Ars
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) ‘I Loved Both’: Jose Mourinho hails Real Madrid control afte
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Henry tears into Arsenal defenders after Real Madrid defeat
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho’s two-word half-time team talk shows Real Madrid do
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Kylian Mbappe sends message to Arsenal fans after Real Madri
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) UCL: Mourinho Hails 'Special' Mbappe After Real Madrid Star 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-post-match-arsenal) Vengeful Jude Bellingham reveals how videos of Declan Rice’s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Mourinho praises players and insists Real Madrid are not bet
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) José Mourinho takes huge step toward ending 13-year Champion
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-build-up-arsenal) Clever plan: how Mourinho set the 'Emirates trap' to end Rea
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) The Special One is back: Why Real Madrid can win the Champio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Real Madrid winning the Champions League would be 'amazing',
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Champions League: Real Madrid guarantees round of 16' berth 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal vs. Real Madrid - Final Score - December 09, 2026
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) El Real Madrid, clasificado para los octavos de Champions
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Ojo a la reacción de Vinicius con un aficionado del Arsenal
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-post-match-arsenal) Mbappé after Arsenal brace: They want to hurt me personally,
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho still special, still on a mission
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) El Emirates retrata la nueva realidad de Vinicius
-  รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Thierry Henry rips into three Arsenal stars and Mi + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-wenger-mock-arsenal): Never one to miss a chance: Mourinho mocks Wenger  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (tchouameni-liverpool-link-arsenal): What Aurelien Tchouameni said about Liverpool imme + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (atletico-sevilla-athletic-dispute-real-madrid): Barcelona drawn into comparison as Mourinho faces  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 4/10)
-  10/10 Thierry Henry rips into three Arsenal stars and Mikel Arteta after 4-2
-  10/10 Never one to miss a chance: Mourinho mocks Wenger after four-goal win 
+คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 4/10)
   9/10 "What a Player!" – Rio Ferdinand, Jack Grealish & Spanish Press Hail A
   9/10 'I used to watch Titi from the stands!' - Kylian Mbappe shares emotion
-  9/10 Thierry Henry slammed for live TV comment to Jude Bellingham after Rea
-  ใช้ข่าวเดียวกันจาก Football365 แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.88], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9}) Arsenal star ‘not happy’ with Arteta after Real Ma
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [350, 850, 460, 990], 'main_face_x': [375, 630], 'head_cut': False, 'collage': False, 'people_x': [240, 870], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Arsenal star ‘not happy’ with Arteta after Real Ma
-  ใช้ข่าวเดียวกันจาก The Sun แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [354, 632], 'head_cut': False, 'collage': False, 'people_x': [121, 848], 'face_bottom': 482, 'bottom_clear': True, 'score': 8}) ‘I should not say it’ – Mourinho takes cheeky dig 
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.65, 0.9], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.9], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) La gesta del Real Madrid en el Emirates no favorec
-ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 30 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  9/10 Real Madrid winning the Champions League would be ‘amazing’, says Mour
+  9/10 ‘I’m so proud’ – Wholesome moment Jose Mourinho gives his Real Madrid 
+  9/10 Never one to miss a chance: Mourinho mocks Wenger after four-goal win 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.69], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 9}) ‘I’m so proud’ – Wholesome moment Jose Mourinho gi
+  ฝากระบบ X หาภาพแทน: ‘I’m so proud’ – Wholesome moment Jose Mourinho gives his Re
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [341, 639], 'head_cut': False, 'collage': False, 'people_x': [128, 845], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 9}) ‘I should not say it’ – Mourinho takes cheeky dig 
+  ฝากระบบ X หาภาพแทน: ‘I should not say it’ – Mourinho takes cheeky dig at old foe
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.53)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.65-0.73)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.63, 0.9], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.9], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 9}) La gesta del Real Madrid en el Emirates no favorec
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.53)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 8}) Atlético de Madrid y Sevilla se suben al barco del
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.39], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 8}) Atlético de Madrid y Sevilla se suben al barco del
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.79], 'face_bottom': 0.69, 'bottom_clear': True, 'score': 9}) Jude Bellingham beats Ballon d’Or winner Harry Kan
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.18, 1.0], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 9}) Jude Bellingham beats Ballon d’Or winner Harry Kan
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.56, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 9}) Jude Bellingham beats Ballon d’Or winner Harry Kan
+  ใช้ภาพอื่นในข่าว (ภาพที่ 5) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.35-0.51)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.7, 0.85], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.95], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 4}) El Emirates retrata la nueva realidad de Vinicius
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.11, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.07, 0.91], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 4}) El Emirates retrata la nueva realidad de Vinicius
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.59-0.66)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.54)
+ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 30 | รอบนี้จะโพสต์ 3 (สำรอง 3)
+
+[1] Mundo Deportivo: El consejo de Valdano a Vinicius
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ โพสต์แล้ว id=498481313357999_122212341536769030
+
+[2] Mundo Deportivo: La reacción de Haaland al gol de Mbappé: "Irreal"
+  ตั้งเวลาโพสต์ 20:33
+  ✓ โพสต์แล้ว id=122212341632769030
+
+[3] Mundo Deportivo: Ojo a la reacción de Vinicius con un aficionado del Arsenal
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
+  ตั้งเวลาโพสต์ 20:55
+  ✓ โพสต์แล้ว id=122212342082769030

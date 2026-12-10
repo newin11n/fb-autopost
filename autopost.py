@@ -240,7 +240,7 @@ def get_photo(item, min_width=800, page_cfg=None):
             yield best
         seen, n = set(urls), 0
         for u in item.get("_imgs") or []:
-            if n >= 3:
+            if n >= 6:
                 return
             if u in seen or bigger_url(u) in seen:
                 continue
@@ -257,6 +257,10 @@ def get_photo(item, min_width=800, page_cfg=None):
         if not 0.5 <= r <= 2.4:
             continue
         if photo_looks_good(im, item, page_cfg or {}):
+            if item.get("_crop"):       # ตัดแถบที่มีลายน้ำ/โลโก้สำนักอื่นออก
+                l, t, r, b = item["_crop"]
+                im = im.crop((round(l * im.width), round(t * im.height), round(r * im.width), round(b * im.height)))
+                print("  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ")
             if n:
                 print(f"  ใช้ภาพอื่นในข่าว (ภาพที่ {n + 1}) แทนภาพหลัก")
             if (page_cfg or {}).get("photo_crop") == "portrait":
@@ -319,6 +323,7 @@ def photo_looks_good(im, item, page_cfg):
  "photo": true ถ้าเป็นภาพถ่ายจริง / false ถ้าเป็นกราฟิก โลโก้ อินโฟกราฟิก ภาพหน้าจอ หรือภาพปกที่ออกแบบมาแล้ว,
  "text_overlay": true ถ้ามีพาดหัว/ข้อความยาว/แบนเนอร์/กราฟิกตัวหนังสือใหญ่ทับอยู่บนภาพ (โลโก้สำนักข่าวที่มุมภาพ ตัวหนังสือบนเสื้อ ป้ายในฉาก ไม่นับ),
  "watermark": true ถ้ามีลายน้ำหรือโลโก้ของสำนักข่าว/ช่องทีวีอยู่บนภาพ (เช่น มุมภาพ),
+ "watermark_box": [x0, y0, x1, y1] ตัวเลข 0-1 = กรอบที่ครอบลายน้ำ/โลโก้ทั้งหมด (ซ้าย บน ขวา ล่าง) ถ้าไม่มีตอบ null,
  "main_face_x": [ซ้าย, ขวา] ตัวเลข 0-1 = ขอบซ้าย-ขวาของ "ศีรษะ/ใบหน้าของคนหลักในข่าว" (คนที่สำคัญที่สุดในภาพ) ถ้าไม่เห็นหน้าคนหลักเลยตอบ null,
  "head_cut": true ถ้าศีรษะของคนหลักถูกขอบภาพตัดขาด หรือเห็นแค่ลำตัว/ขา ไม่เห็นหน้า,
  "collage": true ถ้าเป็นภาพหลายภาพต่อกัน/แบ่งครึ่งจอ/ภาพเปรียบเทียบสองฝั่ง/ภาพตัดต่อ,
@@ -358,15 +363,57 @@ def photo_looks_good(im, item, page_cfg):
             except Exception:
                 pass
             strict = page_cfg.get("card_style") == "windista_x"
+            item.pop("_crop", None)
+            fbot = float(v.get("face_bottom") or 0)
+            if fbot > 1:
+                fbot = 0.9
+            if wm and page_cfg.get("photo_watermark") == "never":
+                crop = None
+                try:
+                    x0, y0, x1, y1 = (float(x) for x in v.get("watermark_box") or [])
+                    if 0 <= x0 < x1 <= 1 and 0 <= y0 < y1 <= 1:
+                        g = 0.02
+                        opts = []
+                        if y1 <= 0.25:
+                            opts.append((0, y1 + g, 1, 1))
+                        if y0 >= 0.75:
+                            opts.append((0, 0, 1, y0 - g))
+                        if x1 <= 0.3:
+                            opts.append((x1 + g, 0, 1, 1))
+                        if x0 >= 0.7:
+                            opts.append((0, 0, x0 - g, 1))
+                        for c in opts:          # เลือกแบบที่ไม่ตัดหน้าคนหลัก
+                            fx = item.get("_face")
+                            if fx and not (c[0] <= fx[0] and fx[1] <= c[2]):
+                                continue
+                            if c[1] > 0 and fbot and c[1] >= fbot - 0.1:
+                                continue
+                            crop = c
+                            break
+                except Exception:
+                    crop = None
+                if crop:
+                    l, t, r, b = crop
+                    item["_crop"] = crop
+                    if item.get("_face"):
+                        fa, fb_ = item["_face"]
+                        item["_face"] = ((fa - l) / (r - l), (fb_ - l) / (r - l))
+                    if fbot:
+                        fbot = (fbot - t) / (b - t)
+                    wm = False
+                    item["_wm"] = False
+            item["_face_bottom"] = fbot
+            face_lim = 0.62
             ok = (v.get("relevant", True) and v.get("photo", True)
                   and not (strict and (v.get("collage") or v.get("head_cut") or "_face" not in item)) and not v.get("text_overlay", False) and int(v.get("score", 10)) >= 6
-                  and v.get("bottom_clear", True) and float(v.get("face_bottom") or 0) <= (0.55 if page_cfg.get("card_style") == "windista_x" else 0.58))
+                  and (v.get("bottom_clear", True) or fbot <= 0.55) and fbot <= face_lim)
             if wm and page_cfg.get("photo_watermark") == "never":
                 ok = False
             if not ok:
                 why = ("ภาพไม่ตรงกับข่าว" if not v.get("relevant", True)
                        else "ภาพต่อกัน/แบ่งครึ่ง" if v.get("collage")
-                       else "หัวขาด/ไม่เห็นหน้าคนหลัก" if strict and (v.get("head_cut") or "_face" not in item) else "พาดหัวจะบังหน้า/ท่าทางคน" if not v.get("bottom_clear", True) or float(v.get("face_bottom") or 0) > (0.55 if page_cfg.get("card_style") == "windista_x" else 0.58)
+                       else "หัวขาด/ไม่เห็นหน้าคนหลัก" if strict and (v.get("head_cut") or "_face" not in item) else "มีลายน้ำ/โลโก้ตัดออกไม่ได้" if wm and page_cfg.get("photo_watermark") == "never"
+                       else "พาดหัวจะบังหน้า/ท่าทางคน" if (not v.get("bottom_clear", True) and fbot > 0.55) or fbot > face_lim
                        else "มีตัวหนังสือทับ" if v.get("text_overlay") else "ภาพไม่สวย/ไม่ชัด")
                 print(f"  ข้ามภาพ ({why}: {v}) {item.get('title', '')[:50]}")
             return ok
@@ -1134,7 +1181,7 @@ def fit_in_box(headline, font_path, max_w, max_lines, start, stop, line_k, max_h
     return f, lines, size
 
 
-def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None, speaker="", said_to=""):
+def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None, speaker="", said_to="", face_bottom=0):
     """การ์ดข่าวบนภาพ แต่ละเพจคนละสไตล์ (card_style ใน config)
     thai_news: แบบเพจข่าวไทย — พาดหัวบนแถบดำทึบ คำสำคัญสีเหลือง แถบเหลืองข้าง ป้าย "ด่วน" สีแดง
     football:  แบบเพจบอลต่างประเทศ — เงาดำเข้มล่างภาพ พาดหัวขาวมีเงา คำสำคัญสีทอง แถบ BREAKING แดงเต็มความกว้าง"""
@@ -1174,7 +1221,9 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
         foot = 0
         if speaker:
             foot += z(66)
-        f, lines, size = fit_in_box(headline, bold, W - z(70) * 2, 5, z(86), z(50), 1.18, int(H * 0.30))
+        room = int(H - z(64) - foot - z(16) - z(130) - (face_bottom + 0.03) * H) if face_bottom else int(H * 0.30)
+        f, lines, size = fit_in_box(headline, bold, W - z(70) * 2, 5, z(86), z(44), 1.18,
+                                    max(min(int(H * 0.30), room), int(H * 0.12)))
         line_h = int(size * 1.18)
         bottom = H - z(64)
         text_top = bottom - foot - (z(16) if foot else 0) - len(lines) * line_h
@@ -1213,8 +1262,12 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
         paste_brand(img, page, pad, pad - z(16), z(54), S)
     elif style == "thai_news":
         bx = z(20)
+        lim = int(H * (0.30 if tall else 0.26))
+        if face_bottom:     # ไม่ให้พาดหัวขึ้นไปทับหน้าคน
+            lim = max(min(lim, int(H - (z(100) if credit else z(54)) - (face_bottom + 0.03) * H
+                                   - (z(80) if label == "BREAKING" else 0))), int(H * 0.12))
         f, lines, size = fit_in_box(headline, head_font, W - pad * 2 - bx * 2 - z(12), 3,
-                                    z(80 if tall else 56), z(46 if tall else 30), 1.55, int(H * (0.30 if tall else 0.26)))
+                                    z(80 if tall else 56), z(40 if tall else 26), 1.55, lim)
         line_h = int(size * 1.55)
         bottom = z(100) if credit else z(54)
         text_top = H - bottom - len(lines) * line_h
@@ -1335,7 +1388,8 @@ def render_card(post, item, cfg, page):
     photo = None if item.get("google") else get_photo(item, page_cfg=page)
     if photo is not None:
         return make_photo_card(post["headline"], item["source"], photo, cfg, page, post.get("label", ""),
-                               post.get("highlight"), post.get("speaker", ""), post.get("said_to", ""))
+                               post.get("highlight"), post.get("speaker", ""), post.get("said_to", ""),
+                               item.get("_face_bottom") or 0)
     return make_card(post["headline"], item["source"], cfg, page)
 
 

@@ -650,6 +650,37 @@ def ai_anthropic(prompt, cfg):
     return parse_json(r.json()["content"][0]["text"])
 
 
+MATCH_NOTE = """ตอนนี้เป็น "วันหลังแข่ง" (มาดริดเพิ่งแข่งจบ): เพจต้องเล่นข่าวเกมที่เพิ่งแข่งหนักๆ ทั้งวัน
+ข่าวที่เกี่ยวกับเกมล่าสุดให้ 8-10 ทุกข่าว: คำพูดหลังเกมของนักเตะ/โค้ช (ทั้งสองทีม) คำชม/คำวิจารณ์ของตำนานและนักวิเคราะห์
+สถิติ/สถิติประวัติศาสตร์จากเกม เรตติ้งนักเตะ จังหวะเด่น ประตูสวย ดราม่า กรรมการ/VAR ปฏิกิริยาแฟน/สื่อต่างประเทศ ผลกระทบต่อตารางคะแนน
+ข่าวอื่นที่ไม่เกี่ยวกับเกมนี้ ให้ลดคะแนนลง 2 (ยกเว้นข่าวใหญ่จริงๆ)
+สำคัญ: ห้ามรวมทุกข่าวของเกมเป็นเรื่องเดียว — แต่ละมุมเป็นคนละ k เช่น "mbappe-record-arsenal", "player-ratings-arsenal",
+"carragher-on-arsenal-madrid", "corner-goal-arsenal", "arteta-reaction" ใช้ k เดียวกันเฉพาะข่าวที่เป็นมุมเดียวกันเป๊ะ
+(เช่น รายงานผลการแข่งขันหลายสำนัก = เรื่องเดียว)"""
+
+
+def post_match_day():
+    """วันหลังแข่ง (ผู้ใช้สั่ง 2026-12-10): ตั้งแต่จบเกมจนถึงเที่ยงคืน (เวลาไทย) ของวันที่ (จบเกม + 6 ชม.)
+    = ช่วงเล่นข่าวเกมที่เพิ่งแข่งหนักๆ วันต่อไปกลับเป็นปกติ  คืน True/False"""
+    try:
+        st = json.load(open(os.path.join(BASE, "live_state.json"), encoding="utf-8"))
+    except Exception:
+        return False
+    now = datetime.now(BKK)
+    for v in st.values():
+        ft = v.get("ft_seen")
+        if not ft or "fulltime" not in (v.get("done") or []):
+            continue
+        try:
+            t = datetime.fromisoformat(ft).astimezone(BKK)
+        except Exception:
+            continue
+        end = (t + timedelta(hours=6)).replace(hour=23, minute=59, second=59)
+        if t <= now <= end:
+            return True
+    return False
+
+
 def rank_items(items, page_cfg, cfg, stories=None):
     """ให้ AI ให้คะแนนความน่าสนใจของพาดหัว (1-10) ตามแนวเพจ ตัดข่าวคนสนใจน้อยทิ้ง แล้วเรียงข่าวแรงสุดขึ้นก่อน
     และจับกลุ่มข่าวที่เป็น "บทสัมภาษณ์/แถลงข่าวของคนเดียวกันในเหตุการณ์เดียวกัน" ให้รวมเป็นโพสต์เดียว
@@ -665,6 +696,7 @@ def rank_items(items, page_cfg, cfg, stories=None):
 ให้คะแนนพาดหัวข่าวแต่ละข่าว 1-10 ว่าคนดูเพจนี้จะสนใจ กดอ่าน คอมเมนต์ แชร์ มากแค่ไหน
 แนวที่คนดูเพจนี้ชอบ (คะแนนสูง): {focus}
 แนวที่คนสนใจน้อย (คะแนนต่ำ 1-4): {page_cfg.get('low_interest', '')}
+{page_cfg.get('_match_note', '')}
 
 จับกลุ่มเรื่อง (k): ข่าวที่เป็นบทสัมภาษณ์/แถลงข่าว/คำพูดของ "คนเดียวกัน ในเหตุการณ์เดียวกัน"
 (เช่น มูรินโญ่แถลงข่าวก่อนเกมอาร์เซนอล หลายสำนักหยิบคนละประโยค = เรื่องเดียวกัน, จู๊ด เบลลิงแฮม ให้สัมภาษณ์หลังเกม = อีกเรื่อง,
@@ -1454,6 +1486,10 @@ def main():
         stories = state.setdefault("stories", {}).setdefault(page_id, {})
         for k in [k for k, v in stories.items() if now_ts - v.get("ts", 0) > 36 * 3600]:
             del stories[k]
+        if page.get("match_focus") and post_match_day():
+            print("วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ")
+            page = dict(page, _match_note=MATCH_NOTE)
+            quota = max(quota, min(page.get("match_per_run", 3), left_today))
         unique = rank_items(unique, page, cfg, {k: v.get("title", "") for k, v in stories.items()})
         todo = []
         if page.get("prefer_photo", True):

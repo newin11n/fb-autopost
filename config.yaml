@@ -64,6 +64,8 @@ pages:
       - { name: THE STANDARD, url: "https://thestandard.co/feed/" }
       - { name: ไทยโพสต์, url: "https://www.thaipost.net/feed/" }
       - { name: ประชาชาติธุรกิจ, url: "https://www.prachachat.net/feed" }
+      - { name: ไทยรัฐ, url: "https://www.thairath.co.th/rss/news" }
+      - { name: ช่องวัน31, url: "https://www.one31.net/rss" }
       - { name: ไทยรัฐ, google: "site:thairath.co.th" }
       - { name: อมรินทร์ทีวี, google: "site:amarintv.com" }
       - { name: PPTV, google: "site:pptvhd36.com" }
@@ -136,6 +138,12 @@ pages:
       - { name: Mourinho, google: "Mourinho \"Real Madrid\"", lang: en, include: ["Mourinho"] }
       - { name: Leyendas, google: "\"Real Madrid\" (Guti OR Arbeloa OR Valdano OR \"Roberto Carlos\" OR Casillas OR Ramos OR Marcelo OR Kaka OR Ronaldo OR Zidane) elogia", include: ["Madrid"] }
       - { name: Managing Madrid, url: "https://www.managingmadrid.com/rss/index.xml" }
+      - { name: Mirror, url: "https://www.mirror.co.uk/sport/football/?service=rss", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }
+      - { name: Express, url: "https://www.express.co.uk/posts/rss/78/football", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }
+      - { name: Football365, url: "https://www.football365.com/feed", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }
+      - { name: talkSPORT, url: "https://talksport.com/football/feed/", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }
+      - { name: The Sun, url: "https://www.thesun.co.uk/sport/football/feed/", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }
+      - { name: 90min, url: "https://www.90min.com/feed", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }
       - { name: Marca, url: "https://e00-marca.uecdn.es/rss/futbol/real-madrid.xml" }
       - { name: Mundo Deportivo, url: "https://www.mundodeportivo.com/rss/futbol/real-madrid", include: ["Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Florentino", "Bernab"] }
       - { name: AS, url: "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/futbol/subsection/primera/", include: ["Real Madrid"] }

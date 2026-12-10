@@ -797,6 +797,9 @@ def rank_items(items, page_cfg, cfg, stories=None):
             print(f"  รวมเป็นโพสต์เดียว ({k}): {g['title'][:50]} + อีก {len(g['_extra'])} ข่าว")
     ranked = out
     keep_items = [i for sc, n, i in ranked if sc >= floor]
+    if len(keep_items) < 3:     # AI ให้คะแนนต่ำทั้งชุด (เช่น โมเดลสำรองตอนคนใช้เยอะ) → ลดเกณฑ์ลง 1 ขั้น ไม่ให้รอบนี้ว่าง
+        keep_items = [i for sc, n, i in ranked if sc >= floor - 1]
+        floor -= 1
     print(f"คัดข่าวตามความน่าสนใจ: ผ่าน {len(keep_items)}/{len(cand)} ข่าว (เกณฑ์ {floor}/10)")
     for sc, n, i in ranked[:5]:
         print(f"  {sc}/10 {i['title'][:70]}")

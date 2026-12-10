@@ -303,6 +303,27 @@ def portrait_crop(im, item):
     return out
 
 
+NEED_PHOTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "need_photo.json")
+
+
+def note_need_photo(page_key, item):
+    """ข่าวคะแนนสูงที่หาภาพผ่านเกณฑ์ไม่ได้ -> ฝากให้ระบบ X (บนเครื่องผู้ใช้) หาภาพจาก X แล้วโพสต์แทน
+    (ผู้ใช้สั่ง 2026-12-10)"""
+    try:
+        data = json.load(open(NEED_PHOTO, encoding="utf-8"))
+    except Exception:
+        data = []
+    key = item.get("_story") or item["id"]
+    if any(d.get("story") == key and d.get("page") == page_key for d in data):
+        return
+    data.append({"page": page_key, "story": key, "score": item.get("_score", 0),
+                 "title": item["title"][:200], "source": item["source"], "link": item.get("link", ""),
+                 "others": [f"{e['source']}: {e['title'][:120]}" for e in (item.get("_extra") or [])][:4],
+                 "ts": datetime.now(BKK).strftime("%Y-%m-%d %H:%M")})
+    json.dump(data[-40:], open(NEED_PHOTO, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"  ฝากระบบ X หาภาพแทน: {item['title'][:60]}")
+
+
 def card_qc(card_bytes, page_cfg):
     """ตรวจการ์ดที่ทำเสร็จแล้วก่อนโพสต์ (ผู้ใช้สั่ง 2026-12-10: ตรวจก่อนโพสต์ ไม่ใช่โพสต์แล้วตามลบ)
     คืน (ผ่าน?, เหตุผล) — ถ้า AI ใช้ไม่ได้ ให้ผ่าน (ไม่ให้ระบบหยุดโพสต์)"""
@@ -851,6 +872,8 @@ def rank_items(items, page_cfg, cfg, stories=None):
         if g.get("_extra"):
             print(f"  รวมเป็นโพสต์เดียว ({k}): {g['title'][:50]} + อีก {len(g['_extra'])} ข่าว")
     ranked = out
+    for sc, n, i in ranked:
+        i["_score"] = sc
     keep_items = [i for sc, n, i in ranked if sc >= floor]
     if len(keep_items) < 3:     # AI ให้คะแนนต่ำทั้งชุด (เช่น โมเดลสำรองตอนคนใช้เยอะ) → ลดเกณฑ์ลง 1 ขั้น ไม่ให้รอบนี้ว่าง
         keep_items = [i for sc, n, i in ranked if sc >= floor - 1]
@@ -1650,6 +1673,9 @@ def main():
                         print(f"  ใช้ภาพจากข่าวเดียวกันของ {alt['source']} แทน")
                         todo.append(alt)
                         break
+                else:
+                    if i.get("_score", 0) >= page.get("need_photo_min", 8):
+                        note_need_photo("windista" if page.get("card_style") == "windista_x" else "tao", i)
             if sort_wm:   # ภาพแบบที่ต้องการขึ้นก่อน (ยังเรียงตามความน่าสนใจ) ไม่พอค่อยใช้อีกแบบ เพจจะได้ไม่ขาดโพสต์
                 todo = ([t for t in todo if bool(t.get("_wm")) == want] + [t for t in todo if bool(t.get("_wm")) != want])[:quota + page.get("qc_spares", 3)]
                 print(f"ภาพมีลายน้ำสำนักข่าว {sum(1 for t in todo if t.get('_wm'))}/{len(todo)} ข่าว")

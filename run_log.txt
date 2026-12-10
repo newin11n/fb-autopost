@@ -2,9 +2,77 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+บนเพจวันนี้มีแล้ว 8/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~6 โพสต์ → รอบนี้โพสต์ 2
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-debate-general) 🔴LIVE : ศึกอภิปรายไม่ไว้วางใจ วันที่สุดท้าย ฝ่ายค้านจัดตัวจี
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-debate-general) บี้ล็อต 2-3 ‘การเมือง’ พันโกงสอบ เปิด ‘4 ตัวละครลับ’ สำนวน ป
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vorapak-rome-dispute) ‘วรภัค’ ยก ‘สฤณี’ เป็นตัวอย่าง! เตรียมฟัน ‘โรม’ อภิปรายหมิ่น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-debate-general) ‘ไอซ์ รักชนก’ ประเดิมเปิดฉากซักฟอก ‘ลูกเนวิน’
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-debate-general) โรม แฉ 40 ล.-shuffle-ไอ้โม่งน้ำมัน ซัดพิพัฒน์-ไชยชนก เปิดพิร
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-debate-general) “วิโรจน์” ประชดข้อดีระบอบสีน้ำเงิน แค่มีเงินซื้อตำแหน่ง ก็เต
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-debate-general) เดลินิวส์ 10 ธ.ค. "โรม" แฉไอ้โม่งเสือหิว ตุนน้ำมันถอนทุนเลือ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-debate-general) ไร้หมัดน็อก ‘ระบอบ น.หนู’ ‘บ้านฟ้า’ ฝันค้าง ทวงบัลลังก์ ‘สภา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-debate-general) ‘เจเศรษฐ์’ ปัดไร้แผนรับมืออุทกภัย สั่งซ้อมแผนตั้งแต่ เม.ย. ล
+  รวมเป็นโพสต์เดียว (weather-dec10): กรมอุตุฯ ประกาศฉบับที่ 6 เตือน อากาศแปรปรวน ฝนถล่ม + อีก 7 ข่าว
+  รวมเป็นโพสต์เดียว (ucl-arsenal-porto-dec2026): ผลฟุตบอล ยูฟ่า แชมเปี้ยนส์ ลีก 2026-27 : หงส์แดงพั + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (fed-interest-rate-dec2026): S&P 500 ปิดทรงตัว หลังผันผวนรับเฟดขึ้นดอกเบี้ย- ส่ + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 18/56 ข่าว (เกณฑ์ 6/10)
+  8/10 ใจหล่อช่วยห้ามเพื่อน! รับเคราะห์แทนถูกกระหน่ำแทง 6 แผลดับ | 9 ธ.ค. 69 
+  8/10 ฮูตีทำตามคำขู่!ยิงจรวดโจมตีตึก'คิงดอม ทาวเวอร์'ของซาอุฯ ได้รับความเสีย
+  8/10 “อรรถวิชช์” จี้เลิกอิงราคาน้ำมันสิงคโปร์ แก้ราคา ณ โรงกลั่น อย่าเบี่ยง
+  7/10 ‘วัส’ ร่ายยาววิเคราะห์เจาะลึกคดีโกงสอบท้องถิ่น!
+  7/10 คลี่ปมกระดูกปริศนาซุกหม้อน้ำรถเก่า! ตร.ขอเวลา 7 วันรู้ผลเป็นของใคร | 9
+  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': False, 'text_overlay': True, 'watermark': False, 'people_x': [0.0, 0.45], 'face_bottom': 0.42, 'bottom_clear': True, 'score': 6}) ‘วัส’ ร่ายยาววิเคราะห์เจาะลึกคดีโกงสอบท้องถิ่น!
+ภาพมีลายน้ำสำนักข่าว 0/2 ข่าว
+ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 2
+
+[1] ไทยโพสต์: ‘เจ๊รวย’ ตอกฝ่ายค้านอย่าบิดเบือน ย้ำโปรดฟังอีกครั้ง 77 รายชื่อ ‘ฮั้ว สว.’ ไม่มีดิฉัน
+  ตั้งเวลาโพสต์ 07:29
+  ✓ โพสต์แล้ว id=1016519808193124
+
+[2] ไทยโพสต์: ‘วรศิษฎ์’ สวนกลับปมโกงสอบท้องถิ่น เหน็บ ปชป. ขยี้ระบอบ น.หนู เหมือนโกรธนายกฯไม่ให้ร่วมรัฐบาล
+  ตั้งเวลาโพสต์ 07:51
+  ✓ โพสต์แล้ว id=1016519958193109
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 79/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 0
-ครบโควตาวันนี้แล้ว
+บนเพจวันนี้มีแล้ว 21/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 2
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) ปืนยับ! พ่ายมาดริดคารัง-หงส์เซ็งพังท้ายเกม
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) ผลบอล อาร์เซน่อล 2-4 เรอัล มาดริด: เอ็มบัปเป้เบิ้ล! ราชันบุก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) When was Vinicius Junior last an unused substitute for Real 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) A dreamlike Real Madrid destroy Arsenal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Vinicius calienta pero no juega
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Mourinho y su decisión de no hacer cambios: "Estratégicament
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Mbappé’s strike sinks Arsenal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Real Madrid beat Arsenal in six-goal Champions League thrill
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) มาดริดลิ่ว 16 ทีม แชมเปียนส์ ลีก หลังบุกทุบอาร์เซนอล – ลิเวอ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Cero minutos para Vinicius en el Emirates
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) ¡Gyökeres hace el 2-3 y Bellingham responde con el 2-4 antes
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) El Madrid pone fin a su maleficio contra el Arsenal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal 2 Real Madrid 4: How good is Kylian Mbappe? How poor
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal handed Champions League lesson by rampant Real Madri
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) 2-4: El Real Madrid aleja los fantasmas ganando al Arsenal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal - Real Madrid: resultado, resumen, goles y clasifica
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal vs Real Madrid Box Score - December 09, 2026 - The A
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) ผลฟุตบอล ยูฟ่า แชมเปี้ยนส์ ลีก 26/27 : รอบลีกเฟส นัด 6 อาร์เ
+  รวมเป็นโพสต์เดียว (madrid-early-goals-arsenal): 'Arsenal absolutely stunned!' Real Madrid score tw + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 33/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Mbappé y las críticas: "Quieren ir a por ti personalmente, quieren hac
+  9/10 La venganza de Bellingham: "En la previa sólo vimos las faltas de Rice
+  9/10 Mourinho says 'we exploited Arsenal's DNA' as Jude praises Jose master
+  8/10 'King of Europe' - Mbappe stars under 'classic Mourinho'
+  8/10 How 'ruthless' Real Madrid were able to beat Arsenal
+  คนในภาพกระจายกว้าง → ใช้ภาพแนวนอนเดิม
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'photo': True, 'text_overlay': False, 'watermark': False, 'people_x': [0.14, 0.94], 'face_bottom': 0.59, 'bottom_clear': True, 'score': 8}) La venganza de Bellingham: "En la previa sólo vimo
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  คนในภาพกระจายกว้าง → ใช้ภาพแนวนอนเดิม
+ข่าวใหม่ 33 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 2
+
+[1] Marca: Mbappé y las críticas: "Quieren ir a por ti personalmente, quieren hacerte daño"
+  ตั้งเวลาโพสต์ 07:29
+  ✓ โพสต์แล้ว id=122212266254769030
+
+[2] Marca: La venganza de Bellingham: "En la previa sólo vimos las faltas de Rice..."
+  ตั้งเวลาโพสต์ 07:51
+  ✓ โพสต์แล้ว id=122212266308769030

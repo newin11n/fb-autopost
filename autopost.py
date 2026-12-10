@@ -698,6 +698,32 @@ def hashtags(page_cfg, post):
     return " ".join(out)
 
 
+def proofread(post, cfg):
+    """ตรวจคำผิด/สำนวนแปลแข็งๆ อีกรอบ (ไม่แตะชื่อเฉพาะ) ถ้าตรวจไม่ได้ใช้ของเดิม"""
+    src = {"headline": post["headline"], "caption": post["caption"], "highlight": post.get("highlight") or []}
+    prompt = (
+        "คุณคือบรรณาธิการตรวจภาษาของเพจข่าวฟุตบอลไทย ตรวจข้อความ JSON ด้านล่าง แล้วแก้เฉพาะ:\n"
+        "1) คำสะกดผิด พิมพ์ตก/เกิน (เช่น ชัยหน่าย→ชัยชนะ, กุนซี→กุนซือ, สระหรือวรรณยุกต์ซ้ำ)\n"
+        "2) สำนวนแปลแข็ง อ่านไม่เป็นภาษาไทยธรรมชาติ ให้เกลาเป็นสำนวนข่าวกีฬาไทยที่อ่านลื่น ความหมายเดิม\n"
+        "ห้ามเปลี่ยนชื่อคน ชื่อทีม ชื่อสนาม ตัวเลข คำพูดในเครื่องหมายคำพูด (แก้ได้แค่คำผิด) ห้ามเพิ่ม/ตัดข้อมูล\n"
+        "highlight ต้องเป็นคำที่อยู่ใน headline ตรงตัว พาดหัวห้ามยาวขึ้น\n"
+        "ตอบเป็น JSON รูปแบบเดิมเท่านั้น {\"headline\": ..., \"caption\": ..., \"highlight\": [...]}\n\n"
+        + json.dumps(src, ensure_ascii=False))
+    pcfg = dict(cfg, gemini_model=cfg.get("proofread_model", "gemini-flash-latest"),
+                gemini_fallback_models=[cfg.get("gemini_model", "gemini-3.5-flash-lite")])
+    try:
+        got = json.loads(re.search(r"\{.*\}", ai_gemini(prompt, pcfg, raw=True), re.S).group(0))
+        h, c = str(got.get("headline") or "").strip(), str(got.get("caption") or "").strip()
+        # กันตรวจแล้วเพี้ยน: ความยาวต้องใกล้เดิม
+        if h and c and len(h) <= len(src["headline"]) + 6 and 0.8 < len(c) / max(len(src["caption"]), 1) < 1.25:
+            post["headline"], post["caption"] = h, c
+            hl = [x for x in (got.get("highlight") or []) if str(x).strip() and str(x) in h]
+            post["highlight"] = hl or [x for x in post.get("highlight") or [] if x in h]
+    except Exception as e:
+        print(f"  (ตรวจภาษาไม่ได้ ใช้ของเดิม: {' '.join(str(e).split())[:120]})")
+    return post
+
+
 def write_post(item, cfg, page_cfg):
     """คืนค่า (post, ai_ok)"""
     provider = (cfg.get("ai_provider") or "none").lower()
@@ -717,7 +743,10 @@ def write_post(item, cfg, page_cfg):
             if re.search(r"[\u0600-\u06FF\u0400-\u04FF\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]",
                          post.get("caption", "") + post.get("headline", "")):
                 raise RuntimeError("AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่")
+            if page_cfg.get("proofread") and provider == "gemini":
+                post = proofread(post, cfg)
             post = {k: fix_thai(v) if isinstance(v, str) else v for k, v in post.items()}
+            post["highlight"] = [fix_thai(h) for h in post.get("highlight") or []]
             post["tags"] = [fix_thai(t) for t in post.get("tags") or []]
             return post, True
         except Exception as e:

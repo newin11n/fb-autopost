@@ -868,6 +868,9 @@ def write_post(item, cfg, page_cfg):
                 raise RuntimeError("AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่")
             if VULGAR.search(post.get("caption", "") + " " + post.get("headline", "")):
                 raise RuntimeError("AI ใช้คำหยาบ — เขียนใหม่")
+            if (re.search(r"[A-Za-zÀ-ÿ]{2,}(?:[\s,'’]+[A-Za-zÀ-ÿ]{2,}){2,}", post.get("headline", ""))
+                    or "[...]" in post.get("headline", "") or "…]" in post.get("headline", "")):
+                raise RuntimeError("พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่")
             if page_cfg.get("proofread") and provider == "gemini":
                 post = proofread(post, cfg)
             post = {k: fix_thai(v) if isinstance(v, str) else v for k, v in post.items()}
@@ -1570,7 +1573,17 @@ def main():
                 if len(good) >= quota or checked >= limit:
                     break
                 if i["google"]:
-                    continue
+                    alt = next((e for e in i.get("_extra") or [] if not e.get("google")), None)
+                    if alt is None:
+                        continue
+                    # ข่าวเดียวกันจากสำนักที่มีลิงก์ตรง → ใช้ตัวนั้นเป็นหลัก (มีภาพ) ที่เหลือแนบเป็นข้อมูลเสริม
+                    rest = [e for e in i.get("_extra") or [] if e is not alt]
+                    i.pop("_extra", None)
+                    alt["_extra"] = rest + [i]
+                    alt["_story"] = i.get("_story", "")
+                    unique[unique.index(i)] = alt
+                    i = alt
+                    print(f"  ใช้ข่าวเดียวกันจาก {alt['source']} แทนลิงก์ Google (มีภาพ)")
                 checked += 1
                 if get_photo(i, page_cfg=page) is not None:
                     todo.append(i)

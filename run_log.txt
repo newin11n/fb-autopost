@@ -5,60 +5,45 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) Laporta mocks Mourinho and Real Madrid accusations: "They're
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-round-of-16-champions-league) Mourinho returns to haunt Arsenal as unlikely renaissance re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal – Real Madrid: Mourinho’s Men Roll Back the Years (2
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) ยิงสนั่นครึ่งแรก! เอ็มบัปเปทาบสถิติโรนัลโด พา เรอัล มาดริด บ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-team-bus-accident-london) ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแรมดังสนั่น
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho takes a shot at LaLiga refereeing after Real M
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho Drops Shocking La Liga Claim After Arsenal Win
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) “They Didn’t Respect the Opposition”: Jamie Carragher Brutal
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Jamie Carragher slams 'madness' of Arsenal tactics after Cha
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Carragher: Arsenal fans will say for years that they saw Mba
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Video: Henry tries to catch him out on air, but Bellingham c
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) "They didn’t respect who they were playing against" - Jamie 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) 'We knew how to exploit their DNA' - how Mourinho undid Arse
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Real Madrid’s Champions League win at Arsenal proves Jose Mo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) ‘Exploit Arsenal’s DNA’—Jose Mourinho Rubs Salt in Gunners’ 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho: ‘We Knew How to Exploit Arsenal’s DNA’
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Mourinho explains why Vinícius stayed on the bench
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Here is what football legends had to say about Real Madrid’s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) 'I used to watch Titi from the stands!' - Kylian Mbappe shar
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Kylian Mbappe's cheeky response after Arsenal legend Thierry
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) ‘I’m so proud’ – Wholesome moment Jose Mourinho gives his Re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) José Mourinho takes huge step toward ending 13-year Champion
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Clever plan: how Mourinho set the 'Emirates trap' to end Rea
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-reaction-arsenal-madrid) Arsenal star ‘not happy’ with Arteta after Real Madrid decis
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) The Special One is back: Why Real Madrid can win the Champio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Real Madrid winning the Champions League would be 'amazing',
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) How Real Madrid exploited a Premier League obsession to humi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal don’t look like Arsenal. Their defence was torn apar
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal 2 Real Madrid 4: How good is Kylian Mbappe? How poor
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Alan Shearer predicts Mikel Arteta change after Arsenal star
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho issues verdict after ‘not normal’ Real Madrid win v
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal – Real Madrid: Mourinho’s Men Roll Back the Years (2
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) Laporta mocks Mourinho and Real Madrid accusations: "They're
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher: Arsenal fans will say for years that they saw Mba
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) ยิงสนั่นครึ่งแรก! เอ็มบัปเปทาบสถิติโรนัลโด พา เรอัล มาดริด บ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-post-match-arsenal) จู๊ด เบลลิ่งแฮม พูดถึงจังหวะ เอ็มบัปเป้ VS คอนซ่า หลัง เรอัล
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-reaction-arsenal-madrid) What has happened to Arsenal? Real Madrid expose alarming cr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Vinicius Junior scoring record against Osasuna boosts Real M
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Real thrive without Vinicius as Mourinho faces awkward selec
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Mourinho explains why Vinícius stayed on the bench
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Bellingham, el primero en ofrecerse a Mou y el último en dej
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) ‘I’m so proud’ – Wholesome moment Jose Mourinho gives his Re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-reaction-arsenal-madrid) Arsenal star ‘not happy’ with Arteta after Real Madrid decis
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) La gesta del Real Madrid en el Emirates no favorece a Vinici
-  รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Henry slams Arsenal defenders after Real Madrid ex + อีก 7 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Henry slams Arsenal defenders after Real Madrid expose defensive weakn
-  9/10 "What a Player!" – Rio Ferdinand, Jack Grealish & Spanish Press Hail A
-  8/10 Real Madrid star breaks silence on Liverpool transfer links after Jami
-  8/10 "Al Atleti le falta en ataque lo que le sobra a Mou contra los árbitro
-  8/10 “It Was The Best Choice Of My Life”, Says Aurélien Tchouaméni For Choo
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.17, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.92], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.91], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.53)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.66, 0.91, 0.83, 0.98], 'main_face_x': [0.6, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.43, 0.97], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Arsenal files: Barcelona join transfer battle for 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-team-bus-accident-london) ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแรมดังสนั่น
+  รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Henry rips into three Arsenal stars after Real Mad + อีก 7 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-exploit-arsenal-dna): Arsenal 2-4 Real Madrid: Jose Mourinho says his te + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-tactics-arsenal-madrid): What Mourinho told Real Madrid players before the  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-renaissance-arsenal-madrid): Mourinho returns to haunt Arsenal as unlikely rena + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-laliga-refereeing-claim): Jose Mourinho takes a shot at LaLiga refereeing af + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mbappe-thierry-henry-tribute): Here is what football legends had to say about Rea + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (tchouameni-real-madrid-liverpool): “It Was The Best Choice Of My Life”, Says Aurélien + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
+  10/10 Henry rips into three Arsenal stars after Real Madrid humbling – ‘Wher
+  10/10 Video: Henry tries to catch him out on air, but Bellingham cleverly es
+  10/10 Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploited Arsenal
+  9/10 What Mourinho told Real Madrid players before the Arsenal game
+  9/10 Mourinho returns to haunt Arsenal as unlikely renaissance reaches new 
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.179, 0.471], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.925], 'face_bottom': 0.993, 'bottom_clear': False, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.91], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 9}) "Al Atleti le falta en ataque lo que le sobra a Mo
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.43, 0.98], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Arsenal files: Barcelona join transfer battle for 
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
   warnings.warn(
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Mundo Deportivo: LaLiga denuncia "Vinicius, que malo eres" en San Mamés
-  ✓ โพสต์แล้ว id=498481313357999_122212374278769030
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)

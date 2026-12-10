@@ -303,6 +303,57 @@ def portrait_crop(im, item):
     return out
 
 
+def card_qc(card_bytes, page_cfg):
+    """ตรวจการ์ดที่ทำเสร็จแล้วก่อนโพสต์ (ผู้ใช้สั่ง 2026-12-10: ตรวจก่อนโพสต์ ไม่ใช่โพสต์แล้วตามลบ)
+    คืน (ผ่าน?, เหตุผล) — ถ้า AI ใช้ไม่ได้ ให้ผ่าน (ไม่ให้ระบบหยุดโพสต์)"""
+    global _CFG
+    if not os.environ.get("GEMINI_API_KEY"):
+        return True, ""
+    _CFG = _CFG or load_config()
+    try:
+        im = Image.open(io.BytesIO(card_bytes)).convert("RGB")
+        im.thumbnail((1000, 1000))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=85)
+    except Exception:
+        return True, ""
+    own = "WINDISTA / วินดิสต้า" if page_cfg.get("card_style") == "windista_x" else "เต่าติดเทอร์โบ และบรรทัด \"ภาพ/ที่มา: ...\""
+    prompt = f"""นี่คือการ์ดข่าวที่เพจเราทำเสร็จแล้ว กำลังจะโพสต์ลง Facebook ช่วยตรวจหาข้อผิดพลาด
+ของของเพจเราเอง (ไม่นับเป็นข้อผิด): โลโก้ {own}, ป้ายสีเหลือง/แดง, พาดหัวตัวใหญ่สีขาว/เหลือง/แดงของเรา, เครื่องหมายคำพูดสีเหลือง, ชื่อคนพูด
+ตอบเป็น JSON เท่านั้น:
+{{"ghost_text": true ถ้ามีตัวหนังสืออื่นที่ไม่ใช่ของเรา ซ้อนอยู่หลังหรือใกล้พาดหัว หรือพิมพ์ทับอยู่ในภาพ (เช่น พาดหัวข่าวของสำนักอื่น ตัวหนังสือจางๆ แถบคำบรรยาย),
+ "other_logo": true ถ้าเห็นโลโก้/ลายน้ำ/ชื่อของสำนักข่าว ช่องทีวี หรือเพจอื่นบนภาพ (เช่น ข่าวสด มติชน ไทยรัฐ อมรินทร์ ช่อง3 one TOP NEWS DAZN Marca ESPN)
+   — โลโก้บนไมค์ที่เห็นชัด ก็นับ, โลโก้สปอนเซอร์บนเสื้อนักเตะ/ป้ายในสนาม ไม่นับ,
+ "face_covered": true ถ้าพาดหัวหรือป้ายของเราทับใบหน้าคนในภาพ,
+ "head_cut": true ถ้าคนหลักในภาพหัวขาด/หน้าขาด/เห็นแค่ลำตัว,
+ "foreign_text": true ถ้าพาดหัวของเรามีประโยคภาษาต่างประเทศ (สเปน อังกฤษ ฯลฯ) ที่ไม่ได้แปล หรือมี [...],
+ "weak": true ถ้าภาพแทบไม่มีอะไร (พื้นว่าง คนตัวเล็กนิดเดียว ภาพเบลอมาก),
+ "note": "อธิบายสั้นๆ ถ้าเจอปัญหา"}}"""
+    models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
+    for model in models:
+        try:
+            r = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()},
+                json={"contents": [{"parts": [
+                    {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}},
+                    {"text": prompt}]}],
+                    "generationConfig": {"responseMimeType": "application/json", "temperature": 0}},
+                timeout=40)
+            if r.status_code != 200:
+                continue
+            m = re.search(r"\{.*\}", r.json()["candidates"][0]["content"]["parts"][0]["text"], re.S)
+            v = json.loads(m.group(0))
+            keys = ["ghost_text", "other_logo", "face_covered", "foreign_text", "weak"]
+            if page_cfg.get("card_style") == "windista_x":
+                keys.append("head_cut")
+            bad = [k for k in keys if v.get(k)]
+            return (not bad), (", ".join(bad) + (f" — {v.get('note')}" if v.get("note") else ""))
+        except Exception:
+            continue
+    return True, ""
+
+
 def photo_looks_good(im, item, page_cfg):
     """ให้ AI ดูภาพก่อนใช้: ต้องเป็นภาพถ่ายจริง คมชัด สวย ไม่มีตัวหนังสือ/กราฟิก/ลายน้ำของสำนักอื่นทับ
     ถ้า AI ใช้ไม่ได้ ให้ผ่าน (ไม่ให้ระบบหยุดโพสต์)"""
@@ -1572,7 +1623,7 @@ def main():
                 limit = min(limit, quota * 6 + 8)
             for i in unique:
                 good = [t for t in todo if bool(t.get("_wm")) == want] if sort_wm else todo
-                if len(good) >= quota or checked >= limit:
+                if len(good) >= quota + page.get("qc_spares", 3) or checked >= limit:
                     break
                 if i["google"]:
                     alt = next((e for e in i.get("_extra") or [] if not e.get("google")), None)
@@ -1590,7 +1641,7 @@ def main():
                 if get_photo(i, page_cfg=page) is not None:
                     todo.append(i)
             if sort_wm:   # ภาพแบบที่ต้องการขึ้นก่อน (ยังเรียงตามความน่าสนใจ) ไม่พอค่อยใช้อีกแบบ เพจจะได้ไม่ขาดโพสต์
-                todo = ([t for t in todo if bool(t.get("_wm")) == want] + [t for t in todo if bool(t.get("_wm")) != want])[:quota]
+                todo = ([t for t in todo if bool(t.get("_wm")) == want] + [t for t in todo if bool(t.get("_wm")) != want])[:quota + page.get("qc_spares", 3)]
                 print(f"ภาพมีลายน้ำสำนักข่าว {sum(1 for t in todo if t.get('_wm'))}/{len(todo)} ข่าว")
             if page.get("allow_text_cards", True):
                 for i in unique:
@@ -1600,12 +1651,15 @@ def main():
                         todo.append(i)
         else:
             todo = unique[:quota]
-        print(f"ข่าวใหม่ {len(unique)} ข่าว | วันนี้โพสต์แล้ว {daily.get(page_id, 0)} | รอบนี้จะโพสต์ {len(todo)}")
+        print(f"ข่าวใหม่ {len(unique)} ข่าว | วันนี้โพสต์แล้ว {daily.get(page_id, 0)} | รอบนี้จะโพสต์ {min(len(todo), quota)} (สำรอง {max(len(todo) - quota, 0)})")
 
         tags = " ".join(page.get("hashtags") or [])
         # กระจายโพสต์ทั้งรอบให้ห่างกันเท่าๆ กันในชั่วโมงถัดไป แทนการโพสต์รวดเดียว
-        slots = schedule_slots(len(todo), cfg.get("spread_minutes", 55))
+        slots = schedule_slots(min(len(todo), quota), cfg.get("spread_minutes", 55))
+        done_n = 0
         for n, item in enumerate(todo, 1):
+            if done_n >= quota:
+                break
             print(f"\n[{n}] {item['source']}: {item['title']}")
             post, ai_ok = write_post(item, cfg, page)
             if not ai_ok and not re.search(r"[฀-๿]", item["title"]):
@@ -1628,8 +1682,17 @@ def main():
             attempts += 1
             try:
                 if mode == "card":
-                    when = slots[n - 1] if cfg.get("spread_posts", True) else None
-                    res = post_photo(page_id, token, message, render_card(post, item, cfg, page), when)
+                    card = render_card(post, item, cfg, page)
+                    good_card, why = card_qc(card, page)
+                    if not good_card:
+                        print(f"  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน ({why}) — ไม่โพสต์ ใช้ข่าวสำรองแทน")
+                        attempts -= 1
+                        for it in [item] + (item.get("_extra") or []):   # ไม่หยิบภาพเดิมมาทำซ้ำรอบหน้า
+                            posted.add(f"{page_id}|{it['id']}")
+                            state["posted"].append(f"{page_id}|{it['id']}")
+                        continue
+                    when = slots[done_n] if cfg.get("spread_posts", True) and done_n < len(slots) else None
+                    res = post_photo(page_id, token, message, card, when)
                     if when:
                         print(f"  ตั้งเวลาโพสต์ {datetime.fromtimestamp(when, BKK):%H:%M}")
                 else:
@@ -1642,6 +1705,7 @@ def main():
                 if item.get("_story"):
                     stories[item["_story"]] = {"ts": time.time(), "title": item["title"][:100]}
                 daily[page_id] = daily.get(page_id, 0) + 1
+                done_n += 1
                 save_state(state)
             except Exception as e:
                 failures += 1

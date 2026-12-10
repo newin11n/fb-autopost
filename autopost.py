@@ -1010,6 +1010,27 @@ def draw_rich_line(d, xy, line, font, color, hl_color, highlight, **kw):
         pos = b
 
 
+def portrait_canvas(photo):
+    """ภาพแนวนอน → การ์ดแนวตั้ง 4:5: ภาพจริงเต็มความกว้างชิดบน พื้นหลังเป็นภาพเดิมเบลอมืด
+    พื้นที่ด้านล่างภาพไว้ใส่พาดหัว (พาดหัวไม่ทับคนในภาพเลย)"""
+    W = max(photo.width, 1080)               # ไม่ย่อภาพ ขยายแค่ภาพที่เล็กกว่า 1080
+    H = round(W * 1.25)
+    ph = photo.convert("RGB").resize((W, round(W * photo.height / photo.width)), Image.LANCZOS)
+    bg = photo.convert("RGB").resize((round(H * photo.width / photo.height), H), Image.LANCZOS)
+    x = (bg.width - W) // 2
+    bg = bg.crop((x, 0, x + W, H)).filter(ImageFilter.GaussianBlur(40))
+    bg = Image.blend(bg, Image.new("RGB", (W, H), (0, 0, 0)), 0.55)
+    y = round(W * 0.06)                     # เว้นที่ให้โลโก้เพจด้านบน
+    bg.paste(ph, (0, y))
+    canvas = bg.convert("RGBA")
+    shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(shade)
+    edge = y + ph.height
+    for i in range(round(W * 0.08)):         # ขอบล่างภาพไล่เข้ากับพื้นหลัง ไม่เป็นเส้นตัด
+        sd.line([(0, edge - i), (W, edge - i)], fill=(0, 0, 0, int(120 * (1 - i / (W * 0.08)))))
+    return Image.alpha_composite(canvas, shade)
+
+
 def fit_photo(photo):
     """ใช้ภาพตามสัดส่วนเดิม (ไม่ยืด ไม่ขยายเกินจริง ไม่เติมพื้นดำ) ตัดเฉพาะภาพที่ยาว/แบนเกินที่ Facebook แสดงได้"""
     r = photo.width / photo.height
@@ -1043,6 +1064,8 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
     head_font = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")       # พาดหัว: ตัวไม่หนา แต่เส้นชัด อ่านง่าย
     tag_font = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")           # ป้ายสั้นๆ (ด่วน / BREAKING)
     img = fit_photo(photo)
+    if page.get("card_style") == "windista_x" and img.width / img.height > 1.05:
+        img = portrait_canvas(img)     # ภาพแนวนอน: วางภาพเต็มกว้างด้านบน พาดหัวอยู่ใต้ภาพ ไม่ทับหน้าคน
     W, H = img.size
     S = W / 1080
     z = lambda v: round(v * S)

@@ -1516,12 +1516,16 @@ def load_tokens():
     return tokens
 
 
+PAGE_HEADS = {}   # page_id -> พาดหัว (บรรทัดแรก) ของโพสต์บนเพจวันนี้ รวมของระบบ X — กันโพสต์เรื่องซ้ำข้ามระบบ
+
+
 def page_posts_today(page_id, token):
     """นับโพสต์บนเพจตั้งแต่เที่ยงคืน (เวลาไทย) รวมโพสต์จากทุกระบบ คืน None ถ้าดึงไม่ได้"""
     since = int(datetime.now(BKK).replace(hour=0, minute=0, second=0, microsecond=0).timestamp())
     url = f"{GRAPH}/{page_id}/published_posts"
-    params = {"since": since, "limit": 100, "fields": "id", "access_token": token}
+    params = {"since": since, "limit": 100, "fields": "id,message", "access_token": token}
     count = 0
+    heads = PAGE_HEADS.setdefault(page_id, [])
     try:
         for _ in range(5):
             r = requests.get(url, params=params, timeout=30)
@@ -1530,6 +1534,7 @@ def page_posts_today(page_id, token):
                 print(f"  (นับโพสต์บนเพจไม่ได้: {data['error'].get('message')})")
                 return None
             count += len(data.get("data", []))
+            heads += [(p.get("message") or "").split("\n")[0][:120] for p in data.get("data", []) if p.get("message")]
             nxt = (data.get("paging") or {}).get("next")
             if not nxt:
                 break
@@ -1538,8 +1543,10 @@ def page_posts_today(page_id, token):
         try:
             end = since + 86400
             r = requests.get(f"{GRAPH}/{page_id}/scheduled_posts",
-                             params={"fields": "scheduled_publish_time", "limit": 100, "access_token": token}, timeout=30)
+                             params={"fields": "scheduled_publish_time,message", "limit": 100, "access_token": token}, timeout=30)
             for p in r.json().get("data", []):
+                if p.get("message"):
+                    heads.append(p["message"].split("\n")[0][:120])
                 t = p.get("scheduled_publish_time")
                 t = int(t) if str(t).isdigit() else int(datetime.fromisoformat(str(t).replace("+0000", "+00:00")).timestamp()) if t else 0
                 if since <= t < end:
@@ -1633,7 +1640,10 @@ def main():
             print("วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ")
             page = dict(page, _match_note=MATCH_NOTE)
             quota = max(quota, min(page.get("match_per_run", 3), left_today))
-        unique = rank_items(unique, page, cfg, {k: v.get("title", "") for k, v in stories.items()})
+        known = {k: v.get("title", "") for k, v in stories.items()}
+        for n_, h_ in enumerate(PAGE_HEADS.get(page_id, [])[:80]):   # โพสต์บนเพจจริง (รวมระบบ X)
+            known[f"onpage-{n_}"] = h_
+        unique = rank_items(unique, page, cfg, known)
         todo = []
         if page.get("prefer_photo", True):
             # เลือกข่าวที่มีภาพก่อน (เช็กไม่เกิน 25 ข่าวล่าสุด) ถ้าไม่พอค่อยใช้การ์ดตัวหนังสือ

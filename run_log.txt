@@ -2,139 +2,105 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 52/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 53/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: แนวหน้า (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: glatham-withdraw-no-confidence) พรรคกล้าธรรม ตัดสินใจไม่ร่วมซักฟอก นัด 57 สส. กำหนดทิศทางลงม
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) นายกฯ ปิดฉากศึกซักฟอก 4 วัน เท้งย้ำกินรวบ-ปล้นเรียบมีอยู่จริ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) "อนุทิน" มั่นใจเสียงพรรคร่วมรัฐบาลก่อนโหวตพรุ่งนี้ ยังไม่ยืน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ปิดฉาก! ซักฟอก 4 วัน 66 ชม. ‘อนุทิน’ นำถ่ายภาพหมู่ ก่อนชี้ชะ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) [ไม่มีประท้วง] "ณัฐพงษ์" สรุปซักฟอก 4 วัน เห็น "ระบอบน้ำเงิน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) "อนุทิน" มั่นใจพรรคร่วมยกมือโหวตหนุนพรุ่งนี้ ให้คะแนนฝ่ายค้า
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) นายกฯ ชี้ศึกซักฟอกยังไม่จบ มั่นใจเสียงพรรคร่วม ยันให้ฝ่ายค้า
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ปิดฉากซักฟอก 4 วัน 66 ชม. นัดโหวตพรุ่งนี้ 10 โมง ‘อนุทิน’ นำ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ‘อนุทิน’ มั่นใจเสียงพรรคร่วมโหวตพรุ่งนี้ ยังไม่ฟันธง ‘กล้าธร
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ‘เท้ง’ สรุปปิดซักฟอก 4 วันเห็นชัดระบอบสีน้ำเงินยึดประเทศ ผุด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) อนุทิน จับมือชูแขน ‘ยศชนัน’ ย้ำจริงใจ มั่นใจเสียงพรรคร่วม ยั
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) เท้ง ณัฐพงษ์ เรืองปัญญาวุฒิ สรุปปิดท้ายซักฟอก ขอสส.อย่าโหวตไ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: genz-parliament-simulation) "เอกราช" แฉขบวนการขโมยน้ำมันกองทัพสูบเชื้อเพลิง F-16 ขาย | เ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chaichanak-th-ai-passport) "ไชยชนก" ลั่นพอเถอะ ขู่-โจมตี TH-AI Pass | PPTV News
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) "อนุทิน" ซัด คนสร้างวาทกรรม "ระบอบสีน้ำเงิน" เหมือนกล่าวหาล้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ฟันธงโหวตฉลุย น้ำเงินรอคุยเสียงเกินกี่แต้ม! | ข่าวข้น คนข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: genz-parliament-simulation) ม็อบ Gen Z อ่านแถลงการณ์ข้อเรียกร้อง 5 ข้อ ก่อนยุติการชุมนุม
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ‘เท้ง’ ปิดซักฟอก ซัดระบอบสีน้ำเงินยึดประเทศ เปรียบ ‘อนุทิน’ 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) “ณัฐพงษ์” ปิดศึกซักฟอกซัด “อัปลักษณ์ระบอบสีน้ำเงิน” ลั่น เมื
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: genz-parliament-simulation) "ม็อบเจน Z" ชู 3 นิ้ว อ่านแถลงการณ์เรียกร้อง 5 ข้อ จี้ สส. โ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: glatham-withdraw-no-confidence) ยอมหมอบ ! หวังร่วมรัฐบาล “กล้าธรรม” เท 57 เสียง โหวตไว้วางใจ
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) “อนุทิน” ย้ำรัฐบาลมาจากเสียงประชาชน ลั่นไม่มีระบอบสีน้ำเงิน 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ‘เท้ง’ สรุปปิดศึกซักฟอก ชี้ระบอบสีน้ำเงินยึดประเทศ ผุดระบบศั
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: genz-parliament-simulation) "พล.ท.อดุลย์" รับ น้ำมันกองทัพหายเป็นเรื่องจริง สั่งดำเนินคด
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ‘เท้ง’ ปิดซักฟอก 4 วัน โจมตีระบอบน้ำเงินสร้างศักดินายุคใหม่ 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) นายกรัฐมนตรี อัดฝ่ายค้านสร้างวาทกรรม ระบอบน้ำเงิน หวังทำลายล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: genz-parliament-simulation) ม็อบเจน Z ลงมติ ‘ไม่ไว้วางใจรัฐบาล’ แถลงจี้ 6 ข้อ ยกเลิกรธน.
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ‘เท้ง’ ปิดซักฟอก 4 วันเห็นชัดระบอบสีน้ำเงินยึดประเทศ ผุดระบบ
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ‘อนุทิน’ ปิดซักฟอก ลั่นไร้ระบอบสีน้ำเงิน ไม่หวั่นอยู่สั้นหรื
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ณัฐพงศ์ปิดซักฟอก 4 วัน สรุป 3 ข้อกล่าวหารัฐบาล ก่อนลงมติ
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) นายกฯ อนุทินปิดศึกซักฟอก ชี้ข้อครหาระบอบสีน้ำเงินรุนแรงถึงขั
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ฟุตซอลหญิงไทย ยู19 แซงชนะ ฟิลิปปินส์ 5-2 ประเดิมศึกชิงแชมป์อ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) จับตาโหวตซักฟอกรัฐบาล คาดเสียงไว้วางใจแตะเกือบ 350 เพื่อไทยไ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: genz-parliament-simulation) "ม็อบเจน Z" ชู 3 นิ้ว อ่านแถลงการณ์เรียกร้อง 5 ข้อ จี้ สส. โ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: genz-parliament-simulation) ม็อบเจน Z ลงมติ ‘ไม่ไว้วางใจรัฐบาล’ แถลงจี้ 6 ข้อ ยกเลิกรธน.
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-scammed-russia-mercenary) สุชาติแจงสภาฯ ยันดำเนินคดีข้าราชการเอี่ยวไม้เถื่อน-รุกป่า เผ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-scammed-russia-mercenary) แฉ!กลลวงล่าทหารรับจ้าง เหตุรัสเซียขาดกำลังพล | เข้มข่าวค่ำ |
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chaichanak-th-ai-passport) ศุภมาสบอกฝ่ายค้านเล่ายิ่งกว่านิยาย ปัดแทรกแซงโครงการพันล้าน 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chaichanak-th-ai-passport) ไชยชนก โต้ล้มโครงการเดิม ดึงเงินทำ TH-AI Passport สวนข้อหา ‘
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chaichanak-th-ai-passport) ‘แนน’ แจงปมทุจริต TH-AI Passport ยันโปร่งใสตามระเบียบ | The 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: suchart-parliament-defense) กลยุทธ์ใหม่เว็บพนัน แจกกล่องอาหารฟรีแฝงโฆษณา ตำรวจเตือนผู้ค้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: suchart-parliament-defense) ประหาร 7 ชั่วโคตร นับยังไง? มีใครในวงศ์ตระกูลโดนบ้าง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: supamas-parliament-defense) กุลวุฒิ สู้คู่แข่งฝรั่งเศสสุดสนุก ก่อนคว้าชัยศึกขนไก่เวิลด์ 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-chaos-fight) ‘โสภณ’ โบ้ย ฝ่ายประชาสัมพันธ์ออกกฎคุมสื่อ ยันไม่ปิดกั้นทำข่า
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-chaos-fight) ประธานสภาฯ ยืนยันเสรีภาพสื่อทำงานได้ตามปกติ ขีดเส้นแบ่งความร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-chaos-fight) โสภณ ไม่สกัดกั้นการทำงานสื่อฯ ปัดรู้เห็นฝ่ายประชาสัมพันธ์ออก
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-chaos-fight) "โสภณ" ยืนยันไม่สกัดกั้น "สื่อ" ชี้ สส.ดูภาพไม่เหมาะสมรับผิด
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: siripong-meenchayanant-dispute) พูดจนเลือดกบปาก! “สิริพงศ์” โพสต์ภาพยิ้มโชว์ หลังลุกแจงเดือด
-คัดข่าวตามความน่าสนใจ: ผ่าน 6/60 ข่าว (เกณฑ์ 6/10)
-  8/10 **ฉิบหายละ! กำนันมะโนแฉ ราชภัฏกลางกรุง เรียกเงินพิเศษปมวิทยานิพนธ์ ถึง
-  7/10 "พล.ท.อดุลย์" รับ น้ำมันกองทัพหายเป็นเรื่องจริง สั่งดำเนินคดีวินัย และ
-  7/10 เช็กเสียงก่อนโหวต! สะพัดเสียงหนุนไว้วางใจ "อนุทิน-18 รมต." ส่อเกือบ 35
-  7/10 [ไม่มีประท้วง] "ไชยชนก ชิดชอบ" ตอบชัด! มรสุม TH-AI Passport | 10 ธ.ค. 
-  6/10 ปิดฉากซักฟอก 4 วัน 66 ชั่วโมง ‘โสภณ’ นัดโหวต 10 โมง 11 ธ.ค.
-ข่าวใหม่ 6 ข่าว | วันนี้โพสต์แล้ว 36 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chaichanak-th-ai-passport) “รมว.ไชยชนก” แจงซักฟอกวันสุดท้าย ปัดทุจริตงบ สดช.–TH-AI Pass
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: glatham-withdraw-no-confidence) วิเคราะห์ กล้าธรรม มาแน่ แต่ใครต้องลุกจากเก้าอี้ ครม.? | เข้
+คัดข่าวตามความน่าสนใจ: ผ่าน 4/60 ข่าว (เกณฑ์ 6/10)
+  8/10 ฉิบหายละ! กำนันมะโนแฉ ราชภัฏกลางกรุง เรียกเงินพิเศษปมวิทยานิพนธ์ ถึงขั
+  8/10 เปิดหลักฐาน"มาดามหญิงอุ้ย"ดับ จับโป๊ะเสี่ยบาสสร้างสตอรี่-เผาเมมกล้อง
+  7/10 หนุ่มช่างซ่อมกลายเป็นศพ ถูกยิงเสียชีวิต ถนนทางเข้าบ้านเมีย ฝ่ายหญิงเล่
+  6/10 ส่องโฉมหน้าดาวประท้วง ศึกซักฟอก 69
+  5/10 ทภ.2 เผยชายแดนไทย-กัมพูชา ยังปกติ พบโดรนบิน 1 ครั้ง ยันคุมสถานการณ์ได้
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+ข่าวใหม่ 4 ข่าว | วันนี้โพสต์แล้ว 37 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] ไทยโพสต์: ปิดฉากซักฟอก 4 วัน 66 ชั่วโมง ‘โสภณ’ นัดโหวต 10 โมง 11 ธ.ค.
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1017191231459315
+[1] ข่าวสด: หนุ่มช่างซ่อมกลายเป็นศพ ถูกยิงเสียชีวิต ถนนทางเข้าบ้านเมีย ฝ่ายหญิงเล่า 2 ปมปัญหา จนมาเกิดเหตุสลด
+  ✓ โพสต์แล้ว id=533904023765526_1017246618120443
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 54/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~58 โพสต์ → รอบนี้โพสต์ 4
-[!] ดึงข่าวไม่ได้: Pundits (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+บนเพจวันนี้มีแล้ว 58/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~60 โพสต์ → รอบนี้โพสต์ 2
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) ยิงสนั่นครึ่งแรก! เอ็มบัปเปทาบสถิติโรนัลโด พา เรอัล มาดริด บ
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-build-up-arsenal) Shades of Jose Mourinho’s Chelsea in Real Madrid’s takedown 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) 'We knew how to exploit their DNA' - how Mourinho undid Arse
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) ‘Exploit Arsenal’s DNA’—Jose Mourinho Rubs Salt in Gunners’ 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) “They Didn’t Respect the Opposition”: Jamie Carragher Brutal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Jamie Carragher slams 'madness' of Arsenal tactics after Cha
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Carragher: Arsenal fans will say for years that they saw Mba
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) "They didn’t respect who they were playing against" - Jamie 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploit
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho issues verdict after ‘not normal’ Real Madrid win v
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Real Madrid’s Champions League win at Arsenal proves Jose Mo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho: ‘We Knew How to Exploit Arsenal’s DNA’
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Champions League reaction: José Mourinho on Real Madrid's wi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Gulf in class plain to see as Mbappé rips Arsenal apart
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Mbappé's stunning goal shows why he's the world's best, even
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Here is what football legends had to say about Real Madrid’s
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) 'I used to watch Titi from the stands!' - Kylian Mbappe shar
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Kylian Mbappe's cheeky response after Arsenal legend Thierry
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal 2 Real Madrid 4: How good is Kylian Mbappe? How poor
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho reflects on Real Madrid’s “spectacular” Arsenal win
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) 'It's not normal!' – Jose Mourinho blown away by Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal vs Real Madrid 2-4 Jose Mourinho and Mbappe beat Ars
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) Mbappé rompe un récord de Messi y va a por Cristiano Ronaldo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho says Real Madrid exploited Arsenal's weakness 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) What has happened to Arsenal? Real Madrid expose alarming cr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Real thrive without Vinicius as Mourinho faces awkward selec
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-post-match-arsenal) Bellingham, el primero en ofrecerse a Mou y el último en dej
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Arsenal don’t look like Arsenal. Their defence was torn apar
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Jamie Carragher points the blame as Real Madrid and Kylian M
-  รวมเป็นโพสต์เดียว (mourinho-praise-mbappe-arsenal): "He Made Ezri Konsa Look Slow": Jose Mourinho Prai + อีก 5 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-mocks-wenger-arsenal): Never one to miss a chance: Mourinho mocks Wenger  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-gift-reporter-emirates): Mourinho regaló una camiseta muy especial a un per + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-tactical-plan-arsenal): Clever plan: how Mourinho set the 'Emirates trap'  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (real-madrid-round-of-16-champions-league): Champions League: Real Madrid guarantees round of  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-apology-vinicius-arsenal): Jose Mourinho forced to apologise to Real Madrid s + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (laporta-mourinho-real-madrid-accusations): Laporta mocks Mourinho and Real Madrid accusations + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (vinicius-emirates-real-madrid): El Emirates retrata la nueva realidad de Vinicius + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (supercomputer-arsenal-ucl-prediction): กระทบแค่ไหน "ซูเปอร์คอม" ทำนายอาร์เซนอล ใน UCL 202 + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 4/10)
-  9/10 "He Made Ezri Konsa Look Slow": Jose Mourinho Praises Kylian Mbappe Af
-  9/10 The Special One is back: Why Real Madrid can win the Champions League 
-  9/10 Never one to miss a chance: Mourinho mocks Wenger after four-goal win 
-  8/10 Mourinho regaló una camiseta muy especial a un periodista
-  8/10 Camavinga’s Real Madrid revival: The change José Mourinho has made to 
-  ใช้ข่าวเดียวกันจาก ESPN แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.47-0.55)
-  ใช้ข่าวเดียวกันจาก The Sun แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.35-0.63)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.4], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 9}) Mourinho regaló una camiseta muy especial a un per
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.78], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) ‘I’m so proud’ – Wholesome moment Jose Mourinho gi
-  ฝากระบบ X หาภาพแทน: Mourinho regaló una camiseta muy especial a un periodista
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.55)
-  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.46)
-  ใช้ข่าวเดียวกันจาก Football365 แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.57-0.85)
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.19-0.29)
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.1, 0.9], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) El Emirates retrata la nueva realidad de Vinicius
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.1, 0.88], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.98], 'face_bottom': 0.42, 'bottom_clear': True, 'score': 3}) El Emirates retrata la nueva realidad de Vinicius
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.65, 0.9], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.9], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) La gesta del Real Madrid en el Emirates no favorec
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.52], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.79], 'face_bottom': 0.68, 'bottom_clear': True, 'score': 8}) Jude Bellingham beats Ballon d’Or winner Harry Kan
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: athletic-bilbao-real-madrid-dispute) "Al Atleti le falta en ataque lo que le sobra a Mou contra l
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: tchouameni-post-match-arsenal-madrid) “It Was The Best Choice Of My Life”, Says Aurélien Tchouamén
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: florentino-perez-christmas-speech-barca) Laporta mocks Mourinho and Real Madrid accusations: "They're
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: florentino-perez-christmas-speech-barca) Laporta: "Si ellos buscan gatos por todos lados, allá ellos.
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Real thrive without Vinicius as Mourinho faces awkward selec
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: tchouameni-post-match-arsenal-madrid) Tchouameni responds to Liverpool interest from Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-post-match-arsenal) Bellingham, el primero en ofrecerse a Mou y el último en dej
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) La gesta del Real Madrid en el Emirates no favorece a Vinici
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) Mbappé on Ballon d'Or: “Kane deserves it, I would have too”
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-team-bus-accident-london) ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแรมดังสนั่น
+  รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Henry slams Arsenal defenders after Real Madrid ex + อีก 8 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Henry slams Arsenal defenders after Real Madrid expose defensive weakn
+  9/10 Mourinho returns to haunt Arsenal as unlikely renaissance reaches new 
+  9/10 Jose Mourinho Drops Shocking La Liga Claim After Arsenal Win
+  9/10 ‘Exploit Arsenal’s DNA’—Jose Mourinho Rubs Salt in Gunners’ Wounds Aft
+  9/10 Mourinho: ‘We Knew How to Exploit Arsenal’s DNA’
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.99], 'face_bottom': 0.68, 'bottom_clear': True, 'score': 8}) Jude Bellingham beats Ballon d’Or winner Harry Kan
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.52], 'head_cut': False, 'collage': False, 'people_x': [0.18, 1.0], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 9}) Jude Bellingham beats Ballon d’Or winner Harry Kan
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.55, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) Jude Bellingham beats Ballon d’Or winner Harry Kan
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [354, 504], 'head_cut': False, 'collage': False, 'people_x': [152, 634], 'face_bottom': 331, 'bottom_clear': True, 'score': 9}) Jude Bellingham beats Ballon d’Or winner Harry Kan
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.31, 1.0], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 9}) Jude Bellingham beats Ballon d’Or winner Harry Kan
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) Jude Bellingham beats Ballon d’Or winner Harry Kan
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.54)
-ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 33 | รอบนี้จะโพสต์ 4 (สำรอง 3)
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.56-0.72)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.15-0.41)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.32, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.78], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) ‘I’m so proud’ – Wholesome moment Jose Mourinho gi
+ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 37 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ESPN: Mbappé goal 'crazy,' says Mourinho who is (nearly) left speechless
-  ✓ โพสต์แล้ว id=498481313357999_122212353770769030
-
-[2] The Sun: ‘I should not say it’ – Mourinho takes cheeky dig at old foe Wenger as Bernardo Silva taunts fans with title gesture
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-  ข้าม: AI ใช้ไม่ได้และข่าวไม่ใช่ภาษาไทย
-
-[3] ESPN: 'Impossible to imagine': Arteta rues Arsenal's nightmare start in loss to Madrid
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"A8smvQHfh3Gpae9JEr2lce)
-  ตั้งเวลาโพสต์ 22:32
-  ✓ โพสต์แล้ว id=498481313357999_122212354298769030
-
-[4] Mundo Deportivo: El Real Madrid, clasificado para los octavos de Champions
+[1] talkSPORT: Jude Bellingham beats Ballon d’Or winner Harry Kane to top 2026 internet list
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 22:47
-  ✓ โพสต์แล้ว id=122212354376769030
+  ✓ โพสต์แล้ว id=498481313357999_122212361684769030
 
-[5] Football365: Real Madrid: Mourinho offers rare apology to Arsenal target Vinicius Junior over brutal snub
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ตั้งเวลาโพสต์ 23:01
-  ✓ โพสต์แล้ว id=122212354634769030
+[2] Mundo Deportivo: Mourinho regaló una camiseta muy especial a un periodista
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ตั้งเวลาโพสต์ 23:30
+  ✓ โพสต์แล้ว id=122212362182769030

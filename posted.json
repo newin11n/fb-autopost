@@ -177,12 +177,16 @@
 "533904023765526|https://www.khaosod.co.th/?p=10498945",
 "533904023765526|https://www.thaipost.net/?p=1125497",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261235/bellingham-mou-planteo-plan-excelente-ejecutamos-perfeccion.html",
-"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261180/gyoekeres-2-3-descanso.html"
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261180/gyoekeres-2-3-descanso.html",
+"533904023765526|https://www.khaosod.co.th/?p=10498978",
+"533904023765526|https://www.matichon.co.th/?p=6009193",
+"498481313357999|https://www.marca.com/futbol/champions-league/2026/12/10/mbappe-rompe-record-goleador-messi-champions-e-iguala-marca-cristiano-madrid.html",
+"498481313357999|https://www.managingmadrid.com/?p=116502"
 ],
 "daily": {
 "2026-12-10": {
-"498481313357999": 16,
-"533904023765526": 12
+"498481313357999": 18,
+"533904023765526": 13
 }
 },
 "stories": {
@@ -218,6 +222,10 @@
 "dem-parliament-debate-dispute": {
 "ts": 1796876364.9793625,
 "title": "แม่ยก ปชป. สมเพช ‘โฆษกรัฐบาล’ ยิ่งพูดยิ่งเห็นตัวตน วิจารณ์ ‘อภิสิทธิ์’ ให้มีสาระกว่านี้"
+},
+"parliament-chaos-fight": {
+"ts": 1796879899.8056624,
+"title": "สภาวุ่น! ศุภชัย ว้ากลั่น ‘หุบปาก’ หลังถูกฝ่ายค้านไล่พ้นห้องประชุม ปมขวาง สส.ปชน.อภิปราย"
 }
 },
 "498481313357999": {
@@ -280,6 +288,10 @@
 "stats-arsenal-madrid-ucl": {
 "ts": 1796872849.4589403,
 "title": "6 stats from Arsenal 2-4 Real Madrid"
+},
+"mbappe-champions-league-record-messi-ronaldo": {
+"ts": 1796879994.9571283,
+"title": "Mbappé rompe un récord goleador de Messi en Champions e iguala una marca de Cristiano en el Madrid"
 }
 }
 }

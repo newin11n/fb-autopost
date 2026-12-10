@@ -2,103 +2,84 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 16/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 4
-[!] ดึงข่าวไม่ได้: Thai PBS (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: achariya-wife-arrest) ตำรวจไซเบอร์ บุกจับเมีย "อัจฉริยะ" ร่วมกันฟอกเงิน พบเส้นเงิน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: achariya-wife-arrest) ตำรวจไซเบอร์จับภรรยา ‘อัจฉริยะ เรืองรัตนพงศ์’ ข้อหาร่วมกันฟอ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: glatham-withdraw-no-confidence) "พรรคกล้าธรรม" ถอนตัวซักฟอกรัฐบาล อ้างคนอภิปรายขอถอนตัว
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: glatham-withdraw-no-confidence) กล้าธรรมถอนตัวไม่ร่วมซักฟอก อ้างผู้อภิปรายขอถอนตัว ยืนยันโคว
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: glatham-withdraw-no-confidence) “พรรคกล้าธรรม” ถอนตัว ไม่ร่วมซักฟอก โควตาเวลา 2 ชม.ไม่ยกให้ใ
-  รวมเป็นโพสต์เดียว (--th-ai-passport): รักชนก ฟาด ไชยชนก พยายามทุจริตเงินแผ่นดิน 1.6 พันล + อีก 6 ข่าว
-  รวมเป็นโพสต์เดียว (anutin-parliament-last-day): นายกฯ อนุทิน เข้าสภาฯ #อภิปรายไม่ไว้วางใจ วันสุดท้ + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (gov-spokesman-reply-ice): โฆษกรัฐบาล โต้ซักฟอก TH-AI Passport 1,600 ล้าน แค่ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (sophon-parliament-speaker-view): ‘โสภณ’ ชี้น้ำหนักอภิปรายอยู่ที่เนื้อหาไม่ใช่โวหารใ + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (nikorn-constitution-timeline): ย้ำสมัยประชุมหน้ารัฐสภาถกร่างแก้ไข รธน. + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (sophon-constitution-day-speech): ‘โสภณ’ รำลึกวันรัฐธรรมนูญ ย้ำสมัยประชุมหน้าเตรียมน + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
-  9/10 รักชนก ฟาด ไชยชนก พยายามทุจริตเงินแผ่นดิน 1.6 พันล้านบาท!
-  8/10 คนร้ายสุดเหี้ยม ยิงช่างซ่อมรถ นอนเสียชีวิตกลางถนน ก่อนเผ่นหนี
-  8/10 สรุปปม Nvidia หั่นเงินเดือน ‘เจนเซน หวง’ เหลือปีละ 1 ดอลลาร์ จากปมสัมพ
-  8/10 “โรม” รับเสียใจยกมือหนุน “อนุทิน” เป็นนายกฯ ซัด “องค์กรอาชญากรรมสีน้ำเ
-  7/10 นายกฯ อนุทิน เข้าสภาฯ #อภิปรายไม่ไว้วางใจ วันสุดท้าย (10 ธ.ค.) ปิดเงีย
-  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': True, 'people_x': [0.11, 0.65], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 6}) คนร้ายสุดเหี้ยม ยิงช่างซ่อมรถ นอนเสียชีวิตกลางถนน 
+บนเพจวันนี้มีแล้ว 20/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~23 โพสต์ → รอบนี้โพสต์ 3
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: achariya-wife-arrest) บุกรวบ ‘เมียอัจฉริยะ’ ร่วมกันฟอกเงินกว่า 103 ล้านบาท!
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: achariya-wife-arrest) ไม่รอดคุก! ฝากขังเมีย ‘อัจฉริยะ’ ร่วมฟอกเงิน รายได้หลักหมื่น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: achariya-wife-arrest) ค้น 3 จุด “ปั๊ป ไม้เรียวแม่” ยึดเอกสาร-ขยายผลเส้นเงินโยง “มู
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jompalang-dsi) คณิชา รับ กันจอมพลัง ขอใช้บัญชีธนาคาร รับ-โอนเงินบริจาค สั่ง
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: achariya-wife-arrest) ศาลไม่ให้ประกัน เมียอัจฉริยะ คดีสมคบฟอกเงิน ชี้อัตราโทษสูง-ห
+  รวมเป็นโพสต์เดียว (kan-passport-debate): อภิปรายวันที่ 4 “ไอซ์ รักชนก” เดือด! ฟาด “ไชยชนก”  + อีก 7 ข่าว
+  รวมเป็นโพสต์เดียว (parliament-chaos-fight): สภาวุ่น! ศุภชัย ว้ากลั่น ‘หุบปาก’ หลังถูกฝ่ายค้านไ + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 4/60 ข่าว (เกณฑ์ 7/10)
+  9/10 อภิปรายวันที่ 4 “ไอซ์ รักชนก” เดือด! ฟาด “ไชยชนก” ลากไส้ทุจริต TH-AI p
+  8/10 สภาวุ่น! ศุภชัย ว้ากลั่น ‘หุบปาก’ หลังถูกฝ่ายค้านไล่พ้นห้องประชุม ปมขว
+  7/10 “บักแว้” เพื่อนบ้านมหาภัย! บุกใช้กรรไกรแทง-ปาหินใส่กระจกแตก ต้องอุ้มเด
+  7/10 ประธานองค์กรพิทักษ์สิทธิฯ แจ้งความเอาผิด "เมลาย รัชดา" ทารุณกรรมสัตว์ 
+  6/10 🔴LIVE เจาะลึกศึกซักฟอก’ 69 | ลูกเทพ Vs ลูกธร
+  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': True, 'people_x': [0.0, 0.78], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 7}) สภาวุ่น! ศุภชัย ว้ากลั่น ‘หุบปาก’ หลังถูกฝ่ายค้านไ
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': True, 'people_x': [0.46, 0.98], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 7}) สรุปปม Nvidia หั่นเงินเดือน ‘เจนเซน หวง’ เหลือปีละ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) นพศิลป์สั่งล่า 3 ชายเวียดนาม หนีคดีลอบเปิดบ่อนพนัน
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': True, 'people_x': [0.0, 0.98], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 4}) อินฟลูฯสาวไทย เผยคลิปเพื่อนร่วมงานถูกอเมริกันผิวสี
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'photo': True, 'text_overlay': False, 'watermark': False, 'people_x': [0.05, 0.98], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 4}) โฆษกรัฐบาล โต้ซักฟอก TH-AI Passport 1,600 ล้าน แค่
-  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': True, 'people_x': [0.0, 0.95], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) เก๋งซิ่งหนีตร. ถอยชนดะ ก่อนจนมุม ค้นเจอยาบ้า-ยาไอซ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': True, 'people_x': [0.05, 0.95], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) ประธานบางกอกสุดเดือด! ด่ากราดเชิ้ตดำหลังพ่ายบุรีรั
-  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': False, 'text_overlay': True, 'watermark': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ประธานบางกอกสุดเดือด! ด่ากราดเชิ้ตดำหลังพ่ายบุรีรั
-  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': True, 'people_x': [0.15, 0.95], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 8}) ชลณัฏฐ์ กางสัญญา โต้ สุรศักดิ์ ชี้ชัดกกท.จ้างเอกชน
-ภาพมีลายน้ำสำนักข่าว 0/4 ข่าว
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 4
+ภาพมีลายน้ำสำนักข่าว 1/1 ข่าว
+ข่าวใหม่ 4 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 1
 
-[1] ข่าวสด: คนร้ายสุดเหี้ยม ยิงช่างซ่อมรถ นอนเสียชีวิตกลางถนน ก่อนเผ่นหนี
-  ตั้งเวลาโพสต์ 11:29
-  ✓ โพสต์แล้ว id=1016679351510503
-
-[2] มติชน: นพศิลป์สั่งล่า 3 ชายเวียดนาม หนีคดีลอบเปิดบ่อนพนัน กบดานย่านสุขุมวิท เพิกถอนวีซ่าแล้ว
-  ตั้งเวลาโพสต์ 11:40
-  ✓ โพสต์แล้ว id=1016680334843738
-
-[3] ข่าวสด: เก๋งซิ่งหนีตร. ถอยชนดะ ก่อนจนมุม ค้นเจอยาบ้า-ยาไอซ์ สาวสารภาพ
-  ตั้งเวลาโพสต์ 11:51
-  ✓ โพสต์แล้ว id=1016680471510391
-
-[4] ไทยโพสต์: แม่ยก ปชป. สมเพช ‘โฆษกรัฐบาล’ ยิ่งพูดยิ่งเห็นตัวตน วิจารณ์ ‘อภิสิทธิ์’ ให้มีสาระกว่านี้
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  ตั้งเวลาโพสต์ 12:02
-  ✓ โพสต์แล้ว id=1016680551510383
+[1] ข่าวสด: สภาวุ่น! ศุภชัย ว้ากลั่น ‘หุบปาก’ หลังถูกฝ่ายค้านไล่พ้นห้องประชุม ปมขวาง สส.ปชน.อภิปราย
+  ถอดชื่อไทยใหม่ 6 ชื่อ
+  ตั้งเวลาโพสต์ 12:29
+  ✓ โพสต์แล้ว id=1016717691506669
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 27/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 2
+บนเพจวันนี้มีแล้ว 26/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 2
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) ผลบอล อาร์เซน่อล 2-4 เรอัล มาดริด: เอ็มบัปเป้เบิ้ล! ราชันบุก
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) TOP 10 PLAYERS: Arsenal 2-4 Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Champions League reaction: José Mourinho on Real Madrid's wi
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho issues verdict after ‘not normal’ Real Madrid win v
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Mourinho hails 'special' Mbappé after Real star leaves Arsen
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Mourinho lauds 'spectacular' Mbappe goal as Real Madrid beat
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Jose Mourinho hails ‘special’ Kylian Mbappe after Real Madri
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Jose Mourinho Defends Vinicius Junior After Benching Him At 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Mourinho Backs Vinícius Despite Benching Him Against Arsenal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Jose Mourinho issues apology to Vinicius Junior after Arsena
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Master versus apprentice as Jose Mourinho humiliates Mikel A
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho issues Real Madrid verdict after beating Arsen
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploit
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho: “Our players are just too talented”
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Arsenal 2 Real Madrid 4: How good is Kylian Mbappe? How poor
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) 'King of Europe' - Mbappe stars under 'classic Mourinho'
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Champions League: Jose Mourinho claims Real Madrid ‘knew how
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho claims Real Madrid ‘knew how to exploit Arsena
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho: 'Perfection' impossible, but Real Madrid on track 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho: We didn't expect Arsenal to leave us so much space
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho's dressing room remark against Arsenal sums up
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-post-match-reaction-arsenal-madrid) Champions League: Why Arsenal lost 4-2 to Real Madrid - Arte
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-post-match-reaction-arsenal-madrid) มิเกล อาร์เตต้า ยอมรับ อาร์เซน่อล ปล่อยพื้นที่ให้ เรอัล มาดร
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-post-match-reaction-arsenal-madrid) Arteta: "Felicito al Madrid, pero hicimos mucho para contrib
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) From the Clasico to Arsenal: has Mourinho written the end of
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) When was Vinicius Junior last an unused substitute for Real 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bernardo-silva-emirates-pique) El pique de Bernardo Silva con la grada del Emirates que no 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) ปืนยับ! พ่ายมาดริดคารัง-หงส์เซ็งพังท้ายเกม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Vinicius calienta pero no juega
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Real Madrid beat Arsenal in six-goal Champions League thrill
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) มาดริดลิ่ว 16 ทีม แชมเปียนส์ ลีก หลังบุกทุบอาร์เซนอล – ลิเวอ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Cero minutos para Vinicius en el Emirates
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Real Madrid Secure Their Place in the Champions League Knock
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) 2-4: El Real Madrid aleja los fantasmas ganando al Arsenal
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal - Real Madrid: resultado, resumen, goles y clasifica
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-lineups) Real Madrid starting XI to face Arsenal in the Champions Lea
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-lineups) Line up Arsenal vs Real Madrid, Champions League 2026/2027
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) ผลฟุตบอล ยูฟ่า แชมเปี้ยนส์ ลีก 26/27 : รอบลีกเฟส นัด 6 อาร์เ
-คัดข่าวตามความน่าสนใจ: ผ่าน 37/60 ข่าว (เกณฑ์ 4/10)
-  8/10 เบลลิงแฮมลั่น! เรอัล มาดริด ล้างแค้น อาร์เซน่อล สำเร็จ
-  8/10 Arteta: "Felicito al Madrid, pero hicimos mucho para contribuir a esta
-  8/10 Bellingham: "Mou planteó un plan excelente y lo ejecutamos a la perfec
-  8/10 Mourinho: " Vosotros sabéis por qué no lo hacemos tan bien en LaLiga"
-  8/10 Mourinho y su decisión de no hacer cambios: "Estratégicamente el parti
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'photo': True, 'text_overlay': False, 'watermark': False, 'people_x': [0.03, 0.54], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 8}) Arteta: "Felicito al Madrid, pero hicimos mucho pa
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'photo': True, 'text_overlay': False, 'watermark': False, 'people_x': [0.0, 0.53], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 9}) Arteta: "Felicito al Madrid, pero hicimos mucho pa
-  คนในภาพกระจายกว้าง → ใช้ภาพแนวนอนเดิม
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'photo': True, 'text_overlay': False, 'watermark': False, 'people_x': [0.13, 0.85], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) Mourinho: " Vosotros sabéis por qué no lo hacemos 
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'photo': True, 'text_overlay': False, 'watermark': False, 'people_x': [0.39, 0.91], 'face_bottom': 0.69, 'bottom_clear': True, 'score': 9}) Mourinho y su decisión de no hacer cambios: "Estra
-  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': True, 'people_x': [0.31, 1.0], 'face_bottom': 0.47, 'bottom_clear': True, 'score': 8}) 'Arsenal absolutely stunned!' Real Madrid score tw
-  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': False, 'text_overlay': True, 'watermark': False, 'people_x': [0.15, 1.0], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 4}) Haaland alucina con el golazo de Mbappé: "Irreal"
-  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': False, 'people_x': [0.1, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 4}) Haaland alucina con el golazo de Mbappé: "Irreal"
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'photo': False, 'text_overlay': True, 'watermark': True, 'people_x': [0.0, 0.85], 'face_bottom': 0.75, 'bottom_clear': True, 'score': 3}) Haaland alucina con el golazo de Mbappé: "Irreal"
-  คนในภาพกระจายกว้าง → ใช้ภาพแนวนอนเดิม
-ข่าวใหม่ 37 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 2
+  รวมเป็นโพสต์เดียว (mbappe-thierry-henry-media-attack): 'They want to hurt you!' - Kylian Mbappe launches  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (henry-criticises-arsenal-after-madrid): UCL: Thierry Henry slams three Arsenal players aft + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-swipe-at-wenger): Mourinho takes sly swipe at old rival Wenger after + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (henry-questions-odegaard-substitution): Henry questions Ødegaard's substitution against Re + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (bellingham-post-match-arsenal-madrid): Jose Mourinho hails 'perfect' Jude Bellingham and  + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-200-games-real-madrid): Mourinho alcanza los 200 partidos con el Real Madr + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
+  10/10 'They want to hurt you!' - Kylian Mbappe launches emotional attack on 
+  9/10 UCL: Thierry Henry slams three Arsenal players after 4-2 defeat to Rea
+  9/10 "Golpe en la mesa" de Courtois: "En la Champions se cumplen las normas
+  9/10 Mourinho takes sly swipe at old rival Wenger after Real Madrid beat Ar
+  9/10 Henry questions Ødegaard's substitution against Real Madrid
+  ข้ามภาพ (ภาพไม่สวย/ไม่ชัด: {'photo': True, 'text_overlay': False, 'watermark': False, 'people_x': [0.28, 0.89], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) "Golpe en la mesa" de Courtois: "En la Champions s
+  ข้ามภาพ (ภาพไม่สวย/ไม่ชัด: {'photo': True, 'text_overlay': False, 'watermark': False, 'people_x': [0.28, 0.87], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) "Golpe en la mesa" de Courtois: "En la Champions s
+  ตัดเป็นภาพแนวตั้ง 4:5 (คนอยู่ช่วง 0.00-1.00 ของภาพ)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'photo': True, 'text_overlay': True, 'watermark': True, 'people_x': [0.46, 0.84], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) How 'ruthless' Real Madrid were able to beat Arsen
+  ตัดเป็นภาพแนวตั้ง 4:5 (คนอยู่ช่วง 0.10-0.80 ของภาพ)
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 16 | รอบนี้จะโพสต์ 2
 
-[1] Mundo Deportivo: Bellingham: "Mou planteó un plan excelente y lo ejecutamos a la perfección"
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ตั้งเวลาโพสต์ 11:30
-  ✓ โพสต์แล้ว id=122212292774769030
-
-[2] Mundo Deportivo: ¡Gyökeres hace el 2-3 y Bellingham responde con el 2-4 antes del descanso!
+[1] Marca: Mbappé rompe un récord goleador de Messi en Champions e iguala una marca de Cristiano en el Madrid
   (ตรวจภาษาไม่ได้ ใช้ของเดิม: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60))
-  ตั้งเวลาโพสต์ 11:52
-  ✓ โพสต์แล้ว id=122212292966769030
+  ตั้งเวลาโพสต์ 12:29
+  ✓ โพสต์แล้ว id=122212297640769030
+
+[2] Managing Madrid: Real Madrid Secure Their Place in the Champions League Knockout Phase
+[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
+  ตั้งเวลาโพสต์ 12:51
+  ✓ โพสต์แล้ว id=122212297688769030

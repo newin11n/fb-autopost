@@ -476,7 +476,7 @@ def transliterate(names, cfg):
     cache = _cache()
     for en, th in got.items():
         th = " ".join(str(th or "").split())
-        if en in names and th and len(th) <= 60:
+        if en in names and th and len(th) <= 60 and re.search(r"[\u0E00-\u0E7F]", th):
             cache[en] = th
     with open(NAMES_CACHE, "w", encoding="utf-8") as f:
         json.dump(cache, f, ensure_ascii=False, indent=1, sort_keys=True)
@@ -521,6 +521,8 @@ def build_prompt(item, body, page_cfg):
 ห้ามแต่งข้อมูลเพิ่มที่ไม่มีในข่าว ถ้าข้อมูลมีแค่พาดหัว ให้เขียนเท่าที่รู้ ไม่ต้องเดา
 แคปชันต้องเป็น "เนื้อข่าว" ที่อ่านแล้วได้ข้อมูลครบ ไม่ใช่แค่พาดหัวซ้ำ ใช้ข้อมูลจาก "เกริ่น" และ "เนื้อหา" ให้มากที่สุด
 ห้ามใส่ประโยคชวนคอมเมนต์ ชวนโหวต หรือชวนแชร์ แค่เสนอข่าว
+ห้ามใช้คำหยาบหรือสรรพนามหยาบเด็ดขาด (กู มึง เว้ย ไอ้ แม่ง เหี้ย ฯลฯ) แม้แต่ในคำพูดที่ยกมา ให้แปลเป็น ผม/ฉัน/เรา แบบสุภาพ
+คำพูดหรือคำภาษาต่างประเทศ (อังกฤษ สเปน ฯลฯ) ให้แปลเป็นภาษาไทยทั้งหมด ห้ามทิ้งเป็นภาษาต่างประเทศ ยกเว้นชื่อสื่อ/ตัวย่อ
 ชื่อคน/สโมสร/สนามต่างประเทศ: ห้ามสะกดเป็นภาษาไทยเอง ให้เขียนเป็นภาษาอังกฤษในวงเล็บเหลี่ยมคู่ ระบบจะแปลงเป็นชื่อไทยที่ถูกต้องให้
 เช่น [[Kylian Mbappe]] ครั้งแรก แล้วครั้งต่อไปใช้นามสกุล [[Mbappe]] / [[Real Madrid]] / [[Emirates Stadium]]
 ใช้ทั้งในพาดหัว แคปชัน highlight และแฮชแท็ก (แฮชแท็กชื่อคนใช้นามสกุล เช่น #[[Mbappe]])
@@ -698,6 +700,9 @@ def hashtags(page_cfg, post):
     return " ".join(out)
 
 
+VULGAR = re.compile(r"มึง|เว้ย|แม่ง|เหี้ย|สัส|ควย|ไอ้สัตว์|(?<![\u0E00-\u0E7F])กู(?![\u0E00-\u0E7F])|กู(?=ได้|จะ|ไม่|ก็|มี|เป็น|ว่า|ชนะ|คือ|เอง|นี่)")
+
+
 def proofread(post, cfg):
     """ตรวจคำผิด/สำนวนแปลแข็งๆ อีกรอบ (ไม่แตะชื่อเฉพาะ) ถ้าตรวจไม่ได้ใช้ของเดิม"""
     src = {"headline": post["headline"], "caption": post["caption"], "highlight": post.get("highlight") or []}
@@ -705,6 +710,7 @@ def proofread(post, cfg):
         "คุณคือบรรณาธิการตรวจภาษาของเพจข่าวฟุตบอลไทย ตรวจข้อความ JSON ด้านล่าง แล้วแก้เฉพาะ:\n"
         "1) คำสะกดผิด พิมพ์ตก/เกิน (เช่น ชัยหน่าย→ชัยชนะ, กุนซี→กุนซือ, สระหรือวรรณยุกต์ซ้ำ)\n"
         "2) สำนวนแปลแข็ง อ่านไม่เป็นภาษาไทยธรรมชาติ ให้เกลาเป็นสำนวนข่าวกีฬาไทยที่อ่านลื่น ความหมายเดิม\n"
+        "3) คำหยาบ (กู มึง เว้ย ฯลฯ) เปลี่ยนเป็นคำสุภาพ และคำภาษาต่างประเทศที่ไม่ใช่ชื่อสื่อ ให้แปลเป็นไทย\n"
         "ห้ามเปลี่ยนชื่อคน ชื่อทีม ชื่อสนาม ตัวเลข คำพูดในเครื่องหมายคำพูด (แก้ได้แค่คำผิด) ห้ามเพิ่ม/ตัดข้อมูล\n"
         "highlight ต้องเป็นคำที่อยู่ใน headline ตรงตัว พาดหัวห้ามยาวขึ้น\n"
         "ตอบเป็น JSON รูปแบบเดิมเท่านั้น {\"headline\": ..., \"caption\": ..., \"highlight\": [...]}\n\n"
@@ -743,6 +749,8 @@ def write_post(item, cfg, page_cfg):
             if re.search(r"[\u0600-\u06FF\u0400-\u04FF\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]",
                          post.get("caption", "") + post.get("headline", "")):
                 raise RuntimeError("AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่")
+            if VULGAR.search(post.get("caption", "") + " " + post.get("headline", "")):
+                raise RuntimeError("AI ใช้คำหยาบ — เขียนใหม่")
             if page_cfg.get("proofread") and provider == "gemini":
                 post = proofread(post, cfg)
             post = {k: fix_thai(v) if isinstance(v, str) else v for k, v in post.items()}

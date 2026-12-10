@@ -371,8 +371,9 @@ def photo_looks_good(im, item, page_cfg):
                 crop = None
                 try:
                     x0, y0, x1, y1 = (float(x) for x in v.get("watermark_box") or [])
-                    if 0 <= x0 < x1 <= 1 and 0 <= y0 < y1 <= 1:
-                        g = 0.02
+                    if 0 <= x0 < x1 <= 1 and 0 <= y0 < y1 <= 1 and (y1 - y0) <= 0.12 and (x1 - x0) * (y1 - y0) <= 0.05:
+                        # ตัดได้เฉพาะโลโก้เล็กๆ ที่ขอบ — ถ้ากรอบใหญ่ แปลว่าเป็นพาดหัว/กราฟิกตัวหนังสือ ห้ามใช้
+                        g = 0.03
                         opts = []
                         if y1 <= 0.25:
                             opts.append((0, y1 + g, 1, 1))
@@ -1376,9 +1377,11 @@ def schedule_slots(n, spread_min=55, first_min=11):
     """เวลาโพสต์ n โพสต์ กระจายเท่าๆ กันในช่วง spread_min นาทีข้างหน้า (ไม่เลยเที่ยงคืน)"""
     now = datetime.now(BKK)
     end_of_day = now.replace(hour=23, minute=58, second=0, microsecond=0)
-    step = max(spread_min - first_min, 0) / max(n, 1)
-    slots = []
-    for i in range(n):
+    # โพสต์แรกขึ้นทันที (เพจจะได้ไม่เงียบ) ที่เหลือกระจายในช่วง first_min..spread_min นาที
+    slots = [None]
+    rest = n - 1
+    step = max(spread_min - first_min, 0) / max(rest, 1)
+    for i in range(rest):
         t = min(now + timedelta(minutes=first_min + i * step), end_of_day)
         slots.append(t.timestamp() if t - now >= timedelta(minutes=10) else None)
     return slots

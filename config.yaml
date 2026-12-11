@@ -161,6 +161,11 @@ pages:
       - { name: Mourinho, google: "Mourinho \"Real Madrid\"", lang: en, include: ["Mourinho"] }
       - { name: Leyendas, google: "\"Real Madrid\" (Guti OR Arbeloa OR Valdano OR \"Roberto Carlos\" OR Casillas OR Ramos OR Marcelo OR Kaka OR Ronaldo OR Zidane) elogia", include: ["Madrid"] }
       - { name: Managing Madrid, url: "https://www.managingmadrid.com/rss/index.xml" }
+      # ลิงก์ตรงมีภาพ (2026-12-11: ข่าวเด่นมาจาก Google ซึ่งใช้ภาพไม่ได้ วินดิสต้าเลยโพสต์ไม่ได้)
+      - { name: Madrid Universal, url: "https://madriduniversal.com/feed/" }
+      - { name: Football España, url: "https://www.football-espana.net/feed", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }
+      - { name: TEAMtalk, url: "https://www.teamtalk.com/feed", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }
+      - { name: Daily Mail, url: "https://www.dailymail.co.uk/sport/football/index.rss", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }
       - { name: Mirror, url: "https://www.mirror.co.uk/sport/football/?service=rss", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }
       - { name: Express, url: "https://www.express.co.uk/posts/rss/78/football", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }
       - { name: Football365, url: "https://www.football365.com/feed", include: ["Real Madrid", "Mbapp", "Vinicius", "Bellingham", "Mourinho", "Courtois", "Valverde", "Florentino", "Bernab"] }

@@ -1672,6 +1672,9 @@ def main():
                 if i["google"]:
                     alt = next((e for e in i.get("_extra") or [] if not e.get("google")), None)
                     if alt is None:
+                        # ข่าว Google ใช้ภาพไม่ได้ ถ้าข่าวแรงพอ ฝากระบบ X หาภาพแทน (เดิมข้ามเงียบๆ วินดิสต้าเลยไม่มีโพสต์)
+                        if i.get("_score", 0) >= page.get("need_photo_min", 8):
+                            note_need_photo("windista" if page.get("card_style") == "windista_x" else "tao", i)
                         continue
                     # ข่าวเดียวกันจากสำนักที่มีลิงก์ตรง → ใช้ตัวนั้นเป็นหลัก (มีภาพ) ที่เหลือแนบเป็นข้อมูลเสริม
                     rest = [e for e in i.get("_extra") or [] if e is not alt]

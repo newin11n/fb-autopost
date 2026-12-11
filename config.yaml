@@ -73,6 +73,13 @@ pages:
       - { name: มติชน, url: "https://www.matichon.co.th/local/crime/feed" }
       - { name: มติชน, url: "https://www.matichon.co.th/region/feed" }
       - { name: มติชน, url: "https://www.matichon.co.th/social/feed" }
+      # ลิงก์ตรง (มีภาพ) ของสำนักที่ปกติมาทาง Google News — ข่าว Google ใช้ภาพไม่ได้ (2026-12-11 รอบเช้าโพสต์ไม่ได้เลยเพราะเหตุนี้)
+      - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/news.index.xml" }
+      - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/hot.news.xml" }
+      - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/news.crime.xml" }
+      - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/news.social.xml" }
+      - { name: ไทยรัฐ, url: "https://www.thairath.co.th/rss/entertain" }
+      - { name: เดลินิวส์, url: "https://www.dailynews.co.th/news/feed/" }
       - { name: ไทยรัฐ, google: "site:thairath.co.th" }
       - { name: อมรินทร์ทีวี, google: "site:amarintv.com" }
       - { name: PPTV, google: "site:pptvhd36.com" }

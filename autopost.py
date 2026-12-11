@@ -324,7 +324,7 @@ def note_need_photo(page_key, item):
     print(f"  ฝากระบบ X หาภาพแทน: {item['title'][:60]}")
 
 
-def card_qc(card_bytes, page_cfg):
+def card_qc(card_bytes, page_cfg, headline=""):
     """ตรวจการ์ดที่ทำเสร็จแล้วก่อนโพสต์ (ผู้ใช้สั่ง 2026-12-10: ตรวจก่อนโพสต์ ไม่ใช่โพสต์แล้วตามลบ)
     คืน (ผ่าน?, เหตุผล) — ถ้า AI ใช้ไม่ได้ ให้ผ่าน (ไม่ให้ระบบหยุดโพสต์)"""
     global _CFG
@@ -349,7 +349,10 @@ def card_qc(card_bytes, page_cfg):
  "head_cut": true ถ้าคนหลักในภาพหัวขาด/หน้าขาด/เห็นแค่ลำตัว,
  "foreign_text": true ถ้าพาดหัวของเรามีประโยคภาษาต่างประเทศ (สเปน อังกฤษ ฯลฯ) ที่ไม่ได้แปล หรือมี [...],
  "weak": true ถ้าภาพแทบไม่มีอะไร (พื้นว่าง คนตัวเล็กนิดเดียว ภาพเบลอมาก),
- "note": "อธิบายสั้นๆ ถ้าเจอปัญหา"}}"""
+ "text_wrong": true ถ้าพาดหัวที่เห็นบนภาพ ไม่ตรงกับข้อความที่ควรเป็นทุกตัวอักษร (อักษรหาย/เกิน สระหรือวรรณยุกต์หาย/ผิดที่/ซ้อนทับกันจนอ่านผิด เช่น ไม้เอกหาย),
+ "text_overlap": true ถ้าบรรทัดพาดหัวชนหรือซ้อนกัน (สระบน/วรรณยุกต์ไปชนสระล่างของบรรทัดบน) หรือตัวหนังสือล้นขอบ/ถูกตัด,
+ "note": "อธิบายสั้นๆ ถ้าเจอปัญหา"}}
+พาดหัวที่ควรเป็น (ช่องว่าง/การขึ้นบรรทัดต่างกันได้): """ + (headline or "(ไม่ระบุ — ข้ามการเทียบ text_wrong)")
     models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
     for model in models:
         try:
@@ -365,7 +368,7 @@ def card_qc(card_bytes, page_cfg):
                 continue
             m = re.search(r"\{.*\}", r.json()["candidates"][0]["content"]["parts"][0]["text"], re.S)
             v = json.loads(m.group(0))
-            keys = ["ghost_text", "other_logo", "face_covered", "foreign_text", "weak"]
+            keys = ["ghost_text", "other_logo", "face_covered", "foreign_text", "weak", "text_overlap"] + (["text_wrong"] if headline else [])
             if page_cfg.get("card_style") == "windista_x":
                 keys.append("head_cut")
             bad = [k for k in keys if v.get(k)]
@@ -897,18 +900,20 @@ def hashtags(page_cfg, post):
 VULGAR = re.compile(r"มึง|เว้ย|แม่ง|เหี้ย|สัส|ควย|ไอ้สัตว์|(?<![\u0E00-\u0E7F])กู(?![\u0E00-\u0E7F])|กู(?=ได้|จะ|ไม่|ก็|มี|เป็น|ว่า|ชนะ|คือ|เอง|นี่)")
 
 
-def proofread(post, cfg):
+def proofread(post, cfg, source=""):
     """ตรวจคำผิด/สำนวนแปลแข็งๆ อีกรอบ (ไม่แตะชื่อเฉพาะ) ถ้าตรวจไม่ได้ใช้ของเดิม"""
     src = {"headline": post["headline"], "caption": post["caption"], "highlight": post.get("highlight") or []}
     prompt = (
-        "คุณคือบรรณาธิการตรวจภาษาของเพจข่าวฟุตบอลไทย ตรวจข้อความ JSON ด้านล่าง แล้วแก้เฉพาะ:\n"
+        "คุณคือบรรณาธิการตรวจข่าวของเพจข่าวไทย ตรวจข้อความ JSON ด้านล่างให้ถูกต้อง 100% แล้วแก้เฉพาะ:\n"
+        "0) ข้อเท็จจริงที่ไม่ตรงกับต้นฉบับด้านล่าง (ชื่อคน ตัวเลข วันที่ ตำแหน่ง ผลการแข่ง ใครพูดอะไร) ให้แก้ตามต้นฉบับ\n"
         "1) คำสะกดผิด พิมพ์ตก/เกิน (เช่น ชัยหน่าย→ชัยชนะ, กุนซี→กุนซือ, สระหรือวรรณยุกต์ซ้ำ)\n"
         "2) สำนวนแปลแข็ง อ่านไม่เป็นภาษาไทยธรรมชาติ ให้เกลาเป็นสำนวนข่าวกีฬาไทยที่อ่านลื่น ความหมายเดิม\n"
         "3) คำหยาบ (กู มึง เว้ย ฯลฯ) เปลี่ยนเป็นคำสุภาพ และคำภาษาต่างประเทศที่ไม่ใช่ชื่อสื่อ ให้แปลเป็นไทย\n"
-        "ห้ามเปลี่ยนชื่อคน ชื่อทีม ชื่อสนาม ตัวเลข คำพูดในเครื่องหมายคำพูด (แก้ได้แค่คำผิด) ห้ามเพิ่ม/ตัดข้อมูล\n"
+        "ห้ามเปลี่ยนชื่อคน ชื่อทีม ชื่อสนาม ตัวเลข คำพูดในเครื่องหมายคำพูด (แก้ได้แค่คำผิด หรือแก้ให้ตรงต้นฉบับ) ห้ามเพิ่มข้อมูลที่ต้นฉบับไม่มี\n"
         "highlight ต้องเป็นคำที่อยู่ใน headline ตรงตัว พาดหัวห้ามยาวขึ้น\n"
         "ตอบเป็น JSON รูปแบบเดิมเท่านั้น {\"headline\": ..., \"caption\": ..., \"highlight\": [...]}\n\n"
-        + json.dumps(src, ensure_ascii=False))
+        + json.dumps(src, ensure_ascii=False)
+        + ("\n\nต้นฉบับข่าว:\n" + source[:3500] if source else ""))
     pcfg = dict(cfg, gemini_model=cfg.get("proofread_model", "gemini-flash-latest"),
                 gemini_fallback_models=[cfg.get("gemini_model", "gemini-3.5-flash-lite")])
     try:
@@ -935,7 +940,8 @@ def write_post(item, cfg, page_cfg):
     if not os.environ.get(key):
         print(f"[!] ไม่มี {key} — ใช้พาดหัวเดิมแทน")
         return fallback, False
-    prompt = build_prompt(item, fetch_article_text(item), page_cfg)
+    body = fetch_article_text(item)
+    prompt = build_prompt(item, body, page_cfg)
     for attempt in range(3):
         try:
             fn = ai_gemini if provider == "gemini" else ai_anthropic
@@ -957,7 +963,7 @@ def write_post(item, cfg, page_cfg):
                     or "[...]" in post.get("headline", "") or "…]" in post.get("headline", "")):
                 raise RuntimeError("พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่")
             if page_cfg.get("proofread") and provider == "gemini":
-                post = proofread(post, cfg)
+                post = proofread(post, cfg, f"{item['title']}\n{item.get('summary', '')}\n{body}")
             post = {k: fix_thai(v) if isinstance(v, str) else v for k, v in post.items()}
             post["highlight"] = [fix_thai(h) for h in post.get("highlight") or []]
             post["tags"] = [fix_thai(t) for t in post.get("tags") or []]
@@ -1753,7 +1759,7 @@ def main():
             try:
                 if mode == "card":
                     card = render_card(post, item, cfg, page)
-                    good_card, why = card_qc(card, page)
+                    good_card, why = card_qc(card, page, post.get("headline", ""))
                     if not good_card:
                         print(f"  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน ({why}) — ไม่โพสต์ ใช้ข่าวสำรองแทน")
                         attempts -= 1

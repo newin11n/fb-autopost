@@ -282,12 +282,17 @@
 "533904023765526|https://www.thaipost.net/?p=1126005",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6429736",
 "533904023765526|https://www.matichon.co.th/?p=6010229",
-"533904023765526|https://www.thaipost.net/?p=1126080"
+"533904023765526|https://www.thaipost.net/?p=1126080",
+"533904023765526|https://www.prachachat.net/?p=2109631",
+"533904023765526|CBMiXkFVX3lxTE93N1VPeWtHOEV4c3ByVkdQdktoMXhCU25JNE1xT0xnZktHaXBVcjFvSHN1Y1hTdlhHek83bElKRW9ZUmlHSEZBRm5EQzRNdFFxaXlYSERub1R2SHBMcEE",
+"533904023765526|CBMiW0FVX3lxTE9VOGtrMzE5Ty1wUGNmUUhlZUlpNXdxVDJTb2dEM0FxV21WQjZsM1A4YXR1N1BGakZqakQ3b29ld0FkMkNSOXNlQXdmc0FHa3VCdkxuRkhmSDczeG8",
+"533904023765526|https://www.thaipost.net/?p=1126131",
+"533904023765526|https://www.thairath.co.th/news/politic/2977657"
 ],
 "daily": {
 "2026-12-11": {
 "498481313357999": 3,
-"533904023765526": 5
+"533904023765526": 6
 }
 },
 "stories": {
@@ -363,6 +368,10 @@
 "netanyahu-israel-pm-change": {
 "ts": 1796951977.3730004,
 "title": "สภาโหวตเป็นทางการ! กาดี ไอเซนคอต นายกรัฐมนตรีคนใหม่ของอิสราเอล"
+},
+"utnt-withdraw-government": {
+"ts": 1796959144.5960984,
+"title": "‘รวมไทยสร้างชาติ’ ถอนตัว ‘ร่วมรัฐบาลอนุทิน’ ก่อนโหวตอภิปรายไม่ไว้วางใจ"
 }
 },
 "498481313357999": {

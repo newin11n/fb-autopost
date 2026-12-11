@@ -336,20 +336,27 @@
 "533904023765526|CBMiYkFVX3lxTFBiNk42TFJTeThsM0RrbGgtUXVfVXhLQll2Vm9lc2dZb1F2YjdVajB5MU5fQ2JZeWhxdEFLTlZoa3ZqRE53LVI5RU9XeXpGQjd6Ym1vbWpFSWQzS2QzX0pidTR3",
 "533904023765526|https://thestandard.co/?p=1288340",
 "533904023765526|https://www.matichon.co.th/?p=6011353",
-"533904023765526|https://www.khaosod.co.th/?p=10500360"
+"533904023765526|https://www.khaosod.co.th/?p=10500360",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6432349",
+"533904023765526|https://www.matichon.co.th/?p=6011434",
+"533904023765526|https://www.khaosod.co.th/?p=10500472",
+"533904023765526|https://www.khaosod.co.th/?p=10500393",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261581/confirmacion-madrid-emirates.html",
+"498481313357999|CBMikwFBVV95cUxPNkt6TmF1NERIMkt6Z3p3a2JqM2g5aFAyc3BwaTFkRWctcV8xSUFnWjBXVnVQY0tXUEN4NEZoalpkdFMzQU9rUXlJWDZtVDM5UDMxbEtCdXJ5cVRQZXZZdDhsRDY0WTFZS0FIX240OWNGMDY4UjhCTUZwczZReWE2Zm92ZEJ0YWh5WmU2VVFZZlhrYkk",
+"498481313357999|CBMi5wFBVV95cUxQWWRFbFJQVllXNDE1N1J3SU5hMTBOallZWkFaOGlfbUxWMUhVZVgxTDNzN3kwTEZYcU1KcjVNWXF5Y2g3dnIzZEFLMDRwNHhrQUFkZnptT3Z5X0h0S1pqa0txQTdTbFhieDlzZmdjdmQxbC1FRkxWZ2RueHlSaDRFb09BWlNVampzWkN0OEtZY050THhlZklsZmRQaXlDYjBHYzhPRThaMUQwQnNDeHBXaUpreFJGdFVqaWs0UFNXQ2IzcVROdjBoMFltcDQta3dPUzNCTTZFSFhOVzM1Z2wyQzlZVlpvZGc",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261778/vinicius-90-minutos-cambiar-relato.html",
+"498481313357999|https://www.marca.com/radio/2026/12/11/kiko-casilla-desvela-pudo-fichar-barcelona-explica-rechazo-respeto-club-respeto-mi.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261793/mbappe-budimir-dos-maneras-llegar-cien.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/11/rodrygo-fichaje-2027.html"
 ],
 "daily": {
 "2026-12-11": {
-"498481313357999": 9,
-"533904023765526": 30
+"498481313357999": 14,
+"533904023765526": 34
 }
 },
 "stories": {
 "533904023765526": {
-"oil-price-today": {
-"ts": 1796865499.6951988,
-"title": "ราคาน้ำมันวันนี้ (10 ธ.ค. 69) เช็กราคาดีเซล-แก๊สโซฮอล์ล่าสุด"
-},
 "achariya-wife-arrest": {
 "ts": 1796869143.725742,
 "title": "บุกจับ ภรรยาของ อัจฉริยะ คาบ้าน หลังขยายผลเส้นเงินเว็บพนันมวย"
@@ -457,17 +464,13 @@
 "ekaniti-sec-defense": {
 "ts": 1796988049.6364002,
 "title": "เอกนิติแจงปมซักฟอก ยันไม่แทรกแซง ก.ล.ต. เปิดผลงานออกหมายจับ-ยึดอายัดทรัพย์เครือข่ายข้ามชาติ ย้ำเดินห"
+},
+"euchart-parliament-defense-toxic": {
+"ts": 1796995400.485427,
+"title": "“สุชาติ” สั่งลุยต่อ ส่งชุดปฏิบัติการลงพื้นที่ตรวจสอบ คุมเข้มขยะพิษ “ปราจีนบุรีโมเดล”"
 }
 },
 "498481313357999": {
-"mourinho-post-match-arsenal-madrid": {
-"ts": 1796865528.5854557,
-"title": "Jose Mourinho: “Our players are just too talented”"
-},
-"mbappe-performance-arsenal-madrid": {
-"ts": 1796865534.2102485,
-"title": "'King of Europe' - Mbappe stars under 'classic Mourinho'"
-},
 "tchouameni-post-match-arsenal-madrid": {
 "ts": 1796869183.7677424,
 "title": "Tchouaméni: \"Mbappé es el mejor del mundo y cuando juega a este nivel...\""
@@ -535,6 +538,10 @@
 "vinicius-arsenal-transfer-rumors": {
 "ts": 1796966639.3702576,
 "title": "Fabrizio Romano drops Vinicius Junior to Arsenal update amid €130m sale claim"
+},
+"arsenal-madrid-ucl-match-report": {
+"ts": 1796995510.124922,
+"title": "La confirmación del Madrid en el Emirates"
 }
 }
 }

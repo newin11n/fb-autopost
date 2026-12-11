@@ -2,149 +2,153 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 58/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 62/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 9
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: yoschanan-thammanat-stance) ผู้กองธรรมนัสเท 57 เสียงให้ อนุทิน ลั่น ไม่หวังอะไรเลย | เข้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-17) ห๊า! ‘พรรคส้ม’ ให้สมาชิกโหวตซักฟอกออนไลน์ ไม่ไว้วางใจยกแผง 1
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-13) “กมลศักดิ์” เปิดใจปมไม่ไว้วางใจรัฐบาล ชี้คดีลอบยิงยังไม่ได้ร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ekaniti-sec-defense) “เอกนิติ” แจงปมอภิปรายไม่ไว้วางใจ ยันไร้การแทรกแซง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) เตือนอันตรายคนกรุง กำลังมีปัจจัยอุตุนิยมวิทยา ก่อการสะสมพีเอ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) Highlight|"ทนายตั้ม"ฝากตร.ไซเบอร์เฝ้าบ้าน"กัน"ยันเส้นเงินเว็
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) อากาศ 22 จังหวัดวิกฤต ฝุ่น PM2.5 แดง-ส้มลามหนัก ไร้สัญญาณคลี
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: netanyahu-israel-pm-change) ทรัมป์ ยินดี ไอเซนคอต เป็นนายกฯอิสราเอล | เข้มข่าวค่ำ | 11 ธ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-anti-pollution-ppco) นายกฯ เป็นประธานพิธีลงนาม MOU อุตสาหกรรม-ปปง. ไล่เส้นเงินคดี
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: netanyahu-israel-pm-change) ชาวอิสราเอล ไชโยโห่ฮิ้ววว "เนทันยาฮู" พ้นนายกฯอิสราเอล | เข้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: 2-senators-wrong-group-court-jan27) ศาลฎีกานัด 27 ม.ค. 2570 ฟังคำพิพากษาคดี 2 สว. ‘สมพาน-แดง’ ปม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) ‘ศุภชัย’ แนะอย่าเพิ่งโรยเกลือ คุมแฟนคลับสติแตกก่อน คุกยิ่งล้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: netanyahu-israel-pm-change) เนทันยาฮู ไม่ยอม ประกาศจะโค่นล้ม "รัฐบาลไอเซนคอต" | เข้มข่าว
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: netanyahu-israel-pm-change) "ไอเซนคอต" ลั่น อิสราเอลจะยังทำสงครามกับฮามาส-อิหร่านต่อไป |
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: a-supachai-aum-patchrapa) “มิ้นต์-ภูผา” ควงแขนทำบุญก่อนสมรส เอฟซีปลื้มในที่สุดก็ได้เห็
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: a-supachai-aum-patchrapa) งานแต่ง "คารีสา-เคน" อบอุ่นริมน้ำโขงเจียม ซูมดีเทลชุดเจ้าสาว
-  รวมเป็นโพสต์เดียว (diesel-price-cut-dec2026): เติมดีเซลอย่าเพิ่งแวะปั๊ม! พรุ่งนี้ลด 70 สต. ส่วนก + อีก 3 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 6/10)
-  9/10 เติมดีเซลอย่าเพิ่งแวะปั๊ม! พรุ่งนี้ลด 70 สต. ส่วนกลุ่มเบนซิน โซฮอล์ คง
-  8/10 ล่าระทึก! จับโอปป้าโหด ฆ่าสาวหมกคอนโดหรูพัทยา นอนกับศพนาน 2 สัปดาห์
-  8/10 สยอง พบศพปริศนาหมกคอนโดหรู ชั้น 30 ตร.ไล่ล่า รวบหนุ่มเกาหลี ขับ BMW ชน
-  8/10 “สุชาติ” สั่งลุยต่อ ส่งชุดปฏิบัติการลงพื้นที่ตรวจสอบ คุมเข้มขยะพิษ “ปร
-  7/10 ไรเดอร์กร่างตื้บคนแก่หน้าปูด ลูกคนเจ็บจะเอาเรื่องถึงที่สุด
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.046, 0.985, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เติมดีเซลอย่าเพิ่งแวะปั๊ม! พรุ่งนี้ลด 70 สต. ส่วนก
-  ฝากระบบ X หาภาพแทน: เติมดีเซลอย่าเพิ่งแวะปั๊ม! พรุ่งนี้ลด 70 สต. ส่วนกลุ่มเบนซิน
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.913, 0.052, 0.985, 0.163], 'main_face_x': [0.164, 0.222], 'head_cut': False, 'collage': False, 'people_x': [0.046, 0.412], 'face_bottom': 0.778, 'bottom_clear': False, 'score': 6}) ล่าระทึก! จับโอปป้าโหด ฆ่าสาวหมกคอนโดหรูพัทยา นอนก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.42, 0.52], 'face_bottom': 0.39, 'bottom_clear': True, 'score': 6}) ล่าระทึก! จับโอปป้าโหด ฆ่าสาวหมกคอนโดหรูพัทยา นอนก
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.19, 0.32], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.42], 'face_bottom': 0.83, 'bottom_clear': True, 'score': 8}) ล่าระทึก! จับโอปป้าโหด ฆ่าสาวหมกคอนโดหรูพัทยา นอนก
-  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.966, 0.165], 'main_face_x': [0.685, 0.796], 'head_cut': False, 'collage': False, 'people_x': [0.551, 0.938], 'face_bottom': 0.494, 'bottom_clear': False, 'score': 7}) สยอง พบศพปริศนาหมกคอนโดหรู ชั้น 30 ตร.ไล่ล่า รวบหน
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-46) 18 รัฐมนตรี ผ่านอภิปรายไม่ไว้วางใจ พรรคกล้าธรรม เทให้ทั้งพรร
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-19) Highlight | "อนุทิน" โว! รอดไว้วางใจ ศุภจี-ภราดร ที่โหล่ ผู้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-40) "เท้ง" ลั่นผลโหวตไม่ผิดคาด! เดินหน้ายุทธการโรยเกลือ | เข้มข่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-22) นายกฯ เปิดทางหารือ "กล้าธรรม" หลังได้รับเสียงหนุน ยันยังไม่ค
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-40) "เท้ง" ลั่นไม่จบแค่ในสภา ลุย "ยุทธการโรยเกลือ" | ยุคลชนข่าว 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-25) “พายุ” โต้ “วิโรจน์” ปมอภิปรายไม่ไว้วางใจ ซัดใช้วาทกรรมมักง่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parliament-chaos-fight) สภาฯ วุ่นอีก หลัง 'ภท.' ว้าก ฝ่ายค้านหุบปาก ฉุนถูกไล่ออกห้อง
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-7) “ตั้ม” จี้ ตร.ไซเบอร์จับตา “กัน จอมพลัง” หวั่นหนี | เนชั่นทั
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: noraseth-claw-machine-gambling) "สารวัตรแจ๊ะ" บุกจับหัวจ่ายไอซ์หลากสี ดูดบูชาผีแดง เพราะเล่น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) หมอกจางๆหรือควัน? กทม. อ่วมจมฝุ่นพุ่งระดับสีส้ม-อีสานฝนหลงฤด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-30) 'สีหศักดิ์' ยันเดินหน้าแก้สารพิษข้ามแดน ประสานจีนส่งเอกสาร- 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) รัฐจับมือปปง. เชื่อมเส้นเงิน ตัดวงจรธุรกิจผิดกฎหมาย–ขยายผลคด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: netanyahu-israel-pm-change) Highlight|ลาแล้วเนทันยาฮู!"ไอเซนคอต"ผงาดทรัมป์อ้าแขนรับอิสรา
+  รวมเป็นโพสต์เดียว (diesel-price-cut-dec12): ราคาน้ำมันพรุ่งนี้ (12 ธ.ค. 69) อัปเดตราคาน้ำมันล่ + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (yoschanan-mineral-control): “ยศชนัน” เดินหน้าคุมแร่ 10 ชนิด ห้ามนำผ่านด่านชั่ว + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 5/60 ข่าว (เกณฑ์ 6/10)
+  8/10 ราคาน้ำมันพรุ่งนี้ (12 ธ.ค. 69) อัปเดตราคาน้ำมันล่าสุด ปั๊มใหญ่
+  6/10 ต๊ะ นารากร-ผอ.ฟ้า-ดร.กุ้ง บุก สภ.ธัญบุรี เร่งตำรวจออกหมายเรียกอินฟลูฯ 
+  6/10 ราคาทองวันนี้ 11 ธ.ค. 69 ปิดตลาด ทองร่วง -800 เช็กราคา ทองคำแท่ง ทองรู
+  6/10 บุกทลาย คลังบุหรี่เถื่อน ตาพระยา ยึดล็อตยักษ์3แสนซอง ค่าปรับสูง 290.4 
+  6/10 สาวกรี๊ดลั่น ชายหื่นลวนลามบนรถเมล์ ล้วงมือผ่านช่องที่นั่งจับหน้าอก ตร.
+  ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.99, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.46, 0.97], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 7}) อั้นไหวอั้นก่อน! น้ำมันดีเซล-B20 ลดลิตรละ 70 สตางค
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.48, 0.02, 0.79, 0.72], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) อั้นไหวอั้นก่อน! น้ำมันดีเซล-B20 ลดลิตรละ 70 สตางค
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.07, 0.99, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) เติมดีเซลอย่าเพิ่งแวะปั๊ม! พรุ่งนี้ลด 70 สต. ส่วนก
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [[837, 24, 915, 126]], 'main_face_x': [[0.17, 0.43]], 'head_cut': False, 'collage': True, 'people_x': [[0.05, 0.99]], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 7}) กู้ภัยฉลามขาว เล่านาทียื้อชีวิต เด็กหญิง 6 ขวบ จมน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.99, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.01, 0.99], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 3}) กู้ภัยฉลามขาว เล่านาทียื้อชีวิต เด็กหญิง 6 ขวบ จมน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) กู้ภัยฉลามขาว เล่านาทียื้อชีวิต เด็กหญิง 6 ขวบ จมน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.015, 0.99, 0.095], 'main_face_x': [0.824, 0.866], 'head_cut': False, 'collage': False, 'people_x': [0.435, 0.912], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 4}) กู้ภัยฉลามขาว เล่านาทียื้อชีวิต เด็กหญิง 6 ขวบ จมน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.99, 0.198], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.505, 0.999], 'face_bottom': 0.998, 'bottom_clear': False, 'score': 3}) กู้ภัยฉลามขาว เล่านาทียื้อชีวิต เด็กหญิง 6 ขวบ จมน
-ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 30 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด แทน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.99, 0.2], 'main_face_x': [0.34, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.99], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 8}) ต๊ะ นารากร-ผอ.ฟ้า-ดร.กุ้ง บุก สภ.ธัญบุรี เร่งตำรวจ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.3, 0.45], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.98], 'face_bottom': 0.98, 'bottom_clear': True, 'score': 7}) ต๊ะ นารากร-ผอ.ฟ้า-ดร.กุ้ง บุก สภ.ธัญบุรี เร่งตำรวจ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 34 | รอบนี้จะโพสต์ 4 (สำรอง 0)
 
-[1] เดลินิวส์: ล่าระทึก! จับโอปป้าโหด ฆ่าสาวหมกคอนโดหรูพัทยา นอนกับศพนาน 2 สัปดาห์
-  ✓ ลงสตอรี่แล้ว id=1129506623247843
-  ✓ โพสต์แล้ว id=533904023765526_1018157308029374
+[1] ข่าวสด: กบน. แจ้งข่าวดี ลดราคา ‘ดีเซล’ ลง 70 สตางค์ มีผล 12 ธ.ค.
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✓ ลงสตอรี่แล้ว id=1606716191219819
+  ✓ โพสต์แล้ว id=533904023765526_1018212168023888
 
-[2] มติชน: สยอง พบศพปริศนาหมกคอนโดหรู ชั้น 30 ตร.ไล่ล่า รวบหนุ่มเกาหลี ขับ BMW ชนรถชุดสืบสวนหนี
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"ACtYEB9XGefiLEkH6j2846)
-  ตั้งเวลาโพสต์ 20:30
-  ✓ ลงสตอรี่แล้ว id=40523768053934176
-  ✓ โพสต์แล้ว id=533904023765526_1018159094695862
+[2] เดลินิวส์: ต๊ะ นารากร-ผอ.ฟ้า-ดร.กุ้ง บุก สภ.ธัญบุรี เร่งตำรวจออกหมายเรียกอินฟลูฯ ดัง หลังยอมรับทำร้ายสุนัข 2 ตัว
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ตั้งเวลาโพสต์ 21:31
+  ✓ ลงสตอรี่แล้ว id=1823599092200216
+  ✓ โพสต์แล้ว id=1018212671357171
 
-[3] ข่าวสด: “สุชาติ” สั่งลุยต่อ ส่งชุดปฏิบัติการลงพื้นที่ตรวจสอบ คุมเข้มขยะพิษ “ปราจีนบุรีโมเดล”
-  ตั้งเวลาโพสต์ 20:44
-  ✓ ลงสตอรี่แล้ว id=1504481588275960
-  ✓ โพสต์แล้ว id=1018159968029108
+[3] ข่าวสด: บุกทลาย คลังบุหรี่เถื่อน ตาพระยา ยึดล็อตยักษ์3แสนซอง ค่าปรับสูง 290.4 ล้าน รัฐสูญภาษี 19.3 ล้าน
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ตั้งเวลาโพสต์ 21:46
+  ✓ ลงสตอรี่แล้ว id=1502630525296403
+  ✓ โพสต์แล้ว id=1018213574690414
 
-[4] ข่าวสด: ตชด. บุกยึดน้ำยา ‘พอตเค’ สารตั้งต้นบุหรี่ไฟฟ้า ผลิตได้ 3 หมื่นหัว มูลค่า 30 ล้าน รวบ1ผู้ต้องสงสัย
-  ตั้งเวลาโพสต์ 20:59
-  ✓ ลงสตอรี่แล้ว id=29568671396126443
-  ✓ โพสต์แล้ว id=1018160398029065
+[4] ข่าวสด: สาวกรี๊ดลั่น ชายหื่นลวนลามบนรถเมล์ ล้วงมือผ่านช่องที่นั่งจับหน้าอก ตร.ตามรวบทันควัน
+  ตั้งเวลาโพสต์ 22:01
+  ✓ ลงสตอรี่แล้ว id=1134696312890588
+  ✓ โพสต์แล้ว id=1018214054690366
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 27/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 35/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 2
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
-[!] ดึงข่าวไม่ได้: Google News ไทย (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) Joan Laporta hits back at Real Madrid and Jose Mourinho as B
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-praise-mbappe-arsenal) Mourinho hails special Mbappe after Real star leaves Arsenal
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Jude Bellingham Says Mourinho Has Made His Game 'Really Comp
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-praise-mbappe-arsenal) Sports: Mourinho hails 'special' Mbappé after Real star leav
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) “Jose Mourinho is behind my overall game improvement”- Jude 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Vinicius Jr. Gets Major Warning From José Mourinho at Real M
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Jose Mourinho’s Arsenal decisions spoke volumes about Vinici
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Mourinho apologises to the Brazilian: Real Madrid decide the
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Mourinho explains Vinicius benching after Real Madrid’s win 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius se queda hasta el verano
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius y su futuro en el Real Madrid, en el aire
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher hace sangre en el Arsenal por el golazo de Mbappé 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Jamie Carragher slams ‘madness’ of Arsenal tactics after Cha
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-praise-mbappe-arsenal) Vinicius y su futuro en el Real Madrid, en el aire
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Mourinho hails special Mbappe after Real star leaves Arsenal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-praise-mbappe-arsenal) Vinicius-PSG, como anillo al dedo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Jose Mourinho shares a light-hearted moment with his ‘cousin
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) Jude Bellingham Says Mourinho Has Made His Game 'Really Comp
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Sports: Feisty Mourinho takes swipe at Man City over 'econom
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Guti Hits Out at Mourinho Over Refereeing Complaints: "It's 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Real Madrid: Vinicius Junior faces brutal reality after Mour
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Vinicius Real Madrid : remplaçant de luxe chez Mourinho ?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Official: punishments announced for Real Madrid star and Mou
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Real Madrid Champions League hero forced to deny hit-and-run
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) El Juvenil del Real Madrid conoce hoy a su rival en los diec
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) เอ็มบัปเป้ พูดตรงๆจังหวะกระชากหนี คอนซ่า ไปยิงพา เรอัลมาดริด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Stat: Real Madrid boss José Mourinho’s head-to-head record v
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Real Madrid Star Carlos Espí Gets Unexpected Treatment From 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Mourinho blesses journalist with surprise gift after Real Ma
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) "The best decision of my life" - Real Madrid star admits he 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Antonio Nusa to Arsenal ignites as Gunners accelerate move a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Five attackers Arsenal could sign in January transfer window
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Arsenal will sign Vinicus Junior from Real Madrid in January
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Michael Olise considers the PSG option before moving to Real
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius-PSG, como anillo al dedo
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-bus-incident-emirates) El Madrid aclara el despiste de Huijsen: "No lo dejamos en L
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-bus-incident-emirates) El mensaje irónico del Real Madrid sobre Huijsen
-  รวมเป็นโพสต์เดียว (guti-criticizes-mourinho-referees): "It's an excuse" - Real Madrid hero slams Jose Mou + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (arsenal-madrid-ucl-match-report): Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jo + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-speech-post-arsenal): Las palabras de Mourinho a los jugadores tras el t + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (micah-richards-analysis-arsenal-madrid): Micah Richards calls out nonsense Arsenal narrativ + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 4/10)
-  9/10 "It's an excuse" - Real Madrid hero slams Jose Mourinho for constantly
-  9/10 Jude Bellingham counters Thierry Henry’s doubts over Vinicius Junior’s
-  9/10 Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinho's side g
-  8/10 Vinicius Real Madrid : remplaçant de luxe chez Mourinho ?
-  8/10 Vinicius, 90 minutos para cambiar el relato
-  ฝากระบบ X หาภาพแทน: "It's an excuse" - Real Madrid hero slams Jose Mourinho for 
-  ฝากระบบ X หาภาพแทน: Jude Bellingham counters Thierry Henry’s doubts over Viniciu
-  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.58)
-  ฝากระบบ X หาภาพแทน: Vinicius Real Madrid : remplaçant de luxe chez Mourinho ?
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.38-0.51)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) Las palabras de Mourinho a los jugadores tras el t
-  ฝากระบบ X หาภาพแทน: Mourinho celebrates 200th Real Madrid game with Wenger dig
-  ฝากระบบ X หาภาพแทน: Is Fede Valverde injured? Real Madrid awaiting update after 
-  ฝากระบบ X หาภาพแทน: Real Madrid Star Carlos Espí Gets Unexpected Treatment From 
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 1.0], 'head_cut': False, 'collage': True, 'people_x': [0.09, 1.0], 'face_bottom': 1.0, 'bottom_clear': False, 'score': 6}) How magical Kylian Mbappe bamboozled Arsenal with 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Carragher hace sangre en el Arsenal por el golazo de Mbappé 
+คัดข่าวตามความน่าสนใจ: ผ่าน 29/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Siguen los líos con los conciertos en el Bernabéu
+  9/10 Real Madrid legend embarrasses Mourinho: referees are no scapegoat for
+  8/10 Kylian Mbappe called out by French pundit after opening up to Thierry 
+  8/10 Vinicius se queda hasta el verano
+  8/10 José María Giménez: "Polémica y confusión conmigo, no"
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Siguen los líos con los conciertos en el Bernabéu
+  ฝากระบบ X หาภาพแทน: Real Madrid legend embarrasses Mourinho: referees are no sca
+  ฝากระบบ X หาภาพแทน: Kylian Mbappe called out by French pundit after opening up t
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.53)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.65], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) José María Giménez: "Polémica y confusión conmigo,
+  ฝากระบบ X หาภาพแทน: José María Giménez: "Polémica y confusión conmigo, no"
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 8}) Las palabras de Mourinho a los jugadores tras el t
+  ฝากระบบ X หาภาพแทน: Las palabras de Mourinho a los jugadores tras el triunfo ant
+  ฝากระบบ X หาภาพแทน: Endrick is Real Madrid’s underused wonderkid. What’s his nex
+  ฝากระบบ X หาภาพแทน: เรอัลมาดริด ว่าไง วินิซิอุส ตัดสินใจแล้วหลังมีข่าวกับ อาร์เซ
+  ฝากระบบ X หาภาพแทน: Vinicius Jr. Gets Major Warning From José Mourinho at Real M
+  ฝากระบบ X หาภาพแทน: Jose Mourinho’s Arsenal decisions spoke volumes about Vinici
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.30-0.45)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.40-0.49)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 9}) Muere Punch, el mono viral de un año que emocionó 
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
   warnings.warn(
-  ฝากระบบ X หาภาพแทน: How magical Kylian Mbappe bamboozled Arsenal with Jose Mouri
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.69)
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.63], 'face_bottom': 0.43, 'bottom_clear': True, 'score': 5}) José María Giménez: "Polémica y confusión conmigo,
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.54-0.65)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.21-0.38)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.43, 0.97], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Arsenal files: Barcelona join transfer battle for 
-ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 5 (สำรอง 0)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.98], 'face_bottom': 0.75, 'bottom_clear': True, 'score': 8}) Sunderland: Another shock raid ON with Borussia Do
+  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 29 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 2 (สำรอง 1)
 
-[1] Mundo Deportivo: La confirmación del Madrid en el Emirates
+[1] Mundo Deportivo: Vinicius se queda hasta el verano
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1827274118354209
-  ✓ โพสต์แล้ว id=498481313357999_122212466132769030
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[2] Mundo Deportivo: Vinicius, 90 minutos para cambiar el relato
-  ตั้งเวลาโพสต์ 20:35
-  ✓ ลงสตอรี่แล้ว id=1671487104678955
-  ✓ โพสต์แล้ว id=122212466288769030
-
-[3] Marca: Kiko Casilla desvela que pudo fichar por el Barcelona y explica por qué lo rechazó: "Por respeto al club donde estaba y por respeto a mí"
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ตั้งเวลาโพสต์ 20:46
-  ✓ ลงสตอรี่แล้ว id=2591839104671407
-  ✓ โพสต์แล้ว id=122212466888769030
-
-[4] Mundo Deportivo: Mbappé y Budimir, dos maneras de llegar a cien
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ตั้งเวลาโพสต์ 20:57
-  ✓ ลงสตอรี่แล้ว id=1911135983664531
-  ✓ โพสต์แล้ว id=122212467032769030
-
-[5] Marca: Rodrygo, 'fichaje' para 2027
+[2] Marca: Michael Olise considers the PSG option before moving to Real Madrid with Kylian Mbappé
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ตั้งเวลาโพสต์ 21:08
-  ✓ ลงสตอรี่แล้ว id=1834194567829915
-  ✓ โพสต์แล้ว id=122212467572769030
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1149915724312574
+  ✓ โพสต์แล้ว id=498481313357999_122212475768769030
+
+[3] Mundo Deportivo: El Lille, rival del Real Madrid en la Youth League
+  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AifivA5Tw_OTcGJ0piuMgS)
+  ตั้งเวลาโพสต์ 21:35
+  ✓ ลงสตอรี่แล้ว id=1962505881379840
+  ✓ โพสต์แล้ว id=498481313357999_122212476644769030

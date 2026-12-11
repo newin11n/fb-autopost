@@ -347,12 +347,25 @@
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261778/vinicius-90-minutos-cambiar-relato.html",
 "498481313357999|https://www.marca.com/radio/2026/12/11/kiko-casilla-desvela-pudo-fichar-barcelona-explica-rechazo-respeto-club-respeto-mi.html",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261793/mbappe-budimir-dos-maneras-llegar-cien.html",
-"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/11/rodrygo-fichaje-2027.html"
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/11/rodrygo-fichaje-2027.html",
+"533904023765526|https://www.khaosod.co.th/?p=10500268",
+"533904023765526|CBMiTEFVX3lxTE1NZDVzMnRKM2UxaVp0MXdzRkdCNktaYlRjb0N5Vjh2czNpS1JmSEFLN0dYOTN1N004UTNzd0MwOGJwNXZEWE9udjU2WG4",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6432342",
+"533904023765526|CBMiX0FVX3lxTE8tWER0bEt0SXlNLWt1RGxVTkViUU5lV0ZGTWFYdkpQMGgxOHc4dHB4aE5RdGdUdHJZeEplMDV2cjZXQkhmMVFkU211LWtYekx4dkxRLXZUYkVtS3JyT3Jz",
+"533904023765526|CBMiTEFVX3lxTFBNRktnWmtycmkzT0RqWGtqSFowclI2WUZ4UnhkX01GdUctZENuT0tiMnhhem5KSU9VeHdSZXI3STdWSFlIRnd4aDZyWWs",
+"533904023765526|CBMiVEFVX3lxTE9oMEhWVGNuWlplZ3ZoSXpwcjVkMmNOcG9ESVdUa2JaajhpV2RGcTNWYkFLVU1PR0E3VExQWGhVeS1qZ3NEazZyTFFEUk9pUG1pdGNfWg",
+"533904023765526|https://www.matichon.co.th/?p=6011444",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6432383",
+"533904023765526|https://www.khaosod.co.th/?p=10500537",
+"533904023765526|https://www.khaosod.co.th/?p=10500535",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261752/vinicius-queda-verano.html",
+"498481313357999|https://www.marca.com/en/football/transfer-market/2026/12/11/michael-olise-considers-the-psg-option-before-moving-to-real-madrid-with-kylian-mbappe.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261783/lille-rival-real-madrid-youth-league.html"
 ],
 "daily": {
 "2026-12-11": {
-"498481313357999": 14,
-"533904023765526": 34
+"498481313357999": 16,
+"533904023765526": 38
 }
 },
 "stories": {
@@ -468,17 +481,13 @@
 "euchart-parliament-defense-toxic": {
 "ts": 1796995400.485427,
 "title": "“สุชาติ” สั่งลุยต่อ ส่งชุดปฏิบัติการลงพื้นที่ตรวจสอบ คุมเข้มขยะพิษ “ปราจีนบุรีโมเดล”"
+},
+"diesel-price-cut-dec12": {
+"ts": 1796998862.751242,
+"title": "กบน. แจ้งข่าวดี ลดราคา ‘ดีเซล’ ลง 70 สตางค์ มีผล 12 ธ.ค."
 }
 },
 "498481313357999": {
-"tchouameni-post-match-arsenal-madrid": {
-"ts": 1796869183.7677424,
-"title": "Tchouaméni: \"Mbappé es el mejor del mundo y cuando juega a este nivel...\""
-},
-"real-madrid-team-bus-accident-london": {
-"ts": 1796869186.81117,
-"title": "Real Madrid’s team bus crashes into a hotel wall in an embarrassing arrival in London"
-},
 "bernardo-silva-emirates-pique": {
 "ts": 1796872841.7623856,
 "title": "El pique de Bernardo Silva con la grada del Emirates que no se vio"

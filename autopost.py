@@ -378,10 +378,14 @@ def card_qc(card_bytes, page_cfg, headline=""):
     return False, "AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)"
 
 
+PHOTO_AI_CALLS = 0   # นับจำนวนครั้งที่ให้ AI ตรวจภาพ (คุมโควตา Gemini ฟรีให้พอทั้งวัน)
+
+
 def photo_looks_good(im, item, page_cfg):
     """ให้ AI ดูภาพก่อนใช้: ต้องเป็นภาพถ่ายจริง คมชัด สวย ไม่มีตัวหนังสือ/กราฟิก/ลายน้ำของสำนักอื่นทับ
     ถ้า AI ใช้ไม่ได้ ให้ผ่าน (ไม่ให้ระบบหยุดโพสต์)"""
-    global _CFG
+    global _CFG, PHOTO_AI_CALLS
+    PHOTO_AI_CALLS += 1
     if not os.environ.get("GEMINI_API_KEY"):
         return True
     _CFG = _CFG or load_config()
@@ -1682,11 +1686,17 @@ def main():
             sort_wm = wm_mode in ("prefer", "avoid")
             want = wm_mode == "prefer"
             limit = page.get("photo_check_limit", 40)
+            # โควตา Gemini ฟรี (ผู้ใช้เลือก 2026-12-11): ตรวจภาพด้วย AI ไม่เกินรอบละ photo_ai_budget ครั้งต่อเพจ
+            # เดิมรอบเดียวใช้ 100+ ครั้ง โควตาหมดตั้งแต่บ่าย แล้วเพจเงียบหลายชั่วโมง
+            ai_start, ai_budget = PHOTO_AI_CALLS, page.get("photo_ai_budget", 10)
             if sort_wm:   # ดูเผื่อเพิ่ม เพื่อหาภาพแบบที่ต้องการ แต่ไม่เกินรอบละ ~4 เท่าของโควตา
                 limit = min(limit, quota * 6 + 8)
             for i in unique:
                 good = [t for t in todo if bool(t.get("_wm")) == want] if sort_wm else todo
                 if len(good) >= quota + page.get("qc_spares", 3) or checked >= limit:
+                    break
+                if PHOTO_AI_CALLS - ai_start >= ai_budget:
+                    print(f"  ตรวจภาพครบงบรอบนี้ {ai_budget} ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า")
                     break
                 if i["google"]:
                     alt = next((e for e in i.get("_extra") or [] if not e.get("google")), None)

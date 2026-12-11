@@ -2,115 +2,115 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 24/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 11
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: 2-senators-wrong-group-court-jan27) ลุ้นระทึก 27 ม.ค.70 ศาลฎีกาฯ นัดชี้ชะตาคดีแรก 2 สว.ลงสมัครผิ
-  รวมเป็นโพสต์เดียว (yoschanan-thammanat-stance): ‘ยศชนัน’ ไหว้สื่อแทนคำตอบทำงานกับ ‘ธรรมนัส’ ยัน พท + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (noraseth-claw-machine-gambling): บุกทลายห้องแล็บลับ หัวจ่ายไอซ์หลากสี ผู้ต้องหาใส่ห + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (yoschanan-kok-river-mineral): "ยศชนัน" นำทีมถกพาณิชย์-อุตฯบ่าย3 ชงครม. ห้ามนำผ่า + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘ณัฐพงษ์’ บอกเป็นไปตามคาดผลโหวตศึกซักฟอก ย้ำภารกิจยังไม่จบ เดินหน้าเช็
-  9/10 ณัฐพงษ์รับผลโหวตซักฟอกเป็นไปตามคาด ประกาศเดินหน้า ‘ยุทธการโรยเกลือ’ เร
-  9/10 เช็กคะแนนซักฟอก! สภาฯ ลงมติไว้วางใจ "อนุทิน" นำทีม ครม. 18 ชีวิต รอดศึ
-  8/10 "เท้ง" ขอบคุณ สส.ปชน. ทำหน้าที่ฝ่ายค้านตลอด 4 วัน| เที่ยงทันข่าว | 11 
-  8/10 ‘ยศชนัน’ ไหว้สื่อแทนคำตอบทำงานกับ ‘ธรรมนัส’ ยัน พท. ทำหน้าที่ตัวเองให้
-  ฝากระบบ X หาภาพแทน: ‘ณัฐพงษ์’ บอกเป็นไปตามคาดผลโหวตศึกซักฟอก ย้ำภารกิจยังไม่จบ เ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.07, 0.16, 0.13], 'main_face_x': [0.33, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) ณัฐพงษ์รับผลโหวตซักฟอกเป็นไปตามคาด ประกาศเดินหน้า 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.86], 'face_bottom': 0.48, 'bottom_clear': True, 'score': 3}) ณัฐพงษ์รับผลโหวตซักฟอกเป็นไปตามคาด ประกาศเดินหน้า 
-  ฝากระบบ X หาภาพแทน: ณัฐพงษ์รับผลโหวตซักฟอกเป็นไปตามคาด ประกาศเดินหน้า ‘ยุทธการโร
-  ฝากระบบ X หาภาพแทน: เช็กคะแนนซักฟอก! สภาฯ ลงมติไว้วางใจ "อนุทิน" นำทีม ครม. 18 ช
-  ฝากระบบ X หาภาพแทน: "เท้ง" ขอบคุณ สส.ปชน. ทำหน้าที่ฝ่ายค้านตลอด 4 วัน| เที่ยงทัน
-  ฝากระบบ X หาภาพแทน: "อดุลย์" ขอบคุณสภาฯไว้วางใจ346เสียง ลั่นทำทันทีรวมเป็นหนึ่งจ
-ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 10 (สำรอง 0)
+บนเพจวันนี้มีแล้ว 32/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) นายกฯ อารมณ์ดี บอกนักศึกษา ‘รัฐบาลรอดแล้ว’ ชูมือ I Love You 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) นายกฯ อนุทิน เปิดใจครั้งแรก หลังผ่านศึก #อภิปรายไม่ไว้วางใจ 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) อนุทินขอบคุณ 346 เสียงไว้วางใจ เปิดทางคุย ‘กล้าธรรม’ หลังโหว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ‘อนุทิน’แง้มประตูเปิดรับ ‘กล้าธรรม’ ร่วมรัฐบาล ขอคุยหารือก่อ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) สส.ภูมิใจไทย ไหว้ขอโทษ “ศุภจี” กดปุ่มผิด ไม่ไว้วางใจ ทำได้คะ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) “สส.กังฟู” งานเข้า! “เรืองไกร-ศรีสุวรรณ” ร้อง ป.ป.ช. อภิปราย
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) อนุทิน เผยกล้าธรรมร่วมรัฐบาล เมื่อไหร่ก็เมื่อนั้น เมินรทสช.ถ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) จบศึกซักฟอก! รัฐบาล "อนุทิน" เสียงโหวตท่วมท้น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) จับตา ส.ส.ภูมิใจไทย เข้าพรรคหารือทิศทางทำงานร่วม กล้าธรรม หล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) สส.ภูมิใจไทยไหว้ขอโทษ ‘ศุภจี’ หลังกดปุ่มผิด ได้เสียงไว้วางใจ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) อนุทิน ควง ชาดา เข้าประชุมพรรค หลังจบซักฟอก ยัน ชาดาไม่เกี่ย
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) กรมอนามัยเตือนฝุ่น PM2.5 สูง 11–18 ธ.ค. เช้านี้เกินมาตรฐานกว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) เปิด 6 ประเทศ "กินช็อกโกแลต" มากที่สุดในโลก แชมป์ปีละกว่า 10
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) เผยปัจจัยเสริมฝุ่นพิษ PM2.5 ทำค่าฝุ่นพุ่ง อากาศขมุกขมัวทั่วก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) เปิดบันทึกโหวต อนุทิน ได้ 3 ฝ่ายค้าน ไทยรวมพลัง-ประชาชาติแตก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: utnt-withdraw-government) ‘อรรถวิชช์’ ลั่น 2 เสียง รทสช. ขอเป็นฝ่ายค้าน แนะแก้พลังงานไ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: netanyahu-israel-pm-change) ‘เนทันยาฮู’ เผชิญความไม่แน่นอน อาจถูกคิดบัญชี ปม 'ปล่อยฮามาส
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: netanyahu-israel-pm-change) ฟ้าเปลี่ยนสี! "ทรัมป์" โทรหากลางดึกแสดงความยินดี “กาดี ไอเซน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: noraseth-claw-machine-gambling) ทนายนรเศรษฐ์ เข้าแจ้งจับเจ้าของตู้คีบตุ๊กตารวมถึงนิติบุคคล "
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: noraseth-claw-machine-gambling) ทนายนรเศรษฐ์ ชี้ "ตู้คีบตุ๊กตาแกรนด์แลนด์" เข้าข่ายความผิด พ
+คัดข่าวตามความน่าสนใจ: ผ่าน 7/60 ข่าว (เกณฑ์ 6/10)
+  8/10 อนุทิน ไม่ปิดประตู กล้าธรรม ร่วมรัฐบาล ลั่นยังไม่คิดปรับครม. ยันไม่มีร
+  7/10 นายกฯ โยนถามเจ้าของ MotoGP ปมโลโก้เว็บพนันติดรถแข่ง ยันหากผิดจริงจัดกา
+  7/10 สาวโพสต์แฉตำรวจแฟนเก่า ขายบุหรี่ไฟฟ้า-ต้มน้ำท่อมในแฟลตตำรวจ ผกก.สั่งตั
+  7/10 “ทนายเดชา” เปรยความฝัน หลังวันนี้การเมืองเปลี่ยนครั้งใหญ่
+  7/10 เพจดังเปิดคลิปเสียงคล้ายพระวัดดัง ทำอะไรกับแอดมินสาว !? เจ้าตัวยังเงีย
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.99], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 8}) นายกฯ โยนถามเจ้าของ MotoGP ปมโลโก้เว็บพนันติดรถแข่
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.963, 0.147], 'main_face_x': [0.609, 0.903], 'head_cut': False, 'collage': True, 'people_x': [0.048, 0.999], 'face_bottom': 0.315, 'bottom_clear': True, 'score': 6}) ซีอีโอศรีจันทร์ ก่อนขึ้นค่าบริการ จี้จัดการคนสูบบุ
+ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ไทยโพสต์: ‘ยศชนัน’ ไหว้สื่อแทนคำตอบทำงานกับ ‘ธรรมนัส’ ยัน พท. ทำหน้าที่ตัวเองให้ดีที่สุด
+[1] ข่าวสด: อนุทิน ไม่ปิดประตู กล้าธรรม ร่วมรัฐบาล ลั่นยังไม่คิดปรับครม. ยันไม่มีระบอบสีน้ำเงิน
+[!] AI ผิดพลาด (Expecting ',' delimiter: line 3 column 893 (char 994))
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ✓ ลงสตอรี่แล้ว id=1208899258232913
-  ✓ โพสต์แล้ว id=533904023765526_1017840744727697
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
-[2] ไทยโพสต์: ‘สส.วสวรรธน์’ อ่วม! ‘เรืองไกร’ ร้อง ป.ป.ช. สอบจริยธรรม ชงกกต. สอบยุบพรรคด้วย
+[2] ไทยโพสต์: ปชป. เตือนรัฐบาลผ่านซักฟอก แต่ศึกปากท้องยังไม่จบ เร่งลุย 5 มาตรการ
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AZhFcT2IrriYoYxSzWS7e8)
-  ตั้งเวลาโพสต์ 13:30
-  ✓ ลงสตอรี่แล้ว id=4654268104891154
-  ✓ โพสต์แล้ว id=533904023765526_1017841604727611
-
-[3] เดลินิวส์: บุกทลายห้องแล็บลับ หัวจ่ายไอซ์หลากสี ผู้ต้องหาใส่หมวกตาม ‘สารวัตรแจ๊ะ’ เผยเป็น FC โดนจับซะเอง
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ตั้งเวลาโพสต์ 13:34
-  ✓ ลงสตอรี่แล้ว id=1562634699246314
-  ✓ โพสต์แล้ว id=1017842418060863
-
-[4] มติชน: ปอศ. สอบเส้นเงิน พิมพิมล รับเห็นร่องรอยแล้ว ชี้หากดีเอสไอรับคดีพิเศษต้องคืนสำนวน
+[!] AI ผิดพลาด (Invalid control character at: line 2 column 123 (char 205))
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 13:39
-  ✓ ลงสตอรี่แล้ว id=1578497324038450
-  ✓ โพสต์แล้ว id=1017842584727513
-
-[5] THE STANDARD: รัดเกล้าผิดหวังอนุทิน-ทรงศักดิ์ไม่ตอบปมภัยพิบัติ บอกใช้กลไกนอกสภาชี้แจงแทน
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ตั้งเวลาโพสต์ 13:44
-  ✓ ลงสตอรี่แล้ว id=1825475312912596
-  ✓ โพสต์แล้ว id=1017843384727433
-
-[6] ไทยโพสต์: ‘ไชยันต์’ เปิดโจทย์เลข ก่อนเฉลย ‘อนุทิน’ จะเป็นนายกฯ อีก 7 ปี หากปัจจัยไม่เปลี่ยน
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  ตั้งเวลาโพสต์ 13:49
-  ✓ ลงสตอรี่แล้ว id=1833505811243741
-  ✓ โพสต์แล้ว id=1017843814727390
-
-[7] มติชน: พ่อลุยแจ้งความ ครูตบหน้า-ตีหัวป.3 หลังเผลอหลับในคาบ พบทำเด็กหลายคน จี้โรงเรียนตรวจสอบ
-  ตั้งเวลาโพสต์ 13:54
-  ✓ ลงสตอรี่แล้ว id=1146457981585743
-  ✓ โพสต์แล้ว id=1017843994727372
-
-[8] มติชน: ดีเอสไอ นัดสอบ กัน จอมพลัง 14 ธ.ค. นี้ จ่อเรียก หมอปลา-น้ำฟ้า แจงปมเงินบริจาค
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ตั้งเวลาโพสต์ 13:59
-  ✓ ลงสตอรี่แล้ว id=2393729091477180
-  ✓ โพสต์แล้ว id=1017845161393922
-
-[9] มติชน: พบร่างพระลอยน้ำติดท่าน้ำวัดดังย่านบางขุนเทียน ญาิเผยเข้ากทม.รักษาตัว จนท.เร่งหาสาเหตุ
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text, other_logo — พบตัวหนังสือลายน้ำซ้อนอยู่ด้านหลังพาดหัว และมีโลโก้มติชนบริเวณมุมขวาบน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[10] THE STANDARD: สีหศักดิ์เตือนภัย กรณีคนไทยโดนหลอกไปรบในสงครามรัสเซีย-ยูเครน ชี้มีผู้เสียชีวิตแล้ว 1 ราย
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ตั้งเวลาโพสต์ 14:04
-  ✓ ลงสตอรี่แล้ว id=1062532703522625
-  ✓ โพสต์แล้ว id=1017846644727107
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 15/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~24 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+บนเพจวันนี้มีแล้ว 18/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 7
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher hace sangre en el Arsenal por el golazo de Mbappé 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Jude Bellingham Says Mourinho Has Made His Game 'Really Comp
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) “Jose Mourinho is behind my overall game improvement”- Jude 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Jamie Carragher slams ‘madness’ of Arsenal tactics after Cha
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mbappe and Mourinho steal the show as Real stuns Gunners
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) How magical Kylian Mbappe bamboozled Arsenal with Jose Mouri
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal – Real Madrid: Mourinho’s Men Roll Back the Years (2
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) ยิงสนั่นครึ่งแรก! เอ็มบัปเปทาบสถิติโรนัลโด พา เรอัล มาดริด บ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho returns to haunt Arsenal as unlikely renaissance re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Gulf in class plain to see as Mbappé rips Arsenal apart
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) “They Didn’t Respect the Opposition”: Jamie Carragher Brutal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) Laporta mocks Mourinho and Real Madrid accusations: "They're
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher: Arsenal fans will say for years that they saw Mba
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Shades of Jose Mourinho’s Chelsea in Real Madrid’s takedown 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) "They didn’t respect who they were playing against" - Jamie 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) 'We knew how to exploit their DNA' - how Mourinho undid Arse
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploit
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Real Madrid’s Champions League win at Arsenal proves Jose Mo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) ‘Exploit Arsenal’s DNA’—Jose Mourinho Rubs Salt in Gunners’ 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius y su futuro en el Real Madrid, en el aire
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) La confirmación del Madrid en el Emirates
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Mourinho apologises to the Brazilian: Real Madrid decide the
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-team-bus-accident-london) ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแรมดังสนั่น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Mbappé's stunning goal shows why he's the world's best, even
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Arsenal now ready to sign Vinicius Junior from Real Madrid a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-reaction-arsenal-madrid) What has happened to Arsenal? Real Madrid expose alarming cr
+  รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Henry slams Arsenal defenders after Real Madrid ex + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-complains-laliga-referees-ucl): Jose Mourinho takes a shot at LaLiga refereeing af + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-liga-battle-focus): Mourinho's Real Madrid Must 'Speak on the Pitch' i + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (tchouameni-liverpool-transfer-reject): "The best decision of my life" - Real Madrid star  + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Guti Hits Out at Mourinho Over Refereeing Complaints: "It's an Excuse"
+  9/10 Henry slams Arsenal defenders after Real Madrid expose defensive weakn
+  9/10 Jose Mourinho takes a shot at LaLiga refereeing after Real Madrid’s pe
+  9/10 Video: Henry tries to catch him out on air, but Bellingham cleverly es
+  8/10 Vinicius-PSG, como anillo al dedo
+  ฝากระบบ X หาภาพแทน: Guti Hits Out at Mourinho Over Refereeing Complaints: "It's 
+  ฝากระบบ X หาภาพแทน: Henry slams Arsenal defenders after Real Madrid expose defen
+  ฝากระบบ X หาภาพแทน: Jose Mourinho takes a shot at LaLiga refereeing after Real M
+  ฝากระบบ X หาภาพแทน: Video: Henry tries to catch him out on air, but Bellingham c
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 2}) Vinicius-PSG, como anillo al dedo
+  ฝากระบบ X หาภาพแทน: Vinicius-PSG, como anillo al dedo
+  ฝากระบบ X หาภาพแทน: Arsenal’s Gabriel Magalhaes criticised for Real Madrid’s sec
+  ฝากระบบ X หาภาพแทน: What Mourinho told Real Madrid players before the Arsenal ga
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: "Al Atleti le falta en ataque lo que le sobra a Mou contra l
+  ฝากระบบ X หาภาพแทน: Real thrive without Vinicius as Mourinho faces awkward selec
+  ฝากระบบ X หาภาพแทน: Camavinga’s Real Madrid revival: The change José Mourinho ha
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)

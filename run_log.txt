@@ -3,96 +3,84 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 38/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 10
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: HTTPSConnectionPool(host='generativelanguage.googleapis.com')
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: HTTPSConnectionPool(host='generativelanguage.googleapis.com')
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 503: {
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing hig) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+    "code": 5)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 5)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 24 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 20/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 23/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 7
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-praise-mbappe-arsenal) Mourinho hails special Mbappe after Real star leaves Arsenal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Mbappe and Mourinho steal the show as Real stuns Gunners
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher hace sangre en el Arsenal por el golazo de Mbappé 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Jude Bellingham Says Mourinho Has Made His Game 'Really Comp
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) เอ็มบัปเป้ พูดตรงๆจังหวะกระชากหนี คอนซ่า ไปยิงพา เรอัลมาดริด
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Jamie Carragher slams ‘madness’ of Arsenal tactics after Cha
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) Mbappe and Mourinho steal the show as Real stuns Gunners
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) How magical Kylian Mbappe bamboozled Arsenal with Jose Mouri
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) Arsenal – Real Madrid: Mourinho’s Men Roll Back the Years (2
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-round-of-16-champions-league) La confirmación del Madrid en el Emirates
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) How magical Kylian Mbappe bamboozled Arsenal with Jose Mouri
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal – Real Madrid: Mourinho’s Men Roll Back the Years (2
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) ยิงสนั่นครึ่งแรก! เอ็มบัปเปทาบสถิติโรนัลโด พา เรอัล มาดริด บ
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho returns to haunt Arsenal as unlikely renaissance re
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) “They Didn’t Respect the Opposition”: Jamie Carragher Brutal
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) Laporta mocks Mourinho and Real Madrid accusations: "They're
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher: Arsenal fans will say for years that they saw Mba
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) "They didn’t respect who they were playing against" - Jamie 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-praise-mbappe-arsenal) Mourinho hails 'special' Mbappé after Real star leaves Arsen
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) 'We knew how to exploit their DNA' - how Mourinho undid Arse
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Ezri Konsa was let down against Mbappe - Micah Richards defe
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Is Fede Valverde injured? Real Madrid awaiting update after 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius y su futuro en el Real Madrid, en el aire
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius-PSG, como anillo al dedo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) เรอัลมาดริด ว่าไง วินิซิอุส ตัดสินใจแล้วหลังมีข่าวกับ อาร์เซ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) La confirmación del Madrid en el Emirates
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Mourinho apologises to the Brazilian: Real Madrid decide the
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) What Mourinho told Real Madrid players before the Arsenal ga
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Has Mourinho CRACKED THE CODE to this Real Madrid squad? - M
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-team-bus-accident-london) ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแรมดังสนั่น
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho takes a shot at LaLiga refereeing after Real M
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: tchouameni-post-match-arsenal-madrid) “It Was The Best Choice Of My Life”, Says Aurélien Tchouamén
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho Drops Shocking La Liga Claim After Arsenal Win
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) News | Jose Mourinho says Real Madrid exploited Arsenal's we
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-reaction-arsenal-madrid) What has happened to Arsenal? Real Madrid expose alarming cr
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Shades of Jose Mourinho’s Chelsea in Real Madrid’s takedown 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho celebrates 200th Real Madrid game with Wenger dig
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) Is Fede Valverde injured? Real Madrid awaiting update after 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Mourinho apologises to the Brazilian: Real Madrid decide the
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-team-bus-accident-london) ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแรมดังสนั่น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) News | Jose Mourinho says Real Madrid exploited Arsenal's we
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Real thrive without Vinicius as Mourinho faces awkward selec
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Real Madrid Champions League hero forced to deny hit-and-run
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: tchouameni-post-match-arsenal-madrid) "The best decision of my life" - Real Madrid star admits he 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Real Madrid Forward Kylian Mbappe Says He Wants to Inspire N
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho's Real Madrid Must 'Speak on the Pitch' in Liga Bat
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-reaction-arsenal-madrid) Alan Shearer predicts Mikel Arteta change after Arsenal star
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho's Real Madrid must 'speak on the pitch' in Liga bat
-  รวมเป็นโพสต์เดียว (guti-criticism-mourinho-referees): Real Madrid legend embarrasses Mourinho: referees  + อีก 1 ข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius y su futuro en el Real Madrid, en el aire
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) เรอัลมาดริด ว่าไง วินิซิอุส ตัดสินใจแล้วหลังมีข่าวกับ อาร์เซ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius-PSG, como anillo al dedo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Real Madrid Champions League hero forced to deny hit-and-run
+  รวมเป็นโพสต์เดียว (mourinho-speech-pre-arsenal): Las palabras de Mourinho a los jugadores tras el t + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (guti-criticizes-mourinho-referees): Real Madrid legend embarrasses Mourinho: referees  + อีก 1 ข่าว
   รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Henry slams Arsenal defenders after Real Madrid ex + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (real-madrid-osasuna-preview): Real Madrid vs Osasuna LaLiga preview: Mourinho’s  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 4/10)
+  รวมเป็นโพสต์เดียว (mourinho-laliga-referee-complaint): Jose Mourinho takes a shot at LaLiga refereeing af + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (micah-richards-analysis-arsenal-madrid): Micah Richards defends Arsenal star after Kylian M + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Las palabras de Mourinho a los jugadores tras el triunfo ante el Arsen
   9/10 Real Madrid legend embarrasses Mourinho: referees are no scapegoat for
   9/10 Henry slams Arsenal defenders after Real Madrid expose defensive weakn
-  9/10 Video: Henry tries to catch him out on air, but Bellingham cleverly es
-  8/10 Vinicius Junior scoring record against Osasuna boosts Real Madrid boss
-  7/10 เรอัล มาดริด เสมอ แอธเลติก บิลเบา 1-1 ตามจ่าฝูงห่าง 8 แต้ม
+  8/10 Official: punishments announced for Real Madrid star and Mourinho’s as
+  8/10 Has Mourinho CRACKED THE CODE to this Real Madrid squad? - Morning Foo
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.39], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) Las palabras de Mourinho a los jugadores tras el t
+  ฝากระบบ X หาภาพแทน: Las palabras de Mourinho a los jugadores tras el triunfo ant
   ฝากระบบ X หาภาพแทน: Real Madrid legend embarrasses Mourinho: referees are no sca
-  ฝากระบบ X หาภาพแทน: Video: Henry tries to catch him out on air, but Bellingham c
-  ฝากระบบ X หาภาพแทน: Vinicius Junior scoring record against Osasuna boosts Real M
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.91], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.04, 0.26], 'head_cut': False, 'collage': True, 'people_x': [0.01, 0.99], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) Chelsea, Man Utd offered surprise chance to sign s
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.05, 0.32], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Chelsea, Man Utd offered surprise chance to sign s
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.63, 0.91, 0.73, 0.95], 'main_face_x': [0.6, 0.8], 'head_cut': False, 'collage': True, 'people_x': [0.43, 0.97], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) Arsenal files: Barcelona join transfer battle for 
+  ฝากระบบ X หาภาพแทน: Official: punishments announced for Real Madrid star and Mou
+  ฝากระบบ X หาภาพแทน: Jose Mourinho takes a shot at LaLiga refereeing after Real M
+  ฝากระบบ X หาภาพแทน: What has happened to Arsenal? Real Madrid expose alarming cr
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.65], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) José María Giménez: "Polémica y confusión conmigo,
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.65], 'face_bottom': 0.43, 'bottom_clear': True, 'score': 6}) José María Giménez: "Polémica y confusión conmigo,
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.36-0.52)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.91], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.91], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 9}) "Al Atleti le falta en ataque lo que le sobra a Mo
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.6, 0.9, 0.78, 0.95], 'main_face_x': [0.6, 0.8], 'head_cut': False, 'collage': True, 'people_x': [0.43, 0.98], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 7}) Arsenal files: Barcelona join transfer battle for 
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
   warnings.warn(
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.69-0.84)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.20-0.43)
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Marca: Raúl Varela reivindica a Manuel Pellegrini: "Ha triunfado a pesar del Real Madrid"
-  ถอดชื่อไทยใหม่ 5 ชื่อ
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[2] Marca: David Sánchez desea una final de Champions entre Barcelona y Real Madrid: "Anulas las 15 del Madrid"
+[1] Mundo Deportivo: Cambio en la situación entre el Real Madrid y Olise
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1176729218150047
-  ✓ โพสต์แล้ว id=498481313357999_122212443758769030
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1193842102982489
+  ✓ โพสต์แล้ว id=498481313357999_122212448792769030

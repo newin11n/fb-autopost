@@ -1,102 +1,5 @@
 [
  {
-  "page": "windista",
-  "story": "https://www.thesun.co.uk/?p=41335929",
-  "score": 9,
-  "title": "‘I’m so proud’ – Wholesome moment Jose Mourinho gives his Real Madrid gift to Sky Sports reporter",
-  "source": "The Sun",
-  "link": "https://www.thesun.co.uk/sport/41335929/jose-mourinho-madrid-sky-sports-reporter-chelsea-arsenal/",
-  "others": [],
-  "ts": "2026-12-10 20:21"
- },
- {
-  "page": "windista",
-  "story": "https://www.thesun.co.uk/?p=41333859",
-  "score": 9,
-  "title": "‘I should not say it’ – Mourinho takes cheeky dig at old foe Wenger as Bernardo Silva taunts fans with title gesture",
-  "source": "The Sun",
-  "link": "https://www.thesun.co.uk/sport/41333859/jose-mourinho-arsene-wenger-real-madrid-champions-league/",
-  "others": [],
-  "ts": "2026-12-10 20:21"
- },
- {
-  "page": "windista",
-  "story": "mourinho-gift-reporter-emirates",
-  "score": 8,
-  "title": "Mourinho regaló una camiseta muy especial a un periodista",
-  "source": "Mundo Deportivo",
-  "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261447/mourinho-regalo-camiseta-especial-periodista.html",
-  "others": [
-   "The Sun: ‘I’m so proud’ – Wholesome moment Jose Mourinho gives his Real Madrid gift to Sky Sports reporter"
-  ],
-  "ts": "2026-12-10 22:19"
- },
- {
-  "page": "windista",
-  "story": "https://www.marca.com/radio/2026/12/10/atleti-le-falta-ataque-le-sobra-mou-arbitros-colmillo.html",
-  "score": 8,
-  "title": "\"Al Atleti le falta en ataque lo que le sobra a Mou contra los árbitros: colmillo\"",
-  "source": "Marca",
-  "link": "https://www.marca.com/radio/2026/12/10/atleti-le-falta-ataque-le-sobra-mou-arbitros-colmillo.html",
-  "others": [],
-  "ts": "2026-12-11 00:18"
- },
- {
-  "page": "windista",
-  "story": "vinicius-transfer-rumours-arsenal",
-  "score": 8,
-  "title": "Arsenal: Romano reveals Real Madrid internal ‘clear message’ on selling Vinicius Junior to Gunners",
-  "source": "Football365",
-  "link": "https://www.football365.com/news/arsenal-romano-reveals-real-madrid-internal-clear-message-selling-vinicius-junior",
-  "others": [],
-  "ts": "2026-12-11 05:17"
- },
- {
-  "page": "windista",
-  "story": "vinicius-transfer-rumour-arsenal",
-  "score": 9,
-  "title": "Arsenal: Romano reveals Real Madrid internal ‘clear message’ on selling Vinicius Junior to Gunners",
-  "source": "Football365",
-  "link": "https://www.football365.com/news/arsenal-romano-reveals-real-madrid-internal-clear-message-selling-vinicius-junior",
-  "others": [],
-  "ts": "2026-12-11 06:19"
- },
- {
-  "page": "windista",
-  "story": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261343/gesta-real-madrid-emirates-no-favorece-vinicius.html",
-  "score": 8,
-  "title": "La gesta del Real Madrid en el Emirates no favorece a Vinicius",
-  "source": "Mundo Deportivo",
-  "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261343/gesta-real-madrid-emirates-no-favorece-vinicius.html",
-  "others": [],
-  "ts": "2026-12-11 06:19"
- },
- {
-  "page": "windista",
-  "story": "vinicius-transfer-rumors-arsenal",
-  "score": 8,
-  "title": "Arsenal: Romano reveals Real Madrid internal ‘clear message’ on selling Vinicius Junior to Gunners",
-  "source": "Football365",
-  "link": "https://www.football365.com/news/arsenal-romano-reveals-real-madrid-internal-clear-message-selling-vinicius-junior",
-  "others": [],
-  "ts": "2026-12-11 08:20"
- },
- {
-  "page": "tao",
-  "story": "parliament-no-confidence-vote-result",
-  "score": 8,
-  "title": "รอดศึกซักฟอก! สภาฯ ลงมติไว้วางใจ 18 รัฐมนตรี รัฐบาลอนุทิน",
-  "source": "ช่องวัน31",
-  "link": "https://www.one31.net/news/detail/80960",
-  "others": [
-   "ประชาชาติธุรกิจ: สภา ไว้วางใจ ‘อนุทิน’ 345 ต่อ 148 เสียง ขณะที่ ‘ศุภจี-ภราดร’ ไว้วางใจน้อยสุด 344 เสียง",
-   "มติชน: เปิดมติท่วมท้น 18 รมต.ได้ไปต่อ อนุทินโหวตไว้วางใจตัวเอง ด้าน ‘ศุภจี-ภราดร’ น้อยสุด",
-   "ผู้จัดการออนไลน์: “อนุทิน” ไปต่อฉลุย! สภาโหวตไว้วางใจ 346 เสียง ไม่ไว้วางใจ 148 เสียง",
-   "THE STANDARD: เปิดผลลงมติ 18 รัฐมนตรี ใครได้คะแนนไว้วางใจกี่เสียง"
-  ],
-  "ts": "2026-12-11 11:18"
- },
- {
   "page": "tao",
   "story": "glatham-congratulate-anutin-post-debate",
   "score": 9,
@@ -383,5 +286,143 @@
   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX2o2WGdySTljSUFNMjRQOURmTl9Tb1VxYjFMN2ljaHp4NHJzYmtMTkw5UzJ6TXFwOThSY3JmVi1fMC1yY1AyOUFyM1NPZG93OEZoTmZWLUlFMU56eFYtZ3NiNHpybjhDcGVGcmg0c3R5S3V0QVR0Si1rU25CaEdCTmU3X21jVTNwcU43eDVzNjNwV1BacGJfaEN6OUY0VU5VQWEyRU4tSGo1YnFaX3FuV3VEZXJtQmFjYjBtY1ctczF0UdIB1gFBVV95cUxOTjZPQ1Z6R2NEVmRMVFVSZ2NDYkF2Rmcyb1ROSTRZTHcwd1lpVU1WWHJfRlRMMHB2VUlWYjdwYXVUXzJJLXByZF9aUG8tRFJ6LThWd2NDQkUxVGJ3a3dBcmt4UVZYZGRqM1VZdzdJZmpabUFfSWhPSFJtblBPRkxTT3BFVXQ2R3ZuN0pybTg4Tm8tMTVPdXlleGdfeUh5dG81Tl9Rc1N3ZkVuWV96YmpDRWJQQXpCckk1cGtVYUloZ0NtUEJQLTUzRHJNSWwyalFKN0FBV2Nn?oc=5",
   "others": [],
   "ts": "2026-12-11 14:21"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.thaipost.net/?p=1126543",
+  "score": 9,
+  "title": "🔴LIVE เจาะลึก!! ศึกซักฟอก ’69 | ผู้กองมาแล้วจ้า..",
+  "source": "ไทยโพสต์",
+  "link": "https://www.thaipost.net/tv-online/1126543/",
+  "others": [],
+  "ts": "2026-12-11 15:18"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.thaipost.net/?p=1126558",
+  "score": 9,
+  "title": "นายกฯ ขอบคุณทุกคะแนนเสียงท่วมท้น ยันชี้แจงศึกซักฟอกได้ชัดเจน ลั่นเดินหน้าเต็มที่เพื่อคนไทย",
+  "source": "ไทยโพสต์",
+  "link": "https://www.thaipost.net/hi-light/1126558/",
+  "others": [],
+  "ts": "2026-12-11 15:18"
+ },
+ {
+  "page": "tao",
+  "story": "CBMiYEFVX3lxTFBWdWxwVjkzaVRUM2pZMW1adG5wcXFOT21tYmpWYWp2TWJ4OURDQ0ZnMlE0UkkwU01SZGd3Z3dvSEpyTnpVQUd0aDZsQjkwWTFfZm5NU09fUm8zSnhHY3ZtMg",
+  "score": 9,
+  "title": "\"อนุทิน\" ควง \"ชาดา\" ประชุมพรรคภท.หลังจบศึกซักฟอก การันตีย้ำเจ้าตัวไม่เกี่ยวยิง \"กมลศักดิ์\"",
+  "source": "ผู้จัดการออนไลน์",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWdWxwVjkzaVRUM2pZMW1adG5wcXFOT21tYmpWYWp2TWJ4OURDQ0ZnMlE0UkkwU01SZGd3Z3dvSEpyTnpVQUd0aDZsQjkwWTFfZm5NU09fUm8zSnhHY3ZtMg?oc=5",
+  "others": [],
+  "ts": "2026-12-11 15:18"
+ },
+ {
+  "page": "tao",
+  "story": "CBMiVkFVX3lxTE5mcWhWcW5kV3NJV1VSYjZnS0M0RHg5cURJRzZlSVUxYXVzZlF4QlNKVUxpeHRaY1QyS1J6WmxIb2VWcVdTQVBRTjFJSXlqejQ4Wl96bUZR",
+  "score": 9,
+  "title": "ประชาธิปัตย์ 21 เสียงแตกไม่ออก! มติเอกฉันท์คว่ำ 18 รัฐมนตรี ยกแผง ชี้ฝ่ายค้านแฉหลักฐานรัฐบาลล้มเหลว",
+  "source": "LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mcWhWcW5kV3NJV1VSYjZnS0M0RHg5cURJRzZlSVUxYXVzZlF4QlNKVUxpeHRaY1QyS1J6WmxIb2VWcVdTQVBRTjFJSXlqejQ4Wl96bUZR?oc=5",
+  "others": [],
+  "ts": "2026-12-11 15:18"
+ },
+ {
+  "page": "tao",
+  "story": "CBMiW0FVX3lxTE55NHVFb3YyNjhsR3BMUlJFOTJ2LURRaFhQRVlySWUzS2xNZDhRWTRYZ2Z0UkhZQjdEVjdrWjNKamI1ZFFRSU1xcC03a2R3QlJ1X0xLMmpBWllQbUE",
+  "score": 9,
+  "title": "อนุทิน ปลื้มเสียงหนุนพุ่ง 50 เสียง เมิน รทสช. ถอนตัวร่วมรัฐบาล",
+  "source": "เนชั่นทีวี",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55NHVFb3YyNjhsR3BMUlJFOTJ2LURRaFhQRVlySWUzS2xNZDhRWTRYZ2Z0UkhZQjdEVjdrWjNKamI1ZFFRSU1xcC03a2R3QlJ1X0xLMmpBWllQbUE?oc=5",
+  "others": [],
+  "ts": "2026-12-11 15:18"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.matichon.co.th/?p=6010890",
+  "score": 8,
+  "title": "ทวี ยันคดีลอบยิง กมลศักดิ์ ไม่ใช่เรื่องส่วนตัว ชี้ยุติธรรมต้องเกิด ไม่ว่าจะเป็นรัฐบาลหรือฝ่ายค้าน",
+  "source": "มติชน",
+  "link": "https://www.matichon.co.th/politics/news_6010890",
+  "others": [],
+  "ts": "2026-12-11 15:18"
+ },
+ {
+  "page": "tao",
+  "story": "CBMiV0FVX3lxTE5nRmstejlsNWNoMEFuZVhBSkZKb2lrR3QyQnFiTEp0YW5qakpGcUZVcHpFMkJTaXJrMWtDaTJhN1htamZiQW1GZkZ0UEU5VF9vOXp6Si1NZw",
+  "score": 8,
+  "title": "ไม่ติดใจ!\"ศุภจี\"รับคำขอโทษ\"อภิชาติ\"กดโหวตไม่ทัน สั่งน้ำบ๊วยกินคู่ภราดร",
+  "source": "อมรินทร์ทีวี",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nRmstejlsNWNoMEFuZVhBSkZKb2lrR3QyQnFiTEp0YW5qakpGcUZVcHpFMkJTaXJrMWtDaTJhN1htamZiQW1GZkZ0UEU5VF9vOXp6Si1NZw?oc=5",
+  "others": [],
+  "ts": "2026-12-11 15:18"
+ },
+ {
+  "page": "windista",
+  "story": "mourinho-tactics-arsenal",
+  "score": 9,
+  "title": "\"They didn’t respect who they were playing against\" - Jamie Carragher slams Arsenal's set-up after 4-2 loss against Real Madrid",
+  "source": "Sportskeeda",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaU1INFljNkNPSGtIUndPVnRTdDhzak1pdzE2Yk5lX1FtSV9YWERiUmlheWtTX1ZfYkRZS0lwM0puR0JDcDc4WTFKclQtamc5WHQ4T0JZRlhXcVZwN1NtdjVNR29ic3BUT0lSRUotamdpeW5PUml4NEluMWl0aGQ0MnRtOE9DZmRZMWJhU0ZJWm9uNy1jeUpyV25TYWNhWUY1N1RwYXJWWUZXTDVEaEY2dmQwT1hNbGJ1Zy1XVEZrdUNVeFo3X2tmcGhPTFpZVmFPWHZJ?oc=5",
+  "others": [
+   "AS English: What Mourinho told Real Madrid players before the Arsenal game",
+   "AS English: Real Madrid not favorites to win the Champions League according to AI...",
+   "The Athletic: How Real Madrid exploited a Premier League obsession to humiliate Arsenal - The Athletic"
+  ],
+  "ts": "2026-12-11 15:21"
+ },
+ {
+  "page": "windista",
+  "story": "valverde-injury-arsenal",
+  "score": 8,
+  "title": "Is Fede Valverde injured? Real Madrid awaiting update after Arsenal game",
+  "source": "AS English",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczFOd0FSVXQzcHhDMjlzcm96dGRwQko5eUNGMldDbTNDc1BOQWcyX3R2MFQzZmlRd2JROEgwRUp6RjJ4OVZPV3NlMzlXTGpqUFBRbUpMUGgxYVh6YV9wbjl3TVBEcTdDRDJzaG9VZHR6ZHlqcjhGaVcwMlhxUXoycXJ6VXM0Vy1yM3hKOTlFRGR5Nmd1d1dQOWhseE1Xb3NRZ1E3eEFhSTh3bGfSAb8BQVVfeXFMT28xZU52ZHlaWnlJSTN5N2E4V1otTHlYU0xVbnhhallBSFdnN0VqVXRybVh2eEFobVU0VlNjQlZKNjJiaHR1WnJOU0NtcndFY3lvUzVxOUpqdm5PN05nUWVkbjIycGVRRlBUcWp6dzJPWkZTS2lpcEM4TjZNb2VpSVh3RkpTb1h6ZmtQMGt2ZnlIbWMwb0tYOUQ1RUFMLUR4ejZVOWY3VUJvLXlLNXFKaVlhZ0phdDFnZHFIY0dBQUk?oc=5",
+  "others": [],
+  "ts": "2026-12-11 15:21"
+ },
+ {
+  "page": "windista",
+  "story": "tchouameni-liverpool-transfer",
+  "score": 8,
+  "title": "\"The best decision of my life\" - Real Madrid star admits he rejected chance to join Liverpool",
+  "source": "Sportskeeda",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSkwxRHM1V1VtOWJjUGNyelZEQjVDUm50aVlUVEtGQUNxMFZyOE9uQ3o0UHlmcEhMWTZKREVyMkphTV9nTUtUc0w4UzZFVk5TM2JvN1dreHJwckVCWGVselFhbzB5TWcyZEp0Nzh6V1BNRGtTXzdtcndfUTRiV25uMGhpbDlHWWl5UkNDeG5NdGtJWDh2dVhrWTFIZFY0bm5BWmRfZlJGRkZmcXZ0UFBBR3FWS1hJOTMzdHVF?oc=5",
+  "others": [
+   "Live4Liverpool.com: Real Madrid star breaks silence on Liverpool transfer links after Jamie Carragher’s cheeky question",
+   "Sportscape Magazine: “It Was The Best Choice Of My Life”, Says Aurélien Tchouaméni For Choosing Real Madrid Over Liverpool",
+   "شبكة تواصل الإخبارية: 'Where are you going?!' - Thierry Henry tears into Arsenal trio for defensive disaster against Real Madrid"
+  ],
+  "ts": "2026-12-11 15:21"
+ },
+ {
+  "page": "windista",
+  "story": "camavinga-revival-mourinho",
+  "score": 8,
+  "title": "Arsenal now ready to sign Vinicius Junior from Real Madrid after setting THREE conditions – journalist",
+  "source": "TEAMtalk",
+  "link": "https://www.teamtalk.com/arsenal/vinicius-junior-arsenal-real-madrid-january-transfer-conditions-set",
+  "others": [],
+  "ts": "2026-12-11 15:22"
+ },
+ {
+  "page": "windista",
+  "story": "arda-guler-praise-arsenal",
+  "score": 8,
+  "title": "La gesta del Real Madrid en el Emirates no favorece a Vinicius",
+  "source": "Mundo Deportivo",
+  "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261343/gesta-real-madrid-emirates-no-favorece-vinicius.html",
+  "others": [],
+  "ts": "2026-12-11 15:22"
+ },
+ {
+  "page": "windista",
+  "story": "CBMinwFBVV95cUxQT3MtdFNEeG5iVTlIaFJwR2I0ZGtRTXNkQTI4ZFhVWjhQQmkzQTc0SnVoUHNMbGpNQ0ZhNnFjU2pqSlVaREI3ZDV4aGRFUkdwSEswenF0dlZwLXo0ckJhaUJnT1pUclpQTUY3SlhtcUJUZnJOelprTmdpVVVrZWpPSzRRazEtQmlLZjkwdmlZVWJpbWpoRkloWFNPQkdVeDQ",
+  "score": 8,
+  "title": "Mbappé on Ballon d'Or: “Kane deserves it, I would have too”",
+  "source": "Tu Futbolero",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT3MtdFNEeG5iVTlIaFJwR2I0ZGtRTXNkQTI4ZFhVWjhQQmkzQTc0SnVoUHNMbGpNQ0ZhNnFjU2pqSlVaREI3ZDV4aGRFUkdwSEswenF0dlZwLXo0ckJhaUJnT1pUclpQTUY3SlhtcUJUZnJOelprTmdpVVVrZWpPSzRRazEtQmlLZjkwdmlZVWJpbWpoRkloWFNPQkdVeDQ?oc=5",
+  "others": [],
+  "ts": "2026-12-11 15:22"
  }
 ]

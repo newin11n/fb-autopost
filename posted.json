@@ -318,12 +318,19 @@
 "533904023765526|https://www.matichon.co.th/?p=6010572",
 "533904023765526|https://www.matichon.co.th/?p=6010573",
 "533904023765526|https://www.matichon.co.th/?p=6010616",
-"533904023765526|https://thestandard.co/?p=1288141"
+"533904023765526|https://thestandard.co/?p=1288141",
+"533904023765526|https://www.khaosod.co.th/?p=10499994",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6431177",
+"533904023765526|https://www.khaosod.co.th/?p=10500016",
+"533904023765526|https://www.khaosod.co.th/?p=10500011",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6431188",
+"498481313357999|https://www.marca.com/radio/2026/12/11/roberto-gomez-deberia-dimitir-haber-renovado-seis-anos-vinicius.html",
+"498481313357999|https://www.marca.com/futbol/2026/12/11/joselu-desmiente-implicacion-atropello-fuga-alcorcon-estuve-lugar-hechos.html"
 ],
 "daily": {
 "2026-12-11": {
-"498481313357999": 5,
-"533904023765526": 20
+"498481313357999": 7,
+"533904023765526": 24
 }
 },
 "stories": {
@@ -430,14 +437,6 @@
 }
 },
 "498481313357999": {
-"mourinho-benches-vinicius-arsenal": {
-"ts": 1796843884.671266,
-"title": "Mourinho deja a Vinicius en el banquillo ante el Arsenal"
-},
-"arsenal-real-madrid-lineups": {
-"ts": 1796843889.9642355,
-"title": "CONFIRMED lineups: Arsenal vs Real Madrid, 2026 Champions League"
-},
 "mourinho-post-match-arsenal-madrid": {
 "ts": 1796865528.5854557,
 "title": "Jose Mourinho: “Our players are just too talented”"

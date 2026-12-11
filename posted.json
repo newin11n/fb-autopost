@@ -366,20 +366,19 @@
 "533904023765526|https://www.khaosod.co.th/?p=10500566",
 "498481313357999|https://www.managingmadrid.com/?p=116587",
 "498481313357999|CBMi0wFBVV95cUxOQkdrWDdKYXJKMC1UX05jRjZ1R0E1bGNUR0RRa1dCTkFhOHFPbDBvek1mZ0NVVFh4YU00YTB3OE9jMkY4ZUxuaXRlVHNkdHp5MG5pbzRLd1VhVlRBeV81WXNZMGVvaXBzOHowUFhRb2l4QzZlZlplVGdoUTZORVI0MnA2UWVjQzZOUjUxZzJHRUFlWkdCeUp1d19ZaG40WGZkR2dTcldPcmliTzhET0tqS3dFekdWQ1ptZkYwb0sxM1kyWFNhSGlxWFJFYXp5Zjk0czc0",
-"498481313357999|CBMiyAFBVV95cUxQY2pVNTZCU0d5eTNiWFQxUS00cng2em5iWXNxVTNmcGdEcmNZcG5uOEY4Z2pVWGVfNWlNTGprZm5jVHFxS2JXdFppNnV5QWRza3NXZndZV21kU0NfWVVJRFduOXRIVTlvblUtZ3JpOG15ZHNnaTlsYnpYSlNEdEFXWTQ2cElyQ29tVnJiWmE5cWhmTUk1YVdGazV2MU1HMnpGNnZWZXR6ZDkzMUM2eU15LXNIRHRHXzEwcTVSNWstdmhaZWprR3ozMNIByAFBVV95cUxQY2pVNTZCU0d5eTNiWFQxUS00cng2em5iWXNxVTNmcGdEcmNZcG5uOEY4Z2pVWGVfNWlNTGprZm5jVHFxS2JXdFppNnV5QWRza3NXZndZV21kU0NfWVVJRFduOXRIVTlvblUtZ3JpOG15ZHNnaTlsYnpYSlNEdEFXWTQ2cElyQ29tVnJiWmE5cWhmTUk1YVdGazV2MU1HMnpGNnZWZXR6ZDkzMUM2eU15LXNIRHRHXzEwcTVSNWstdmhaZWprR3ozMA"
+"498481313357999|CBMiyAFBVV95cUxQY2pVNTZCU0d5eTNiWFQxUS00cng2em5iWXNxVTNmcGdEcmNZcG5uOEY4Z2pVWGVfNWlNTGprZm5jVHFxS2JXdFppNnV5QWRza3NXZndZV21kU0NfWVVJRFduOXRIVTlvblUtZ3JpOG15ZHNnaTlsYnpYSlNEdEFXWTQ2cElyQ29tVnJiWmE5cWhmTUk1YVdGazV2MU1HMnpGNnZWZXR6ZDkzMUM2eU15LXNIRHRHXzEwcTVSNWstdmhaZWprR3ozMNIByAFBVV95cUxQY2pVNTZCU0d5eTNiWFQxUS00cng2em5iWXNxVTNmcGdEcmNZcG5uOEY4Z2pVWGVfNWlNTGprZm5jVHFxS2JXdFppNnV5QWRza3NXZndZV21kU0NfWVVJRFduOXRIVTlvblUtZ3JpOG15ZHNnaTlsYnpYSlNEdEFXWTQ2cElyQ29tVnJiWmE5cWhmTUk1YVdGazV2MU1HMnpGNnZWZXR6ZDkzMUM2eU15LXNIRHRHXzEwcTVSNWstdmhaZWprR3ozMA",
+"533904023765526|https://www.khaosod.co.th/?p=10500633",
+"533904023765526|https://www.matichon.co.th/?p=6011476",
+"533904023765526|https://www.khaosod.co.th/?p=10500624"
 ],
 "daily": {
 "2026-12-11": {
 "498481313357999": 17,
-"533904023765526": 41
+"533904023765526": 44
 }
 },
 "stories": {
 "533904023765526": {
-"glatham-withdraw-no-confidence": {
-"ts": 1796872714.1725752,
-"title": "‘กล้าธรรม’ ไม่ซักฟอกแล้ว! เก็บโควตา 2 ชั่วโมง จับตาลงมติพรุ่งนี้"
-},
 "dem-parliament-debate-dispute": {
 "ts": 1796876364.9793625,
 "title": "แม่ยก ปชป. สมเพช ‘โฆษกรัฐบาล’ ยิ่งพูดยิ่งเห็นตัวตน วิจารณ์ ‘อภิสิทธิ์’ ให้มีสาระกว่านี้"
@@ -487,6 +486,10 @@
 "diesel-price-cut-dec12": {
 "ts": 1796998862.751242,
 "title": "กบน. แจ้งข่าวดี ลดราคา ‘ดีเซล’ ลง 70 สตางค์ มีผล 12 ธ.ค."
+},
+"newin-ai-fake-sue": {
+"ts": 1797005989.4377933,
+"title": "รวบวิศวกรรัสเซีย ลอบเปิดอู่ซ่อม-ชำแหละจยย.เกาะพะงัน อ้างรู้ว่าผิดแต่เงินดี เร่งสืบโยงคดีรถหาย"
 }
 },
 "498481313357999": {

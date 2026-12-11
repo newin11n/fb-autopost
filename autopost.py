@@ -1439,6 +1439,15 @@ def fb_check(r):
     return data
 
 
+def post_story(page_id, token, card):
+    """แชร์การ์ดลงสตอรี่เพจ (ผู้ใช้สั่ง 2026-12-11: ทุกโพสต์ทั้ง 2 เพจต้องลงสตอรี่ด้วย)"""
+    name, ctype = ("card.jpg", "image/jpeg") if card[:2] == b"\xff\xd8" else ("card.png", "image/png")
+    up = fb_check(requests.post(f"{GRAPH}/{page_id}/photos", data={"published": "false", "access_token": token},
+                                files={"source": (name, card, ctype)}, timeout=120))
+    return fb_check(requests.post(f"{GRAPH}/{page_id}/photo_stories",
+                                  data={"photo_id": up["id"], "access_token": token}, timeout=60))
+
+
 def post_link(page_id, token, message, link):
     r = requests.post(f"{GRAPH}/{page_id}/feed",
                       data={"message": message, "link": link, "access_token": token}, timeout=60)
@@ -1743,6 +1752,12 @@ def main():
                     res = post_photo(page_id, token, message, card, when)
                     if when:
                         print(f"  ตั้งเวลาโพสต์ {datetime.fromtimestamp(when, BKK):%H:%M}")
+                    if page.get("share_story", True):
+                        try:
+                            st = post_story(page_id, token, card)
+                            print(f"  ✓ ลงสตอรี่แล้ว id={st.get('post_id') or st.get('id')}")
+                        except Exception as e:
+                            print(f"  (ลงสตอรี่ไม่สำเร็จ: {str(e)[:150]})")
                 else:
                     res = post_link(page_id, token, message, item["link"])
                 print(f"  ✓ โพสต์แล้ว id={res.get('post_id') or res.get('id')}")

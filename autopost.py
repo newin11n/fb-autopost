@@ -739,16 +739,20 @@ def parse_json(text):
 def ai_gemini(prompt, cfg, raw=False):
     models = [cfg.get("gemini_model", "gemini-3.5-flash-lite")] + list(cfg.get("gemini_fallback_models") or [])
     last = ""
-    for model in models:  # ถ้าโมเดลแรกคนใช้เยอะ (503/429) ลองโมเดลสำรอง
-        r = requests.post(
-            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-            headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()},
-            json={
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7},
-            },
-            timeout=60,
-        )
+    for model in models:  # ถ้าโมเดลแรกคนใช้เยอะ (503/429) หรือค้าง/ต่อไม่ได้ ลองโมเดลสำรอง
+        try:
+            r = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()},
+                json={
+                    "contents": [{"parts": [{"text": prompt}]}],
+                    "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7},
+                },
+                timeout=90,
+            )
+        except requests.RequestException as e:
+            last = f"Gemini {model} เชื่อมต่อไม่ได้: {str(e)[:100]}"
+            continue
         if r.status_code == 200:
             text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
             return text if raw else parse_json(text)
@@ -839,12 +843,12 @@ def rank_items(items, page_cfg, cfg, stories=None):
 พาดหัว:
 {lines}"""
     try:
-        for attempt in range(3):      # AI คนใช้เยอะ (503) ลองใหม่ ไม่งั้นข่าวไม่ผ่านคัดจะหลุดไปโพสต์
+        for attempt in range(4):      # AI คนใช้เยอะ (503) ลองใหม่ ไม่งั้นข่าวไม่ผ่านคัดจะหลุดไปโพสต์
             try:
                 text = ai_gemini(prompt, cfg, raw=True)
                 break
             except Exception as e:
-                if attempt == 2:
+                if attempt == 3:
                     raise
                 print(f"  (ให้คะแนนข่าวไม่ได้ ลองใหม่: {str(e)[:60]})")
                 time.sleep(20 * (attempt + 1))

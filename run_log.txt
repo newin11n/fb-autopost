@@ -2,89 +2,162 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 13/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 21/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 10
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  รวมเป็นโพสต์เดียว (parliament-no-confidence-vote-result): รอดศึกซักฟอก! สภาฯ ลงมติไว้วางใจ 18 รัฐมนตรี รัฐบา + อีก 13 ข่าว
-  รวมเป็นโพสต์เดียว (pheu-thai-vote-confidence-government): "เพื่อไทย" มติเอกฉันท์โหวตไว้วางใจ "นายกฯ-18 รัฐมน + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
-  8/10 รอดศึกซักฟอก! สภาฯ ลงมติไว้วางใจ 18 รัฐมนตรี รัฐบาลอนุทิน
-  8/10 "จ๊ะ-นงผณี" ฟาดกลับชาวเน็ต หลังตามแซะเรื่องแฟน ลั่น! ด่าxู ด่าผั_วxู ร
-  7/10 เท้ง เปิดผลตรวจ มือถือถูกโจมตี 5 ครั้ง ทุกไทม์ไลน์สำคัญ ชี้กระทบเสรีภา
-  6/10 ‘ศรี’ ร้อง ป.ป.ช.สอบจริยธรรมร้ายแรง ‘สส.กังฟู’ ตำหนิกองทัพ สื่อเขมรขยา
-  6/10 เท้ง-ไหม ขอบคุณลูกพรรค ร่วมศึกซักฟอก 4 วันรวด แม้ล้มรบ.ไม่ได้ แต่นอกสภ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [843, 47, 974, 171], 'main_face_x': [394, 495], 'head_cut': False, 'collage': False, 'people_x': [138, 606], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) รอดศึกซักฟอก! สภาฯ ลงมติไว้วางใจ 18 รัฐมนตรี รัฐบา
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.51, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.42, 0.74], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) สภา ไว้วางใจ ‘อนุทิน’ 345 ต่อ 148 เสียง ขณะที่ ‘ศุ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.043, 0.993, 0.117], 'main_face_x': [0.395, 0.605], 'head_cut': False, 'collage': False, 'people_x': [0.232, 0.718], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 6}) เปิดมติท่วมท้น 18 รมต.ได้ไปต่อ อนุทินโหวตไว้วางใจต
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.35, 0.85], 'face_bottom': 0.88, 'bottom_clear': True, 'score': 9}) เปิดมติท่วมท้น 18 รมต.ได้ไปต่อ อนุทินโหวตไว้วางใจต
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.34, 0.05, 0.16, 0.13], 'main_face_x': [0.6, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.47, 1.0], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) เปิดผลลงมติ 18 รัฐมนตรี ใครได้คะแนนไว้วางใจกี่เสีย
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.038, 0.957, 0.923], 'main_face_x': [0.505, 0.686], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.97], 'face_bottom': 0.824, 'bottom_clear': True, 'score': 6}) เปิดผลลงมติ 18 รัฐมนตรี ใครได้คะแนนไว้วางใจกี่เสีย
-  ฝากระบบ X หาภาพแทน: รอดศึกซักฟอก! สภาฯ ลงมติไว้วางใจ 18 รัฐมนตรี รัฐบาลอนุทิน
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.033, 0.963, 0.133], 'main_face_x': [0.375, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.995], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 6}) เท้ง เปิดผลตรวจ มือถือถูกโจมตี 5 ครั้ง ทุกไทม์ไลน์
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.44], 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.95], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ‘ศรี’ ร้อง ป.ป.ช.สอบจริยธรรมร้ายแรง ‘สส.กังฟู’ ตำห
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.05, 0.995, 0.14], 'main_face_x': [0.584, 0.732], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.705, 'bottom_clear': False, 'score': 6}) เท้ง-ไหม ขอบคุณลูกพรรค ร่วมศึกซักฟอก 4 วันรวด แม้ล
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.47, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) เท้ง-ไหม ขอบคุณลูกพรรค ร่วมศึกซักฟอก 4 วันรวด แม้ล
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 8}) เท้ง-ไหม ขอบคุณลูกพรรค ร่วมศึกซักฟอก 4 วันรวด แม้ล
-  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 33, 989, 219], 'main_face_x': [0.183, 0.384], 'head_cut': False, 'collage': True, 'people_x': [0.038, 0.941], 'face_bottom': 0.447, 'bottom_clear': False, 'score': 6}) ‘เอ ศุภชัย’ เผยเปย์ ‘อั้ม’ 2.5 แสนวันเกิด ลั่นถ้าแ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: utnt-withdraw-government) อรรถวิชช์ แจงเหตุ รทสช. ถอนตัวรัฐบาล รับ ทำใจโหวตไว้วางใจ รม
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chuan-nattaphong-post-debate-thank) เท้ง บอกเป็นไปตามคาด ผลโหวตศึกซักฟอก เดินหน้า ‘ยุทธการโรยเกล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) สภาฯ ลงมติไว้วางใจ "อนุทิน" นำทีม ครม. 18 ชีวิต รอดศึกซักฟอก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) ผ่านฉลุย! รัฐบาล "อนุทิน" อยู่ต่อ คะแนนโหวตไว้วางใจท่วมท้น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chuan-nattaphong-post-debate-thank) “เท้ง” ขอบคุณลูกพรรคฝ่าฟันศึกซักฟอก ลั่น วันนี้ล้มรัฐบาลไม่ไ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chaichanak-th-ai-passport) ไอซ์ ชำแหละ TH-AI Passport ล็อกสเปกเอื้อเอกชน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) จับตาโหวต 18 รัฐมนตรีภูมิใจไทย
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pipat-parliament-defense) ‘พิพัฒน์’ บอกคะแนนเป็นไปตามเนื้อผ้า ด้าน ‘ปกรณ์’ ขอไปเซ็นแฟ้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-scammed-russia-mercenary) 3ครอบครัวผวา! พ่อ-สามี-พี่ชาย ถูกหลอกเข้าค่ายทหารรัสเซีย | โ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: netanyahu-israel-pm-change) สภาอิสราเอลรับรอง “ไอเซนคอต” ผงาดนั่งนายกฯ เนทันยาฮูขู่ประท้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) สิ้นตำนาน! ดอน แมคลีน นักร้องนักแต่งเพลง เจ้าของเพลงฮิต Amer
+  รวมเป็นโพสต์เดียว (glatham-congratulate-anutin-post-debate): ชื่นมื่น! ‘ธรรมนัส’นำทีม ‘กล้าธรรม’ แสดงความยินดี  + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (glatham-vote-support-government): “ธรรมนัส” นำ 57 เสียง กล้าธรรม โหวตหนุนรัฐบาล | เท + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (2-senators-wrong-group-court-jan27): ลุ้นระทึก! ศาลฎีกาฯ นัดชี้ชะตาคดี 2 สว.ลงสมัครผิดก + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (noraseth-claw-machine-gambling-law): "นรเศรษฐ์ นาหนองนาตูม” บุกร้อง บช.สอท. เอาผิดเจ้าข + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (pm25-dust-rising-december): เปิดสาเหตุค่าฝุ่น PM2.5 แนวโน้มสูงขึ้นหลายพื้นที่  + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ชื่นมื่น! ‘ธรรมนัส’นำทีม ‘กล้าธรรม’ แสดงความยินดี ‘อนุทิน – รมต.’ ผ่าน
+  9/10 🔴LIVE เจาะลึกศึกซักฟอก ’69 | หนูไปต่อ.. มะแมลุยไฟ!?
+  9/10 "เท้ง" ปิดซักฟอกซัดระบอบสีน้ำเงินยึดประเทศ ปูดถูกสปายแวร์โจมตีซ้ำ| โชว
+  9/10 “ธรรมนัส” นำ 57 เสียง กล้าธรรม โหวตหนุนรัฐบาล | เที่ยงทันข่าว | 11 ธ.ค
+  8/10 ยศชนัน ตอบกระแส กล้าธรรม ร่วมรัฐบาล ชี้เป็นเรื่อง พรรคแกนนำ พท.ทำหน้าท
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.046, 0.978, 0.981], 'main_face_x': [0.578, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.141, 0.999], 'face_bottom': 0.887, 'bottom_clear': False, 'score': 7}) ชื่นมื่น! ‘ธรรมนัส’นำทีม ‘กล้าธรรม’ แสดงความยินดี 
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.5, 0.99, 0.99], 'main_face_x': [0.28, 0.46], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.98], 'face_bottom': 0.85, 'bottom_clear': False, 'score': 6}) หวานเจี๊ยบ! ธรรมนัส นำทีม กล้าธรรม รุมกอด อนุทิน ห
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.44, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 8}) หวานเจี๊ยบ! ธรรมนัส นำทีม กล้าธรรม รุมกอด อนุทิน ห
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.3, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.96, 'bottom_clear': False, 'score': 8}) หวานเจี๊ยบ! ธรรมนัส นำทีม กล้าธรรม รุมกอด อนุทิน ห
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 8}) หวานเจี๊ยบ! ธรรมนัส นำทีม กล้าธรรม รุมกอด อนุทิน ห
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.83, 'bottom_clear': False, 'score': 5}) หวานเจี๊ยบ! ธรรมนัส นำทีม กล้าธรรม รุมกอด อนุทิน ห
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [808, 18, 984, 100], 'main_face_x': [452, 703], 'head_cut': False, 'collage': False, 'people_x': [83, 939], 'face_bottom': 643, 'bottom_clear': True, 'score': 8}) กอดกลมเกลียว! ‘ธรรมนัส’ นำทีม “กล้าธรรม” สวมกอด ‘อ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.04, 0.97, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) กอดกลมเกลียว! ‘ธรรมนัส’ นำทีม “กล้าธรรม” สวมกอด ‘อ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 34, 99, 100], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.52, 0.98], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 2}) กอดกลมเกลียว! ‘ธรรมนัส’ นำทีม “กล้าธรรม” สวมกอด ‘อ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 52, 951, 95], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 2}) กอดกลมเกลียว! ‘ธรรมนัส’ นำทีม “กล้าธรรม” สวมกอด ‘อ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.869, 0.016, 0.99, 0.089], 'main_face_x': [0.3, 0.95], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 1.0, 'bottom_clear': False, 'score': 3}) กอดกลมเกลียว! ‘ธรรมนัส’ นำทีม “กล้าธรรม” สวมกอด ‘อ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [872, 33, 984, 82], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [315, 914], 'face_bottom': 0.999, 'bottom_clear': False, 'score': 3}) กอดกลมเกลียว! ‘ธรรมนัส’ นำทีม “กล้าธรรม” สวมกอด ‘อ
+  ฝากระบบ X หาภาพแทน: ชื่นมื่น! ‘ธรรมนัส’นำทีม ‘กล้าธรรม’ แสดงความยินดี ‘อนุทิน – 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.885, 0.035, 0.965, 0.145], 'main_face_x': [0.145, 0.325], 'head_cut': False, 'collage': False, 'people_x': [0.048, 1.0], 'face_bottom': 0.885, 'bottom_clear': False, 'score': 6}) 🔴LIVE เจาะลึกศึกซักฟอก ’69 | หนูไปต่อ.. มะแมลุยไฟ!
+  ฝากระบบ X หาภาพแทน: 🔴LIVE เจาะลึกศึกซักฟอก ’69 | หนูไปต่อ.. มะแมลุยไฟ!?
+  ฝากระบบ X หาภาพแทน: "เท้ง" ปิดซักฟอกซัดระบอบสีน้ำเงินยึดประเทศ ปูดถูกสปายแวร์โจม
+  ฝากระบบ X หาภาพแทน: “ธรรมนัส” นำ 57 เสียง กล้าธรรม โหวตหนุนรัฐบาล | เที่ยงทันข่า
+  ฝากระบบ X หาภาพแทน: ฝ่ายค้าน รุมซักฟอก "โครงการลูกเทพ-น้ำมันหาย-ลอบสังหาร สส."| 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.995, 0.187], 'main_face_x': [0.41, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.26, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) รมต. พอใจคะแนนโหวตไว้วางใจ ‘สุริยะ’ ยิ้มรับหลัง กล
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: ด่วน! "ฮุนเซน"แฉชื่อแลกเปิดด่าน 2 CEOสถาบันการเงินไทยโกงมาฟอ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.05, 0.98, 0.19], 'main_face_x': [0.33, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.99], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 6}) ลุ้นระทึก! ศาลฎีกาฯ นัดชี้ชะตาคดี 2 สว.ลงสมัครผิดก
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.857, 0.019, 0.995, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) PM2.5 เปิดรายชื่อ 23 จังหวัด จมฝุ่นพิษวันนี้ เผยจั
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.041, 0.957, 0.098], 'main_face_x': [0.505, 0.584], 'head_cut': False, 'collage': False, 'people_x': [0.021, 0.99], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 8}) ตม.3 รวบหนุ่มสวีเดนวัย 21 หนีหมายจับคดีค้ามนุษย์ แ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 5 (สำรอง 0)
 
-[1] มติชน: เท้ง-ไหม ขอบคุณลูกพรรค ร่วมศึกซักฟอก 4 วันรวด แม้ล้มรบ.ไม่ได้ แต่นอกสภาเปลี่ยนแน่ ลั่นมีข้อมูลใหม่ เดินหน้าโรยเกลือต่อ
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1017762584735513
+[1] มติชน: ยศชนัน ตอบกระแส กล้าธรรม ร่วมรัฐบาล ชี้เป็นเรื่อง พรรคแกนนำ พท.ทำหน้าที่พรรคร่วม
+  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text, other_logo — มีโลโก้มติชนที่มุมขวาบน และมีลายน้ำตัวหนังสือขนาดใหญ่จางๆ ซ้อนอยู่ใต้แถบพาดหัวข่าว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[2] มติชน: ‘เอ ศุภชัย’ เผยเปย์ ‘อั้ม’ 2.5 แสนวันเกิด ลั่นถ้าแต่งงานให้หลักล้าน-เตรียมส่งอาหารไทยบุกยุโรป
-  ตั้งเวลาโพสต์ 11:30
-  ✓ โพสต์แล้ว id=1017763411402097
+[2] ข่าวสด: รมต. พอใจคะแนนโหวตไว้วางใจ ‘สุริยะ’ ยิ้มรับหลัง กล้าธรรม แบะท่าร่วมรัฐบาล
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text, other_logo — พบตัวหนังสือซ้อนจางๆ ใต้ป้ายข้อความ และมีโลโก้ข่าวสดที่มุมขวาบนของภาพต้นฉบับ) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[3] เดลินิวส์: ลุ้นระทึก! ศาลฎีกาฯ นัดชี้ชะตาคดี 2 สว.ลงสมัครผิดกลุ่ม 27 ม.ค.
+  ถอดชื่อไทยใหม่ 5 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=4203804536421986
+  ✓ โพสต์แล้ว id=533904023765526_1017802714731500
+
+[4] ข่าวสด: PM2.5 เปิดรายชื่อ 23 จังหวัด จมฝุ่นพิษวันนี้ เผยจังหวัดไหนอ่วมสุด
+  ตั้งเวลาโพสต์ 12:30
+  ✓ ลงสตอรี่แล้ว id=1879452139725502
+  ✓ โพสต์แล้ว id=1017803518064753
+
+[5] ข่าวสด: ตม.3 รวบหนุ่มสวีเดนวัย 21 หนีหมายจับคดีค้ามนุษย์ แฝงตัวเป็นนักท่องเที่ยว-กบดานไทย
+  ตั้งเวลาโพสต์ 12:41
+  ✓ ลงสตอรี่แล้ว id=2033627134688604
+  ✓ โพสต์แล้ว id=1017803864731385
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher hace sangre en el Arsenal por el golazo de Mbappé 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Jude Bellingham Says Mourinho Has Made His Game 'Really Comp
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho issues verdict after ‘not normal’ Real Madrid win v
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho returns to haunt Arsenal as unlikely renaissance re
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Mbappe and Mourinho steal the show as Real stuns Gunners
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Jamie Carragher slams ‘madness’ of Arsenal tactics after Cha
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Jose Mourinho’s Arsenal decisions spoke volumes about Vinici
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) How magical Kylian Mbappe bamboozled Arsenal with Jose Mouri
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) La confirmación del Madrid en el Emirates
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Jose Mourinho’s Arsenal decisions spoke volumes about Vinici
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) How magical Kylian Mbappe bamboozled Arsenal with Jose Mouri
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Mourinho apologises to the Brazilian: Real Madrid decide the
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) Arsenal – Real Madrid: Mourinho’s Men Roll Back the Years (2
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal – Real Madrid: Mourinho’s Men Roll Back the Years (2
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) ยิงสนั่นครึ่งแรก! เอ็มบัปเปทาบสถิติโรนัลโด พา เรอัล มาดริด บ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-team-bus-accident-london) ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแรมดังสนั่น
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) “They Didn’t Respect the Opposition”: Jamie Carragher Brutal
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) Laporta mocks Mourinho and Real Madrid accusations: "They're
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher: Arsenal fans will say for years that they saw Mba
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) "They didn’t respect who they were playing against" - Jamie 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) 'We knew how to exploit their DNA' - how Mourinho undid Arse
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) What has happened to Arsenal? Real Madrid expose alarming cr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Shades of Jose Mourinho’s Chelsea in Real Madrid’s takedown 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Vinicius Junior scoring record against Osasuna boosts Real M
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Video: Henry tries to catch him out on air, but Bellingham c
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) "They didn’t respect who they were playing against" - Jamie 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Thierry Henry slams Gabriel Magalhães and two other Arsenal 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Madrid asumirá la autorización de los conciertos del Bernabé
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mbappe proves he is still 'king of Europe' with 'magic' disp
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Mourinho explains why Vinícius stayed on the bench
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Bellingham, el primero en ofrecerse a Mou y el último en dej
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) Arsenal: Romano reveals Real Madrid internal ‘clear message’
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-round-of-16-champions-league) La confirmación del Madrid en el Emirates
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-build-up-arsenal) What Mourinho told Real Madrid players before the Arsenal ga
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-team-bus-accident-london) ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแรมดังสนั่น
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) "Al Atleti le falta en ataque lo que le sobra a Mou contra l
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-reaction-arsenal-madrid) What has happened to Arsenal? Real Madrid expose alarming cr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Shades of Jose Mourinho’s Chelsea in Real Madrid’s takedown 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Real thrive without Vinicius as Mourinho faces awkward selec
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Real Madrid’s Champions League win at Arsenal proves Jose Mo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Tuttosport: Milan’s Endrick hope grows further after latest 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Mourinho: ‘We Knew How to Exploit Arsenal’s DNA’
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-post-match-arsenal) Here is what football legends had to say about Real Madrid’s
-  รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Henry slams Arsenal defenders after Real Madrid ex + อีก 7 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-laliga-referees-complaint): Jose Mourinho takes a shot at LaLiga refereeing af + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (tchouameni-liverpool-transfer-links): Real Madrid star breaks silence on Liverpool trans + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-liga-presser): Mourinho's Real Madrid Must 'Speak on the Pitch' i + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 4/10)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal now ready to sign Vinicius Junior from Real Madrid a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho's Real Madrid Must 'Speak on the Pitch' in Liga Bat
+  รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Arsenal’s Gabriel Magalhaes criticised for Real Ma + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (henry-arteta-sub-odegaard-arsenal): Arsenal star ‘not happy’ with Arteta after Real Ma + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-complains-referees-ucl): Jose Mourinho takes a shot at LaLiga refereeing af + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (vinicius-arsenal-transfer-rumors): Arsenal: Romano reveals Real Madrid internal ‘clea + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 4/10)
   9/10 Guti Hits Out at Mourinho Over Refereeing Complaints: "It's an Excuse"
-  9/10 Henry slams Arsenal defenders after Real Madrid expose defensive weakn
+  9/10 Arsenal’s Gabriel Magalhaes criticised for Real Madrid’s second goal
+  9/10 Arsenal star ‘not happy’ with Arteta after Real Madrid decision and He
   9/10 Jose Mourinho takes a shot at LaLiga refereeing after Real Madrid’s pe
-  8/10 Has Mourinho CRACKED THE CODE to this Real Madrid squad? - Morning Foo
-  8/10 Video: Henry tries to catch him out on air, but Bellingham cleverly es
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  8/10 Arsenal: Romano reveals Real Madrid internal ‘clear message’ on sellin
+  ฝากระบบ X หาภาพแทน: Guti Hits Out at Mourinho Over Refereeing Complaints: "It's 
+  ใช้ข่าวเดียวกันจาก TEAMtalk แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.03, 0.33], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.99], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) Chelsea, Man Utd offered surprise chance to sign s
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.05, 0.95], 'head_cut': False, 'collage': True, 'people_x': [0.01, 0.99], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) Chelsea, Man Utd offered surprise chance to sign s
+  ฝากระบบ X หาภาพแทน: Arsenal star ‘not happy’ with Arteta after Real Madrid decis
+  ฝากระบบ X หาภาพแทน: Jose Mourinho takes a shot at LaLiga refereeing after Real M
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.56], 'head_cut': False, 'collage': True, 'people_x': [0.08, 0.85], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 6}) Arsenal: Romano reveals Real Madrid internal ‘clea
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.26, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.85], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 6}) Arsenal: Romano reveals Real Madrid internal ‘clea
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.57], 'head_cut': False, 'collage': True, 'people_x': [0.34, 0.75], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) Fabrizio Romano drops Vinicius Junior to Arsenal u
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.35-0.57)
+  ใช้ภาพจากข่าวเดียวกันของ TEAMtalk แทน
+  ฝากระบบ X หาภาพแทน: What Mourinho told Real Madrid players before the Arsenal ga
+  ฝากระบบ X หาภาพแทน: Has Mourinho CRACKED THE CODE to this Real Madrid squad? - M
+  ฝากระบบ X หาภาพแทน: Real thrive without Vinicius as Mourinho faces awkward selec
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) Vinicius-PSG, como anillo al dedo
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.12, 0.39], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.82, 'bottom_clear': True, 'score': 8}) Alexis Mac Allister exit chances explode as Real M
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.12-0.39)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.17, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.92], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.52], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] TEAMtalk: Fabrizio Romano drops Vinicius Junior to Arsenal update amid €130m sale claim
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60))
+  ✓ ลงสตอรี่แล้ว id=1191200913243748
+  ✓ โพสต์แล้ว id=498481313357999_122212422722769030
+
+[2] TEAMtalk: Alexis Mac Allister exit chances explode as Real Madrid make decision on Liverpool star
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ตั้งเวลาโพสต์ 12:33
+  ✓ ลงสตอรี่แล้ว id=1163195409688321
+  ✓ โพสต์แล้ว id=122212422878769030

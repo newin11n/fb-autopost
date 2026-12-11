@@ -372,7 +372,7 @@ def card_qc(card_bytes, page_cfg):
             return (not bad), (", ".join(bad) + (f" — {v.get('note')}" if v.get("note") else ""))
         except Exception:
             continue
-    return True, ""
+    return False, "AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)"
 
 
 def photo_looks_good(im, item, page_cfg):
@@ -496,7 +496,8 @@ def photo_looks_good(im, item, page_cfg):
             return ok
         except Exception:
             continue
-    return True
+    print("  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ")
+    return False
 
 
 # ---------------- AI เรียบเรียง ----------------
@@ -938,7 +939,15 @@ def write_post(item, cfg, page_cfg):
     for attempt in range(3):
         try:
             fn = ai_gemini if provider == "gemini" else ai_anthropic
-            post = resolve_names(fn(prompt, cfg), cfg)
+            try:
+                raw = fn(prompt, cfg)
+            except Exception as e:
+                if provider == "gemini" and os.environ.get("ANTHROPIC_API_KEY") and "429" in str(e):
+                    print("  Gemini โควตาหมด — ใช้ Claude เขียนแทน")
+                    raw = ai_anthropic(prompt, cfg)
+                else:
+                    raise
+            post = resolve_names(raw, cfg)
             if re.search(r"[\u0600-\u06FF\u0400-\u04FF\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]",
                          post.get("caption", "") + post.get("headline", "")):
                 raise RuntimeError("AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่")
@@ -1722,8 +1731,9 @@ def main():
                 break
             print(f"\n[{n}] {item['source']}: {item['title']}")
             post, ai_ok = write_post(item, cfg, page)
-            if not ai_ok and not re.search(r"[฀-๿]", item["title"]):
-                print("  ข้าม: AI ใช้ไม่ได้และข่าวไม่ใช่ภาษาไทย")
+            if not ai_ok:
+                # ผู้ใช้สั่ง 2026-12-11: ห้ามโพสต์แค่พาดหัว ต้องมีเนื้อข่าว — AI เขียนไม่ได้ (เช่น โควตาหมด) ให้ข้าม
+                print("  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว")
                 continue
             # ไม่แนบลิงก์ต้นทางในโพสต์ (Facebook ลดการมองเห็นโพสต์ที่มีลิงก์ออกนอกเว็บ) บอกแค่ชื่อสำนักข่าว
             message = f"{post['caption']}\n\nที่มา: {item['source']}\n\n{hashtags(page, post)}"

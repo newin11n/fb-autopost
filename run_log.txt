@@ -2,159 +2,97 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 33/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 11
+บนเพจวันนี้มีแล้ว 38/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 10
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chuan-nattaphong-post-debate-thank) “เท้ง ณัฐพงษ์” ผู้นำฝ่ายค้านฯ นำ สส. #พรรคประชาชน แถลงข่าว ห
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: utnt-withdraw-government) “อรรถวิชช์” เปิดใจนำ “รวมไทยสร้างชาติ” ถอนตัวร่วมรัฐบาล
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oil-price-today) ดอกเบี้ยโลกพุ่งส่งท้ายปี สวนทางไทยตรึงไว้ 1% เงินในกระเป๋าคน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-scammed-russia-mercenary) นักวิชาการเตือนแรงงานไทย ระวังถูกหลอกไปสู้รบในสงครามรัสเซีย-
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) รองผบ.ตร.สั่งตำรวจทั่วปท.คุมเข้มรถควันดำ-โรงงาน-เผาที่โล่ง ห
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
-  9/10 🔴LIVE เจาะลึก!! ศึกซักฟอก ’69 | ผู้กองมาแล้วจ้า..
-  9/10 นายกฯ ขอบคุณทุกคะแนนเสียงท่วมท้น ยันชี้แจงศึกซักฟอกได้ชัดเจน ลั่นเดินห
-  9/10 ชาดาไม่เกี่ยว! อนุทิน คอนเฟิร์มหลังถูกโยงลอบยิงสส.กมลศักดิ์ ก่อนเข้าปร
-  9/10 "อนุทิน" ควง "ชาดา" ประชุมพรรคภท.หลังจบศึกซักฟอก การันตีย้ำเจ้าตัวไม่เ
-  9/10 ประชาธิปัตย์ 21 เสียงแตกไม่ออก! มติเอกฉันท์คว่ำ 18 รัฐมนตรี ยกแผง ชี้ฝ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.038, 0.99, 0.117], 'main_face_x': [0.222, 0.601], 'head_cut': False, 'collage': True, 'people_x': [0.096, 0.988], 'face_bottom': 0.767, 'bottom_clear': False, 'score': 4}) 🔴LIVE เจาะลึก!! ศึกซักฟอก ’69 | ผู้กองมาแล้วจ้า..
-  ฝากระบบ X หาภาพแทน: 🔴LIVE เจาะลึก!! ศึกซักฟอก ’69 | ผู้กองมาแล้วจ้า..
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.26, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) นายกฯ ขอบคุณทุกคะแนนเสียงท่วมท้น ยันชี้แจงศึกซักฟอ
-  ฝากระบบ X หาภาพแทน: นายกฯ ขอบคุณทุกคะแนนเสียงท่วมท้น ยันชี้แจงศึกซักฟอกได้ชัดเจน
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: "อนุทิน" ควง "ชาดา" ประชุมพรรคภท.หลังจบศึกซักฟอก การันตีย้ำเ
-  ฝากระบบ X หาภาพแทน: ประชาธิปัตย์ 21 เสียงแตกไม่ออก! มติเอกฉันท์คว่ำ 18 รัฐมนตรี 
-  ฝากระบบ X หาภาพแทน: อนุทิน ปลื้มเสียงหนุนพุ่ง 50 เสียง เมิน รทสช. ถอนตัวร่วมรัฐบ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.076, 0.963, 0.144], 'main_face_x': [0.518, 0.705], 'head_cut': False, 'collage': False, 'people_x': [0.463, 0.778], 'face_bottom': 0.355, 'bottom_clear': True, 'score': 7}) ทวี ยันคดีลอบยิง กมลศักดิ์ ไม่ใช่เรื่องส่วนตัว ชี้
-  ฝากระบบ X หาภาพแทน: ทวี ยันคดีลอบยิง กมลศักดิ์ ไม่ใช่เรื่องส่วนตัว ชี้ยุติธรรมต้
-  ฝากระบบ X หาภาพแทน: ไม่ติดใจ!"ศุภจี"รับคำขอโทษ"อภิชาติ"กดโหวตไม่ทัน สั่งน้ำบ๊วยก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.87, 0.09], 'main_face_x': [0.41, 0.63], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.53, 'bottom_clear': False, 'score': 4}) นางบี ร่ำไห้ปีนี้ขาดทุนไป 28 ล้านกับติ๊กต็อก เสียใ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.02, 0.07], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.07], 'face_bottom': 0.09, 'bottom_clear': True, 'score': 3}) นางบี ร่ำไห้ปีนี้ขาดทุนไป 28 ล้านกับติ๊กต็อก เสียใ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.826, 0.033, 0.999, 0.155], 'main_face_x': [0.584, 0.819], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.871, 'bottom_clear': True, 'score': 7}) “สุชาติ” สั่ง ฉก.ทส. เปิดปฏิบัติการ 5 ชุด ลุยตรวจ 
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.92], 'face_bottom': 0.69, 'bottom_clear': True, 'score': 9}) “สุชาติ” สั่ง ฉก.ทส. เปิดปฏิบัติการ 5 ชุด ลุยตรวจ 
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.38], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.9, 'bottom_clear': True, 'score': 6}) “สุชาติ” สั่ง ฉก.ทส. เปิดปฏิบัติการ 5 ชุด ลุยตรวจ 
-  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.05, 0.983, 0.169], 'main_face_x': [0.92, 0.98], 'head_cut': False, 'collage': False, 'people_x': [0.41, 0.99], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) รับมือ PM 2.5 ‘อิทธิพล’ สั่งเข้มกวดขัน รถควันดำ-โร
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.84], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) รับมือ PM 2.5 ‘อิทธิพล’ สั่งเข้มกวดขัน รถควันดำ-โร
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 5 (สำรอง 0)
-
-[1] ข่าวสด: ชาดาไม่เกี่ยว! อนุทิน คอนเฟิร์มหลังถูกโยงลอบยิงสส.กมลศักดิ์ ก่อนเข้าประชุมภท.
-  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 503: {
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: HTTPSConnectionPool(host='generativelanguage.googleapis.com')
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: HTTPSConnectionPool(host='generativelanguage.googleapis.com')
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 503: {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[2] เดลินิวส์: ‘สุรเดช’ แนะจบซักฟอกใช้กลไกอิสระลุยปมทุจริต ชูสภาทำงานสร้างสรรค์ช่วยคนเดือดร้อน
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1673131740382658
-  ✓ โพสต์แล้ว id=533904023765526_1017920738053031
-
-[3] ข่าวสด: “สุชาติ” สั่ง ฉก.ทส. เปิดปฏิบัติการ 5 ชุด ลุยตรวจ 160 โรงงานปราจีนฯ ภายใน 60 วัน พบเศษสายไฟลอกแยกทองแดง เร่งขยายผล
-  ตั้งเวลาโพสต์ 15:30
-  ✓ ลงสตอรี่แล้ว id=908062549035989
-  ✓ โพสต์แล้ว id=1017921608052944
-
-[4] ข่าวสด: บุกจับ ไอ้อิคคิว อดีตนักมวยคลั่ง จี้สาว17 ไปขังที่บ้านของตัวเองหวังย่ำยี พบประวัติไม่ธรรมดา
-  ตั้งเวลาโพสต์ 15:41
-  ✓ ลงสตอรี่แล้ว id=41738834169048904
-  ✓ โพสต์แล้ว id=1017921904719581
-
-[5] เดลินิวส์: รับมือ PM 2.5 ‘อิทธิพล’ สั่งเข้มกวดขัน รถควันดำ-โรงงานปล่อยมลพิษ-ลักลอบเผา
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 15:52
-  ✓ ลงสตอรี่แล้ว id=2308819486398527
-  ✓ โพสต์แล้ว id=1017922244719547
+    "message": "This model is currently experiencing hig) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 24 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 18/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Mourinho (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+บนเพจวันนี้มีแล้ว 20/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 5)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 5)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-praise-mbappe-arsenal) Mourinho hails special Mbappe after Real star leaves Arsenal
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher hace sangre en el Arsenal por el golazo de Mbappé 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Jude Bellingham Says Mourinho Has Made His Game 'Really Comp
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) เอ็มบัปเป้ พูดตรงๆจังหวะกระชากหนี คอนซ่า ไปยิงพา เรอัลมาดริด
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Jamie Carragher slams ‘madness’ of Arsenal tactics after Cha
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) How magical Kylian Mbappe bamboozled Arsenal with Jose Mouri
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Arsenal’s Gabriel Magalhaes criticised for Real Madrid’s sec
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) Mbappe and Mourinho steal the show as Real stuns Gunners
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) How magical Kylian Mbappe bamboozled Arsenal with Jose Mouri
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) Arsenal – Real Madrid: Mourinho’s Men Roll Back the Years (2
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) ยิงสนั่นครึ่งแรก! เอ็มบัปเปทาบสถิติโรนัลโด พา เรอัล มาดริด บ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho returns to haunt Arsenal as unlikely renaissance re
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) “They Didn’t Respect the Opposition”: Jamie Carragher Brutal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) Laporta mocks Mourinho and Real Madrid accusations: "They're
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher: Arsenal fans will say for years that they saw Mba
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Video: Henry tries to catch him out on air, but Bellingham c
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Thierry Henry slams Gabriel Magalhães and two other Arsenal 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Madrid asumirá la autorización de los conciertos del Bernabé
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Mbappe proves he is still 'king of Europe' with 'magic' disp
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Bellingham, el primero en ofrecerse a Mou y el último en dej
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Kylian Mbappe's cheeky response after Arsenal legend Thierry
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) "They didn’t respect who they were playing against" - Jamie 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-praise-mbappe-arsenal) Mourinho hails 'special' Mbappé after Real star leaves Arsen
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) 'We knew how to exploit their DNA' - how Mourinho undid Arse
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Ezri Konsa was let down against Mbappe - Micah Richards defe
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Is Fede Valverde injured? Real Madrid awaiting update after 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius y su futuro en el Real Madrid, en el aire
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius-PSG, como anillo al dedo
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) เรอัลมาดริด ว่าไง วินิซิอุส ตัดสินใจแล้วหลังมีข่าวกับ อาร์เซ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Alan Shearer predicts Mikel Arteta change after Arsenal star
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Real Madrid’s Champions League win at Arsenal proves Jose Mo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-post-match-arsenal) Here is what football legends had to say about Real Madrid’s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) 'I used to watch Titi from the stands!' - Kylian Mbappe shar
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) Arsenal don’t look like Arsenal. Their defence was torn apar
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-round-of-16-champions-league) La confirmación del Madrid en el Emirates
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: stats-arsenal-madrid-ucl) La confirmación del Madrid en el Emirates
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Mourinho apologises to the Brazilian: Real Madrid decide the
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) What Mourinho told Real Madrid players before the Arsenal ga
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Has Mourinho CRACKED THE CODE to this Real Madrid squad? - M
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-team-bus-accident-london) ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแรมดังสนั่น
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Jamie Carragher tears into ‘Ridiculous’ Arsenal tactics as K
-  รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Henry slams Arsenal defenders after Real Madrid ex + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-tactics-arsenal): "They didn’t respect who they were playing against + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (mbappe-henry-tribute-arsenal): "What a Player!" – Rio Ferdinand, Jack Grealish &  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (tchouameni-liverpool-transfer): "The best decision of my life" - Real Madrid star  + อีก 3 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 18/60 ข่าว (เกณฑ์ 4/10)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho takes a shot at LaLiga refereeing after Real M
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: tchouameni-post-match-arsenal-madrid) “It Was The Best Choice Of My Life”, Says Aurélien Tchouamén
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Jose Mourinho Drops Shocking La Liga Claim After Arsenal Win
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) News | Jose Mourinho says Real Madrid exploited Arsenal's we
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-reaction-arsenal-madrid) What has happened to Arsenal? Real Madrid expose alarming cr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Shades of Jose Mourinho’s Chelsea in Real Madrid’s takedown 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Real thrive without Vinicius as Mourinho faces awkward selec
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Real Madrid Champions League hero forced to deny hit-and-run
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: tchouameni-post-match-arsenal-madrid) "The best decision of my life" - Real Madrid star admits he 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Real Madrid Forward Kylian Mbappe Says He Wants to Inspire N
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho's Real Madrid Must 'Speak on the Pitch' in Liga Bat
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-reaction-arsenal-madrid) Alan Shearer predicts Mikel Arteta change after Arsenal star
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho's Real Madrid must 'speak on the pitch' in Liga bat
+  รวมเป็นโพสต์เดียว (guti-criticism-mourinho-referees): Real Madrid legend embarrasses Mourinho: referees  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Henry slams Arsenal defenders after Real Madrid ex + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (real-madrid-osasuna-preview): Real Madrid vs Osasuna LaLiga preview: Mourinho’s  + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Real Madrid legend embarrasses Mourinho: referees are no scapegoat for
   9/10 Henry slams Arsenal defenders after Real Madrid expose defensive weakn
-  9/10 "They didn’t respect who they were playing against" - Jamie Carragher 
-  9/10 "What a Player!" – Rio Ferdinand, Jack Grealish & Spanish Press Hail A
-  8/10 Is Fede Valverde injured? Real Madrid awaiting update after Arsenal ga
-  8/10 "The best decision of my life" - Real Madrid star admits he rejected c
-  ใช้ข่าวเดียวกันจาก TEAMtalk แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.07, 0.26], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) Chelsea, Man Utd offered surprise chance to sign s
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.05, 0.95], 'head_cut': False, 'collage': True, 'people_x': [0.01, 0.99], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) Chelsea, Man Utd offered surprise chance to sign s
-  ฝากระบบ X หาภาพแทน: "They didn’t respect who they were playing against" - Jamie 
-  ใช้ข่าวเดียวกันจาก TEAMtalk แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.83], 'head_cut': False, 'collage': True, 'people_x': [0.11, 1.0], 'face_bottom': 0.97, 'bottom_clear': False, 'score': 6}) Vinicius Junior reacts to Arsenal fan telling him 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.38, 0.81], 'head_cut': False, 'collage': True, 'people_x': [0.11, 0.99], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 3}) Vinicius Junior reacts to Arsenal fan telling him 
-  ฝากระบบ X หาภาพแทน: Is Fede Valverde injured? Real Madrid awaiting update after 
-  ฝากระบบ X หาภาพแทน: "The best decision of my life" - Real Madrid star admits he 
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.48], 'head_cut': False, 'collage': True, 'people_x': [0.12, 0.89], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 9}) Arsenal now ready to sign Vinicius Junior from Rea
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.46], 'head_cut': False, 'collage': True, 'people_x': [0.12, 0.91], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) Arsenal now ready to sign Vinicius Junior from Rea
-  ฝากระบบ X หาภาพแทน: Arsenal now ready to sign Vinicius Junior from Real Madrid a
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.65, 0.9], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.9], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) La gesta del Real Madrid en el Emirates no favorec
-  ฝากระบบ X หาภาพแทน: La gesta del Real Madrid en el Emirates no favorece a Vinici
-  ฝากระบบ X หาภาพแทน: Mbappé on Ballon d'Or: “Kane deserves it, I would have too”
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.47], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.92], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
+  9/10 Video: Henry tries to catch him out on air, but Bellingham cleverly es
+  8/10 Vinicius Junior scoring record against Osasuna boosts Real Madrid boss
+  7/10 เรอัล มาดริด เสมอ แอธเลติก บิลเบา 1-1 ตามจ่าฝูงห่าง 8 แต้ม
+  ฝากระบบ X หาภาพแทน: Real Madrid legend embarrasses Mourinho: referees are no sca
+  ฝากระบบ X หาภาพแทน: Video: Henry tries to catch him out on air, but Bellingham c
+  ฝากระบบ X หาภาพแทน: Vinicius Junior scoring record against Osasuna boosts Real M
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.91], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.32, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.78], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) ‘I’m so proud’ – Wholesome moment Jose Mourinho gi
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.98], 'face_bottom': 0.76, 'bottom_clear': False, 'score': 4}) Roberto Gómez: "¿Debería dimitir por haber renovad
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.48-0.57)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.852, 0.237, 0.917], 'main_face_x': [0.0, 0.46], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 1.0, 'bottom_clear': False, 'score': 6}) 'We knew how to exploit their DNA' - how Mourinho 
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 0.5], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 1.0, 'bottom_clear': False, 'score': 6}) 'We knew how to exploit their DNA' - how Mourinho 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.52], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) 'We knew how to exploit their DNA' - how Mourinho 
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 7}) 'We knew how to exploit their DNA' - how Mourinho 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.31, 0.1], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.99], 'face_bottom': 0.8, 'bottom_clear': True, 'score': 4}) 'We knew how to exploit their DNA' - how Mourinho 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.6, 0.73], 'face_bottom': 0.32, 'bottom_clear': True, 'score': 4}) Joselu desmiente su implicación en un atropello co
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.57)
-ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.04, 0.26], 'head_cut': False, 'collage': True, 'people_x': [0.01, 0.99], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) Chelsea, Man Utd offered surprise chance to sign s
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.05, 0.32], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Chelsea, Man Utd offered surprise chance to sign s
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.63, 0.91, 0.73, 0.95], 'main_face_x': [0.6, 0.8], 'head_cut': False, 'collage': True, 'people_x': [0.43, 0.97], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) Arsenal files: Barcelona join transfer battle for 
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.69-0.84)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.20-0.43)
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] Marca: Roberto Gómez: "¿Debería dimitir por haber renovado seis años a Vinicius?"
+[1] Marca: Raúl Varela reivindica a Manuel Pellegrini: "Ha triunfado a pesar del Real Madrid"
   ถอดชื่อไทยใหม่ 5 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1708875197583396
-  ✓ โพสต์แล้ว id=498481313357999_122212437608769030
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[2] Marca: Joselu desmiente su implicación en un atropello con fuga en Alcorcón: "No estuve en el lugar de los hechos"
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AzQZesMItpd2IdLOI8eXxI)
-  ตั้งเวลาโพสต์ 15:34
-  ✓ ลงสตอรี่แล้ว id=1153958114057090
-  ✓ โพสต์แล้ว id=498481313357999_122212438172769030
+[2] Marca: David Sánchez desea una final de Champions entre Barcelona y Real Madrid: "Anulas las 15 del Madrid"
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1176729218150047
+  ✓ โพสต์แล้ว id=498481313357999_122212443758769030

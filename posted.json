@@ -287,20 +287,18 @@
 "533904023765526|CBMiXkFVX3lxTE93N1VPeWtHOEV4c3ByVkdQdktoMXhCU25JNE1xT0xnZktHaXBVcjFvSHN1Y1hTdlhHek83bElKRW9ZUmlHSEZBRm5EQzRNdFFxaXlYSERub1R2SHBMcEE",
 "533904023765526|CBMiW0FVX3lxTE9VOGtrMzE5Ty1wUGNmUUhlZUlpNXdxVDJTb2dEM0FxV21WQjZsM1A4YXR1N1BGakZqakQ3b29ld0FkMkNSOXNlQXdmc0FHa3VCdkxuRkhmSDczeG8",
 "533904023765526|https://www.thaipost.net/?p=1126131",
-"533904023765526|https://www.thairath.co.th/news/politic/2977657"
+"533904023765526|https://www.thairath.co.th/news/politic/2977657",
+"533904023765526|https://www.matichon.co.th/?p=6010334",
+"533904023765526|https://www.matichon.co.th/?p=6010388"
 ],
 "daily": {
 "2026-12-11": {
 "498481313357999": 3,
-"533904023765526": 6
+"533904023765526": 8
 }
 },
 "stories": {
 "533904023765526": {
-"sutin-parliament-defense": {
-"ts": 1796829646.3393705,
-"title": "รมว.กลาโหม โต้รบไร้แผน ชี้ชายแดนเปราะบาง ลั่นรับไม่ได้ถูกกล่าวหายิงพวกเดียวกันเอง"
-},
 "oil-price-today": {
 "ts": 1796865499.6951988,
 "title": "ราคาน้ำมันวันนี้ (10 ธ.ค. 69) เช็กราคาดีเซล-แก๊สโซฮอล์ล่าสุด"
@@ -372,6 +370,14 @@
 "utnt-withdraw-government": {
 "ts": 1796959144.5960984,
 "title": "‘รวมไทยสร้างชาติ’ ถอนตัว ‘ร่วมรัฐบาลอนุทิน’ ก่อนโหวตอภิปรายไม่ไว้วางใจ"
+},
+"chuan-nattaphong-post-debate-thank": {
+"ts": 1796962760.3373444,
+"title": "เท้ง-ไหม ขอบคุณลูกพรรค ร่วมศึกซักฟอก 4 วันรวด แม้ล้มรบ.ไม่ได้ แต่นอกสภาเปลี่ยนแน่ ลั่นมีข้อมูลใหม่ เ"
+},
+"a-supachai-aum-patchrapa": {
+"ts": 1796962815.3491647,
+"title": "‘เอ ศุภชัย’ เผยเปย์ ‘อั้ม’ 2.5 แสนวันเกิด ลั่นถ้าแต่งงานให้หลักล้าน-เตรียมส่งอาหารไทยบุกยุโรป"
 }
 },
 "498481313357999": {

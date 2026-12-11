@@ -44,6 +44,8 @@ pages:
     # คัดข่าว: AI ให้คะแนนพาดหัว 1-10 ข่าวที่ต่ำกว่า min_interest ไม่โพสต์
     min_interest: 6
     interest_focus: >
+      (ผู้ใช้สั่ง 2026-12-11: ช่วงนี้การเมืองกำลังเดือด ให้ข่าวการเมืองเป็นข่าวหลักของเพจ ข่าวการเมืองที่มีประเด็น
+      เช่น ผลโหวต ศึกซักฟอก นายกฯ/รัฐมนตรีถูกถล่ม ฝ่ายค้านแฉ ตอบโต้กัน พรรคแตก ยุบสภา ให้คะแนน 8-10)
       (ผู้ใช้สั่ง 2026-12-10: เอาเฉพาะข่าวที่คนสนใจเยอะ ข่าวทั่วไปไม่ต้องโพสต์ เปลืองโควต้า ให้คะแนนข่าวธรรมดาไม่เกิน 5)
       ข่าวดราม่า ข่าวไวรัลที่คนพูดถึงทั้งโซเชียล ข่าวการเมืองที่มีการปะทะ โต้เถียง ตอบโต้กันระหว่างฝ่ายค้านกับฝ่ายรัฐบาล
       หรือระหว่างนักการเมือง ข่าวอื้อฉาว ทุจริต แฉ ข่าวคดีดัง อาชญากรรมที่สังคมจับตา ข่าวคนดัง/ดารามีประเด็น
@@ -80,6 +82,12 @@ pages:
       - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/news.social.xml" }
       - { name: ไทยรัฐ, url: "https://www.thairath.co.th/rss/entertain" }
       - { name: เดลินิวส์, url: "https://www.dailynews.co.th/news/feed/" }
+      # ข่าวการเมือง ลิงก์ตรงมีภาพ (ผู้ใช้สั่ง 2026-12-11: เน้นข่าวการเมือง การเมืองกำลังเดือด)
+      - { name: มติชน, url: "https://www.matichon.co.th/politics/feed" }
+      - { name: ข่าวสด, url: "https://www.khaosod.co.th/politics/feed" }
+      - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/news.politic.xml" }
+      - { name: THE STANDARD, url: "https://thestandard.co/category/news/politics/feed/" }
+      - { name: ประชาชาติธุรกิจ, url: "https://www.prachachat.net/politics/feed" }
       - { name: ไทยรัฐ, google: "site:thairath.co.th" }
       - { name: อมรินทร์ทีวี, google: "site:amarintv.com" }
       - { name: PPTV, google: "site:pptvhd36.com" }

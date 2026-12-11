@@ -2,83 +2,104 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 7/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 4
+บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 4
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: มติชน (502 Server Error: Bad Gateway for url: https://www.matichon.co.th/entertainment/feed)
+[!] ดึงข่าวไม่ได้: มติชน (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out. (read timeout=20))
+[!] ดึงข่าวไม่ได้: มติชน (502 Server Error: Bad Gateway for url: https://www.matichon.co.th/region/feed)
+[!] ดึงข่าวไม่ได้: มติชน (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out. (read timeout=20))
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) ป๊อบ สุดเศร้าบอกลาคุณแม่ เมื่อเช้ายังนอนคุยกันอยู่เลย คารีสา
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) บินมาเก้อ! นักท่องเที่ยวอินเดียกว่า 20 ราย ถูกหลอกขายบัตร To
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jompalang-dsi) DSI ค้น 3 พื้นที่เป้าหมาย บ.ไม้เรียวแม่ ขยายผลเส้นเงินโยง มู
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chaichanak-th-ai-passport) ไอซ์ ส่งท้ายซักฟอกถลกเดือดTH-AI จัดหนัก ‘ไชยชนก’ ชี้เจอพิรุธ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chaichanak-th-ai-passport) เดลินิวส์ 11 ธ.ค.รักชนกอัดยับไชยชนก 1.6พันล้านหาย โต้เดือดกล
+[!] ดึงข่าวไม่ได้: Thai PBS (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) เดือด ! ศึกซักฟอก 18 รมต.วันสุดท้าย
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ปิดฉากซักฟอก 4 วัน สะพัด! เสียงหนุนไว้วางใจ ‘อนุทิน-รมต.ภท.’
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) “อนุทิน” ปิดศึกซักฟอก ยันไร้ระบอบสีน้ำเงิน “เท้ง” ซัด "ระบอบ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: glatham-withdraw-no-confidence) เช็กเสียงก่อนโหวต! ‘กล้าธรรม’ จ่อหนุน 18 รมต. จับตา 2 สส.ประ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) รัฐบาลเย้ยฝ่ายค้าน ผิดหวังแทนปชช. ไร้ข้อมูลเด็ดซักฟอก วนเรื่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: glatham-withdraw-no-confidence) เสียงรัฐบาลโหวตอภิปรายไม่ไว้วางใจผ่านฉลุย พรรคกล้าธรรมส่งสัญ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) ‘นายกรัฐมนตรี’มั่นใจเสียงพรรคร่วมรัฐบาล ให้ฝ่ายค้าน 0 คะแนน 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: siripong-meenchayanant-dispute) จักรวาลด้อมส้ม ย้อนเกล็ด ไอซ์ แฉ สก.พรรคส้ม เสี่ยงหลุดตำแหน่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dem-parliament-debate-dispute) ‘กล้าธรรม’ เล่นเลห์! ไม่ตรงไปตรงมา ไร้มารยาทการเมือง
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) นักท่องเที่ยวอินเดียกว่า 20 ราย ถูกหลอกขายบัตร Tomorrowland
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) บินมาเก้อ! นักท่องเที่ยวอินเดียกว่า 20 ราย ถูกหลอกขายบัตร To
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oil-price-today) ราคาน้ำมันวันนี้ (11 ธ.ค. 69) เช็กราคาดีเซล-แก๊สโซฮอล์ล่าสุด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oil-price-today) ราคาน้ำมันวันนี้ 11/12/69 ล่าสุดน้ำมัน "เบนซิน-ดีเซล-แก๊สโซฮ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-7) ป๊อบ สุดเศร้าบอกลาคุณแม่ เมื่อเช้ายังนอนคุยกันอยู่เลย คารีสา
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: dem-parliament-debate-dispute) ‘แม่ยกปชป.’ ฟาดกลับ ‘นางแบก-ติ่งหนู’ ให้ร้าย ‘มาร์ค’ แจงความ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) สภาอิสราเอลรับรอง “ไอเซนคอต” นั่งนายกรัฐมนตรี “เนทันยาฮู” ลั
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) สภาโหวตเป็นทางการ! กาดี ไอเซนคอต นายกรัฐมนตรีคนใหม่ของอิสราเ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) กาดี ไอเซนคอต สาบานตนเป็นนายกรัฐมนตรีอิสราเอล โค่นอำนาจเนทัน
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
-  7/10 ดราม่าเดือด! “แอ๊ด คาราบาว” โพสต์ฉุนสั่งถั่วได้แอปเปิ้ล ด้านแม่ค้าดังแ
-  7/10 “ชัยชนะ” แฉปมที่ดินป่าชุมพร-ระนอง 1,300 ไร่ จี้สอบออก น.ส.3 ก. ชี้นายต
-  7/10 “อนุทิน” สวนฝ่ายค้านปมที่ดินบุรีรัมย์ ลั่น “คนจริงไม่พูดมาก” หลังกล่าว
-  6/10 ทรัมป์ชงแก้กฎหมาย ดันโทษหนักเยาวชนก่ออาชญากรรมร้ายแรงแบบผู้ใหญ่
-  6/10 นักวิชาการฟันธง! ‘ปรับ ครม.’ ต้นปีหน้า ‘อนุทิน’ ตกรางวัล ‘ธรรมนัส-กธ.’
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.846], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 6}) นักวิชาการฟันธง! ‘ปรับ ครม.’ ต้นปีหน้า ‘อนุทิน’ ตก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.054, 0.985, 0.978], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.781, 0.865], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ระทึก! เพลิงไหม้ลานคัดแยกของเก่าอยุธยา ไฟลุกโหมกอง
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) สิ่งที่จดจำได้ จากอภิปรายไม่ไว้วางใจ
+  รวมเป็นโพสต์เดียว (supreme-court-president-anti-corruption): **ความหวังคนไทย! ประธานศาลฎีกาเพิ่มมาตรการเอาผิดคน + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (netanyahu-israel-pm-change): ไอเซนคอตโค่นเนทันยาฮู หลังกุมอำนาจกว่า 19 ปี ทรัมป + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (weather-warning-dec-2026): อุตุฯเตือนฉบับ 8 ไทยตอนบนฝนคะนอง-ลมแรง จับตาใต้ฝนห + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (karissa-wedding): งานหมั้น "คารีสา-เคน" เข้าพิธีบายศรีสู่ขวัญแบบอีสา + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 6/10)
+  8/10 **ความหวังคนไทย! ประธานศาลฎีกาเพิ่มมาตรการเอาผิดคนโกง เปิดทางประชาชนร่
+  8/10 **อึ้ง! ธนบดีแฉ สื่อบางรายยอมขายอุดมการณ์ แลกเงินหลักล้าน จากปกป้องชาต
+  6/10 คนร้ายรัว 4 นัดกลางป่า โยงปมยาเสพติด
+  6/10 ไอเซนคอตโค่นเนทันยาฮู หลังกุมอำนาจกว่า 19 ปี ทรัมป์ยกหูยินดีทันที
+  6/10 ลาวลุยปราบสแกมเมอร์สามเหลี่ยมทองคำไม่หยุด ล่าสุดจับเพิ่ม-พบสร้างห้องลั
+  ใช้ข่าวเดียวกันจาก ไทยโพสต์ แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.643, 0.033, 0.985, 0.138], 'main_face_x': [0.134, 0.334], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.978], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 4}) ไอเซนคอตโค่นเนทันยาฮู หลังกุมอำนาจกว่า 19 ปี ทรัมป
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.108, 0.963, 0.174], 'main_face_x': [0.297, 0.658], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.999, 'bottom_clear': True, 'score': 8}) สภาอิสราเอลรับรอง “ไอเซนคอต” นั่งนายกรัฐมนตรี “เนท
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.908, 0.72, 0.978, 0.985], 'main_face_x': [0.422, 0.542], 'head_cut': False, 'collage': False, 'people_x': [0.37, 0.725], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) สภาอิสราเอลรับรอง “ไอเซนคอต” นั่งนายกรัฐมนตรี “เนท
+  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์ แทน
+ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] เดลินิวส์: ทรัมป์ชงแก้กฎหมาย ดันโทษหนักเยาวชนก่ออาชญากรรมร้ายแรงแบบผู้ใหญ่
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1017601284751643
+[1] ไทยโพสต์: เจาะลึก ‘คำแนะนำประธานศาลฎีกาฯ’ ปลดล็อกพลังปชช.สู้โกง เปิดทางผู้เสียหายฟ้องคดีทุจริต
+  ✓ โพสต์แล้ว id=533904023765526_1017640951414343
 
-[2] เดลินิวส์: ระทึก! เพลิงไหม้ลานคัดแยกของเก่าอยุธยา ไฟลุกโหมกองวัสดุ 1 ไร่ ควันดำพวยพุ่ง
-  ตั้งเวลาโพสต์ 07:29
-  ✓ โพสต์แล้ว id=1017601581418280
+[2] ไทยโพสต์: สภาโหวตเป็นทางการ! กาดี ไอเซนคอต นายกรัฐมนตรีคนใหม่ของอิสราเอล
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ตั้งเวลาโพสต์ 08:30
+  ✓ โพสต์แล้ว id=1017641078080997
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~14 โพสต์ → รอบนี้โพสต์ 7
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 5
+[!] ดึงข่าวไม่ได้: Leyendas (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Mbappe and Mourinho steal the show as Real stuns Gunners
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) Thierry Henry fumes at Arsenal's defensive horror show, sing
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Thierry Henry slams Gabriel Magalhães and two other Arsenal 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) “Jose Mourinho is behind my overall game improvement”- Jude 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-build-up-arsenal) Mourinho returns to haunt Arsenal as unlikely renaissance re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal 2-4 Real Madrid: Kylian Mbappe stars as Jose Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Mourinho returns to haunt Arsenal as unlikely renaissance re
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Jamie Carragher slams ‘madness’ of Arsenal tactics after Cha
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Mbappe and Mourinho steal the show as Real stuns Gunners
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho issues verdict after ‘not normal’ Real Madrid win v
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Jose Mourinho’s Arsenal decisions spoke volumes about Vinici
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-under-mourinho-tactical-analysis) How magical Kylian Mbappe bamboozled Arsenal with Jose Mouri
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Mourinho apologises to the Brazilian: Real Madrid decide the
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) Henry slams Arsenal defenders after Real Madrid expose defen
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Alan Shearer predicts Mikel Arteta change after Arsenal star
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Video: Henry tries to catch him out on air, but Bellingham c
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) "They didn’t respect who they were playing against" - Jamie 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) How magical Kylian Mbappe bamboozled Arsenal with Jose Mouri
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Arsenal – Real Madrid: Mourinho’s Men Roll Back the Years (2
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-champions-league-record-messi-ronaldo) ยิงสนั่นครึ่งแรก! เอ็มบัปเปทาบสถิติโรนัลโด พา เรอัล มาดริด บ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) "Al Atleti le falta en ataque lo que le sobra a Mou contra l
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) “They Didn’t Respect the Opposition”: Jamie Carragher Brutal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) Laporta mocks Mourinho and Real Madrid accusations: "They're
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Shades of Jose Mourinho’s Chelsea in Real Madrid’s takedown 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) "They didn’t respect who they were playing against" - Jamie 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) 'We knew how to exploit their DNA' - how Mourinho undid Arse
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Arsenal 2-4 Real Madrid: Jose Mourinho says his team exploit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Madrid asumirá la autorización de los conciertos del Bernabé
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mbappe proves he is still 'king of Europe' with 'magic' disp
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Real Madrid’s Champions League win at Arsenal proves Jose Mo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-performance-arsenal-madrid) Mbappe proves he is still 'king of Europe' with 'magic' disp
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) Mourinho: ‘We Knew How to Exploit Arsenal’s DNA’
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Mourinho explains why Vinícius stayed on the bench
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Arsenal: Romano reveals Real Madrid internal ‘clear message’
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-real-madrid-ucl-match-result) Mourinho's Real Madrid Must 'Speak on the Pitch' in Liga Bat
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Laporta mocks Mourinho and Real Madrid accusations: "They're
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-reaction-arsenal-madrid) Carragher: Arsenal fans will say for years that they saw Mba
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) What has happened to Arsenal? Real Madrid expose alarming cr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Shades of Jose Mourinho’s Chelsea in Real Madrid’s takedown 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) Vinicius Junior scoring record against Osasuna boosts Real M
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-benches-vinicius-arsenal) News | Jose Mourinho says Real Madrid exploited Arsenal's we
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-round-of-16-champions-league) La confirmación del Madrid en el Emirates
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-team-bus-accident-london) ยิงสนั่นครึ่งแรก! เอ็มบัปเปทาบสถิติโรนัลโด พา เรอัล มาดริด บ
-  รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Arsenal – Real Madrid: Mourinho’s Men Roll Back th + อีก 8 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-laliga-referees-complaint): ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแร + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-tactics-pre-arsenal): What Mourinho told Real Madrid players before the  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 4/10)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-match-arsenal-madrid) News | Jose Mourinho says Real Madrid exploited Arsenal's we
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Jamie Carragher tears into ‘Ridiculous’ Arsenal tactics as K
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Mourinho apologises to the Brazilian: Real Madrid decide the
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-team-bus-accident-london) ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแรมดังสนั่น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher: Arsenal fans will say for years that they saw Mba
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arteta-reaction-arsenal-madrid) What has happened to Arsenal? Real Madrid expose alarming cr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Mourinho explains why Vinícius stayed on the bench
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Bellingham, el primero en ofrecerse a Mou y el último en dej
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: athletic-bilbao-real-madrid-dispute) เรอัล มาดริด เสมอ แอธเลติก บิลเบา 1-1 ตามจ่าฝูงห่าง 8 แต้ม
+  รวมเป็นโพสต์เดียว (henry-analysis-arsenal-madrid): Henry slams Arsenal defenders after Real Madrid ex + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-laliga-referee-rant): Jose Mourinho takes a shot at LaLiga refereeing af + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (henry-arteta-arsenal-controversy): 'I don't know why he came off!' - Thierry Henry sl + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-liga-presser): Mourinho's Real Madrid Must 'Speak on the Pitch' i + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-vinicius-tactical-dilemma): Vinicius Junior scoring record against Osasuna boo + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
   9/10 Guti Hits Out at Mourinho Over Refereeing Complaints: "It's an Excuse"
-  9/10 Arsenal – Real Madrid: Mourinho’s Men Roll Back the Years (2-4)
-  9/10 ระทึกที่ลอนดอน! รถบัส เรอัล มาดริด ถอยชนกำแพงโรงแรมดังสนั่น
-  8/10 What Mourinho told Real Madrid players before the Arsenal game
-  8/10 Jose Mourinho takes a shot at LaLiga refereeing after Real Madrid’s pe
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.17, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.92], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 9}) "Al Atleti le falta en ataque lo que le sobra a Mo
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.91], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) "Al Atleti le falta en ataque lo que le sobra a Mo
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  9/10 Henry slams Arsenal defenders after Real Madrid expose defensive weakn
+  9/10 Jose Mourinho takes a shot at LaLiga refereeing after Real Madrid’s pe
+  9/10 Video: Henry tries to catch him out on air, but Bellingham cleverly es
+  9/10 'I don't know why he came off!' - Thierry Henry slams Mikel Arteta's b
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.56], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.85], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 6}) Arsenal: Romano reveals Real Madrid internal ‘clea
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.24, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.83], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Arsenal: Romano reveals Real Madrid internal ‘clea
+  ฝากระบบ X หาภาพแทน: Arsenal: Romano reveals Real Madrid internal ‘clear message’
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.43, 0.98], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Arsenal files: Barcelona join transfer battle for 
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)

@@ -360,20 +360,22 @@
 "533904023765526|https://www.khaosod.co.th/?p=10500535",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261752/vinicius-queda-verano.html",
 "498481313357999|https://www.marca.com/en/football/transfer-market/2026/12/11/michael-olise-considers-the-psg-option-before-moving-to-real-madrid-with-kylian-mbappe.html",
-"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261783/lille-rival-real-madrid-youth-league.html"
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261783/lille-rival-real-madrid-youth-league.html",
+"533904023765526|https://www.matichon.co.th/?p=6011498",
+"533904023765526|https://www.khaosod.co.th/?p=10500572",
+"533904023765526|https://www.khaosod.co.th/?p=10500566",
+"498481313357999|https://www.managingmadrid.com/?p=116587",
+"498481313357999|CBMi0wFBVV95cUxOQkdrWDdKYXJKMC1UX05jRjZ1R0E1bGNUR0RRa1dCTkFhOHFPbDBvek1mZ0NVVFh4YU00YTB3OE9jMkY4ZUxuaXRlVHNkdHp5MG5pbzRLd1VhVlRBeV81WXNZMGVvaXBzOHowUFhRb2l4QzZlZlplVGdoUTZORVI0MnA2UWVjQzZOUjUxZzJHRUFlWkdCeUp1d19ZaG40WGZkR2dTcldPcmliTzhET0tqS3dFekdWQ1ptZkYwb0sxM1kyWFNhSGlxWFJFYXp5Zjk0czc0",
+"498481313357999|CBMiyAFBVV95cUxQY2pVNTZCU0d5eTNiWFQxUS00cng2em5iWXNxVTNmcGdEcmNZcG5uOEY4Z2pVWGVfNWlNTGprZm5jVHFxS2JXdFppNnV5QWRza3NXZndZV21kU0NfWVVJRFduOXRIVTlvblUtZ3JpOG15ZHNnaTlsYnpYSlNEdEFXWTQ2cElyQ29tVnJiWmE5cWhmTUk1YVdGazV2MU1HMnpGNnZWZXR6ZDkzMUM2eU15LXNIRHRHXzEwcTVSNWstdmhaZWprR3ozMNIByAFBVV95cUxQY2pVNTZCU0d5eTNiWFQxUS00cng2em5iWXNxVTNmcGdEcmNZcG5uOEY4Z2pVWGVfNWlNTGprZm5jVHFxS2JXdFppNnV5QWRza3NXZndZV21kU0NfWVVJRFduOXRIVTlvblUtZ3JpOG15ZHNnaTlsYnpYSlNEdEFXWTQ2cElyQ29tVnJiWmE5cWhmTUk1YVdGazV2MU1HMnpGNnZWZXR6ZDkzMUM2eU15LXNIRHRHXzEwcTVSNWstdmhaZWprR3ozMA"
 ],
 "daily": {
 "2026-12-11": {
-"498481313357999": 16,
-"533904023765526": 38
+"498481313357999": 17,
+"533904023765526": 41
 }
 },
 "stories": {
 "533904023765526": {
-"achariya-wife-arrest": {
-"ts": 1796869143.725742,
-"title": "บุกจับ ภรรยาของ อัจฉริยะ คาบ้าน หลังขยายผลเส้นเงินเว็บพนันมวย"
-},
 "glatham-withdraw-no-confidence": {
 "ts": 1796872714.1725752,
 "title": "‘กล้าธรรม’ ไม่ซักฟอกแล้ว! เก็บโควตา 2 ชั่วโมง จับตาลงมติพรุ่งนี้"
@@ -488,14 +490,6 @@
 }
 },
 "498481313357999": {
-"bernardo-silva-emirates-pique": {
-"ts": 1796872841.7623856,
-"title": "El pique de Bernardo Silva con la grada del Emirates que no se vio"
-},
-"stats-arsenal-madrid-ucl": {
-"ts": 1796872849.4589403,
-"title": "6 stats from Arsenal 2-4 Real Madrid"
-},
 "mbappe-champions-league-record-messi-ronaldo": {
 "ts": 1796879994.9571283,
 "title": "Mbappé rompe un récord goleador de Messi en Champions e iguala una marca de Cristiano en el Madrid"
@@ -551,6 +545,10 @@
 "arsenal-madrid-ucl-match-report": {
 "ts": 1796995510.124922,
 "title": "La confirmación del Madrid en el Emirates"
+},
+"rodrygo-training-december": {
+"ts": 1797002715.833372,
+"title": "Rodrygo completes part of Friday’s training session with Real Madrid squad"
 }
 }
 }

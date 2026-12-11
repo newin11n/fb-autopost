@@ -369,12 +369,12 @@
 "498481313357999|CBMiyAFBVV95cUxQY2pVNTZCU0d5eTNiWFQxUS00cng2em5iWXNxVTNmcGdEcmNZcG5uOEY4Z2pVWGVfNWlNTGprZm5jVHFxS2JXdFppNnV5QWRza3NXZndZV21kU0NfWVVJRFduOXRIVTlvblUtZ3JpOG15ZHNnaTlsYnpYSlNEdEFXWTQ2cElyQ29tVnJiWmE5cWhmTUk1YVdGazV2MU1HMnpGNnZWZXR6ZDkzMUM2eU15LXNIRHRHXzEwcTVSNWstdmhaZWprR3ozMNIByAFBVV95cUxQY2pVNTZCU0d5eTNiWFQxUS00cng2em5iWXNxVTNmcGdEcmNZcG5uOEY4Z2pVWGVfNWlNTGprZm5jVHFxS2JXdFppNnV5QWRza3NXZndZV21kU0NfWVVJRFduOXRIVTlvblUtZ3JpOG15ZHNnaTlsYnpYSlNEdEFXWTQ2cElyQ29tVnJiWmE5cWhmTUk1YVdGazV2MU1HMnpGNnZWZXR6ZDkzMUM2eU15LXNIRHRHXzEwcTVSNWstdmhaZWprR3ozMA",
 "533904023765526|https://www.khaosod.co.th/?p=10500633",
 "533904023765526|https://www.matichon.co.th/?p=6011476",
-"533904023765526|https://www.khaosod.co.th/?p=10500624"
+"533904023765526|https://www.khaosod.co.th/?p=10500624",
+"498481313357999|https://www.marca.com/radio/2026/12/11/mourinho-necesita-vinicius-ganar-titulos-simeone-julian.html"
 ],
 "daily": {
-"2026-12-11": {
-"498481313357999": 17,
-"533904023765526": 44
+"2026-12-12": {
+"498481313357999": 1
 }
 },
 "stories": {
@@ -552,6 +552,10 @@
 "rodrygo-training-december": {
 "ts": 1797002715.833372,
 "title": "Rodrygo completes part of Friday’s training session with Real Madrid squad"
+},
+"mourinho-comparison-vinicius-simeone": {
+"ts": 1797009605.3947396,
+"title": "\"Mourinho no necesita a Vinícius para ganar títulos, pero Simeone a Julián sí\""
 }
 }
 }

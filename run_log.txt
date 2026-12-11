@@ -2,63 +2,63 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 69/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 11
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: euchart-parliament-defense-toxic) สุชาติ สั่ง ฉก.ปราจีนบุรี ลุยตรวจ พบโลหะหนักปนเปื้อน โรงงานฟ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) หมายจับสากล! โอปป้าอยู่กับศพ อ้างเป็นสาวเกาหลี ขออาศัย-เสพยา
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chuan-nattaphong-post-debate-thank) อดีต สว.แนะฝ่ายค้านลุยฟ้อง รมต.มีมูลทุจริตหลังปิดศึกซักฟอก
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: euchart-parliament-defense-toxic) “สุชาติ” สั่งฉก.ปราจีนบุรี! ชุดที่ 4 ลุยตรวจ พบโลหะหนักปนเปื
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: euchart-parliament-defense-toxic) | ข่าวข้น คนข่าว | 11 ธ.ค. 69
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chuan-nattaphong-post-debate-thank) ใบเฟิร์น พิมพ์ชนก ชี้แจงแล้ว ปมแซวหมาก จนเกิดดราม่าสะเทือนโซ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-post-debate-interview) งานนี้เขมรคุยโม้อีกนาน! สนามบินนานาชาติเตโชติดอันดับ ‘สนามบิ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-50) สำนักงานศึกษาธิการจังหวัดสระแก้ว จัดกิจกรรมรวมพลังต่อต้านการ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) อาร์เตตา ยัน คอนซา ใจไม่เสียหลังถูก เอ็มบัปเป เผาเครื่อง – ไ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) อริ 2 สถาบันยกพวกนับสิบไล่ฟันกลางถนน เยาวชน 17 ถูกยิงดับเซ่น
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-25) “ทนายอั๋น” ทวง DSI คดีเขากระโดง 7 เดือน ไร้เลขสืบสวน | เข้มข
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) บุกจับวิศวกรรัสเซีย เปิดอู่ซ่อม-ชำแหละจยย. เกาะพะงัน รับรู้แ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: utnt-withdraw-government) โปรดเกล้าฯ เรียกคืนเครื่องราชอิสริยาภรณ์ อดีตข้าราชการศาลยุต
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-closing-debate) เขตคนอายุยืน “บลูโซน” เริ่มสั่นคลอน อาหารแปรรูปและวิถีเมืองบ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-post-debate-interview) ลาวปูพรมทลายแก๊งสแกมเมอร์สามเหลี่ยมทองคำ รวบ 2,328 ราย | เข้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-post-debate-interview) ประชุมพรรคภูมิใจไทย ยังไม่พูดคุย "ปรับครม.-ดึงกล้าธรรม" | เข
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: supamas-parliament-defense) ยิ่งดึกยิ่งคึกคัก! Tomorrowland Thailand คืนแรก แสง สี เสียง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: supamas-parliament-defense) สยองพัทยา ร่างสาวหมกคอนโด หนุ่มเกาหลีปีนห้องหนี ขับ BMW ชนรถ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: a-supachai-aum-patchrapa) เดือดกลางเมืองสมุทรสาคร สวมเสื้อพรางตัวยิงดับอริ ไม่ชัดปมสถา
-คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘ดีก็ว่าดี-ชั่วก็ว่าชั่ว’
-  9/10 Tomorrowland Thailand 2026 ปลุกท่องเที่ยวพัทยา คาดเงินหมุนเวียน 6,000 
-  8/10 หนุ่มใหญ่ ลักขโมยตัดสายไฟ พลาดท่าโดนไฟดูด ตกคลอง เสียชีวิต คีบตัดสายไฟ
-  8/10 ตร.ภาค 9 แจงคดีลอบยิง “สส.กมลศักดิ์” ยันไม่ตัดตอน! | เข้มข่าวค่ำ | 11 
-  8/10 รวบวิศวกรรัสเซีย ลอบเปิดอู่ซ่อม-ชำแหละจยย.เกาะพะงัน อ้างรู้ว่าผิดแต่เง
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.85], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 6}) ‘ดีก็ว่าดี-ชั่วก็ว่าชั่ว’
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.21, 0.85], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 6}) ‘ดีก็ว่าดี-ชั่วก็ว่าชั่ว’
-  ฝากระบบ X หาภาพแทน: ‘ดีก็ว่าดี-ชั่วก็ว่าชั่ว’
-  ฝากระบบ X หาภาพแทน: Tomorrowland Thailand 2026 ปลุกท่องเที่ยวพัทยา คาดเงินหมุนเว
-  ฝากระบบ X หาภาพแทน: ตร.ภาค 9 แจงคดีลอบยิง “สส.กมลศักดิ์” ยันไม่ตัดตอน! | เข้มข่า
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.95, 0.153], 'main_face_x': [0.384, 0.505], 'head_cut': False, 'collage': False, 'people_x': [0.016, 0.934], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 6}) รวบวิศวกรรัสเซีย ลอบเปิดอู่ซ่อม-ชำแหละจยย.เกาะพะงั
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.99, 0.963], 'main_face_x': [0.347, 0.485], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.706], 'face_bottom': 0.224, 'bottom_clear': True, 'score': 7}) รวบเจ้าของเว็บพนันออนไลน์ รับทำทุกอย่างคนเดียว เงิ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 41 | รอบนี้จะโพสต์ 3 (สำรอง 0)
-
-[1] ข่าวสด: หนุ่มใหญ่ ลักขโมยตัดสายไฟ พลาดท่าโดนไฟดูด ตกคลอง เสียชีวิต คีบตัดสายไฟยังคามือ
-  ✓ ลงสตอรี่แล้ว id=1688382026113968
-  ✓ โพสต์แล้ว id=533904023765526_1018325068012598
-
-[2] มติชน: รวบวิศวกรรัสเซีย ลอบเปิดอู่ซ่อม-ชำแหละจยย.เกาะพะงัน อ้างรู้ว่าผิดแต่เงินดี เร่งสืบโยงคดีรถหาย
-  ตั้งเวลาโพสต์ 23:30
-  ✓ ลงสตอรี่แล้ว id=1014727554526953
-  ✓ โพสต์แล้ว id=1018325658012539
-
-[3] ข่าวสด: รวบเจ้าของเว็บพนันออนไลน์ รับทำทุกอย่างคนเดียว เงินหมุนปีละล้านกว่า
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 23:52
-  ✓ ลงสตอรี่แล้ว id=1239343722085045
-  ✓ โพสต์แล้ว id=1018326431345795
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 40/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 0
-ครบโควตาวันนี้แล้ว
+บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Real Madrid: Vinicius Junior faces brutal reality after Mour
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) Joan Laporta hits back at Real Madrid and Jose Mourinho as B
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Kylian Mbappe pointed to as key factor behind Vinicius’s spo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-praise-mbappe-arsenal) Mourinho hails special Mbappe after Real star leaves Arsenal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carragher-analysis-arsenal-madrid) Carragher hace sangre en el Arsenal por el golazo de Mbappé 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Vinicius Real Madrid : remplaçant de luxe chez Mourinho ?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Vinicius ready to become a soldier for Mourinho despite benc
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Real find winning formula without Vinicius: Can the Brazilia
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius y su futuro en el Real Madrid, en el aire
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Antonio Nusa to Arsenal ignites as Gunners accelerate move a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Five attackers Arsenal could sign in January transfer window
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Arsenal will sign Vinicus Junior from Real Madrid in January
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Vinicius-PSG, como anillo al dedo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-bus-incident-emirates) El Madrid aclara el despiste de Huijsen: "No lo dejamos en L
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-bus-incident-emirates) El mensaje irónico del Real Madrid sobre Huijsen
+  รวมเป็นโพสต์เดียว (real-madrid-hero-slams-mourinho-referees): "It's an excuse" - Real Madrid hero slams Jose Mou + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (micah-richards-analysis-konsa-mbappe): Micah Richards makes feelings clear amid doubts ov + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (gimenez-resends-criticism-elogios-real-madrid): Giménez responde a críticas por elogios al Real Ma + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 28/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Real Madrid Dressing Room Rallies Behind Mourinho After Arsenal Master
+  9/10 Jose Mourinho explains why Yan Diomande benched Vinicius Junior vs Ars
+  9/10 LaLiga: Real reason Mourinho is benching Vinicius at Real Madrid - Kro
+  9/10 "It's an excuse" - Real Madrid hero slams Jose Mourinho for constantly
+  9/10 Las palabras de Mourinho a los jugadores tras el triunfo ante el Arsen
+  ฝากระบบ X หาภาพแทน: Real Madrid Dressing Room Rallies Behind Mourinho After Arse
+  ฝากระบบ X หาภาพแทน: Jose Mourinho explains why Yan Diomande benched Vinicius Jun
+  ฝากระบบ X หาภาพแทน: LaLiga: Real reason Mourinho is benching Vinicius at Real Ma
+  ฝากระบบ X หาภาพแทน: "It's an excuse" - Real Madrid hero slams Jose Mourinho for 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.4], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 9}) Las palabras de Mourinho a los jugadores tras el t
+  ฝากระบบ X หาภาพแทน: Las palabras de Mourinho a los jugadores tras el triunfo ant
+  ฝากระบบ X หาภาพแทน: Mourinho celebrates 200th Real Madrid game with Wenger dig
+  ฝากระบบ X หาภาพแทน: Jude Bellingham counters Thierry Henry’s doubts over Viniciu
+  ฝากระบบ X หาภาพแทน: Jude Bellingham reveals private struggles and makes feelings
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.58)
+  ฝากระบบ X หาภาพแทน: Real Madrid: José Mourinho ignites for Jude Bellingham
+  ฝากระบบ X หาภาพแทน: Micah Richards makes feelings clear amid doubts over Arsenal
+  ฝากระบบ X หาภาพแทน: Jose Mourinho defends Real Madrid's Champions League campaig
+  ฝากระบบ X หาภาพแทน: Kylian Mbappe called out by French pundit after opening up t
+  ฝากระบบ X หาภาพแทน: Eduardo Camavinga tops one impressive metric for all midfiel
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.53)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 0.33], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) Ex-Man Utd keeper in Europe’s best XI of the seaso
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.62], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 8}) Ex-Man Utd keeper in Europe’s best XI of the seaso
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [794, 27, 981, 88], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 2}) Ex-Man Utd keeper in Europe’s best XI of the seaso
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.53)
+ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 2)
+
+[1] Marca: "Mourinho no necesita a Vinícius para ganar títulos, pero Simeone a Julián sí"
+  ✓ ลงสตอรี่แล้ว id=1553572813325405
+  ✓ โพสต์แล้ว id=498481313357999_122212495100769030

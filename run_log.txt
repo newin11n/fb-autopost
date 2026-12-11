@@ -5,58 +5,57 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: laporta-mocks-mourinho-real-madrid) Joan Laporta hits back at Real Madrid and Jose Mourinho as B
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Real Madrid: José Mourinho ignites for Jude Bellingham
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Real Madrid: Vinicius Junior faces brutal reality after Mour
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-praise-mbappe-arsenal) Sports: Mourinho hails 'special' Mbappé after Real star leav
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: bellingham-praise-mourinho-arsenal) Jude Bellingham reveals private struggles and makes feelings
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-praise-mbappe-arsenal) PSG makes Michael Olise dream, Europe bows to Mourinho’s Rea
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Five attackers Arsenal could sign in January transfer window
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Arsenal will sign Vinicus Junior from Real Madrid in January
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-apology-vinicius-arsenal) Real Madrid: Vinicius Junior faces brutal reality after Mour
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Ex-Man Utd keeper in Europe’s best XI of the season so far d
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Positive Update Provided on Return of Real Madrid Forward Ro
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Rodrygo shares emotional message after returning to Real Mad
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-bus-incident-emirates) El Madrid aclara el despiste de Huijsen: "No lo dejamos en L
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-bus-incident-emirates) El mensaje irónico del Real Madrid sobre Huijsen
-  รวมเป็นโพสต์เดียว (mourinho-explains-benched-vinicius-arsenal): Jose Mourinho explains why Yan Diomande benched Vi + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (real-madrid-dressing-room-mourinho-camavinga): Real Madrid dressing room impressed by Mourinho’s  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (real-madrid-hero-slams-mourinho-referees): "It's an excuse" - Real Madrid hero slams Jose Mou + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (micah-richards-ezri-konsa-mbappe): Micah Richards defends Ezri Konsa and questions Ar + อีก 5 ข่าว
-  รวมเป็นโพสต์เดียว (gimenez-response-criticism-real-madrid): Giménez responde a críticas por elogios al Real Ma + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (real-madrid-osasuna-preparations): Real Madrid vs Osasuna LaLiga preview: Mourinho’s  + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 32/60 ข่าว (เกณฑ์ 4/10)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Positive Update Provided on Return of Real Madrid Forward Ro
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Rodrygo shares emotional message after returning to Real Mad
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Ex-Man Utd keeper in Europe’s best XI of the season so far d
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Boost for Real Madrid as Rodrygo nears comeback after 283-da
+  รวมเป็นโพสต์เดียว (camavinga-mou-praise): Camavinga steps up for Mourinho + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (real-madrid-dressing-room-mourinho): Real Madrid Dressing Room Rallies Behind Mourinho  + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-benches-vinicius-arsenal): Jose Mourinho explains why Yan Diomande benched Vi + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (real-madrid-legend-slams-mourinho-referees): "It's an excuse" - Real Madrid hero slams Jose Mou + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-200-games-real-madrid): Mourinho celebrates 200th Real Madrid game with We + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (micah-richards-mbappe-arsenal): Micah Richards defends Ezri Konsa and questions Ar + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (gimenez-response-criticism): Giménez responde a críticas por elogios al Real Ma + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mbappe-kane-ballon-dor): Harry Kane vs Kylian Mbappe: Is Real Madrid supers + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (tchouameni-rejects-liverpool): “The Best Decision of My Life”: Aurélien Tchouamén + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 23/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Camavinga steps up for Mourinho
   9/10 Jose Mourinho just cracked the Real Madrid code that eluded three mana
-  9/10 Jose Mourinho hails Eduardo Camavinga as next great number 8 after Rea
   9/10 Real Madrid Dressing Room Rallies Behind Mourinho After Arsenal Master
   9/10 Jose Mourinho explains why Yan Diomande benched Vinicius Junior vs Ars
   9/10 LaLiga: Real reason Mourinho is benching Vinicius at Real Madrid - Kro
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.44)
   ฝากระบบ X หาภาพแทน: Jose Mourinho just cracked the Real Madrid code that eluded 
   ฝากระบบ X หาภาพแทน: Real Madrid Dressing Room Rallies Behind Mourinho After Arse
+  ฝากระบบ X หาภาพแทน: Jose Mourinho explains why Yan Diomande benched Vinicius Jun
   ฝากระบบ X หาภาพแทน: LaLiga: Real reason Mourinho is benching Vinicius at Real Ma
-  ฝากระบบ X หาภาพแทน: Real Madrid: José Mourinho ignites for Jude Bellingham
-  ฝากระบบ X หาภาพแทน: Real Madrid dressing room impressed by Mourinho’s work with 
-  ฝากระบบ X หาภาพแทน: Jose Mourinho defends Real Madrid's Champions League campaig
-  ฝากระบบ X หาภาพแทน: Eduardo Camavinga tops one impressive metric for all midfiel
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.39], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) Las palabras de Mourinho a los jugadores tras el t
+  ฝากระบบ X หาภาพแทน: "It's an excuse" - Real Madrid hero slams Jose Mourinho for 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.4], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 9}) Las palabras de Mourinho a los jugadores tras el t
   ฝากระบบ X หาภาพแทน: Las palabras de Mourinho a los jugadores tras el triunfo ant
-  ฝากระบบ X หาภาพแทน: Jude Bellingham counters Thierry Henry’s doubts over Viniciu
-  ฝากระบบ X หาภาพแทน: Sports: Feisty Mourinho takes swipe at Man City over 'econom
+  ฝากระบบ X หาภาพแทน: Vinicius ready to become a soldier for Mourinho despite benc
   ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold: Jose Mourinho reaches decision on se
   ฝากระบบ X หาภาพแทน: Micah Richards defends Ezri Konsa and questions Arsenal’s ta
-  ฝากระบบ X หาภาพแทน: PSG makes Michael Olise dream, Europe bows to Mourinho’s Rea
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.98], 'face_bottom': 0.35, 'bottom_clear': False, 'score': 6}) Giménez responde a críticas por elogios al Real Ma
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.43, 'bottom_clear': True, 'score': 3}) José María Giménez: "Polémica y confusión conmigo,
+  ฝากระบบ X หาภาพแทน: Giménez responde a críticas por elogios al Real Madrid: "Pol
   ฝากระบบ X หาภาพแทน: Harry Kane vs Kylian Mbappe: Is Real Madrid superstar the wo
+  ฝากระบบ X หาภาพแทน: “The Best Decision of My Life”: Aurélien Tchouaméni Reveals 
   ฝากระบบ X หาภาพแทน: Kylian Mbappe called out by French pundit after opening up t
-  ฝากระบบ X หาภาพแทน: Kylian Mbappe: Ballon d'Or snub sad, but Harry Kane deserved
   ฝากระบบ X หาภาพแทน: Kylian Mbappé says Lamine Yamal also would have deserved the
-  ฝากระบบ X หาภาพแทน: Vinicius ready to become a soldier for Mourinho despite benc
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.98], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Giménez responde a críticas por elogios al Real Ma
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.43, 'bottom_clear': True, 'score': 5}) José María Giménez: "Polémica y confusión conmigo,
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.44-0.58)
-ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Mundo Deportivo: Diomande, elegido el mejor jugador del Real Madrid en noviembre
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1666669444934010
-  ✓ โพสต์แล้ว id=498481313357999_122212512326769030
+[1] Marca: Camavinga steps up for Mourinho
+  ✓ ลงสตอรี่แล้ว id=1904235784356674
+  ✓ โพสต์แล้ว id=498481313357999_122212515716769030

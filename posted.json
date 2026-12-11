@@ -374,11 +374,14 @@
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/11/camavinga-da-cara-mou.html",
 "498481313357999|https://www.teamtalk.com/?p=2502497",
 "498481313357999|Post 4762362 at talkSPORT",
-"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261869/diomande-elegido-mejor-jugador-real-madrid-noviembre.html"
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261869/diomande-elegido-mejor-jugador-real-madrid-noviembre.html",
+"498481313357999|https://www.marca.com/en/football/spanish-football/2026/12/11/camavinga-steps-up-for-mourinho.html",
+"498481313357999|CBMi1AFBVV95cUxPNFpCaGxuc1cwREdSUFpsWEdQYVpGZ0FkMGM4UmZaWHJQM3A4MTBLNldCaG9zTnhoMFF0ZHU0aV96MlN5dTl4dEM3blhRWm9oT09mX1pMTXlQazl0UmRwTHVVRmVFRHhYVDlFRjlIM2M2QmFJR3phVnBIVW5EcHdZQUFKNlY0Y2JPS21pVk80VDNPOTFraFh0bkJFdk9LY2FEbnZGN19xekNZZHo3M0xNOFhCM21uRk1nNUJqSTN5TVZ1Zi1FT1k4S2JfNWpZa1R3cU0xZA",
+"498481313357999|CBMilAFBVV95cUxOangtUnVaZFlQVkpxUERxNWdfVEIyTTdHcEh0VE5uMUlRZWNySm9VaThxRmF4ZlhrRk1SWmJwa202MXZna3RCSnVWSjlZUXJGbEZEZm1NaXlvMjRyckFwVVAwZGQwTlgxQVlTbU9XWUtZaHpBbTRTT0dkeUQyQzJna0QxTFRUQkQzcHVvU2tEb1RZeGl60gGaAUFVX3lxTFBFMTl6Y1dlbm0zZkV6VkZmejMxSmhnTG9HdzNTa05tSEt2SWhqdlRESjdTd1N4TEg3T0h4Zm40c1Q3TG1mLUtWQlVMNFZzeFVtd2xCN3A2bDZzbFVrWE9YTDVMXzVYRHd2TnNfVC1STGNfa3hjVUozNDhINGZNdDhvbXNvcE1QV3ozdTNFYVJmYXZteHpsalNCdEE"
 ],
 "daily": {
 "2026-12-12": {
-"498481313357999": 4
+"498481313357999": 5
 }
 },
 "stories": {
@@ -497,10 +500,6 @@
 }
 },
 "498481313357999": {
-"florentino-perez-christmas-speech-barca": {
-"ts": 1796894353.4960299,
-"title": "El discurso navideño de Florentino Pérez, en el aire: el año pasado atacó al Barça por Negreira"
-},
 "real-madrid-bus-incident-emirates": {
 "ts": 1796897986.6387875,
 "title": "Moment Real Madrid bus leaves Emirates Stadium WITHOUT Dean Huijsen after Arsenal thrashing"
@@ -556,6 +555,10 @@
 "antonio-nusa-arsenal-transfer-vinicius": {
 "ts": 1797016748.253762,
 "title": "Antonio Nusa to Arsenal ignites as Gunners accelerate move after key Vinicius Jr update"
+},
+"camavinga-mou-praise": {
+"ts": 1797027543.0203848,
+"title": "Camavinga steps up for Mourinho"
 }
 }
 }

@@ -370,11 +370,13 @@
 "533904023765526|https://www.khaosod.co.th/?p=10500633",
 "533904023765526|https://www.matichon.co.th/?p=6011476",
 "533904023765526|https://www.khaosod.co.th/?p=10500624",
-"498481313357999|https://www.marca.com/radio/2026/12/11/mourinho-necesita-vinicius-ganar-titulos-simeone-julian.html"
+"498481313357999|https://www.marca.com/radio/2026/12/11/mourinho-necesita-vinicius-ganar-titulos-simeone-julian.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/11/camavinga-da-cara-mou.html",
+"498481313357999|https://www.teamtalk.com/?p=2502497"
 ],
 "daily": {
 "2026-12-12": {
-"498481313357999": 1
+"498481313357999": 2
 }
 },
 "stories": {
@@ -493,10 +495,6 @@
 }
 },
 "498481313357999": {
-"mbappe-champions-league-record-messi-ronaldo": {
-"ts": 1796879994.9571283,
-"title": "Mbappé rompe un récord goleador de Messi en Champions e iguala una marca de Cristiano en el Madrid"
-},
 "player-ratings-arsenal-madrid": {
 "ts": 1796890868.4117606,
 "title": "TOP 10 PLAYERS: Arsenal 2-4 Real Madrid"
@@ -556,6 +554,10 @@
 "mourinho-comparison-vinicius-simeone": {
 "ts": 1797009605.3947396,
 "title": "\"Mourinho no necesita a Vinícius para ganar títulos, pero Simeone a Julián sí\""
+},
+"antonio-nusa-arsenal-transfer-vinicius": {
+"ts": 1797016748.253762,
+"title": "Antonio Nusa to Arsenal ignites as Gunners accelerate move after key Vinicius Jr update"
 }
 }
 }

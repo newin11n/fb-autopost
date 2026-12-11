@@ -1309,9 +1309,9 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
         if speaker:
             foot += z(66)
         room = int(H - z(64) - foot - z(16) - z(130) - (face_bottom + 0.03) * H) if face_bottom else int(H * 0.30)
-        f, lines, size = fit_in_box(headline, bold, W - z(70) * 2, 5, z(86), z(44), 1.18,
+        f, lines, size = fit_in_box(headline, bold, W - z(70) * 2, 5, z(86), z(44), 1.42,
                                     max(min(int(H * 0.30), room), int(H * 0.12)))
-        line_h = int(size * 1.18)
+        line_h = int(size * 1.42)
         bottom = H - z(64)
         text_top = bottom - foot - (z(16) if foot else 0) - len(lines) * line_h
         mark_h = z(110) if is_quote else (z(64) + z(22) if label else 0)

@@ -389,12 +389,16 @@
 "533904023765526|https://www.khaosod.co.th/?p=10500690",
 "533904023765526|https://www.khaosod.co.th/?p=10501104",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6433553",
-"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6433554"
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6433554",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6433773",
+"533904023765526|https://www.matichon.co.th/?p=6012041",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/12/militao-regreso-diferente.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/11/periostitis-tibial-retrasa-cuentas-asencio-regreso.html"
 ],
 "daily": {
 "2026-12-12": {
-"498481313357999": 7,
-"533904023765526": 5
+"498481313357999": 9,
+"533904023765526": 7
 }
 },
 "stories": {
@@ -477,26 +481,6 @@
 }
 },
 "498481313357999": {
-"mourinho-praise-mbappe-arsenal": {
-"ts": 1796916099.4186425,
-"title": "Mbappé goal 'crazy,' says Mourinho who is (nearly) left speechless"
-},
-"arteta-reaction-arsenal-madrid": {
-"ts": 1796916224.8045814,
-"title": "'Impossible to imagine': Arteta rues Arsenal's nightmare start in loss to Madrid"
-},
-"real-madrid-round-of-16-champions-league": {
-"ts": 1796916233.8071377,
-"title": "El Real Madrid, clasificado para los octavos de Champions"
-},
-"mourinho-apology-vinicius-arsenal": {
-"ts": 1796916253.5459256,
-"title": "Real Madrid: Mourinho offers rare apology to Arsenal target Vinicius Junior over brutal snub"
-},
-"laporta-mocks-mourinho-real-madrid": {
-"ts": 1796923158.3557208,
-"title": "Laporta: \"Si ellos buscan gatos por todos lados, allá ellos...\""
-},
 "vinicius-arsenal-transfer-rumors": {
 "ts": 1796966639.3702576,
 "title": "Fabrizio Romano drops Vinicius Junior to Arsenal update amid €130m sale claim"

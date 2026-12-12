@@ -451,11 +451,12 @@
 "533904023765526|https://www.matichon.co.th/?p=6012376",
 "533904023765526|https://www.khaosod.co.th/?p=10501510",
 "498481313357999|https://www.managingmadrid.com/?p=116639",
-"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-examen-bernabeu.html"
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-examen-bernabeu.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262164/arrasate-visitar-real-madrid-campo-rival-demandan-mejor.html"
 ],
 "daily": {
 "2026-12-13": {
-"498481313357999": 1
+"498481313357999": 2
 }
 },
 "stories": {
@@ -542,10 +543,6 @@
 }
 },
 "498481313357999": {
-"vinicius-arsenal-transfer-rumors": {
-"ts": 1796966639.3702576,
-"title": "Fabrizio Romano drops Vinicius Junior to Arsenal update amid €130m sale claim"
-},
 "arsenal-madrid-ucl-match-report": {
 "ts": 1796995510.124922,
 "title": "La confirmación del Madrid en el Emirates"

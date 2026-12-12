@@ -2,109 +2,121 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 45/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: narathiwat-sajor-shot) เร่งล่า 4 คนร้าย ยิงส.อบจ.นราฯ ตร.ไม่ทิ้งการเมืองท้องถิ่น-สถ
-  รวมเป็นโพสต์เดียว (bkk-pm25-wf-dec14): กทม.ขอความร่วมมือ WFH 14–15 ธ.ค. ลดการสะสมฝุ่นล่วง + อีก 7 ข่าว
-  รวมเป็นโพสต์เดียว (toxic-waste-prachin-senate): กมธ.พัฒนาการเมืองฯ วุฒิสภา ลุยปราจีน เปิดผลวิเคราะ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (central-pm25-ekaniti-meeting): ผู้ว่าฯ นครปฐม ร่วมประชุมรับมือ PM2.5 ภาคกลาง รับ  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (senate-vote-court-dec12): สำนักข่าวไอเอ็นเอ็น : innnews. . ในสภา "ฮั้ว-โกง ส + อีก 1 ข่าว
+บนเพจวันนี้มีแล้ว 47/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) ตร.งัด 5 มาตรการ คุมเข้มแหล่งกำเนิดฝุ่น PM 2.5 ทั่วประเทศ รถ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: toxic-waste-prachin-senate) บุกตรวจโรงงานฉะเชิงเทรา พบปนเปื้อนโลหะหลายชนิด | เข้มข่าวค่ำ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) กทม. ขอความร่วมมือรัฐ-เอกชน WFH 14-15 ธ.ค. ลดการสะสมฝุ่น PM2
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) ลดสะสมฝุ่น PM2.5 กทม. ขอความร่วมมือ WFH 14–15 ธ.ค. นี้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) กทม. แจ้ง WFH 14–15 ธ.ค. นี้ ลดการเดินทาง ลดสะสมฝุ่น หลังคาด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) กทม.ขอความร่วมมือ WFH 14–15 ธ.ค. ลดการสะสมฝุ่นล่วงหน้า ก่อนค
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-post-debate-interview) นายกฯ ชี้ผลโหวต 346–347 เสียง ตอกย้ำรัฐบาลมีเสถียรภาพ | เข้ม
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-open-pa02-prachinburi) นายกฯ ยันเจรจากัมพูชา ไทยไม่เสียเปรียบ ย้ำยังไม่เปิดด่าน | เ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) ผบก.น.9 ห่วงใยต่อสุขภาพข้าราชการตำรวจในสังกัด แจกหน้ากากอนาม
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: narathiwat-sajor-shot) เปิดปฏิบัติการล่า! มือมืดบุกรัว M16 สังหาร ส.อบจ. ดับคาโซฟา
+  รวมเป็นโพสต์เดียว (apisit-n-nu-regime): ‘อภิสิทธิ์‘ ชี้ ‘ระบอบ น หนู’ อันตรายกว่าที่คิด เผ + อีก 4 ข่าว
 คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
-  9/10 กทม.ขอความร่วมมือ WFH 14–15 ธ.ค. ลดการสะสมฝุ่นล่วงหน้า ก่อนคาดการณ์ค่า
-  9/10 กมธ.พัฒนาการเมืองฯ วุฒิสภา ลุยปราจีน เปิดผลวิเคราะห์ตัวอย่างปนเปื้อนสา
-  9/10 ผู้ว่าฯ นครปฐม ร่วมประชุมรับมือ PM2.5 ภาคกลาง รับ 5 มาตรการเข้ม เร่งแจ
-  8/10 อภิสิทธิ์ ซัด ระบอบ น.หนู ลึกกว่าวิ่งเต้นคดี จับตารุกคืบองค์กรอิสระ ปิ
-  8/10 “อภิสิทธิ์” ซัดปมทุนเทา-ยึดสภาสูงบั่นทอนตุลาการ ย้ำวลี “can do no wron
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[907, 44, 980, 97]], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กทม.ขอความร่วมมือ WFH 14–15 ธ.ค. ลดการสะสมฝุ่นล่วง
+  9/10 ‘อภิสิทธิ์‘ ชี้ ‘ระบอบ น หนู’ อันตรายกว่าที่คิด เผยกลไกทุนเทา-ยึดสภาสู
+  8/10 ชกไม่มีมุม – เมื่อทวี-กมลศักดิ์ เลือกแตกหักรัฐบาล
+  7/10 ‘ฮุน เซน’สุดมั่น ประกาศปิดด่านอีก 100-500 ปี เขมรก็ไม่ล่มสลาย บอก’เสี่
+  7/10 หลวงพี่หัวจ่าย เช่าบ้านทำเป็นที่พักยา เจ้าของบ้านแจ้งจับ บุกค้นเจอทั้ง
+  7/10 ฝากขัง "โอปป้า" ซุกศพสาวคอนโดหรูพัทยา เบื้องต้นโดน 2 ข้อหาเสพยา-โอเวอร
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.04, 0.07, 0.16, 0.13], 'main_face_x': [0.18, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 9}) ‘อภิสิทธิ์‘ ชี้ ‘ระบอบ น หนู’ อันตรายกว่าที่คิด เผ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [152, 864], 'face_bottom': 461, 'bottom_clear': False, 'score': 6}) ‘อภิสิทธิ์‘ ชี้ ‘ระบอบ น หนู’ อันตรายกว่าที่คิด เผ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.016, 0.985, 0.088], 'main_face_x': [0.302, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.841], 'face_bottom': 0.999, 'bottom_clear': False, 'score': 8}) อภิสิทธิ์ เคลียร์ชัด เหตุเลี่ยงใช้ ‘ระบอบสีน้ำเงิน
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.985, 0.95], 'main_face_x': [0.395, 0.475], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 6}) กมธ.พัฒนาการเมืองฯ วุฒิสภา ลุยปราจีน เปิดผลวิเคราะ
+  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด แทน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.054, 0.992, 0.99], 'main_face_x': [0.392, 0.578], 'head_cut': False, 'collage': False, 'people_x': [0.228, 0.716], 'face_bottom': 0.472, 'bottom_clear': True, 'score': 8}) ‘ฮุน เซน’สุดมั่น ประกาศปิดด่านอีก 100-500 ปี เขมรก
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.07, 0.09, 0.11, 0.18], 'main_face_x': [0.57, 0.81], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.9], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 7}) ฝากขัง "โอปป้า" ซุกศพสาวคอนโดหรูพัทยา เบื้องต้นโดน
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ผู้ว่าฯ นครปฐม ร่วมประชุมรับมือ PM2.5 ภาคกลาง รับ 5 มาตรการเ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.041, 0.985, 0.165], 'main_face_x': [0.285, 0.415], 'head_cut': False, 'collage': False, 'people_x': [0.021, 0.981], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 7}) อภิสิทธิ์ ซัด ระบอบ น.หนู ลึกกว่าวิ่งเต้นคดี จับตา
-  ฝากระบบ X หาภาพแทน: อภิสิทธิ์ ซัด ระบอบ น.หนู ลึกกว่าวิ่งเต้นคดี จับตารุกคืบองค์
-  ฝากระบบ X หาภาพแทน: “อภิสิทธิ์” ซัดปมทุนเทา-ยึดสภาสูงบั่นทอนตุลาการ ย้ำวลี “can 
-  ฝากระบบ X หาภาพแทน: สำนักข่าวไอเอ็นเอ็น : innnews. . ในสภา "ฮั้ว-โกง สว."ผ่านฉลุ
-  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='thestandard.co', port=443): Read timed out.)
-  ฝากระบบ X หาภาพแทน: นายกฯ ย้ำเดินหน้า BOI Fast Pass ปลดล็อกระเบียบดึงทุนไฮเทค ชี
-  ฝากระบบ X หาภาพแทน: แฉ 4 กลโกง "น้ำมันหลวง" จี้ กองทัพล้างระบบ | เข้มข่าวค่ำ | 1
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 33, 0.975, 98], 'main_face_x': [0.435, 0.597], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.69], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 7}) กำแพงกำลังพัง? ‘เข็มทอง’ มองทางรอด ยุคนิติธรรมไปสุ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.99], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 7}) กำแพงกำลังพัง? ‘เข็มทอง’ มองทางรอด ยุคนิติธรรมไปสุ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.47, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.41, 0.7], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) กำแพงกำลังพัง? ‘เข็มทอง’ มองทางรอด ยุคนิติธรรมไปสุ
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 15 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.819, 45, 0.985, 93], 'main_face_x': [0.478, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.686], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 6}) คนงานช็อก ร.ต.ท. วัย 56 ปี เป็นศพจบชีวิตในบ้าน หลั
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.046, 0.966, 0.116], 'main_face_x': [0.378, 0.621], 'head_cut': False, 'collage': False, 'people_x': [0.288, 0.751], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 6}) จะอยู่กันยังไง? ‘นทท.หาย-ทุนใหญ่ผูกขาด’ นักเศรษฐศา
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 17 | รอบนี้จะโพสต์ 5 (สำรอง 0)
 
-[1] เดลินิวส์: กทม.ขอความร่วมมือ WFH 14–15 ธ.ค. ลดการสะสมฝุ่นล่วงหน้า ก่อนคาดการณ์ค่าPM2.5เพิ่มสูง
+[1] ข่าวสด: อภิสิทธิ์ เคลียร์ชัด เหตุเลี่ยงใช้ ‘ระบอบสีน้ำเงิน’ หวั่นสังคมสับสน-กำกวม แจง ‘น หนู can do no wrong’
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1161035810129333
-  ✓ โพสต์แล้ว id=533904023765526_1019215251256913
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
-[2] มติชน: กมธ.พัฒนาการเมืองฯ วุฒิสภา ลุยปราจีน เปิดผลวิเคราะห์ตัวอย่างปนเปื้อนสารพิษในพื้นที่
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  ตั้งเวลาโพสต์ 19:30
-  ✓ ลงสตอรี่แล้ว id=1231853102853303
-  ✓ โพสต์แล้ว id=1019215687923536
+[2] ข่าวสด: ชกไม่มีมุม – เมื่อทวี-กมลศักดิ์ เลือกแตกหักรัฐบาล
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1471591501745755
+  ✓ โพสต์แล้ว id=533904023765526_1019287464583025
+
+[3] ข่าวสด: หลวงพี่หัวจ่าย เช่าบ้านทำเป็นที่พักยา เจ้าของบ้านแจ้งจับ บุกค้นเจอทั้งยาไอซ์-ยาบ้า เกลื่อน
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AwTlNvltLVlU92GC7Bn2gd)
+  ตั้งเวลาโพสต์ 20:30
+  ✓ ลงสตอรี่แล้ว id=2546018255807757
+  ✓ โพสต์แล้ว id=533904023765526_1019289117916193
+
+[4] ไทยรัฐ: ฝากขัง "โอปป้า" ซุกศพสาวคอนโดหรูพัทยา เบื้องต้นโดน 2 ข้อหาเสพยา-โอเวอร์สเตย์
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 20:41
+  ✓ ลงสตอรี่แล้ว id=2089330855059499
+  ✓ โพสต์แล้ว id=1019289451249493
+
+[5] มติชน: จะอยู่กันยังไง? ‘นทท.หาย-ทุนใหญ่ผูกขาด’ นักเศรษฐศาสตร์ห่วงไทย ประชาชนเหลืออะไร
+  ตั้งเวลาโพสต์ 20:52
+  ✓ ลงสตอรี่แล้ว id=2253219102243090
+  ✓ โพสต์แล้ว id=1019290291249409
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 32/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~34 โพสต์ → รอบนี้โพสต์ 2
+บนเพจวันนี้มีแล้ว 34/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 2
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho backs Vinicius Junior as Real Madrid star prep
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) "He plays because he deserves it, not as a favour" - Real Ma
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) 'Absolutely incredible!' - Jose Mourinho drops cryptic Liga 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Video: Mourinho proud of his dressing room and says Atletico
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vini Jr's "impeccable" behaviour this seaso
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinicius, Confirms His Participation Agains
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-comparison-vinicius-simeone) Jose Mourinho: Stars don't have to be friends to succeed
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho takes aim at referees again before Osasuna
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-comparison-vinicius-simeone) Mourinho admits two of his stars never spoke to each other
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho defends Vinicius Junior's "impeccable" behavio
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Mourinho: I'm proud of the dressing room, and the Atletico s
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Real Madrid, Mourinho "I don't want foreign referees in La L
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: I will defend Vinicius against Real Madrid fans, a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho confirms Vinícius will start against Osasuna and cl
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) Real Madrid first into Champions League last 16 after 4-2 wi
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) Real Madrid Deliver Perfect Performance Under Mourinho in Ch
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) Real Madrid Dressing Room Rallies Behind Mourinho After Arse
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-bernardo-lineup) Real Madrid Predicted Lineup vs. Osasuna: Vinicius Jr Return
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinicius, Confirms His Participation Agains
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Real Madrid Teammates Reportedly Don't Want Vinicius Jr. to 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) มาดริดลิ่ว 16 ทีม แชมเปียนส์ ลีก หลังบุกทุบอาร์เซนอล - ลิเวอ
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) A last chance? Mourinho sets Vinicius a new test at the Bern
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho takes aim at referees again before Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho defends Vinicius Junior's "impeccable" behavio
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Kroos: Mourinho has made Real more solid, and this is why Vi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Real Madrid, Mourinho "I don't want foreign referees in La L
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho talks Vinicius, Camavinga, Bernardo, Tchouameni, Gi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho y “los datos absolutamente increíbles” de los arbit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: I will defend Vinicius against Real Madrid fans, a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-bernardo-lineup) Mourinho confirms Vinícius will start against Osasuna and cl
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Journalist Reveals Real Madrid's Stance on Vinicius Jr. and 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Real Madrid Told to Choose Between Kylian Mbappe and Viniciu
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Real Madrid Teammates Reportedly Don't Want Vinicius Jr. to 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-mou-praise) Real Madrid dressing room impressed by Mourinho’s work with 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) มาดริดลิ่ว 16 ทีม แชมเปียนส์ ลีก หลังบุกทุบอาร์เซนอล - ลิเวอ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Positive Update Provided on Return of Real Madrid Forward Ro
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Rodrygo shares emotional message after returning to Real Mad
-คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Mbappé Hits 108 Goals in First 125 Real Madrid Matches After Arsenal B
-  8/10 'Treating everyone equally': Mourinho explains how he sorted out dress
-  8/10 Mourinho: "¿Laporta? No quiero saber lo que dice, ni quiero comentar"
-  8/10 Endrick stalled: Milan want him, Mourinho says no
-  8/10 Jose Mourinho just cracked the Real Madrid code that eluded three mana
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.44-0.53)
-  ฝากระบบ X หาภาพแทน: 'Treating everyone equally': Mourinho explains how he sorted
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.13, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.63], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Mourinho: "¿Laporta? No quiero saber lo que dice, 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-bernardo-lineup) Real Madrid Predicted Lineup vs. Osasuna: Vinicius Jr Return
+  รวมเป็นโพสต์เดียว (antonio-silva-mourinho-resentment): 'He was unfair to me!' - Antonio Silva reveals 're + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-presser-pre-osasuna): Mourinho wants Real Madrid to end the year with a  + อีก 7 ข่าว
+  รวมเป็นโพสต์เดียว (denzel-dumfries-mourinho): Real Madrid Star Denzel Dumfries Gets Bad News Und + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 4/10)
+  9/10 ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction to Snub Ag
+  9/10 Mourinho: "¿Laporta? No quiero saber lo que dice, ni quiero comentar"
+  9/10 Sports: Mourinho hails 'special' Mbappé after Real star leav
+  8/10 'He was unfair to me!' - Antonio Silva reveals 'resentment' towards Re
+  8/10 Ahead of Ancelotti and Zidane: Mourinho surpasses the best version of 
+  ฝากระบบ X หาภาพแทน: ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.16, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.62], 'face_bottom': 0.64, 'bottom_clear': True, 'score': 6}) Mourinho: "¿Laporta? No quiero saber lo que dice, 
   ฝากระบบ X หาภาพแทน: Mourinho: "¿Laporta? No quiero saber lo que dice, ni quiero 
+  ฝากระบบ X หาภาพแทน: Sports: Mourinho hails 'special' Mbappé after Real star leav
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.48, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.41, 0.91], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 6}) "Mourinho sabe que guardo resentimiento por lo que
+  ฝากระบบ X หาภาพแทน: Ahead of Ancelotti and Zidane: Mourinho surpasses the best v
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.69)
   ฝากระบบ X หาภาพแทน: Endrick stalled: Milan want him, Mourinho says no
-  ฝากระบบ X หาภาพแทน: Jose Mourinho just cracked the Real Madrid code that eluded 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.38-0.58)
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.88], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) Vinicius, a examen en el Bernabéu
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [149, 387], 'head_cut': False, 'collage': False, 'people_x': [100, 980], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Vinicius, a examen en el Bernabéu
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.69)
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.48, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.41, 0.91], 'face_bottom': 0.31, 'bottom_clear': True, 'score': 6}) "Mourinho sabe que guardo resentimiento por lo que
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.98], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Entre Cristiano (y) Ronaldo
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.98], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Entre Cristiano (y) Ronaldo
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.23, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 7}) Asencio, única baja en el entrenamiento del Real M
-  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 2 (สำรอง 1)
+  ฝากระบบ X หาภาพแทน: Arsenal boss Arteta questions 'when are we ever going to see
+ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 16 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Managing Madrid: Mbappé Hits 108 Goals in First 125 Real Madrid Matches After Arsenal Brace
-  ✓ ลงสตอรี่แล้ว id=1191065913878801
-  ✓ โพสต์แล้ว id=498481313357999_122212587350769030
-
-[2] Daily Mail: The secrets behind Jude Bellingham's incredible season: England star's match-winning displays are powered by FOUR meals a day, three snacks and nine hours of sleep
+[1] Mundo Deportivo: Rueda de prensa de Mourinho, en directo | Última hora del Real Madrid - Osasuna
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 19:32
-  ✓ ลงสตอรี่แล้ว id=1431779715694260
-  ✓ โพสต์แล้ว id=122212587512769030
+  ✓ ลงสตอรี่แล้ว id=2640765403058356
+  ✓ โพสต์แล้ว id=498481313357999_122212593398769030

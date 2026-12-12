@@ -2,65 +2,88 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: toxic-waste-prachin-senate) เปิดผลตรวจสารพิษใน ‘ดิน น้ำ ปลา’ จ.ปราจีนบุรี | 12 ธ.ค. 69
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: toxic-waste-prachin-senate) ผลตรวจ 3 พื้นที่ปราจีนบุรี พบโลหะหนักสะสมในดิน - ปลา - ข้าว
+  รวมเป็นโพสต์เดียว (mancity-chelsea-33): “เรือใบสีฟ้า” เปิดบ้านไล่เจ๊า “สิงห์สำอาง” เดือด + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (barcelona-malaga-laliga): ผลฟุตบอล 12 ธ.ค. 2569 บาร์เซโลนา ถล่ม มาลากา ครึ่ง + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mgi-all-stars-2026): “วาเนสซา” คว้ามงฯ MGI ALL STARS ครั้งที่ 2 ด้าน “เ + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 6/10)
+  9/10 “ไอซ์ รักชนก” โพสต์แฉกลางโซเชียล! อ้าง “รมว.ไชยชนก-รมช.แนน” | tvpoolon
+  9/10 ชาดา เดือด ลุกโต้ปมถูกโยงลอบยิง กมลศักดิ์ ฝ่ายค้านประท้วงสิทธิไม่เท่าเ
+  9/10 ตำรวจไซเบอร์บุกจับภรรยา ‘อัจฉริยะ’ คดีฟอกเงิน! แฉเส้นเงินหมุนเวียน 287
+  9/10 จี้ “ไชยชนก” เลิกเงียบ!! ซัด รมช.ดีอี แจงไม่ตรงคำถาม | TOJO NEWS
+  9/10 อภิสิทธิ์วิจารณ์อนุทิน ‘หนูไม่รู้ร้อน’ ออกอาการขัดขืนอำนาจศาล แฉเว็บพน
+  ฝากระบบ X หาภาพแทน: “ไอซ์ รักชนก” โพสต์แฉกลางโซเชียล! อ้าง “รมว.ไชยชนก-รมช.แนน” 
+  ฝากระบบ X หาภาพแทน: ชาดา เดือด ลุกโต้ปมถูกโยงลอบยิง กมลศักดิ์ ฝ่ายค้านประท้วงสิท
+  ฝากระบบ X หาภาพแทน: ตำรวจไซเบอร์บุกจับภรรยา ‘อัจฉริยะ’ คดีฟอกเงิน! แฉเส้นเงินหมุ
+  ฝากระบบ X หาภาพแทน: จี้ “ไชยชนก” เลิกเงียบ!! ซัด รมช.ดีอี แจงไม่ตรงคำถาม | TOJO 
+  ฝากระบบ X หาภาพแทน: อภิสิทธิ์วิจารณ์อนุทิน ‘หนูไม่รู้ร้อน’ ออกอาการขัดขืนอำนาจศา
+  ฝากระบบ X หาภาพแทน: รุทธพลเปิดแฟ้มคดีคน ปชน. บอกฝ่ายค้านจับแพะชนแกะ ด้านโรมสวนข้
+  ฝากระบบ X หาภาพแทน: มีคนหัวร้อน!ฮุนเซนเดือดโวย'อนุทิน'พูดจาดูหมิ่น ย้ำปิดด่าน500
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.05, 0.97, 0.96], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ฝุ่นละออง-หมอกควันสะสมปานกลางถึงมาก หลายพื้นที่ระบ
+  ฝากระบบ X หาภาพแทน: ฝุ่นละออง-หมอกควันสะสมปานกลางถึงมาก หลายพื้นที่ระบายอากาศลดล
+  ฝากระบบ X หาภาพแทน: เกษตรฯ งัด 8 มาตรการตรวจเข้มสินค้าเมียนมา กันโลหะหนักปนเปื้อ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.87, 0.02, 0.99, 0.16], 'main_face_x': [0.69, 0.79], 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.99], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 7}) “เรือใบสีฟ้า” เปิดบ้านไล่เจ๊า “สิงห์สำอาง” เดือด
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: 'สมรภูมิช่องสะงำ' ลามนอกสภา 'กาสิโน'เสริมใยเหล็กโยง'ทุนไทย'
+ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] เดลินิวส์: “เรือใบสีฟ้า” เปิดบ้านไล่เจ๊า “สิงห์สำอาง” เดือด
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=4600173703645991
+  ✓ โพสต์แล้ว id=533904023765526_1019808914530880
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) José Mourinho explains why Vinícius Jr. didn’t play for Real
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) José Mourinho defends Atlético Madrid legend for Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinicius ahead of Osasuna clash
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinícius and Confirms He Will Start Against
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Atleti legend Gimenez defended by Mourinho after calling Rea
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinícius Júnior ahead of Osasuna clash
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: Vinicius' behaviour has been impeccable
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Three absentees: Mourinho musters Real Madrid’s weapons for 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Defensive Rot Set In Before Madrid Humiliation, Alan Shearer
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Arsenal tipped to make defensive change against Bournemouth 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Former Real Madrid Goalkeeper Reveals Barcelona Rejection
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) La convocatoria de Osasuna para el Bernabéu
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho backs Vinicius Junior as Real Madrid star prep
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) "He plays because he deserves it, not as a favour" - Real Ma
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Video: Mourinho proud of his dressing room and says Atletico
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) A last chance? Mourinho sets Vinicius a new test at the Bern
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Vinicius showing the effort needed at Real Madrid – Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinicius, Confirms His Participation Agains
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Jose Mourinho talks Jimenez, Vinicius, Camavinga, foreign re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho takes aim at referees again before Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-14) Mourinho admits two of his stars never spoke to each other
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho defends Vinícius Júnior's 'impeccable' behavio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Mourinho: I'm proud of the dressing room, and the Atletico s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Kroos: Mourinho has made Real more solid, and this is why Vi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinicius and confirms his involvement
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Vinicius deserves respect - Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) How has Mourinho changed the mood at Real Madrid?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Entre Cristiano (y) Ronaldo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho: Stars don't have to be friends to succeed
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Así será la cruz que se instalará al lado del Bernabéu
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Real Madrid, Mourinho "I don't want foreign referees in La L
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Three absentees: Mourinho musters Real Madrid’s weapons for 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Three missing as Mourinho rallies Real Madrid's forces to fa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) 'He was unfair to me!' - Antonio Silva reveals 'resentment' 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Mourinho: Being yourself means being honest and direct
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) 'Absolutely incredible!' - Jose Mourinho drops cryptic Liga 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-bernardo-lineup) Real Madrid Predicted Lineup vs. Osasuna: Vinicius Jr Return
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-30) Mourinho shuts the door on a departure, but Real Madrid star
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) Real Madrid announce squad for La Liga match against Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-30) Mourinho shuts the door on an exit, but Real Madrid star sta
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) La convocatoria del Real Madrid para Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Real Madrid Return to La Liga Matters: Osasuna Opposition Pr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) SCOUTING OSASUNA: The first meeting of Mourinho and Arrasate
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-32) Update Provided on Future of Real Madrid Defender Alvaro Car
-คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 4/10)
-  9/10 "Where are you going?": Thierry Henry tears into Arsenal star after Re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho admits two of his stars never spoke to each other
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: antonio-nusa-arsenal-transfer-vinicius) Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Video: Mourinho proud of his dressing room and says Atletico
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) A last chance? Mourinho sets Vinicius a new test at the Bern
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Vinicius showing the effort needed at Real Madrid – Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid announce squad for La Liga match against Osasuna
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Update Provided on Future of Real Madrid Defender Alvaro Car
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho: Vinicius' behaviour has been impeccable
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho: Being yourself means being honest and direct
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Sports: Mourinho hails 'special' Mbappé after Real star leav
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: antonio-nusa-arsenal-transfer-vinicius) rsenal transfer news: Real Madrid star Vinicius Jr off the t
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: antonio-nusa-arsenal-transfer-vinicius) Papers: Arsenal put eight forwards on shortlist but Vini Jr 
+  รวมเป็นโพสต์เดียว (endrick-want-to-leave-madrid): Mourinho shuts the door on a departure, but Real M + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Real Madrid and Jose Mourinho intend to keep Vinicius Jr amid transfer
+  9/10 Are we falling in love with magisterial Jose Mourinho all over again?
   8/10 Vinicius and Mbappe don't have to be friends — Mourinho
-  8/10 Mourinho turns to his "failed" plan to get past Osasuna
-  8/10 Real Madrid and Jose Mourinho intend to keep Vinicius Jr amid transfer
-  8/10 Jude Bellingham refuses to take Thierry Henry's bait over Vinicius Jr 
-  ฝากระบบ X หาภาพแทน: Vinicius and Mbappe don't have to be friends — Mourinho
+  8/10 Three missing as Mourinho rallies Real Madrid's forces to face Osasuna
+  8/10 "Where are you going?": Thierry Henry tears into Arsenal star after Re
   ฝากระบบ X หาภาพแทน: Real Madrid and Jose Mourinho intend to keep Vinicius Jr ami
-  ฝากระบบ X หาภาพแทน: Jose Mourinho: Stars don't have to be friends to succeed
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.35-0.48)
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 4}) Asencio, única baja en el entrenamiento del Real M
-ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Mundo Deportivo: 2-3: El Real Madrid remonta al Alavés para cerrar el año liguero con triunfo
-  ถอดชื่อไทยใหม่ 8 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1052177324569444
-  ✓ โพสต์แล้ว id=498481313357999_122212656410769030
+  ฝากระบบ X หาภาพแทน: Three missing as Mourinho rallies Real Madrid's forces to fa
+  ฝากระบบ X หาภาพแทน: "Where are you going?": Thierry Henry tears into Arsenal sta
+  ฝากระบบ X หาภาพแทน: Mourinho takes aim at referees again before Osasuna
+  ใช้ข่าวเดียวกันจาก Managing Madrid แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.42, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.95], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 9}) SCOUTING OSASUNA: The first meeting of Mourinho an
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.16, 1.0], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 9}) SCOUTING OSASUNA: The first meeting of Mourinho an
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.93], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 6}) Ya hay árbitro para el Real Madrid-Osasuna
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)

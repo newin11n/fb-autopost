@@ -453,43 +453,19 @@
 "498481313357999|https://www.managingmadrid.com/?p=116639",
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/12/vinicius-examen-bernabeu.html",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262164/arrasate-visitar-real-madrid-campo-rival-demandan-mejor.html",
-"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262367/real-madrid-remonta-alaves-cerrar-ano-liguero-triunfo.html"
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262367/real-madrid-remonta-alaves-cerrar-ano-liguero-triunfo.html",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6434362",
+"533904023765526|https://www.khaosod.co.th/?p=10501542",
+"533904023765526|https://www.matichon.co.th/?p=6012486"
 ],
 "daily": {
 "2026-12-13": {
-"498481313357999": 3
+"498481313357999": 3,
+"533904023765526": 1
 }
 },
 "stories": {
 "533904023765526": {
-"chuan-nattaphong-post-debate-thank": {
-"ts": 1796962760.3373444,
-"title": "เท้ง-ไหม ขอบคุณลูกพรรค ร่วมศึกซักฟอก 4 วันรวด แม้ล้มรบ.ไม่ได้ แต่นอกสภาเปลี่ยนแน่ ลั่นมีข้อมูลใหม่ เ"
-},
-"a-supachai-aum-patchrapa": {
-"ts": 1796962815.3491647,
-"title": "‘เอ ศุภชัย’ เผยเปย์ ‘อั้ม’ 2.5 แสนวันเกิด ลั่นถ้าแต่งงานให้หลักล้าน-เตรียมส่งอาหารไทยบุกยุโรป"
-},
-"2-senators-wrong-group-court-jan27": {
-"ts": 1796966413.0573547,
-"title": "ลุ้นระทึก! ศาลฎีกาฯ นัดชี้ชะตาคดี 2 สว.ลงสมัครผิดกลุ่ม 27 ม.ค."
-},
-"pm25-dust-rising-december": {
-"ts": 1796966467.7037506,
-"title": "PM2.5 เปิดรายชื่อ 23 จังหวัด จมฝุ่นพิษวันนี้ เผยจังหวัดไหนอ่วมสุด"
-},
-"sweden-human-trafficking-arrest-chonburi": {
-"ts": 1796966478.0924048,
-"title": "ตม.3 รวบหนุ่มสวีเดนวัย 21 หนีหมายจับคดีค้ามนุษย์ แฝงตัวเป็นนักท่องเที่ยว-กบดานไทย"
-},
-"yoschanan-thammanat-stance": {
-"ts": 1796970012.8758373,
-"title": "‘ยศชนัน’ ไหว้สื่อแทนคำตอบทำงานกับ ‘ธรรมนัส’ ยัน พท. ทำหน้าที่ตัวเองให้ดีที่สุด"
-},
-"noraseth-claw-machine-gambling": {
-"ts": 1796970154.9839551,
-"title": "บุกทลายห้องแล็บลับ หัวจ่ายไอซ์หลากสี ผู้ต้องหาใส่หมวกตาม ‘สารวัตรแจ๊ะ’ เผยเป็น FC โดนจับซะเอง"
-},
 "anutin-post-debate-interview": {
 "ts": 1796988015.2027168,
 "title": "คุยกับนายกฯ อนุทิน เสาร์นี้ เผย ความคืบหน้าพระราชพิธีถวายพระเพลิงฯ คุยทิศทางรัฐบาล หลังจบซักฟอก"
@@ -541,6 +517,10 @@
 "toxic-waste-prachin-senate": {
 "ts": 1797078028.6187544,
 "title": "กมธ.พัฒนาการเมืองฯ วุฒิสภา ลุยปราจีน เปิดผลวิเคราะห์ตัวอย่างปนเปื้อนสารพิษในพื้นที่"
+},
+"mancity-chelsea-33": {
+"ts": 1797117532.0473633,
+"title": "“เรือใบสีฟ้า” เปิดบ้านไล่เจ๊า “สิงห์สำอาง” เดือด"
 }
 },
 "498481313357999": {

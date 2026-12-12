@@ -2,93 +2,82 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 51/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 52/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-open-pa02-prachinburi) ผู้ว่าฯ ปราจีนบุรี รับฟังผลตรวจสารปนเปื้อนจากทีมวิจัย เดินหน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: toxic-waste-prachin-senate) คาหนังคาเขา! รถบรรทุก ลอบปล่อยของเหลวต้องสงสัย | เข้มข่าวค่ำ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-open-pa02-prachinburi) นายกฯ เปิดโรงงานที่ปราจีนบุรี ติง กม.คร่ำครึกระทบลงทุน | เข้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) ตร.งัด 5 มาตรการ คุมเข้มแหล่งกำเนิดฝุ่น PM 2.5 ทั่วประเทศ รถ
-  รวมเป็นโพสต์เดียว (sirivannavari-procession-rehearsal): ‘เจ้าฟ้าสิริวัณณวรีฯ’ ทรงม้านำกองทหารม้าเกียรติยศ  + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
-  8/10 แฉสันติภาพลั่นไกสั่งตายพ่อเลี้ยง เคยยิงอริตาบอดก่อนฆ่า 1 ชีวิต
-  8/10 พลิกหนัก เจอหลักฐานสำคัญบนร่างเหยื่อหนุ่มเกาหลี แฉประวัติอึ้ง
-  8/10 ส้มวงแตก รัฐบาล สาวหมัดน็อก ฝ่ายค้าน แฉผู้ก่อการ "ขบวนการสีแสด" ที่หัว
-  8/10 ป.ป.ช. แจ้งข้อกล่าวหา 33 รายแรก ปมทุจริตสอบท้องถิ่นปี 2568 รวม ‘ธีรุตม
-  8/10 ‘ฮุน เซน’สุดมั่น ประกาศปิดด่านอีก 100-500 ปี เขมรก็ไม่ล่มสลาย บอก’เสี่
-  ฝากระบบ X หาภาพแทน: แฉสันติภาพลั่นไกสั่งตายพ่อเลี้ยง เคยยิงอริตาบอดก่อนฆ่า 1 ชีว
-  ฝากระบบ X หาภาพแทน: พลิกหนัก เจอหลักฐานสำคัญบนร่างเหยื่อหนุ่มเกาหลี แฉประวัติอึ้
-  ฝากระบบ X หาภาพแทน: ส้มวงแตก รัฐบาล สาวหมัดน็อก ฝ่ายค้าน แฉผู้ก่อการ "ขบวนการสีแ
-  ฝากระบบ X หาภาพแทน: ป.ป.ช. แจ้งข้อกล่าวหา 33 รายแรก ปมทุจริตสอบท้องถิ่นปี 2568 ร
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.73, 0.97, 0.85], 'main_face_x': [0.39, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.71], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) ‘ฮุน เซน’สุดมั่น ประกาศปิดด่านอีก 100-500 ปี เขมรก
-  ฝากระบบ X หาภาพแทน: ‘ฮุน เซน’สุดมั่น ประกาศปิดด่านอีก 100-500 ปี เขมรก็ไม่ล่มสลา
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.92], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9}) ‘อภิสิทธิ์’แจง’ระบอบ น หนู can do no wrong’ ไม่เกี
-  ฝากระบบ X หาภาพแทน: ‘อภิสิทธิ์’แจง’ระบอบ น หนู can do no wrong’ ไม่เกี่ยวสถาบัน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.97, 0.15], 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.86], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 7}) จับแล้ว ช่างสักหื่นนครสวรรค์ สาววัย 17 ถูกบังคับ-ล
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.8, 0.04, 0.97, 0.14], 'main_face_x': [0.63, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.84], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) อุทาหรณ์ รถบรรทุกอ้อยเบรกลมหมด ไถลพลิกคว่ำ ทับร่าง
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 21 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] มติชน: อุทาหรณ์ รถบรรทุกอ้อยเบรกลมหมด ไถลพลิกคว่ำ ทับร่างคนงานวัย 57 ปีดับ
-  ✓ ลงสตอรี่แล้ว id=1637156128166859
-  ✓ โพสต์แล้ว id=533904023765526_1019342604577511
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-spokesman-rumor-party) โฆษกรัฐบาล แฉ ปชป. ขอ "อนุทิน" ร่วมรัฐบาลไม่มีเงื่อนไข | เข้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: toxic-waste-prachin-senate) ผู้ว่าฯ ปราจีนบุรี รับฟังผลตรวจสารปนเปื้อนจากทีมวิจัย เดินหน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) นักวิจัย เผย ฝุ่นเล็กจิ๋วพิเศษ ภัยเงียบก่อมะเร็ง เล็กกว่า PM
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) ดาวเทียมนาซ่า พบจุดความร้อนฝั่งเมียนมา ลาว กัมพูชา เริ่มเพิ่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: doi-glor-se-lo-car-crash) กระบะประสบอุบัติเหตุตกเขาฝั่งเมียนมา ชาวจีนเจ็บ 5 มาเลเซีย 1
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: doi-glor-se-lo-car-crash) คนไทยเสียชีวิต รถกระบะยกสูงตกเขาฝั่งเมียนมา ชาวบ้านช่วยประสา
+  รวมเป็นโพสต์เดียว (toxic-waste-dump-drain): ฉิบหาย! กำนันมะโนแฉ ฝนตกหนักคือโอกาสแอบปล่อยน้ำเสี + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (anutin-kungfu-thai-citizen): ท่าที "กังฟู" หลัง "เรืองไกร" ยื่นร้องจริยธรรม ปมต + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (korean-body-hidden-condo): ลากไส้หนุ่มเกาหลีนอนเฝ้าศพ เปิดหลักฐานสาวจอยเข้า-อ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (tesf-moonton-mou-esports): TESF จับมือ MOONTON เซ็นเอ็มโอยู ร่วมกันพัฒนากีฬาอ + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 5/60 ข่าว (เกณฑ์ 6/10)
+  9/10 จับสัญญาณเสี่ยง รบ.อนุทิน หลังตุลาการขยับรับการตรวจสอบ | เข้มข่าวค่ำ |
+  9/10 ฉิบหาย! กำนันมะโนแฉ ฝนตกหนักคือโอกาสแอบปล่อยน้ำเสีย อ้างแม้แต่โรงงานใน
+  8/10 ท่าที "กังฟู" หลัง "เรืองไกร" ยื่นร้องจริยธรรม ปมต่างชาติหยิบคำอภิปราย
+  7/10 ลากไส้หนุ่มเกาหลีนอนเฝ้าศพ เปิดหลักฐานสาวจอยเข้า-ออกห้องจุดตาย
+  6/10 คลี่ปมสาว "ปัญจา" ตายพิรุธ ผัวเมารุดแจ้งผู้ใหญ่บ้านชี้เป้ามือปืน
+  ฝากระบบ X หาภาพแทน: จับสัญญาณเสี่ยง รบ.อนุทิน หลังตุลาการขยับรับการตรวจสอบ | เข้
+  ฝากระบบ X หาภาพแทน: ฉิบหาย! กำนันมะโนแฉ ฝนตกหนักคือโอกาสแอบปล่อยน้ำเสีย อ้างแม้แ
+  ฝากระบบ X หาภาพแทน: ท่าที "กังฟู" หลัง "เรืองไกร" ยื่นร้องจริยธรรม ปมต่างชาติหยิ
+ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 22 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 38/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 2
+บนเพจวันนี้มีแล้ว 39/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~38 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) Real Madrid first into Champions League last 16 after 4-2 wi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) Real Madrid Deliver Perfect Performance Under Mourinho in Ch
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) Sports: Mourinho hails 'special' Mbappé after Real star leav
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Real Madrid and Jose Mourinho intend to keep Vinicius Jr ami
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinícius and Confirms He Will Start Against
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Atleti legend Gimenez defended by Mourinho after calling Rea
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinícius Júnior ahead of Osasuna clash
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: Vinicius' behaviour has been impeccable
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Jose Mourinho backs Vinicius Junior as Real Madrid star prep
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) "He plays because he deserves it, not as a favour" - Real Ma
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) 'Absolutely incredible!' - Jose Mourinho drops cryptic Liga 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho backs Vinicius Junior as Real Madrid star prep
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) "He plays because he deserves it, not as a favour" - Real Ma
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Video: Mourinho proud of his dressing room and says Atletico
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho Defends Vinicius, Confirms His Participation Agains
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Jose Mourinho talks Jimenez, Vinicius, Camavinga, foreign re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinicius, Confirms His Participation Agains
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho talks Jimenez, Vinicius, Camavinga, foreign re
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho takes aim at referees again before Osasuna
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho defends Vinícius Júnior's 'impeccable' behavio
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Mourinho: I'm proud of the dressing room, and the Atletico s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho defends Vinicius and confirms his involvement
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Kroos: Mourinho has made Real more solid, and this is why Vi
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinicius and confirms his involvement
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Real Madrid, Mourinho "I don't want foreign referees in La L
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho: I will defend Vinicius against Real Madrid fans, a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho confirms Vinícius will start against Osasuna and cl
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) มาดริดลิ่ว 16 ทีม แชมเปียนส์ ลีก หลังบุกทุบอาร์เซนอล - ลิเวอ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Mourinho: Being yourself means being honest and direct
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) How has Mourinho changed the mood at Real Madrid?
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) A last chance? Mourinho sets Vinicius a new test at the Bern
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho: I will defend Vinicius against Real Madrid fans, a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) Real Madrid first into Champions League last 16 after 4-2 wi
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Real Madrid Told to Choose Between Kylian Mbappe and Viniciu
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) 'Absolutely incredible!' - Jose Mourinho drops cryptic Liga 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) A last chance? Mourinho sets Vinicius a new test at the Bern
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Jose Mourinho: Stars don't have to be friends to succeed
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Mourinho admits two of his stars never spoke to each other
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Kroos: Mourinho has made Real more solid, and this is why Vi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Mourinho: “No-one can work a miracle to make those who don’t
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Vinicius, a examen en el Bernabéu
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) 'What matters is having empathy and respect on the pitch': M
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid Predicted Lineup vs. Osasuna: Vinicius Jr Return
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Mourinho eager to work with Rodrygo as the Brazilian nears r
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Three missing as Mourinho rallies Real Madrid’s forces to fa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-bernardo-lineup) La convocatoria del Real Madrid para Osasuna
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Vinicius, a examen en el Bernabéu
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Journalist Reveals Real Madrid's Stance on Vinicius Jr. and 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Three absentees: Mourinho musters Real Madrid’s weapons for 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Three missing as Mourinho rallies Real Madrid's forces to fa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-bernardo-lineup) Real Madrid Predicted Lineup vs. Osasuna: Vinicius Jr Return
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) La convocatoria del Real Madrid para Osasuna
 คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 4/10)
-  9/10 "Where are you going?": Thierry Henry tears into Arsenal star after Re
-  9/10 Mourinho: "¿Laporta? No quiero saber lo que dice, ni quiero comentar"
-  9/10 Real Madrid Teammates Reportedly Don't Want Vinicius Jr. to Start
+  8/10 Jude Bellingham refuses to take Thierry Henry's bait over Vinicius Jr 
+  8/10 "Where are you going?": Thierry Henry tears into Arsenal star after Re
   8/10 'He was unfair to me!' - Antonio Silva reveals 'resentment' towards Re
-  8/10 Ahead of Ancelotti and Zidane: Mourinho surpasses the best version of 
+  8/10 Mourinho: Being yourself means being honest and direct
+  8/10 "Mourinho sabe que guardo resentimiento por lo que pasó, fue injusto c
+  ฝากระบบ X หาภาพแทน: Jude Bellingham refuses to take Thierry Henry's bait over Vi
   ฝากระบบ X หาภาพแทน: "Where are you going?": Thierry Henry tears into Arsenal sta
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.62], 'face_bottom': 0.69, 'bottom_clear': True, 'score': 6}) Mourinho: "¿Laporta? No quiero saber lo que dice, 
-  ฝากระบบ X หาภาพแทน: Real Madrid Teammates Reportedly Don't Want Vinicius Jr. to 
-  ฝากระบบ X หาภาพแทน: 'He was unfair to me!' - Antonio Silva reveals 'resentment' 
-  ฝากระบบ X หาภาพแทน: Ahead of Ancelotti and Zidane: Mourinho surpasses the best v
-  ฝากระบบ X หาภาพแทน: Are we falling in love with magisterial Jose Mourinho all ov
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.48, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.41, 0.91], 'face_bottom': 0.39, 'bottom_clear': True, 'score': 6}) "Mourinho sabe que guardo resentimiento por lo que
-  ฝากระบบ X หาภาพแทน: "Mourinho sabe que guardo resentimiento por lo que pasó, fue
-  ฝากระบบ X หาภาพแทน: Journalist Reveals Real Madrid's Stance on Vinicius Jr. and 
-  ฝากระบบ X หาภาพแทน: Real Madrid Told to Choose Between Kylian Mbappe and Viniciu
-  ฝากระบบ X หาภาพแทน: Real Madrid Star Denzel Dumfries Gets Bad News Under Jose Mo
-  ฝากระบบ X หาภาพแทน: LaLiga: Why Is Denzel Dumfries, Florentino’s Big Bet, So Fru
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold: Jose Mourinho reaches decision on se
+  ฝากระบบ X หาภาพแทน: Mourinho: Being yourself means being honest and direct
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.41, 0.91], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 6}) "Mourinho sabe que guardo resentimiento por lo que
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.16, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.62], 'face_bottom': 0.69, 'bottom_clear': True, 'score': 7}) Mourinho: "¿Laporta? No quiero saber lo que dice, 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.24, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.95], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 9}) Mourinho: “No-one can work a miracle to make those
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.23, 0.7], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.95], 'face_bottom': 0.73, 'bottom_clear': True, 'score': 9}) Mourinho: “No-one can work a miracle to make those
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.98], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) Entre Cristiano (y) Ronaldo
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.98], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 4}) Entre Cristiano (y) Ronaldo
 ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 17 | รอบนี้จะโพสต์ 0 (สำรอง 0)

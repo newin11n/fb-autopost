@@ -381,23 +381,21 @@
 "533904023765526|https://www.prachachat.net/?p=2110154",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261728/palabras-mourinho-jugadores-triunfo-arsenal.html",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261806/mensaje-ironico-real-madrid-sobre-huijsen.html",
-"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/11/madrid-aclara-despiste-huijsen-dejamos-londres.html"
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/11/madrid-aclara-despiste-huijsen-dejamos-londres.html",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6432617",
+"533904023765526|https://www.matichon.co.th/?p=6011572",
+"533904023765526|https://www.khaosod.co.th/?p=10500703",
+"533904023765526|CBMiXEFVX3lxTE1WbUhTLTI4LWZ5dkZwSjFiQlpCem5CaDVnUDR2d015TTNUMWRMYzJaNjhmYUJ1OHNaYUpSZ0lPQWNkSEJ5ZmQ0SGd3bUU4WDMxQzNMMEpZbGw2S2wt",
+"533904023765526|https://www.khaosod.co.th/?p=10500690"
 ],
 "daily": {
 "2026-12-12": {
-"498481313357999": 7
+"498481313357999": 7,
+"533904023765526": 3
 }
 },
 "stories": {
 "533904023765526": {
-"siripong-meenchayanant-dispute": {
-"ts": 1796905126.6698477,
-"title": "‘สิริพงศ์’ ดับเครื่องชนโต้ปมล็อบบี้! เปิดตัวเลขรับงานก่อสร้างกรมทางหลวง ‘สีแสด’ ได้เยอะกว่าสีน้ำเงิน"
-},
-"genz-parliament-simulation": {
-"ts": 1796905133.976157,
-"title": "ถึงกับต้องหาม! ขอปิดสภาฯ(จำลอง) เพราะฝ่ายรัฐบาลหิวข้าว – ส.ส.ประชาชน แวะส่องม็อบเจน Z"
-},
 "suchart-parliament-defense": {
 "ts": 1796908792.1846967,
 "title": "เสียหายหลัก10 ล้าน! บ.อีเวนต์แจ้งความคู่สัญญาไม่ส่งมอบบัตร Tomorrowland กระทบลูกค้าหลายร้อยราย"
@@ -493,6 +491,14 @@
 "newin-ai-fake-sue": {
 "ts": 1797005989.4377933,
 "title": "รวบวิศวกรรัสเซีย ลอบเปิดอู่ซ่อม-ชำแหละจยย.เกาะพะงัน อ้างรู้ว่าผิดแต่เงินดี เร่งสืบโยงคดีรถหาย"
+},
+"narathiwat-sajor-shot": {
+"ts": 1797038335.9020038,
+"title": "คนร้ายชุดดำบุกยิง สจ.นราธิวาส เสียชีวิตคาบ้าน ปฏิบัติการ 30 วินาที เจ้าหน้าที่เร่งคลี่ปมเหตุ!"
+},
+"doi-glor-se-lo-car-crash": {
+"ts": 1797038427.747514,
+"title": "รถนักท่องเที่ยว ตกเขา ‘ดอยกลอเซโล’ พลิกคว่ำดิ่งเหว พบชายเสียชีวิต หญิงบาดเจ็บ"
 }
 },
 "498481313357999": {

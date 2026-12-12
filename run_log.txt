@@ -2,121 +2,59 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 26/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 9
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) ‘เชษฐา’ เผยรัฐบาลแกร่งเกินต้าน หลังจบศึกซักฟอกคะแนนท่วมท้น ‘
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) โฆษกรัฐบาล แฉ ปชป. ขออนุทิน ร่วมรัฐบาลไม่มีเงื่อนไข ไปแต่ตัว
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: chuan-nattaphong-post-debate-thank) ‘เท้ง’ ลั่นไม่จบแค่ในสภา เดินหน้า ‘ยุทธการโรยเกลือ’ ถอนราก ‘
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) ‘อนุทิน’ ชี้ผลโหวต 346–347 เสียง ตอกย้ำเสถียรภาพรัฐบาล หนุนน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) ไว้วางใจท่วมท้น! 'อนุทิน-17 รมต.' รอดศึกซักฟอก - ‘ภราดร’ ดื่
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) โฆษกรัฐบาลสวนเดือด คน ปชป.แอบคุยนายกฯ ขอร่วมรัฐบาลไม่มีเงื่อ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) "อนุทิน" เผยสร้างกรอบเจรจาปักปันเขตแดนกัมพูชาแล้ว เปิดด่านยั
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) ธนกร ชม รมต. แจงซักฟอกได้ดี ชวนฝ่ายค้านหันหน้ามาทำงานเพื่อปร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) ‘พร้อมพงศ์’ เตือนนายกฯ ชนะโหวตในสภา ไม่สู้ชนะใจคนนอกสภา ทวง 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) พร้อมพงศ์ จี้รัฐบาลแก้ 4 ปัญหาหลัก ชี้ชนะโหวต ไม่สู้ชนะใจนอก
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: doi-glor-se-lo-car-crash) ไม่ชินเส้นทาง นทท.ระนอง ขับปาเจโร่ ตกเหว 200 เมตร ดอยกลอดซโล
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) ฝากขังหนุ่มเกาหลีใต้ คดีพบศพในคอนโดพัทยา หลังแจ้ง 2 ข้อหาหนั
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: euchart-parliament-defense-toxic) ‘พูนศักดิ์’ กางตัวเลขดับฝันหวาน ‘สุชาติ’ หลังโวกำจัดขยะพิษปร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) มหาดไทย สั่งเข้ม 76 จังหวัดและกทม. รับมืออากาศแปรปรวน-ฝุ่น P
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) “เอกนิติ” สั่ง 25 จังหวัดกลาง–ตะวันออก เชื่อมระบบแจ้งเตือน P
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) มหาดไทยสั่ง 76 จังหวัด-กทม. คุมเข้มฝุ่น PM2.5 รับมือพายุฝน
-คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
-  9/10 “นายกฯ อนุทิน” ซัด สส.กล่าวหาทหารไทยยิงฐานตัวเอง เปรียบเปิดประตูเมืองใ
-  8/10 ตชด.-ตร.-ปกครอง ไล่จับระทึก!ลีซอหนุ่มเวียงแหง ซิ่งกระบะขนยาบ้า 4 ล้านเ
-  8/10 ‘ศึกษิษฏ์’ โต้พรรคส้ม รู้ปมฮั้ว สว.มากสุด ชี้มีข้อมูลละเอียดตั้งแต่ต้น
-  8/10 โชเฟอร์ขนส่งพัสดุเอะใจ รับงานขนโต๊ะ-เก้าอี้ ไปส่งกรุงเทพฯ ผิดสังเกตรีบ
-  7/10 ดีเอสไอ เตรียมรับข้อมูล “หมอปลา-น้ำฟ้า” ปมเงินบริจาค “เกตี-กอหญ้า” 14 
-  ฝากระบบ X หาภาพแทน: “นายกฯ อนุทิน” ซัด สส.กล่าวหาทหารไทยยิงฐานตัวเอง เปรียบเปิดป
-  ฝากระบบ X หาภาพแทน: ตชด.-ตร.-ปกครอง ไล่จับระทึก!ลีซอหนุ่มเวียงแหง ซิ่งกระบะขนยาบ
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.985, 0.163], 'main_face_x': [0.334, 0.493], 'head_cut': False, 'collage': False, 'people_x': [0.042, 0.984], 'face_bottom': 0.967, 'bottom_clear': False, 'score': 7}) ตม.1 บุกจับ แม่เล้าชาวไทย ธุระจัดหา หญิงสาววัยรุ่น
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.046, 0.993, 0.115], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.732], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) น้ำมันโลกร่วง 6% หลังคองเกรสลงมติ จำกัดสงครามอิหร่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.6, 0.98, 0.94], 'main_face_x': [0.28, 0.46], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) ตำรวจ ปส. บุกตรวจค้นร้านคาราโอเกะย่านรามคำแหง จับน
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+บนเพจวันนี้มีแล้ว 28/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: narathiwat-sajor-shot) ตร. ตั้งประเด็น 4 คนร้าย บุกยิง สจ.รือเสาะเสียชีวิต เอี่ยวกา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: narathiwat-sajor-shot) เปิดนาทีสังหาร ส.อบจ.นราธิวาส มือปืนชุดดำ M16 จ่อยิง 8 นัดซ้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) ‘ชัชชาติ’ เผยค่าฝุ่น PM2.5 รายชั่วโมงเริ่มลดลง เตือนเฝ้าระวั
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: doi-glor-se-lo-car-crash) สลดเส้นทางขึ้น "กลอเซโล" รถนักท่องเที่ยว ตกเหวลึก 200 เมตร ด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) ฤดูฝุ่นมาแล้ว! หลายจังหวัดจมฝุ่น pm 2.5 เปิดที่มาปรากฏการณ์ 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) “ชัชชาติ”ชี้ท้องฟ้ากทม.ขมุกขมัวจาก“ฝุ่นอ้วน” จับตา 14-16 ธ.ค
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: euchart-parliament-defense-toxic) ฉก.ชุด 5 ลุยตรวจตามสั่งการ ‘รมว.สุชาติ’ โรงงานคัดแยกวัสดุ อ.
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) สธ. ผนึกท้องถิ่น-อสม. รับมือฝุ่น PM2.5 ดูแลกลุ่มเสี่ยง สวมหน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) คพ. ผนึกกำลังตรวจเข้มรถยนต์ควันดำ กทม.-ปริมณฑล สกัดต้นตอฝุ่น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) ‘พัฒนา’ สั่ง สธ.ทั่วประเทศรับมือฝุ่น PM2.5 เฝ้าระวังกลุ่มเสี
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: euchart-parliament-defense-toxic) จันทร์นี้รู้เรื่อง! ดีเอสไอ เรียก 'กัน จอมพลัง' สอบรอบ 2 คิว
+  รวมเป็นโพสต์เดียว (kor-ya-donation-csib): ปอศ.เผยพบเส้นเงินบริจาคช่วยค่ารักษา “กอหญ้า” โอนไม + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 5/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ปชน. ชวนด้อมส้มโหวตไม่ไว้วางใจรัฐบาล “อนุทิน-สุชาติ-พิพัฒน์” นำโด่ง
+  8/10 ปอศ.เผยพบเส้นเงินบริจาคช่วยค่ารักษา “กอหญ้า” โอนไม่ครบตามยอดบริจาค
+  8/10 คุณหญิงปัทมาร่วมยินดี “เบอร์ฮาเน” เลขาธิการ ANOC คนใหม่
+  8/10 ‘ลิซ่า’ มั่นใจ ‘โกงสอบท้องถิ่น’ สาวไม่ถึงตัวการใหญ่ กระตุกคนยอมจ่ายเสี
+  7/10 โฆษกทส.สวนเดือด ชมรมคนมวกเหล็ก กล่าวหาสุชาติ ทำมลพิษสระบุรี เตือน อย่า
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.722, 52, 981, 497], 'main_face_x': [0.354, 0.513], 'head_cut': False, 'collage': False, 'people_x': [0.279, 0.638], 'face_bottom': 0.231, 'bottom_clear': True, 'score': 8}) ปชน. ชวนด้อมส้มโหวตไม่ไว้วางใจรัฐบาล “อนุทิน-สุชาต
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ปชน. ชวนด้อมส้มโหวตไม่ไว้วางใจรัฐบาล “อนุทิน-สุชาติ-พิพัฒน์”
+  ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.99, 0.11], 'main_face_x': [0.58, 0.98], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': True, 'score': 4}) ปอศ. เผยพบเส้นเงินจากดารา-อินฟลู ‘กลุ่มพวกกัน’ ไม่
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.73, 0.34, 0.91, 0.66], 'main_face_x': [0.32, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.98], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 7}) เอกนิติ หัวโต๊ะ ประชุมแก้ฝุุ่นพิษ PM2.5 ตีปี๊บรถเก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.038, 0.941, 0.106], 'main_face_x': [0.597, 0.916], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.445, 'bottom_clear': True, 'score': 9}) นิกกี้ ณฉัตร ฟาดนิ่มๆ สวน รมว. ปมคนเที่ยว ตปท. มีเ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [879, 27, 988, 128], 'main_face_x': [0.0, 1.0], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 3}) นิกกี้ ณฉัตร ฟาดนิ่มๆ สวน รมว. ปมคนเที่ยว ตปท. มีเ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 4 (สำรอง 0)
-
-[1] เดลินิวส์: ‘ศึกษิษฏ์’ โต้พรรคส้ม รู้ปมฮั้ว สว.มากสุด ชี้มีข้อมูลละเอียดตั้งแต่ต้นแต่กลับนั่งทับไว้
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] ข่าวสด: โชเฟอร์ขนส่งพัสดุเอะใจ รับงานขนโต๊ะ-เก้าอี้ ไปส่งกรุงเทพฯ ผิดสังเกตรีบเข้าด่าน ผงะยาบ้าซุกในโต๊ะ กว่า 1 ล้านเม็ด
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[3] ข่าวสด: ตม.1 บุกจับ แม่เล้าชาวไทย ธุระจัดหา หญิงสาววัยรุ่น บริการต่างชาติ แจ้งข้อหาค้ามนุษย์
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[4] เดลินิวส์: ตำรวจ ปส. บุกตรวจค้นร้านคาราโอเกะย่านรามคำแหง จับนักเที่ยวมั่วยา 26 ราย
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+  ฝากระบบ X หาภาพแทน: คุณหญิงปัทมาร่วมยินดี “เบอร์ฮาเน” เลขาธิการ ANOC คนใหม่
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ‘ลิซ่า’ มั่นใจ ‘โกงสอบท้องถิ่น’ สาวไม่ถึงตัวการใหญ่ กระตุกคน
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 18/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~24 โพสต์ → รอบนี้โพสต์ 6
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+บนเพจวันนี้มีแล้ว 19/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 6
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Mbappé Hits 108 Goals in First 125 Real Madrid Matches After
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-mou-praise) Real Madrid dressing room impressed by Mourinho’s work with 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Five attackers Arsenal could sign in January transfer window
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Arsenal will sign Vinicus Junior from Real Madrid in January
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) Real Madrid Deliver Perfect Performance Under Mourinho in Ch
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Rodrygo shares emotional message after returning to Real Mad
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) มาดริดลิ่ว 16 ทีม แชมเปียนส์ ลีก หลังบุกทุบอาร์เซนอล - ลิเวอ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Positive Update Provided on Return of Real Madrid Forward Ro
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-14) Ex-Man Utd keeper in Europe’s best XI of the season so far d
-  รวมเป็นโพสต์เดียว (kroos-mou-vini-arsenal): 'It's obvious': Toni Kroos explains why Mourinho s + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-explains-vini-bench): Jose Mourinho explains why Yan Diomande benched Vi + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mbappe-ballon-dor-comments): Kylian Mbappé says Lamine Yamal also would have de + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (vini-mou-soldier): Real Madrid's 'crisis' striker ready to become Mou + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (gimenez-atleti-madrid-praise): Giménez responde a críticas por elogios al Real Ma + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (richards-mbappe-konsa): Micah Richards makes feelings clear amid doubts ov + อีก 4 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 33/60 ข่าว (เกณฑ์ 4/10)
-  10/10 Mourinho celebrates 200th Real Madrid game with Wenger dig
-  10/10 Jude Bellingham counters Thierry Henry’s doubts over Vinicius Junior’s
-  9/10 Real Madrid Told to Choose Between Kylian Mbappe and Vinicius Jr.
-  9/10 'It's obvious': Toni Kroos explains why Mourinho surprisingly left Vin
-  9/10 Trent Alexander-Arnold: Jose Mourinho reaches decision on selling Real
-  ฝากระบบ X หาภาพแทน: Mourinho celebrates 200th Real Madrid game with Wenger dig
-  ฝากระบบ X หาภาพแทน: Real Madrid Told to Choose Between Kylian Mbappe and Viniciu
-  ฝากระบบ X หาภาพแทน: 'It's obvious': Toni Kroos explains why Mourinho surprisingl
-  ฝากระบบ X หาภาพแทน: Jose Mourinho explains why Yan Diomande benched Vinicius Jun
-  ฝากระบบ X หาภาพแทน: "It's an excuse" - Real Madrid hero slams Jose Mourinho for 
-  ฝากระบบ X หาภาพแทน: Kylian Mbappé says Lamine Yamal also would have deserved the
-  ฝากระบบ X หาภาพแทน: Journalist Reveals Real Madrid's Stance on Vinicius Jr. and 
-  ฝากระบบ X หาภาพแทน: LaLiga: Why Is Denzel Dumfries, Florentino’s Big Bet, So Fru
-  ฝากระบบ X หาภาพแทน: Real Madrid's 'crisis' striker ready to become Mourinho's "s
-  ฝากระบบ X หาภาพแทน: Sports: Mourinho hails 'special' Mbappé after Real star leav
-  ฝากระบบ X หาภาพแทน: Real Madrid Dressing Room Rallies Behind Mourinho After Arse
-  ฝากระบบ X หาภาพแทน: Real Madrid: José Mourinho ignites for Jude Bellingham
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.65], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) José María Giménez: "Polémica y confusión conmigo,
-  ฝากระบบ X หาภาพแทน: Giménez responde a críticas por elogios al Real Madrid: "Pol
-  ฝากระบบ X หาภาพแทน: Micah Richards makes feelings clear amid doubts over Arsenal
-  ฝากระบบ X หาภาพแทน: Jose Mourinho defends Real Madrid's Champions League campaig
-  ฝากระบบ X หาภาพแทน: Real Madrid: Vinicius Junior faces brutal reality after Mour
-  ฝากระบบ X หาภาพแทน: “The Best Decision of My Life”: Aurélien Tchouaméni Reveals 
-  ฝากระบบ X หาภาพแทน: The four stages on the road to a new Vinicius Junior scandal
-  ฝากระบบ X หาภาพแทน: Official: punishments announced for Real Madrid star and Mou
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-ข่าวใหม่ 33 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 0 (สำรอง 0)

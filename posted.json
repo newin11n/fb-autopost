@@ -393,12 +393,21 @@
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6433773",
 "533904023765526|https://www.matichon.co.th/?p=6012041",
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/12/militao-regreso-diferente.html",
-"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/11/periostitis-tibial-retrasa-cuentas-asencio-regreso.html"
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/11/periostitis-tibial-retrasa-cuentas-asencio-regreso.html",
+"533904023765526|https://www.thaipost.net/?p=1127148",
+"533904023765526|https://www.matichon.co.th/?p=6012162",
+"533904023765526|https://www.khaosod.co.th/?p=10501210",
+"533904023765526|https://www.khaosod.co.th/?p=10501216",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262112/jose-mourinho-sobre-palabras-gimenez-dicho-simplemente-verdad.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261211/1004261859/gimenez-responde-criticas-elogios-real-madrid-polemica-confusion-no.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/12/mourinho-quiero-arbitros-extranjeros-liga-hay-datos-son-increibles.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262115/nuevo-mensaje-mourinho-arbitros.html",
+"498481313357999|https://www.managingmadrid.com/?p=116634"
 ],
 "daily": {
 "2026-12-12": {
-"498481313357999": 9,
-"533904023765526": 7
+"498481313357999": 12,
+"533904023765526": 11
 }
 },
 "stories": {
@@ -508,6 +517,18 @@
 "huijsen-londres-madrid": {
 "ts": 1797034830.3499098,
 "title": "El mensaje irónico del Real Madrid sobre Huijsen"
+},
+"gimenez-mourinho-response": {
+"ts": 1797071073.4563046,
+"title": "Jose Mourinho, sobre las palabras de Giménez: \"Ha dicho simplemente la verdad\""
+},
+"mourinho-referees-complaint": {
+"ts": 1797071089.3585637,
+"title": "Mourinho: \"No quiero árbitros extranjeros en la Liga, pero hay datos que son increíbles\""
+},
+"camavinga-bernardo-lineup": {
+"ts": 1797071169.89625,
+"title": "Camavinga, Bernardo Silva to start against Osasuna with Tchouameni suspended"
 }
 }
 }

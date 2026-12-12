@@ -839,7 +839,10 @@ def rank_items(items, page_cfg, cfg, stories=None):
 นักวิเคราะห์/อดีตนักเตะแต่ละคนที่วิจารณ์เกมเดียวกัน = คนละเรื่อง เช่น "henry-analysis-arsenal-madrid", "carragher-analysis-arsenal-madrid")
 หรือข่าวเหตุการณ์เดียวกันเป๊ะจากหลายสำนัก ให้ใส่ k เป็นชื่อเรื่องภาษาอังกฤษสั้นๆ เหมือนกัน เช่น "mourinho-presser-pre-arsenal"
 ข่าวที่ไม่ซ้ำกับข่าวไหน ให้ k เป็น "" (คนเดียวกันแต่คนละเหตุการณ์/คนละวัน = คนละเรื่อง)
-เรื่องที่เพจโพสต์ไปแล้ว (ถ้าข่าวไหนเป็นเรื่องเดียวกับในนี้ ให้ใช้ k เดิมตรงตัว):
+เรื่องที่เพจโพสต์ไปแล้ว (พาดหัวไทยของโพสต์บนเพจ): ถ้าข่าวไหนเล่า "ข้อเท็จจริงเดียวกัน" กับโพสต์ในนี้
+แม้จะต่างภาษา ต่างสำนัก ใช้คำต่างกัน หรือเล่าคนละมุม (เช่น ได้รางวัลเดียวกัน, ตัวเลขสถิติเดียวกัน, กลับมาซ้อมครั้งเดียวกัน,
+คำพูดเดียวกันในแถลงข่าวเดียวกัน, คดีเดียวกันที่ยังไม่มีความคืบหน้าใหม่) ให้ใช้ k เดิมตรงตัว (ผู้ใช้สั่ง 2026-12-12: ห้ามลงข่าวซ้ำ)
+ยกเว้นมีความคืบหน้าใหม่จริงๆ (เช่น จับคนร้ายได้แล้ว, ผลตรวจออกแล้ว, เปลี่ยนจากข่าวลือเป็นทางการ):
 {done}
 
 ตอบเป็น JSON เท่านั้น: {{"scores": [{{"n": 0, "s": 7, "k": ""}}, ...]}} ครบทุกข่าว
@@ -1550,24 +1553,51 @@ def load_tokens():
     return tokens
 
 
-PAGE_HEADS = {}   # page_id -> พาดหัว (บรรทัดแรก) ของโพสต์บนเพจวันนี้ รวมของระบบ X — กันโพสต์เรื่องซ้ำข้ามระบบ
+PAGE_HEADS = {}   # page_id -> พาดหัว (บรรทัดแรก) ของโพสต์บนเพจ 30 ชม.ล่าสุด รวมของระบบ X — กันโพสต์เรื่องซ้ำข้ามระบบ
+DUP_THRESHOLD = 0.5   # ผู้ใช้สั่ง 2026-12-12: มีข่าวลงซ้ำ (ดิโอมานเด้ 3 รอบ, โรดรีโก้, เอ็มบัปเป้ 108 ประตู) ต้องเช็กก่อนโพสต์
+
+
+def _grams(s, k=3):
+    s = re.sub(r"[^\w฀-๿]", "", (s or "").lower())
+    return {s[i:i + k] for i in range(max(0, len(s) - k + 1))}
+
+
+def dup_of(texts, heads, thr=DUP_THRESHOLD):
+    """พาดหัวใหม่ซ้ำกับโพสต์ที่มีบนเพจแล้วไหม (เทียบตัวอักษร 3 ตัวติดกันที่ตรงกัน) คืนพาดหัวเดิมที่ซ้ำ หรือ None"""
+    for t in texts:
+        A = _grams(t)
+        if len(A) < 8:
+            continue
+        for h in heads:
+            B = _grams(h)
+            if len(B) >= 8 and len(A & B) / min(len(A), len(B)) >= thr:
+                return h
+    return None
 
 
 def page_posts_today(page_id, token):
-    """นับโพสต์บนเพจตั้งแต่เที่ยงคืน (เวลาไทย) รวมโพสต์จากทุกระบบ คืน None ถ้าดึงไม่ได้"""
+    """นับโพสต์บนเพจตั้งแต่เที่ยงคืน (เวลาไทย) รวมโพสต์จากทุกระบบ คืน None ถ้าดึงไม่ได้
+    (พาดหัวเก็บย้อนไป 30 ชม. ไว้กันข่าวซ้ำ แต่นับเฉพาะของวันนี้)"""
     since = int(datetime.now(BKK).replace(hour=0, minute=0, second=0, microsecond=0).timestamp())
+    look = min(since, int(time.time()) - 30 * 3600)
     url = f"{GRAPH}/{page_id}/published_posts"
-    params = {"since": since, "limit": 100, "fields": "id,message", "access_token": token}
+    params = {"since": look, "limit": 100, "fields": "id,message,created_time", "access_token": token}
     count = 0
     heads = PAGE_HEADS.setdefault(page_id, [])
     try:
-        for _ in range(5):
+        for _ in range(8):
             r = requests.get(url, params=params, timeout=30)
             data = r.json()
             if "error" in data:
                 print(f"  (นับโพสต์บนเพจไม่ได้: {data['error'].get('message')})")
                 return None
-            count += len(data.get("data", []))
+            for p in data.get("data", []):
+                try:
+                    ts = int(datetime.fromisoformat(str(p.get("created_time")).replace("+0000", "+00:00")).timestamp())
+                except Exception:
+                    ts = since
+                if ts >= since:
+                    count += 1
             heads += [(p.get("message") or "").split("\n")[0][:120] for p in data.get("data", []) if p.get("message")]
             nxt = (data.get("paging") or {}).get("next")
             if not nxt:
@@ -1675,7 +1705,7 @@ def main():
             page = dict(page, _match_note=MATCH_NOTE)
             quota = max(quota, min(page.get("match_per_run", 3), left_today))
         known = {k: v.get("title", "") for k, v in stories.items()}
-        for n_, h_ in enumerate(PAGE_HEADS.get(page_id, [])[:80]):   # โพสต์บนเพจจริง (รวมระบบ X)
+        for n_, h_ in enumerate(PAGE_HEADS.get(page_id, [])[:160]):   # โพสต์บนเพจจริง (รวมระบบ X)
             known[f"onpage-{n_}"] = h_
         unique = rank_items(unique, page, cfg, known)
         todo = []
@@ -1755,6 +1785,15 @@ def main():
                 # ผู้ใช้สั่ง 2026-12-11: ห้ามโพสต์แค่พาดหัว ต้องมีเนื้อข่าว — AI เขียนไม่ได้ (เช่น โควตาหมด) ให้ข้าม
                 print("  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว")
                 continue
+            first = post["caption"].split("\n")[0]
+            same = dup_of([first, post.get("headline", "")], PAGE_HEADS.get(page_id, []))
+            if same:
+                # ผู้ใช้สั่ง 2026-12-12: ห้ามลงข่าวซ้ำ (เช็กกับทุกโพสต์บนเพจ 30 ชม. รวมของระบบ X)
+                print(f"  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → {same[:70]}")
+                for it in [item] + (item.get("_extra") or []):
+                    posted.add(f"{page_id}|{it['id']}")
+                    state["posted"].append(f"{page_id}|{it['id']}")
+                continue
             # ไม่แนบลิงก์ต้นทางในโพสต์ (Facebook ลดการมองเห็นโพสต์ที่มีลิงก์ออกนอกเว็บ) บอกแค่ชื่อสำนักข่าว
             message = f"{post['caption']}\n\nที่มา: {item['source']}\n\n{hashtags(page, post)}"
 
@@ -1794,6 +1833,7 @@ def main():
                 else:
                     res = post_link(page_id, token, message, item["link"])
                 print(f"  ✓ โพสต์แล้ว id={res.get('post_id') or res.get('id')}")
+                PAGE_HEADS.setdefault(page_id, []).append(first)   # ข่าวถัดไปในรอบเดียวกันจะได้ไม่ซ้ำกับอันนี้
                 for it in [item] + (item.get("_extra") or []):   # ข่าวที่รวมไว้ในโพสต์นี้ ไม่ต้องโพสต์แยกอีก
                     key = f"{page_id}|{it['id']}"
                     posted.add(key)

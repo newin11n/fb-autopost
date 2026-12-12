@@ -2,54 +2,30 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 12/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 10
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: narathiwat-sajor-shot) เปิดโต๊ะข่าวสุดสัปดาห์ | ร้าวหนัก! "ภูมิใจไทย VS ประชาชาติ" 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: narathiwat-sajor-shot) ลอบยิง ‘เฮงยาแลเบ๊าะ’ ส.อบจ.นราธิวาส ดับหน้าบ้านพัก ตร.สอบ 3
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: doi-glor-se-lo-car-crash) ทริปสลด! รถนักท่องเที่ยวตกเหว “ดอยกลอเซโล” เสียชีวิต 1 ราย เ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: narathiwat-sajor-shot) อุกอาจ! คนร้ายบุกยิง “สจ.รือเสาะ” เสียชีวิตคาบ้าน ลงมือเพียง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: doi-glor-se-lo-car-crash) รถยนต์มุ่งหน้ากลอเซโล จ.แม่ฮ่องสอน ตกเหวลึก 200 ม. เสียชีวิต
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: narathiwat-sajor-shot) คนร้ายอุกอาจ ลอบยิง สจ.นราธิวาส เสียชีวิตคาบ้านพัก
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) รัฐบาล ห่วงสถานการณ์ฝุ่น PM2.5 เตือนช่วง 11-18 ธ.ค. มีแนวโน้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) เช้านี้ค่าฝุ่นPM2.5เกินมาตรฐาน 30 พื้นที่ แนะสวมหน้ากากอนามั
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) กรุงเทพอากาศไม่ดี ค่าฝุ่น PM 2.5 วันนี้ เยอะอยู่ 'ปทุมวัน-ยา
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) กทม. จมฝุ่น PM2.5 เปิด 12 เขตพุ่งเกินเกณฑ์สูงสุด “ปทุมวัน” น
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) รัฐบาลสั่งผู้ว่าฯ 76 จังหวัด-กทม. ใช้กฎหมายเข้มรับมือ PM2.5 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) ค่าฝุ่น PM 2.5 กทม.เช้านี้ เกินมาตรฐานอยู่ในระดับสีส้ม 30 พื
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: diesel-price-cut-dec12) ปรับน้ำมันลดแล้ว อัปเดต ราคาน้ำมันวันนี้ 12 ธ.ค.69 ดีเซล เบน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: diesel-price-cut-dec12) ราคาน้ำมันวันนี้ 12 ธันวาคม 2569 อัปเดตล่าสุด น้ำมัน "เบนซิน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: 2-senators-wrong-group-court-jan27) ลงสมัครสว.ผิดกลุ่ม Archives
-คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 6/10)
-  10/10 เปิดเกมเผด็จศึกระบอบน้ำเงิน คดีฮั้ว สว.สะเทือน อนุทิน-เนวิน ภูมิใจไทย
-  9/10 สภาฯ วุ่นอีก หลัง 'ภท.' ว้าก ฝ่ายค้านหุบปาก ฉุนถูกไล่ออกห้องประชุม
-  9/10 เพื่อไทย โต้ก่อนนี้ส้มก็ไม่แตะฮั้วสว.-เขากระโดง มุ่งแต่ MOA แนะพิสูจน์
-  9/10 ร้าวหนัก? “พรรคประชาชาติ” เสียงแตก 3:2 โหวตหนุน “อนุทิน”
-  9/10 ถอดรหัส ‘ครม.ลูกเทพ’ นามสกุลเปิดทาง ผลงานต่ออายุอำนาจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.68], 'head_cut': False, 'collage': True, 'people_x': [0.18, 0.91], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) เปิดเกมเผด็จศึกระบอบน้ำเงิน คดีฮั้ว สว.สะเทือน อนุ
-  ฝากระบบ X หาภาพแทน: สภาฯ วุ่นอีก หลัง 'ภท.' ว้าก ฝ่ายค้านหุบปาก ฉุนถูกไล่ออกห้อง
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: เพื่อไทย โต้ก่อนนี้ส้มก็ไม่แตะฮั้วสว.-เขากระโดง มุ่งแต่ MOA 
-  ฝากระบบ X หาภาพแทน: ร้าวหนัก? “พรรคประชาชาติ” เสียงแตก 3:2 โหวตหนุน “อนุทิน”
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: รวบโอปปาหนุ่มซุกศพสาว อ้างผู้เสียชีวิตฉีดสารเสพติดแล้วน็อกไป
-ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] THE STANDARD: ถอดรหัส ‘ครม.ลูกเทพ’ นามสกุลเปิดทาง ผลงานต่ออายุอำนาจ
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 11/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 6
+ควรมีถึงตอนนี้ ~19 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Athletic (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {

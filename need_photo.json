@@ -1,45 +1,5 @@
 [
  {
-  "page": "tao",
-  "story": "https://www.dailynews.co.th/?post_type=news&p=6434238",
-  "score": 8,
-  "title": "‘ฮุน เซน’สุดมั่น ประกาศปิดด่านอีก 100-500 ปี เขมรก็ไม่ล่มสลาย บอก’เสี่ยหนู’หุบปากเรื่องเปิดปิดด่านเสียที",
-  "source": "เดลินิวส์",
-  "link": "https://www.dailynews.co.th/news/6434238/",
-  "others": [],
-  "ts": "2026-12-12 21:18"
- },
- {
-  "page": "tao",
-  "story": "https://www.dailynews.co.th/?post_type=news&p=6434224",
-  "score": 8,
-  "title": "‘อภิสิทธิ์’แจง’ระบอบ น หนู can do no wrong’ ไม่เกี่ยวสถาบัน",
-  "source": "เดลินิวส์",
-  "link": "https://www.dailynews.co.th/news/6434224/",
-  "others": [],
-  "ts": "2026-12-12 21:18"
- },
- {
-  "page": "windista",
-  "story": "henry-analysis-arsenal-madrid",
-  "score": 9,
-  "title": "\"Where are you going?\": Thierry Henry tears into Arsenal star after Real Madrid's four-minute blitz",
-  "source": "Lente Desportiva",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYTQ0cGJTYTRhbi1tb2dDdWo3VVNydmxaSzJZdlN1c1J1QTFlN2JqZVFCNFVuZEh3VC1HMHByV1Y5SVh5bHlsel9oNFpLTnpxM0h3S3U0bDJKX1lwQVRhdHVQaWg3b1lTRGlCMEpfQ2QwVzllYVpXTzRKMXMzRWo3YXhwdTA3aDV1VFUzZ0lPdjBzZWR4WTQzOEZWUGZFWVkwN2xlWkRWQU1yQVNHYWZFaUE3VzUtR09VNVBPd0t1NUk?oc=5",
-  "others": [],
-  "ts": "2026-12-12 21:19"
- },
- {
-  "page": "windista",
-  "story": "CBMiwgFBVV95cUxOOTJEcmJiX1J0SmlDajhDN0lBOUlrX1I2bm9JWEZ4TXdRMGJWR1E4TW40Z0dUUmhVTWM4RzcyTVJKUnVFYWhIV2FVUFpXWnVBT243WjlyMm9wbENqLU1FZTZDX2JYOXV4enlfdHhoU1RUVUJpb01CM0s3V1c4Q0duX1k4T0cyYnc2NnQwUnNnLWJkelVmbFdsRDNkUUp5V2xQcjJYdkZCRFZhTVFDTzg5WXliaUNISmVaYS1Lal9iX1Jhdw",
-  "score": 9,
-  "title": "Real Madrid Teammates Reportedly Don't Want Vinicius Jr. to Start",
-  "source": "roundtable.io",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOTJEcmJiX1J0SmlDajhDN0lBOUlrX1I2bm9JWEZ4TXdRMGJWR1E4TW40Z0dUUmhVTWM4RzcyTVJKUnVFYWhIV2FVUFpXWnVBT243WjlyMm9wbENqLU1FZTZDX2JYOXV4enlfdHhoU1RUVUJpb01CM0s3V1c4Q0duX1k4T0cyYnc2NnQwUnNnLWJkelVmbFdsRDNkUUp5V2xQcjJYdkZCRFZhTVFDTzg5WXliaUNISmVaYS1Lal9iX1Jhdw?oc=5",
-  "others": [],
-  "ts": "2026-12-12 21:19"
- },
- {
   "page": "windista",
   "story": "CBMiU0FVX3lxTE1URURzNWNQTDl4dkE3Z3hQb2RxaU01ZFFCMFczQnNYaVpwRGt3NDFnWGxDTE1iVHN3YUpPN1VEOUNFbEVyeVVWZEllUlVPRV9TSk5V",
   "score": 8,
@@ -409,5 +369,50 @@
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2p3TWp5X1ZPOGdjU0ZYTzQ5eVllOUNFdHhTWDF4QnJZTEp6a1lUcjlLNzZsQXNpa2d4UWdYWnZtNVZsRzJzZ2t4RG1sdDlxSzcwT1E4YkxYZlhDVnYydjZLNG9UbzUzcTllZjZWNkNibGZXWkpmaEpHYjJlOGR5RHlKNkNPWEVvZHJyY1F2ZG9aT1I5Z1VFeWVlOER6eElQUmpGbHVkOTgxVzB3NFRv?oc=5",
   "others": [],
   "ts": "2026-12-13 02:18"
+ },
+ {
+  "page": "windista",
+  "story": "henry-bellingham-arsenal-madrid",
+  "score": 9,
+  "title": "Jude Bellingham refuses to take Thierry Henry's bait over Vinicius Jr after Real Madrid beat Arsenal",
+  "source": "Lente Desportiva",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVlhub053SVJQNGo2NDQ1WWQwZ3E2RkQwX0hqVmhpbk9HUzBIejF6UEU0UnVwVHVaTlNacUJSVzFQaGVoMDVHMW4xN24xVjRrSjBCaTNGNDJWSjFVOXNUeW5zd29ra0lIUWMwYTc1blVNWWpJSU1YNUdweW0wT1c3UDYyMl9hVTFwZUhPUmk3dHptZmxNYUpGbk9Na0habVA2M3VTVFhLNHhDMDJwZkx1SEt1U3VlbXBBR0xwNEdFNnljY2hmazlR?oc=5",
+  "others": [],
+  "ts": "2026-12-13 03:17"
+ },
+ {
+  "page": "windista",
+  "story": "mourinho-dressing-room-secrets",
+  "score": 9,
+  "title": "Mourinho admits two of his stars never spoke to each other",
+  "source": "Tu Futbolero",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX19DV0pDWlJZY3VCbERwMG04ZmRiZ1N2aUtyY0VlNkNXLVVqZ09vVl9MNnBzeUZoZGloMFdDZm0yWkxsMDlObVk3c2MxczViY2QwR281WVJFcFVJalhOdFozazliVU5PVnU5RmhlbGt5U05ZUFFWeV9YNGN5VTRoT2FLWDlOZ3JYQW1JQ25kbzlfNkVTRU5NUURBb3d2YzMxRy1j?oc=5",
+  "others": [],
+  "ts": "2026-12-13 03:17"
+ },
+ {
+  "page": "windista",
+  "story": "endrick-transfer-rumors",
+  "score": 8,
+  "title": "Mourinho shuts the door on a departure, but Real Madrid star does not change his decision",
+  "source": "dukagjini.com",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTlwZnJpUDV5QXhKd0dPWFBoUlAwbDJ1S0RyQ1c1akY4QWdxQmVuSTFhSTdsbHgySGc4NGJRcFNSc19va09veVd0YTVXeUdlTGxpbTVkSU1WYTdZWmJlRDlUWWxBMU5VbVhoOXRaMDdiM3ZIc3JSUTlKZmh4cUFaZzRqZ3M3SmN0X1ZuMG9PTWxtTWcxbEV6Y21ZZDJJNWdDeVE?oc=5",
+  "others": [
+   "Goal.com: Mourinho shuts the door on an exit, but Real Madrid star stands by his decision"
+  ],
+  "ts": "2026-12-13 03:17"
+ },
+ {
+  "page": "windista",
+  "story": "mourinho-madrid-record",
+  "score": 8,
+  "title": "Ahead of Ancelotti and Zidane: Mourinho surpasses the best version of himself at Real Madrid",
+  "source": "شبكة تواصل الإخبارية",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpRk83aFJzQ2hoRU5sVGZwZUM1eGV2TERieVdZR2wxNkNXU0ctS3VRUzBGT2N1WGxIaTRIdjFCRzUxTG1wWmQ4MGE0TndqTFh1b2lR?oc=5",
+  "others": [
+   "Goal.com: Outdoing Ancelotti and Zidane: Mourinho surpasses his best Real Madrid version",
+   "The Times: Are we falling in love with magisterial Jose Mourinho all over again?"
+  ],
+  "ts": "2026-12-13 03:17"
  }
 ]

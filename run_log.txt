@@ -2,133 +2,129 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 37/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 41/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) คาหนังคาเขา! รถบรรทุก ลอบปล่อยของเหลวต้องสงสัย ลงท่อระบายน้ำ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-post-debate-interview) ‘อนุทิน’ หัวเราะบอก ‘ใครร้อนตัวก็พรรคนั้น’ หลังโฆษกรัฐบาลโพส
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) ผู้ว่าฯ ชัชชาติ เผยอากาศโปร่งขึ้นเพราะชื้นลด เฝ้าระวังฝุ่นสะ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-dust-rising-december) พัฒนา สั่ง สธ.ทั่วไทย รับมือฝุ่น PM2.5 เฝ้าระวังกลุ่มเสี่ยง 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: euchart-parliament-defense-toxic) สุชาติ ตรวจโรงคัดแยกวัสดุ ศรีมหาโพธิพบขยะอิเล็กทรอนิกส์-คราบ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: narathiwat-sajor-shot) เร่งแกะรอย 4 คนร้าย บุกยิง สจ.รือเสาะ คนดัง ไม่ตัดประเด็นการ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: noraseth-claw-machine-gambling) ทนายนรเศรษฐ์ ร้องเอาผิดเจ้าของร้านตู้คีบตุ๊กตา Grandland ปมพ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: narathiwat-sajor-shot) นครพนมเดือด! ชาวบ้านดวลปืนระอุ กระสุนพลาดเจาะพลทหารดับ
-คัดข่าวตามความน่าสนใจ: ผ่าน 10/60 ข่าว (เกณฑ์ 6/10)
-  8/10 'สมรภูมิช่องสะงำ' ลามนอกสภา 'กาสิโน'เสริมใยเหล็กโยง'ทุนไทย'
-  8/10 ‘นันทิวัฒน์’ ชี้ฝ่ายค้านซักฟอกไร้ใบเสร็จ เอาคนโกงติดคุกแค่วาทกรรม ราคา
-  8/10 “พงศกร” ซัด “หมอเอก” อย่าเอาความเป็น “งูเห่า” ตัดสินพรรคอื่น
-  8/10 โฆษก ปชป. ตอกกลับ หมอเอก อย่าเอาความเป็น งูเห่า ในตัวเอง มาตัดสินพรรคอ
-  8/10 เหมือนตายทั้งเป็น! เสี่ยบาสเปิดใจทุบล้ง ปัดซ้อม "มาดามหญิงอุ้ย" ดับ
-  ฝากระบบ X หาภาพแทน: 'สมรภูมิช่องสะงำ' ลามนอกสภา 'กาสิโน'เสริมใยเหล็กโยง'ทุนไทย'
-  ฝากระบบ X หาภาพแทน: “พงศกร” ซัด “หมอเอก” อย่าเอาความเป็น “งูเห่า” ตัดสินพรรคอื่น
-  ฝากระบบ X หาภาพแทน: โฆษก ปชป. ตอกกลับ หมอเอก อย่าเอาความเป็น งูเห่า ในตัวเอง มาต
-  ฝากระบบ X หาภาพแทน: เหมือนตายทั้งเป็น! เสี่ยบาสเปิดใจทุบล้ง ปัดซ้อม "มาดามหญิงอุ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.044, 0.963, 0.117], 'main_face_x': [0.589, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.347, 0.985], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) มติชนเปิดเวที ‘ไฮปาร์กธิปไตย’ ปลุกพลัง ปักธงช่วงชิ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: euchart-parliament-defense-toxic) ฉก.ชุด 5 ขานรับคำสั่ง ‘สุชาติ’ ลุยตรวจโรงงานปราจีนฯ พบขยะอิเ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) พระช็อก หนุ่มใหญ่ปืนดุ ลั่นไกยิงพ่อเลี้ยงดับต่อหน้าขณะบิณฑบา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) ตำรวจบุกรวบช่างสักหื่น ทำอนาจารลูกค้าสาววัย 17 ตกใจวิ่งหนีขึ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: utnt-withdraw-government) 'อรรถวิชช์' แจงถอนตัว รัฐบาลเมินข้อเสนอพลังงาน ลั่น รทสช. มี
+  รวมเป็นโพสต์เดียว (anutin-spokesman-rumor-party): นายกฯ หัวเราะ ตอบปมโฆษกฯ โพสต์ปริศนา มีคนขอร่วมรัฐ + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (anutin-open-pa02-prachinburi): นายกฯ เปิดโรงงาน PA02 ที่ปราจีนบุรี ติงกฎหมายคร่ำค + อีก 5 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 6/10)
+  9/10 นายกฯ เผยหารือ "ฮุน มาเนต" กัมพูชารับเจรจาไร้ภาคบังคับ ยันยังไม่เปิดด่
+  9/10 นายกฯ หัวเราะ ตอบปมโฆษกฯ โพสต์ปริศนา มีคนขอร่วมรัฐบาล ลั่น “ใครร้อนตัว
+  9/10 นักวิชาการชี้ เผาขยะอิเล็กฯ ไม่ง่าย ฝังกลบก็เสี่ยงปนเปื้อน รัฐต้องคิดใ
+  9/10 นายกฯ เปิดโรงงาน PA02 ที่ปราจีนบุรี ติงกฎหมายคร่ำครึกระทบนักลงทุน
+  9/10 ‘ยศชนัน’ เร่งแก้สารพิษข้ามแดน ผนึก 2 องค์กรโลก จ่อถกทูตจีน 18 ธ.ค. นี้
+  ฝากระบบ X หาภาพแทน: นายกฯ เผยหารือ "ฮุน มาเนต" กัมพูชารับเจรจาไร้ภาคบังคับ ยันยั
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.985, 0.95], 'main_face_x': [0.312, 0.609], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.584, 'bottom_clear': False, 'score': 6}) นายกฯ หัวเราะ ตอบปมโฆษกฯ โพสต์ปริศนา มีคนขอร่วมรัฐ
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด แทน
+  ฝากระบบ X หาภาพแทน: นักวิชาการชี้ เผาขยะอิเล็กฯ ไม่ง่าย ฝังกลบก็เสี่ยงปนเปื้อน ร
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.35, 0.67], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 8}) นายกฯ เปิดโรงงาน PA02 ที่ปราจีนบุรี ติงกฎหมายคร่ำค
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.963, 0.163], 'main_face_x': [0.342, 0.548], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.387, 'bottom_clear': True, 'score': 6}) นายกฯ ลั่นงานเยอะแต่รักษาสัญญา ร่วมเปิดโรงงานบ.เพ๊
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ มติชน แทน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.44, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.77], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) ‘ยศชนัน’ เร่งแก้สารพิษข้ามแดน ผนึก 2 องค์กรโลก จ่อ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.62], 'head_cut': False, 'collage': True, 'people_x': [0.26, 0.87], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 3}) ‘ยศชนัน’ เร่งแก้สารพิษข้ามแดน ผนึก 2 องค์กรโลก จ่อ
+  ฝากระบบ X หาภาพแทน: ‘ยศชนัน’ เร่งแก้สารพิษข้ามแดน ผนึก 2 องค์กรโลก จ่อถกทูตจีน 1
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.849, 0.49, 0.963, 0.962], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) วอนช่วยตามหา น้องวาวา วัย 1 ขวบ 4 เดือน พลัดหลงในป
+  ฝากระบบ X หาภาพแทน: วอนช่วยตามหา น้องวาวา วัย 1 ขวบ 4 เดือน พลัดหลงในป่าอ้อยเกือ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.016, 0.957, 0.106], 'main_face_x': [0.28, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 6}) ญาติเศร้า รับร่างหนุ่ม17 เสียชีวิตเหตุ เด็กช่างยกพ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.016, 0.916, 0.089], 'main_face_x': [0.587, 0.927], 'head_cut': False, 'collage': False, 'people_x': [0.003, 0.927], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 4}) ญาติเศร้า รับร่างหนุ่ม17 เสียชีวิตเหตุ เด็กช่างยกพ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.19, 0.98, 0.98], 'main_face_x': [0.32, 0.36], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.36], 'face_bottom': 0.95, 'bottom_clear': True, 'score': 1}) ญาติเศร้า รับร่างหนุ่ม17 เสียชีวิตเหตุ เด็กช่างยกพ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.038, 0.985, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.021, 0.984], 'face_bottom': 0.536, 'bottom_clear': True, 'score': 2}) ญาติเศร้า รับร่างหนุ่ม17 เสียชีวิตเหตุ เด็กช่างยกพ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.98, 0.1], 'main_face_x': [0.34, 0.53], 'head_cut': False, 'collage': True, 'people_x': [0.16, 0.62], 'face_bottom': 0.35, 'bottom_clear': False, 'score': 4}) ญาติเศร้า รับร่างหนุ่ม17 เสียชีวิตเหตุ เด็กช่างยกพ
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+  ใช้ภาพอื่นในข่าว (ภาพที่ 6) แทนภาพหลัก
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 4 (สำรอง 0)
 
-[1] ไทยโพสต์: ‘นันทิวัฒน์’ ชี้ฝ่ายค้านซักฟอกไร้ใบเสร็จ เอาคนโกงติดคุกแค่วาทกรรม ราคาคุย
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ ลงสตอรี่แล้ว id=29827333513528429
-  ✓ โพสต์แล้ว id=533904023765526_1019113571267081
+[1] ข่าวสด: นายกฯ หัวเราะ ปม โฆษกรัฐบาล โพสต์ปริศนา มีคนขอร่วมรัฐบาล แย้ม “ใครร้อนตัวก็พรรคนั้นแหละ”
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=2356093201855951
+  ✓ โพสต์แล้ว id=533904023765526_1019162694595502
 
-[2] มติชน: มติชนเปิดเวที ‘ไฮปาร์กธิปไตย’ ปลุกพลัง ปักธงช่วงชิง ‘เสียงประชาชน’ – ปราปต์ ร่ายกวี ‘มิ่งมิตร’
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 17:30
-  ✓ ลงสตอรี่แล้ว id=29072041569157841
-  ✓ โพสต์แล้ว id=1019113861267052
+[2] มติชน: นายกฯ ลั่นงานเยอะแต่รักษาสัญญา ร่วมเปิดโรงงานบ.เพ๊งเชินฯ ปราจีน ย้ำต้องไม่กระทบชุมชน
+  ตั้งเวลาโพสต์ 18:30
+  ✓ ลงสตอรี่แล้ว id=40640590335555575
+  ✓ โพสต์แล้ว id=1019163737928731
 
-[3] ข่าวสด: สลดรับอรุณ หนุ่มลั่นไกปลิดชีพพ่อเลี้ยง ต่อหน้าพระบิณฑบาต หลวงตาเล่านาทีระทึก
-  ตั้งเวลาโพสต์ 17:44
-  ✓ ลงสตอรี่แล้ว id=1725739665934153
-  ✓ โพสต์แล้ว id=1019114371267001
+[3] ประชาชาติธุรกิจ: แจ้ง 5 หน่วยงานเร่งตั้ง สนง.บริหารจัดการเพื่ออากาศสะอาด
+  ตั้งเวลาโพสต์ 18:44
+  ✓ ลงสตอรี่แล้ว id=1198342526228356
+  ✓ โพสต์แล้ว id=1019164534595318
 
-[4] ข่าวสด: สาวกู้เงินนอกระบบ 10 เจ้า หมุนเงินไม่ทัน ถูกประจาน วอนขอผ่อนชำระวันละ 100 ทุกเจ้า
-  ตั้งเวลาโพสต์ 17:59
-  ✓ ลงสตอรี่แล้ว id=1865420668109487
-  ✓ โพสต์แล้ว id=1019116041266834
+[4] ข่าวสด: ญาติเศร้า รับร่างหนุ่ม17 เสียชีวิตเหตุ เด็กช่างยกพวกวิวาท-ยิงสนั่น พ่อยันลูกเป็นไรเดอร์ เรียนกศน.
+  ตั้งเวลาโพสต์ 18:59
+  ✓ ลงสตอรี่แล้ว id=1211701784527842
+  ✓ โพสต์แล้ว id=1019165227928582
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 27/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 3
+บนเพจวันนี้มีแล้ว 30/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 2
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) José Mourinho defends Vinicius Junior, confirms Real Madrid 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-26) Mourinho: "¿Laporta? No quiero saber lo que dice, ni quiero 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) Mbappé Hits 108 Goals in First 125 Real Madrid Matches After
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Mourinho: I'm proud of the dressing room, and the Atletico s
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) Real Madrid first into Champions League last 16 after 4-2 wi
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) Real Madrid Deliver Perfect Performance Under Mourinho in Ch
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-mou-praise) Real Madrid dressing room impressed by Mourinho’s work with 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) Real Madrid Dressing Room Rallies Behind Mourinho After Arse
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Real Madrid, Mourinho "I don't want foreign referees in La L
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenal-madrid-ucl-match-report) มาดริดลิ่ว 16 ทีม แชมเปียนส์ ลีก หลังบุกทุบอาร์เซนอล - ลิเวอ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Positive Update Provided on Return of Real Madrid Forward Ro
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho Slams VAR After Tchouameni’s Red Card in Madrid’s 1
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-bernardo-lineup) Vinicius Jr. To Spearhead Mourinho’s Attack | 4-2-3-1 Real M
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-mou-praise) Real Madrid dressing room impressed by Mourinho’s work with 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Rodrygo shares emotional message after returning to Real Mad
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-21) Ex-Man Utd keeper in Europe’s best XI of the season so far d
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Five attackers Arsenal could sign in January transfer window
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-transfer-rumors) Arsenal will sign Vinicus Junior from Real Madrid in January
-  รวมเป็นโพสต์เดียว (mourinho-vinicius-referees): Mourinho: I will defend Vinicius against Real Madr + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (gimenez-mourinho-response): Jose Mourinho, sobre las palabras de Giménez: "Ha  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-referees-complaint): Nuevo mensaje de Mourinho a los árbitros + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (kroos-mourinho-vinicius-arsenal): 'It's obvious': Toni Kroos explains why Mourinho s + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-quotes-dec): Mourinho: “No-one can work a miracle to make those + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (dumfries-mourinho-situation): Real Madrid Star Denzel Dumfries Gets Bad News Und + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (kane-bellingham-five-aside): Kane makes Bellingham his only non-Bayern pick for + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 31/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Mourinho: I will defend Vinicius against Real Madrid fans, and I refus
-  9/10 Jose Mourinho, sobre las palabras de Giménez: "Ha dicho simplemente la
-  9/10 Nuevo mensaje de Mourinho a los árbitros
-  9/10 เอ็มบัปเป้ พูดตรงๆจังหวะกระชากหนี คอนซ่า ไปยิงพา เรอัลมาดริด ชนะ อาร์เ
-  9/10 Mourinho Slams VAR After Tchouameni’s Red Card in Madrid’s 1-1 Draw: L
-  ฝากระบบ X หาภาพแทน: Mourinho: I will defend Vinicius against Real Madrid fans, a
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.70)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.24, 0.52], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.77], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) Nuevo mensaje de Mourinho a los árbitros
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.38-0.62)
-  ใช้ภาพจากข่าวเดียวกันของ Marca แทน
-  ฝากระบบ X หาภาพแทน: เอ็มบัปเป้ พูดตรงๆจังหวะกระชากหนี คอนซ่า ไปยิงพา เรอัลมาดริด
-  ฝากระบบ X หาภาพแทน: Mourinho Slams VAR After Tchouameni’s Red Card in Madrid’s 1
-  ฝากระบบ X หาภาพแทน: 'It's obvious': Toni Kroos explains why Mourinho surprisingl
-  ฝากระบบ X หาภาพแทน: Sports: Mourinho hails 'special' Mbappé after Real star leav
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.7], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.93], 'face_bottom': 0.84, 'bottom_clear': False, 'score': 8}) Mourinho: “No-one can work a miracle to make those
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.23, 0.7], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.95], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 8}) Mourinho: “No-one can work a miracle to make those
-  ฝากระบบ X หาภาพแทน: Mourinho: “No-one can work a miracle to make those who don’t
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.48, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.41, 0.91], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) "Mourinho sabe que guardo resentimiento por lo que
-  ฝากระบบ X หาภาพแทน: "Mourinho sabe que guardo resentimiento por lo que pasó, fue
-  หน้าคนหลักกว้างเกินกรอบแนวตั้ง → ลองภาพอื่น
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.49-0.73)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.64)
-  ฝากระบบ X หาภาพแทน: “My team doesn’t break”: José Mourinho defends Real Madrid a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: rodrygo-training-december) Positive Update Provided on Return of Real Madrid Forward Ro
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Real Madrid Defender Raul Asencio Nearing Bernabeu Exit Door
+  รวมเป็นโพสต์เดียว (kroos-mourinho-vinicius-analysis): Kroos Says Mourinho Is Keeping Vinicius Junior on  + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-defends-vinicius): Jose Mourinho defends Vinicius Junior's "impeccabl + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (vinicius-diomande-transfer-rumors): Jose Mourinho explains why Yan Diomande benched Vi + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (endrick-transfer-milan): Endrick stalled: Milan want him, Mourinho says no + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-real-madrid-impact): Jose Mourinho just cracked the Real Madrid code th + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-pre-match-osasuna): Mourinho talks Vinicius, Camavinga, Bernardo, Tcho + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (kane-bellingham-pick): Kane makes Bellingham his only non-Bayern pick for + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (dumfries-mourinho-real-madrid): Real Madrid Star Denzel Dumfries Gets Bad News Und + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (asencio-injury-update): Asencio, única baja en el entrenamiento del Real M + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Kroos Says Mourinho Is Keeping Vinicius Junior on the Bench to Protect
+  9/10 Jose Mourinho defends Vinicius Junior's "impeccable" behaviour this se
+  9/10 Jose Mourinho explains why Yan Diomande benched Vinicius Junior vs Ars
+  8/10 Mourinho admits two of his stars never spoke to each other
+  8/10 Mourinho: "¿Laporta? No quiero saber lo que dice, ni quiero comentar"
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.58-0.75)
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.63)
+  ฝากระบบ X หาภาพแทน: Jose Mourinho explains why Yan Diomande benched Vinicius Jun
+  ฝากระบบ X หาภาพแทน: Mourinho admits two of his stars never spoke to each other
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.62], 'face_bottom': 0.69, 'bottom_clear': True, 'score': 3}) Mourinho: "¿Laporta? No quiero saber lo que dice, 
+  ฝากระบบ X หาภาพแทน: Mourinho: "¿Laporta? No quiero saber lo que dice, ni quiero 
   ฝากระบบ X หาภาพแทน: Endrick stalled: Milan want him, Mourinho says no
-  ฝากระบบ X หาภาพแทน: Journalist Reveals Real Madrid's Stance on Vinicius Jr. and 
-  ฝากระบบ X หาภาพแทน: Real Madrid Told to Choose Between Kylian Mbappe and Viniciu
-  ฝากระบบ X หาภาพแทน: Real Madrid Teammates Reportedly Don't Want Vinicius Jr. to 
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold: Jose Mourinho reaches decision on se
+  ฝากระบบ X หาภาพแทน: เอ็มบัปเป้ พูดตรงๆจังหวะกระชากหนี คอนซ่า ไปยิงพา เรอัลมาดริด
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.44-0.53)
   ฝากระบบ X หาภาพแทน: Jose Mourinho just cracked the Real Madrid code that eluded 
-  ฝากระบบ X หาภาพแทน: PSG makes Michael Olise dream, Europe bows to Mourinho’s Rea
-  ฝากระบบ X หาภาพแทน: ‘If it were Lamine, it would have been deserved’ — Kylian Mb
-  ฝากระบบ X หาภาพแทน: Real Madrid: José Mourinho ignites for Jude Bellingham
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 4}) Vinicius, a examen en el Bernabéu
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.16-0.39)
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.69)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Vinicius, a examen en el Bernabéu
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 3}) Vinicius, a examen en el Bernabéu
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 0.33], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) Ex-Man Utd keeper in Europe’s best XI of the seaso
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.345, 0.63], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 6}) Ex-Man Utd keeper in Europe’s best XI of the seaso
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [794, 22, 977, 88], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 2}) Ex-Man Utd keeper in Europe’s best XI of the seaso
   ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 31 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 3 (สำรอง 2)
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 2 (สำรอง 2)
 
-[1] Mundo Deportivo: Jose Mourinho, sobre las palabras de Giménez: "Ha dicho simplemente la verdad"
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=29577325818626951
-  ✓ โพสต์แล้ว id=498481313357999_122212574960769030
-
-[2] Marca: Mourinho: "No quiero árbitros extranjeros en la Liga, pero hay datos que son increíbles"
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 17:33
-  ✓ ลงสตอรี่แล้ว id=1718166239984350
-  ✓ โพสต์แล้ว id=122212575122769030
-
-[3] Managing Madrid: Camavinga, Bernardo Silva to start against Osasuna with Tchouameni suspended
+[1] Mundo Deportivo: La opinión de Kroos sobre la suplencia de Vinicius
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 17:55
-  ✓ ลงสตอรี่แล้ว id=1877925300000286
-  ✓ โพสต์แล้ว id=122212575872769030
+  ✓ ลงสตอรี่แล้ว id=1614597793805765
+  ✓ โพสต์แล้ว id=498481313357999_122212581152769030
+
+[2] Mundo Deportivo: "Con todo lo que ha dado al Real Madrid, Vinicius merece respeto"
+[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AIp1PyH1aqYRd3Ap22gLOM)
+  ตั้งเวลาโพสต์ 18:34
+  ✓ ลงสตอรี่แล้ว id=1923384415687115
+  ✓ โพสต์แล้ว id=498481313357999_122212581938769030

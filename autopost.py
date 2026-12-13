@@ -303,38 +303,6 @@ def portrait_crop(im, item):
     return out
 
 
-BANK_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "photo_bank")
-BANK_NAMES = {   # คำในพาดหัว -> โฟลเดอร์ภาพของคนนั้น
-    "mourinho": "mourinho", "vinicius": "vinicius", "vinícius": "vinicius", "vini ": "vinicius", "vini jr": "vinicius",
-    "mbapp": "mbappe", "bellingham": "bellingham", "valverde": "valverde", "kroos": "kroos", "guler": "guler", "güler": "guler",
-    "diomande": "diomande", "diomandé": "diomande", "rodrygo": "rodrygo", "camavinga": "camavinga", "huijsen": "huijsen",
-    "endrick": "endrick", "asencio": "asencio", "arteta": "arteta", "courtois": "courtois",
-}
-
-
-def bank_photo(page_key, item):
-    """(ผู้ใช้สั่ง 2026-12-13: โพสต์ให้ถึงเป้า) ภาพข่าวใช้ไม่ได้ -> ใช้ภาพที่ตรวจแล้วของคนที่เป็นเรื่องหลักของข่าว
-    จาก photo_bank/<page>/<คน>/ (ภาพสะอาด ไม่มีโลโก้สื่อ หน้าชัด) เลือกคนที่ชื่อขึ้นก่อนในพาดหัว"""
-    root = os.path.join(BANK_DIR, page_key)
-    if not os.path.isdir(root):
-        return None
-    title = " " + (item.get("title") or "").lower() + " "
-    hits = sorted((title.find(k), d) for k, d in BANK_NAMES.items() if k in title)
-    for _, d in hits:
-        folder = os.path.join(root, d)
-        files = sorted(f for f in os.listdir(folder) if f.endswith(".jpg")) if os.path.isdir(folder) else []
-        if files:
-            f = files[sum(map(ord, item.get("id", ""))) % len(files)]
-            try:
-                im = Image.open(os.path.join(folder, f)).convert("RGB")
-            except Exception:
-                continue
-            item["_photo"] = im
-            print(f"  ใช้ภาพคลังของ {d} ({f}) แทนภาพข่าวที่ใช้ไม่ได้")
-            return im
-    return None
-
-
 NEED_PHOTO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "need_photo.json")
 
 
@@ -1797,9 +1765,7 @@ def main():
                         todo.append(alt)
                         break
                 else:
-                    if bank_photo(page_key_of(page), i) is not None:
-                        todo.append(i)
-                    elif i.get("_score", 0) >= page.get("need_photo_min", 8):
+                    if i.get("_score", 0) >= page.get("need_photo_min", 8):
                         note_need_photo("windista" if page.get("card_style") == "windista_x" else "tao", i)
             if sort_wm:   # ภาพแบบที่ต้องการขึ้นก่อน (ยังเรียงตามความน่าสนใจ) ไม่พอค่อยใช้อีกแบบ เพจจะได้ไม่ขาดโพสต์
                 todo = ([t for t in todo if bool(t.get("_wm")) == want] + [t for t in todo if bool(t.get("_wm")) != want])[:quota + page.get("qc_spares", 3)]

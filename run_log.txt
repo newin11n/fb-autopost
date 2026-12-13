@@ -2,118 +2,87 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 21/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 23/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-chiew-critical-condition) ด่วน ! ‘บิ๊กจิ๋ว’ อาการสุดวิกฤติ แพทย์คาดอยู่ได้อีก 1-2 วัน 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) สยองเมืองปทุมธานี! เด็กแว้นกว่า 50 คัน ซิ่งหนีตำรวจเกี่ยวกัน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) ขยายผลพ่อไทยทิพย์! จับ 3 ราย ผัวเมียจีนสวมสิทธิปี 57 อ้างได้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) อุทาหรณ์อุบัติเหตุ เด็กแว้นซิ่งหนีการจับกุม เกี่ยวกันล้ม ตาย
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) รวบขบวนการพ่อไทยทิพย์ จับกุมผู้ต้องหาได้ 3 ราย สองสามีภรรยาช
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-46) ผู้ดูแลเผยช่วงเวลาสุดท้าย 'พันช์คุง' แฟนคลับแห่ไว้อาลัย
-  รวมเป็นโพสต์เดียว (apisit-no-homework-censor): ‘อภิสิทธิ์’ เย้ยผลซักฟอก เหมือนรัฐบาลไม่ได้ส่งการบ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (anutin-withdraw-yingcheep-lawsuit): ยุติศึกข้อพิพาท! "อนุทิน" ถอนฟ้อง "ยิ่งชีพ" พรุ่งน + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘อภิสิทธิ์’ เย้ยผลซักฟอก เหมือนรัฐบาลไม่ได้ส่งการบ้าน ไม่ตอบปมเขากระโด
-  9/10 อึ้งทั้งประเทศ! กำนันมะโนแฉซื้อเสียงเลือกผู้ใหญ่บ้าน หมดเงิน 9 ล้าน จ่
-  9/10 ยุติศึกข้อพิพาท! "อนุทิน" ถอนฟ้อง "ยิ่งชีพ" พรุ่งนี้ยื่นศาล ย้ำไม่ใช่ก
-  9/10 ‘ยิ่งชีพ’ ท้า ‘อนุทิน’ มาพูดความจริงคดีหมิ่นฯฮั้วสว. พร้อมยอมแพ้ติดคุก
-  9/10 ซัดหน้าชา "พลพีร์" ฟาดยับ "สส.กังฟู" ทำ "ไทย" เสียเปรียบ "เขมร" หากยัง
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.088, 0.963, 0.959], 'main_face_x': [0.435, 0.655], 'head_cut': False, 'collage': False, 'people_x': [0.203, 0.932], 'face_bottom': 0.658, 'bottom_clear': False, 'score': 6}) ‘อภิสิทธิ์’ เย้ยผลซักฟอก เหมือนรัฐบาลไม่ได้ส่งการบ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.071, 0.99, 0.198], 'main_face_x': [0.251, 0.463], 'head_cut': False, 'collage': True, 'people_x': [0.245, 0.999], 'face_bottom': 0.862, 'bottom_clear': False, 'score': 5}) อภิสิทธิ์ ให้คะแนนไม่ได้ รบ.ไม่แจงซักฟอก เหมือนไม่
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ใช้ภาพจากข่าวเดียวกันของ มติชน แทน
-  ฝากระบบ X หาภาพแทน: อึ้งทั้งประเทศ! กำนันมะโนแฉซื้อเสียงเลือกผู้ใหญ่บ้าน หมดเงิน
-  ใช้ข่าวเดียวกันจาก THE STANDARD แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [15, 70, 165, 118], 'main_face_x': [0.54, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.43, 0.95], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) อนุทินเตรียมถอนฟ้อง ‘ยิ่งชีพ’ 14 ธ.ค. นี้ ย้ำไม่ได
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.38, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.94], 'face_bottom': 0.42, 'bottom_clear': True, 'score': 8}) ‘ยิ่งชีพ’ ท้า ‘อนุทิน’ มาพูดความจริงคดีหมิ่นฯฮั้วส
-  ฝากระบบ X หาภาพแทน: ‘ยิ่งชีพ’ ท้า ‘อนุทิน’ มาพูดความจริงคดีหมิ่นฯฮั้วสว. พร้อมยอ
-  ฝากระบบ X หาภาพแทน: ซัดหน้าชา "พลพีร์" ฟาดยับ "สส.กังฟู" ทำ "ไทย" เสียเปรียบ "เข
-  ฝากระบบ X หาภาพแทน: ซัดไม่ยั้ง "อภิสิทธิ์" เปิดไส้ใน "ระบอบ น.หนู" ลั่นบังอาจสร้
-  ฝากระบบ X หาภาพแทน: News1. . สภาเดือด! อภิปรายไม่ไว้วางใจ แฉปม "Thai Passport" พ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ‘ปชน.’ โพสต์คลิปหลังศึกซักฟอก ชวนร่วมกันบริจาคเงิน
-  ฝากระบบ X หาภาพแทน: ‘ปชน.’ โพสต์คลิปหลังศึกซักฟอก ชวนร่วมกันบริจาคเงินเข้าพรรค บ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.04, 0.34], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.99], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) ‘ไอติม‘ ชี้ ’แดง-สมพาน‘ สมัคร สว.ผิดกลุ่ม อาจเป็น 
-  ฝากระบบ X หาภาพแทน: ‘ไอติม‘ ชี้ ’แดง-สมพาน‘ สมัคร สว.ผิดกลุ่ม อาจเป็น ’โดมิโนตัว
-  ฝากระบบ X หาภาพแทน: จีนทำอย่างไร? ลดฝุ่นในเมืองได้เร็ว
-  ฝากระบบ X หาภาพแทน: 'กาดี ไอเซนคอต' โค่น 'เนทันยาฮู' ได้เป็น 'นายกรัฐมนตรีอิสราเ
-  ฝากระบบ X หาภาพแทน: พริษฐ์ บี้ กกต. ส่งสำนวนฮั้วสว.77 คนให้ศาลด่วน ชี้โครงสร้างส
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: doi-glor-se-lo-car-crash) รถตู้นักท่องเที่ยว กลับจากเชียงใหม่ คนขับควานหายาดมก่อนวูบ พ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: doi-glor-se-lo-car-crash) ด่วน! รถตู้เชียงใหม่มุ่งหน้ากรุงเทพฯ เสียหลักชนเสาไฟฟ้าที่ลำ
+  รวมเป็นโพสต์เดียว (anutin-withdraws-ilaw-lawsuit): “ยิ่งชีพ” ชี้ “อนุทิน” ถอนฟ้องปมฮั้ว สว. แค่แก้เก้ + อีก 11 ข่าว
+  รวมเป็นโพสต์เดียว (parit-wanphet-strategy): พริษฐ์ เหน็บรัฐบาล ซักฟอกฝ่ายค้าน ตอบข้อกล่าวหาไม่ + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 6/60 ข่าว (เกณฑ์ 6/10)
+  9/10 “ยิ่งชีพ” ชี้ “อนุทิน” ถอนฟ้องปมฮั้ว สว. แค่แก้เก้อ จับตา 3-5 เดือนคดี
+  9/10 ชาวบ้านเพชรบูรณ์โวย น้ำเสียหอพักโรงงานไหลลงแม่น้ำป่าสัก เน่าเหม็นทั้งส
+  8/10 ‘อดีตสว.สมชาย’ กระตุก ‘ฝ่ายค้าน’ อย่าจบแค่พึงพอใจคะแนนนิยม ต้องนำหลักฐ
+  8/10 ปชน.ขอบริจาคต่อ ชวนร่วมสู้ระบอบสีน้ำเงิน ชี้เงินประชาชนคือเกราะป้องกัน
+  8/10 พริษฐ์ เหน็บรัฐบาล ซักฟอกฝ่ายค้าน ตอบข้อกล่าวหาไม่ได้เลย ยุทธการโรยเกล
+  ใช้ข่าวเดียวกันจาก ช่องวัน31 แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.838, 0.046, 0.975, 0.165], 'main_face_x': [0.085, 0.276], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.965], 'face_bottom': 0.485, 'bottom_clear': True, 'score': 4}) “ยิ่งชีพ” เห็นด้วย “อนุทิน” ถอนฟ้องปมฮั้ว สว.mฝาก 
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: 'พริษฐ์' จับตา พิพากษา 2สว. สมัครผิดกลุ่ม เป็นโดมิโนเอาผิด ก
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.375, 0.645], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 8}) ‘สส.ไอติม’ ประกาศลุย ‘โรยเกลือ’ เช็กบิลรัฐบาลนอกสภ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.57, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.91], 'face_bottom': 0.43, 'bottom_clear': True, 'score': 6}) ‘สส.ไอติม’ ประกาศลุย ‘โรยเกลือ’ เช็กบิลรัฐบาลนอกสภ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.66], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) ‘สส.ไอติม’ ประกาศลุย ‘โรยเกลือ’ เช็กบิลรัฐบาลนอกสภ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  ใช้ภาพจากข่าวเดียวกันของ THE STANDARD แทน
+  ฝากระบบ X หาภาพแทน: ชาวบ้านเพชรบูรณ์โวย น้ำเสียหอพักโรงงานไหลลงแม่น้ำป่าสัก เน่า
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.5, 0.91], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.95], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) ‘อดีตสว.สมชาย’ กระตุก ‘ฝ่ายค้าน’ อย่าจบแค่พึงพอใจค
+  ฝากระบบ X หาภาพแทน: ‘อดีตสว.สมชาย’ กระตุก ‘ฝ่ายค้าน’ อย่าจบแค่พึงพอใจคะแนนนิยม ต
+  ฝากระบบ X หาภาพแทน: ปชน.ขอบริจาคต่อ ชวนร่วมสู้ระบอบสีน้ำเงิน ชี้เงินประชาชนคือเก
+  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ฝากระบบ X หาภาพแทน: “อภิสิทธิ์” ซัดรัฐบาลด้อยค่าซักฟอก ใช้ขรก.แจงแทน จ่อยื่น ป.ป
+ข่าวใหม่ 6 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] มติชน: อภิสิทธิ์ ให้คะแนนไม่ได้ รบ.ไม่แจงซักฟอก เหมือนไม่ส่งการบ้าน ซัดกลับ หมอเอก ไม่เรียนรู้หน้าที่โฆษก
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนไมโครโฟน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[1] THE STANDARD: ยิ่งชีพ มองอนุทินเตรียมถอนฟ้องแค่แก้เก้อ ฝากรัฐมนตรีถอนตาม ย้ำปมฮั้ว สว. ยังไม่จบ จับตา 3-5 เดือนข้างหน้า คดีคืบหน้าในชั้นศาล
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนไมโครโฟน (เช่น PPTV 36 และ ช่อง 3)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[2] ข่าวสด: พริษฐ์ บี้ กกต. ส่งสำนวนคดีฮั้วสว. 77 คน ให้ศาล จี้แก้รธน. ผุดไอเดียไม่มีวุฒิสภา
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1802759234142587
-  ✓ โพสต์แล้ว id=533904023765526_1020190784492693
-
-[3] เดลินิวส์: ‘สส.ไอติม’ ประกาศลุย ‘โรยเกลือ’ เช็กบิลรัฐบาลนอกสภา ม.ค.70
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AmjZqxFs0fI-or014bI35L)
-  ตั้งเวลาโพสต์ 15:29
-  ✓ ลงสตอรี่แล้ว id=30104692685795191
-  ✓ โพสต์แล้ว id=533904023765526_1020191761159262
+[2] ข่าวสด: ปชน. เดินหน้ายุทธการโรยเกลือ จ่อยื่นฟันทุจริต-ฮั้วสว. ภายใน ม.ค.70
+  ✓ ลงสตอรี่แล้ว id=1713194233812263
+  ✓ โพสต์แล้ว id=533904023765526_1020235994488172
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Arsenal: Vinicius Junior reaches FINAL decision on Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-26) Jose Mourinho changes Real Madrid's approach to Eder Militao
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Real Madrid superstar urged to leave as Arsenal watch on
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Real Madrid: Is Vinicius Jr being pushed towards the exit?
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Vinicius’s entourage push him towards leaving Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) El Zaragoza refuerza su liderato tras conquistar el Di Stéfa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho's chief warrior: the negative stat that reveals Rea
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho praises Real Madrid's spirit and confirms direct ap
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Alineaciones probables de Real Madrid y Osasuna en la jornad
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Vinicius and Mbappe don't have to be friends — Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Mourinho insists player friendship off the pitch is not a re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Sports: Mourinho hails 'special' Mbappé after Real star leav
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Three absentees: Mourinho musters Real Madrid’s weapons for 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Defensive Rot Set In Before Madrid Humiliation, Alan Shearer
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Arsenal tipped to make defensive change against Bournemouth 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Former Real Madrid Goalkeeper Reveals Barcelona Rejection
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) "Where are you going?": Thierry Henry tears into Arsenal sta
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) 'He was unfair to me!' - Antonio Silva reveals 'resentment' 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) La convocatoria de Osasuna para el Bernabéu
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) How has Mourinho changed the mood at Real Madrid?
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Real Madrid embraces Mourinho’s message
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho turns to his "failed" plan to get past Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) SCOUTING OSASUNA: The first meeting of Mourinho and Arrasate
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Update Provided on Future of Real Madrid Defender Alvaro Car
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho: Vinicius' behaviour has been impeccable
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) Mourinho: I will always defend Vinicius Junior
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Are we falling in love with magisterial Jose Mourinho all ov
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Mourinho praises Real Madrid's spirit and confirms direct ap
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinicius ahead of Osasuna clash
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) Vinicius and Mbappe don't have to be friends — Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) Mourinho insists player friendship off the pitch is not a re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-36) Mourinho shuts the door on a departure, but Real Madrid star
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-36) Mourinho shuts the door on an exit, but Real Madrid star sta
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) Three absentees: Mourinho musters Real Madrid’s weapons for 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) Mourinho’s surprising revelation about his most successful t
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinícius and Confirms He Will Start Against
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinícius Júnior ahead of Osasuna clash
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: Vinicius' behaviour has been impeccable
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) Three missing as Mourinho rallies Real Madrid's forces to fa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: I will always defend Vinicius Junior
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) 'He was unfair to me!' - Antonio Silva reveals 'resentment' 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Mourinho: Being yourself means being honest and direct
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho backs Vinicius Junior as Real Madrid star prep
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) 'Absolutely incredible!' - Jose Mourinho drops cryptic Liga 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) La convocatoria del Real Madrid para Osasuna
+  รวมเป็นโพสต์เดียว (vinicius-arsenal-transfer): Arsenal: Romano reveals huge Vinicius Jr update am + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (trent-situation-madrid): Has Trent Alexander-Arnold’s Real Madrid situation + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (real-madrid-osasuna-lineup): El posible once del Real Madrid ante Osasuna + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (real-madrid-osasuna-live): Real Madrid - Osasuna hoy, en directo: última hora + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (preview-madrid-osasuna): Real Madrid vs. Osasuna Predictions: Mourinho Need + อีก 5 ข่าว
 คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Mikel Arteta just paid Jose Mourinho the ultimate compliment
-  9/10 200-game milestone, 13 wins over Arsenal: Mourinho's night to remember
-  9/10 Mourinho’s surprising revelation about his most successful team: “Two 
-  9/10 Outdoing Ancelotti and Zidane: Mourinho surpasses his best Real Madrid
+  9/10 Jude Bellingham refuses to take Thierry Henry's bait over Vinicius Jr 
+  9/10 "Where are you going?": Thierry Henry tears into Arsenal star after Re
+  8/10 Arsenal: Romano reveals huge Vinicius Jr update amid decision to leave
+  8/10 Mikel Arteta just paid Jose Mourinho the ultimate compliment
   8/10 Has Trent Alexander-Arnold’s Real Madrid situation become ‘unsustainab
+  ฝากระบบ X หาภาพแทน: Jude Bellingham refuses to take Thierry Henry's bait over Vi
+  ฝากระบบ X หาภาพแทน: "Where are you going?": Thierry Henry tears into Arsenal sta
+  ใช้ข่าวเดียวกันจาก TEAMtalk แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.89], 'head_cut': False, 'collage': True, 'people_x': [0.31, 1.0], 'face_bottom': 0.68, 'bottom_clear': True, 'score': 8}) Arsenal: Vinicius Junior reaches FINAL decision on
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.88], 'head_cut': False, 'collage': False, 'people_x': [0.31, 1.0], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 8}) Arsenal: Vinicius Junior reaches FINAL decision on
   ฝากระบบ X หาภาพแทน: Mikel Arteta just paid Jose Mourinho the ultimate compliment
-  ฝากระบบ X หาภาพแทน: 200-game milestone, 13 wins over Arsenal: Mourinho's night t
-  ฝากระบบ X หาภาพแทน: Mourinho’s surprising revelation about his most successful t
   ฝากระบบ X หาภาพแทน: Has Trent Alexander-Arnold’s Real Madrid situation become ‘u
-  ฝากระบบ X หาภาพแทน: Alexander-Arnold is set to stay at Real Madrid in January de
-  ฝากระบบ X หาภาพแทน: Real Madrid Return to La Liga Matters: Osasuna Opposition Pr
-  ฝากระบบ X หาภาพแทน: Richards Defends Konsa After Mbappe Champions League Display
-  ฝากระบบ X หาภาพแทน: Mourinho shuts the door on a departure, but Real Madrid star
-  ฝากระบบ X หาภาพแทน: Mourinho shuts the door on an exit, but Real Madrid star sta
-  ฝากระบบ X หาภาพแทน: Three missing as Mourinho rallies Real Madrid's forces to fa
-  ฝากระบบ X หาภาพแทน: Jose Mourinho backs Vinicius Junior as Real Madrid star prep
-  ฝากระบบ X หาภาพแทน: 'Absolutely incredible!' - Jose Mourinho drops cryptic Liga 
+  ฝากระบบ X หาภาพแทน: Defensive Rot Set In Before Madrid Humiliation, Alan Shearer
 ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)

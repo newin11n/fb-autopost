@@ -2,89 +2,40 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 16/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 18/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) ไทยเจอเมียนมาหักลำ? เปิดคำเตือน 2 นักวิชาการ ชี้ปม "สารพิษ-จ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) รัฐบาลผนึกเครือข่ายสืบสวนโลก แก้มลพิษข้ามแดน ไล่เส้นทางเหมือ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) นิด้าโพล ชี้ประชาชนไม่เห็นด้วยแพ็กเกจ "ช่วยไทยพลัส" รถเก่าแล
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) โพลชี้ ปชช.เสียงข้างมาก"ไม่เห็นด้วยเลย"-ไม่สนเข้าร่วม 3 มาตร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mancity-chelsea-33) ดราม่าเดือด 6 ตุง! 'แมนฯ ซิตี้' เปิดรังเจ๊า 'เชลซี' สุดมัน 3
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) ‘หมอเอก’ ไม่หยุด! ถาม ‘ติ่งข่าว’ คำว่า “เมากาว-กินกาว” “คือว
-  รวมเป็นโพสต์เดียว (suan-dusit-poll-no-confidence): สำนักข่าวไอเอ็นเอ็น : innnews. . ฝ่ายค้าน “รักชนก” + อีก 3 ข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-44) โจทย์ใหญ่และยาก! รัฐบาล "น.หนู" ปม "ชายแดนกัมพูชา" หลัง "นาย
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mancity-chelsea-33) Palmer และ Rogers เฉลิมฉลองเลียนแบบถูกจับกุมตอบโต้ข่าวโรงแรม
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) มหาศาล! กองทัพวินมอเตอร์ไซค์เขาไม้แก้ว รวมพล Tomorrowland Th
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) วินจยย.นับพัน รอให้บริการหลังเลิกงาน Tomorrowland Thailand 2
+  รวมเป็นโพสต์เดียว (big-chiew-critical-condition): ‘ไพศาล’ แจ้งข่าว ‘บิ๊กจิ๋ว’ อาการวิกฤต ขอเปิดให้เย + อีก 1 ข่าว
 คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
-  9/10 สำนักข่าวไอเอ็นเอ็น : innnews. . ฝ่ายค้าน “รักชนก” คะแนนนำโด่งเวทีซักฟ
-  8/10 รัฐบาลเอาจริงคุมเข้มราคา ‘สินค้า–บริการ’ ช่วงปีใหม่
-  8/10 "วิกฤตศรัทธา คูหาไทย" กมธ.กิจการศาลฯ เปิดรายงานปมเลือก สว. ชี้ช่องโหว่
-  7/10 รวบ “แบงค์ กอลั่ม” ดาวติ๊กต็อก คดีพรากผู้เยาว์ เจ้าตัวลั่นไม่สำนึก ขอโ
-  7/10 📣 ดราม่าใหม่ “ทราย สก็อต” กลางเวที MGI All Stars! เมื่อคุณทรายสก็อต คอ
-  ใช้ข่าวเดียวกันจาก เดลินิวส์ แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.05, 0.99, 0.992], 'main_face_x': [0.575, 0.985], 'head_cut': False, 'collage': True, 'people_x': [0.117, 0.985], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 6}) โพลชี้ ‘ไอซ์-ศุภจี’ โดดเด่นศึกซักฟอก ประชาชนให้คะแ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.93, 0.35, 0.99], 'main_face_x': [0.64, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.85], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 8}) โพลชี้ ‘ไอซ์-ศุภจี’ โดดเด่นศึกซักฟอก ประชาชนให้คะแ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.98], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 8}) รัฐบาลเอาจริงคุมเข้มราคา ‘สินค้า–บริการ’ ช่วงปีใหม
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: "วิกฤตศรัทธา คูหาไทย" กมธ.กิจการศาลฯ เปิดรายงานปมเลือก สว. ช
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.11], 'main_face_x': [0.39, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.99], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 6}) แจ้ง 3 ข้อ เจ้าของบ้าน วัย 68 ปี ยิงหนุ่มถือมีดบุก
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  9/10 TOXIC LAND แดนเปื้อนพิษ Archives
+  8/10 ‘ไพศาล’ แจ้งข่าว ‘บิ๊กจิ๋ว’ อาการวิกฤต ขอเปิดให้เยี่ยมเป็นครั้งสุดท้าย
+  8/10 ฟ้องคดีทุจริต เจ๊กุ้ง 'นริศรา' รมช.นกหงส์หยกของตี๋กร่าง ป.ป.ช. ลุยเองข
+  8/10 ‘ปิยรัฐ’ จี้ ‘อนุทิน’ แจงปม ‘หมายจับทิพย์’ถามผู้ต้องกักชาวจีน 147 คนแห
+  8/10 “ยิ่งชีพ” ท้า “อนุทิน” ขึ้นศาลไต่สวนมูลฟ้องคดีหมิ่นฯ ฮั้ว สว. ด้วยตัวเ
+  ฝากระบบ X หาภาพแทน: TOXIC LAND แดนเปื้อนพิษ Archives
+  ฝากระบบ X หาภาพแทน: ฟ้องคดีทุจริต เจ๊กุ้ง 'นริศรา' รมช.นกหงส์หยกของตี๋กร่าง ป.ป.
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.29, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.83], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) ‘ปิยรัฐ’ จี้ ‘อนุทิน’ แจงปม ‘หมายจับทิพย์’ถามผู้ต้
+  ฝากระบบ X หาภาพแทน: ‘ปิยรัฐ’ จี้ ‘อนุทิน’ แจงปม ‘หมายจับทิพย์’ถามผู้ต้องกักชาวจี
+  ฝากระบบ X หาภาพแทน: “ยิ่งชีพ” ท้า “อนุทิน” ขึ้นศาลไต่สวนมูลฟ้องคดีหมิ่นฯ ฮั้ว สว
+  [!] อ่านหน้าข่าวไม่ได้ (Exceeded 30 redirects.)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [826, 105, 983, 182], 'main_face_x': [261, 438], 'head_cut': False, 'collage': True, 'people_x': [105, 974], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 7}) อาจารย์ม.อ. เผยคำพูดน.ศ. ชื่นชม ไอซ์ รักชนก ในศึกซ
+  ฝากระบบ X หาภาพแทน: อาจารย์ม.อ. เผยคำพูดน.ศ. ชื่นชม ไอซ์ รักชนก ในศึกซักฟอก สะท้
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.07, 0.98, 0.19], 'main_face_x': [0.7, 0.91], 'head_cut': False, 'collage': True, 'people_x': [0.09, 0.98], 'face_bottom': 0.52, 'bottom_clear': False, 'score': 5}) หนีไม่รอด! บุกรวบดาวติ๊กต็อกดัง คดีพรากผู้เยาว์-ย่
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] ไทยโพสต์: รัฐบาลเอาจริงคุมเข้มราคา ‘สินค้า–บริการ’ ช่วงปีใหม่
-  ✓ ลงสตอรี่แล้ว id=1733044044913934
-  ✓ โพสต์แล้ว id=533904023765526_1020061777838927
-
-[2] ข่าวสด: แจ้ง 3 ข้อ เจ้าของบ้าน วัย 68 ปี ยิงหนุ่มถือมีดบุกบ้านเสียชีวิต
-[!] AI ผิดพลาด (Expecting value: line 1 column 779 (char 778))
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 12:29
-  ✓ ลงสตอรี่แล้ว id=988246000800894
-  ✓ โพสต์แล้ว id=1020062521172186
+[1] ไทยโพสต์: ‘ไพศาล’ แจ้งข่าว ‘บิ๊กจิ๋ว’ อาการวิกฤต ขอเปิดให้เยี่ยมเป็นครั้งสุดท้าย
+  ✓ ลงสตอรี่แล้ว id=2339373510188216
+  ✓ โพสต์แล้ว id=533904023765526_1020105317834573
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~24 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinicius ahead of Osasuna clash
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinícius and Confirms He Will Start Against
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinícius Júnior ahead of Osasuna clash
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: Vinicius' behaviour has been impeccable
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: I will always defend Vinicius Junior
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho backs Vinicius Junior as Real Madrid star prep
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) 'Absolutely incredible!' - Jose Mourinho drops cryptic Liga 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Video: Mourinho proud of his dressing room and says Atletico
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Real Madrid, Mourinho "I don't want foreign referees in La L
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho defends Vinícius Júnior's 'impeccable' behavio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Mourinho: I'm proud of the dressing room, and the Atletico s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho turns to his "failed" plan to get past Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho: Being yourself means being honest and direct
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) A last chance? Mourinho sets Vinicius a new test at the Bern
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Vinicius showing the effort needed at Real Madrid – Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Jose Mourinho talks Jimenez, Vinicius, Camavinga, foreign re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Jose Mourinho: Stars don't have to be friends to succeed
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho admits two of his stars never spoke to each other
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Real Madrid: Is Vinicius Jr being pushed towards the exit?
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Vinicius’s entourage push him towards leaving Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Arsenal transfer news: Real Madrid star Vinicius Jr off the 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Papers: Arsenal put eight forwards on shortlist but Vini Jr 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Mourinho shuts the door on a departure, but Real Madrid star
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Mourinho shuts the door on an exit, but Real Madrid star sta
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Three absentees: Mourinho musters Real Madrid’s weapons for 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Three missing as Mourinho rallies Real Madrid's forces to fa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid Predicted Lineup vs. Osasuna: Vinicius Jr Return
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) SCOUTING OSASUNA: The first meeting of Mourinho and Arrasate
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) La convocatoria del Real Madrid para Osasuna
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 4/10)
-  8/10 Vinicius and Mbappe don't have to be friends — Mourinho
-  8/10 Jude Bellingham refuses to take Thierry Henry's bait over Vinicius Jr 
-  8/10 "Where are you going?": Thierry Henry tears into Arsenal star after Re
-  8/10 Sports: Mourinho hails 'special' Mbappé after Real star leav
-  8/10 Ahead of Ancelotti and Zidane: Mourinho surpasses the best version of 
-  ฝากระบบ X หาภาพแทน: "Where are you going?": Thierry Henry tears into Arsenal sta
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)

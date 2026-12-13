@@ -509,24 +509,21 @@
 "533904023765526|CBMiakFVX3lxTE92YTNNMU0zQW1DcVpqTHFpSTdwMzMtOHc2Qm9Ec19KN3MyQXR0b0twUkZBbXlXU3VBTUtNcjlpVWlKTm9TODdBcHBzdmRucV9SV3ViRjlOazZxTm9KWWxoTzJPaFIySEdmQWc",
 "533904023765526|https://thestandard.co/?p=1288680",
 "533904023765526|https://www.khaosod.co.th/?p=10501997",
-"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6435849"
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6435849",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6435995",
+"533904023765526|https://www.thaipost.net/?p=1127656",
+"533904023765526|https://www.matichon.co.th/?p=6013032",
+"533904023765526|CBMiVEFVX3lxTFBxN3NqNU1CZ21qZnRwbnFRMXp4MENSUC1jVUpDVllUc0plX0Y4bGFsWmJKTlVzdXBUckxYLXluRnlLUzlPNFZRZThkX3ZSdGhpOHA5cA",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6435919"
 ],
 "daily": {
 "2026-12-13": {
 "498481313357999": 8,
-"533904023765526": 21
+"533904023765526": 23
 }
 },
 "stories": {
 "533904023765526": {
-"narathiwat-sajor-shot": {
-"ts": 1797038335.9020038,
-"title": "คนร้ายชุดดำบุกยิง สจ.นราธิวาส เสียชีวิตคาบ้าน ปฏิบัติการ 30 วินาที เจ้าหน้าที่เร่งคลี่ปมเหตุ!"
-},
-"doi-glor-se-lo-car-crash": {
-"ts": 1797038427.747514,
-"title": "รถนักท่องเที่ยว ตกเขา ‘ดอยกลอเซโล’ พลิกคว่ำดิ่งเหว พบชายเสียชีวิต หญิงบาดเจ็บ"
-},
 "sathit-government-spit-back": {
 "ts": 1797063763.29861,
 "title": "‘สาทิตย์’ ตอก ‘โฆษกรัฐบาล’ แค่เห่าหน้าโพเดียม ซื่อบื่อ มะโน เฟอะฟะ ลั่นไม่เคยคิด เล็งฟ้อง 157 นายกฯ"
@@ -574,6 +571,10 @@
 "taekwondo-grand-slam-2026": {
 "ts": 1797168023.53257,
 "title": "“บัลลังก์” ปราบเบอร์ 1 โลก ก่อนคว้ารองแชมป์ ศึกใหญ่ส่งท้ายปี “อู๋ซี เวิลด์ เทควันโด แกรนด์สแลม 2026”"
+},
+"anutin-pray-temple": {
+"ts": 1797171623.1306999,
+"title": "ความสุขบ่ายวันอาทิตย์ นายกฯไหว้ขอพร‘พระพุทธชินราช’ ก่อนทำบุญปล่อยปลา"
 }
 },
 "498481313357999": {

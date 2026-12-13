@@ -2,81 +2,88 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 31/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 34/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-chiew-critical-condition) เดอะมอลล์ ทุ่ม 2 พันล้าน ปั้น ‘ไลฟ์สโตร์กรีน’ 30 ไร่ บูมย่าน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) เรือข้ามฟาก เกียร์ขัดข้องพุ่งชนโป๊ะท่าเรือห้างดัง คนไทย-ต่าง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) การค้นพ้อไดโนเสาร์ กำลังบอกว่าอีสานคือเป็นจั่งซี่
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) “สรรเพชญ” สั่งสอบข้อเท็จจริงเรือโดยสารชนท่าเรือ เร่งเยียวยาผ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) เจ้าชายวิลเลียมก้าวสู่บทบาทใหม่ ทรงเป็นกำลังสำคัญด้านการทูตข
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) สั่งเจ้าท่า ขยายตรวจสอบเรือ ตลอดแนวเจ้าพระยา หลังเรือข้ามฟาก
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) ผู้การฯ ตราดเรียกสอบ สาวโพสต์พาดพิง “ตำรวจบ่อไร่ขายพอต” เผยท
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) ไม่มีวันไหนที่ไม่คิดถึง! คุณตาวัย 92 ปี ยังคงขายหนังสือที่แป
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) หยูซิวเหรียญเงิน ศึกใหญ่ส่งท้ายปี อู๋ซี เวิลด์ เทควันโด แกรน
-  รวมเป็นโพสต์เดียว (taekwondo-grand-slam-2026): ชาวเน็ตฮือฮา! ‘เคอเคอ’ อัลปากาซูเปอร์สตาร์จีน นั่ง + อีก 4 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 10/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ชาวเน็ตฮือฮา! ‘เคอเคอ’ อัลปากาซูเปอร์สตาร์จีน นั่งรถบ้านข้ามมณฑล 1,100
-  8/10 หยู บัลลังก์ สู้เต็มที่ก่อนพ่ายหนุ่มเกาหลีใต้ คว้าเหรียญเงิน เทควันโดแ
-  7/10 สลดไฟไหม้ 2 ผัวเมียเสียชีวิต-เจ็บอีก 3 คาดไฟฟ้าลัดวงจรขณะชาร์จแบตจยย.ไ
-  7/10 สลดกลางดึก! ไฟไหม้ทาวน์เฮาส์วอด ดับสลด 2 ศพ ตร.เร่งหาต้นตอเพลิงไหม้ | 
-  7/10 คมนาคม สั่งสอบเรือข้ามฟากเกียร์ขัดข้อง ชนโป๊ะท่าเรือไอคอนสยาม เจ็บ 24 
-  ใช้ข่าวเดียวกันจาก THE STANDARD แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.05, 0.13, 0.22], 'main_face_x': [0.35, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.46], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 8}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [38, 35, 156, 112], 'main_face_x': [438, 576], 'head_cut': False, 'collage': False, 'people_x': [272, 689], 'face_bottom': 0.245, 'bottom_clear': True, 'score': 8}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.37, 0.33, 0.14, 0.02], 'main_face_x': [0.38, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.84], 'face_bottom': 0.24, 'bottom_clear': True, 'score': 9}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.02, 0.16, 0.11], 'main_face_x': [0.41, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.65], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 9}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.02, 0.16, 0.11], 'main_face_x': [0.46, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.79], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 8}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.035, 0.035, 0.155, 0.115], 'main_face_x': [0.465, 0.555], 'head_cut': False, 'collage': False, 'people_x': [0.38, 0.65], 'face_bottom': 0.18, 'bottom_clear': True, 'score': 8}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.37, 0.04, 1.0, 0.11], 'main_face_x': [0.46, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.34, 0.77], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 9}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.106, 0.983, 0.174], 'main_face_x': [0.439, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.322, 0.728], 'face_bottom': 0.358, 'bottom_clear': True, 'score': 8}) “บัลลังก์” ปราบเบอร์ 1 โลก ก่อนคว้ารองแชมป์ ศึกใหญ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-spokesman-rumor-party) ลุ้นหลังปีใหม่! ภท.ตบรางวัลกล้าธรรม ดึงร่วมรัฐบาล จับตาเกลี่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) พยากรณ์อากาศ 24 ชม.ข้างหน้า ‘เหนือ-อีสาน’ หนาวเย็น ‘ทั่วปท.’
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) สลดกลางดึก! ไฟไหม้ทาวน์เฮาส์วอด ดับสลด 2 ศพ ตร.เร่งหาต้นตอเพ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-14) ทลายเครือข่าย ‘พ่อทิพย์’ สวมสัญชาติไทยให้ลูกทุนจีนสีเทา จ่อส
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) “สรรเพชญ” สั่งกรมเจ้าท่าสอบด่วน เรือชนท่าเรือห้างดัง เจ็บ 24
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) เรือข้ามฟาก เกียร์ขัดข้องพุ่งชนโป๊ะท่าเรือห้างดัง คนไทย-ต่าง
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-24) DSI เตรียมเรียก "หมอปลา-น้ำฟ้า" แจงปมเงินรักษา "กอหญ้า-เกตี"
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) “สรรเพชญ” สั่งสอบข้อเท็จจริงเรือโดยสารชนท่าเรือ เร่งเยียวยาผ
+  รวมเป็นโพสต์เดียว (anutin-pray-temple): “อนุทิน” ควงภริยาทำบุญวันหยุด สักการะพระพุทธชินราช + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
+  8/10 อึ้งทั้งประเทศ! กำนันมะโนแฉซื้อเสียงเลือกผู้ใหญ่บ้าน หมดเงิน 9 ล้าน จ่
+  8/10 พระราชพิธีถวายพระเพลิงพระบรมศพ 15-19 ธ.ค. 69 พร้อมช่องทางชมสด
+  7/10 “อนุทิน” ควงภริยาทำบุญวันหยุด สักการะพระพุทธชินราช
+  7/10 “ดร.มัลลิกา” ลุย! เตรียมนำผู้ค้า TikTok ยื่นหนังสือถึงรัฐบาล แก้ปัญหาก
+  6/10 เจาะเกม ฮุนเซ็น แขวะ อนุทิน ปิดด่านหลังผลการเมือง? | เข้มข่าวค่ำ | 13 
+  ฝากระบบ X หาภาพแทน: อึ้งทั้งประเทศ! กำนันมะโนแฉซื้อเสียงเลือกผู้ใหญ่บ้าน หมดเงิน
+  ฝากระบบ X หาภาพแทน: พระราชพิธีถวายพระเพลิงพระบรมศพ 15-19 ธ.ค. 69 พร้อมช่องทางชมส
+  ใช้ข่าวเดียวกันจาก เดลินิวส์ แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.917, 0.088, 0.984, 0.181], 'main_face_x': [0.143, 0.203], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.963], 'face_bottom': 0.445, 'bottom_clear': True, 'score': 6}) วงแตก! ตร.บุกทลายบ่อนชนไก่ เซียนกระเจิง โดดน้ำ-มุด
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ใช้ภาพจากข่าวเดียวกันของ เดลินิวส์ แทน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.894, 0.033, 0.99, 0.169], 'main_face_x': [0.518, 0.669], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 6}) บุกจับนักพนัน ‘ไก่ชน’ วงแตกโดดฟรีสไตล์หนีตำรวจ ทิ้
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.875, 0.083, 0.98, 0.187], 'main_face_x': [0.158, 0.252], 'head_cut': False, 'collage': True, 'people_x': [0.104, 0.99], 'face_bottom': 0.593, 'bottom_clear': False, 'score': 3}) สลดไฟไหม้ 2 ผัวเมียเสียชีวิต-เจ็บอีก 3 คาดไฟฟ้าลัด
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 18 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 21 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] เดลินิวส์: “บัลลังก์” ปราบเบอร์ 1 โลก ก่อนคว้ารองแชมป์ ศึกใหญ่ส่งท้ายปี “อู๋ซี เวิลด์ เทควันโด แกรนด์สแลม 2026”
-[!] AI ผิดพลาด (Expecting ',' delimiter: line 3 column 868 (char 948))
-  ถอดชื่อไทยใหม่ 9 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1185130194004535
-  ✓ โพสต์แล้ว id=533904023765526_1020440267801078
+[1] เดลินิวส์: ความสุขบ่ายวันอาทิตย์ นายกฯไหว้ขอพร‘พระพุทธชินราช’ ก่อนทำบุญปล่อยปลา
+  ✓ ลงสตอรี่แล้ว id=1071162692692549
+  ✓ โพสต์แล้ว id=533904023765526_1020496851128753
 
-[2] ข่าวสด: หยู บัลลังก์ สู้เต็มที่ก่อนพ่ายหนุ่มเกาหลีใต้ คว้าเหรียญเงิน เทควันโดแกรนด์ สแลม แชมเปี้ยนส์
-  ตั้งเวลาโพสต์ 20:30
-  ✓ ลงสตอรี่แล้ว id=1478139261141858
-  ✓ โพสต์แล้ว id=1020441521134286
+[2] เดลินิวส์: วงแตก! ตร.บุกทลายบ่อนชนไก่ เซียนกระเจิง โดดน้ำ-มุดสุ่มไก่ ไล่จับได้ 13 ราย
+  ตั้งเวลาโพสต์ 21:29
+  ✓ ลงสตอรี่แล้ว id=1226743846976532
+  ✓ โพสต์แล้ว id=1020497207795384
 
-[3] เดลินิวส์: สลดไฟไหม้ 2 ผัวเมียเสียชีวิต-เจ็บอีก 3 คาดไฟฟ้าลัดวงจรขณะชาร์จแบตจยย.ไฟฟ้า
-  ตั้งเวลาโพสต์ 20:52
-  ✓ ลงสตอรี่แล้ว id=1512770147492090
-  ✓ โพสต์แล้ว id=1020442027800902
+[3] ข่าวสด: บุกจับนักพนัน ‘ไก่ชน’ วงแตกโดดฟรีสไตล์หนีตำรวจ ทิ้งไก่ลอยกลางคลอง รวบได้ 14 ราย
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🚨 วงแตก กระโดดน้ำ มุดสุ่มไก่หนี ตร.บุกทลายบ่อนชนไก่
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 14/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Mourinho (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho rejects the arrival of foreign referees in La Liga:
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Arsenal: Romano reveals huge Vinicius Jr update amid decisio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho confirms Vinicius will start against Osasuna and de
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) José Mourinho defends Atlético Madrid legend for Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinicius ahead of Osasuna clash
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Jose Mourinho has convinced Fede Valverde to do something Xa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) No goals, no assists, no shots: The Vinicius Junior performa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid superstar urged to leave as Arsenal watch on
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid: Is Vinicius Jr being pushed towards the exit?
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vinicius’s entourage push him towards leaving Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid - Osasuna hoy, en directo: última hora del parti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) José Mourinho explains why Vinícius Jr. didn’t play for Real
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Instant punishment after San Mames incident? Mourinho drops 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Osasuna threaten Mourinho with Real Madrid's favourite weapo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Line up Real Madrid vs Osasuna, LALIGA EA Sports 2026/2027
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) El Bernabéu baja el telón de 2026 con un Real Madrid-Osasuna
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) [ราชันชุดขาวทุ่มเต็มที่ จะเปิดบ้านทุบโอซาซูน่าไม่ยาก] ศึก ลา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) ราชันชุดขาวทุ่มเต็มที่ จะเปิดบ้านทุบโอซาซูน่าไม่ยาก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid Return to La Liga Matters: Osasuna Opposition Pr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Real Madrid - Osasuna hoy, en directo: última hora del parti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Real Madrid - Osasuna: horario y dónde ver hoy en TV el part
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Alineación posible del Real Madrid contra Osasuna hoy en LaL
-คัดข่าวตามความน่าสนใจ: ผ่าน 7/33 ข่าว (เกณฑ์ 4/10)
-  9/10 Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
-  9/10 Arsenal tipped to make defensive change against Bournemouth after Madr
-  8/10 Real Madrid embraces Mourinho’s message
-  8/10 Jose Mourinho changes Real Madrid's approach to Eder Militao's recover
-  8/10 Has Trent Alexander-Arnold’s Real Madrid situation become ‘unsustainab
-  ฝากระบบ X หาภาพแทน: Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
-  ฝากระบบ X หาภาพแทน: Arsenal tipped to make defensive change against Bournemouth 
-  ฝากระบบ X หาภาพแทน: Real Madrid embraces Mourinho’s message
-  ฝากระบบ X หาภาพแทน: Has Trent Alexander-Arnold’s Real Madrid situation become ‘u
-  ฝากระบบ X หาภาพแทน: Alexander-Arnold is set to stay at Real Madrid in January de
-  ฝากระบบ X หาภาพแทน: Richards Defends Konsa After Mbappe Champions League Display
-ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Mikel Arteta just paid Jose Mourinho the ultimate compliment
+  8/10 Kroos Praises Mourinho's Tactical Changes at Real Madrid
+  8/10 'It's something they couldn't do in the past' - Real Madrid icon Toni 
+  8/10 Will Real Madrid's forward stay at the club? José Mourinho makes his p
+  8/10 'No rift, no crisis': how Mourinho became Real Madrid's official voice
+  ฝากระบบ X หาภาพแทน: Mikel Arteta just paid Jose Mourinho the ultimate compliment
+  ฝากระบบ X หาภาพแทน: Kroos Praises Mourinho's Tactical Changes at Real Madrid
+  ฝากระบบ X หาภาพแทน: 'It's something they couldn't do in the past' - Real Madrid 
+  ฝากระบบ X หาภาพแทน: Will Real Madrid's forward stay at the club? José Mourinho m
+  ฝากระบบ X หาภาพแทน: 'No rift, no crisis': how Mourinho became Real Madrid's offi
+  ฝากระบบ X หาภาพแทน: 200-game milestone, 13 wins over Arsenal: Mourinho's night t
+  ฝากระบบ X หาภาพแทน: Tommy Conlon: Jose Mourinho’s reality check for Arsenal and 
+  ฝากระบบ X หาภาพแทน: Mourinho's Real Madrid break their own goalscoring record in
+  ฝากระบบ X หาภาพแทน: Mourinho praises Real Madrid's spirit and confirms direct ap
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 0 (สำรอง 0)

@@ -456,28 +456,18 @@
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262367/real-madrid-remonta-alaves-cerrar-ano-liguero-triunfo.html",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6434362",
 "533904023765526|https://www.khaosod.co.th/?p=10501542",
-"533904023765526|https://www.matichon.co.th/?p=6012486"
+"533904023765526|https://www.matichon.co.th/?p=6012486",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261212/1004262174/hay-arbitro-real-madrid-osasuna.html",
+"498481313357999|https://www.managingmadrid.com/?p=116665"
 ],
 "daily": {
 "2026-12-13": {
-"498481313357999": 3,
+"498481313357999": 5,
 "533904023765526": 1
 }
 },
 "stories": {
 "533904023765526": {
-"anutin-post-debate-interview": {
-"ts": 1796988015.2027168,
-"title": "คุยกับนายกฯ อนุทิน เสาร์นี้ เผย ความคืบหน้าพระราชพิธีถวายพระเพลิงฯ คุยทิศทางรัฐบาล หลังจบซักฟอก"
-},
-"anutin-anti-pollution-ppco": {
-"ts": 1796988031.481311,
-"title": "นายกฯ ตั้ง ‘ศุภจี’ นำทัพลุยแก้ปัญหาลักลอบทิ้งขยะพิษ"
-},
-"ekaniti-sec-defense": {
-"ts": 1796988049.6364002,
-"title": "เอกนิติแจงปมซักฟอก ยันไม่แทรกแซง ก.ล.ต. เปิดผลงานออกหมายจับ-ยึดอายัดทรัพย์เครือข่ายข้ามชาติ ย้ำเดินห"
-},
 "euchart-parliament-defense-toxic": {
 "ts": 1796995400.485427,
 "title": "“สุชาติ” สั่งลุยต่อ ส่งชุดปฏิบัติการลงพื้นที่ตรวจสอบ คุมเข้มขยะพิษ “ปราจีนบุรีโมเดล”"

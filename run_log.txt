@@ -2,87 +2,111 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 23/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 26/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: doi-glor-se-lo-car-crash) รถตู้นักท่องเที่ยว กลับจากเชียงใหม่ คนขับควานหายาดมก่อนวูบ พ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: doi-glor-se-lo-car-crash) ด่วน! รถตู้เชียงใหม่มุ่งหน้ากรุงเทพฯ เสียหลักชนเสาไฟฟ้าที่ลำ
-  รวมเป็นโพสต์เดียว (anutin-withdraws-ilaw-lawsuit): “ยิ่งชีพ” ชี้ “อนุทิน” ถอนฟ้องปมฮั้ว สว. แค่แก้เก้ + อีก 11 ข่าว
-  รวมเป็นโพสต์เดียว (parit-wanphet-strategy): พริษฐ์ เหน็บรัฐบาล ซักฟอกฝ่ายค้าน ตอบข้อกล่าวหาไม่ + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 6/60 ข่าว (เกณฑ์ 6/10)
-  9/10 “ยิ่งชีพ” ชี้ “อนุทิน” ถอนฟ้องปมฮั้ว สว. แค่แก้เก้อ จับตา 3-5 เดือนคดี
-  9/10 ชาวบ้านเพชรบูรณ์โวย น้ำเสียหอพักโรงงานไหลลงแม่น้ำป่าสัก เน่าเหม็นทั้งส
-  8/10 ‘อดีตสว.สมชาย’ กระตุก ‘ฝ่ายค้าน’ อย่าจบแค่พึงพอใจคะแนนนิยม ต้องนำหลักฐ
-  8/10 ปชน.ขอบริจาคต่อ ชวนร่วมสู้ระบอบสีน้ำเงิน ชี้เงินประชาชนคือเกราะป้องกัน
-  8/10 พริษฐ์ เหน็บรัฐบาล ซักฟอกฝ่ายค้าน ตอบข้อกล่าวหาไม่ได้เลย ยุทธการโรยเกล
-  ใช้ข่าวเดียวกันจาก ช่องวัน31 แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.838, 0.046, 0.975, 0.165], 'main_face_x': [0.085, 0.276], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.965], 'face_bottom': 0.485, 'bottom_clear': True, 'score': 4}) “ยิ่งชีพ” เห็นด้วย “อนุทิน” ถอนฟ้องปมฮั้ว สว.mฝาก 
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพจากข่าวเดียวกันของ THE STANDARD แทน
-  ฝากระบบ X หาภาพแทน: ชาวบ้านเพชรบูรณ์โวย น้ำเสียหอพักโรงงานไหลลงแม่น้ำป่าสัก เน่า
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.5, 0.91], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.95], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) ‘อดีตสว.สมชาย’ กระตุก ‘ฝ่ายค้าน’ อย่าจบแค่พึงพอใจค
-  ฝากระบบ X หาภาพแทน: ‘อดีตสว.สมชาย’ กระตุก ‘ฝ่ายค้าน’ อย่าจบแค่พึงพอใจคะแนนนิยม ต
-  ฝากระบบ X หาภาพแทน: ปชน.ขอบริจาคต่อ ชวนร่วมสู้ระบอบสีน้ำเงิน ชี้เงินประชาชนคือเก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-chiew-critical-condition) ไพศาล เผย“บิ๊กจิ๋ว”อาการวิกฤต แพทย์ชี้มีเวลาอีกไม่นาน ขอโอกา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-chiew-critical-condition) “บิ๊กจิ๋ว” ยังรักษาตัวใน ICU แพทย์ดูแลใกล้ชิด-ญาติรับทราบอาก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-chiew-critical-condition) ‘บิ๊กจิ๋ว’ เข้าไอซียู แพทย์ รพ.จุฬาฯ ดูแลใกล้ชิด ท่ามกลางกระ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-18) เพชรจ้า แฉปมไม่แฟร์ ติ๊กต็อก ซัด 2 มาตรฐาน จนเริ่มมองหาแพลตฟ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) เปิดปฏิบัติการ “พ่อทิพย์ เฟส 4” ขยายผล 5 บริษัท จับ 3 ผู้ต้อ
+  รวมเป็นโพสต์เดียว (abisit-post-no-confidence-plan): “อภิสิทธิ์” เผย 2 แนวทาง ฝ่ายค้าน จ่อยื่น 3 เรื่อง + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (national-team-footballer-pregnant-issue): สาวท้องแก่ ร้อง ‘อดีตนักบอลทีมชาติ’ ที่เล่นทีมใน จ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (phrachanchai-withdraw-one): "พระจันทร์ฉาย" ประกาศสละแชมป์ ถอนชก "อาลีฟ" ร่างกา + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
+  9/10 สกัดสารหนูแม่น้ำโขง! สทนช. ผนึก 5 ชาติ คุมเข้มคุณภาพน้ำภาคเหนือ
+  9/10 “อภิสิทธิ์” เผย 2 แนวทาง ฝ่ายค้าน จ่อยื่น 3 เรื่องขยายผลหลังศึกซักฟอกฯ
+  9/10 ‘อภิสิทธิ์’ จี้ ‘กกต.’ รื้อใหม่ระบบเลือก สว.แก้ปัญหาทุจริต
+  8/10 ‘ไอซ์’ จี้โยธาฯเร่งโครงการระบายน้ำเชียงใหม่ 187 ล้าน พงหญ้าโตแต่งานไม่
+  8/10 มวลชนชายแดนใต้-แกนนำประชาชาติ รับ "พ.ต.อ.ทวี" มอบดอกไม้ ให้กำลังใจ หลั
+  ฝากระบบ X หาภาพแทน: สกัดสารหนูแม่น้ำโขง! สทนช. ผนึก 5 ชาติ คุมเข้มคุณภาพน้ำภาคเห
   ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: “อภิสิทธิ์” ซัดรัฐบาลด้อยค่าซักฟอก ใช้ขรก.แจงแทน จ่อยื่น ป.ป
-ข่าวใหม่ 6 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.046, 0.963, 0.104], 'main_face_x': [0.34, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.97], 'face_bottom': 0.77, 'bottom_clear': False, 'score': 7}) อภิสิทธิ์ ซัดรัฐบาล ด้อยค่าซักฟอก เล็งยื่น ปปช.-ศา
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 0.038, 0.991, 0.096], 'main_face_x': [0.313, 0.355], 'head_cut': False, 'collage': False, 'people_x': [0.313, 0.355], 'face_bottom': 0.942, 'bottom_clear': False, 'score': 3}) อภิสิทธิ์ ซัดรัฐบาล ด้อยค่าซักฟอก เล็งยื่น ปปช.-ศา
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.85, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.93], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 4}) อภิสิทธิ์ ซัดรัฐบาล ด้อยค่าซักฟอก เล็งยื่น ปปช.-ศา
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.033, 0.931, 0.083], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.183, 0.875], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 3}) อภิสิทธิ์ ซัดรัฐบาล ด้อยค่าซักฟอก เล็งยื่น ปปช.-ศา
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.033, 0.957, 0.161], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.146, 0.354], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) อภิสิทธิ์ ซัดรัฐบาล ด้อยค่าซักฟอก เล็งยื่น ปปช.-ศา
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.978, 0.104], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.081, 0.609], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) อภิสิทธิ์ ซัดรัฐบาล ด้อยค่าซักฟอก เล็งยื่น ปปช.-ศา
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [35, 69, 165, 125], 'main_face_x': [0.41, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.72], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) อภิสิทธิ์ ติงรัฐบาลด้อยค่าซักฟอก ใช้ข้าราชการแจงแท
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 0.061, 0.985, 0.222], 'main_face_x': [0.505, 0.722], 'head_cut': False, 'collage': True, 'people_x': [0.033, 0.902], 'face_bottom': 0.658, 'bottom_clear': False, 'score': 8}) ‘ไอซ์’ จี้โยธาฯเร่งโครงการระบายน้ำเชียงใหม่ 187 ล้
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: มวลชนชายแดนใต้-แกนนำประชาชาติ รับ "พ.ต.อ.ทวี" มอบดอกไม้ ให้ก
+  ฝากระบบ X หาภาพแทน: ไอติม ไม่ได้คุย ปิยบุตร หลังรัฐบาลเปิดภาพพาดพิงกลางสภา ลั่นพ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.041, 0.932, 0.163], 'main_face_x': [0.635, 0.732], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.985], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 7}) “กสทช.”จับมือพันธมิตร ชู 4 มาตรการสกัดสแกมเมอร์
+  ฝากระบบ X หาภาพแทน: “กสทช.”จับมือพันธมิตร ชู 4 มาตรการสกัดสแกมเมอร์
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.049, 0.957, 0.165], 'main_face_x': [0.435, 0.612], 'head_cut': False, 'collage': False, 'people_x': [0.282, 0.771], 'face_bottom': 0.311, 'bottom_clear': False, 'score': 7}) ยิ่งชีพ เห็นด้วย อนุทินถอนฟ้อง ชี้ไม่ควรเป็นคดีตั้
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] THE STANDARD: ยิ่งชีพ มองอนุทินเตรียมถอนฟ้องแค่แก้เก้อ ฝากรัฐมนตรีถอนตาม ย้ำปมฮั้ว สว. ยังไม่จบ จับตา 3-5 เดือนข้างหน้า คดีคืบหน้าในชั้นศาล
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนไมโครโฟน (เช่น PPTV 36 และ ช่อง 3)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[1] เดลินิวส์: ‘อภิสิทธิ์’ จี้ ‘กกต.’ รื้อใหม่ระบบเลือก สว.แก้ปัญหาทุจริต
+  ✓ ลงสตอรี่แล้ว id=2794839034264721
+  ✓ โพสต์แล้ว id=533904023765526_1020283127816792
 
-[2] ข่าวสด: ปชน. เดินหน้ายุทธการโรยเกลือ จ่อยื่นฟันทุจริต-ฮั้วสว. ภายใน ม.ค.70
-  ✓ ลงสตอรี่แล้ว id=1713194233812263
-  ✓ โพสต์แล้ว id=533904023765526_1020235994488172
+[2] เดลินิวส์: ‘ไอซ์’ จี้โยธาฯเร่งโครงการระบายน้ำเชียงใหม่ 187 ล้าน พงหญ้าโตแต่งานไม่คืบ
+  ถอดชื่อไทยใหม่ 5 ชื่อ
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AIbVEyYtTgldk8pivOh-pU)
+  ตั้งเวลาโพสต์ 17:30
+  ✓ ลงสตอรี่แล้ว id=1818869022525507
+  ✓ โพสต์แล้ว id=533904023765526_1020284277816677
+
+[3] มติชน: ยิ่งชีพ เห็นด้วย อนุทินถอนฟ้อง ชี้ไม่ควรเป็นคดีตั้งแต่แรก ฝากรมต.อื่นถอนด้วย ย้ำปมโกงส.ว ยังไม่จบ
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🚨 อนุทิน เตรียมถอนฟ้อง ยิ่งชีพ คดีฮั้ว สว.
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-26) Jose Mourinho changes Real Madrid's approach to Eder Militao
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Real Madrid superstar urged to leave as Arsenal watch on
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Real Madrid: Is Vinicius Jr being pushed towards the exit?
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Vinicius’s entourage push him towards leaving Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho praises Real Madrid's spirit and confirms direct ap
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Mourinho praises Real Madrid's spirit and confirms direct ap
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinicius ahead of Osasuna clash
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) Vinicius and Mbappe don't have to be friends — Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) Mourinho insists player friendship off the pitch is not a re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-36) Mourinho shuts the door on a departure, but Real Madrid star
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-36) Mourinho shuts the door on an exit, but Real Madrid star sta
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) Three absentees: Mourinho musters Real Madrid’s weapons for 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) Mourinho’s surprising revelation about his most successful t
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinícius and Confirms He Will Start Against
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinícius Júnior ahead of Osasuna clash
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: Vinicius' behaviour has been impeccable
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) Three missing as Mourinho rallies Real Madrid's forces to fa
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: I will always defend Vinicius Junior
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) 'He was unfair to me!' - Antonio Silva reveals 'resentment' 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Mourinho: Being yourself means being honest and direct
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho backs Vinicius Junior as Real Madrid star prep
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) 'Absolutely incredible!' - Jose Mourinho drops cryptic Liga 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) La convocatoria del Real Madrid para Osasuna
-  รวมเป็นโพสต์เดียว (vinicius-arsenal-transfer): Arsenal: Romano reveals huge Vinicius Jr update am + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (vini-arsenal-transfer-rumor): Arsenal: Romano reveals huge Vinicius Jr update am + อีก 2 ข่าว
   รวมเป็นโพสต์เดียว (trent-situation-madrid): Has Trent Alexander-Arnold’s Real Madrid situation + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (real-madrid-osasuna-lineup): El posible once del Real Madrid ante Osasuna + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (real-madrid-osasuna-live): Real Madrid - Osasuna hoy, en directo: última hora + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (preview-madrid-osasuna): Real Madrid vs. Osasuna Predictions: Mourinho Need + อีก 5 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 4/10)
+  รวมเป็นโพสต์เดียว (madrid-star-wants-exit): Mourinho shuts the door on a departure, but Real M + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (lineup-madrid-osasuna): Real Madrid vs Osasuna, 2026 La Liga: Predicted li + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (vini-entourage-exit): Real Madrid superstar urged to leave as Arsenal wa + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-two-players-didnt-speak): Vinicius and Mbappe don't have to be friends — Mou + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (madrid-squad-osasuna): Three absentees: Mourinho musters Real Madrid’s we + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (preview-madrid-osasuna): El Bernabéu baja el telón de 2026 con un Real Madr + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (how-to-watch-madrid-osasuna): Real Madrid vs Osasuna 2026 live stream: Time, TV  + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 4/10)
   9/10 Jude Bellingham refuses to take Thierry Henry's bait over Vinicius Jr 
-  9/10 "Where are you going?": Thierry Henry tears into Arsenal star after Re
+  8/10 Mourinho puts Güler top of an unwanted list
   8/10 Arsenal: Romano reveals huge Vinicius Jr update amid decision to leave
   8/10 Mikel Arteta just paid Jose Mourinho the ultimate compliment
-  8/10 Has Trent Alexander-Arnold’s Real Madrid situation become ‘unsustainab
+  8/10 Tommy Conlon: Jose Mourinho’s reality check for Arsenal and the Premie
   ฝากระบบ X หาภาพแทน: Jude Bellingham refuses to take Thierry Henry's bait over Vi
-  ฝากระบบ X หาภาพแทน: "Where are you going?": Thierry Henry tears into Arsenal sta
-  ใช้ข่าวเดียวกันจาก TEAMtalk แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.89], 'head_cut': False, 'collage': True, 'people_x': [0.31, 1.0], 'face_bottom': 0.68, 'bottom_clear': True, 'score': 8}) Arsenal: Vinicius Junior reaches FINAL decision on
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.88], 'head_cut': False, 'collage': False, 'people_x': [0.31, 1.0], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 8}) Arsenal: Vinicius Junior reaches FINAL decision on
+  ฝากระบบ X หาภาพแทน: Mourinho puts Güler top of an unwanted list
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.24-0.55)
   ฝากระบบ X หาภาพแทน: Mikel Arteta just paid Jose Mourinho the ultimate compliment
-  ฝากระบบ X หาภาพแทน: Has Trent Alexander-Arnold’s Real Madrid situation become ‘u
-  ฝากระบบ X หาภาพแทน: Defensive Rot Set In Before Madrid Humiliation, Alan Shearer
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Tommy Conlon: Jose Mourinho’s reality check for Arsenal and 
+  ฝากระบบ X หาภาพแทน: Mourinho shuts the door on a departure, but Real Madrid star
+  ฝากระบบ X หาภาพแทน: Sports: Mourinho hails 'special' Mbappé after Real star leav
+  ฝากระบบ X หาภาพแทน: "Where are you going?": Thierry Henry tears into Arsenal sta
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.21-0.35)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.61)
+ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+
+[1] Football365: Arsenal: Romano reveals huge Vinicius Jr update amid decision to leave Real Madrid in January claim
+  ✓ ลงสตอรี่แล้ว id=1679025840381071
+  ✓ โพสต์แล้ว id=498481313357999_122212726472769030
+
+[2] Marca: La 'Superliga española', de ocho equipos, de Aperribay y Florentino
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AXzCYgzs2T8vUwIHfsByTa)
+  ตั้งเวลาโพสต์ 17:36
+  ✓ ลงสตอรี่แล้ว id=1738991921175878
+  ✓ โพสต์แล้ว id=498481313357999_122212727240769030
+
+[3] Managing Madrid: Real Madrid vs Osasuna, 2026 La Liga: Predicted lineups
+  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/primera/alineacion-po)
+  ตั้งเวลาโพสต์ 17:58
+  ✓ ลงสตอรี่แล้ว id=2423105111561619
+  ✓ โพสต์แล้ว id=122212727918769030

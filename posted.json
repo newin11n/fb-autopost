@@ -486,12 +486,23 @@
 "533904023765526|CBMiW0FVX3lxTE8wcDdfRWFlS184YlIxemhWbklCcHBvZTJBcV9QZkthOEVOUUVzNE4wY1F4WFBNNzZXMUZrUjZFX08zd3E0U3ZvbzNVeDhEMVJZNTlXTGJmRzF4TXM",
 "533904023765526|https://www.one31.net/80977",
 "533904023765526|https://www.khaosod.co.th/?p=10501752",
-"533904023765526|CBMibkFVX3lxTFByeDlTM25iNHJsQmxPRlc5d1dvaHpqN2JSME5ZTXByd3Vtd3BVWVNqRzJXQnpZMGVrV3ZIVllBRjBZVWdCbl9XZENFVm52Q2hWTk0tMDJfaHhHSy0tWThUdUUybEU1aHRONjFmbjNR"
+"533904023765526|CBMibkFVX3lxTFByeDlTM25iNHJsQmxPRlc5d1dvaHpqN2JSME5ZTXByd3Vtd3BVWVNqRzJXQnpZMGVrV3ZIVllBRjBZVWdCbl9XZENFVm52Q2hWTk0tMDJfaHhHSy0tWThUdUUybEU1aHRONjFmbjNR",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6435625",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6435634",
+"533904023765526|https://www.matichon.co.th/?p=6012888",
+"498481313357999|https://www.football365.com/?p=936545",
+"498481313357999|https://www.teamtalk.com/?p=2502687",
+"498481313357999|CBMiqgJBVV95cUxOUm1Ibldra0lkZlo2MVJEU0wxNHAxZWFXaTVPZU5BRGNTRnJ3TFc2aGs0UFBUa3RKM3YydVRVLWRDMlZwUkNac0lxMUhHUnhSTG1kLVhZTnJvU3N2bzVmQTFXYng2UFF6SFdydVF2bjNHSGNOdFVFT2xjZ3dZekpSdDdJX0xWeTRVYVFUUG15SUlsMGdOLWhHc0JCQm9PTXRYVE9zZGRpWlp2czd1eXFGRFJlTDJiYTZHcHQ5MVdrdzRLSi1xUzZJMDlud2JSZ1ZZVXdOQ2tXNzRSTFEwR1BMUlZkNzIwQ1JCMlozNUtzN1BlNnhoWVgzN2p0NWdlNThoZXhyQjdIZ05QS1JwMFR2TWJJbTVwdFJOVUlkd3MtSTZxRFFEZG5GOEd3",
+"498481313357999|https://www.marca.com/futbol/primera-division/opinion/2026/12/13/superliga-espanola-ocho-equipos-aperribay-florentino.html",
+"498481313357999|https://www.managingmadrid.com/?p=116669",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262214/posible-once-real-madrid-osasuna.html",
+"498481313357999|https://as.com/futbol/primera/alineacion-posible-del-real-madrid-contra-osasuna-en-laliga-ea-sports-f202612-n/",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/12/alineaciones-probables-real-madrid-osasuna-jornada-16-liga-ea-sports.html"
 ],
 "daily": {
 "2026-12-13": {
-"498481313357999": 5,
-"533904023765526": 13
+"498481313357999": 8,
+"533904023765526": 15
 }
 },
 "stories": {
@@ -539,29 +550,13 @@
 "parit-wanphet-strategy": {
 "ts": 1797153673.4012015,
 "title": "ปชน. เดินหน้ายุทธการโรยเกลือ จ่อยื่นฟันทุจริต-ฮั้วสว. ภายใน ม.ค.70"
+},
+"abisit-senate-election-reform": {
+"ts": 1797157271.1199179,
+"title": "‘อภิสิทธิ์’ จี้ ‘กกต.’ รื้อใหม่ระบบเลือก สว.แก้ปัญหาทุจริต"
 }
 },
 "498481313357999": {
-"arsenal-madrid-ucl-match-report": {
-"ts": 1796995510.124922,
-"title": "La confirmación del Madrid en el Emirates"
-},
-"rodrygo-training-december": {
-"ts": 1797002715.833372,
-"title": "Rodrygo completes part of Friday’s training session with Real Madrid squad"
-},
-"mourinho-comparison-vinicius-simeone": {
-"ts": 1797009605.3947396,
-"title": "\"Mourinho no necesita a Vinícius para ganar títulos, pero Simeone a Julián sí\""
-},
-"antonio-nusa-arsenal-transfer-vinicius": {
-"ts": 1797016748.253762,
-"title": "Antonio Nusa to Arsenal ignites as Gunners accelerate move after key Vinicius Jr update"
-},
-"camavinga-mou-praise": {
-"ts": 1797027543.0203848,
-"title": "Camavinga steps up for Mourinho"
-},
 "huijsen-londres-madrid": {
 "ts": 1797034830.3499098,
 "title": "El mensaje irónico del Real Madrid sobre Huijsen"
@@ -589,6 +584,18 @@
 "mourinho-presser-pre-osasuna": {
 "ts": 1797081884.3412833,
 "title": "Rueda de prensa de Mourinho, en directo | Última hora del Real Madrid - Osasuna"
+},
+"vini-arsenal-transfer-rumor": {
+"ts": 1797157612.2855988,
+"title": "Arsenal: Romano reveals huge Vinicius Jr update amid decision to leave Real Madrid in January claim"
+},
+"superliga-espanola-florentino": {
+"ts": 1797157703.5561504,
+"title": "La 'Superliga española', de ocho equipos, de Aperribay y Florentino"
+},
+"lineup-madrid-osasuna": {
+"ts": 1797157861.9281006,
+"title": "Real Madrid vs Osasuna, 2026 La Liga: Predicted lineups"
 }
 }
 }

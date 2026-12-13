@@ -2,67 +2,61 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 1/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 7
+บนเพจวันนี้มีแล้ว 6/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 7
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) กทม.เตรียมตัวรับมือ! 14-15 ธ.ค.ฝุ่นจิ๋วถล่มอีกระลอก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) ฝุ่น PM2.5 มาแล้ว กทม. ขอความร่วมมือทำงานที่บ้าน14–15 ธ.ค.
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) ‘เอกนิติ’ ถก 25 จังหวัด-กทม. แก้ปัญหาฝุ่นพิษ เปิด ‘ช่วยไทยพล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) อุตุฯ เผยไทยตอนบน มีฝนบางพื้นที่ เตือนเหนือ-อีสาน-กลาง และ ก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) หนุ่มวัย 35 ปี ถือมีดบุกบ้านชายวัย 68 ปี ก่อนถูกยิงสวน เสียช
+  รวมเป็นโพสต์เดียว (kan-jomphan-fd-issuse): อธิบดีดีเอสไอชี้คดี ‘มูลนิธิ กันจอมพลัง’ ซับซ้อนกว + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (fire-vipawadee-37): ไฟไหม้ทาวน์เฮ้าส์ 2 ชั้น ซอยวิภาวดีรังสิต 37 เสียช + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
+  9/10 นายกฯ ฉุนขาด สับเละ ‘กังฟู’ ปมพูดทหารไทยยิงเข้าพื้นที่ตัวเอง คนพูดไม่น
+  8/10 โพลชี้คนดูอภิปรายไม่ไว้วางใจให้คะแนนฝ่ายค้าน 6.79 รัฐบาล 3.72 “รักชนก-
+  8/10 สภาพอากาศวันนี้! ใต้ตอนล่างยังมีฝนตกหนัก เหนือหนาวจัด ยอดดอยต่ำสุด 5 อ
+  8/10 กล้าธรรมฝ่าทางตัน ดันพลิกเกม
+  7/10 แจ้งความเอาผิด ตร.พูดข่มขู่มั่วหลุดโลก พบผู้เสียหายอื้อ
+  ฝากระบบ X หาภาพแทน: นายกฯ ฉุนขาด สับเละ ‘กังฟู’ ปมพูดทหารไทยยิงเข้าพื้นที่ตัวเอง
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.063, 0.985, 0.199], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) โพลชี้คนดูอภิปรายไม่ไว้วางใจให้คะแนนฝ่ายค้าน 6.79 
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.85], 'face_bottom': 0.62, 'bottom_clear': True, 'score': 8}) โพลชี้คนดูอภิปรายไม่ไว้วางใจให้คะแนนฝ่ายค้าน 6.79 
+  ฝากระบบ X หาภาพแทน: โพลชี้คนดูอภิปรายไม่ไว้วางใจให้คะแนนฝ่ายค้าน 6.79 รัฐบาล 3.7
+  ฝากระบบ X หาภาพแทน: สภาพอากาศวันนี้! ใต้ตอนล่างยังมีฝนตกหนัก เหนือหนาวจัด ยอดดอย
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.902, 0.061, 0.975, 0.158], 'main_face_x': [0.0, 0.59], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.655, 'bottom_clear': False, 'score': 7}) กล้าธรรมฝ่าทางตัน ดันพลิกเกม
+  ฝากระบบ X หาภาพแทน: กล้าธรรมฝ่าทางตัน ดันพลิกเกม
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.033, 0.912, 0.144], 'main_face_x': [0.0, 0.223], 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.914], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 7}) สามีรู้ข่าวภรรยาเสียชีวิต ขี่จยย.ไปรพ. แหกโค้ง พุ่
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.55, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.47, 0.97], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 6}) สามีรู้ข่าวภรรยาเสียชีวิต ขี่จยย.ไปรพ. แหกโค้ง พุ่
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.045, 0.932, 0.147], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ตื่นภาษีอีวี-แห่ซื้อรถ 5.1 หมื่นคัน-7 อุตฯ ชง 21 ‘
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ‘นิด้าโพล’ ชี้ประชาชนส่วนใหญ่ไม่เห็นด้วย 3 มาตรการ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.87, 0.94, 0.96, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ‘นิด้าโพล’ ชี้ประชาชนส่วนใหญ่ไม่เห็นด้วย 3 มาตรการ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.33, 0.99, 0.515], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) แก๊งวัยรุ่นป่วนเมือง ปาระเบิดปิงปองใส่รถ จยย.บนถนน
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.08], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.5, 0.65], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 4}) ไฟไหม้ทาวน์เฮ้าส์ 2 ชั้น ซอยวิภาวดีรังสิต 37 เสียช
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.3, 0.85], 'face_bottom': 0.98, 'bottom_clear': True, 'score': 5}) ไฟไหม้ทาวน์เฮ้าส์ 2 ชั้น ซอยวิภาวดีรังสิต 37 เสียช
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 2}) ไฟไหม้ทาวน์เฮ้าส์ 2 ชั้น ซอยวิภาวดีรังสิต 37 เสียช
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.046, 0.985, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ไฟไหม้ทาวน์เฮ้าส์ 2 ชั้น ซอยวิภาวดีรังสิต 37 เสียช
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.912, 0.098], 'main_face_x': [0.589, 0.927], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.932], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 3}) ไฟไหม้ทาวน์เฮ้าส์ 2 ชั้น ซอยวิภาวดีรังสิต 37 เสียช
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.03, 0.98, 0.14], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0, 'bottom_clear': False, 'score': 4}) ไฟไหม้ทาวน์เฮาส์ 2 ชั้น ในซอยวิภาวดีรังสิต 37 บาดเ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] ไทยโพสต์: เพื่อไทยเคลมเครดิตเทศกาลดนตรี ‘Tomorrowland’ ในไทยประสบความสำเร็จ
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ✓ ลงสตอรี่แล้ว id=1164690496527651
+  ✓ โพสต์แล้ว id=533904023765526_1019885727856532
+
+[2] ข่าวสด: สามีรู้ข่าวภรรยาเสียชีวิต ขี่จยย.ไปรพ. แหกโค้ง พุ่งชนเสียชีวิตสลด
+  ตั้งเวลาโพสต์ 08:30
+  ✓ ลงสตอรี่แล้ว id=1534338671915437
+  ✓ โพสต์แล้ว id=1019886087856496
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) José Mourinho explains why Vinícius Jr. didn’t play for Real
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid Lead Six-Club Chase for Ruben Dias
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Defensive Rot Set In Before Madrid Humiliation, Alan Shearer
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Arsenal tipped to make defensive change against Bournemouth 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) La convocatoria de Osasuna para el Bernabéu
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) How has Mourinho changed the mood at Real Madrid?
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Entre Cristiano (y) Ronaldo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Vinicius showing the effort needed at Real Madrid – Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid's Jose Mourinho: Stars don't have to be friends 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Así será la cruz que se instalará al lado del Bernabéu
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho admits two of his stars never spoke to each other
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Jose Mourinho defends Vinícius Júnior's 'impeccable' behavio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Former Real Madrid Goalkeeper Reveals Barcelona Rejection
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Video: Mourinho proud of his dressing room and says Atletico
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) A last chance? Mourinho sets Vinicius a new test at the Bern
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho Defends Vinicius, Confirms His Participation Agains
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Real Madrid, Mourinho "I don't want foreign referees in La L
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Mourinho: I'm proud of the dressing room, and the Atletico s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho shuts the door on a departure, but Real Madrid star
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho: Being yourself means being honest and direct
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Sports: Mourinho hails 'special' Mbappé after Real star leav
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Update Provided on Future of Real Madrid Defender Alvaro Car
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho: Vinicius' behaviour has been impeccable
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Three absentees: Mourinho musters Real Madrid’s weapons for 
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
-  9/10 Three missing as Mourinho rallies Real Madrid's forces to face Osasuna
-  9/10 Are we falling in love with magisterial Jose Mourinho all over again?
-  8/10 Alineaciones probables de Real Madrid y Osasuna en la jornada 16 de la
-  8/10 "Where are you going?": Thierry Henry tears into Arsenal star after Re
-  ฝากระบบ X หาภาพแทน: Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
-  ฝากระบบ X หาภาพแทน: Are we falling in love with magisterial Jose Mourinho all ov
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [152, 298, 222, 359], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0, 1], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) Alineaciones probables de Real Madrid y Osasuna en
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) Alineaciones probables de Real Madrid y Osasuna en
-  ฝากระบบ X หาภาพแทน: Alineaciones probables de Real Madrid y Osasuna en la jornad
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.51)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.64)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.48, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.95], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 9}) SCOUTING OSASUNA: The first meeting of Mourinho an
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.16, 1.0], 'face_bottom': 0.64, 'bottom_clear': True, 'score': 9}) SCOUTING OSASUNA: The first meeting of Mourinho an
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] Mundo Deportivo: Ya hay árbitro para el Real Madrid-Osasuna
-  ✓ ลงสตอรี่แล้ว id=29498724626455024
-  ✓ โพสต์แล้ว id=498481313357999_122212664192769030
-
-[2] Managing Madrid: Real Madrid announce squad for La Liga match against Osasuna
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ตั้งเวลาโพสต์ 07:30
-  ✓ ลงสตอรี่แล้ว id=1175996498629706
-  ✓ โพสต์แล้ว id=122212664726769030
+[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)

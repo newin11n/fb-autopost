@@ -5,49 +5,51 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Arsenal in huge transfer boost as Vinicius Jr’s inner circle
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vini Junior advised to leave Real Madrid after Jose Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Instant punishment after San Mames incident? Mourinho drops 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Will Real Madrid's forward stay at the club? José Mourinho m
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) No goals, no assists, no shots: The Vinicius Junior performa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid Thrive Without Vinicius Jr. as Jose Mourinho Fac
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho confirms Vinicius will start against Osasuna and de
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid superstar urged to leave as Arsenal watch on
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Kroos Praises Mourinho's Tactical Changes at Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) 'It's something they couldn't do in the past' - Real Madrid 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho rejects the arrival of foreign referees in La Liga:
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho confirms Vinicius will start against Osasuna and de
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid superstar urged to leave as Arsenal watch on
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid: Is Vinicius Jr being pushed towards the exit?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) "Mourinho enjoys being insulted" - Real Madrid fans baffled 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Real Madrid – Osasuna : Mourinho rebat les cartes, les compo
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) El once del Real Madrid ante Osasuna: con Vinicius y sin Dio
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Alineación confirmada del Real Madrid contra Osasuna hoy en 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) CONFIRMED lineups: Real Madrid vs Osasuna, 2026 La Liga
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) What is Real Madrid’s starting XI to face Osasuna today? Why
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Line up Real Madrid vs Osasuna, LALIGA EA Sports 2026/2027
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Instant punishment after San Mames incident? Mourinho drops 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Will Real Madrid's forward stay at the club? José Mourinho m
-  รวมเป็นโพสต์เดียว (trent-mourinho-real-madrid-situation): Mourinho Makes Trent Alexander-Arnold Decision Ami + อีก 6 ข่าว
-  รวมเป็นโพสต์เดียว (valverde-mourinho-position-change): How Mourinho convinced Valverde to embrace Real Ma + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-guardiola-la-liga-record): Mourinho closing in on Guardiola's La Liga record: + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-locker-room-voice): Mourinho becomes the most influential voice at Rea + อีก 3 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
-  9/10 “Mourinho helped me reach the level of Messi and Cristiano Ronaldo”
-  9/10 No goals, no assists, no shots: The Vinicius Junior performance Jose M
-  9/10 Mikel Arteta just paid Jose Mourinho the ultimate compliment
-  9/10 200-game milestone, 13 wins over Arsenal: Mourinho's night to remember
-  9/10 Tommy Conlon: Jose Mourinho’s reality check for Arsenal and the Premie
-  ฝากระบบ X หาภาพแทน: “Mourinho helped me reach the level of Messi and Cristiano R
-  ฝากระบบ X หาภาพแทน: No goals, no assists, no shots: The Vinicius Junior performa
-  ฝากระบบ X หาภาพแทน: Mikel Arteta just paid Jose Mourinho the ultimate compliment
-  ฝากระบบ X หาภาพแทน: 200-game milestone, 13 wins over Arsenal: Mourinho's night t
-  ฝากระบบ X หาภาพแทน: Tommy Conlon: Jose Mourinho’s reality check for Arsenal and 
-  ฝากระบบ X หาภาพแทน: Bayern Munich striker Harry Kane opens up about Jose Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid - Osasuna hoy, en directo: última hora del parti
+  รวมเป็นโพสต์เดียว (trent-arnold-mourinho-situation): Mourinho Makes Trent Alexander-Arnold Decision Ami + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (valverde-mourinho-position): How Mourinho convinced Valverde to embrace Real Ma + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-guardiola-record-osasuna): Real Madrid Face Osasuna as Mourinho Targets 100th + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (match-analysis-osasuna): Polémica, análisis y reacciones del Real Madrid -  + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 4/10)
+  7/10 Jose Mourinho no longer wants him at Real Madrid, but who will pay his
+  7/10 Mourinho Makes Trent Alexander-Arnold Decision Amid Liverpool Links Af
+  7/10 How Mourinho convinced Valverde to embrace Real Madrid’s right-back po
+  7/10 Mikel Arteta just paid Jose Mourinho the ultimate compliment
+  6/10 Mourinho becomes the most influential voice at Real Madrid - report
+  ฝากระบบ X หาภาพแทน: Jose Mourinho no longer wants him at Real Madrid, but who wi
   ฝากระบบ X หาภาพแทน: Mourinho Makes Trent Alexander-Arnold Decision Amid Liverpoo
   ฝากระบบ X หาภาพแทน: How Mourinho convinced Valverde to embrace Real Madrid’s rig
-  ฝากระบบ X หาภาพแทน: Real Madrid Thrive Without Vinicius Jr. as Jose Mourinho Fac
-  ฝากระบบ X หาภาพแทน: Mourinho closing in on Guardiola's La Liga record: One win a
   ฝากระบบ X หาภาพแทน: Mourinho becomes the most influential voice at Real Madrid -
-  ฝากระบบ X หาภาพแทน: Barcelona’s incredible scoring pace puts Mourinho’s Real Mad
+  ฝากระบบ X หาภาพแทน: “Mourinho helped me reach the level of Messi and Cristiano R
   ฝากระบบ X หาภาพแทน: Rodrygo returns after 284 days but faces new challenge under
-  ฝากระบบ X หาภาพแทน: Mourinho could miss Deportivo La Coruña clash
-  ฝากระบบ X หาภาพแทน: Mourinho puts Güler top of an unwanted list
-  ฝากระบบ X หาภาพแทน: Jose Mourinho changes Real Madrid's approach to Eder Militao
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Real Madrid embraces Mourinho’s message
+  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/primera/polemica-anal)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.62)
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] AS: Polémica, análisis y reacciones del Real Madrid - Osasuna de LaLiga EA Sports
+[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
+  ✓ ลงสตอรี่แล้ว id=1301068032236306
+  ✓ โพสต์แล้ว id=498481313357999_122212778720769030

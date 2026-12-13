@@ -518,12 +518,13 @@
 "533904023765526|https://www.khaosod.co.th/?p=10502051",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6436023",
 "533904023765526|https://www.khaosod.co.th/?p=10502074",
-"533904023765526|https://www.khaosod.co.th/?p=10502065"
+"533904023765526|https://www.khaosod.co.th/?p=10502065",
+"498481313357999|https://as.com/futbol/primera/polemica-analisis-y-reacciones-del-real-madrid-osasuna-de-laliga-ea-sports-f202612-d/",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/13/real-madrid-osasuna-valoracion-comentarios.html"
 ],
 "daily": {
-"2026-12-13": {
-"498481313357999": 8,
-"533904023765526": 26
+"2026-12-14": {
+"498481313357999": 1
 }
 },
 "stories": {
@@ -586,10 +587,6 @@
 }
 },
 "498481313357999": {
-"huijsen-londres-madrid": {
-"ts": 1797034830.3499098,
-"title": "El mensaje irónico del Real Madrid sobre Huijsen"
-},
 "gimenez-mourinho-response": {
 "ts": 1797071073.4563046,
 "title": "Jose Mourinho, sobre las palabras de Giménez: \"Ha dicho simplemente la verdad\""
@@ -625,6 +622,10 @@
 "lineup-madrid-osasuna": {
 "ts": 1797157861.9281006,
 "title": "Real Madrid vs Osasuna, 2026 La Liga: Predicted lineups"
+},
+"match-analysis-osasuna": {
+"ts": 1797193089.4355133,
+"title": "Polémica, análisis y reacciones del Real Madrid - Osasuna de LaLiga EA Sports"
 }
 }
 }

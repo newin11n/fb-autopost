@@ -2,95 +2,47 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 38/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-[!] ดึงข่าวไม่ได้: ช่อง 3 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  รวมเป็นโพสต์เดียว (pm25-lung-clean-food-tips): 4 อาหารฉายา "เครื่องดูดฝุ่น" ช่วยให้ปอดสะอาด ช่วงฤ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (fake-father-network-arrest): ตร.บุกจับสาวฮ่องกง คดีพ่อทิพย์ กบดานโรงงานปลูกกัญช + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (anutin-dharmmanat-coalition-rumor): ‘อนุทิน’ ตบรางวัลเพื่อนรัก ‘ธรรมนัส’ ดึง ‘กล้าธรรม + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (arsenal-bournemouth-dec13): “ปืนใหญ่” ถลุง “เชอร์รีส์” ปลดล็อกเฮนัดแรกรอบ 7 เก + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (w16-futsal-asean-champion): โค้ชยุทธปลื้มฟุตซอลหญิงยู16 ฟาดแชมป์อาเซียน ชี้เป็ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (w19-futsal-asean-champion): ฟุตซอลหญิงไทย รุ่น 19 ปี ไล่บดเอาชนะอินโดนีเซียผงา + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (koh-sichang-ai-cctv-model): ตำรวจภูธรภาค 2 จับกุมผู้ต้องหาบัญชีม้าที่ร้านอาหาร + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (thai-myanmar-chamber-relations): สมาคมไทย-พม่าฯ เชื่อมมิตรภาพกับ สหพันธ์หอการค้า-อุ + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 5/10)
-  9/10 4 อาหารฉายา "เครื่องดูดฝุ่น" ช่วยให้ปอดสะอาด ช่วงฤดูหนาวยิ่งกินดี!
-  8/10 เจาะลึกเงื่อนไข 'รถไฟฟ้า 17–45 บาท' 8 สาย ลงทะเบียนเป๋าตัง 15 ธ.ค. 69
-  8/10 ซุกยาบ้าในเก๋ง 2 แสนเม็ด เอาไปจอดศูนย์ราชการ แจ้งวัฒนะ โดนจับได้ยังไม่
-  8/10 แกะรอยเหมืองแร่เมียนมา หารือจีน 18 ธ.ค.นี้
-  8/10 ตร.บุกจับสาวฮ่องกง คดีพ่อทิพย์ กบดานโรงงานปลูกกัญชาย่านประเวศ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.44, 0.9, 0.55, 0.93], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) 4 อาหารฉายา "เครื่องดูดฝุ่น" ช่วยให้ปอดสะอาด ช่วงฤ
-  ฝากระบบ X หาภาพแทน: 4 อาหารฉายา "เครื่องดูดฝุ่น" ช่วยให้ปอดสะอาด ช่วงฤดูหนาวยิ่ง
-  ฝากระบบ X หาภาพแทน: เจาะลึกเงื่อนไข 'รถไฟฟ้า 17–45 บาท' 8 สาย ลงทะเบียนเป๋าตัง 1
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.1], 'main_face_x': [0.46, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.98], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) ซุกยาบ้าในเก๋ง 2 แสนเม็ด เอาไปจอดศูนย์ราชการ แจ้งว
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.957, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ซุกยาบ้าในเก๋ง 2 แสนเม็ด เอาไปจอดศูนย์ราชการ แจ้งว
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: แกะรอยเหมืองแร่เมียนมา หารือจีน 18 ธ.ค.นี้
-  ฝากระบบ X หาภาพแทน: ตร.บุกจับสาวฮ่องกง คดีพ่อทิพย์ กบดานโรงงานปลูกกัญชาย่านประเว
-  ฝากระบบ X หาภาพแทน: ระทึก! เรือข้ามฟากเกียร์ขัดข้อง พุ่งชนโป๊ะไอคอนสยาม เจ็บ 24 
-  ฝากระบบ X หาภาพแทน: จุดจบสายซิ่ง! แก๊งเด็กแว้นหนี ตร. เกี่ยวกันล้มสังเวย 1 ชีวิต
-  ฝากระบบ X หาภาพแทน: ปฏิบัติการจับเครือข่ายยานรก ลอบขนจากประเทศเพื่อนบ้าน ยึดกว่า
-  ฝากระบบ X หาภาพแทน: ตูมสนั่น 2 ชีวิตดับคากองเพลิง จนท.ร่วงเจ็บระหว่างช่วยเหลือ
-  ฝากระบบ X หาภาพแทน: ศึกสายเลือด! สังเวย 1 ชีวิต แค้นย้ายหมุดแบ่งเขตที่ดิน
-  ฝากระบบ X หาภาพแทน: รัวโหดเผาขนฆ่าว่าที่เจ้าบ่าวร่างพรุน แฉนาทีสังหารบุกยิง 13 น
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.885, 0.046, 0.963, 0.166], 'main_face_x': [0.46, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 4}) ‘อนุทิน’ ตบรางวัลเพื่อนรัก ‘ธรรมนัส’ ดึง ‘กล้าธรรม
-  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ ตบรางวัลเพื่อนรัก ‘ธรรมนัส’ ดึง ‘กล้าธรรม’ ร่วมรัฐบ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.957, 0.163], 'main_face_x': [0.74, 0.8], 'head_cut': False, 'collage': True, 'people_x': [0.07, 0.91], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 7}) รถบรรทุกห้าว แกล้งหักหัวใส่กลุ่มรถจยย. จนต้องโดดหล
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: เมียนมานอนปูเสื่อกลางถนน อ้างประชดนายจ้างทำงานไม่ได้เงิน
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 24 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] ข่าวสด: ซุกยาบ้าในเก๋ง 2 แสนเม็ด เอาไปจอดศูนย์ราชการ แจ้งวัฒนะ โดนจับได้ยังไม่ทันกระจายของ
-  ✓ ลงสตอรี่แล้ว id=28434112142932335
-  ✓ โพสต์แล้ว id=533904023765526_1020612064450565
-
-[2] ข่าวสด: รถบรรทุกห้าว แกล้งหักหัวใส่กลุ่มรถจยย. จนต้องโดดหลบ ล่าสุดบริษัทรู้เรื่องแล้ว
-  ตั้งเวลาโพสต์ 23:30
-  ✓ ลงสตอรี่แล้ว id=1718396899787286
-  ✓ โพสต์แล้ว id=1020612354450536
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 15/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho rejects the arrival of foreign referees in La Liga:
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho confirms Vinicius will start against Osasuna and de
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) José Mourinho defends Atlético Madrid legend for Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vini Junior advised to leave Real Madrid after Jose Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) How Mourinho convinced Valverde to embrace Real Madrid’s rig
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Kroos Praises Mourinho's Tactical Changes at Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) 'It's something they couldn't do in the past' - Real Madrid 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Jose Mourinho has convinced Fede Valverde to do something Xa
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Instant punishment after San Mames incident? Mourinho drops 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) No goals, no assists, no shots: The Vinicius Junior performa
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid superstar urged to leave as Arsenal watch on
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid: Is Vinicius Jr being pushed towards the exit?
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vinicius’s entourage push him towards leaving Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) José Mourinho explains why Vinícius Jr. didn’t play for Real
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Real Madrid Thrive Without Vinicius Jr. as Jose Mourinho Fac
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid - Osasuna hoy, en directo: última hora del parti
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) What is Real Madrid’s starting XI to face Osasuna today? Why
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Line up Real Madrid vs Osasuna, LALIGA EA Sports 2026/2027
-  รวมเป็นโพสต์เดียว (trent-arnold-unsustainable): Unusual Jose Mourinho U-turn has created ‘unsustai + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-valverde-position): How Mourinho convinced Valverde to embrace Real Ma + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 4/10)
-  8/10 Rodrygo returns after 284 days but faces new challenge under Jose Mour
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) [ราชันชุดขาวทุ่มเต็มที่ จะเปิดบ้านทุบโอซาซูน่าไม่ยาก] ศึก ลา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) วิเคราะห์บอล เรอัล มาดริด พบ โอซาซูน่า 13 ธ.ค. 69 ราชันเร่งเ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) ราชันชุดขาวทุ่มเต็มที่ จะเปิดบ้านทุบโอซาซูน่าไม่ยาก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid - Osasuna hoy, en directo: última hora del parti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid - Osasuna: horario y dónde ver hoy en TV el part
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) El Bernabéu baja el telón de 2026 con un Real Madrid-Osasuna
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid Return to La Liga Matters: Osasuna Opposition Pr
+คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 4/10)
+  8/10 “Mourinho helped me reach the level of Messi and Cristiano Ronaldo”
   8/10 Mikel Arteta just paid Jose Mourinho the ultimate compliment
   8/10 200-game milestone, 13 wins over Arsenal: Mourinho's night to remember
   8/10 Tommy Conlon: Jose Mourinho’s reality check for Arsenal and the Premie
-  7/10 Unusual Jose Mourinho U-turn has created ‘unsustainable’ Trent Alexand
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.40-0.57)
-  ฝากระบบ X หาภาพแทน: How Mourinho convinced Valverde to embrace Real Madrid’s rig
-  ฝากระบบ X หาภาพแทน: 'No rift, no crisis': how Mourinho became Real Madrid's offi
-  ฝากระบบ X หาภาพแทน: Jose Mourinho has gained total trust of everyone at Real Mad
-  ฝากระบบ X หาภาพแทน: Jose Mourinho changes Real Madrid's approach to Eder Militao
-  ฝากระบบ X หาภาพแทน: Mourinho's chief warrior: the negative stat that reveals Rea
-ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] talkSPORT: Unusual Jose Mourinho U-turn has created ‘unsustainable’ Trent Alexander-Arnold situation
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text — พบตัวหนังสือลายน้ำ (Ghost text) คำว่า 'Fly Emirates' จางๆ อยู่ด้านหลังพาดหัวข่าว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+  8/10 Richards Defends Konsa After Mbappe Champions League Display
+  ฝากระบบ X หาภาพแทน: Richards Defends Konsa After Mbappe Champions League Display
+  ฝากระบบ X หาภาพแทน: Mourinho puts Güler top of an unwanted list
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) Real Madrid vs Osasuna 2026 live stream: Time, TV 
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 9}) Real Madrid vs Osasuna 2026 live stream: Time, TV 
+ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)

@@ -2,55 +2,81 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 30/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 31/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: toxic-waste-prachin-senate) เปิดผลตรวจดิน-น้ำปราจีนบุรี พบโลหะหนักเพียบ สารหนูโผล่ในข้าว
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) ยิ่งชีพ เย้ย อนุทิน ถอนฟ้องแก้เก้อ ฝาก รมต.คนอื่น ถอนตาม ย้ำ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) ระทึก! เรือข้ามฟากเกียร์ขัดข้อง พุ่งชนโป๊ะท่าเรือห้างดัง เจ็
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) ทลายขบวนการพ่อไทยทิพย์ สวมสัญชาติลูกจีน | เข้มข่าวค่ำ | 13 ธ
-  รวมเป็นโพสต์เดียว (tha-vote-no-pm): มวลชนชายแดนใต้แห่ให้กำลังใจ ‘ทวี’ หลังโหวตคว่ำนายก + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
-  9/10 มวลชนชายแดนใต้แห่ให้กำลังใจ ‘ทวี’ หลังโหวตคว่ำนายกฯ สวน 3 สส.ร่วมพรรค
-  9/10 จับตาคดี 2 สว.สมัครผิดกลุ่ม โดมิโนตัวแรกสะเทือนขบวนฮั้วสว.หรือไม่
-  9/10 แก้สารพิษเชียงราย เสียงต้องดังถึงเวทีโลก
-  8/10 ‘ศิริโชค’ ลั่น 14 ธ.ค. ฟ้องศาลทุจริตฯ เอาผิดประธานป.ป.ช. ปมยื้อคดี ‘ณั
-  8/10 ปภ. งัดแผนเชิงรุกสกัดฝุ่น PM2.5 หลังพบจุดความร้อน 51 จุดทั่วประเทศ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.99, 0.16], 'main_face_x': [0.478, 0.609], 'head_cut': False, 'collage': False, 'people_x': [0.033, 0.985], 'face_bottom': 0.542, 'bottom_clear': False, 'score': 4}) มวลชนชายแดนใต้แห่ให้กำลังใจ ‘ทวี’ หลังโหวตคว่ำนายก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.035, 0.99, 0.165], 'main_face_x': [0.47, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.98], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) มวลชนชายแดนใต้แห่ให้กำลังใจ ‘ทวี’ หลังโหวตคว่ำนายก
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.98], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) จับตาคดี 2 สว.สมัครผิดกลุ่ม โดมิโนตัวแรกสะเทือนขบว
-  ฝากระบบ X หาภาพแทน: จับตาคดี 2 สว.สมัครผิดกลุ่ม โดมิโนตัวแรกสะเทือนขบวนฮั้วสว.หร
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) แก้สารพิษเชียงราย เสียงต้องดังถึงเวทีโลก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) แก้สารพิษเชียงราย เสียงต้องดังถึงเวทีโลก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) แก้สารพิษเชียงราย เสียงต้องดังถึงเวทีโลก
-  ฝากระบบ X หาภาพแทน: แก้สารพิษเชียงราย เสียงต้องดังถึงเวทีโลก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.106, 0.992, 0.208], 'main_face_x': [0.183, 0.432], 'head_cut': False, 'collage': True, 'people_x': [0.183, 0.975], 'face_bottom': 0.548, 'bottom_clear': True, 'score': 6}) ‘ศิริโชค’ ลั่น 14 ธ.ค. ฟ้องศาลทุจริตฯ เอาผิดประธาน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-chiew-critical-condition) เดอะมอลล์ ทุ่ม 2 พันล้าน ปั้น ‘ไลฟ์สโตร์กรีน’ 30 ไร่ บูมย่าน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) เรือข้ามฟาก เกียร์ขัดข้องพุ่งชนโป๊ะท่าเรือห้างดัง คนไทย-ต่าง
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) การค้นพ้อไดโนเสาร์ กำลังบอกว่าอีสานคือเป็นจั่งซี่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) “สรรเพชญ” สั่งสอบข้อเท็จจริงเรือโดยสารชนท่าเรือ เร่งเยียวยาผ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) เจ้าชายวิลเลียมก้าวสู่บทบาทใหม่ ทรงเป็นกำลังสำคัญด้านการทูตข
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) สั่งเจ้าท่า ขยายตรวจสอบเรือ ตลอดแนวเจ้าพระยา หลังเรือข้ามฟาก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) ผู้การฯ ตราดเรียกสอบ สาวโพสต์พาดพิง “ตำรวจบ่อไร่ขายพอต” เผยท
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) ไม่มีวันไหนที่ไม่คิดถึง! คุณตาวัย 92 ปี ยังคงขายหนังสือที่แป
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) หยูซิวเหรียญเงิน ศึกใหญ่ส่งท้ายปี อู๋ซี เวิลด์ เทควันโด แกรน
+  รวมเป็นโพสต์เดียว (taekwondo-grand-slam-2026): ชาวเน็ตฮือฮา! ‘เคอเคอ’ อัลปากาซูเปอร์สตาร์จีน นั่ง + อีก 4 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 10/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ชาวเน็ตฮือฮา! ‘เคอเคอ’ อัลปากาซูเปอร์สตาร์จีน นั่งรถบ้านข้ามมณฑล 1,100
+  8/10 หยู บัลลังก์ สู้เต็มที่ก่อนพ่ายหนุ่มเกาหลีใต้ คว้าเหรียญเงิน เทควันโดแ
+  7/10 สลดไฟไหม้ 2 ผัวเมียเสียชีวิต-เจ็บอีก 3 คาดไฟฟ้าลัดวงจรขณะชาร์จแบตจยย.ไ
+  7/10 สลดกลางดึก! ไฟไหม้ทาวน์เฮาส์วอด ดับสลด 2 ศพ ตร.เร่งหาต้นตอเพลิงไหม้ | 
+  7/10 คมนาคม สั่งสอบเรือข้ามฟากเกียร์ขัดข้อง ชนโป๊ะท่าเรือไอคอนสยาม เจ็บ 24 
+  ใช้ข่าวเดียวกันจาก THE STANDARD แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.05, 0.13, 0.22], 'main_face_x': [0.35, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.46], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 8}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [38, 35, 156, 112], 'main_face_x': [438, 576], 'head_cut': False, 'collage': False, 'people_x': [272, 689], 'face_bottom': 0.245, 'bottom_clear': True, 'score': 8}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.37, 0.33, 0.14, 0.02], 'main_face_x': [0.38, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.84], 'face_bottom': 0.24, 'bottom_clear': True, 'score': 9}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.02, 0.16, 0.11], 'main_face_x': [0.41, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.65], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 9}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.02, 0.16, 0.11], 'main_face_x': [0.46, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.79], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 8}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.035, 0.035, 0.155, 0.115], 'main_face_x': [0.465, 0.555], 'head_cut': False, 'collage': False, 'people_x': [0.38, 0.65], 'face_bottom': 0.18, 'bottom_clear': True, 'score': 8}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.37, 0.04, 1.0, 0.11], 'main_face_x': [0.46, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.34, 0.77], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 9}) 7 THINGS WE LOVE ABOUT ZENDAYA DUNE: PART THREE PR
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.106, 0.983, 0.174], 'main_face_x': [0.439, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.322, 0.728], 'face_bottom': 0.358, 'bottom_clear': True, 'score': 8}) “บัลลังก์” ปราบเบอร์ 1 โลก ก่อนคว้ารองแชมป์ ศึกใหญ
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ปภ. งัดแผนเชิงรุกสกัดฝุ่น PM2.5 หลังพบจุดความร้อน 51 จุดทั่ว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.99, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ผู้หมวดเมาทะเลาะเมีย ต่อยกระจกปีนเข้าห้อง ถูกบาดแข
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.038, 0.963, 0.098], 'main_face_x': [0.377, 0.467], 'head_cut': False, 'collage': True, 'people_x': [0.031, 0.981], 'face_bottom': 0.814, 'bottom_clear': True, 'score': 3}) ผู้หมวดเมาทะเลาะเมีย ต่อยกระจกปีนเข้าห้อง ถูกบาดแข
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.916, 0.104], 'main_face_x': [0.435, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.887, 'bottom_clear': False, 'score': 3}) ผู้หมวดเมาทะเลาะเมีย ต่อยกระจกปีนเข้าห้อง ถูกบาดแข
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.97], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 4}) ผู้หมวดเมาทะเลาะเมีย ต่อยกระจกปีนเข้าห้อง ถูกบาดแข
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.134, 0.203, 0.575, 0.285], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) ผู้หมวดเมาทะเลาะเมีย ต่อยกระจกปีนเข้าห้อง ถูกบาดแข
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.99], 'face_bottom': 0.85, 'bottom_clear': True, 'score': 4}) ผู้หมวดเมาทะเลาะเมีย ต่อยกระจกปีนเข้าห้อง ถูกบาดแข
+  ใช้ภาพจากข่าวเดียวกันของ เดลินิวส์ แทน
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.875, 0.083, 0.98, 0.187], 'main_face_x': [0.158, 0.252], 'head_cut': False, 'collage': True, 'people_x': [0.104, 0.99], 'face_bottom': 0.593, 'bottom_clear': False, 'score': 3}) สลดไฟไหม้ 2 ผัวเมียเสียชีวิต-เจ็บอีก 3 คาดไฟฟ้าลัด
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 17 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 18 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] มติชน: มวลชนชายแดนใต้แห่ให้กำลังใจ ‘ทวี’ หลังโหวตคว่ำนายกฯ สวน 3 สส.ร่วมพรรค
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1164876899727226
-  ✓ โพสต์แล้ว id=533904023765526_1020385591139879
+[1] เดลินิวส์: “บัลลังก์” ปราบเบอร์ 1 โลก ก่อนคว้ารองแชมป์ ศึกใหญ่ส่งท้ายปี “อู๋ซี เวิลด์ เทควันโด แกรนด์สแลม 2026”
+[!] AI ผิดพลาด (Expecting ',' delimiter: line 3 column 868 (char 948))
+  ถอดชื่อไทยใหม่ 9 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1185130194004535
+  ✓ โพสต์แล้ว id=533904023765526_1020440267801078
 
-[2] เดลินิวส์: ‘ศิริโชค’ ลั่น 14 ธ.ค. ฟ้องศาลทุจริตฯ เอาผิดประธานป.ป.ช. ปมยื้อคดี ‘ณัฏฐ์ชนน’
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text — มีตัวหนังสือต้นฉบับของเอกสารปรากฏซ้อนอยู่เบื้องหลังแถบข้อความสีดำ) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[2] ข่าวสด: หยู บัลลังก์ สู้เต็มที่ก่อนพ่ายหนุ่มเกาหลีใต้ คว้าเหรียญเงิน เทควันโดแกรนด์ สแลม แชมเปี้ยนส์
+  ตั้งเวลาโพสต์ 20:30
+  ✓ ลงสตอรี่แล้ว id=1478139261141858
+  ✓ โพสต์แล้ว id=1020441521134286
+
+[3] เดลินิวส์: สลดไฟไหม้ 2 ผัวเมียเสียชีวิต-เจ็บอีก 3 คาดไฟฟ้าลัดวงจรขณะชาร์จแบตจยย.ไฟฟ้า
+  ตั้งเวลาโพสต์ 20:52
+  ✓ ลงสตอรี่แล้ว id=1512770147492090
+  ✓ โพสต์แล้ว id=1020442027800902
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 11/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~34 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 14/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Mourinho (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Arsenal: Romano reveals huge Vinicius Jr update amid decisio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid: Is Vinicius Jr being pushed towards the exit?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vinicius’s entourage push him towards leaving Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid - Osasuna hoy, en directo: última hora del parti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Line up Real Madrid vs Osasuna, LALIGA EA Sports 2026/2027
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Alineación posible del Real Madrid contra Osasuna hoy en LaL
+คัดข่าวตามความน่าสนใจ: ผ่าน 7/33 ข่าว (เกณฑ์ 4/10)
+  9/10 Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
+  9/10 Arsenal tipped to make defensive change against Bournemouth after Madr
+  8/10 Real Madrid embraces Mourinho’s message
+  8/10 Jose Mourinho changes Real Madrid's approach to Eder Militao's recover
+  8/10 Has Trent Alexander-Arnold’s Real Madrid situation become ‘unsustainab
+  ฝากระบบ X หาภาพแทน: Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
+  ฝากระบบ X หาภาพแทน: Arsenal tipped to make defensive change against Bournemouth 
+  ฝากระบบ X หาภาพแทน: Real Madrid embraces Mourinho’s message
+  ฝากระบบ X หาภาพแทน: Has Trent Alexander-Arnold’s Real Madrid situation become ‘u
+  ฝากระบบ X หาภาพแทน: Alexander-Arnold is set to stay at Real Madrid in January de
+  ฝากระบบ X หาภาพแทน: Richards Defends Konsa After Mbappe Champions League Display
+ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 0 (สำรอง 0)

@@ -2,91 +2,74 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 8/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 9
+บนเพจวันนี้มีแล้ว 11/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 11
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-spokesman-rumor-party) "เอกภพ" โฆษกรัฐบาลฟาดเดือด บู๊พลพรรคประชาธิปัตย์ แฉแอบดีลขอร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: narathiwat-sajor-shot) 4 คนร้ายชุดดำบุกบ้านสังหาร “สจ.รือเสาะ” ด้าน ตร.เร่งแกะรอย
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mancity-chelsea-33) ดราม่าเดือด 6 ตุง! "แมนฯ ซิตี้" เปิดรังเจ๊า "เชลซี" สุดมัน 3
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) PM2.5 กทม.แนวโน้มลดลง แต่เกินมาตรฐาน 8 พื้นที่ “ทวีวัฒนา” สู
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) เช้านี้ กทม. ค่า PM2.5 เกินมาตรฐาน 8 พื้นที่ แนวโน้มฝุ่นลดลง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) กทม. ฝุ่น PM2.5 เกินมาตรฐาน 12 พื้นที่ คุณภาพอากาศระดับสีส้ม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) หลายเขต กทม.ค่าฝุ่น "สีส้ม" PM2.5 เกินเกณฑ์กระทบสุขภาพ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) ศาลตุรกีสั่งควบคุมตัว 13 นักเตะ 3 ผู้ตัดสิน คดีพนันผิดกฎหมาย
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mancity-chelsea-33) บลูมเบิร์กเตือน!กัมพูชา-ไทยเสี่ยงเปิดศึกสงครามทางทะเล ท่ามกล
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) จากแนวคิดสู่เวทีโลก! ย้อนเส้นทาง Tomorrowland Thailand ผ่านก
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) ยูเทิร์นแทบไม่ทัน! CSI LA โพสต์แซะดีล Tomorrowland เจอทัวร์ล
-คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘เชษฐา’ชี้’อนุทิน’แกร่งเกินต้าน จบศึกซักฟอก’กุมความได้เปรียบ ทั้งในและ
-  9/10 หลังซักฟอก! เปิดหมากสุดท้าย เกมตุลาการ เดิมพันอำนาจสีน้ำเงิน | Off The
-  9/10 รักชนก-ศุภจี โดดเด่น! กางผลโพลศึกซักฟอก ปชช. ให้คะแนน ฝ่ายค้าน 6.79 รั
-  9/10 ดุสิตโพลให้คะแนนรบ.ศึกซักฟอกแค่ 3.72 ไม่มีใครชี้แจงได้ดี สวนทางฝ่ายค้า
-  8/10 เช็กค่าฝุ่น PM 2.5 กรุงเทพฯ เช้านี้ เขตทวีวัฒนา-หนองแขม-ขุนเทียน พุ่งส
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.74], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ‘เชษฐา’ชี้’อนุทิน’แกร่งเกินต้าน จบศึกซักฟอก’กุมควา
-  ฝากระบบ X หาภาพแทน: ‘เชษฐา’ชี้’อนุทิน’แกร่งเกินต้าน จบศึกซักฟอก’กุมความได้เปรียบ
-  ฝากระบบ X หาภาพแทน: หลังซักฟอก! เปิดหมากสุดท้าย เกมตุลาการ เดิมพันอำนาจสีน้ำเงิน
-  ฝากระบบ X หาภาพแทน: รักชนก-ศุภจี โดดเด่น! กางผลโพลศึกซักฟอก ปชช. ให้คะแนน ฝ่ายค้
-  ฝากระบบ X หาภาพแทน: ดุสิตโพลให้คะแนนรบ.ศึกซักฟอกแค่ 3.72 ไม่มีใครชี้แจงได้ดี สวน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.044, 0.963, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': False, 'score': 6}) เช็กค่าฝุ่น PM 2.5 กรุงเทพฯ เช้านี้ เขตทวีวัฒนา-หน
-  ฝากระบบ X หาภาพแทน: เช็กค่าฝุ่น PM 2.5 กรุงเทพฯ เช้านี้ เขตทวีวัฒนา-หนองแขม-ขุนเ
-  ฝากระบบ X หาภาพแทน: เอาตัวเองให้รอดก่อน "พายุ"สวนเดือด"หมอสุภัทร" แซะ "ยศชนัน"โห
-  ฝากระบบ X หาภาพแทน: เปิดตัว ‘อุ้ย’ มือกุม ‘อำนาจลับ’ คนรู้ใจ ‘เจ๊รวย’ รวยยุค 4 พ
-ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) โพลชี้ ‘ฝ่ายค้าน’ ชนะศึกซักฟอก ‘ศุภจี’ – ‘ไอซ์ รักชนก’ โดดเด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) กทม.ขอความร่วมมือ WFH 14–15 ธ.ค.นี้ ลดสะสมฝุ่น PM2.5 | ทันข่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-44) 'พลพีร์' ซัดเดือด 'กังฟู' ปมกล่าวหาทหารไทยยิงกันเอง ลั่นหากย
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-50) โฆษกรัฐบาล ซัดกลับปมวิจารณ์การทำงาน-ไม่ปิดปากสื่อแต่รับไม่ได
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-49) นายกฯ ยันเจรจากัมพูชา ไทยไม่เสียเปรียบ ย้ำยังไม่เปิดด่าน | ท
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) รองโฆษกฯย้ำ ‘Tomorrowland Thailand’ ไม่ได้เกิดขึ้นชั่วข้ามคื
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) DSI เรียก“หมอปลา-น้ำฟ้า-กัน”ให้ปากคำ 14 ธ.ค.ปมเงินบริจาคช่วย
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mancity-chelsea-33) อลอนโซ่เซ็งเชลซีไม่ชนะ แต่ผลเสมอ 3-3 ก็ยุติธรรมแล้ว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) รองโฆษกรัฐบาล เผย ‘Tomorrowland Thailand ’ ไม่ได้เกิดชั่วข้า
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) รองโฆษกรบ. ชวนให้เครดิต เศรษฐา เริ่ม อิ๊งค์ สาน อนุทิน ขับเค
+คัดข่าวตามความน่าสนใจ: ผ่าน 5/60 ข่าว (เกณฑ์ 6/10)
+  9/10 เช้านี้ กทม. ค่าฝุ่น PM2.5 เกินมาตรฐาน 8 พื้นที่ ทวีวัฒนาสูงสุด
+  9/10 หลังศึกซักฟอก! ถอดรหัส 346 เสียงในสภา เสถียรภาพหรือการต่อรองรอบใหม่?
+  9/10 ต้องใส่แมสก์ กทม. ฝุ่น PM 2.5 เกินเกณฑ์ 'ทวีวัฒนา' หนักสุด กระทบการหาย
+  9/10 ‘อนุทิน’ บอกต่างคนต่างทำหน้าที่ปมศึกซักฟอก ปัดตอบ ‘กล้าธรรม’ จ่อร่วมรั
+  8/10 "ภคมน" โต้ "วรศิษฐ์" 6 ปมทุจริตสอบท้องถิ่น ท้าไปเคลียร์ "ปกรณ์" ก่อนมา
+  ฝากระบบ X หาภาพแทน: เช้านี้ กทม. ค่าฝุ่น PM2.5 เกินมาตรฐาน 8 พื้นที่ ทวีวัฒนาสูง
+  ฝากระบบ X หาภาพแทน: หลังศึกซักฟอก! ถอดรหัส 346 เสียงในสภา เสถียรภาพหรือการต่อรอง
+  ฝากระบบ X หาภาพแทน: ต้องใส่แมสก์ กทม. ฝุ่น PM 2.5 เกินเกณฑ์ 'ทวีวัฒนา' หนักสุด ก
+  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ บอกต่างคนต่างทำหน้าที่ปมศึกซักฟอก ปัดตอบ ‘กล้าธรรม’
+  ฝากระบบ X หาภาพแทน: "ภคมน" โต้ "วรศิษฐ์" 6 ปมทุจริตสอบท้องถิ่น ท้าไปเคลียร์ "ปกร
+ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~18 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Vinicius’s entourage push him towards leaving Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinicius ahead of Osasuna clash
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Mourinho shuts the door on a departure, but Real Madrid star
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Mourinho shuts the door on an exit, but Real Madrid star sta
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinícius and Confirms He Will Start Against
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinícius Júnior ahead of Osasuna clash
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: Vinicius' behaviour has been impeccable
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: I will always defend Vinicius Junior
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-8) Mourinho: Being yourself means being honest and direct
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho backs Vinicius Junior as Real Madrid star prep
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) 'Absolutely incredible!' - Jose Mourinho drops cryptic Liga 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Video: Mourinho proud of his dressing room and says Atletico
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Vinicius showing the effort needed at Real Madrid – Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinicius, Confirms His Participation Agains
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Jose Mourinho talks Jimenez, Vinicius, Camavinga, foreign re
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Real Madrid, Mourinho "I don't want foreign referees in La L
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho defends Vinícius Júnior's 'impeccable' behavio
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Mourinho: I'm proud of the dressing room, and the Atletico s
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Kroos: Mourinho has made Real more solid, and this is why Vi
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Vinicius’s entourage push him towards leaving Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Mourinho shuts the door on a departure, but Real Madrid star
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Mourinho shuts the door on an exit, but Real Madrid star sta
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-7) 'He was unfair to me!' - Antonio Silva reveals 'resentment' 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-8) Mourinho: Being yourself means being honest and direct
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid Predicted Lineup vs. Osasuna: Vinicius Jr Return
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Jose Mourinho talks Jimenez, Vinicius, Camavinga, foreign re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-18) Mourinho admits two of his stars never spoke to each other
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: antonio-nusa-arsenal-transfer-vinicius) Arsenal transfer news: Real Madrid star Vinicius Jr off the 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: antonio-nusa-arsenal-transfer-vinicius) Papers: Arsenal put eight forwards on shortlist but Vini Jr 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Three absentees: Mourinho musters Real Madrid’s weapons for 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Three missing as Mourinho rallies Real Madrid's forces to fa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid Predicted Lineup vs. Osasuna: Vinicius Jr Return
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) A last chance? Mourinho sets Vinicius a new test at the Bern
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) SCOUTING OSASUNA: The first meeting of Mourinho and Arrasate
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) La convocatoria del Real Madrid para Osasuna
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 4/10)
-  10/10 Sports: Mourinho hails 'special' Mbappé after Real star leav
-  9/10 Richards Defends Konsa After Mbappe Champions League Display
-  9/10 Vinicius and Mbappe don't have to be friends — Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-36) Update Provided on Future of Real Madrid Defender Alvaro Car
+คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 4/10)
   9/10 Jude Bellingham refuses to take Thierry Henry's bait over Vinicius Jr 
   9/10 "Where are you going?": Thierry Henry tears into Arsenal star after Re
-  ฝากระบบ X หาภาพแทน: Sports: Mourinho hails 'special' Mbappé after Real star leav
-  ฝากระบบ X หาภาพแทน: Richards Defends Konsa After Mbappe Champions League Display
-  ฝากระบบ X หาภาพแทน: Jude Bellingham refuses to take Thierry Henry's bait over Vi
-  ฝากระบบ X หาภาพแทน: "Where are you going?": Thierry Henry tears into Arsenal sta
-  ฝากระบบ X หาภาพแทน: 'He was unfair to me!' - Antonio Silva reveals 'resentment' 
-  ฝากระบบ X หาภาพแทน: ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction 
-  ฝากระบบ X หาภาพแทน: Real Madrid's Jose Mourinho: Stars don't have to be friends 
-  ฝากระบบ X หาภาพแทน: Mourinho's chief warrior: the negative stat that reveals Rea
-  ฝากระบบ X หาภาพแทน: Mourinho turns to his "failed" plan to get past Osasuna
-  ฝากระบบ X หาภาพแทน: How has Mourinho changed the mood at Real Madrid?
-  ฝากระบบ X หาภาพแทน: Ahead of Ancelotti and Zidane: Mourinho surpasses the best v
-  ฝากระบบ X หาภาพแทน: Outdoing Ancelotti and Zidane: Mourinho surpasses his best R
-  ฝากระบบ X หาภาพแทน: Are we falling in love with magisterial Jose Mourinho all ov
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  9/10 ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction to Snub Ag
+  8/10 Vinicius and Mbappe don't have to be friends — Mourinho
+  8/10 Mourinho turns to his "failed" plan to get past Osasuna
+  ฝากระบบ X หาภาพแทน: Vinicius and Mbappe don't have to be friends — Mourinho
+  ฝากระบบ X หาภาพแทน: A last chance? Mourinho sets Vinicius a new test at the Bern
+  ฝากระบบ X หาภาพแทน: Vinicius showing the effort needed at Real Madrid – Mourinho
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.395, 0.505], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.908], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 9}) La convocatoria del Real Madrid para Osasuna
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.25, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) Asencio, única baja en el entrenamiento del Real M
+ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)

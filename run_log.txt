@@ -6,43 +6,40 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho rejects the arrival of foreign referees in La Liga:
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho confirms Vinicius will start against Osasuna and de
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Arsenal in huge transfer boost as Vinicius Jr’s inner circle
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vini Junior advised to leave Real Madrid after Jose Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) How Mourinho convinced Valverde to embrace Real Madrid’s rig
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Kroos Praises Mourinho's Tactical Changes at Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) 'It's something they couldn't do in the past' - Real Madrid 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Jose Mourinho has convinced Fede Valverde to do something Xa
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Instant punishment after San Mames incident? Mourinho drops 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) No goals, no assists, no shots: The Vinicius Junior performa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Will Real Madrid's forward stay at the club? José Mourinho m
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho rejects the arrival of foreign referees in La Liga:
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho has gained total trust of everyone at Real Mad
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid superstar urged to leave as Arsenal watch on
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid: Is Vinicius Jr being pushed towards the exit?
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vinicius’s entourage push him towards leaving Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) José Mourinho explains why Vinícius Jr. didn’t play for Real
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) How Mourinho convinced Valverde to embrace Real Madrid’s rig
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Kroos Praises Mourinho's Tactical Changes at Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) 'It's something they couldn't do in the past' - Real Madrid 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Jose Mourinho has convinced Fede Valverde to do something Xa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) ดูบอลสด เรอัล มาดริด VS โอซาซูน่า : พรีวิว ลา ลีกา 2026/27
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) What is Real Madrid’s starting XI to face Osasuna today? Why
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Line up Real Madrid vs Osasuna, LALIGA EA Sports 2026/2027
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) [ราชันชุดขาวทุ่มเต็มที่ จะเปิดบ้านทุบโอซาซูน่าไม่ยาก] ศึก ลา
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) วิเคราะห์บอล เรอัล มาดริด พบ โอซาซูน่า 13 ธ.ค. 69 ราชันเร่งเ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) ราชันชุดขาวทุ่มเต็มที่ จะเปิดบ้านทุบโอซาซูน่าไม่ยาก
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid - Osasuna hoy, en directo: última hora del parti
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid - Osasuna: horario y dónde ver hoy en TV el part
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) El Bernabéu baja el telón de 2026 con un Real Madrid-Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid Return to La Liga Matters: Osasuna Opposition Pr
-คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 4/10)
-  8/10 “Mourinho helped me reach the level of Messi and Cristiano Ronaldo”
-  8/10 Mikel Arteta just paid Jose Mourinho the ultimate compliment
+  รวมเป็นโพสต์เดียว (mou-trent-transfer-rumor): Mourinho Makes Trent Alexander-Arnold Decision Ami + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (arteta-praise-mourinho): Mourinho confirms Vinicius will start against Osas + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 4/10)
+  8/10 Mourinho Makes Trent Alexander-Arnold Decision Amid Liverpool Links Af
+  8/10 Mourinho confirms Vinicius will start against Osasuna and defends him
   8/10 200-game milestone, 13 wins over Arsenal: Mourinho's night to remember
-  8/10 Tommy Conlon: Jose Mourinho’s reality check for Arsenal and the Premie
-  8/10 Richards Defends Konsa After Mbappe Champions League Display
-  ฝากระบบ X หาภาพแทน: Richards Defends Konsa After Mbappe Champions League Display
-  ฝากระบบ X หาภาพแทน: Mourinho puts Güler top of an unwanted list
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) Real Madrid vs Osasuna 2026 live stream: Time, TV 
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 9}) Real Madrid vs Osasuna 2026 live stream: Time, TV 
-ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  7/10 Mourinho closing in on Guardiola's La Liga record: One win away from m
+  7/10 Mourinho becomes the most influential voice at Real Madrid - report
+  ฝากระบบ X หาภาพแทน: Mourinho Makes Trent Alexander-Arnold Decision Amid Liverpoo
+  ฝากระบบ X หาภาพแทน: Mourinho confirms Vinicius will start against Osasuna and de
+  ฝากระบบ X หาภาพแทน: Mourinho closing in on Guardiola's La Liga record: One win a
+  ฝากระบบ X หาภาพแทน: Vinícius Júnior — Real Madrid: Forward, Profile & News
+  ฝากระบบ X หาภาพแทน: Mikel Arteta just paid Jose Mourinho the ultimate compliment
+  ฝากระบบ X หาภาพแทน: Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)

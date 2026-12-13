@@ -2,40 +2,91 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 18/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 19/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-44) โจทย์ใหญ่และยาก! รัฐบาล "น.หนู" ปม "ชายแดนกัมพูชา" หลัง "นาย
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mancity-chelsea-33) Palmer และ Rogers เฉลิมฉลองเลียนแบบถูกจับกุมตอบโต้ข่าวโรงแรม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) มหาศาล! กองทัพวินมอเตอร์ไซค์เขาไม้แก้ว รวมพล Tomorrowland Th
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) วินจยย.นับพัน รอให้บริการหลังเลิกงาน Tomorrowland Thailand 2
-  รวมเป็นโพสต์เดียว (big-chiew-critical-condition): ‘ไพศาล’ แจ้งข่าว ‘บิ๊กจิ๋ว’ อาการวิกฤต ขอเปิดให้เย + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
-  9/10 TOXIC LAND แดนเปื้อนพิษ Archives
-  8/10 ‘ไพศาล’ แจ้งข่าว ‘บิ๊กจิ๋ว’ อาการวิกฤต ขอเปิดให้เยี่ยมเป็นครั้งสุดท้าย
-  8/10 ฟ้องคดีทุจริต เจ๊กุ้ง 'นริศรา' รมช.นกหงส์หยกของตี๋กร่าง ป.ป.ช. ลุยเองข
-  8/10 ‘ปิยรัฐ’ จี้ ‘อนุทิน’ แจงปม ‘หมายจับทิพย์’ถามผู้ต้องกักชาวจีน 147 คนแห
-  8/10 “ยิ่งชีพ” ท้า “อนุทิน” ขึ้นศาลไต่สวนมูลฟ้องคดีหมิ่นฯ ฮั้ว สว. ด้วยตัวเ
-  ฝากระบบ X หาภาพแทน: TOXIC LAND แดนเปื้อนพิษ Archives
-  ฝากระบบ X หาภาพแทน: ฟ้องคดีทุจริต เจ๊กุ้ง 'นริศรา' รมช.นกหงส์หยกของตี๋กร่าง ป.ป.
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.29, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.83], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) ‘ปิยรัฐ’ จี้ ‘อนุทิน’ แจงปม ‘หมายจับทิพย์’ถามผู้ต้
-  ฝากระบบ X หาภาพแทน: ‘ปิยรัฐ’ จี้ ‘อนุทิน’ แจงปม ‘หมายจับทิพย์’ถามผู้ต้องกักชาวจี
-  ฝากระบบ X หาภาพแทน: “ยิ่งชีพ” ท้า “อนุทิน” ขึ้นศาลไต่สวนมูลฟ้องคดีหมิ่นฯ ฮั้ว สว
-  [!] อ่านหน้าข่าวไม่ได้ (Exceeded 30 redirects.)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [826, 105, 983, 182], 'main_face_x': [261, 438], 'head_cut': False, 'collage': True, 'people_x': [105, 974], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 7}) อาจารย์ม.อ. เผยคำพูดน.ศ. ชื่นชม ไอซ์ รักชนก ในศึกซ
-  ฝากระบบ X หาภาพแทน: อาจารย์ม.อ. เผยคำพูดน.ศ. ชื่นชม ไอซ์ รักชนก ในศึกซักฟอก สะท้
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.07, 0.98, 0.19], 'main_face_x': [0.7, 0.91], 'head_cut': False, 'collage': True, 'people_x': [0.09, 0.98], 'face_bottom': 0.52, 'bottom_clear': False, 'score': 5}) หนีไม่รอด! บุกรวบดาวติ๊กต็อกดัง คดีพรากผู้เยาว์-ย่
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  รวมเป็นโพสต์เดียว (doctor-ek-spit-back): เดือดวันหยุด! “หมอเอก” ปรี๊ด โดน “ติ่งข่าว” เหน็บ  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (childrens-day-motto-2570): นายกฯ มอบคำขวัญวันเด็กแห่งชาติ 2570 ‘เรียนรู้โลกให + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
+  9/10 เดือดวันหยุด! “หมอเอก” ปรี๊ด โดน “ติ่งข่าว” เหน็บ “โฆษกกาว” ซัดกลับเกิ
+  9/10 “กัมพูชาจะไม่ล่มสลาย แม้พรมแดนจะถูกปิดอีก 500 ปี” ฮุน เซน ตอบโต้ หลังผ
+  8/10 "ไอติม" ประกาศลุย "โรยเกลือ" เช็กบิลนอกสภา ชี้ "ไชยชนก" ตอบปม AI Passp
+  8/10 "ไอติม" จี้ กกต.ส่งสำนวนคดีฮั้วถึงศาล เปิด 2 ปมใหญ่ขาดยึดโยงปชช.-เปิดช
+  8/10 แพ้ก็ให้รู้ว่าแพ้! จิล พิพัฒน์ อดีต NGN อนาคตใหม่ ลั่นไม่ศรัทธารัฐบาลอ
+  ฝากระบบ X หาภาพแทน: เดือดวันหยุด! “หมอเอก” ปรี๊ด โดน “ติ่งข่าว” เหน็บ “โฆษกกาว” 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.038, 0.071, 0.153, 0.144], 'main_face_x': [0.33, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.69], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 8}) “กัมพูชาจะไม่ล่มสลาย แม้พรมแดนจะถูกปิดอีก 500 ปี” 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.83], 'face_bottom': 0.36, 'bottom_clear': True, 'score': 3}) “กัมพูชาจะไม่ล่มสลาย แม้พรมแดนจะถูกปิดอีก 500 ปี” 
+  ฝากระบบ X หาภาพแทน: “กัมพูชาจะไม่ล่มสลาย แม้พรมแดนจะถูกปิดอีก 500 ปี” ฮุน เซน ตอ
+  ฝากระบบ X หาภาพแทน: "ไอติม" ประกาศลุย "โรยเกลือ" เช็กบิลนอกสภา ชี้ "ไชยชนก" ตอบป
+  ฝากระบบ X หาภาพแทน: "ไอติม" จี้ กกต.ส่งสำนวนคดีฮั้วถึงศาล เปิด 2 ปมใหญ่ขาดยึดโยง
+  ฝากระบบ X หาภาพแทน: แพ้ก็ให้รู้ว่าแพ้! จิล พิพัฒน์ อดีต NGN อนาคตใหม่ ลั่นไม่ศรั
+  ฝากระบบ X หาภาพแทน: 'ยอร์ช ธีร์วัฒน์' ฝากถึงรัฐบาล ตั้งคำถามในฐานะสื่อ ถูกย้อนกล
+  ฝากระบบ X หาภาพแทน: 'ปชน.' บอก 'สุขสมรวย-ไชยชนก' อยู่ในข่ายยื่นเอาผิดหลังซักฟอก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.42, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.66], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 7}) ตร.เปิดปฏิบัติการ ‘พ่อทิพย์’ เฟส 4 ถอดรหัส DNA จับ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.08, 0.98, 0.19], 'main_face_x': [0.6, 0.76], 'head_cut': False, 'collage': True, 'people_x': [0.01, 0.95], 'face_bottom': 0.35, 'bottom_clear': False, 'score': 4}) เด็กแว้นขี่ซิ่งกว่าครึ่งร้อย แตกฮือรีบหนีตำรวจ เกี
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ไทยโพสต์: ‘ไพศาล’ แจ้งข่าว ‘บิ๊กจิ๋ว’ อาการวิกฤต ขอเปิดให้เยี่ยมเป็นครั้งสุดท้าย
-  ✓ ลงสตอรี่แล้ว id=2339373510188216
-  ✓ โพสต์แล้ว id=533904023765526_1020105317834573
+[1] มติชน: ตร.เปิดปฏิบัติการ ‘พ่อทิพย์’ เฟส 4 ถอดรหัส DNA จับ 3 ผู้ต้องหา ขยายผลปม ‘นอมินี’ ทุนจีน 5 บริษัท
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1863911428267615
+  ✓ โพสต์แล้ว id=533904023765526_1020147284497043
+
+[2] เดลินิวส์: เด็กแว้นขี่ซิ่งกว่าครึ่งร้อย แตกฮือรีบหนีตำรวจ เกี่ยวกันล้มคว่ำระเนนระนาด ดับ 1 เจ็บนับสิบ!
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AyDfEt9SsGznUOHR03GVkw)
+  ตั้งเวลาโพสต์ 14:29
+  ✓ ลงสตอรี่แล้ว id=1193514273357093
+  ✓ โพสต์แล้ว id=533904023765526_1020148591163579
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~24 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+[!] ดึงข่าวไม่ได้: The Athletic (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho praises Real Madrid's spirit and confirms direct ap
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinicius ahead of Osasuna clash
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) Vinicius and Mbappe don't have to be friends — Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) Mourinho insists player friendship off the pitch is not a re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) Mourinho’s surprising revelation about his most successful t
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho Defends Vinícius and Confirms He Will Start Against
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinícius Júnior ahead of Osasuna clash
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: Vinicius' behaviour has been impeccable
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: I will always defend Vinicius Junior
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) ‘I Saw’—Jose Mourinho Reveals Vinicius Jr’s Honest Reaction 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Jose Mourinho backs Vinicius Junior as Real Madrid star prep
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) 'Absolutely incredible!' - Jose Mourinho drops cryptic Liga 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) A last chance? Mourinho sets Vinicius a new test at the Bern
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Vinicius showing the effort needed at Real Madrid – Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) Jose Mourinho: Stars don't have to be friends to succeed
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-londres-madrid) Real Madrid Pokes Fun at Dean Huijsen With "Update" Post
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Mourinho: Being yourself means being honest and direct
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) Video: Mourinho proud of his dressing room and says Atletico
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Alexander-Arnold is set to stay at Real Madrid in January de
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Real Madrid: Is Vinicius Jr being pushed towards the exit?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Vinicius’s entourage push him towards leaving Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Arsenal transfer news: Real Madrid star Vinicius Jr off the 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Papers: Arsenal put eight forwards on shortlist but Vini Jr 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) 'He was unfair to me!' - Antonio Silva reveals 'resentment' 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: camavinga-bernardo-lineup) Real Madrid Predicted Lineup vs. Osasuna: Vinicius Jr Return
+คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 4/10)
+  8/10 Mourinho's chief warrior: the negative stat that reveals Real Madrid s
+  8/10 Mourinho shuts the door on a departure, but Real Madrid star does not 
+  8/10 Mourinho turns to his "failed" plan to get past Osasuna
+  8/10 Mourinho shuts the door on an exit, but Real Madrid star stands by his
+  8/10 Jude Bellingham refuses to take Thierry Henry's bait over Vinicius Jr 
+  ฝากระบบ X หาภาพแทน: Mourinho's chief warrior: the negative stat that reveals Rea
+  ฝากระบบ X หาภาพแทน: Mourinho turns to his "failed" plan to get past Osasuna
+  ฝากระบบ X หาภาพแทน: Jude Bellingham refuses to take Thierry Henry's bait over Vi
+  ฝากระบบ X หาภาพแทน: "Where are you going?": Thierry Henry tears into Arsenal sta
+  ฝากระบบ X หาภาพแทน: Sports: Mourinho hails 'special' Mbappé after Real star leav
+  ฝากระบบ X หาภาพแทน: How has Mourinho changed the mood at Real Madrid?
+  ฝากระบบ X หาภาพแทน: Ahead of Ancelotti and Zidane: Mourinho surpasses the best v
+  ฝากระบบ X หาภาพแทน: Outdoing Ancelotti and Zidane: Mourinho surpasses his best R
+  ฝากระบบ X หาภาพแทน: Are we falling in love with magisterial Jose Mourinho all ov
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)

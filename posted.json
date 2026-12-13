@@ -514,12 +514,14 @@
 "533904023765526|https://www.thaipost.net/?p=1127656",
 "533904023765526|https://www.matichon.co.th/?p=6013032",
 "533904023765526|CBMiVEFVX3lxTFBxN3NqNU1CZ21qZnRwbnFRMXp4MENSUC1jVUpDVllUc0plX0Y4bGFsWmJKTlVzdXBUckxYLXluRnlLUzlPNFZRZThkX3ZSdGhpOHA5cA",
-"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6435919"
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6435919",
+"533904023765526|https://www.khaosod.co.th/?p=10502051",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6436023"
 ],
 "daily": {
 "2026-12-13": {
 "498481313357999": 8,
-"533904023765526": 23
+"533904023765526": 24
 }
 },
 "stories": {
@@ -575,6 +577,10 @@
 "anutin-pray-temple": {
 "ts": 1797171623.1306999,
 "title": "ความสุขบ่ายวันอาทิตย์ นายกฯไหว้ขอพร‘พระพุทธชินราช’ ก่อนทำบุญปล่อยปลา"
+},
+"burglary-ex-deputy-pm": {
+"ts": 1797175195.3649704,
+"title": "บุกรวบหนุ่ม ลักทรัพย์ บ้านอดีตรองนายกรัฐมนตรี พรรคพวกโดนจับไปหมดแล้ว"
 }
 },
 "498481313357999": {

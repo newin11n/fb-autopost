@@ -2,88 +2,78 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 34/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 37/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-spokesman-rumor-party) ลุ้นหลังปีใหม่! ภท.ตบรางวัลกล้าธรรม ดึงร่วมรัฐบาล จับตาเกลี่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parit-wanphet-strategy) หมอวรงค์-พริษฐ์-อภิสิทธิ์ เดินหน้าร้อง ป.ป.ช. เอาผิดหลังอภิป
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-chiew-critical-condition) "บิ๊กจิ๋ว" ป่วยเข้า ICU รพ.จุฬาฯ แพทย์ดูแลใกล้ชิด | เข้มข่าว
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) พยากรณ์อากาศ 24 ชม.ข้างหน้า ‘เหนือ-อีสาน’ หนาวเย็น ‘ทั่วปท.’
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) สลดกลางดึก! ไฟไหม้ทาวน์เฮาส์วอด ดับสลด 2 ศพ ตร.เร่งหาต้นตอเพ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-14) ทลายเครือข่าย ‘พ่อทิพย์’ สวมสัญชาติไทยให้ลูกทุนจีนสีเทา จ่อส
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) “สรรเพชญ” สั่งกรมเจ้าท่าสอบด่วน เรือชนท่าเรือห้างดัง เจ็บ 24
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) เรือข้ามฟาก เกียร์ขัดข้องพุ่งชนโป๊ะท่าเรือห้างดัง คนไทย-ต่าง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-24) DSI เตรียมเรียก "หมอปลา-น้ำฟ้า" แจงปมเงินรักษา "กอหญ้า-เกตี"
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) “สรรเพชญ” สั่งสอบข้อเท็จจริงเรือโดยสารชนท่าเรือ เร่งเยียวยาผ
-  รวมเป็นโพสต์เดียว (anutin-pray-temple): “อนุทิน” ควงภริยาทำบุญวันหยุด สักการะพระพุทธชินราช + อีก 3 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
-  8/10 อึ้งทั้งประเทศ! กำนันมะโนแฉซื้อเสียงเลือกผู้ใหญ่บ้าน หมดเงิน 9 ล้าน จ่
-  8/10 พระราชพิธีถวายพระเพลิงพระบรมศพ 15-19 ธ.ค. 69 พร้อมช่องทางชมสด
-  7/10 “อนุทิน” ควงภริยาทำบุญวันหยุด สักการะพระพุทธชินราช
-  7/10 “ดร.มัลลิกา” ลุย! เตรียมนำผู้ค้า TikTok ยื่นหนังสือถึงรัฐบาล แก้ปัญหาก
-  6/10 เจาะเกม ฮุนเซ็น แขวะ อนุทิน ปิดด่านหลังผลการเมือง? | เข้มข่าวค่ำ | 13 
-  ฝากระบบ X หาภาพแทน: อึ้งทั้งประเทศ! กำนันมะโนแฉซื้อเสียงเลือกผู้ใหญ่บ้าน หมดเงิน
-  ฝากระบบ X หาภาพแทน: พระราชพิธีถวายพระเพลิงพระบรมศพ 15-19 ธ.ค. 69 พร้อมช่องทางชมส
-  ใช้ข่าวเดียวกันจาก เดลินิวส์ แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.917, 0.088, 0.984, 0.181], 'main_face_x': [0.143, 0.203], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.963], 'face_bottom': 0.445, 'bottom_clear': True, 'score': 6}) วงแตก! ตร.บุกทลายบ่อนชนไก่ เซียนกระเจิง โดดน้ำ-มุด
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.894, 0.033, 0.99, 0.169], 'main_face_x': [0.518, 0.669], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 6}) บุกจับนักพนัน ‘ไก่ชน’ วงแตกโดดฟรีสไตล์หนีตำรวจ ทิ้
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 21 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-17) 'กรมการปกครอง' ผนึกตำรวจ ทลายเครือข่าย 'พ่อทิพย์' เร่งขยายผล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) วงแตก! ตร.บางบัวทองบุกแคมป์ก่อสร้าง จับไทย-พม่า ลักลอบชนไก่ 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) วงแตก! ตร.บุกทลายบ่อนชนไก่ เซียนกระเจิง โดดน้ำ-มุดสุ่มไก่ ไล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) บุกจับนักพนัน ‘ไก่ชน’ วงแตกโดดฟรีสไตล์หนีตำรวจ ทิ้งไก่ลอยกลา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bkk-pm25-wf-dec14) “ปิยะรัฐชย์” เปิดงาน “Kickoff เกษตรปลอดเผา บ้านเฮาปลอดฝุ่น” 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-pray-temple) “อนุทิน” โพสต์ภาพควงภริยาทำบุญวันอาทิตย์ ปล่อยปลา-หอย ก่อนเข
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-pray-temple) “อนุทิน” ควงภริยาทำบุญวันหยุด สักการะพระพุทธชินราช
+  รวมเป็นโพสต์เดียว (anutin-klatham-coalition): ‘อนุทิน’ ตกรางวัลเพื่อนรัก ‘ธรรมนัส’ ดึง ‘กล้าธรรม + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (burglary-ex-deputy-pm): บุกรวบหนุ่ม ลักทรัพย์ บ้านอดีตรองนายกรัฐมนตรี พรรค + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (futsal-women-asean-2026): ฟุตซอลหญิงไทย รุ่น 19 ปี ไล่บดเอาชนะอินโดนีเซียผงา + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 5/10)
+  8/10 ‘อนุทิน’ ตกรางวัลเพื่อนรัก ‘ธรรมนัส’ ดึง ‘กล้าธรรม’ ร่วมรัฐบาล ลุ้นหลั
+  8/10 แพ้ในสภา แต่ชนะในโพล โจทย์ใหญ่ฝ่ายค้าน | เข้มข่าวค่ำ | 13 ธ.ค. 69
+  7/10 บุกรวบหนุ่ม ลักทรัพย์ บ้านอดีตรองนายกรัฐมนตรี พรรคพวกโดนจับไปหมดแล้ว
+  7/10 “สุริยะใส” จี้ ส.ส.กังฟู เปิดหลักฐานอภิปรายปมชายแดน ย้ำเอกสิทธิ์สภาต้อ
+  7/10 อึ้งทั้งประเทศ! กำนันมะโนแฉซื้อเสียงเลือกผู้ใหญ่บ้าน หมดเงิน 9 ล้าน จ่
+  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ ตกรางวัลเพื่อนรัก ‘ธรรมนัส’ ดึง ‘กล้าธรรม’ ร่วมรัฐบ
+  ฝากระบบ X หาภาพแทน: แพ้ในสภา แต่ชนะในโพล โจทย์ใหญ่ฝ่ายค้าน | เข้มข่าวค่ำ | 13 ธ.
+  ฝากระบบ X หาภาพแทน: “สุริยะใส” จี้ ส.ส.กังฟู เปิดหลักฐานอภิปรายปมชายแดน ย้ำเอกสิ
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 23 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] เดลินิวส์: ความสุขบ่ายวันอาทิตย์ นายกฯไหว้ขอพร‘พระพุทธชินราช’ ก่อนทำบุญปล่อยปลา
-  ✓ ลงสตอรี่แล้ว id=1071162692692549
-  ✓ โพสต์แล้ว id=533904023765526_1020496851128753
-
-[2] เดลินิวส์: วงแตก! ตร.บุกทลายบ่อนชนไก่ เซียนกระเจิง โดดน้ำ-มุดสุ่มไก่ ไล่จับได้ 13 ราย
-  ตั้งเวลาโพสต์ 21:29
-  ✓ ลงสตอรี่แล้ว id=1226743846976532
-  ✓ โพสต์แล้ว id=1020497207795384
-
-[3] ข่าวสด: บุกจับนักพนัน ‘ไก่ชน’ วงแตกโดดฟรีสไตล์หนีตำรวจ ทิ้งไก่ลอยกลางคลอง รวบได้ 14 ราย
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🚨 วงแตก กระโดดน้ำ มุดสุ่มไก่หนี ตร.บุกทลายบ่อนชนไก่
+[1] ข่าวสด: บุกรวบหนุ่ม ลักทรัพย์ บ้านอดีตรองนายกรัฐมนตรี พรรคพวกโดนจับไปหมดแล้ว
+  ✓ ลงสตอรี่แล้ว id=1744695050701141
+  ✓ โพสต์แล้ว id=533904023765526_1020556424456129
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 14/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 15/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~39 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-referees-complaint) Mourinho rejects the arrival of foreign referees in La Liga:
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Arsenal: Romano reveals huge Vinicius Jr update amid decisio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho confirms Vinicius will start against Osasuna and de
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho confirms Vinicius will start against Osasuna and de
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Real Madrid - Mourinho : "Vinícius Júnior mérite vraiment le
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gimenez-mourinho-response) José Mourinho defends Atlético Madrid legend for Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho defends Vinicius ahead of Osasuna clash
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Jose Mourinho has convinced Fede Valverde to do something Xa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) No goals, no assists, no shots: The Vinicius Junior performa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho defends Vinicius ahead of Osasuna clash
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Kroos Praises Mourinho's Tactical Changes at Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) 'It's something they couldn't do in the past' - Real Madrid 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Jose Mourinho has convinced Fede Valverde to do something Xa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Instant punishment after San Mames incident? Mourinho drops 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Will Real Madrid's forward stay at the club? José Mourinho m
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Arsenal: Romano reveals huge Vinicius Jr update amid decisio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) No goals, no assists, no shots: The Vinicius Junior performa
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid superstar urged to leave as Arsenal watch on
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid: Is Vinicius Jr being pushed towards the exit?
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vinicius’s entourage push him towards leaving Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) José Mourinho explains why Vinícius Jr. didn’t play for Real
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) Instant punishment after San Mames incident? Mourinho drops 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Osasuna threaten Mourinho with Real Madrid's favourite weapo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) José Mourinho explains why Vinícius Jr. didn’t play for Real
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid - Osasuna hoy, en directo: última hora del parti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) What is Real Madrid’s starting XI to face Osasuna today? Why
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Line up Real Madrid vs Osasuna, LALIGA EA Sports 2026/2027
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) El Bernabéu baja el telón de 2026 con un Real Madrid-Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) [ราชันชุดขาวทุ่มเต็มที่ จะเปิดบ้านทุบโอซาซูน่าไม่ยาก] ศึก ลา
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) ราชันชุดขาวทุ่มเต็มที่ จะเปิดบ้านทุบโอซาซูน่าไม่ยาก
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid Return to La Liga Matters: Osasuna Opposition Pr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Real Madrid - Osasuna hoy, en directo: última hora del parti
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Real Madrid - Osasuna: horario y dónde ver hoy en TV el part
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Alineación posible del Real Madrid contra Osasuna hoy en LaL
-คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 4/10)
+  รวมเป็นโพสต์เดียว (trent-transfer-rumor-mourinho): Jose Mourinho makes surprise Trent Alexander-Arnol + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 4/10)
   9/10 Mikel Arteta just paid Jose Mourinho the ultimate compliment
-  8/10 Kroos Praises Mourinho's Tactical Changes at Real Madrid
-  8/10 'It's something they couldn't do in the past' - Real Madrid icon Toni 
-  8/10 Will Real Madrid's forward stay at the club? José Mourinho makes his p
+  8/10 Mourinho becomes the most influential voice at Real Madrid - report
+  8/10 Mourinho receives club support and insists on prot… | Yalla Shoot
   8/10 'No rift, no crisis': how Mourinho became Real Madrid's official voice
-  ฝากระบบ X หาภาพแทน: Mikel Arteta just paid Jose Mourinho the ultimate compliment
-  ฝากระบบ X หาภาพแทน: Kroos Praises Mourinho's Tactical Changes at Real Madrid
-  ฝากระบบ X หาภาพแทน: 'It's something they couldn't do in the past' - Real Madrid 
-  ฝากระบบ X หาภาพแทน: Will Real Madrid's forward stay at the club? José Mourinho m
-  ฝากระบบ X หาภาพแทน: 'No rift, no crisis': how Mourinho became Real Madrid's offi
-  ฝากระบบ X หาภาพแทน: 200-game milestone, 13 wins over Arsenal: Mourinho's night t
-  ฝากระบบ X หาภาพแทน: Tommy Conlon: Jose Mourinho’s reality check for Arsenal and 
-  ฝากระบบ X หาภาพแทน: Mourinho's Real Madrid break their own goalscoring record in
-  ฝากระบบ X หาภาพแทน: Mourinho praises Real Madrid's spirit and confirms direct ap
-ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  8/10 “Mourinho helped me reach the level of Messi and Cristiano Ronaldo”
+  ฝากระบบ X หาภาพแทน: Mourinho becomes the most influential voice at Real Madrid -
+  ฝากระบบ X หาภาพแทน: Mourinho receives club support and insists on prot… | Yalla 
+  ฝากระบบ X หาภาพแทน: “Mourinho helped me reach the level of Messi and Cristiano R
+  ฝากระบบ X หาภาพแทน: Real Madrid Thrive Without Vinicius Jr. as Jose Mourinho Fac
+  ฝากระบบ X หาภาพแทน: Jose Mourinho makes surprise Trent Alexander-Arnold transfer
+  ฝากระบบ X หาภาพแทน: Rodrygo returns after 284 days but faces new challenge under
+  ฝากระบบ X หาภาพแทน: Real Madrid embraces Mourinho’s message
+  ฝากระบบ X หาภาพแทน: Mourinho's main 'fighter': Statistics that 'reveal' the aggr
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Has One Final Chance to Break Pep Guardiola Re
+  ฝากระบบ X หาภาพแทน: Barcelona’s incredible scoring pace puts Mourinho’s Real Mad
+ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 0 (สำรอง 0)

@@ -531,19 +531,17 @@
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/13/pina-bernardo-silva.html",
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/13/moncayola-sabemos-penaltis-le-pitan-madrid.html",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262686/penaltis-le-pitan-madrid.html",
-"498481313357999|https://www.marca.com/radio/2026/12/13/gonzalez-fuertes-sobre-penalti-mbappe-me-parece-poca-cosa-pitar-penalti.html"
+"498481313357999|https://www.marca.com/radio/2026/12/13/gonzalez-fuertes-sobre-penalti-mbappe-me-parece-poca-cosa-pitar-penalti.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/13/mourinho-le-cierra-puerta-thiago-pitarch-viene-hablar-le-digo.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262729/asi-queda-clasificacion-laliga-triunfo-real-madrid-osasuna.html"
 ],
 "daily": {
 "2026-12-14": {
-"498481313357999": 4
+"498481313357999": 6
 }
 },
 "stories": {
 "533904023765526": {
-"sathit-government-spit-back": {
-"ts": 1797063763.29861,
-"title": "‘สาทิตย์’ ตอก ‘โฆษกรัฐบาล’ แค่เห่าหน้าโพเดียม ซื่อบื่อ มะโน เฟอะฟะ ลั่นไม่เคยคิด เล็งฟ้อง 157 นายกฯ"
-},
 "anutin-spokesman-rumor-party": {
 "ts": 1797074400.4909468,
 "title": "นายกฯ หัวเราะ ปม โฆษกรัฐบาล โพสต์ปริศนา มีคนขอร่วมรัฐบาล แย้ม “ใครร้อนตัวก็พรรคนั้นแหละ”"
@@ -598,18 +596,6 @@
 }
 },
 "498481313357999": {
-"gimenez-mourinho-response": {
-"ts": 1797071073.4563046,
-"title": "Jose Mourinho, sobre las palabras de Giménez: \"Ha dicho simplemente la verdad\""
-},
-"mourinho-referees-complaint": {
-"ts": 1797071089.3585637,
-"title": "Mourinho: \"No quiero árbitros extranjeros en la Liga, pero hay datos que son increíbles\""
-},
-"camavinga-bernardo-lineup": {
-"ts": 1797071169.89625,
-"title": "Camavinga, Bernardo Silva to start against Osasuna with Tchouameni suspended"
-},
 "kroos-mourinho-vinicius-analysis": {
 "ts": 1797074656.4786444,
 "title": "La opinión de Kroos sobre la suplencia de Vinicius"
@@ -649,6 +635,14 @@
 "gonzalez-fuertes-penalty-osasuna": {
 "ts": 1797200476.9298918,
 "title": "González Fuertes, sobre el penalti de Mbappé: \"Me parece poca cosa para pitar penalti\""
+},
+"mourinho-pitarch-osasuna": {
+"ts": 1797204027.6030335,
+"title": "Mourinho le cierra la puerta a Thiago Pitarch: \"Si viene a hablar conmigo, le digo que no\""
+},
+"table-impact-osasuna": {
+"ts": 1797204039.3609703,
+"title": "Así queda la clasificación de LaLiga tras el triunfo del Real Madrid ante Osasuna"
 }
 }
 }

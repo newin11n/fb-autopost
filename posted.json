@@ -520,11 +520,22 @@
 "533904023765526|https://www.khaosod.co.th/?p=10502074",
 "533904023765526|https://www.khaosod.co.th/?p=10502065",
 "498481313357999|https://as.com/futbol/primera/polemica-analisis-y-reacciones-del-real-madrid-osasuna-de-laliga-ea-sports-f202612-d/",
-"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/13/real-madrid-osasuna-valoracion-comentarios.html"
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/13/real-madrid-osasuna-valoracion-comentarios.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262707/triunfo-facil-real-madrid-osasuna.html",
+"498481313357999|https://as.com/futbol/primera/real-madrid-osasuna-hoy-en-directo-ultima-hora-del-partido-de-laliga-ea-sports-en-vivo-f202612-d/",
+"498481313357999|https://www.managingmadrid.com/?p=116698",
+"498481313357999|CBMikgFBVV95cUxNejZoVGt4OUM0ekxxOXNNNE0tZGdkTlZSbkZzN09TR0hwdkctY2xkbjF5SzMzTDVWeWJlQTh3LWVneWJBTl84WVk2Yk1UMTlQb3dnUXRldmk5SXJPNDdOd2k5WkRMY1gwSEd5eFZBS0xXZVVVYjdwZHdZQi1qVmFGNmhhaWtmc1J5Y2FQR216dXFnZw",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/13/vinicius-golazo-mensaje.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/13/mbappe-penaltito-gol-23-23-partidos.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262672/mbappe-adelanta-real-madrid-penalti.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/13/pina-bernardo-silva.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/13/moncayola-sabemos-penaltis-le-pitan-madrid.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261213/1004262686/penaltis-le-pitan-madrid.html",
+"498481313357999|https://www.marca.com/radio/2026/12/13/gonzalez-fuertes-sobre-penalti-mbappe-me-parece-poca-cosa-pitar-penalti.html"
 ],
 "daily": {
 "2026-12-14": {
-"498481313357999": 1
+"498481313357999": 4
 }
 },
 "stories": {
@@ -626,6 +637,18 @@
 "match-analysis-osasuna": {
 "ts": 1797193089.4355133,
 "title": "Polémica, análisis y reacciones del Real Madrid - Osasuna de LaLiga EA Sports"
+},
+"match-report-osasuna": {
+"ts": 1797200378.914367,
+"title": "Triunfo fácil del Real Madrid ante Osasuna"
+},
+"vinicius-stunner-osasuna": {
+"ts": 1797200433.4502277,
+"title": "Vinicius, un golazo con mensaje"
+},
+"gonzalez-fuertes-penalty-osasuna": {
+"ts": 1797200476.9298918,
+"title": "González Fuertes, sobre el penalti de Mbappé: \"Me parece poca cosa para pitar penalti\""
 }
 }
 }

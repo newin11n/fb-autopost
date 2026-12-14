@@ -204,6 +204,7 @@ def match_info(summary, league_slug):
         "status_name": status.get("name", ""),
         "detail": status.get("shortDetail") or status.get("detail") or "",
         "comp": THAI_COMP.get(slug, league.get("name", "")),
+        "slug": slug,
         "venue": ((summary.get("gameInfo") or {}).get("venue") or {}).get("fullName", ""),
         "kickoff": parse_time(comp.get("date") or summary["header"]["competitions"][0]["date"]),
         "madrid_home": teams["home"]["id"] == TEAM_ID,
@@ -254,6 +255,45 @@ def draw_logo(img, t, cx, cy, size):
         d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, 240))
         logo.thumbnail((int(size * 0.62), int(size * 0.62)), Image.LANCZOS)
     img.alpha_composite(logo, (cx - logo.width // 2, cy - logo.height // 2))
+
+
+_COMP_LOGO = {}
+
+
+def comp_logo(info):
+    """โลโก้รายการแข่ง (แบบพื้นเข้ม) จาก ESPN — ผู้ใช้สั่ง 2026-12-14: ใช้โลโก้รายการแทนข้อความ ถ้าไม่มีก็ไม่ต้องใส่"""
+    slug = info.get("slug") or ""
+    if slug not in _COMP_LOGO:
+        _COMP_LOGO[slug] = None
+        try:
+            lg = get_json(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard")["leagues"][0]
+            hrefs = [x.get("href") for x in lg.get("logos") or [] if x.get("href")]
+            hrefs.sort(key=lambda h: "dark" not in h)
+            for h in hrefs:
+                im = fetch_image(h)
+                if im is not None:
+                    _COMP_LOGO[slug] = im
+                    break
+        except Exception as e:
+            print(f"(ไม่มีโลโก้รายการ {slug}: {e})")
+    return _COMP_LOGO[slug]
+
+
+def paste_comp_logo(img, info, x, y, h, anchor="ra"):
+    """วางโลโก้รายการสูง h  anchor "ra" = มุมขวาบนอยู่ที่ (x, y), "ma" = กึ่งกลางบน"""
+    from PIL import Image
+    lg = comp_logo(info)
+    if lg is None:
+        return
+    bb = lg.getbbox()
+    lg = lg.crop(bb) if bb else lg
+    w = max(1, round(lg.width * h / lg.height))
+    if w > h * 2.2:   # โลโก้แนวนอนยาว จำกัดความกว้าง
+        w = round(h * 2.2)
+        h = max(1, round(lg.height * w / lg.width))
+    lg = lg.resize((w, h), Image.LANCZOS)
+    left = x - w if anchor == "ra" else x - w // 2
+    img.alpha_composite(lg, (left, y))
 
 
 def font_path(weight):
@@ -374,9 +414,8 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
     if page:
         paste_brand(img, page, z(60), z(50), z(58), S)
     d = ImageDraw.Draw(img)
-    f_comp = ImageFont.truetype(reg, z(34))
-    d.text((W - z(60), z(62)), info["comp"], font=f_comp, fill=gold, anchor="ra",
-           stroke_width=z(2) if photo is not None else 0, stroke_fill=(0, 0, 0))
+    paste_comp_logo(img, info, W - z(60), z(40), z(80))
+    d = ImageDraw.Draw(img)
 
     # โลโก้ + สกอร์
     off = z(260) if hero else z(200) if photo is not None else z(230)
@@ -514,8 +553,8 @@ def make_lineup_card(info, formation, xi, page, photo=None, photo_src=None):
     d = ImageDraw.Draw(img)
 
     paste_brand(img, page, z(60), z(50), z(58), S)
-    f_comp = ImageFont.truetype(reg, z(32))
-    d.text((W - z(60), z(62)), info["comp"], font=f_comp, fill=gold, anchor="ra")
+    paste_comp_logo(img, info, W - z(60), z(40), z(80))
+    d = ImageDraw.Draw(img)
     f_title = ImageFont.truetype(semi, z(88))
     d.text((W // 2, z(150)), "11 ตัวจริง", font=f_title, fill=white, anchor="ma")
     f_sub = ImageFont.truetype(reg, z(38))
@@ -630,8 +669,8 @@ def make_ft_card(info, events, title, page, photo, photo_src, result_color=None)
     paste_brand(img, page, z(60), z(50), z(58), S)
     d = ImageDraw.Draw(img)
 
-    f_comp = ImageFont.truetype(med, z(28))
-    d.text((W // 2, py0 + z(34)), info["comp"], font=f_comp, fill=(220, 220, 220), anchor="ma")
+    paste_comp_logo(img, info, W // 2, py0 + z(22), z(62), anchor="ma")
+    d = ImageDraw.Draw(img)
     cy = py0 + z(175)
     for side, cx in (("home", z(230)), ("away", W - z(230))):
         t = info[side]
@@ -683,7 +722,7 @@ def build_posts(summary, info, done, first_seen, ft_seen=None, meta=None):
     # ก่อนเตะ
     if "preview" not in done and not started:
         when = "คืนนี้" if ko_th.hour >= 18 or ko_th.hour < 6 else "วันนี้"
-        lines = [info["comp"]]          # เวลาเตะบอกในแคปชัน ไม่ใส่บนภาพ
+        lines = []          # เวลาเตะ/รายการ บอกในแคปชัน (รายการแข่งใช้โลโก้บนการ์ด)
         if info["venue"]:
             lines.append(f"สนาม {tname(info['venue'])}")
         cap = (f"⚪️ {when}ราชันชุดขาวลงสนาม! {vs_line(info)}\n"
@@ -716,7 +755,7 @@ def build_posts(summary, info, done, first_seen, ft_seen=None, meta=None):
                 done.append(key)   # เริ่มไปนานแล้ว ไม่ต้องโพสต์
                 continue
             cap = f"🔥 เริ่มแล้ว! {vs_line(info)}\n🏆 {info['comp']}\n\nHala Madrid! ⚪️"
-            out.append((key, "เริ่มเกมแล้ว!", [info["comp"]], ("0", "0"), None, cap))
+            out.append((key, "เริ่มเกมแล้ว!", [], ("0", "0"), None, cap))
         elif k.get("scoringPlay"):
             if late and k is not goals[-1]:
                 done.append(key)   # ระบบเพิ่งเจอแมตช์ช้า โพสต์แค่ประตูล่าสุด
@@ -753,7 +792,7 @@ def build_posts(summary, info, done, first_seen, ft_seen=None, meta=None):
         elif typ == "halftime":
             sc = halftime_score(events, k, info)
             cap = f"⏸ จบครึ่งแรก\n\n{score_line(info, sc)}\n\n{scorers_text(events, k)}".strip()
-            out.append((key, "จบครึ่งแรก", scorer_lines(events, k) or [info["comp"]], sc, None, cap))
+            out.append((key, "จบครึ่งแรก", scorer_lines(events, k) or [], sc, None, cap))
 
     # จบเกม
     recap = (summary.get("article") or {}).get("type") == "Recap"
@@ -769,7 +808,7 @@ def build_posts(summary, info, done, first_seen, ft_seen=None, meta=None):
         title = {"ชนะ": "จบเกม: มาดริดชนะ!", "เสมอ": "จบเกม: เสมอ", "แพ้": "จบเกม: มาดริดแพ้"}.get(res, res)
         emoji = {"ชนะ": "🏆", "เสมอ": "🤝", "แพ้": "💔"}.get(res, "⏱")
         cap = f"{emoji} {title}\n\n{score_line(info, cur)}\n🏆 {info['comp']}\n\n{scorers_text(events)}".strip()
-        out.append(("fulltime", title, scorer_lines(events) or [info["comp"]], cur,
+        out.append(("fulltime", title, scorer_lines(events) or [], cur,
                     (255, 255, 255) if res == "ชนะ" else None, cap))
     return out
 

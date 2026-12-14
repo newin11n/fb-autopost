@@ -2,11 +2,40 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+บนเพจวันนี้มีแล้ว 3/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-bangkok-wfh-dec14) PM2.5 กลับมาแล้ว! เช็ก 7 อาการเตือน ร่างกายได้รับผลกระทบจากฝ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: warong-suing-chaiyanok) "หมอวรงค์" อภิปรายซัด "ไชยชนก" ลั่นถ้าไม่รู้ให้กลับบ้านไปอาบ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jomphlang-dsi) DSIเรียก"หมอปลา-กัน"ให้ข้อมูลเงินบริจาค ปัดค้ามนุษย์-ซื้อที่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-33) เปิดลงทะเบียนรถไฟฟ้า 17-45 บาท ผ่านแอปฯ เป๋าตัง เริ่มแล้ว 15
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jomphlang-dsi) "พจน์ อานนท์" เข้าพบ DSI แสดงความบริสุทธิ์ใจ ปมโอนเงินให้"กั
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jomphlang-dsi) DSI นัด "กัน จอมพลัง" ให้ปากคำ 14 ธ.ค. นี้ ไพศาลเชื่อไม่มีเจ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-27) 'เขียว'จ่อเสียบ'ครม.'ต้นปี70
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-33) ลงทะเบียนรถไฟฟ้า 17-45 บาท ขึ้นสถานะแบบไหน "สำเร็จ-ไม่สำเร็จ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-36) จ่อคุมยักษ์อีคอมเมิร์ซต่างชาติ
+คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 5/10)
+  9/10 ธีรรัตน์ ลุยเชียงรายเร่งขุดลอกแม่น้ำสาย นักสิ่งแวดล้อมเชียงราย ชี้เป้า
+  8/10 ฟื้นสัมพันธ์'ไทย' วัดใจ'ฮุนเซน' นับหนึ่ง'สมรภูมิเลือกตั้งกัมพูชา'
+  8/10 ทหารซัดฮุนเซน ขวางสันติภาพชายแดน ย้ำชัดไม่มีทางยิงกันเอง
+  8/10 “อนุทิน” บอก “หมิว อย่าลดตัวลงไป” เจอชาวเน็ตสวนกลับ! แซะนายกฯ | tvpool
+  8/10 ตำรวจไซเบอร์จับภรรยา ‘อัจฉริยะ เรืองรัตนพงศ์’ ข้อหาร่วมกันฟอกเงิน พบยอ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.961, 0.141], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.778, 0.856], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ธีรรัตน์ ลุยเชียงรายเร่งขุดลอกแม่น้ำสาย นักสิ่งแวด
+  ฝากระบบ X หาภาพแทน: ธีรรัตน์ ลุยเชียงรายเร่งขุดลอกแม่น้ำสาย นักสิ่งแวดล้อมเชียงร
+  ฝากระบบ X หาภาพแทน: ฟื้นสัมพันธ์'ไทย' วัดใจ'ฮุนเซน' นับหนึ่ง'สมรภูมิเลือกตั้งกัม
+  ฝากระบบ X หาภาพแทน: ทหารซัดฮุนเซน ขวางสันติภาพชายแดน ย้ำชัดไม่มีทางยิงกันเอง
+  ฝากระบบ X หาภาพแทน: “อนุทิน” บอก “หมิว อย่าลดตัวลงไป” เจอชาวเน็ตสวนกลับ! แซะนายก
+  ฝากระบบ X หาภาพแทน: ตำรวจไซเบอร์จับภรรยา ‘อัจฉริยะ เรืองรัตนพงศ์’ ข้อหาร่วมกันฟอ
+  ฝากระบบ X หาภาพแทน: “วิโรจน์” เปิด 4 ข้อกังวลแก้ พ.ร.บ.บัตรทอง หวั่นเปิดช่องร่วม
+  ฝากระบบ X หาภาพแทน: “ธีรศักดิ์” แฉปม “ธรรมศาสตร์” ถูกใช้เป็นนอมินี ล็อกโครงการกา
+  ฝากระบบ X หาภาพแทน: ทัวร์กัมพูชาลง 2 สาวยับ เจอรุมสับคิดยังไงเอาเหรียญนครวัดอัตล
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.24, 0.37], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.93], 'face_bottom': 0.41, 'bottom_clear': True, 'score': 8}) ยูเครนและรัสเซียยืนยันข้อตกลงหยุดยิงในช่วงวันหยุดส
+ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho breaks Guardiola’s La Liga record with Real Madrid
@@ -15,56 +44,58 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) José Mourinho breaks Guardiola's LaLiga record with 100 wins
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho Finally Gets Revenge on Pep Guardiola With Hug
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) New record: Mourinho is the coach to reach 100 La Liga wins 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) มูรินโญ่ ชื่นชม วินิซิอุส มีความเป็นผู้ใหญ่มากขึ้น โชเซ่ มูร
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho surpasses Guardiola to become the fastest manager t
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Osasuna gave Mourinho his first La Liga win in 2010, and a 5
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho makes La Liga history! Real Madrid boss shatte
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) Mourinho Hits Back At Boos From Vini Critics
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) No one asks Arteta: Mourinho makes eye-catching claim over R
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid Hit Five Past Osasuna To Keep Pressure On Barcel
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vinicius Junior: Euro expert drops Real Madrid ‘divorce’ bom
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Jose Mourinho’s Desperate Vinicius Jr Plea After Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) Jose Mourinho uses Mikel Arteta example as Real Madrid boss 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid and Vinicius Jr heading for ‘amicable divorce’ a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Mourinho: “Vinicius’s major past impact has made his teammat
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) มูรินโญ่ ชื่นชม วินิซิอุส มีความเป็นผู้ใหญ่มากขึ้น โชเซ่ มูร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) "The joy of football is back": Mourinho reaps the rewards of
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Mourinho: It's time for Madrid fans to leave Vinicius in pea
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) Trent Alexander-Arnold: Liverpool reach decision on signing 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Jose Mourinho Clear on Why Frustrated Young Talent Cannot Le
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) ‘No’—Jose Mourinho Refuses to Let Frustrated Talent Leave Re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) "Siempre igual", la reacción de Arrasate al penalti en el Be
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho le cierra la puerta de salida a Thiago
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) มูรินโญ่ ยก แบร์นาร์โด้ ซิลวา แข้งไร้อีโก้ หลังปลดล็อกประตูแ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) จากสำรองสู่ตัวแบก “อาร์ด้า กือแลร์” คีย์แมนเรอัล มาดริด
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Vinicius Junior’s golazo for Real Madrid can kickstart his s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) Real Madrid prodigy making waves in academy after rejecting 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: superliga-espanola-florentino) ประธานเรอัล โซเซียดาดล็อบบี้ฟอร์แมต ‘สเปนซูเปอร์ลีก’ ที่ฟลอเ
-  รวมเป็นโพสต์เดียว (mourinho-14-late-presser): Mourinho's response to the journalist threw the ro + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 4/10)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid Hit Five Past Osasuna To Keep Pressure On Barcel
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Jose Mourinho Clear on Why Frustrated Young Talent Cannot Le
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho le cierra la puerta de salida a Thiago
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) "Siempre igual", la reacción de Arrasate al penalti en el Be
+  รวมเป็นโพสต์เดียว (guler-explosion): La explosión de Güler no tiene límites + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-vinicius-plea): Jose Mourinho’s Desperate Vinicius Jr Plea After R + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-vinicius-teammates-love): Mourinho: “Vinicius’s major past impact has made h + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-endrick-man-utd): Jose Mourinho reacts after learning Man Utd want t + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-sub-vinicius-mbappe): Clip sparks debate: Mourinho decision surprises Vi + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (vinicius-arsenal-divorce-rumour): Vinicius Junior: Euro expert drops Real Madrid ‘di + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-presser-crisis-joke): Mourinho's response to the journalist threw the ro + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (bernabeu-open-training-dec31): El Real Madrid llevará a cabo el 31 de diciembre e + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Mourinho Hits Back At Boos From Vini Critics
+  8/10 La explosión de Güler no tiene límites
   8/10 Jose Mourinho has found the perfect formula to manage Vinicius Junior 
-  8/10 Tebas responds to Mourinho: Barcelona are having an extraordinary seas
-  8/10 Clip sparks debate: Mourinho decision surprises Vinicius and angers Mb
-  8/10 Mourinho's response to the journalist threw the room into crisis
-  8/10 Mourinho refuses to break up the dressing room: crisis threatens Real 
+  8/10 Jose Mourinho’s Desperate Vinicius Jr Plea After Real Madrid Wonder Go
+  8/10 Mourinho: “Vinicius’s major past impact has made his teammates love hi
+  ฝากระบบ X หาภาพแทน: Mourinho Hits Back At Boos From Vini Critics
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.375, 0.425], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.95], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) La explosión de Güler no tiene límites
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.38, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.48], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) La explosión de Güler no tiene límites
+  ฝากระบบ X หาภาพแทน: La explosión de Güler no tiene límites
   ฝากระบบ X หาภาพแทน: Jose Mourinho has found the perfect formula to manage Vinici
-  ฝากระบบ X หาภาพแทน: Tebas responds to Mourinho: Barcelona are having an extraord
-  ฝากระบบ X หาภาพแทน: Clip sparks debate: Mourinho decision surprises Vinicius and
-  ฝากระบบ X หาภาพแทน: Mourinho's response to the journalist threw the room into cr
-  ฝากระบบ X หาภาพแทน: Mourinho refuses to break up the dressing room: crisis threa
-  ฝากระบบ X หาภาพแทน: Real Madrid fans give Vinicius a lifeline after Mourinho's r
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.98], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) Ojo al gesto de Mbappé cuando Mourinho le quitó de
-  ฝากระบบ X หาภาพแทน: Ojo al gesto de Mbappé cuando Mourinho le quitó del campo
+  ฝากระบบ X หาภาพแทน: Jose Mourinho’s Desperate Vinicius Jr Plea After Real Madrid
+  ฝากระบบ X หาภาพแทน: Mourinho: “Vinicius’s major past impact has made his teammat
   ฝากระบบ X หาภาพแทน: The anti-star: Mourinho’s secret weapon who never fails at R
-  ฝากระบบ X หาภาพแทน: Mourinho on Endrick: “If he doesn’t play, he must leave”
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.98], 'face_bottom': 0.89, 'bottom_clear': True, 'score': 8}) "Por norma, los jugadores del Madrid tienden a tir
-  ฝากระบบ X หาภาพแทน: "Por norma, los jugadores del Madrid tienden a tirarse fácil
-  ฝากระบบ X หาภาพแทน: Alessandro Bastoni gives green light to summer Real Madrid s
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.16-0.28)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.62)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.32-0.58)
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 2)
+  ฝากระบบ X หาภาพแทน: "The joy of football is back": Mourinho reaps the rewards of
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.42-0.58)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.45], 'head_cut': False, 'collage': True, 'people_x': [0.13, 0.95], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Trent Alexander-Arnold: Liverpool reach decision o
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.46], 'head_cut': False, 'collage': True, 'people_x': [0.14, 0.95], 'face_bottom': 0.62, 'bottom_clear': True, 'score': 8}) Trent Alexander-Arnold: Liverpool reach decision o
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold: Liverpool reach decision on signing 
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.98], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 6}) Ojo al gesto de Mbappé cuando Mourinho le quitó de
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.8], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 7}) Vinicius Junior: Euro expert drops Real Madrid ‘di
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.8], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 7}) Vinicius Junior: Euro expert drops Real Madrid ‘di
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.06, 1.0], 'face_bottom': 0.85, 'bottom_clear': False, 'score': 3}) Real Madrid and Vinicius Jr heading for ‘amicable 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.88], 'face_bottom': 0.85, 'bottom_clear': False, 'score': 3}) Real Madrid and Vinicius Jr heading for ‘amicable 
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.47-0.55)
+  ใช้ภาพจากข่าวเดียวกันของ talkSPORT แทน
+  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] Marca: Carvajal, Cestero y Naasei, los castillistas elegidos por Mou para la primera sesión con vistas a la Copa
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1539058088038470
-  ✓ โพสต์แล้ว id=498481313357999_122212920500769030
+[1] TEAMtalk: Jose Mourinho reacts after learning Man Utd want to sign Endrick from Real Madrid in January
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text — พบตัวหนังสือจางๆ (ghost_text) ซ้อนอยู่หลังพาดหัวข่าวบริเวณคำว่า 'ETER' และโลโก้จางๆ ของชุดแข่ง) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[2] talkSPORT: Real Madrid and Vinicius Jr heading for ‘amicable divorce’ as Arsenal told new price tag
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚽️ GOAOOOL!! วินิซิอุส จูเนียร์ 77'

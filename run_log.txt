@@ -2,71 +2,59 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 40/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
-[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 28 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 39/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~60 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho breaks Guardiola’s La Liga record with 100 wins in 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho breaks Guardiola’s La Liga record with Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho breaks Pep Guardiola’s La Liga record with 100
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) José Mourinho Breaks Pep Guardiola’s La Liga Record With 100
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) José Mourinho breaks Guardiola's LaLiga record with 100 wins
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho Finally Gets Revenge on Pep Guardiola With Hug
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) New record: Mourinho is the coach to reach 100 La Liga wins 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Osasuna gave Mourinho his first La Liga win in 2010, and a 5
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho makes La Liga history! Real Madrid boss shatte
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Güler inspires Real Madrid’s 5-0 rout of Osasuna as Mourinho
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho Secures 100th Win with Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Güler inspires Real Madrid’s 5-0 rout of Osasuna as Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) 'If Thiago comes to talk to me, no!' - Jose Mourinho slams d
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Jose Mourinho Clear on Why Frustrated Young Talent Cannot Le
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) "Siempre igual", la reacción de Arrasate al penalti en el Be
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho le cierra la puerta de salida a Thiago
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Vinicius Junior’s golazo for Real Madrid can kickstart his s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) 'If Thiago comes to talk to me, no!' - Jose Mourinho slams d
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Real Madrid vs Osasuna player ratings: Güler, Mbappe among g
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัลมาดริด ไล่ถล่ม โอซาซูน่า รั้งรองฝูง ลาลีกา สเปน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด ไล่ถล่ม โอซาซูน
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid and Vinicius Jr heading for ‘amicable divorce’ a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho ready to smash Guardiola's record as Real Madrid ta
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) "Siempre igual", la reacción de Arrasate al penalti en el Be
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: superliga-espanola-florentino) ประธานเรอัล โซเซียดาดล็อบบี้ฟอร์แมต ‘สเปนซูเปอร์ลีก’ ที่ฟลอเ
-  รวมเป็นโพสต์เดียว (mourinho-vinicius-bernabeu-osasuna): Mourinho’s Gesture That Changed Vinícius Júnior’s  + อีก 11 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-arteta-youngster-comment): “No One Asks Arteta”: Jose Mourinho Slams Media Do + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-presser-joke-media): 'He's not here? ...Lets' go!' - Mourinho jokes wit + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-naked-joke-vinicius): "¿Cómo está Vinicius en el vestuario? Yo creo que  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Mourinho’s Gesture That Changed Vinícius Júnior’s Night at the Bernabé
-  9/10 “No One Asks Arteta”: Jose Mourinho Slams Media Double Standards Over 
+  รวมเป็นโพสต์เดียว (mourinho-arteta-youngster-comparison): Jose Mourinho uses Mikel Arteta example as Real Ma + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-vinicius-peace-defense): Real Madrid fans give Vinicius a lifeline after Mo + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-late-presser-joke): 'He's not here? ...Lets' go!' - Mourinho jokes wit + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-vinicius-dressing-room-joke): "¿Cómo está Vinicius en el vestuario? Yo creo que  + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Jose Mourinho uses Mikel Arteta example as Real Madrid boss hits back 
+  9/10 Real Madrid fans give Vinicius a lifeline after Mourinho's request
   9/10 'He's not here? ...Lets' go!' - Mourinho jokes with media as Real Madr
   9/10 "¿Cómo está Vinicius en el vestuario? Yo creo que está desnudo"
-  8/10 Ojo al gesto de Mbappé cuando Mourinho le quitó del campo
-  ใช้ข่าวเดียวกันจาก ESPN แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.60)
-  ฝากระบบ X หาภาพแทน: “No One Asks Arteta”: Jose Mourinho Slams Media Double Stand
+  9/10 "Barcelona are a great team": Mourinho hits back at Osasuna player in 
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.13, 0.33], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) Jose Mourinho uses Mikel Arteta example as Real Ma
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.40-0.52)
+  ฝากระบบ X หาภาพแทน: Real Madrid fans give Vinicius a lifeline after Mourinho's r
   ฝากระบบ X หาภาพแทน: 'He's not here? ...Lets' go!' - Mourinho jokes with media as
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.34, 0.75], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) "¿Cómo está Vinicius en el vestuario? Yo creo que 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.76], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) "¿Cómo está Vinicius en el vestuario? Yo creo que 
   ฝากระบบ X หาภาพแทน: "¿Cómo está Vinicius en el vestuario? Yo creo que está desnu
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.98], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 9}) Ojo al gesto de Mbappé cuando Mourinho le quitó de
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.99], 'face_bottom': 0.86, 'bottom_clear': True, 'score': 9}) Mourinho no se muerde la lengua: "Ya no se usa ni 
-  ฝากระบบ X หาภาพแทน: อเล็กซานเดอร์-อาร์โนลด์ลงตัวจริงลีกแค่ 5 นัด ยังขอสู้เพื่อที
-  ฝากระบบ X หาภาพแทน: Mourinho on Endrick: “If he doesn’t play, he must leave”
-  ฝากระบบ X หาภาพแทน: Unfortunately for Bernardo Silva, Eduardo Camavinga is provi
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.55-0.76)
-  ฝากระบบ X หาภาพแทน: Mourinho praises Barça despite the eight-point gap in LaLiga
-  ฝากระบบ X หาภาพแทน: Does Mourinho believe Real Madrid can close Barcelona gap?
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.57)
-  หน้าคนหลักกว้างเกินกรอบแนวตั้ง → ลองภาพอื่น
-ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 21 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: "Barcelona are a great team": Mourinho hits back at Osasuna 
+  ฝากระบบ X หาภาพแทน: Mourinho refuses to break up the dressing room: crisis threa
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.12, 1.0], 'face_bottom': 0.86, 'bottom_clear': True, 'score': 9}) Mourinho no se muerde la lengua: "Ya no se usa ni 
+  ฝากระบบ X หาภาพแทน: Mourinho ready to smash Guardiola's record as Real Madrid ta
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.96], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 8}) Ojo al gesto de Mbappé cuando Mourinho le quitó de
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] ESPN: Mourinho asks fans to leave Vini 'in peace' after stunning Madrid goal
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🗣️ มูรินโญ่: "ถึงเวลาปล่อยให้ วินิซิอุส อยู่อย่างสงบเสียที"
-
-[2] Mundo Deportivo: Vinicius y su deuda con el madridismo
-  ✓ ลงสตอรี่แล้ว id=2500252557449638
-  ✓ โพสต์แล้ว id=498481313357999_122212891994769030
-
-[3] Managing Madrid: Espi: “I try to be ready to seize opportunities”
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ตั้งเวลาโพสต์ 23:31
-  ✓ ลงสตอรี่แล้ว id=1451960953674134
-  ✓ โพสต์แล้ว id=122212892480769030
+[1] Mirror: Jose Mourinho uses Mikel Arteta example as Real Madrid boss hits back at question
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✓ ลงสตอรี่แล้ว id=1920594462318226
+  ✓ โพสต์แล้ว id=498481313357999_122212896620769030

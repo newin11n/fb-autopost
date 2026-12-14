@@ -581,12 +581,17 @@
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6437616",
 "533904023765526|CBMiX0FVX3lxTE9RUGI5c0N2RmFoaHpsNjRIYzIycTBtc05HeVpMVWVuVHNaTzhYdThMV21sTkF1d3JoRTJZZnFzWTAyLVh4NXpTOFY4ZnE1d3c1RVJXNG55cC1HV3VzQlJr",
 "533904023765526|https://www.matichon.co.th/?p=6013657",
-"498481313357999|https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more"
+"498481313357999|https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+"533904023765526|https://www.matichon.co.th/?p=6013751",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6438014",
+"533904023765526|CBMiVkFVX3lxTE9BYnZoY1JTaUxRM19lMXd6SkhBOFJ2ZE1FMDV5WUxFUnYtNXd3MTNSdkRlY0h2ZlNpbWNaeEE1SDRLR05aR3ozOFRwdHNscnRkbjRYSVp3",
+"533904023765526|CBMiUEFVX3lxTE9DQ1JwVURkdFdzTlM2ZEgwQ0RadHhQa3pTbEY5UDBJYVB5N1ZaZFVjdjB0LWRDUE03SnZmRUo0a3hrUjZleFhfSFVldGNwQzh0",
+"533904023765526|https://www.khaosod.co.th/?p=10502688"
 ],
 "daily": {
 "2026-12-14": {
 "498481313357999": 11,
-"533904023765526": 11
+"533904023765526": 13
 }
 },
 "stories": {
@@ -646,6 +651,14 @@
 "pai-vs-sai-scott-lawsuit": {
 "ts": 1797236646.6963966,
 "title": "‘พาย สก๊อต’ ฟ้อง ‘ทราย สก๊อต’ หลังดราม่ายืดเยื้อ ขอพิสูจน์ความบริสุทธิ์ เพื่อปกป้องครอบครัว"
+},
+"warong-suing-chaiyanok": {
+"ts": 1797240167.803349,
+"title": "กัน จอมพลัง บุกดีเอสไอ ให้ปากคำรอบ2 ปมเงินบริจาคมูลนิธิฯ ให้ความร่วมมือ แม้ไร้ทนายร่วมฟัง"
+},
+"kan-jomphlang-dsi": {
+"ts": 1797240391.8811035,
+"title": "‘กัน จอมพลัง’ ยื่นหลักฐานให้ปากคำดีเอสไอ ลั่นพร้อมเต็มที่แม้ไร้ทีมทนายร่วม"
 }
 },
 "498481313357999": {

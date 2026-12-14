@@ -2,128 +2,128 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 18/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-pray-temple) นายกฯ เมิน ฝ่ายค้าน โรยเกลือ บอก ตอบซักฟอกไปหมดแล้ว ทุกคนมีห
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-pray-temple) นายกฯ ยันรัฐบาลมีหลักฐานพร้อมแจงฝ่ายค้าน เมินยุทธการโรยเกลือ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) ครอบครัวคาใจ ด.ช.2ขวบ กินไส้กรอกงานงิ้ว ปวดท้องส่งโรงพยาบาล 
-  รวมเป็นโพสต์เดียว (china-earthquake-casualty): เหยื่อดินไหวจีน ดับพุ่งกว่า 61 ศพ เจ็บนับร้อย บ้าน + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (pai-vs-sai-scott-lawsuit): "พาย สก๊อต" ยื่นฟ้อง "ทราย สก๊อต" ฐานหมิ่นประมาทกล + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (drunk-driver-ordination-party): ผู้ใหญ่บ้าน เล่าระทึก หนุ่มเมาหนัก ขับชนดะงานบวช ป + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 18/60 ข่าว (เกณฑ์ 5/10)
-  9/10 🔥LIVE #อนุทิน ถอนฟ้องยิ่งชีพ! ลั่นโกง สว. ยังไม่จบ จับตา “ทวี-กมลศักดิ
-  9/10 “หนู” ติดปีก ฉีกฝ่ายค้าน ลุยงานโชว์ | เนชั่นประเด็นร้อน | 14 ธ.ค. 69
-  8/10 กรมแพทย์แผนไทยฯ แนะใช้สมุนไพรใกล้ตัวรับมือ PM 2.5 เปิดตำรับยาไทยบรรเทา
-  8/10 "หมอวรงค์" วางคิวยื่นศาลทุจริต เอาผิด "ไชยชนก"
-  7/10 ผอ.JIC ตรวจแนวรบพระวิหาร ชี้ ‘กัมพูชา’ เสริมอาวุธในโบราณสถาน-บินโดรนสอ
-  ฝากระบบ X หาภาพแทน: 🔥LIVE #อนุทิน ถอนฟ้องยิ่งชีพ! ลั่นโกง สว. ยังไม่จบ จับตา “ทว
-  ฝากระบบ X หาภาพแทน: “หนู” ติดปีก ฉีกฝ่ายค้าน ลุยงานโชว์ | เนชั่นประเด็นร้อน | 14
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.07, 0.97, 0.14], 'main_face_x': [0.7, 0.9], 'head_cut': False, 'collage': False, 'people_x': [0.7, 0.9], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) กรมแพทย์แผนไทยฯ แนะใช้สมุนไพรใกล้ตัวรับมือ PM 2.5 
-  ฝากระบบ X หาภาพแทน: กรมแพทย์แผนไทยฯ แนะใช้สมุนไพรใกล้ตัวรับมือ PM 2.5 เปิดตำรับย
-  ฝากระบบ X หาภาพแทน: "หมอวรงค์" วางคิวยื่นศาลทุจริต เอาผิด "ไชยชนก"
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.35, 0.97, 0.94], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ผอ.JIC ตรวจแนวรบพระวิหาร ชี้ ‘กัมพูชา’ เสริมอาวุธใ
+บนเพจวันนี้มีแล้ว 21/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+[!] ดึงข่าวไม่ได้: Sanook (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  รวมเป็นโพสต์เดียว (kan-jomphlang-dsi): ‘กัน จอมพลัง’ ยื่นหลักฐานให้ปากคำดีเอสไอ ลั่นพร้อม + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (anutin-fiscal-discipline): อนุทิน ถกแผนการคลังปี 71-74 กำชับทุกหน่วยงานรักษาว + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (hiro-figure-skating): สะเทือนกล่องดวงใจทศกัณฑ์! หมอวรงค์ประกาศ จะฟ้องไชย + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (royal-funeral-foreign-royals): ‘สมเด็จพระราชาธิบดีจิกมี-เจ้าชายอะกิชิโนะ’ เสด็จฯ  + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 5/10)
+  9/10 สส.พรรคประชาชน เกาะติดปัญหาขยะพิษและการลักลอบทิ้งกากอุตสาหกรรมใน จ.ลำพ
+  9/10 กัน จอมพลัง บุกดีเอสไอ ให้ปากคำรอบ2 ปมเงินบริจาคมูลนิธิฯ ให้ความร่วมมื
+  9/10 หมอเอก ลั่น รัฐบาลไม่ใช่เป้านิ่ง พ้นตำแหน่งเมื่อไร่ ฟ้องแน่! | Highlig
+  8/10 ‘กัน จอมพลัง’ ยื่นหลักฐานให้ปากคำดีเอสไอ ลั่นพร้อมเต็มที่แม้ไร้ทีมทนาย
+  8/10 กรมแพทย์แผนไทย แนะ 3 สมุนไพรใกล้ตัว รับมือ PM 2.5
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: สส.พรรคประชาชน เกาะติดปัญหาขยะพิษและการลักลอบทิ้งกากอุตสาหกร
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.044, 0.985, 0.161], 'main_face_x': [0.551, 0.932], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.545, 'bottom_clear': False, 'score': 7}) กัน จอมพลัง บุกดีเอสไอ ให้ปากคำรอบ2 ปมเงินบริจาคมู
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: "ดาชัย" แฉ ขบวนการฟอกเงินน้ำมันย้ายไปเชียงของ เรียกศุลกากรแจ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) เช็กเลย! พรุ่งนี้เปิดลงทะเบียน “รถไฟฟ้า 17-45 บาท”
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เช็กเลย! พรุ่งนี้เปิดลงทะเบียน “รถไฟฟ้า 17-45 บาท”
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 0.076, 0.963, 0.187], 'main_face_x': [0.46, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.446, 'bottom_clear': True, 'score': 8}) จับ 4 ผู้ต้องหาแก๊งลอบขนไอซ์ 442 กก. ริมโขง ยึดปืน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0, 0.95], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 6}) จับ 4 ผู้ต้องหาแก๊งลอบขนไอซ์ 442 กก. ริมโขง ยึดปืน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) จับ 4 ผู้ต้องหาแก๊งลอบขนไอซ์ 442 กก. ริมโขง ยึดปืน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.28, 0.98, 0.95], 'main_face_x': [0.48, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.19, 0.7], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) เหยื่อดินไหวจีน ดับพุ่งกว่า 61 ศพ เจ็บนับร้อย บ้าน
-  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์ แทน
-  ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.95, 0.155], 'main_face_x': [0.165, 0.432], 'head_cut': False, 'collage': True, 'people_x': [0.165, 0.985], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) พาย สุนิษฐ์ ฟ้องหมิ่น ทราย สก๊อต ขอพิสูจน์ในศาล ปก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.73, 0.99, 0.85], 'main_face_x': [0.39, 0.58], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.98], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) ‘พาย สก๊อต’ ฟ้อง ‘ทราย สก๊อต’ หลังดราม่ายืดเยื้อ ข
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ใช้ภาพจากข่าวเดียวกันของ เดลินิวส์ แทน
+  ฝากระบบ X หาภาพแทน: หมอเอก ลั่น รัฐบาลไม่ใช่เป้านิ่ง พ้นตำแหน่งเมื่อไร่ ฟ้องแน่!
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.867, 0.057, 0.963, 0.165], 'main_face_x': [0.247, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.893], 'face_bottom': 0.635, 'bottom_clear': False, 'score': 6}) ‘กัน จอมพลัง’ ยื่นหลักฐานให้ปากคำดีเอสไอ ลั่นพร้อม
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.015, 0.991, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.93, 'bottom_clear': False, 'score': 4}) กรมแพทย์แผนไทย แนะ 3 สมุนไพรใกล้ตัว รับมือ PM 2.5
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.89, 0.03, 0.98, 0.13], 'main_face_x': [0.58, 0.81], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.94], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 3}) กรมแพทย์แผนไทย แนะ 3 สมุนไพรใกล้ตัว รับมือ PM 2.5
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [[837, 24, 989, 100]], 'main_face_x': [0.51, 0.98], 'head_cut': False, 'collage': True, 'people_x': [[0.05, 0.44], [0.48, 1.0]], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 2}) กรมแพทย์แผนไทย แนะ 3 สมุนไพรใกล้ตัว รับมือ PM 2.5
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.99, 0.97], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.063, 0.884], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 3}) กรมแพทย์แผนไทย แนะ 3 สมุนไพรใกล้ตัว รับมือ PM 2.5
+  ฝากระบบ X หาภาพแทน: กรมแพทย์แผนไทย แนะ 3 สมุนไพรใกล้ตัว รับมือ PM 2.5
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.038, 0.99, 0.093], 'main_face_x': [0.467, 0.677], 'head_cut': False, 'collage': False, 'people_x': [0.187, 0.869], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 2}) ฮิโระ กลับถึงไทยหลังสร้างประวัติศาสตร์คว้าเหรียญเง
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.016, 0.991, 0.169], 'main_face_x': [0.463, 0.932], 'head_cut': False, 'collage': True, 'people_x': [0.063, 0.999], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 8}) ฮิโระ กลับถึงไทยหลังสร้างประวัติศาสตร์คว้าเหรียญเง
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.024, 0.957, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.082, 0.911], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 3}) ฮิโระ กลับถึงไทยหลังสร้างประวัติศาสตร์คว้าเหรียญเง
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.851, 0.016, 0.957, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ฮิโระ กลับถึงไทยหลังสร้างประวัติศาสตร์คว้าเหรียญเง
+  ฝากระบบ X หาภาพแทน: ฮิโระ กลับถึงไทยหลังสร้างประวัติศาสตร์คว้าเหรียญเงินฟิกเกอร์
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] มติชน: ผอ.JIC ตรวจแนวรบพระวิหาร ชี้ ‘กัมพูชา’ เสริมอาวุธในโบราณสถาน-บินโดรนสอดแนม
-  ถอดชื่อไทยใหม่ 5 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1186345143894303
-  ✓ โพสต์แล้ว id=533904023765526_1021237541054684
+[1] มติชน: กัน จอมพลัง บุกดีเอสไอ ให้ปากคำรอบ2 ปมเงินบริจาคมูลนิธิฯ ให้ความร่วมมือ แม้ไร้ทนายร่วมฟัง
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1721072116095420
+  ✓ โพสต์แล้ว id=533904023765526_1021292247715880
 
-[2] เดลินิวส์: เช็กเลย! พรุ่งนี้เปิดลงทะเบียน “รถไฟฟ้า 17-45 บาท” ต้องทำอย่างไร? ถึงได้รับสิทธิ
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🚇 รถไฟฟ้า 17-45 บาท เปิดลงทะเบียนพรุ่งนี้ (15 ธ.ค.) ผ่านเป๋าตัง
-
-[3] ไทยโพสต์: ยอดผู้เสียชีวิตจากแผ่นดินไหวในจีน 61 ราย บาดเจ็บ 121 คน
+[2] เดลินิวส์: ‘กัน จอมพลัง’ ยื่นหลักฐานให้ปากคำดีเอสไอ ลั่นพร้อมเต็มที่แม้ไร้ทีมทนายร่วม
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AqKzEtYWocj_2liJHtn80K)
-  ตั้งเวลาโพสต์ 15:31
-  ✓ ลงสตอรี่แล้ว id=2410619773138173
-  ✓ โพสต์แล้ว id=533904023765526_1021239777721127
-
-[4] เดลินิวส์: ‘พาย สก๊อต’ ฟ้อง ‘ทราย สก๊อต’ หลังดราม่ายืดเยื้อ ขอพิสูจน์ความบริสุทธิ์ เพื่อปกป้องครอบครัว
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ตั้งเวลาโพสต์ 15:45
-  ✓ ลงสตอรี่แล้ว id=2213130332573826
-  ✓ โพสต์แล้ว id=1021240904387681
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AC8xY_TiGhXdcmBc6wzhrl)
+  ตั้งเวลาโพสต์ 16:31
+  ✓ ลงสตอรี่แล้ว id=1471605878018504
+  ✓ โพสต์แล้ว id=533904023765526_1021295451048893
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 28/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~43 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) LaLiga: Mourinho breaks Guardiola’s record as Real Madrid th
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho makes La Liga history! Real Madrid boss shatte
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) "¿Cómo está Vinicius en el vestuario? Yo creo que está desnu
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) "He's completely naked in the dressing room": Mourinho tease
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) Mourinho defends Vinicius after Bernabéu reaction: “It’s tim
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) 'Leave him in peace!' - Jose Mourinho fires back at Real Mad
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) Mourinho asks fans to leave Vini 'in peace' after stunning M
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) "I think he's naked now" - Jose Mourinho jokes about Real Ma
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) Mourinho calls for fan support for Vinícius at Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) Jose Mourinho Says It's Time To Leave Vinicius In Peace Afte
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Can Vinicius Junior’s golazo for Real Madrid against Osasuna
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Güler inspires Real Madrid’s 5-0 rout of Osasuna as Mourinho
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Vinicius scores a super goal, Mourinho immediately sends a m
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho Secures 100th Win with Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) 'If Thiago comes to talk to me, no!' - Jose Mourinho slams d
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid vs Osasuna player ratings: Güler, Mbappe among g
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Real Madrid 5-0 Osasuna: Mourinho jokes about Vinícius
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Real Madrid 5-0 Osasuna: Jose Mourinho's Post-Match Press Co
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) Mourinho calls for fan support for Vinícius at Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) Jose Mourinho Says It's Time To Leave Vinicius In Peace Afte
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Real Madrid vs Osasuna player ratings: Güler, Mbappe among g
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) Real Madrid 5-0 Osasuna: Mourinho jokes about Vinícius
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho shuts the door on Thiago Pitarch leaving in January
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho: “100 wins in 131 games? I could’ve done better”
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) El mensaje de Vinicius tras su gol ante Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Mourinho | Post Real Madrid-Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Mourinho: "The players had fun, the fans had fun, and we ach
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) El Bernabéu aprueba a su equipo antes de Navidad
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) Arrasate: “Cuando el Real Madrid huele la sangre, ya sabes l
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Real Madrid 5-0 Osasuna: Mourinho brings up century of LaLig
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gonzalez-fuertes-penalty-osasuna) Roberto Gómez, sobre el penalti al Real Madrid: "Es un penal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Can Vinicius Junior’s golazo for Real Madrid against Osasuna
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gonzalez-fuertes-penalty-osasuna) David Sánchez: "Penalti para el Real Madrid no es un meme"
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: table-impact-osasuna) Does Mourinho believe Real Madrid can close Barcelona gap?
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัลมาดริด ไล่ถล่ม โอซาซูน่า รั้งรองฝูง ลาลีกา สเปน
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid Close Out 2026 at the Bernabéu With a Win
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Moment: Mourinho jokes with journalists in absence of Real M
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: table-impact-osasuna) ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด ไล่ถล่ม โอซาซูน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) Arrasate: “Cuando el Real Madrid huele la sangre, ya sabes l
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด ไล่ถล่ม โอซาซูน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) El mensaje de Vinicius tras su gol ante Osasuna
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัล มาดริด 5-0 โอซาซูน่า: ราชันชุดขาวถล่มยับไม่ซ้ำหน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) El 1X1 del Real Madrid ante Osasuna
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid - Osasuna | Resultado, resumen y clasificación d
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gonzalez-fuertes-penalty-osasuna) Spotted: Real Madrid denied second stonewall penalty against
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Jose Mourinho no longer wants him at Real Madrid, but who wi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Arsenal in huge transfer boost as Vinicius Jr’s inner circle
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Mourinho Makes Trent Alexander-Arnold Decision Amid Liverpoo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Arsenal: Romano reveals huge Vinicius Jr update amid decisio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Unusual Jose Mourinho U-turn has created ‘unsustainable’ Tre
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Real Madrid vs Osasuna: live info and stats | LALIGA EA Spor
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) "Mourinho enjoys being insulted" - Real Madrid fans baffled 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Real Madrid Face Osasuna as Mourinho Targets 100th League Wi
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho ready to smash Guardiola's record as Real Madrid ta
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) El once del Real Madrid ante Osasuna: con Vinicius y sin Dio
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) CONFIRMED lineups: Real Madrid vs Osasuna, 2026 La Liga
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) When will Raul Asencio return for Real Madrid? Injury update
-คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 4/10)
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Real Madrid 5-0 Osasuna: Jose Mourinho's Post-Match Press Conference
+  8/10 Unfortunately for Bernardo Silva, Eduardo Camavinga is proving Jose Mo
+  8/10 El momento de Mourinho que se ha vuelto viral
   8/10 Mourinho no se muerde la lengua: "Ya no se usa ni VHS ni Betamax"
-  8/10 "Barcelona are a great team": Mourinho hits back at Osasuna player in 
-  8/10 'He is the anti-superstar': Mourinho explains Bernardo Silva's importa
-  8/10 Fernando Sanz carga duramente contra Moncayola: “No se puede ir siempr
-  8/10 "José Mourinho has earned the full trust of everyone at Real Madrid"
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.98], 'face_bottom': 0.86, 'bottom_clear': True, 'score': 9}) Mourinho no se muerde la lengua: "Ya no se usa ni 
-  ฝากระบบ X หาภาพแทน: Mourinho no se muerde la lengua: "Ya no se usa ni VHS ni Bet
-  ฝากระบบ X หาภาพแทน: "Barcelona are a great team": Mourinho hits back at Osasuna 
-  ฝากระบบ X หาภาพแทน: 'He is the anti-superstar': Mourinho explains Bernardo Silva
+  8/10 LaLiga: Be patient, work - Mourinho tells Real Madrid star over lack o
+  ฝากระบบ X หาภาพแทน: Real Madrid 5-0 Osasuna: Jose Mourinho's Post-Match Press Co
+  ฝากระบบ X หาภาพแทน: Unfortunately for Bernardo Silva, Eduardo Camavinga is provi
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.51)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.99], 'face_bottom': 0.86, 'bottom_clear': True, 'score': 9}) Mourinho no se muerde la lengua: "Ya no se usa ni 
+  ฝากระบบ X หาภาพแทน: LaLiga: Be patient, work - Mourinho tells Real Madrid star o
+  ฝากระบบ X หาภาพแทน: Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
+  ฝากระบบ X หาภาพแทน: Moment: Mourinho jokes with journalists in absence of Real M
+  ฝากระบบ X หาภาพแทน: Back after seven months: Mourinho regains an option that com
+  ฝากระบบ X หาภาพแทน: Mourinho | Post Real Madrid-Osasuna
+  ฝากระบบ X หาภาพแทน: Mourinho: "The players had fun, the fans had fun, and we ach
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.85], 'face_bottom': 0.65, 'bottom_clear': False, 'score': 6}) El 1X1 del Real Madrid ante Osasuna
+  ฝากระบบ X หาภาพแทน: El 1X1 del Real Madrid ante Osasuna
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.19, 0.97], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 3}) Fernando Sanz carga duramente contra Moncayola: “N
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.98], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) Los debates que se podría ahorrar el Madrid
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.85], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 8}) Los debates que se podría ahorrar el Madrid
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.61-0.79)
-ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Fernando Sanz carga duramente contra Moncayola: “No se puede
+  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/primera/el-lamento-de)
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.375, 0.435], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.97], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) El lamento de Giménez: quinta amarilla y baja ante
+  ฝากระบบ X หาภาพแทน: El lamento de Giménez: quinta amarilla y baja ante el Real M
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.33-0.69)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.42, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.85], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 6}) Los debates que se podría ahorrar el Madrid
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.84], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.84], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) Los debates que se podría ahorrar el Madrid
+  ฝากระบบ X หาภาพแทน: Los debates que se podría ahorrar el Madrid
+  ฝากระบบ X หาภาพแทน: Jose Mourinho no longer wants him at Real Madrid, but who wi
+  ฝากระบบ X หาภาพแทน: Bayern Munich striker Harry Kane opens up about Jose Mourinh
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] Sky Sports: Euro latest: Bayern beaten again as Real Madrid hit five
-  ✓ ลงสตอรี่แล้ว id=1607598427802454
-  ✓ โพสต์แล้ว id=498481313357999_122212836602769030
+[1] Mundo Deportivo: El momento de Mourinho que se ha vuelto viral
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🔥 เริ่มแล้ว! เรอัล มาดริด vs โอซาซูน่า
+
+[2] Mundo Deportivo: El Bernabéu aprueba a su equipo antes de Navidad
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🔥 เริ่มแล้ว! เรอัล มาดริด vs โอซาซูน่า

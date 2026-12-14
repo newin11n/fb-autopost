@@ -594,12 +594,18 @@
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262782/momento-mourinho-vuelto-viral.html",
 "498481313357999|https://www.marca.com/radio/2026/12/14/roberto-gomez-sobre-penalti-real-madrid-penalti-politico-arbitro-pita-callar-bocas.html",
 "498481313357999|https://www.marca.com/radio/2026/12/14/david-sanchez-penalti-real-madrid-meme.html",
-"498481313357999|https://www.managingmadrid.com/?p=116707"
+"498481313357999|https://www.managingmadrid.com/?p=116707",
+"533904023765526|https://www.khaosod.co.th/?p=10502972",
+"533904023765526|https://www.matichon.co.th/?p=6013832",
+"533904023765526|https://www.khaosod.co.th/?p=10502944",
+"533904023765526|CBMiT0FVX3lxTFB3OFRlS0NHSHBYTU5QS1E0MDYwVU9FdVpYMHlpeUFKZGM3UXZIUEIyck9jOWRSVG5nRllHQk9ndEp5Z1dGeHRhbFFObm9wNTQ",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6438412",
+"498481313357999|https://as.com/futbol/primera/el-lamento-de-gimenez-quinta-amarilla-y-baja-ante-el-real-madrid-f202612-n/"
 ],
 "daily": {
 "2026-12-14": {
-"498481313357999": 15,
-"533904023765526": 14
+"498481313357999": 16,
+"533904023765526": 16
 }
 },
 "stories": {
@@ -671,6 +677,10 @@
 "factory-fire-chachoengsao": {
 "ts": 1797243610.6772106,
 "title": "คพ.เร่งตรวจมลพิษ เหตุไฟไหม้โรงงานผลิตทินเนอร์ ฉะเชิงเทรา ลดผลกระทบสิ่งแวดล้อม-ปชช."
+},
+"wannor-prachachat-meeting": {
+"ts": 1797247263.6130407,
+"title": "วันนอร์ จับตา ปช.ถกปม 2 สส.โหวตสวนมติพรรคร่วม ชี้ ‘เอกสิทธิ์’ ใช้ได้ แต่มารยาทการเมืองอีกเรื่อง ไม่ง"
 }
 },
 "498481313357999": {
@@ -717,6 +727,10 @@
 "mourinho-100-wins-record": {
 "ts": 1797211288.5499957,
 "title": "Mou bate un récord de Guardiola de casi tres lustros"
+},
+"gimenez-suspended-madrid": {
+"ts": 1797247404.442613,
+"title": "El lamento de Giménez: quinta amarilla y baja ante el Real Madrid"
 }
 }
 }

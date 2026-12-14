@@ -2,106 +2,96 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 6/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: abisit-senate-election-reform) หรือแกล้งหูดับ! ‘ธนกร’ ข้องใจ ‘อภิสิทธิ์’ ไม่ได้ยิน ‘นายกฯ-ร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) โตโยต้า เปิดเวทีประกวด “โตโยต้า รถยนต์ในฝัน” เฟ้นหาสุดยอดผลง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-pray-temple) โบว์ ณัฏฐา ชม อนุทิน ถอนฟ้อง เป็นการตัดสินใจที่สง่างาม ชี้โฟ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) ไล่ออกแล้ว รถบรรทุกห้าว หักหัวรถใส่ กลุ่มไบเกอร์ บริษัทเตรีย
-  รวมเป็นโพสต์เดียว (pm25-bangkok-dec14): ฝุ่น PM2.5 กรุงเทพฯ เช้านี้ค่าเฉลี่ย 34.1 มคก./ลบ. + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (evm-fare-17-45): รัฐบาลแจงเงื่อนไขรถไฟฟ้า 17-45 บาท กับเหมาจ่าย 40  + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (gansu-earthquake-dec14): แผ่นดินไหว 5.8 เขย่ามณฑลกานซูของจีน เสียชีวิตแล้ว  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (tomorrowland-thailand-2026): สาวโพสต์คลิปลูกชิ้นปิ้ง 5,000 ในเทศกาลดนตรีดัง ชาว + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (udinese-frosinone-2026): อูดีเนเซ พบ โฟรซิโนเน่ เปิด 5 จุดเปลี่ยน เกมพลิกชน + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (bella-horoscope-rumor): แรงมาก ชาวเน็ตแห่ขุดสนั่น คำทำนายหมอดูดัง ผ่าดวงคว + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 6/60 ข่าว (เกณฑ์ 5/10)
-  8/10 ฝุ่น PM2.5 กรุงเทพฯ เช้านี้ค่าเฉลี่ย 34.1 มคก./ลบ.ม. ภาพรวมปานกลาง สูง
-  8/10 ไม่ใช่หมอก! พิษณุโลกสุดอ่วม ฝุ่น PM2.5 หนาจนแทบไม่เห็นทาง
-  8/10 ผลโพลสวน ‘อนุทิน’ ชี้ชัด ปชช. ตัดเกรด ‘รัฐบาลสอบตก’ ศึกซักฟอก
-  8/10 3สูตร‘ค่ายเขียว’ร่วมรัฐบาล เขย่าเก้าอี้เสนาบดีสีน้ำเงิน ‘ลูกเทพ’ กลุ่ม
-  7/10 เสธเบิร์ด ซัด ฮุนเซน พูดบิดเบือนไม่ทำตามข้อตกลงJS ชี้ไทยสร้างชายแดนสัน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.39, 0.71, 0.15, 0.14], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ฝุ่น PM2.5 กรุงเทพฯ เช้านี้ค่าเฉลี่ย 34.1 มคก./ลบ.
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.057, 0.978, 0.18], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นกทม.เช้านึ้! เกินมาตรฐาน 13 พื้นที่การระบาย
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นกทม.เช้านึ้! เกินมาตรฐาน 13 พื้นที่การระบาย
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ค่าฝุ่นกทม.เช้านึ้! เกินมาตรฐาน 13 พื้นที่การระบาย
-  ฝากระบบ X หาภาพแทน: ฝุ่น PM2.5 กรุงเทพฯ เช้านี้ค่าเฉลี่ย 34.1 มคก./ลบ.ม. ภาพรวมป
-  ฝากระบบ X หาภาพแทน: ไม่ใช่หมอก! พิษณุโลกสุดอ่วม ฝุ่น PM2.5 หนาจนแทบไม่เห็นทาง
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.58], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.99], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 7}) ผลโพลสวน ‘อนุทิน’ ชี้ชัด ปชช. ตัดเกรด ‘รัฐบาลสอบตก
-  ฝากระบบ X หาภาพแทน: ผลโพลสวน ‘อนุทิน’ ชี้ชัด ปชช. ตัดเกรด ‘รัฐบาลสอบตก’ ศึกซักฟอ
-  ฝากระบบ X หาภาพแทน: 3สูตร‘ค่ายเขียว’ร่วมรัฐบาล เขย่าเก้าอี้เสนาบดีสีน้ำเงิน ‘ลูก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.37, 0.957, 0.99], 'main_face_x': [0.41, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.78], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 7}) เสธเบิร์ด ซัด ฮุนเซน พูดบิดเบือนไม่ทำตามข้อตกลงJS 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parit-wanphet-strategy) "เปลวสีเงิน" ย้อนเกล็ดพรรคส้ม โรยเกลือ "อุ๊งอิ๊ง" ข้ามปีไม่เ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-14) เรือข้ามฟากเกียร์ขัดข้อง พุ่งชนโป๊ะท่าเรือไอคอนสยาม คนไทย-ต่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-43) เริ่มพรุ่งนี้! เปิดทุกขั้นตอน ลงทะเบียนรับสิทธิรถไฟฟ้า 17-45
+  รวมเป็นโพสต์เดียว (wanchana-cambodia-border): “วันชนะ” ซัด กัมพูชาไม่จริงใจ ลอบวางระเบิดเพิ่ม-ขว + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (suphajee-khao-kho-retreat): ศุภจี แจงภาพปฏิบัติธรรมเขาค้อ เป็นกิจกรรมในหลักสูต + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (tomorrowland-thailand-2027): Tomorrowland Thailand ประกาศจัดงานปีหน้า 10-12 ธัน + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (gansu-earthquake-2026): เหตุแผ่นดินไหว 5.8 ในมณฑลกานซู ของจีน เสียชีวิตแล้ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (gold-price-dec14): ราคา“ทองคำ” เช้านี้ -300 บาท “ทองแท่ง” ขายออก 59,7 + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (suratthani-earthquake-32): แผ่นดินไหว อ.บ้านนาสาร จ.สุราษฎร์ธานี ขนาด 3.2 ประ + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 7/60 ข่าว (เกณฑ์ 5/10)
+  8/10 ไม่แผ่ว! ‘หมอเอก’ ซัดพวกปากกล้าขาสั่น ตอนถูกฟ้องหานายกฯฟ้องปชช. ถอนฟ้อ
+  8/10 ชาวสวนส้มโอ ปราจีนบุรี โอดสารพิษปนเปื้อนในดิน-น้ำ ส่งผลกระทบผลผลิตขายไ
+  8/10 ผงะ! “ศุลกากร” ยึดขยะพิษ 2 เดือน 133 ตู้ เร่งส่งกลับต้นทาง–บีบผู้ทำผิด
+  7/10 “วันชนะ” ซัด กัมพูชาไม่จริงใจ ลอบวางระเบิดเพิ่ม-ขวางเก็บกู้ ชี้ ไทยเก็
+  7/10 บุกจับนายทุนเมียนมา overstay ใช้คนไทยถือหุ้นบังหน้า เปิดโรงแรม ทัวร์ ร
+  ฝากระบบ X หาภาพแทน: ชาวสวนส้มโอ ปราจีนบุรี โอดสารพิษปนเปื้อนในดิน-น้ำ ส่งผลกระทบ
+  ฝากระบบ X หาภาพแทน: ผงะ! “ศุลกากร” ยึดขยะพิษ 2 เดือน 133 ตู้ เร่งส่งกลับต้นทาง–บ
+  ใช้ข่าวเดียวกันจาก ไทยโพสต์ แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.69, 0.985, 0.169], 'main_face_x': [0.463, 0.648], 'head_cut': False, 'collage': False, 'people_x': [0.057, 0.999], 'face_bottom': 0.887, 'bottom_clear': True, 'score': 6}) บุกจับนายทุนเมียนมา overstay ใช้คนไทยถือหุ้นบังหน้
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.54, 0.99, 0.17], 'main_face_x': [0.38, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.774], 'face_bottom': 0.44, 'bottom_clear': False, 'score': 6}) รัฐบาลแจงเงื่อนไขรถไฟฟ้า 17-45 บาท กับเหมาจ่าย 40 
-  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์ แทน
-ข่าวใหม่ 6 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.05, 0.978, 0.169], 'main_face_x': [0.203, 0.329], 'head_cut': False, 'collage': True, 'people_x': [0.019, 0.999], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 4}) สาวขอนแก่นหายตัวครึ่งเดือนพบเป็นศพปั๊มร้าง ล่า 2 ช
+ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] มติชน: เสธเบิร์ด ซัด ฮุนเซน พูดบิดเบือนไม่ทำตามข้อตกลงJS ชี้ไทยสร้างชายแดนสันติภาพ แต่กัมพูชาขวางเก็บกู้ทุ่นระเบิด
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1484814899657371
-  ✓ โพสต์แล้ว id=533904023765526_1021029844408787
+[1] ไทยโพสต์: ไม่แผ่ว! ‘หมอเอก’ ซัดพวกปากกล้าขาสั่น ตอนถูกฟ้องหานายกฯฟ้องปชช. ถอนฟ้องบอกไม่กล้าสู้คดี
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าว/ช่องทีวีบนไมโครโฟน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[2] ไทยโพสต์: รบ.แจงยิบมาตรการรถไฟฟ้า 17–45 บ. ค่าโดยสารเหมาจ่าย 40 บ. เปิดลงทะเบียนรับสิทธิ 15 ธ.ค.นี้
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[2] ไทยโพสต์: ‘เสธ.เบิร์ด’ แฉ 3 พฤติการณ์เขมรไม่จริงใจ พบระเบิด PMN-2 เพิ่ม 822 ทุ่น
+  ถอดชื่อไทยใหม่ 7 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1886750085797194
+  ✓ โพสต์แล้ว id=533904023765526_1021080897737015
+
+[3] เดลินิวส์: บุกจับนายทุนเมียนมา overstay ใช้คนไทยถือหุ้นบังหน้า เปิดโรงแรม ทัวร์ ร้านอาหาร
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ตั้งเวลาโพสต์ 10:29
+  ✓ ลงสตอรี่แล้ว id=1189639327339485
+  ✓ โพสต์แล้ว id=1021081387736966
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 21/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 4
+ควรมีถึงตอนนี้ ~28 โพสต์ → รอบนี้โพสต์ 7
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho: “100 wins in 131 games? I could’ve done better”
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัลมาดริด ไล่ถล่ม โอซาซูน่า รั้งรองฝูง ลาลีกา สเปน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Real Madrid 5-0 Osasuna: Mourinho jokes about Vinícius
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) "Barcelona are a great team": Mourinho hits back at Osasuna 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด ไล่ถล่ม โอซาซูน
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho shuts the door on Thiago Pitarch leaving in January
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) Arrasate: “Cuando el Real Madrid huele la sangre, ya sabes l
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) El mensaje de Vinicius tras su gol ante Osasuna
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัล มาดริด 5-0 โอซาซูน่า: ราชันชุดขาวถล่มยับไม่ซ้ำหน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho Has One Final Chance to Break Pep Guardiola Re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Mourinho: "Con todo lo que ha dado al Real Madrid, Vinicius 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-24) 'It's something they couldn't do in the past' - Real Madrid 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-22) Jose Mourinho has convinced Fede Valverde to do something Xa
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid Close Out 2026 at the Bernabéu With a Win
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Un partido redondo del Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid vs. Osasuna: La Liga Match Highlights (12/13) - 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid vs Osasuna: live info and stats | LALIGA EA Spor
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Un partido redondo del Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Full-on party at the Bernabéu! Real Madrid's stars shine as 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid - Osasuna | Resultado, resumen y clasificación d
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gonzalez-fuertes-penalty-osasuna) Spotted: Real Madrid denied second stonewall penalty against
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) El once del Real Madrid ante Osasuna: con Vinicius y sin Dio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) CONFIRMED lineups: Real Madrid vs Osasuna, 2026 La Liga
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Arsenal in huge transfer boost as Vinicius Jr’s inner circle
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vini Junior advised to leave Real Madrid after Jose Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-22) How Mourinho convinced Valverde to embrace Real Madrid’s rig
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho ready to smash Guardiola's record as Real Madrid ta
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho Has One Final Chance to Break Pep Guardiola Re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Los debates que se podría ahorrar el Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) El once del Real Madrid ante Osasuna: con Vinicius y sin Dio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) CONFIRMED lineups: Real Madrid vs Osasuna, 2026 La Liga
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) What is Real Madrid’s starting XI to face Osasuna today? Why
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Line up Real Madrid vs Osasuna, LALIGA EA Sports 2026/2027
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid vs Osasuna: live info and stats | LALIGA EA Spor
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Los debates que se podría ahorrar el Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ดูบอลสด เรอัลมาดริด พบ โอซาซูน่า ลา ลีกา 13 ธ.ค. | 03.00 น
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) LIVE​ ดูบอลสด เรอัลมาดริด vs โอซาซูน่า วิเคราะห์บอล ลาลีกา
-  รวมเป็นโพสต์เดียว (player-ratings-osasuna): TOP 10 PLAYERS: Real Madrid 5–0 Osasuna + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-presser-osasuna): Real Madrid 5-0 Osasuna: Jose Mourinho's Post-Matc + อีก 3 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 4/10)
-  9/10 TOP 10 PLAYERS: Real Madrid 5–0 Osasuna
-  9/10 Real Madrid 5-0 Osasuna: Jose Mourinho's Post-Match Press Conference
-  9/10 Back after seven months: Mourinho regains an option that comes with mo
-  9/10 Fernando Sanz carga duramente contra Moncayola: “No se puede ir siempr
-  9/10 "Mourinho enjoys being insulted" - Real Madrid fans baffled by decisio
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.33-0.51)
-  ฝากระบบ X หาภาพแทน: Real Madrid 5-0 Osasuna: Jose Mourinho's Post-Match Press Co
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.7, 0.98], 'head_cut': False, 'collage': True, 'people_x': [0.18, 0.98], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 3}) Fernando Sanz carga duramente contra Moncayola: “N
-  ฝากระบบ X หาภาพแทน: 'It's something they couldn't do in the past' - Real Madrid 
-  ฝากระบบ X หาภาพแทน: Jose Mourinho has convinced Fede Valverde to do something Xa
-  ฝากระบบ X หาภาพแทน: When will Raul Asencio return for Real Madrid? Injury update
-  ฝากระบบ X หาภาพแทน: Osasuna threaten Mourinho with Real Madrid's favourite weapo
-  ฝากระบบ X หาภาพแทน: Has Trent Alexander-Arnold’s Real Madrid situation become ‘u
-  ฝากระบบ X หาภาพแทน: Real Madrid stance on Trent Alexander-Arnold exit in January
-  ฝากระบบ X หาภาพแทน: Instant punishment after San Mames incident? Mourinho drops 
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  รวมเป็นโพสต์เดียว (mourinho-post-osasuna): Real Madrid 5-0 Osasuna: Mourinho jokes about Viní + อีก 8 ข่าว
+  รวมเป็นโพสต์เดียว (player-ratings-osasuna): Player Ratings: Real Madrid 5–0 Osasuna + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Real Madrid 5-0 Osasuna: Mourinho jokes about Vinícius
+  8/10 Player Ratings: Real Madrid 5–0 Osasuna
+  8/10 Back after seven months: Mourinho regains an option that comes with mo
+  8/10 Fernando Sanz carga duramente contra Moncayola: “No se puede ir siempr
+  8/10 "José Mourinho has earned the full trust of everyone at Real Madrid"
+  ฝากระบบ X หาภาพแทน: Real Madrid 5-0 Osasuna: Mourinho jokes about Vinícius
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.57)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [2.0, 975.0], 'face_bottom': 948.0, 'bottom_clear': False, 'score': 3}) Fernando Sanz carga duramente contra Moncayola: “N
+  ฝากระบบ X หาภาพแทน: Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) Fans slam Real Madrid for £8.34 ‘cat vomit’ sandwi
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Managing Madrid: TOP 10 PLAYERS: Real Madrid 5–0 Osasuna
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
-  ถอดชื่อไทยใหม่ 3 ชื่อ
+[1] Managing Madrid: Player Ratings: Real Madrid 5–0 Osasuna
   ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🔥 เริ่มแล้ว! เรอัล มาดริด vs โอซาซูน่า

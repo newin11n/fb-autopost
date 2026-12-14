@@ -559,12 +559,16 @@
 "498481313357999|CBMiygFBVV95cUxQUzRyVGxxUnlydm93V0x3VHlnazRTQ3NsN2Y4cGg1dV85TUdpcHM0eUZ4S09WUWRXRUVVaU1rYjNiRjNIeHVpQ0F6THlGdldDWFVzUE5CUWR3X2RLNVI2NlFuTnFaMVdrVm41bU5qMkdNcFRSTXdGTlhZYjdYeTUyLVlvTFQxVE83WWlwblRYR1R3c3JLaUtOTWlfaUo3QmstRENpWWw3ODZWU0xCQjZ5cEhHVzFoUnMyQ1BJSFdjYTNWbUYyMmZVenVR",
 "498481313357999|CBMinAFBVV95cUxPcGRIbmxHN2thUXVkbDVyMjhuX2EwZlBhZkNMUGdYZzM0VWZsdnBvX2JLMmpwVnNvTkljbHJ2X25KRFBpS3FrUjhrMEotMkxQYkFaR29wa0ZEdEpzWjllRF9PcFU1X3VHcEJfZFFLakZheXlTalBJXzg0Wlk4MU1faDhPVE9aYzlRUVhwMGx0dGI1dW54Ym5qcURyYlU",
 "498481313357999|CBMikgFBVV95cUxOSFBZcmhQdjV6OVNSdU13Tmd0SGNjMS1sSEVIY0NGWlprVUxJVTNxWTQ2bWEzYVdudVF4TGs4UGFqSktmN3VXcFFid3pFMDVZc3ZyNXA4NkRuekpHZ2o2LW5mSUN3ZjV5blAtZEpISTd5b0tnTV9IQWR1SHQyeGFsX0VlNDNvMHdGVHEteWhpWHl3UQ",
-"533904023765526|https://www.matichon.co.th/?p=6013135"
+"533904023765526|https://www.matichon.co.th/?p=6013135",
+"533904023765526|https://www.thaipost.net/?p=1127796",
+"533904023765526|https://www.thaipost.net/?p=1127789",
+"533904023765526|CBMiS0FVX3lxTE5nZ2dNbTBvNjBMMV9kVUlIamhiWjJLRFVQRzlDSmZ1VzRfM3dPMVdPNV9DVmtPSDlKYmRhVjRHSEFLaE50RE0tNl9CVQ",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6436459"
 ],
 "daily": {
 "2026-12-14": {
 "498481313357999": 9,
-"533904023765526": 3
+"533904023765526": 5
 }
 },
 "stories": {
@@ -608,6 +612,14 @@
 "pm25-bangkok-wfh-dec14": {
 "ts": 1797211216.1310668,
 "title": "PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 อันดับเขตกทม. ฝุ่นพิษพุ่งสูงสุด"
+},
+"wanchana-cambodia-border": {
+"ts": 1797218360.3095477,
+"title": "‘เสธ.เบิร์ด’ แฉ 3 พฤติการณ์เขมรไม่จริงใจ พบระเบิด PMN-2 เพิ่ม 822 ทุ่น"
+},
+"myanmar-nominee-raids": {
+"ts": 1797218382.7544568,
+"title": "บุกจับนายทุนเมียนมา overstay ใช้คนไทยถือหุ้นบังหน้า เปิดโรงแรม ทัวร์ ร้านอาหาร"
 }
 },
 "498481313357999": {

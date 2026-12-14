@@ -600,20 +600,20 @@
 "533904023765526|https://www.khaosod.co.th/?p=10502944",
 "533904023765526|CBMiT0FVX3lxTFB3OFRlS0NHSHBYTU5QS1E0MDYwVU9FdVpYMHlpeUFKZGM3UXZIUEIyck9jOWRSVG5nRllHQk9ndEp5Z1dGeHRhbFFObm9wNTQ",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6438412",
-"498481313357999|https://as.com/futbol/primera/el-lamento-de-gimenez-quinta-amarilla-y-baja-ante-el-real-madrid-f202612-n/"
+"498481313357999|https://as.com/futbol/primera/el-lamento-de-gimenez-quinta-amarilla-y-baja-ante-el-real-madrid-f202612-n/",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6438485",
+"498481313357999|https://www.marca.com/radio/2026/12/14/mourinho-refundando-real-madrid.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262861/mbappe-pidio-tarjeta-carreras.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262732/bernabeu-aprueba-equipo-navidad.html"
 ],
 "daily": {
 "2026-12-14": {
-"498481313357999": 16,
-"533904023765526": 16
+"498481313357999": 18,
+"533904023765526": 17
 }
 },
 "stories": {
 "533904023765526": {
-"mancity-chelsea-33": {
-"ts": 1797117532.0473633,
-"title": "“เรือใบสีฟ้า” เปิดบ้านไล่เจ๊า “สิงห์สำอาง” เดือด"
-},
 "husband-dead-follow-wife": {
 "ts": 1797124802.1663973,
 "title": "สามีรู้ข่าวภรรยาเสียชีวิต ขี่จยย.ไปรพ. แหกโค้ง พุ่งชนเสียชีวิตสลด"
@@ -731,6 +731,14 @@
 "gimenez-suspended-madrid": {
 "ts": 1797247404.442613,
 "title": "El lamento de Giménez: quinta amarilla y baja ante el Real Madrid"
+},
+"mourinho-rebuilding-madrid": {
+"ts": 1797250817.4461722,
+"title": "\"Mourinho está refundando el Real Madrid\""
+},
+"bernabeu-approval-osasuna": {
+"ts": 1797250871.9890823,
+"title": "El Bernabéu aprueba a su equipo antes de Navidad"
 }
 }
 }

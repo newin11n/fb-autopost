@@ -586,12 +586,20 @@
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6438014",
 "533904023765526|CBMiVkFVX3lxTE9BYnZoY1JTaUxRM19lMXd6SkhBOFJ2ZE1FMDV5WUxFUnYtNXd3MTNSdkRlY0h2ZlNpbWNaeEE1SDRLR05aR3ozOFRwdHNscnRkbjRYSVp3",
 "533904023765526|CBMiUEFVX3lxTE9DQ1JwVURkdFdzTlM2ZEgwQ0RadHhQa3pTbEY5UDBJYVB5N1ZaZFVjdjB0LWRDUE03SnZmRUo0a3hrUjZleFhfSFVldGNwQzh0",
-"533904023765526|https://www.khaosod.co.th/?p=10502688"
+"533904023765526|https://www.khaosod.co.th/?p=10502688",
+"533904023765526|https://www.matichon.co.th/?p=6013874",
+"533904023765526|CBMiV0FVX3lxTE9YX2tWMmFrZ0ZTWHVVQVZVM1JaWXlRRnlIWVJRay12bE42WXc3Y1FwT3dxNGFDU181R0k3ZFlsVkFMREhwMkpHZGNXMlN4bWo4Nno0U01Ubw",
+"533904023765526|https://www.khaosod.co.th/?p=10502825",
+"533904023765526|https://www.matichon.co.th/?p=6013827",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262782/momento-mourinho-vuelto-viral.html",
+"498481313357999|https://www.marca.com/radio/2026/12/14/roberto-gomez-sobre-penalti-real-madrid-penalti-politico-arbitro-pita-callar-bocas.html",
+"498481313357999|https://www.marca.com/radio/2026/12/14/david-sanchez-penalti-real-madrid-meme.html",
+"498481313357999|https://www.managingmadrid.com/?p=116707"
 ],
 "daily": {
 "2026-12-14": {
-"498481313357999": 11,
-"533904023765526": 13
+"498481313357999": 15,
+"533904023765526": 14
 }
 },
 "stories": {
@@ -659,6 +667,10 @@
 "kan-jomphlang-dsi": {
 "ts": 1797240391.8811035,
 "title": "‘กัน จอมพลัง’ ยื่นหลักฐานให้ปากคำดีเอสไอ ลั่นพร้อมเต็มที่แม้ไร้ทีมทนายร่วม"
+},
+"factory-fire-chachoengsao": {
+"ts": 1797243610.6772106,
+"title": "คพ.เร่งตรวจมลพิษ เหตุไฟไหม้โรงงานผลิตทินเนอร์ ฉะเชิงเทรา ลดผลกระทบสิ่งแวดล้อม-ปชช."
 }
 },
 "498481313357999": {

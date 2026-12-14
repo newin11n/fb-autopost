@@ -5,59 +5,56 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) No one asks Arteta: Mourinho makes eye-catching claim over R
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) Mourinho's response to the journalist threw the room into cr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Jose Mourinho’s Desperate Vinicius Jr Plea After Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho breaks Guardiola’s La Liga record with Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho breaks Pep Guardiola’s La Liga record with 100
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) Real Madrid fans give Vinicius a lifeline after Mourinho's r
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) José Mourinho Breaks Pep Guardiola’s La Liga Record With 100
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) Mourinho: “Vinicius’s major past impact has made his teammat
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) José Mourinho breaks Guardiola's LaLiga record with 100 wins
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) "The joy of football is back": Mourinho reaps the rewards of
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) La montaña rusa del Real Madrid en el Bernabéu en 2026
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Güler inspires Real Madrid’s 5-0 rout of Osasuna as Mourinho
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho Finally Gets Revenge on Pep Guardiola With Hug
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) New record: Mourinho is the coach to reach 100 La Liga wins 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) มูรินโญ่ ชื่นชม วินิซิอุส มีความเป็นผู้ใหญ่มากขึ้น โชเซ่ มูร
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) "The joy of football is back": Mourinho reaps the rewards of
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho surpasses Guardiola to become the fastest manager t
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) Mourinho: It's time for Madrid fans to leave Vinicius in pea
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Vinicius Junior’s golazo for Real Madrid can kickstart his s
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Osasuna gave Mourinho his first La Liga win in 2010, and a 5
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho makes La Liga history! Real Madrid boss shatte
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Güler inspires Real Madrid’s 5-0 rout of Osasuna as Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) "¿Cómo está Vinicius en el vestuario? Yo creo que está desnu
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) "He's completely naked in the dressing room": Mourinho tease
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho Secures 100th Win with Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) "Barcelona are a great team": Mourinho hits back at Osasuna 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) No one asks Arteta: Mourinho makes eye-catching claim over R
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Vinicius Junior’s golazo for Real Madrid can kickstart his s
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) 'If Thiago comes to talk to me, no!' - Jose Mourinho slams d
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid vs Osasuna player ratings: Güler, Mbappe among g
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho reaches historic 100-win milestone
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid Hit Five Past Osasuna To Keep Pressure On Barcel
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho refuses to break up the dressing room: crisis threa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Jose Mourinho Clear on Why Frustrated Young Talent Cannot Le
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) "Siempre igual", la reacción de Arrasate al penalti en el Be
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho le cierra la puerta de salida a Thiago
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) มูรินโญ่ ยก แบร์นาร์โด้ ซิลวา แข้งไร้อีโก้ หลังปลดล็อกประตูแ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Unfortunately for Bernardo Silva, Eduardo Camavinga is provi
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho ready to smash Guardiola's record as Real Madrid ta
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) Does Mourinho believe Real Madrid can close Barcelona gap?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Real Madrid vs Osasuna player ratings: Güler, Mbappe among g
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vinicius Junior: Euro expert drops Real Madrid ‘divorce’ bom
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Real Madrid and Vinicius Jr heading for ‘amicable divorce’ a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Jose Mourinho Clear on Why Frustrated Young Talent Cannot Le
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho le cierra la puerta de salida a Thiago
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho ready to smash Guardiola's record as Real Madrid ta
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัลมาดริด ไล่ถล่ม โอซาซูน่า รั้งรองฝูง ลาลีกา สเปน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด ไล่ถล่ม โอซาซูน
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: superliga-espanola-florentino) ประธานเรอัล โซเซียดาดล็อบบี้ฟอร์แมต ‘สเปนซูเปอร์ลีก’ ที่ฟลอเ
-  รวมเป็นโพสต์เดียว (mourinho--vinicius-peace): Jose Mourinho’s Desperate Vinicius Jr Plea After R + อีก 6 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-presser-late): 'He's not here? ...Lets' go!' - Mourinho jokes wit + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-vini-dressing-room): "¿Cómo está Vinicius en el vestuario? Yo creo que  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Jose Mourinho’s Desperate Vinicius Jr Plea After Real Madrid Wonder Go
-  8/10 'He's not here? ...Lets' go!' - Mourinho jokes with media as Real Madr
-  8/10 "¿Cómo está Vinicius en el vestuario? Yo creo que está desnudo"
-  7/10 Mourinho's response to the journalist threw the room into crisis
-  7/10 Mourinho refuses to break up the dressing room: crisis threatens Real 
-  ฝากระบบ X หาภาพแทน: Jose Mourinho’s Desperate Vinicius Jr Plea After Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) Mourinho Defends Vinicius Jr and Backs Real Madrids Youngste
+  รวมเป็นโพสต์เดียว (mourinho-14-viral): 'He's not here? ...Lets' go!' - Mourinho jokes wit + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 7/60 ข่าว (เกณฑ์ 4/10)
+  9/10 'He's not here? ...Lets' go!' - Mourinho jokes with media as Real Madr
+  8/10 Ojo al gesto de Mbappé cuando Mourinho le quitó del campo
+  8/10 จากสำรองสู่ตัวแบก “อาร์ด้า กือแลร์” คีย์แมนเรอัล มาดริด
+  7/10 อเล็กซานเดอร์-อาร์โนลด์ลงตัวจริงลีกแค่ 5 นัด ยังขอสู้เพื่อที่ในเรอัล ม
+  7/10 Mourinho on Endrick: “If he doesn’t play, he must leave”
   ฝากระบบ X หาภาพแทน: 'He's not here? ...Lets' go!' - Mourinho jokes with media as
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.34, 0.76], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) "¿Cómo está Vinicius en el vestuario? Yo creo que 
-  ฝากระบบ X หาภาพแทน: "¿Cómo está Vinicius en el vestuario? Yo creo que está desnu
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.33-0.48)
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.98], 'face_bottom': 0.25, 'bottom_clear': False, 'score': 6}) Ojo al gesto de Mbappé cuando Mourinho le quitó de
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.98], 'face_bottom': 0.86, 'bottom_clear': True, 'score': 9}) Mourinho no se muerde la lengua: "Ya no se usa ni 
-  ฝากระบบ X หาภาพแทน: Real Madrid vs. Osasuna Predictions: Mourinho Needs Win to K
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.98], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 9}) El Real Madrid acabará el año con un entrenamiento
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.33-0.68)
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 1)
-
-[1] Mundo Deportivo: "Siempre igual", la reacción de Arrasate al penalti en el Bernabéu
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🏆 จบเกม: มาดริดชนะ!
-
-[2] Mundo Deportivo: La montaña rusa del Real Madrid en el Bernabéu en 2026
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.32, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.96], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) Ojo al gesto de Mbappé cuando Mourinho le quitó de
+ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)

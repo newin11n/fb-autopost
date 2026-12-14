@@ -612,20 +612,18 @@
 "533904023765526|https://www.thaipost.net/?p=1128391",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6438551",
 "498481313357999|https://www.teamtalk.com/?p=2502917",
-"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/14/apuesta-madrid-sergio-castellon-empieza-explotar.html"
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/14/apuesta-madrid-sergio-castellon-empieza-explotar.html",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6438721",
+"533904023765526|https://www.thaipost.net/?p=1128447"
 ],
 "daily": {
 "2026-12-14": {
 "498481313357999": 20,
-"533904023765526": 23
+"533904023765526": 25
 }
 },
 "stories": {
 "533904023765526": {
-"husband-dead-follow-wife": {
-"ts": 1797124802.1663973,
-"title": "สามีรู้ข่าวภรรยาเสียชีวิต ขี่จยย.ไปรพ. แหกโค้ง พุ่งชนเสียชีวิตสลด"
-},
 "big-chiew-critical-condition": {
 "ts": 1797142748.9944115,
 "title": "‘ไพศาล’ แจ้งข่าว ‘บิ๊กจิ๋ว’ อาการวิกฤต ขอเปิดให้เยี่ยมเป็นครั้งสุดท้าย"

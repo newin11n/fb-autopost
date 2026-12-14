@@ -25,6 +25,8 @@ BKK = timezone(timedelta(hours=7))
 BEFORE_MIN = 80                   # เริ่มเฝ้าก่อนเตะกี่นาที
 AFTER_MIN = 210                   # เฝ้าต่อหลังเวลาเตะกี่นาที (เผื่อต่อเวลา/ดวลจุดโทษ)
 MAX_POSTS_PER_RUN = 3
+PHOTO_DIR = os.path.join(BASE, "scorer_photos")   # ภาพคนยิงจาก X (ผู้ใช้สั่ง 2026-12-14)
+GOAL_WAIT_MIN = 8                 # รอภาพฉลองประตูจริงจาก X ได้นานสุดกี่นาที (ถ้างานบนเครื่องกำลังเฝ้าแมตช์)
 
 THAI_TEAM = {"Real Madrid": "เรอัล มาดริด"}
 THAI_COMP = {
@@ -58,6 +60,39 @@ def current_match(now=None):
         if ko - timedelta(minutes=BEFORE_MIN) <= now <= ko + timedelta(minutes=AFTER_MIN):
             return e["id"], ko, (e.get("league") or {}).get("slug", "")
     return None
+
+
+# ---------------- ภาพคนยิงจาก X ----------------
+# งานบนเครื่อง (Claude + เบราว์เซอร์ที่ล็อกอิน X) วางภาพไว้ใน scorer_photos/ แล้ว push:
+#   squad/<slug>.jpg              ภาพนักเตะชุดลงแข่งนัดนั้น ดึงจาก X ก่อนเตะ
+#   goal/<event>_<goal id>.jpg    ภาพฉลองประตูจริงจาก X หลังยิง
+#   helper.json                   {"event": "...", "until": "ISO"} = งานบนเครื่องกำลังเฝ้าแมตช์นี้อยู่
+
+def photo_slug(name):
+    import unicodedata
+    a = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", a).strip("-")
+
+
+def scorer_photo(eid, goal_id, scorer_en):
+    """คืน (ภาพ PIL, ชนิด) ชนิด = "goal" (ภาพฉลองจริง) / "squad" (ภาพก่อนเตะ) หรือ (None, None)"""
+    from PIL import Image
+    for kind, rel in (("goal", f"goal/{eid}_{goal_id}.jpg"), ("squad", f"squad/{photo_slug(scorer_en)}.jpg")):
+        f = os.path.join(PHOTO_DIR, rel)
+        if (kind == "goal" or scorer_en) and os.path.exists(f):
+            try:
+                return Image.open(f).convert("RGB"), kind
+            except Exception as e:
+                print(f"  (เปิดภาพ {rel} ไม่ได้: {e})")
+    return None, None
+
+
+def helper_active(eid, now):
+    try:
+        h = json.load(open(os.path.join(PHOTO_DIR, "helper.json"), encoding="utf-8"))
+        return str(h.get("event")) == str(eid) and now <= parse_time(h["until"])
+    except Exception:
+        return False
 
 
 # ---------------- สถานะ ----------------
@@ -292,7 +327,7 @@ def match_photo(summary, info, page, cfg, prefer_recap=False):
     return None, None
 
 
-def make_live_card(info, title, lines, score=None, highlight=None, page=None, photo=None, photo_src=None):
+def make_live_card(info, title, lines, score=None, highlight=None, page=None, photo=None, photo_src=None, hero=False):
     """การ์ด 4:5 (2048x2560)
     มีภาพแมตช์: ภาพด้านบน > โลโก้ 2 ทีม + สกอร์ > หัวข้อใหญ่ > รายละเอียด
     ไม่มีภาพ:   โลโก้ใหญ่ + สกอร์ตรงกลาง > หัวข้อใหญ่ > รายละเอียด"""
@@ -316,8 +351,8 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
     img = img.convert("RGBA")
 
     if photo is not None:
-        ph_h = z(600)
-        img.paste(sharpen_if_upscaled(cover(photo, W, ph_h, 0.35), photo.width).convert("RGBA"), (0, 0))
+        ph_h = z(800) if hero else z(600)   # hero = ภาพคนยิงประตู ใหญ่ขึ้น
+        img.paste(sharpen_if_upscaled(cover(photo, W, ph_h, 0.3 if hero else 0.35), photo.width).convert("RGBA"), (0, 0))
         shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         sd = ImageDraw.Draw(shade)
         for y in range(0, z(170)):                     # เงาด้านบนให้โลโก้เพจอ่านชัด
@@ -329,6 +364,9 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
         img = Image.alpha_composite(img, shade)
         cy, logo_size, score_size, name_size = z(665), z(150), z(120), z(30)
         divider = z(830)
+        if hero:
+            cy, logo_size, score_size, name_size = z(850), z(110), z(105), 0
+            divider = z(940)
     else:
         cy, logo_size, score_size, name_size = z(380), z(250), z(150), z(36)
         divider = z(700)
@@ -341,10 +379,12 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
            stroke_width=z(2) if photo is not None else 0, stroke_fill=(0, 0, 0))
 
     # โลโก้ + สกอร์
-    off = z(200) if photo is not None else z(230)
+    off = z(260) if hero else z(200) if photo is not None else z(230)
     for side, cx in (("home", off), ("away", W - off)):
         t = info[side]
         draw_logo(img, t, cx, cy, logo_size)
+        if not name_size:
+            continue
         f_team = ImageFont.truetype(bold, name_size)
         nm = tname(t["name"])
         while f_team.getlength(nm) > z(380) and f_team.size > z(20):
@@ -360,8 +400,8 @@ def make_live_card(info, title, lines, score=None, highlight=None, page=None, ph
     # หัวข้อใหญ่
     y = divider
     d.line([(z(60), y), (W - z(60), y)], fill=gold, width=z(4))
-    f_t, t_lines, size = fit_headline(title, bold, W - z(120), 2,
-                                      z(100) if photo is not None else z(110), z(56))
+    f_t, t_lines, size = fit_headline(title, bold, W - z(120), 1 if hero else 2,
+                                      z(90) if hero else z(100) if photo is not None else z(110), z(56))
     y += z(36)
     if 0 < len(lines) <= 8:   # จัดหัวข้อ+รายละเอียดให้อยู่กลางพื้นที่ ไม่ให้ด้านล่างโล่ง
         ls = z(50) if len(lines) <= 4 else z(42)
@@ -631,7 +671,7 @@ def opponent(info):
     return info["away"] if info["madrid_home"] else info["home"]
 
 
-def build_posts(summary, info, done, first_seen, ft_seen=None):
+def build_posts(summary, info, done, first_seen, ft_seen=None, meta=None):
     """คืนรายการ (key, title, lines, score, highlight, caption) ที่ยังไม่เคยโพสต์ เรียงตามเวลา"""
     out = []
     now = datetime.now(timezone.utc)
@@ -702,6 +742,10 @@ def build_posts(summary, info, done, first_seen, ft_seen=None):
             if len(lines) > 1:
                 cap = cap.replace("\n\n", f"\n🅰️ {lines[1][len('แอสซิสต์: '):]}\n\n", 1)
             out.append((key, title, lines, sc, hl, cap))
+            if meta is not None:
+                parts = k.get("participants") or []
+                meta[key] = {"goal_id": k.get("id"), "mad": mad,
+                             "scorer_en": parts[0]["athlete"]["displayName"] if parts and not own else ""}
         elif typ == "red-card":
             who = f"{people[0]} ({tname(team)})" if people else tname(team)
             cap = f"🟥 ใบแดง! {who} นาที {minute}\n\n{score_line(info, cur)}"
@@ -778,6 +822,31 @@ def main():
     import yaml
     from autopost import load_tokens, post_photo, OUTPUT_DIR
 
+    if "--squad" in args:   # สำหรับงานบนเครื่อง: รายชื่อนักเตะมาดริดของนัด + ชื่อไฟล์ภาพที่ต้องวาง
+        eid = args[args.index("--squad") + 1] if len(args) > args.index("--squad") + 1 else (current_match() or [None])[0]
+        sm = get_json(f"{ESPN}/summary?event={eid}")
+        for r in sm.get("rosters") or []:
+            if (r.get("team") or {}).get("id") != TEAM_ID:
+                continue
+            for p in r.get("roster") or []:
+                n = (p.get("athlete") or {}).get("displayName", "")
+                pos = (p.get("position") or {}).get("abbreviation", "")
+                print(f"{'XI ' if p.get('starter') else 'sub'} {pos:4} {n} -> squad/{photo_slug(n)}.jpg")
+        return
+    if "--preview" in args:  # python live.py --preview <ภาพ.jpg> <event>  ดูการ์ดประตูก่อนวางภาพ
+        jpg, eid = args[args.index("--preview") + 1], args[args.index("--preview") + 2]
+        from PIL import Image
+        info = match_info(get_json(f"{ESPN}/summary?event={eid}"), "")
+        with open(os.path.join(BASE, "config.yaml"), encoding="utf-8") as f:
+            pg = dict(yaml.safe_load(f)["pages"][PAGE_ID], id=PAGE_ID)
+        card = make_live_card(info, "GOAL! เรอัล มาดริด", ["ชื่อคนยิง 45'", "แอสซิสต์: ชื่อ"], ("1", "0"),
+                              (255, 255, 255), pg, Image.open(jpg).convert("RGB"), "X", hero=True)
+        os.makedirs(OUTPUT_DIR, exist_ok=True)
+        out = os.path.join(OUTPUT_DIR, "preview_goal.jpg")
+        open(out, "wb").write(card)
+        print(out)
+        return
+
     if "--event" in args:
         eid, slug = args[args.index("--event") + 1], ""
     else:
@@ -807,12 +876,13 @@ def main():
     if info["completed"] and "ft_seen" not in st:
         st["ft_seen"] = datetime.now(timezone.utc).isoformat()
     ft_seen = None if test else parse_time(st["ft_seen"]) if "ft_seen" in st else None
-    posts = build_posts(summary, info, done, first_seen, ft_seen)
+    meta = {}
+    posts = build_posts(summary, info, done, first_seen, ft_seen, meta)
     if posts:   # มีอะไรจะโพสต์: ถอดชื่อที่ยังเป็นภาษาอังกฤษเป็นไทยก่อน แล้วสร้างข้อความใหม่
         before = len(names_cache())
         prepare_names(summary, info, cfg)
         if len(names_cache()) != before:
-            posts = build_posts(summary, info, done, first_seen, ft_seen)
+            posts = build_posts(summary, info, done, first_seen, ft_seen, meta)
     if len(posts) > MAX_POSTS_PER_RUN and not test:
         # ค้างเยอะ (เช่นระบบล่ม) — โพสต์เฉพาะล่าสุด ที่เหลือข้าม
         for p in posts[:-MAX_POSTS_PER_RUN]:
@@ -830,9 +900,26 @@ def main():
     if posts:
         photo, src = match_photo(summary, info, page, cfg)
         print(f"ภาพแมตช์: {src or 'ไม่พบ — ใช้การ์ดโลโก้'}")
+    now = datetime.now(timezone.utc)
+    seen = st.setdefault("seen", {})
     for key, title, lines, score, hl, cap in posts:
         print(f"\n[{key}] {title} | {' / '.join(lines)}")
-        if key == "lineup" and madrid_xi(summary):
+        g = meta.get(key)
+        if g and g["mad"]:   # ประตูมาดริด: ใช้ภาพคนยิงจาก X
+            seen.setdefault(key, now.isoformat())
+            sp, kind = scorer_photo(eid, g["goal_id"], g["scorer_en"])
+            waited = now - parse_time(seen[key])
+            if kind != "goal" and not test and helper_active(eid, now) and waited < timedelta(minutes=GOAL_WAIT_MIN):
+                print(f"  รอภาพฉลองประตูจริงจาก X ({int(waited.total_seconds() // 60)}/{GOAL_WAIT_MIN} นาที)")
+                save_state(state)
+                break   # รอประตูนี้ก่อน โพสต์ที่ตามมาจะได้ไม่ขึ้นก่อน
+            if sp is not None:
+                print(f"  ภาพคนยิงจาก X: {'ภาพฉลองประตูจริง' if kind == 'goal' else 'ภาพก่อนเตะ'} ({g['scorer_en']})")
+                card = make_live_card(info, title, lines, score, hl, page, sp, "X", hero=True)
+            else:
+                print(f"  ไม่มีภาพคนยิง ({g['scorer_en'] or '-'}) ใช้ภาพแมตช์")
+                card = make_live_card(info, title, lines, score, hl, page, photo, src)
+        elif key == "lineup" and madrid_xi(summary):
             formation, xi = madrid_xi(summary)
             card = make_lineup_card(info, formation, xi, page, photo, src)
         elif key == "fulltime" and photo is not None:

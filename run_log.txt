@@ -3,126 +3,113 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parit-wanphet-strategy) ขู่ยื่นปปช.-ศาลทุจริต มาร์คลุยต่อ กัดไม่ปล่อยเขากระโดง แจง‘T
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parit-wanphet-strategy) กางปฏิทินนิติสงคราม 4 หมุดหมายข้ามปี เขย่ารัฐบาลอนุทิน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: abisit-senate-election-reform) ปชน.-ปชป.บี้แก้กติกา รื้อระบบเลือกส.ว.-สกัดฮั้ว วงเสวนาแฉช่อ
-  รวมเป็นโพสต์เดียว (weather-pm25-dec14): สภาพอากาศวันนี้ ภาคใต้มีฝนฟ้าคะนอง-ฝนตกหนัก เตือนห + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (arteta-post-match): อาร์เตต้าปลื้มแข้งปืนคว้าชัยท่วมท้นหลังไม่ชนะใครมา + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 5/10)
-  8/10 คนร้ายซุกระเบิดแสวงเครื่องในรถจยย.พ่วง บึ้มฐานชคต.เกาะจัน จ.ปัตตานี ส่
-  8/10 จับชีพจรฝ่ายค้านหลังศึกซักฟอก
-  8/10 รุทธพลเปิดแฟ้มคดีคน ปชน. บอกฝ่ายค้านจับแพะชนแกะ ด้านโรมสวนข้อมูลไม่ตีเ
-  8/10 สภาพอากาศวันนี้ ภาคใต้มีฝนฟ้าคะนอง-ฝนตกหนัก เตือนหลายพื้นที่ฝุ่นสะสมปา
-  8/10 ใครโกหก!'ฮุน มาเนต'โต้กลับ'อนุทิน' ไม่เคยเสนอยุติUNCLOSแล้วหันมาเจรจาท
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คนร้ายซุกระเบิดแสวงเครื่องในรถจยย.พ่วง บึ้มฐานชคต.
-  ฝากระบบ X หาภาพแทน: คนร้ายซุกระเบิดแสวงเครื่องในรถจยย.พ่วง บึ้มฐานชคต.เกาะจัน จ.
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.076, 0.99, 0.169], 'main_face_x': [0.418, 0.542], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.505, 'bottom_clear': True, 'score': 8}) จับชีพจรฝ่ายค้านหลังศึกซักฟอก
-  ฝากระบบ X หาภาพแทน: จับชีพจรฝ่ายค้านหลังศึกซักฟอก
-  ฝากระบบ X หาภาพแทน: รุทธพลเปิดแฟ้มคดีคน ปชน. บอกฝ่ายค้านจับแพะชนแกะ ด้านโรมสวนข้
+  รวมเป็นโพสต์เดียว (pm25-bangkok-wfh-dec14): เช็กค่าฝุ่น PM 2.5 กรุงเทพฯ เช้านี้ เกินเกณฑ์ 11 เ + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (supachai-yingcheep-lawsuit): เคลียร์ชัด! ‘ศุภชัย’ เผยคนอื่นยังเดินหน้าฟ้อง ‘ยิ่ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (pattani-base-bombing-dec14): ลอบวางบึ้ม หน้าฐาน ชคต.เกาะจัน จ.ปัตตานี เจ้าหน้าท + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (tomorrowland-thailand-2026-dramaportal): ดรามาส่งท้าย Tomorrowland! โวย จนท.ปิดประตูเข้างาน + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (oil-price-update-dec14): ราคาน้ำมัน 14 ธันวาคม 2569 + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 5/10)
+  9/10 เช็ก 12 เขตในกทม. ค่าฝุ่น PM 2.5 สูงสุด ภาพรวมระดับ ‘สีส้ม’ เริ่มมีผลก
+  9/10 เมื่อแม่น้ำมีสารหนู คนปลายน้ำต้องจ่ายอีกเท่าไร? บันทึก 5 เดือนท้ายปี 2
+  9/10 เช็กค่าฝุ่น PM 2.5 กรุงเทพฯ เช้านี้ เกินเกณฑ์ 11 เขต ขอ WFH 14-15 ธ.ค.
+  9/10 เคลียร์ชัด! ‘ศุภชัย’ เผยคนอื่นยังเดินหน้าฟ้อง ‘ยิ่งชีพ’ ต่อ แม้ ‘อนุทิ
+  8/10 'เนทันยาฮู' ไม่ยอมแพ้! ปลุกม็อบต้านนายกฯ-รัฐบาลชุดใหม่อิสราเอล
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เช็ก 12 เขตในกทม. ค่าฝุ่น PM 2.5 สูงสุด ภาพรวมระดั
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.04, 0.04, 0.16, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เช็ก 12 เขตในกทม. ค่าฝุ่น PM 2.5 สูงสุด ภาพรวมระดั
+  ฝากระบบ X หาภาพแทน: เช็ก 12 เขตในกทม. ค่าฝุ่น PM 2.5 สูงสุด ภาพรวมระดับ ‘สีส้ม’ 
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.04, 0.16, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.98], 'face_bottom': 0.85, 'bottom_clear': False, 'score': 3}) เมื่อแม่น้ำมีสารหนู คนปลายน้ำต้องจ่ายอีกเท่าไร? บั
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.02, 0.97, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เช็กค่าฝุ่น PM 2.5 กรุงเทพฯ เช้านี้ เกินเกณฑ์ 11 เ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.038, 0.037, 0.198, 0.088], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เช็กค่าฝุ่น PM 2.5 กรุงเทพฯ เช้านี้ เกินเกณฑ์ 11 เ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.95, 0.1], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 อันดับเขตกทม. ฝ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.19, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 อันดับเขตกทม. ฝ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.88, 0.02, 0.97, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.45, 0.55], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 4}) PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 อันดับเขตกทม. ฝ
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด แทน
   ใช้ข่าวเดียวกันจาก ไทยโพสต์ แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.17, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) อุตุฯ เตือนฝนฟ้าคะนอง 30 จังหวัด ฝุ่นเกณฑ์ปานกลางถ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.98, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 7}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.01, 0.02, 0.17, 0.06], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.89, 0.02, 0.98, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.033, 0.99, 0.985], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.457, 0.548], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.99, 0.1], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.046, 0.985, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
-  ฝากระบบ X หาภาพแทน: ใครโกหก!'ฮุน มาเนต'โต้กลับ'อนุทิน' ไม่เคยเสนอยุติUNCLOSแล้วห
-  ฝากระบบ X หาภาพแทน: แคมป์ สรรวัชญ์ ยอมรับดูแลลูก หลังต้นอ้อ เปิด ดราม่า ตั้งครรภ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [903, 57, 984, 193], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.24], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เศรษฐกิจไทยโตดี แต่คนไม่รู้สึก แนะแผนรับมือของ ‘คร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.985, 0.97], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) โพลชี้ประชาชนไม่สนรถเก่าแลกใหม่ อุตฯชิ้นส่วนหนุนมอ
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: 'เนทันยาฮู' ไม่ยอมแพ้! ปลุกม็อบต้านนายกฯ-รัฐบาลชุดใหม่อิสราเ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.19, 0.46], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.98], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 6}) ‘ศิริโชค’ สวน ‘หมอเอก’ หมดมุกแจง ยันสอบ ‘BK8’ ยังไ
+  ฝากระบบ X หาภาพแทน: ‘ศิริโชค’ สวน ‘หมอเอก’ หมดมุกแจง ยันสอบ ‘BK8’ ยังไม่จบ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+
+[1] THE STANDARD: เมื่อแม่น้ำมีสารหนู คนปลายน้ำต้องจ่ายอีกเท่าไร? บันทึก 5 เดือนท้ายปี 2569 จากลุ่มน้ำกก–สาย–รวก
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1040790419080059
+  ✓ โพสต์แล้ว id=533904023765526_1020987964412975
+
+[2] ข่าวสด: PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 อันดับเขตกทม. ฝุ่นพิษพุ่งสูงสุด
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+  ตั้งเวลาโพสต์ 08:30
+  ✓ ลงสตอรี่แล้ว id=1526878852627907
+  ✓ โพสต์แล้ว id=1020988931079545
+
+[3] ไทยโพสต์: ‘ศุภชัย’ ย้ำชัดถอนฟ้อง ‘ยิ่งชีพ’ แค่ ‘อนุทิน’ คนอื่นเห็นว่าได้รับความเสียหาย ยังดำเนินคดีต่อ
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🚨 อนุทิน เตรียมถอนฟ้อง ยิ่งชีพ คดีฮั้ว สว.
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 15/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 5
+บนเพจวันนี้มีแล้ว 20/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~23 โพสต์ → รอบนี้โพสต์ 3
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho shuts the door on Thiago Pitarch leaving in January
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid vs. Osasuna: La Liga Match Highlights (12/13) - 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัลมาดริด ไล่ถล่ม โอซาซูน่า รั้งรองฝูง ลาลีกา สเปน
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด ไล่ถล่ม โอซาซูน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Un partido redondo del Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัล มาดริด 5-0 โอซาซูน่า: ราชันชุดขาวถล่มยับไม่ซ้ำหน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid Close Out 2026 at the Bernabéu With a Win
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho shuts the door on Thiago Pitarch leaving in January
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) Arrasate: “Cuando el Real Madrid huele la sangre, ya sabes l
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Full-on party at the Bernabéu! Real Madrid's stars shine as 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) El mensaje de Vinicius tras su gol ante Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid Beat Osasuna 4-0 as Mourinho Reaches 100 La Liga
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) 'The first half was difficult': Mourinho explains what chang
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัล มาดริด 5-0 โอซาซูน่า: ราชันชุดขาวถล่มยับไม่ซ้ำหน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) El 1X1 del Real Madrid ante Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid 5-0 Osasuna: Mourinho brings up century of LaLig
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid - Osasuna | Resultado, resumen y clasificación d
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gonzalez-fuertes-penalty-osasuna) Spotted: Real Madrid denied second stonewall penalty against
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid Face Osasuna as Mourinho Targets 100th League Wi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Real Madrid – Osasuna : Mourinho rebat les cartes, les compo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) How to watch Osasuna vs. Real Madrid in the U.S.: TV channel
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) What is Real Madrid’s starting XI to face Osasuna today? Why
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Osasuna threaten Mourinho with Real Madrid's favourite weapo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Un partido redondo del Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Los debates que se podría ahorrar el Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Jose Mourinho no longer wants him at Real Madrid, but who wi
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Arsenal in huge transfer boost as Vinicius Jr’s inner circle
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vini Junior advised to leave Real Madrid after Jose Mourinho
-  รวมเป็นโพสต์เดียว (mourinho-vini-peace): Mourinho asks fans to leave Vini 'in peace' after  + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-barca-sarcasm): "Barcelona are a great team": Mourinho hits back a + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-100-wins): Mourinho alcanza las 100 victorias con el Real Mad + อีก 9 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 4/10)
-  10/10 Mourinho asks fans to leave Vini 'in peace' after stunning Madrid goal
-  10/10 "Barcelona are a great team": Mourinho hits back at Osasuna player in 
-  10/10 Mourinho alcanza las 100 victorias con el Real Madrid en LaLiga
-  9/10 Arrasate: "Cuando el Real Madrid huele la sangre, ya sabes lo que pasa
-  8/10 Back after seven months: Mourinho regains an option that comes with mo
-  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.50)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) LIVE​ ดูบอลสด เรอัลมาดริด vs โอซาซูน่า วิเคราะห์บอล ลาลีกา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) ดูบอลสด เรอัลมาดริด พบ โอซาซูน่า ลา ลีกา 13 ธ.ค. | 03.00 น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid vs Osasuna: live info and stats | LALIGA EA Spor
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Real Madrid – Osasuna : Mourinho rebat les cartes, les compo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) El once del Real Madrid ante Osasuna: con Vinicius y sin Dio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) How to watch Osasuna vs. Real Madrid in the U.S.: TV channel
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) CONFIRMED lineups: Real Madrid vs Osasuna, 2026 La Liga
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) What is Real Madrid’s starting XI to face Osasuna today? Why
+  รวมเป็นโพสต์เดียว (mourinho-100-wins-record): Real Madrid put five past Osasuna as Mourinho reac + อีก 9 ข่าว
+  รวมเป็นโพสต์เดียว (player-ratings-osasuna): TOP 10 PLAYERS: Real Madrid 5–0 Osasuna + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-presser-post-osasuna): Real Madrid 5-0 Osasuna: Mourinho jokes about Viní + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (trent-mourinho-rumor): Mourinho Makes Trent Alexander-Arnold Decision Ami + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 4/10)
+  10/10 Real Madrid put five past Osasuna as Mourinho reaches 100 La Liga wins
+  9/10 TOP 10 PLAYERS: Real Madrid 5–0 Osasuna
+  9/10 Real Madrid 5-0 Osasuna: Mourinho jokes about Vinícius
+  9/10 Spotted: Real Madrid denied second stonewall penalty against Osasuna
+  9/10 Jose Mourinho shares a light-hearted moment with his ‘cousin’ after Re
   ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.63)
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [284, 627], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.648, 'bottom_clear': True, 'score': 9}) Mou bate un récord de Guardiola de casi tres lustr
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 9}) Mou bate un récord de Guardiola de casi tres lustr
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.32-0.48)
-  ฝากระบบ X หาภาพแทน: Back after seven months: Mourinho regains an option that com
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.19, 0.97], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 3}) Fernando Sanz carga duramente contra Moncayola: “N
-  ฝากระบบ X หาภาพแทน: Fernando Sanz carga duramente contra Moncayola: “No se puede
-  ฝากระบบ X หาภาพแทน: Jose Mourinho shares a light-hearted moment with his ‘cousin
-  ฝากระบบ X หาภาพแทน: "Mourinho enjoys being insulted" - Real Madrid fans baffled 
-  ฝากระบบ X หาภาพแทน: "José Mourinho has earned the full trust of everyone at Real
-  ฝากระบบ X หาภาพแทน: Real Madrid buyback clause could complicate Chelsea pursuit 
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.63)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.33-0.51)
+  ฝากระบบ X หาภาพแทน: Real Madrid 5-0 Osasuna: Mourinho jokes about Vinícius
+  ฝากระบบ X หาภาพแทน: Spotted: Real Madrid denied second stonewall penalty against
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.213, 0.978], 'face_bottom': 0.949, 'bottom_clear': False, 'score': 3}) Fernando Sanz carga duramente contra Moncayola: “N
   ฝากระบบ X หาภาพแทน: How Mourinho convinced Valverde to embrace Real Madrid’s rig
-  ฝากระบบ X หาภาพแทน: Jose Mourinho no longer wants him at Real Madrid, but who wi
-  ฝากระบบ X หาภาพแทน: Mourinho Makes Trent Alexander-Arnold Decision Amid Liverpoo
-  ฝากระบบ X หาภาพแทน: Unusual Jose Mourinho U-turn has created ‘unsustainable’ Tre
-  ฝากระบบ X หาภาพแทน: Jose Mourinho makes surprise Trent Alexander-Arnold transfer
-  ฝากระบบ X หาภาพแทน: Mourinho becomes the most influential voice at Real Madrid -
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.60-0.80)
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.47, 0.72], 'head_cut': False, 'collage': True, 'people_x': [0.13, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 3}) Man Utd decision on Jobe Bellingham transfer reach
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.75)
   ฝากระบบ X หาภาพแทน: Arteta praises Arsenal's response to Real Madrid defeat
-  ฝากระบบ X หาภาพแทน: Mourinho could miss Deportivo La Coruña clash
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.98], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) Los debates que se podría ahorrar el Madrid
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.25, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.85], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 8}) Los debates que se podría ahorrar el Madrid
-ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 5 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Mourinho Makes Trent Alexander-Arnold Decision Amid Liverpoo
+  ฝากระบบ X หาภาพแทน: Bayern Munich striker Harry Kane opens up about Jose Mourinh
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] Mundo Deportivo: Mourinho: "Es tiempo de dejar en paz a Vinicius; no tiene líos en el campo"
+[1] Marca: Mou bate un récord de Guardiola de casi tres lustros
   (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚽️ GOAOOOL!! วินิซิอุส จูเนียร์ 77'
+  ✓ ลงสตอรี่แล้ว id=1624802556329255
+  ✓ โพสต์แล้ว id=498481313357999_122212807718769030
 
-[2] Marca: José Mourinho: "¿Ganar la Liga? El Barça es un gran equipo, y eso no tiene nada que ver con el resto"
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🏆 จบเกม: มาดริดชนะ!
-
-[3] Mundo Deportivo: Arrasate: "Cuando el Real Madrid huele la sangre, ya sabes lo que pasa"
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ ลงสตอรี่แล้ว id=1825337778740839
-  ✓ โพสต์แล้ว id=498481313357999_122212799378769030
-
-[4] Mundo Deportivo: El madridismo pide 'un' Vinicius por Navidad
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚽️ GOAOOOL!! วินิซิอุส จูเนียร์ 77'
-
-[5] TEAMtalk: Man Utd decision on Jobe Bellingham transfer reached as three rivals push them
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AgnXVnXgXVfAyDEzStUw9b)
-  ตั้งเวลาโพสต์ 07:31
-  ✓ ลงสตอรี่แล้ว id=3096844110659202
-  ✓ โพสต์แล้ว id=498481313357999_122212799882769030
+[2] Managing Madrid: TOP 10 PLAYERS: Real Madrid 5–0 Osasuna
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚽️ GOAOOOL!! อาร์ดา กูแลร์ 69'

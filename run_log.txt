@@ -3,105 +3,126 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  รวมเป็นโพสต์เดียว (sanwatch-pregnant-drama): แคมป์ สรรวัชญ์ ยอมรับดูแลลูก หลังต้นอ้อ เปิด ดราม่ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mancu-palace-match): คริสตัล พาเลซ เปิดรังเฉือนชนะ แมนฯ ยูไนเต็ด แต่ผีแ + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 5/10)
-  9/10 ขู่ยื่นปปช.-ศาลทุจริต มาร์คลุยต่อ กัดไม่ปล่อยเขากระโดง แจง‘TH-AI Pass’
-  9/10 เหนืออากาศเย็นถึงหนาวมีหมอกตอนเช้า หลายพื้นที่ฝุ่น-ควันสะสมค่อนข้างมาก
-  9/10 ปชน.-ปชป.บี้แก้กติกา รื้อระบบเลือกส.ว.-สกัดฮั้ว วงเสวนาแฉช่องโหว่เพียบ
-  8/10 'นายกฯ' มั่นใจ พรรคร่วมลงมติทิศทางเดียวกัน ไม่ต้องประสาน พท.-กธ.
-  8/10 แคมป์ สรรวัชญ์ ยอมรับดูแลลูก หลังต้นอ้อ เปิด ดราม่า ตั้งครรภ์ใกล้คลอด
-  ฝากระบบ X หาภาพแทน: ขู่ยื่นปปช.-ศาลทุจริต มาร์คลุยต่อ กัดไม่ปล่อยเขากระโดง แจง‘T
-  ฝากระบบ X หาภาพแทน: เหนืออากาศเย็นถึงหนาวมีหมอกตอนเช้า หลายพื้นที่ฝุ่น-ควันสะสมค
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [862, 58, 984, 118], 'main_face_x': [367, 528], 'head_cut': False, 'collage': False, 'people_x': [212, 627], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 8}) ปชน.-ปชป.บี้แก้กติกา รื้อระบบเลือกส.ว.-สกัดฮั้ว วง
-  ฝากระบบ X หาภาพแทน: ปชน.-ปชป.บี้แก้กติกา รื้อระบบเลือกส.ว.-สกัดฮั้ว วงเสวนาแฉช่อ
-  ฝากระบบ X หาภาพแทน: 'นายกฯ' มั่นใจ พรรคร่วมลงมติทิศทางเดียวกัน ไม่ต้องประสาน พท.
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parit-wanphet-strategy) ขู่ยื่นปปช.-ศาลทุจริต มาร์คลุยต่อ กัดไม่ปล่อยเขากระโดง แจง‘T
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: parit-wanphet-strategy) กางปฏิทินนิติสงคราม 4 หมุดหมายข้ามปี เขย่ารัฐบาลอนุทิน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: abisit-senate-election-reform) ปชน.-ปชป.บี้แก้กติกา รื้อระบบเลือกส.ว.-สกัดฮั้ว วงเสวนาแฉช่อ
+  รวมเป็นโพสต์เดียว (weather-pm25-dec14): สภาพอากาศวันนี้ ภาคใต้มีฝนฟ้าคะนอง-ฝนตกหนัก เตือนห + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (arteta-post-match): อาร์เตต้าปลื้มแข้งปืนคว้าชัยท่วมท้นหลังไม่ชนะใครมา + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 5/10)
+  8/10 คนร้ายซุกระเบิดแสวงเครื่องในรถจยย.พ่วง บึ้มฐานชคต.เกาะจัน จ.ปัตตานี ส่
+  8/10 จับชีพจรฝ่ายค้านหลังศึกซักฟอก
+  8/10 รุทธพลเปิดแฟ้มคดีคน ปชน. บอกฝ่ายค้านจับแพะชนแกะ ด้านโรมสวนข้อมูลไม่ตีเ
+  8/10 สภาพอากาศวันนี้ ภาคใต้มีฝนฟ้าคะนอง-ฝนตกหนัก เตือนหลายพื้นที่ฝุ่นสะสมปา
+  8/10 ใครโกหก!'ฮุน มาเนต'โต้กลับ'อนุทิน' ไม่เคยเสนอยุติUNCLOSแล้วหันมาเจรจาท
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คนร้ายซุกระเบิดแสวงเครื่องในรถจยย.พ่วง บึ้มฐานชคต.
+  ฝากระบบ X หาภาพแทน: คนร้ายซุกระเบิดแสวงเครื่องในรถจยย.พ่วง บึ้มฐานชคต.เกาะจัน จ.
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.076, 0.99, 0.169], 'main_face_x': [0.418, 0.542], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.505, 'bottom_clear': True, 'score': 8}) จับชีพจรฝ่ายค้านหลังศึกซักฟอก
+  ฝากระบบ X หาภาพแทน: จับชีพจรฝ่ายค้านหลังศึกซักฟอก
+  ฝากระบบ X หาภาพแทน: รุทธพลเปิดแฟ้มคดีคน ปชน. บอกฝ่ายค้านจับแพะชนแกะ ด้านโรมสวนข้
+  ใช้ข่าวเดียวกันจาก ไทยโพสต์ แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.17, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) อุตุฯ เตือนฝนฟ้าคะนอง 30 จังหวัด ฝุ่นเกณฑ์ปานกลางถ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.98, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 7}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.01, 0.02, 0.17, 0.06], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.89, 0.02, 0.98, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.033, 0.99, 0.985], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.457, 0.548], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.99, 0.1], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.046, 0.985, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 27 จังหวัด เตือน
+  ฝากระบบ X หาภาพแทน: ใครโกหก!'ฮุน มาเนต'โต้กลับ'อนุทิน' ไม่เคยเสนอยุติUNCLOSแล้วห
   ฝากระบบ X หาภาพแทน: แคมป์ สรรวัชญ์ ยอมรับดูแลลูก หลังต้นอ้อ เปิด ดราม่า ตั้งครรภ
-  ฝากระบบ X หาภาพแทน: กางปฏิทินนิติสงคราม 4 หมุดหมายข้ามปี เขย่ารัฐบาลอนุทิน
-  ฝากระบบ X หาภาพแทน: เดลินิวส์ 14 ธ.ค.ตกรางวัลใหญ่กล้าธรรม ดึงร่วมรัฐบาล ลุ้นปรับ
-  ฝากระบบ X หาภาพแทน: จ๋าย ไททศมิตร โพสต์ลั่น “น้ำตาจะไหล ซึ้งความพยายาม” หลังเห็น
-  ฝากระบบ X หาภาพแทน: 📣 ดราม่าสนั่นโซเชียล! กลุ่มผู้เผยแผ่ความเชื่อทำคอนเทนต์รุกหน
-  ฝากระบบ X หาภาพแทน: 3สูตร'ค่ายเขียว'ร่วมรัฐบาล
-  ฝากระบบ X หาภาพแทน: ทนทายตั้ม แฉย้อนคำพูดหมอปลา! เผยแผ่นหนังเทียมแผ่นละ 85,000 บ
-  ฝากระบบ X หาภาพแทน: หัวร้อน! โจ๋ 15 ชักมีดทำร้ายหนุ่ม 16 ยกมือไหว้ขอโทษยังไม่หยุ
-  ฝากระบบ X หาภาพแทน: ไขปมใครฆ่า"ปัญจา" จับพิรุธผัวโยนความผิดให้พี่ชาย จับผัวตรวจพ
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [903, 57, 984, 193], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.24], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เศรษฐกิจไทยโตดี แต่คนไม่รู้สึก แนะแผนรับมือของ ‘คร
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.985, 0.97], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) โพลชี้ประชาชนไม่สนรถเก่าแลกใหม่ อุตฯชิ้นส่วนหนุนมอ
+ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 13/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 4
+บนเพจวันนี้มีแล้ว 15/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 5
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) José Mourinho: "¿Ganar la Liga? El Barça es un gran equipo, 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Full-on party at the Bernabéu! Real Madrid's stars shine as 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) El mensaje de Vinicius tras su gol ante Osasuna
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) Mourinho: "Es tiempo de dejar en paz a Vinicius; no tiene lí
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid Beat Osasuna 4-0 as Mourinho Reaches 100 La Liga
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-defends-vinicius) 'There was a reaction that I didn't like': Mourinho defends 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Resumen y goles del Real Madrid vs. Osasuna, jornada 16 de L
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัล มาดริด 5-0 โอซาซูน่า: ราชันชุดขาวถล่มยับไม่ซ้ำหน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid 5-0 Osasuna: Mourinho brings up century of LaLig
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho shuts the door on Thiago Pitarch leaving in January
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid vs. Osasuna: La Liga Match Highlights (12/13) - 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด ไล่ถล่ม โอซาซูน
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Un partido redondo del Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Full-on party at the Bernabéu! Real Madrid's stars shine as 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) El mensaje de Vinicius tras su gol ante Osasuna
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid Beat Osasuna 4-0 as Mourinho Reaches 100 La Liga
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) 'The first half was difficult': Mourinho explains what chang
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัล มาดริด 5-0 โอซาซูน่า: ราชันชุดขาวถล่มยับไม่ซ้ำหน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) El 1X1 del Real Madrid ante Osasuna
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid 5-0 Osasuna: Mourinho brings up century of LaLig
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid - Osasuna | Resultado, resumen y clasificación d
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: gonzalez-fuertes-penalty-osasuna) Spotted: Real Madrid denied second stonewall penalty against
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) "Mourinho enjoys being insulted" - Real Madrid fans baffled 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Real Madrid Face Osasuna as Mourinho Targets 100th League Wi
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Real Madrid – Osasuna : Mourinho rebat les cartes, les compo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) El once del Real Madrid ante Osasuna: con Vinicius y sin Dio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) CONFIRMED lineups: Real Madrid vs Osasuna, 2026 La Liga
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) How to watch Osasuna vs. Real Madrid in the U.S.: TV channel
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) What is Real Madrid’s starting XI to face Osasuna today? Why
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) Osasuna threaten Mourinho with Real Madrid's favourite weapo
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Arsenal in huge transfer boost as Vinicius Jr’s inner circle
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vini-arsenal-transfer-rumor) Vini Junior advised to leave Real Madrid after Jose Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) What is Real Madrid’s starting XI to face Osasuna today? Why
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kroos-mourinho-vinicius-analysis) 'It's something they couldn't do in the past' - Real Madrid 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: lineup-madrid-osasuna) Line up Real Madrid vs Osasuna, LALIGA EA Sports 2026/2027
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid Face Osasuna as Mourinho Fights to Save Title Ho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Real Madrid Face Osasuna as Mourinho Targets 100th League Wi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Mourinho ready to smash Guardiola's record as Real Madrid ta
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Osasuna threaten Mourinho with Real Madrid's favourite weapo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-osasuna) Jose Mourinho Has One Final Chance to Break Pep Guardiola Re
-  รวมเป็นโพสต์เดียว (mourinho-100-wins-osasuna): Mourinho: “100 wins in 131 games? I could’ve done  + อีก 6 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-trust-madrid): "José Mourinho has earned the full trust of everyo + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-valverde-position): How Mourinho convinced Valverde to embrace Real Ma + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-trent-alexander-arnold): Mourinho Makes Trent Alexander-Arnold Decision Ami + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-vini-peace): Mourinho asks fans to leave Vini 'in peace' after  + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-barca-sarcasm): "Barcelona are a great team": Mourinho hits back a + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-100-wins): Mourinho alcanza las 100 victorias con el Real Mad + อีก 9 ข่าว
 คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Mourinho: “100 wins in 131 games? I could’ve done better”
-  9/10 'The first half was difficult': Mourinho explains what changed after R
-  8/10 Mourinho le cierra la puerta a Thiago Pitarch: "Si viene a hablar conm
+  10/10 Mourinho asks fans to leave Vini 'in peace' after stunning Madrid goal
+  10/10 "Barcelona are a great team": Mourinho hits back at Osasuna player in 
+  10/10 Mourinho alcanza las 100 victorias con el Real Madrid en LaLiga
+  9/10 Arrasate: "Cuando el Real Madrid huele la sangre, ya sabes lo que pasa
   8/10 Back after seven months: Mourinho regains an option that comes with mo
-  8/10 Arrasate: “Cuando el Real Madrid huele la sangre, ya sabes lo que pasa
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.50)
   ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.99], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9}) Mou bate un récord de Guardiola de casi tres lustr
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.98], 'face_bottom': 0.68, 'bottom_clear': True, 'score': 8}) Mou bate un récord de Guardiola de casi tres lustr
-  ฝากระบบ X หาภาพแทน: 'The first half was difficult': Mourinho explains what chang
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.52)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.63)
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [284, 627], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.648, 'bottom_clear': True, 'score': 9}) Mou bate un récord de Guardiola de casi tres lustr
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 9}) Mou bate un récord de Guardiola de casi tres lustr
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.32-0.48)
   ฝากระบบ X หาภาพแทน: Back after seven months: Mourinho regains an option that com
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.87], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) Arrasate: “Cuando el Real Madrid huele la sangre, 
-  ฝากระบบ X หาภาพแทน: Arrasate: “Cuando el Real Madrid huele la sangre, ya sabes l
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.53-0.62)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.60-0.80)
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.85], 'face_bottom': 0.65, 'bottom_clear': False, 'score': 8}) El 1X1 del Real Madrid ante Osasuna
-  ฝากระบบ X หาภาพแทน: El 1X1 del Real Madrid ante Osasuna
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.84], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.99], 'face_bottom': 0.58, 'bottom_clear': False, 'score': 6}) Los debates que se podría ahorrar el Madrid
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.85], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) Los debates que se podría ahorrar el Madrid
-  ฝากระบบ X หาภาพแทน: Los debates que se podría ahorrar el Madrid
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.19, 0.97], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 3}) Fernando Sanz carga duramente contra Moncayola: “N
   ฝากระบบ X หาภาพแทน: Fernando Sanz carga duramente contra Moncayola: “No se puede
-  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Jose Mourinho shares a light-hearted moment with his ‘cousin
+  ฝากระบบ X หาภาพแทน: "Mourinho enjoys being insulted" - Real Madrid fans baffled 
+  ฝากระบบ X หาภาพแทน: "José Mourinho has earned the full trust of everyone at Real
+  ฝากระบบ X หาภาพแทน: Real Madrid buyback clause could complicate Chelsea pursuit 
+  ฝากระบบ X หาภาพแทน: How Mourinho convinced Valverde to embrace Real Madrid’s rig
+  ฝากระบบ X หาภาพแทน: Jose Mourinho no longer wants him at Real Madrid, but who wi
+  ฝากระบบ X หาภาพแทน: Mourinho Makes Trent Alexander-Arnold Decision Amid Liverpoo
+  ฝากระบบ X หาภาพแทน: Unusual Jose Mourinho U-turn has created ‘unsustainable’ Tre
+  ฝากระบบ X หาภาพแทน: Jose Mourinho makes surprise Trent Alexander-Arnold transfer
+  ฝากระบบ X หาภาพแทน: Mourinho becomes the most influential voice at Real Madrid -
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.60-0.80)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.47, 0.72], 'head_cut': False, 'collage': True, 'people_x': [0.13, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 3}) Man Utd decision on Jobe Bellingham transfer reach
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.75)
+  ฝากระบบ X หาภาพแทน: Arteta praises Arsenal's response to Real Madrid defeat
+  ฝากระบบ X หาภาพแทน: Mourinho could miss Deportivo La Coruña clash
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.98], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) Los debates que se podría ahorrar el Madrid
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.25, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.85], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 8}) Los debates que se podría ahorrar el Madrid
+ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 5 (สำรอง 0)
 
-[1] Marca: Mourinho le cierra la puerta a Thiago Pitarch: "Si viene a hablar conmigo, le digo que no"
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1095804456850281
-  ✓ โพสต์แล้ว id=498481313357999_122212794368769030
-
-[2] Mundo Deportivo: Así queda la clasificación de LaLiga tras el triunfo del Real Madrid ante Osasuna
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 06:30
-  ✓ ลงสตอรี่แล้ว id=4180965718863221
-  ✓ โพสต์แล้ว id=122212794512769030
-
-[3] Mundo Deportivo: El madridismo pide 'un' Vinicius por Navidad
+[1] Mundo Deportivo: Mourinho: "Es tiempo de dejar en paz a Vinicius; no tiene líos en el campo"
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
   ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚽️ GOAOOOL!! วินิซิอุส จูเนียร์ 77'
+
+[2] Marca: José Mourinho: "¿Ganar la Liga? El Barça es un gran equipo, y eso no tiene nada que ver con el resto"
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🏆 จบเกม: มาดริดชนะ!
+
+[3] Mundo Deportivo: Arrasate: "Cuando el Real Madrid huele la sangre, ya sabes lo que pasa"
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✓ ลงสตอรี่แล้ว id=1825337778740839
+  ✓ โพสต์แล้ว id=498481313357999_122212799378769030
+
+[4] Mundo Deportivo: El madridismo pide 'un' Vinicius por Navidad
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚽️ GOAOOOL!! วินิซิอุส จูเนียร์ 77'
+
+[5] TEAMtalk: Man Utd decision on Jobe Bellingham transfer reached as three rivals push them
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AgnXVnXgXVfAyDEzStUw9b)
+  ตั้งเวลาโพสต์ 07:31
+  ✓ ลงสตอรี่แล้ว id=3096844110659202
+  ✓ โพสต์แล้ว id=498481313357999_122212799882769030

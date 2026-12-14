@@ -573,12 +573,20 @@
 "498481313357999|https://www.managingmadrid.com/?p=116713",
 "498481313357999|https://www.marca.com/futbol/real-madrid/opinion/2026/12/14/partido-redondo-real-madrid.html",
 "498481313357999|https://www.marca.com/en/football/spanish-football/2026/12/13/full-on-party-at-the-bernabeu-real-madrid-s-stars-shine-as-they-crush-osasuna-at-home.html",
-"533904023765526|https://www.khaosod.co.th/?p=10502469"
+"533904023765526|https://www.khaosod.co.th/?p=10502469",
+"533904023765526|https://www.matichon.co.th/?p=6013613",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6437799",
+"533904023765526|https://www.thaipost.net/?p=1128075",
+"533904023765526|https://www.matichon.co.th/?p=6013651",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6437616",
+"533904023765526|CBMiX0FVX3lxTE9RUGI5c0N2RmFoaHpsNjRIYzIycTBtc05HeVpMVWVuVHNaTzhYdThMV21sTkF1d3JoRTJZZnFzWTAyLVh4NXpTOFY4ZnE1d3c1RVJXNG55cC1HV3VzQlJr",
+"533904023765526|https://www.matichon.co.th/?p=6013657",
+"498481313357999|https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more"
 ],
 "daily": {
 "2026-12-14": {
-"498481313357999": 10,
-"533904023765526": 8
+"498481313357999": 11,
+"533904023765526": 11
 }
 },
 "stories": {
@@ -630,6 +638,14 @@
 "myanmar-nominee-raids": {
 "ts": 1797218382.7544568,
 "title": "บุกจับนายทุนเมียนมา overstay ใช้คนไทยถือหุ้นบังหน้า เปิดโรงแรม ทัวร์ ร้านอาหาร"
+},
+"china-earthquake-casualty": {
+"ts": 1797236579.8059638,
+"title": "ยอดผู้เสียชีวิตจากแผ่นดินไหวในจีน 61 ราย บาดเจ็บ 121 คน"
+},
+"pai-vs-sai-scott-lawsuit": {
+"ts": 1797236646.6963966,
+"title": "‘พาย สก๊อต’ ฟ้อง ‘ทราย สก๊อต’ หลังดราม่ายืดเยื้อ ขอพิสูจน์ความบริสุทธิ์ เพื่อปกป้องครอบครัว"
 }
 },
 "498481313357999": {

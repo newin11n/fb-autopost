@@ -627,6 +627,10 @@ def transliterate(names, cfg):
     prompt = (
         "ถอดชื่อเฉพาะด้านฟุตบอลต่อไปนี้เป็นภาษาไทย แบบที่สื่อกีฬาไทย (สยามกีฬา, Goal Thailand) ใช้กันจริง\n"
         "- ชื่อคนให้ถอดตามเสียงภาษาต้นทางของคนนั้น (สเปน/ฝรั่งเศส/โปรตุเกส ฯลฯ) ถ้าให้มาแค่นามสกุลก็ถอดแค่นามสกุล\n"
+        "- สเปน: J และ G หน้า e/i = ฆ (Jorge=ฆอร์เก้, Gimenez=ฆิเมเนซ), LL = ย (Casillas=กาซิยาส), V = บ (Valverde=บัลเบร์เด้), "
+        "Z/C หน้า e/i = ซ, ñ = ญ, ตัวท้าย -o/-e ใส่ไม้โท (Carlos Espi=การ์ลอส เอสปี, Federico=เฟเดริโก้)\n"
+        "- โปรตุเกส: -ão = -เอา, lh = ญ, nh = ญ (Militão=มิลิเตา, Vinícius=วินิซิอุส) ฝรั่งเศส: ตามเสียงฝรั่งเศส (Mbappé=เอ็มบัปเป้, Camavinga=กามาวิงก้า)\n"
+        "- ใช้ตัวอักษรไทยเท่านั้น ห้ามมีอักษรภาษาอื่นปน\n"
         "- ห้ามแปลความหมาย ห้ามเติมคำอื่น\n"
         "- ถ้าเป็นชื่อสื่อ แบรนด์ หรือตัวย่อ ให้ตอบเป็นภาษาอังกฤษเดิม\n"
         'ตอบเป็น JSON object เท่านั้น {"ชื่ออังกฤษ": "ชื่อไทย", ...}\n\n' + "\n".join(sorted(names)))
@@ -639,7 +643,8 @@ def transliterate(names, cfg):
     cache = _cache()
     for en, th in got.items():
         th = " ".join(str(th or "").split())
-        if en in names and th and len(th) <= 60 and re.search(r"[\u0E00-\u0E7F]", th):
+        if en in names and th and len(th) <= 60 and re.search(r"[\u0E00-\u0E7F]", th) \
+                and re.fullmatch(r"[\u0E00-\u0E7F0-9 \-.'’()]+", th):   # ไทยล้วน กันอักษรเกาหลี/ฮีบรูหลุดมา
             cache[en] = th
     with open(NAMES_CACHE, "w", encoding="utf-8") as f:
         json.dump(cache, f, ensure_ascii=False, indent=1, sort_keys=True)

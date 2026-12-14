@@ -2,117 +2,119 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 33/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 37/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: factory-fire-chachoengsao) คพ. เฝ้าระวังผลกระทบสิ่งแวดล้อม เหตุเพลิงไหม้โรงงานสารเคมี จ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: factory-fire-chachoengsao) คพ. เฝ้าระวัง เหตุเพลิงไหม้ โรงงานสารเคมีแปดริ้ว หลังพบ VOCs
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jomphlang-dsi) "ดีเอสไอ" เผยผลสืบสวนมูลนิธิ "กันจอมพลัง ช่วยสู้" พบพิรุธและ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-pray-temple) “อนุทิน” ถอนฟ้อง “ยิ่งชีพ” ชี้ฝ่ายค้านอภิปรายแล้ว 4 วัน | เข
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: wannor-prachachat-meeting) ‘วันนอร์’ ให้จับตาประชุมพรรคประชาชาติ พรุ่งนี้ ถกปม ‘ทวี-กมล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-pray-temple) นายกฯคุย "วันนอร์" สยบร้าว ปช.คดียิง สส.กมลศักดิ์ | เข้มข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-pray-temple) "นายกฯ" หยอกสื่อ จะพิจารณา กล้าธรรมร่วม รบ.ใน 7 วัน จ-อา. | 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: anutin-pray-temple) นายกฯ ชี้ ถอนฟ้อง ‘ยิ่งชีพ’ คดีหมิ่นประมาท เหตุรัฐบาลชี้แจงข
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jomphlang-dsi) ด่วน! "กัน จอมพลัง"โดนสอบเดี่ยว DSI ฮึ่มห้ามทนายเข้า แห่ซูมส
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-bangkok-wfh-dec14) ฝุ่น PM2.5 วันนี้ 17 จว.เกินเกณฑ์ เตือน 3 ภาค ฝุ่นจ่อเพิ่มสั
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-22) ปลดล็อกกม. 44 เรื่อง ‘เอกนิติ’ เปิดแผน กรอ.ปักธงปี73 ดัน GDP
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-22) ‘เอกนิติ’ ตั้งเป้า ภายปีใน 73 เศรษฐกิจไทยต้องเติบโตขึ้นติด 2
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) คุณโนว ชี้แจงภาพคู่ ฤทธิ์ สามี เนย วรัฐฐา ยันสนิทนานช่วยโปรโ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) 📣 ล่าสุด "คุณโนว" โร่โพสต์ชี้แจงปมภาพคู่ "ฤทธิ์" สามี "เนย ว
-  รวมเป็นโพสต์เดียว (anutin-prachachat-meeting): นายกฯ เผย คุย ‘วันนอร์ – ซูการ์โน – สุไลมาน’ ยัน ‘ + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 5/10)
-  8/10 นายกฯ เผย คุย ‘วันนอร์ – ซูการ์โน – สุไลมาน’ ยัน ‘ประชาชาติ’ ยังเป็นพร
-  8/10 'Tomorrowland Thailand 2026' เงินสะพัด 5 พันล้าน ประกาศจัดต่อปีที่ 2 เ
-  8/10 ศาลโตเกียวสั่งประหาร ลูฟี่ หัวหน้าแก๊งปล้นข้ามชาติสั่งการจากฟิลิปปินส์
-  7/10 สลด!พบศพหนุ่มดับปริศนาถูกฆ่ายัดท้ายรถ จอดทิ้งในคอนโด แม่รู้ข่าวแทบล้ม 
-  7/10 ฟื้นสัมพันธ์'ไทย' วัดใจ'ฮุนเซน' นับหนึ่ง'สมรภูมิเลือกตั้งกัมพูชา'
-  ฝากระบบ X หาภาพแทน: นายกฯ เผย คุย ‘วันนอร์ – ซูการ์โน – สุไลมาน’ ยัน ‘ประชาชาติ’
-  ฝากระบบ X หาภาพแทน: 'Tomorrowland Thailand 2026' เงินสะพัด 5 พันล้าน ประกาศจัดต่
-  ฝากระบบ X หาภาพแทน: ศาลโตเกียวสั่งประหาร ลูฟี่ หัวหน้าแก๊งปล้นข้ามชาติสั่งการจาก
-  ฝากระบบ X หาภาพแทน: สลด!พบศพหนุ่มดับปริศนาถูกฆ่ายัดท้ายรถ จอดทิ้งในคอนโด แม่รู้ข
-  ฝากระบบ X หาภาพแทน: ฟื้นสัมพันธ์'ไทย' วัดใจ'ฮุนเซน' นับหนึ่ง'สมรภูมิเลือกตั้งกัม
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 0.42, 0.963, 0.85], 'main_face_x': [0.117, 0.224], 'head_cut': False, 'collage': True, 'people_x': [0.033, 0.505], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) สืบบุปผาราม รวบลูกจ้างเมียนมา ย่องเปิดเซฟนายจ้างกว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: factory-fire-chachoengsao) พบสารอินทรีย์ระเหยง่ายระดับสูง ในน้ำข้างจุดไหม้โรงงานสารเคมี
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: wannor-prachachat-meeting) “อนุทิน” เรียก “วันนอร์” หารือตึกไทยคู่ฟ้า ปัดเคลียร์ใจปม สส
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) รวบ 2 เมียนมา ลูกจ้างแสบงัดตู้เซฟนายจ้าง กวาดเงินสดกว่า 3 ล้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) สืบบุปผาราม รวบลูกจ้างเมียนมา ย่องเปิดเซฟนายจ้างกวาดเงินกว่า
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) คุณโนว ชี้แจงภาพคู่ ฤทธิ์ สามี เนย วรัฐฐา ยันสนิทนานช่วยโปรโ
+  รวมเป็นโพสต์เดียว (suan-tod-car-trunk): สลดพบร่าง หนุ่ม LGBT นอนเสียชีวิตปริศนากระโปรงท้าย + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (thanaporn-tomorrowland): ‘ธนพร’ ฉะพวกชุบมือเปิบเคลม Tomorrowland เปิดชื่อคน + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 5/10)
+  9/10 จับตา "นิติสงคราม" เขย่ารัฐบาลสีน้ำเงิน? | เข้มข่าวค่ำ Spotlight | 14 
+  9/10 ผลตรวจล่าสุด 4 พื้นที่ จ.ปราจีนบุรี ตอกย้ำ การปนเปื้อนในแหล่งอาหาร I ต
+  8/10 'สวนดุสิตโพล'ชี้ ประชาชนเทคะแนน 'ศุภจี' แจงศึกซักฟอกดีสุด 30.10%
+  8/10 นครพนมรวบ 4 ผู้ต้องหาขนไอซ์ 442 กก. ริมโขง พบอดีตทหารนอกรีตคุมกัน
+  8/10 สลดพบร่าง หนุ่ม LGBT นอนเสียชีวิตปริศนากระโปรงท้ายรถเก๋ง ตร.เร่งคลี่ปม
+  ฝากระบบ X หาภาพแทน: จับตา "นิติสงคราม" เขย่ารัฐบาลสีน้ำเงิน? | เข้มข่าวค่ำ Spotl
+  ฝากระบบ X หาภาพแทน: 'สวนดุสิตโพล'ชี้ ประชาชนเทคะแนน 'ศุภจี' แจงศึกซักฟอกดีสุด 30
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.05, 0.97, 0.16], 'main_face_x': [0.22, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.01, 1.0], 'face_bottom': 0.46, 'bottom_clear': False, 'score': 4}) นครพนมรวบ 4 ผู้ต้องหาขนไอซ์ 442 กก. ริมโขง พบอดีตท
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.648, 0.832], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.947], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) นครพนมรวบ 4 ผู้ต้องหาขนไอซ์ 442 กก. ริมโขง พบอดีตท
   ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ฝากระบบ X หาภาพแทน: "ศักดา" เผย กธ. มีลุ้นร่วมรัฐบาล จับตา รมว.หลุดตำแหน่ง | เข้
+  ฝากระบบ X หาภาพแทน: สส.ภูมิใจไทย แถลงโต้ "สส.กังฟู" ปมอภิปรายพาดพิงทหาร | เข้มข่
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.02, 0.16, 0.12], 'main_face_x': [0.41, 0.69], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.95], 'face_bottom': 0.9, 'bottom_clear': False, 'score': 6}) ธนพรเปิดเบื้องหลัง Tomorrowland 2026 เผยบทบาทณัฏฐพ
   ฝากระบบ X หาภาพแทน: ‘ธนพร’ ฉะพวกชุบมือเปิบเคลม Tomorrowland เปิดชื่อคนทุ่มทุนอยู
-  ฝากระบบ X หาภาพแทน: ผลตรวจล่าสุด 4 พื้นที่ จ.ปราจีนบุรี ตอกย้ำ การปนเปื้อนในแหล่
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ธนพรเปิดเบื้องหลัง Tomorrowland 2026 เผยบทบาทณัฏฐพล-ครอบครัว
-  ฝากระบบ X หาภาพแทน: 15 วัน ‘น้ำฝน’ ถูกพาตัวขึ้นซาเล้ง ตำรวจบ้อท่า กระทั่งพบเป็นศ
-  ฝากระบบ X หาภาพแทน: "ธนพร" เปิดเบื้องหลังความสำเร็จ Tomorrowland Thailand 2026
-  ฝากระบบ X หาภาพแทน: รวบแล้วชายวัย 49 ตระเวนฉีดน้ำยาลอกสีใส่รถชาวบ้าน อ้างโมโหรถจ
-  ฝากระบบ X หาภาพแทน: เก๋งคลั่งซิ่งไล่ชนคนในงานบวชเจ็บ 4 เด็ก 12 โดนด้วย | 14 ธ.ค.
-  ข้ามภาพ (ภาพไม่สวย/ไม่ชัด: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.91, 0.07, 0.97, 0.19], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) แฮกเกอร์ใช้เอไอเจาะระบบรัฐบาลสหรัฐ เกือบ 80 หน่วยง
-  ฝากระบบ X หาภาพแทน: แฮกเกอร์ใช้เอไอเจาะระบบรัฐบาลสหรัฐ เกือบ 80 หน่วยงานรวมถึงนา
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 23 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.69, 0.985, 0.98], 'main_face_x': [0.18, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) คณะกรรมาธิการประนอม UNCLOS ลงพื้นที่สำรวจไทย-กัมพู
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.47], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.91], 'face_bottom': 0.68, 'bottom_clear': True, 'score': 8}) คณะกรรมาธิการประนอม UNCLOS ลงพื้นที่สำรวจไทย-กัมพู
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 25 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] เดลินิวส์: สืบบุปผาราม รวบลูกจ้างเมียนมา ย่องเปิดเซฟนายจ้างกวาดเงินกว่า 3 ล้านบาท
+[1] เดลินิวส์: นครพนมรวบ 4 ผู้ต้องหาขนไอซ์ 442 กก. ริมโขง พบอดีตทหารนอกรีตคุมกัน
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
   (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ ลงสตอรี่แล้ว id=2217416252143019
-  ✓ โพสต์แล้ว id=533904023765526_1021574507687654
+  ✓ ลงสตอรี่แล้ว id=1059132193891670
+  ✓ โพสต์แล้ว id=533904023765526_1021631954348576
 
-[2] ไทยโพสต์: ยึดยาบ้า 4.8 ล้านเม็ดที่เชียงใหม่ กระบะแหกด่านหนีไม่รอด ชนต้นไม้พัง!
-  ตั้งเวลาโพสต์ 21:30
-  ✓ ลงสตอรี่แล้ว id=1165706315831024
-  ✓ โพสต์แล้ว id=1021574774354294
+[2] ข่าวสด: สลดพบร่าง หนุ่ม LGBT นอนเสียชีวิตปริศนากระโปรงท้ายรถเก๋ง ตร.เร่งคลี่ปมหาสาเหตุ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ตั้งเวลาโพสต์ 22:30
+  ✓ ลงสตอรี่แล้ว id=1633349704712440
+  ✓ โพสต์แล้ว id=1021632234348548
+
+[3] มติชน: คณะกรรมาธิการประนอม UNCLOS ลงพื้นที่สำรวจไทย-กัมพูชา สีหศักดิ์ รุดต้อนรับ
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ตั้งเวลาโพสต์ 22:52
+  ✓ ลงสตอรี่แล้ว id=1490042186631733
+  ✓ โพสต์แล้ว id=1021633091015129
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 37/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~55 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 38/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~58 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) José Mourinho Breaks Pep Guardiola’s La Liga Record With 100
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) José Mourinho breaks Guardiola's LaLiga record with 100 wins
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho Finally Gets Revenge on Pep Guardiola With Hug
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) New record: Mourinho is the coach to reach 100 La Liga wins 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) มูรินโญ่ ชื่นชม วินิซิอุส มีความเป็นผู้ใหญ่มากขึ้น โชเซ่ มูร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho: It's time for Madrid fans to leave Vinicius in pea
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho: Vinicius doesn't cause problems, doesn't provoke, 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Osasuna gave Mourinho his first La Liga win in 2010, and a 5
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) European Golden Shoe 2026-27: Raphinha leads Mbappe in a wil
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) From Vinícius Júnior to VHS tapes: José Mourinho steals the 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) "¿Cómo está Vinicius en el vestuario? Yo creo que está desnu
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) "He's completely naked in the dressing room": Mourinho tease
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho defends Vinicius after Bernabéu reaction: “It’s tim
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) 'Leave him in peace!' - Jose Mourinho fires back at Real Mad
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Güler inspires Real Madrid’s 5-0 rout of Osasuna as Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Vinicius scores a super goal, Mourinho immediately sends a m
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho Secures 100th Win with Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho calls for fan support for Vinícius at Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) DAILY THREAD | Dec 14, 2026
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Jose Mourinho Says It's Time To Leave Vinicius In Peace Afte
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) 'That’s a good record!' - Mourinho hits century of LaLiga wi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho reaches historic 100-win milestone
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Real Madrid 5-0 Osasuna: Mourinho jokes about Vinícius
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho: “100 wins in 131 games? I could’ve done better”
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Vinicius y su deuda con el madridismo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) "Siempre igual", la reacción de Arrasate al penalti en el Be
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho le cierra la puerta de salida a Thiago
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) "The joy of football is back": Mourinho reaps the rewards of
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho sends message to Real Madrid fans as Vinicius redis
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Vinicius Junior’s golazo for Real Madrid can kickstart his s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho praises Barça despite the eight-point gap in LaLiga
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Does Mourinho believe Real Madrid can close Barcelona gap?
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) 'If Thiago comes to talk to me, no!' - Jose Mourinho slams d
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) Real Madrid vs Osasuna player ratings: Güler, Mbappe among g
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลบอล เรอัลมาดริด ไล่ถล่ม โอซาซูน่า รั้งรองฝูง ลาลีกา สเปน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) "Barcelona are a great team": Mourinho hits back at Osasuna 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด ไล่ถล่ม โอซาซูน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) LIVE​ ดูบอลสด เรอัลมาดริด vs โอซาซูน่า วิเคราะห์บอล ลาลีกา
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Jose Mourinho Clear on Why Frustrated Young Talent Cannot Le
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bernabeu-approval-osasuna) La montaña rusa del Real Madrid en el Bernabéu en 2026
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Mourinho le cierra la puerta de salida a Thiago
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Mourinho: Vinicius doesn't cause problems, doesn't provoke, 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) European football news and transfers: Barcelona, Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) Does Mourinho believe Real Madrid can close Barcelona gap?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-analysis-osasuna) 'That’s a good record!' - Mourinho hits century of LaLiga wi
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: match-report-osasuna) ดูบอลสด เรอัลมาดริด พบ โอซาซูน่า ลา ลีกา 13 ธ.ค. | 03.00 น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-stunner-osasuna) Vinicius y su deuda con el madridismo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) La montaña rusa del Real Madrid en el Bernabéu en 2026
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arrasate-reaction-osasuna) "Siempre igual", la reacción de Arrasate al penalti en el Be
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: superliga-espanola-florentino) ประธานเรอัล โซเซียดาดล็อบบี้ฟอร์แมต ‘สเปนซูเปอร์ลีก’ ที่ฟลอเ
-คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 4/10)
-  8/10 อเล็กซานเดอร์-อาร์โนลด์ลงตัวจริงลีกแค่ 5 นัด ยังขอสู้เพื่อที่ในเรอัล ม
-  8/10 Mourinho's response to the journalist threw the room into crisis
-  8/10 'He's not here? ...Lets' go!' - Mourinho jokes with media as Real Madr
-  8/10 ‘He’s not here, let’s go!’ Mourinho jokes with media as Real Madrid pr
-  8/10 มูรินโญ่ ยก แบร์นาร์โด้ ซิลวา แข้งไร้อีโก้ หลังปลดล็อกประตูแรกกับเรอัล
-  ฝากระบบ X หาภาพแทน: Mourinho's response to the journalist threw the room into cr
-  ฝากระบบ X หาภาพแทน: 'He's not here? ...Lets' go!' - Mourinho jokes with media as
-  ฝากระบบ X หาภาพแทน: ‘He’s not here, let’s go!’ Mourinho jokes with media as Real
-  ฝากระบบ X หาภาพแทน: มูรินโญ่ ยก แบร์นาร์โด้ ซิลวา แข้งไร้อีโก้ หลังปลดล็อกประตูแ
-  ฝากระบบ X หาภาพแทน: จากสำรองสู่ตัวแบก “อาร์ด้า กือแลร์” คีย์แมนเรอัล มาดริด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bernabeu-approval-osasuna) El Real Madrid acabará el año con un entrenamiento abierto a
+  รวมเป็นโพสต์เดียว (mourinho-vinicius-peace): Mourinho: It's time for Madrid fans to leave Vinic + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-vinicius-dressing-room): Unfortunately for Bernardo Silva, Eduardo Camaving + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 4/10)
+  10/10 มูรินโญ่ ชื่นชม วินิซิอุส มีความเป็นผู้ใหญ่มากขึ้น โชเซ่ มูรินโญ่ กุนซ
+  10/10 'He's not here? ...Lets' go!' - Mourinho jokes with media as Real Madr
+  10/10 "The joy of football is back": Mourinho reaps the rewards of his "craz
+  10/10 Mourinho: It's time for Madrid fans to leave Vinicius in peace
+  10/10 Osasuna gave Mourinho his first La Liga win in 2010, and a 5-0 against
+  ฝากระบบ X หาภาพแทน: มูรินโญ่ ชื่นชม วินิซิอุส มีความเป็นผู้ใหญ่มากขึ้น โชเซ่ มูร
+  ฝากระบบ X หาภาพแทน: "The joy of football is back": Mourinho reaps the rewards of
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.98], 'face_bottom': 0.86, 'bottom_clear': True, 'score': 9}) Mourinho no se muerde la lengua: "Ya no se usa ni 
-  ฝากระบบ X หาภาพแทน: Mourinho no se muerde la lengua: "Ya no se usa ni VHS ni Bet
-  ฝากระบบ X หาภาพแทน: The anti-star: Mourinho’s secret weapon who never fails at R
-  ฝากระบบ X หาภาพแทน: Jose Mourinho questions Mikel Arteta's use of Arsenal youngs
-ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Osasuna gave Mourinho his first La Liga win in 2010, and a 5
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [346, 342], 'head_cut': False, 'collage': False, 'people_x': [342, 755], 'face_bottom': 0.437, 'bottom_clear': True, 'score': 6}) "¿Cómo está Vinicius en el vestuario? Yo creo que 
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.98], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 9}) Ojo al gesto de Mbappé cuando Mourinho le quitó de
+  ฝากระบบ X หาภาพแทน: Ojo al gesto de Mbappé cuando Mourinho le quitó del campo
+  ฝากระบบ X หาภาพแทน: “No One Asks Arteta”: Jose Mourinho Slams Media Double Stand
+  ฝากระบบ X หาภาพแทน: Mourinho sends message to Real Madrid fans as Vinicius redis
+  ฝากระบบ X หาภาพแทน: "He's completely naked in the dressing room": Mourinho tease
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.30-0.38)
+  ฝากระบบ X หาภาพแทน: Vinicius Junior’s golazo for Real Madrid can kickstart his s
+  ฝากระบบ X หาภาพแทน: Jose Mourinho makes La Liga history! Real Madrid boss shatte
+  ฝากระบบ X หาภาพแทน: Mourinho Secures 100th Win with Real Madrid
+ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Mundo Deportivo: Espí es el cuarto máximo goleador del Real Madrid
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1436488564931637
+  ✓ โพสต์แล้ว id=498481313357999_122212885466769030

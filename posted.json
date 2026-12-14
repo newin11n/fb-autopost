@@ -567,12 +567,17 @@
 "533904023765526|https://www.thaipost.net/?p=1127823",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6436751",
 "533904023765526|https://www.matichon.co.th/?p=6013242",
-"533904023765526|https://thestandard.co/?p=1288969"
+"533904023765526|https://thestandard.co/?p=1288969",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6437137",
+"498481313357999|https://www.managingmadrid.com/?p=116721",
+"498481313357999|https://www.managingmadrid.com/?p=116713",
+"498481313357999|https://www.marca.com/futbol/real-madrid/opinion/2026/12/14/partido-redondo-real-madrid.html",
+"498481313357999|https://www.marca.com/en/football/spanish-football/2026/12/13/full-on-party-at-the-bernabeu-real-madrid-s-stars-shine-as-they-crush-osasuna-at-home.html"
 ],
 "daily": {
 "2026-12-14": {
-"498481313357999": 9,
-"533904023765526": 6
+"498481313357999": 10,
+"533904023765526": 7
 }
 },
 "stories": {
@@ -627,10 +632,6 @@
 }
 },
 "498481313357999": {
-"mourinho-presser-pre-osasuna": {
-"ts": 1797081884.3412833,
-"title": "Rueda de prensa de Mourinho, en directo | Última hora del Real Madrid - Osasuna"
-},
 "vini-arsenal-transfer-rumor": {
 "ts": 1797157612.2855988,
 "title": "Arsenal: Romano reveals huge Vinicius Jr update amid decision to leave Real Madrid in January claim"

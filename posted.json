@@ -649,20 +649,23 @@
 "498481313357999|https://www.teamtalk.com/?p=2503005",
 "533904023765526|https://www.matichon.co.th/?p=6014237",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004263132/tebas-vengo-diciendo-florentino-cambiado-estrategia.html",
-"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262895/montana-rusa-real-madrid-bernabeu-2026.html"
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004262895/montana-rusa-real-madrid-bernabeu-2026.html",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6439152",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6439147",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6439188",
+"533904023765526|https://thestandard.co/?p=1289237",
+"533904023765526|https://www.matichon.co.th/?p=6014296",
+"533904023765526|https://www.khaosod.co.th/?p=10503276",
+"533904023765526|CBMiV0FVX3lxTE50NWNvTXZ2dmRvSm9HZU5HT21TbWQ4Q1E3SGVURzNDdlU4cDBRaEZqMXFIYmE0ekpubHBHZDRoTE9vVHBsTUZwcGRuaXU5dXFLUjhMUWxuYw"
 ],
 "daily": {
 "2026-12-15": {
 "498481313357999": 5,
-"533904023765526": 3
+"533904023765526": 6
 }
 },
 "stories": {
 "533904023765526": {
-"anutin-pray-temple": {
-"ts": 1797171623.1306999,
-"title": "ความสุขบ่ายวันอาทิตย์ นายกฯไหว้ขอพร‘พระพุทธชินราช’ ก่อนทำบุญปล่อยปลา"
-},
 "burglary-ex-deputy-pm": {
 "ts": 1797175195.3649704,
 "title": "บุกรวบหนุ่ม ลักทรัพย์ บ้านอดีตรองนายกรัฐมนตรี พรรคพวกโดนจับไปหมดแล้ว"
@@ -710,6 +713,18 @@
 "market-thonburi-fire": {
 "ts": 1797297566.9645483,
 "title": "ไฟไหม้ตลาดสนามหลวง 2 เพลิงเผาวอด 16 ล็อก จนท.เร่งหาสาเหตุ"
+},
+"varawut-pm25-sensor-factory": {
+"ts": 1797304778.9486628,
+"title": "‘วราวุธ’สั่งติด’เซ็นเซอร์’ปากปล่องโรงงาน คุมเข้มปล่อยมลพิษสร้าง’ฝุ่น PM2.5’"
+},
+"naphinthorn-yingcheep-lawsuit": {
+"ts": 1797304836.4638004,
+"title": "‘นภินทร’พร้อมถอนฟ้อง’ยิ่งชีพ’ หากเข้าใจ’คำชี้แจง’อยากเอาเวลามา’นั่งทำงาน’"
+},
+"phuangpetch-kathatham-cabinet": {
+"ts": 1797304907.3528256,
+"title": "ประเสริฐ โบ้ย ถาม นายกฯ ปรับ ครม. ดึง กล้าธรรม ร่วมรัฐบาลหรือไม่ ยัน พท.โควตาเดิม"
 }
 },
 "498481313357999": {

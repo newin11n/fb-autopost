@@ -2,105 +2,115 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 20/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jomphlang-dsi) UPDATE: DSI สอบมาราธอน ‘กัน จอมพลัง’ 5 ชั่วโมง ชี้ เจ้าตัวระ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: suan-tod-car-trunk) ☀️ โครงการโซลาร์ภาคประชาชน รัฐช่วยเพิ่ม ติดโซลาร์ง่ายขึ้น ปร
-  รวมเป็นโพสต์เดียว (radklao-criticizes-government-pollution): ‘รัดเกล้า’ ซัดรัฐบาลขาด ‘เจตจำนงทางการเมือง’ แก้มล + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (suchart-welcoming-foreign-dignitaries): “รมว.สุชาติ” ผู้แทนรัฐบาล ต้อนรับรอง นายกฯ กัมพูชา + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (suchart-mangrove-restoration): “สุชาติ” ชูความสำเร็จ “ป่าชายเลนพระเจดีย์กลางน้ำ”  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 10/60 ข่าว (เกณฑ์ 5/10)
-  9/10 ‘รัดเกล้า’ ซัดรัฐบาลขาด ‘เจตจำนงทางการเมือง’ แก้มลพิษ จี้ตั้ง ‘บอร์ดสา
-  9/10 นายกฯ ขอชมห้องทำงาน “ยศชนัน” ท่ามกลางกระแสข่าวปรับ ครม. – ดึงพรรคกล้าธ
-  8/10 ทักษิณ จ่อ เสวนาพิเศษ ของมหาวิทยาลัยมหิดล 20 ธ.ค.นี้
-  7/10 ฝันร้ายทั้งหมู่บ้าน ชาวบ้านล้างหน้า แปรงฟัน ได้กลิ่นเหม็นเน่า ผงะเจอศพ
-  6/10 คนขับรถพ่วง เล่านาทีรถทัวร์พุ่งชนด่านตรวจ เผยตำรวจโดดหลบแล้ว แต่ไม่ทัน
-  ฝากระบบ X หาภาพแทน: นายกฯ ขอชมห้องทำงาน “ยศชนัน” ท่ามกลางกระแสข่าวปรับ ครม. – ดึ
-  ฝากระบบ X หาภาพแทน: ทักษิณ จ่อ เสวนาพิเศษ ของมหาวิทยาลัยมหิดล 20 ธ.ค.นี้
+บนเพจวันนี้มีแล้ว 24/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+  รวมเป็นโพสต์เดียว (prachachat-withdraw-government): พรรคประชาชาติ แตกเป็นเสี่ยง หลังมีมติ 12 ต่อ 5 ให้ + อีก 7 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 5/10)
+  9/10 พรรคประชาชาติ แตกเป็นเสี่ยง หลังมีมติ 12 ต่อ 5 ให้ถอนตัวจากพรรคร่วมรัฐ
+  7/10 ต้นสังกัดประกาศเอาผิดทางกฎหมายถึงที่สุด หลัง ‘ลิซ่า’ พร้อมครอบครัวถูกโ
+  7/10 จากผู้ร้อง กลายเป็นผู้เสียหาย “กรรชัย” เตรียมไป ปอศ.แจ้งความ ปมโอนเงิน
+  7/10 ‘ธนพร’ เปิดสูตร ‘อนุทิน’ ไปต่อแบบพลัส ’ ชี้ 3 ปัจจัยทางการเมือง
+  7/10 ไว้ใจไม่ได้! "กัมพูชา" วางระเบิดใหม่ เผชิญหน้าทหารไทยห่างแค่ 50 เมตร |
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.06, 0.08, 0.15], 'main_face_x': [0.35, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.5, 'bottom_clear': True, 'score': 7}) พรรคประชาชาติ แตกเป็นเสี่ยง หลังมีมติ 12 ต่อ 5 ให้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) พรรคประชาชาติ แตกเป็นเสี่ยง หลังมีมติ 12 ต่อ 5 ให้
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.887, 0.046, 0.965, 0.163], 'main_face_x': [0.162, 0.323], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.963], 'face_bottom': 0.814, 'bottom_clear': False, 'score': 6}) ด่วน! มติพรรคประชาชาติถอนตัวพรรคร่วมรัฐบาล ‘วันนอร
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.033, 0.992, 0.161], 'main_face_x': [0.379, 0.672], 'head_cut': False, 'collage': False, 'people_x': [0.061, 0.999], 'face_bottom': 0.548, 'bottom_clear': False, 'score': 7}) ทวี เปิดใจ สาเหตุถอนตัวรัฐบาล พร้อมเป็นฝ่ายค้านสร้
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 0.5], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 1.0, 'bottom_clear': False, 'score': 7}) ประชาชาติร้าวหนัก! มติ 12 ต่อ 5 ถอนตัวร่วมรัฐบาล ‘
+  ฝากระบบ X หาภาพแทน: พรรคประชาชาติ แตกเป็นเสี่ยง หลังมีมติ 12 ต่อ 5 ให้ถอนตัวจากพ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.057, 0.985, 0.978], 'main_face_x': [0.704, 0.854], 'head_cut': False, 'collage': True, 'people_x': [0.505, 0.875], 'face_bottom': 0.28, 'bottom_clear': False, 'score': 4}) ต้นสังกัดประกาศเอาผิดทางกฎหมายถึงที่สุด หลัง ‘ลิซ่
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: จากผู้ร้อง กลายเป็นผู้เสียหาย “กรรชัย” เตรียมไป ปอศ.แจ้งความ
+  ฝากระบบ X หาภาพแทน: ไว้ใจไม่ได้! "กัมพูชา" วางระเบิดใหม่ เผชิญหน้าทหารไทยห่างแค่
+  ฝากระบบ X หาภาพแทน: บิ๊กดุลย์ สั่งหาช่องฟ้อง "สส.กังฟู" ชี้เอกสิทธิ์มีขอบเขต | จ
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.033, 0.992, 0.161], 'main_face_x': [0.548, 0.887], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.989], 'face_bottom': 0.443, 'bottom_clear': False, 'score': 6}) กรมควบคุมโรคเตือน ‘พิษสุนัขบ้า’ ปี 69 คร่าชีวิตแล้
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.85], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) กรมควบคุมโรคเตือน ‘พิษสุนัขบ้า’ ปี 69 คร่าชีวิตแล้
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.86], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) กรมควบคุมโรคเตือน ‘พิษสุนัขบ้า’ ปี 69 คร่าชีวิตแล้
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.81], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) ครม. เคาะเก็บค่าธรรมเนียมนักท่องเที่ยวต่างชาติ 450
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 17 | รอบนี้จะโพสต์ 4 (สำรอง 0)
 
-[1] เดลินิวส์: ‘รัดเกล้า’ ซัดรัฐบาลขาด ‘เจตจำนงทางการเมือง’ แก้มลพิษ จี้ตั้ง ‘บอร์ดสารพิษระดับชาติ’
+[1] เดลินิวส์: ต้นสังกัดประกาศเอาผิดทางกฎหมายถึงที่สุด หลัง ‘ลิซ่า’ พร้อมครอบครัวถูกโพสต์หมิ่นประมาท-คุกคาม
   ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1743858044125618
-  ✓ โพสต์แล้ว id=533904023765526_1022555774256194
+  ✓ ลงสตอรี่แล้ว id=1460038789633535
+  ✓ โพสต์แล้ว id=533904023765526_1022615724250199
 
-[2] ข่าวสด: ฝันร้ายทั้งหมู่บ้าน ชาวบ้านล้างหน้า แปรงฟัน ได้กลิ่นเหม็นเน่า ผงะเจอศพ จนท.ประปา ในแทงค์น้ำหมู่บ้าน
-  ตั้งเวลาโพสต์ 18:29
-  ✓ ลงสตอรี่แล้ว id=1497840162518467
-  ✓ โพสต์แล้ว id=1022556067589498
+[2] ไทยโพสต์: ‘ธนพร’ เปิดสูตร ‘อนุทิน’ ไปต่อแบบพลัส ’ ชี้ 3 ปัจจัยทางการเมือง
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ตั้งเวลาโพสต์ 19:30
+  ✓ ลงสตอรี่แล้ว id=1475740630846610
+  ✓ โพสต์แล้ว id=1022616217583483
 
-[3] ข่าวสด: คนขับรถพ่วง เล่านาทีรถทัวร์พุ่งชนด่านตรวจ เผยตำรวจโดดหลบแล้ว แต่ไม่ทัน
-  ตั้งเวลาโพสต์ 18:44
-  ✓ ลงสตอรี่แล้ว id=1928166611528264
-  ✓ โพสต์แล้ว id=1022557487589356
+[3] ข่าวสด: ด่วน! มติพรรคประชาชาติ ถอนตัวจากร่วมรัฐบาล วันนอร์-ซูการ์โน ลาออกที่ปรึกษา-เลขาพรรค
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ตั้งเวลาโพสต์ 19:45
+  ✓ ลงสตอรี่แล้ว id=1481309130827161
+  ✓ โพสต์แล้ว id=1022616617583443
 
-[4] ข่าวสด: ไรเดอร์ส่งเสื้อโครมฮาร์ท ผ่านไป 2 ชั่วโมง มีคนมาหยิบไป ตั้งคำถามคนเดียวกันมั้ย เจ้าของแจ้งความแล้ว
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 18:59
-  ✓ ลงสตอรี่แล้ว id=1040260921747755
-  ✓ โพสต์แล้ว id=1022557907589314
+[4] ข่าวสด: ญาติร่ำไห้ วอนช่วยนำอัฐิหนุ่มบุรีรัมย์กลับบ้านเกิด หลังถูกหลอกไปเป็นทหารรับจ้างในรัสเซีย
+  ตั้งเวลาโพสต์ 19:59
+  ✓ ลงสตอรี่แล้ว id=3472735716366441
+  ✓ โพสต์แล้ว id=1022617030916735
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 19/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+บนเพจวันนี้มีแล้ว 20/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~34 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bernabeu-approval-osasuna) เรอัล มาดริด 5-0 โอซาซูนา: กือเลอร์และวินิซิอุส จูเนียร์ยิงส
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-man-utd-rumour) Jose Mourinho reacts after learning Man Utd want to sign End
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho Surpasses Guardiola with Historic La Liga Winning R
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) นักข่าวเผย วินิซิอุส จูเนียร์ รับฟังคนรอบข้าง กำลังทบทวนอนาค
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bernabeu-approval-osasuna) El Real Madrid llevará a cabo el 31 de diciembre el tradicio
-  รวมเป็นโพสต์เดียว (mourinho-trent-january-exit): LaLiga: Mourinho Draws the Line—No January Exit fo + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-vini-critics-boos): Mourinho Hits Back At Boos From Vini Critics + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (gerrard-mbappe-henry-comparison): Liverpool legend backs Real Madrid for Champions L + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-13-year-ban-copa): โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอ + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-calls-up-castilla-copa): Mourinho calls up three Real Madrid academy talent + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (guler-shines-mourinho): Guler smashes his old numbers as Mourinho removes  + อีก 1 ข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) Mourinho has solved Real Madrid's biggest problem after bold
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) Mourinho won't settle for it: the frightening numbers behind
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) Mourinho isn’t satisfied despite Real Madrid setting new sea
+  รวมเป็นโพสต์เดียว (mourinho-13-year-suspension-copa): โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอ + อีก 4 ข่าว
   รวมเป็นโพสต์เดียว (ander-herrera-real-madrid-greatest): “The greatest of them all, whether people like it  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mctominay-real-madrid-bellingham): อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอั + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 4/10)
+  รวมเป็นโพสต์เดียว (mourinho-trent-january-exit): LaLiga: Mourinho Draws the Line—No January Exit fo + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-vini-boos-reaction): Mourinho Hits Back At Boos From Vini Critics + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (nico-paz-buyback-como): "El Real Madrid tiene derecho a recomprarlo" + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (jj-gabriel-real-madrid-transfer): JJ Gabriel agent risks FA breach ahead of Real Mad + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (militao-mourinho-workload-management): ‘He’s taking good care of me’: Militao praises Mou + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (real-madrid-osasuna-match-report): เรอัล มาดริด 5-0 โอซาซูนา: กือเลอร์และวินิซิอุส จู + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (guler-shackles-removed-stats): Guler smashes his old numbers as Mourinho removes  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mctominay-real-madrid-rumour): อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอั + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-academy-callups-copa): Mourinho calls up three Real Madrid academy talent + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (haaland-real-madrid-barcelona-rumour): นักข่าวเรอัล มาดริดเผยทีมของฮาลันด์ติดต่อเรอัล มาด + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Mbappe diving row escalates as Valdano and Mourinho defend Real Madrid
+  9/10 โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอัล มาดริดในวันพฤหัสบ
+  9/10 “The greatest of them all, whether people like it or not, is Real Madr
   9/10 LaLiga: Mourinho Draws the Line—No January Exit for Alexander-Arnold a
   9/10 Mourinho Hits Back At Boos From Vini Critics
-  9/10 Liverpool legend backs Real Madrid for Champions League glory; compare
-  9/10 'His winning track record commands immediate respect': Marc Cucurella 
-  8/10 เชลซีส่งแมวมองดูรามอน ขณะที่เรอัล มาดริดถือสิทธิ์ซื้อกลับ 9 ล้านยูโร
-  ฝากระบบ X หาภาพแทน: LaLiga: Mourinho Draws the Line—No January Exit for Alexande
+  ฝากระบบ X หาภาพแทน: Mbappe diving row escalates as Valdano and Mourinho defend R
+  ฝากระบบ X หาภาพแทน: โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอัล มาดริดใ
   ฝากระบบ X หาภาพแทน: Mourinho Hits Back At Boos From Vini Critics
+  ฝากระบบ X หาภาพแทน: How Jose Mourinho reacted to Vini Jr's super goal vs Osasuna
   ฝากระบบ X หาภาพแทน: Liverpool legend backs Real Madrid for Champions League glor
+  ฝากระบบ X หาภาพแทน: 'His winning track record commands immediate respect': Marc 
+  ฝากระบบ X หาภาพแทน: Jose Mourinho reacts after learning Man Utd want to sign End
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.56-0.72)
   ฝากระบบ X หาภาพแทน: เชลซีส่งแมวมองดูรามอน ขณะที่เรอัล มาดริดถือสิทธิ์ซื้อกลับ 9 
   ฝากระบบ X หาภาพแทน: Real Madrid boss Jose Mourinho is a 'funny guy' but gets 'f*
-  ฝากระบบ X หาภาพแทน: โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอัล มาดริดใ
-  ฝากระบบ X หาภาพแทน: How Jose Mourinho reacted to Vini Jr's super goal vs Osasuna
-  ฝากระบบ X หาภาพแทน: Mourinho calls up three Real Madrid academy talents ahead of
-  ฝากระบบ X หาภาพแทน: Mourinho has solved Real Madrid's biggest problem after bold
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.375, 0.425], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.48], 'face_bottom': 0.32, 'bottom_clear': True, 'score': 9}) La explosión de Güler no tiene límites
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.48], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) La explosión de Güler no tiene límites
-  ฝากระบบ X หาภาพแทน: Mourinho won't settle for it: the frightening numbers behind
-  ฝากระบบ X หาภาพแทน: Arbeloa 'happy' if Mourinho back at Real Madrid next season
-  ฝากระบบ X หาภาพแทน: Jose Mourinho has found the perfect formula to manage Vinici
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  ฝากระบบ X หาภาพแทน: Clip sparks debate: Mourinho decision surprises Vinicius and
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.505, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.155, 0.835], 'face_bottom': 0.252, 'bottom_clear': True, 'score': 8}) El presidente del Como: "Todo puede pasar con Nico
-  ฝากระบบ X หาภาพแทน: El presidente del Como: "Todo puede pasar con Nico Paz"
-  ฝากระบบ X หาภาพแทน: “The greatest of them all, whether people like it or not, is
-  ฝากระบบ X หาภาพแทน: อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอัล มาดริด แ
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.59)
+  ฝากระบบ X หาภาพแทน: ‘He’s taking good care of me’: Militao praises Mourinho for 
   ฝากระบบ X หาภาพแทน: Be patient, work - Mourinho tells Real Madrid star over lack
+  ฝากระบบ X หาภาพแทน: เรอัล มาดริด 5-0 โอซาซูนา: กือเลอร์และวินิซิอุส จูเนียร์ยิงส
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.375, 0.428], 'head_cut': False, 'collage': False, 'people_x': [0.334, 0.916], 'face_bottom': 0.283, 'bottom_clear': True, 'score': 8}) La explosión de Güler no tiene límites
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.36, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.48], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) La explosión de Güler no tiene límites
+  ฝากระบบ X หาภาพแทน: Jose Mourinho has found the perfect formula to manage Vinici
+  ฝากระบบ X หาภาพแทน: อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอัล มาดริด แ
+  ฝากระบบ X หาภาพแทน: Mourinho calls up three Real Madrid academy talents ahead of
+  ฝากระบบ X หาภาพแทน: นักข่าวเรอัล มาดริดเผยทีมของฮาลันด์ติดต่อเรอัล มาดริดและบาร์
   ฝากระบบ X หาภาพแทน: Perez re-elected at Real Madrid paving way for Mourinho retu
-  ฝากระบบ X หาภาพแทน: Mourinho isn’t satisfied despite Real Madrid setting new sea
+  ฝากระบบ X หาภาพแทน: มาร์ก้า: ประธานเรอัล มาดริดดันแผนปฏิรูป Ла Лига ตั้ง 8 สโมสร
+  ฝากระบบ X หาภาพแทน: Real Madrid target two 15-year-old midfield prospects for La
   ฝากระบบ X หาภาพแทน: Tebas responds to Mourinho: Barcelona are having an extraord
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.18-0.28)
-ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] Marca: Mourinho y la frase de Rodney Marsh
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1597196295546849
-  ✓ โพสต์แล้ว id=498481313357999_122212992494769030
+[1] Mundo Deportivo: "El Real Madrid tiene derecho a recomprarlo"
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1907341173594147
+  ✓ โพสต์แล้ว id=498481313357999_122212998686769030
+
+[2] The Sun: JJ Gabriel agent risks FA breach ahead of Real Madrid transfer from Manchester United
+[!] AI ผิดพลาด (Invalid control character at: line 3 column 394 (char 469))
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"ACY4vPhGHVmcm9-cxeTR6K)
+  ตั้งเวลาโพสต์ 19:33
+  ✓ ลงสตอรี่แล้ว id=1498310764963048
+  ✓ โพสต์แล้ว id=498481313357999_122212999184769030

@@ -681,12 +681,20 @@
 "533904023765526|https://www.khaosod.co.th/?p=10504019",
 "533904023765526|https://www.khaosod.co.th/?p=10503929",
 "533904023765526|https://www.khaosod.co.th/?p=10504018",
-"498481313357999|https://www.marca.com/futbol/real-madrid/opinion/2026/12/15/mourinho-frase-rodney-marsh.html"
+"498481313357999|https://www.marca.com/futbol/real-madrid/opinion/2026/12/15/mourinho-frase-rodney-marsh.html",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6441391",
+"533904023765526|https://www.thaipost.net/?p=1129134",
+"533904023765526|https://www.khaosod.co.th/?p=10504118",
+"533904023765526|https://www.khaosod.co.th/?p=10504124",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263332/nico-paz.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/15/presidente-pasar-nico-paz.html",
+"498481313357999|https://www.thesun.co.uk/?p=41393631",
+"498481313357999|CBMiY0FVX3lxTE4wMHh2dWo4YjVBazJPZFpZYVRYYVlYclozUzhVeXpJRFptR2tZbEZFSFV6STBhV0U0OUtkQ0p3dF8xWF90QXFzeVJIMk04bFNoTF9jX3YwMjNIMlQtVGJVS0t1aw"
 ],
 "daily": {
 "2026-12-15": {
-"498481313357999": 11,
-"533904023765526": 17
+"498481313357999": 13,
+"533904023765526": 21
 }
 },
 "stories": {
@@ -765,10 +773,6 @@
 }
 },
 "498481313357999": {
-"arrasate-reaction-osasuna": {
-"ts": 1797207713.5157363,
-"title": "Arrasate: \"Cuando el Real Madrid huele la sangre, ya sabes lo que pasa\""
-},
 "mourinho-100-wins-record": {
 "ts": 1797211288.5499957,
 "title": "Mou bate un récord de Guardiola de casi tres lustros"
@@ -804,6 +808,14 @@
 "vinicius-arsenal-divorce-rumour": {
 "ts": 1797323445.27264,
 "title": "Real Madrid and Vinicius Jr heading for ‘amicable divorce’ as Arsenal told new price tag"
+},
+"nico-paz-buyback-como": {
+"ts": 1797337453.2542098,
+"title": "\"El Real Madrid tiene derecho a recomprarlo\""
+},
+"jj-gabriel-real-madrid-transfer": {
+"ts": 1797337482.8693826,
+"title": "JJ Gabriel agent risks FA breach ahead of Real Madrid transfer from Manchester United"
 }
 }
 }

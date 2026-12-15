@@ -5,49 +5,54 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Real Madrid receive major injury boost as Mourinho welcomes 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Como president delivers £67m Nico Paz transfer update as Rea
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Mourinho calls up three Real Madrid academy talents ahead of
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) นักข่าวเผย วินิซิอุส จูเนียร์ รับฟังคนรอบข้าง กำลังทบทวนอนาค
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid-transfer) JJ Gabriel's move from Man United to Real Madrid raises fres
-  รวมเป็นโพสต์เดียว (mourinho-avila-ban): Mourinho escapes 13-year Copa del Rey ban to lead  + อีก 9 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-laliga-record): Top four Real Madrid managers to win 100 LaLiga ga + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (tebas-mourinho-referee-claims): Tebas Dismisses Mourinho’s La Liga Refereeing Clai + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (militao-mourinho-workload): ‘He’s taking good care of me’: Militao praises Mou + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (avila-mayor-prediction): El alcalde de Ávila, declarado culé, vaticina una  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (eu-valdebebas-investigation): European Commission examining Real Madrid’s Valdeb + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-valverde-position): Mourinho settles Valverde's position at Real Madri + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-copa-del-rey-ban): Mourinho escapes 13-year Copa del Rey ban to lead  + อีก 10 ข่าว
+  รวมเป็นโพสต์เดียว (mctominay-real-madrid-rumour): อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอั + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-laliga-wins-record): Mourinho Surpasses Guardiola with Historic La Liga + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (real-madrid-daily-news): Real Madrid news and rumors today, December 15, 20 + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (barca-madrid-tv-rights-revenue): El Barça supera en ingresos audiovisuales al Madri + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (european-commission-valdebebas): European Commission examining Real Madrid’s Valdeb + อีก 1 ข่าว
 คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Mourinho settles Valverde's position at Real Madri… | Yalla Shoot
+  9/10 Mourinho escapes 13-year Copa del Rey ban to lead Real Madrid at Avila
   9/10 Mourinho: It's time for Madrid fans to leave Vinicius in peace
-  9/10 'It was pure poetry': Steven Gerrard compares Kylian Mbappe's explosiv
-  9/10 Mbappe diving row escalates as Valdano and Mourinho defend Real Madrid
+  9/10 Bellingham explains Mourinho conversation that changed his Real Madrid
   9/10 José Mourinho’s astonishing revelations about the Real Madrid locker r
-  9/10 Liverpool legend backs Real Madrid for Champions League glory; compare
-  ฝากระบบ X หาภาพแทน: 'It was pure poetry': Steven Gerrard compares Kylian Mbappe'
-  ฝากระบบ X หาภาพแทน: Mbappe diving row escalates as Valdano and Mourinho defend R
-  ฝากระบบ X หาภาพแทน: Alonso couldn't solve it: Mourinho lays down the law on a th
+  ฝากระบบ X หาภาพแทน: Mourinho settles Valverde's position at Real Madri… | Yalla 
   ฝากระบบ X หาภาพแทน: Mourinho escapes 13-year Copa del Rey ban to lead Real Madri
-  ฝากระบบ X หาภาพแทน: Mourinho makes Valverde decision
-  ฝากระบบ X หาภาพแทน: Avengers star Tom Hiddlestone names one Real Madrid player w
-  ฝากระบบ X หาภาพแทน: Top four Real Madrid managers to win 100 LaLiga games ft. Jo
+  ฝากระบบ X หาภาพแทน: Bellingham explains Mourinho conversation that changed his R
+  ฝากระบบ X หาภาพแทน: José Mourinho’s astonishing revelations about the Real Madri
+  ฝากระบบ X หาภาพแทน: สองยักษ์ใหญ่ลา ลีกา เปิดศึกชิงตัว! เรอัล มาดริด และ บาร์เซโล
+  ฝากระบบ X หาภาพแทน: Alonso couldn't solve it: Mourinho lays down the law on a th
+  ฝากระบบ X หาภาพแทน: Ander Herrera drops Jose Mourinho truth bomb and reveals Rea
+  ฝากระบบ X หาภาพแทน: Real Madrid boss Jose Mourinho is a 'funny guy' but gets 'f*
   ฝากระบบ X หาภาพแทน: Tebas Dismisses Mourinho’s La Liga Refereeing Claims
+  ฝากระบบ X หาภาพแทน: ‘It’s the truth, and the rest is just talk’: La Liga chief T
+  ฝากระบบ X หาภาพแทน: “The greatest of them all, whether people like it or not, is
   ฝากระบบ X หาภาพแทน: ‘He knows very well what the club needs and feels’: Ex-Real 
   ฝากระบบ X หาภาพแทน: LaLiga: Mourinho Draws the Line—No January Exit for Alexande
   ฝากระบบ X หาภาพแทน: How Jose Mourinho reacted to Vini Jr's super goal vs Osasuna
-  ฝากระบบ X หาภาพแทน: ‘He’s taking good care of me’: Militao praises Mourinho for 
-  ฝากระบบ X หาภาพแทน: สองยักษ์ใหญ่ลา ลีกา เปิดศึกชิงตัว! เรอัล มาดริด และ บาร์เซโล
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.69)
+  ฝากระบบ X หาภาพแทน: Jose Mourinho fully trusts 27-year-old fringe Real Madrid st
+  ฝากระบบ X หาภาพแทน: Avengers star Tom Hiddlestone names one Real Madrid player w
+  ฝากระบบ X หาภาพแทน: เชลซีส่งแมวมองดูรามอน ขณะที่เรอัล มาดริดถือสิทธิ์ซื้อกลับ 9 
   ฝากระบบ X หาภาพแทน: อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอัล มาดริด แ
-  ฝากระบบ X หาภาพแทน: Scott McTominay x Jude Bellingham! Why Scotland star would n
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.66-0.73)
-ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 1)
+  ฝากระบบ X หาภาพแทน: Mourinho Surpasses Guardiola with Historic La Liga Winning R
+  ฝากระบบ X หาภาพแทน: 'Bravo for standing up for his girl!': Cucurella unfiltered 
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.66, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.21, 0.75], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 9}) La remontada más difícil de Mendy
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.63-0.73)
+ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Marca: El alcalde de Ávila, declarado culé, vaticina una derrota 2-1 del Madrid
-[!] AI ผิดพลาด (Expecting property name enclosed in double quotes: line 16 column 3 (char 1377))
+[1] Marca: La remontada más difícil de Mendy
+[!] AI ผิดพลาด (Extra data: line 7 column 17 (char 1253))
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1496021999153704
-  ✓ โพสต์แล้ว id=498481313357999_122213033342769030
+  ✓ ลงสตอรี่แล้ว id=1448491787272291
+  ✓ โพสต์แล้ว id=498481313357999_122213040524769030

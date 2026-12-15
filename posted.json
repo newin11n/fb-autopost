@@ -714,43 +714,17 @@
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263420/alcalde-avila-declarado-seguidor-barca-vaticina-real-madrid-perdera-2-1.html",
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/15/remontada-dificil-mendy.html",
 "498481313357999|https://www.marca.com/radio/2026/12/15/trampa-copa-rey-grandes-partido-dificil-ano.html",
-"498481313357999|https://www.marca.com/radio/2026/12/15/penalti-mbappe-sigue-incendiando-debate-penaltitos-carvajal-nunca-le-pitaron.html"
+"498481313357999|https://www.marca.com/radio/2026/12/15/penalti-mbappe-sigue-incendiando-debate-penaltitos-carvajal-nunca-le-pitaron.html",
+"533904023765526|https://www.thaipost.net/?p=1129285"
 ],
 "daily": {
 "2026-12-16": {
-"498481313357999": 5
+"498481313357999": 5,
+"533904023765526": 1
 }
 },
 "stories": {
 "533904023765526": {
-"wanchana-cambodia-border": {
-"ts": 1797218360.3095477,
-"title": "‘เสธ.เบิร์ด’ แฉ 3 พฤติการณ์เขมรไม่จริงใจ พบระเบิด PMN-2 เพิ่ม 822 ทุ่น"
-},
-"myanmar-nominee-raids": {
-"ts": 1797218382.7544568,
-"title": "บุกจับนายทุนเมียนมา overstay ใช้คนไทยถือหุ้นบังหน้า เปิดโรงแรม ทัวร์ ร้านอาหาร"
-},
-"china-earthquake-casualty": {
-"ts": 1797236579.8059638,
-"title": "ยอดผู้เสียชีวิตจากแผ่นดินไหวในจีน 61 ราย บาดเจ็บ 121 คน"
-},
-"pai-vs-sai-scott-lawsuit": {
-"ts": 1797236646.6963966,
-"title": "‘พาย สก๊อต’ ฟ้อง ‘ทราย สก๊อต’ หลังดราม่ายืดเยื้อ ขอพิสูจน์ความบริสุทธิ์ เพื่อปกป้องครอบครัว"
-},
-"warong-suing-chaiyanok": {
-"ts": 1797240167.803349,
-"title": "กัน จอมพลัง บุกดีเอสไอ ให้ปากคำรอบ2 ปมเงินบริจาคมูลนิธิฯ ให้ความร่วมมือ แม้ไร้ทนายร่วมฟัง"
-},
-"kan-jomphlang-dsi": {
-"ts": 1797240391.8811035,
-"title": "‘กัน จอมพลัง’ ยื่นหลักฐานให้ปากคำดีเอสไอ ลั่นพร้อมเต็มที่แม้ไร้ทีมทนายร่วม"
-},
-"factory-fire-chachoengsao": {
-"ts": 1797243610.6772106,
-"title": "คพ.เร่งตรวจมลพิษ เหตุไฟไหม้โรงงานผลิตทินเนอร์ ฉะเชิงเทรา ลดผลกระทบสิ่งแวดล้อม-ปชช."
-},
 "wannor-prachachat-meeting": {
 "ts": 1797247263.6130407,
 "title": "วันนอร์ จับตา ปช.ถกปม 2 สส.โหวตสวนมติพรรคร่วม ชี้ ‘เอกสิทธิ์’ ใช้ได้ แต่มารยาทการเมืองอีกเรื่อง ไม่ง"
@@ -806,6 +780,10 @@
 "arsenic-water-pollution": {
 "ts": 1797344565.237454,
 "title": "บกปภ.ช. ยังสั่งเฝ้าระวัง 4 แม่น้ำเหนือ พบ ‘สารหนู’ เกินเกณฑ์ 6 จุด แม่น้ำสายเกินทั้ง 3 จุด"
+},
+"thawee-prachachat-resign": {
+"ts": 1797376781.7275515,
+"title": "‘ทวี’ เปิดใจถอนตัวร่วมรัฐบาล ลั่นไม่ไว้วางใจนายกฯ ปัดประชาชาติแตกหัก"
 }
 },
 "498481313357999": {

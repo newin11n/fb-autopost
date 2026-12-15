@@ -3,41 +3,50 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: varawut-pm25-sensor-factory) “วราวุธ” สั่งติดเซ็นเซอร์ปากปล่องโรงงาน คุมมลพิษ-PM2.5 ส่วนป
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: varawut-pm25-sensor-factory) "วราวุธ" สั่งติดเซ็นเซอร์ปากปล่องโรงงาน คุมเข้มปล่อยมลพิษ สร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: naphinthorn-yingcheep-lawsuit) ‘นภินทร’ พร้อมถอนฟ้อง ‘ยิ่งชีพ’ หากมีท่าทีเข้าใจคำชี้แจง
-  รวมเป็นโพสต์เดียว (poo-mantana-nu-kanchai-court): ปู มัณฑนา-หนุ่ม กรรชัย เดินทางถึงศาล หลังมีนัดสืบพ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (bhumjaithai-cabinet-reshuffle-klatham): ‘พิพัฒน์’คาดผู้บริหาร’ภูมิใจไทย’ ถกปม’ปรับครม.’หลั + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (akanat-energy-policy): เอกนัฏ ปัดตอบปรับครม. ดึง กล้าธรรม ร่วมรัฐบาล ย้ำแ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mallika-online-merchant-petition): ‘นายกฯ’ รับหนังสือ ‘มัลลิกา’ ร้องแก้ปัญหาผู้ค้าออน + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (pipat-train-17-45-dec22): พิพัฒน์ยันรถไฟฟ้า 17-45 บาท ทันใช้ 1 ม.ค. 70 ลงทะเ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (pipat-airport-tax-drama): "พิพัฒน์" แจงดรามาให้คนเที่ยวต่างประเทศเสียสละ เผย + อีก 5 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 5/10)
-  8/10 ปู มัณฑนา-หนุ่ม กรรชัย เดินทางถึงศาล หลังมีนัดสืบพยานคดีฟ้องหมิ่นประมา
-  8/10 POLITICS: ‘โตโต้’ เผยผู้ช่วยโฆษกรัฐบาล ฟ้องหมิ่นประมาทประชาชน หลังคอมเ
-  7/10 รู้พิกัด 827 คนไทยถูกจับในเมียนมา “สีหศักดิ์” เร่งเจรจาแยกคนไม่เกี่ยวแ
-  7/10 ‘พิพัฒน์’คาดผู้บริหาร’ภูมิใจไทย’ ถกปม’ปรับครม.’หลังงานสำคัญโยน’นายกฯ’ต
-  7/10 เอกนัฏ ปัดตอบปรับครม. ดึง กล้าธรรม ร่วมรัฐบาล ย้ำแก้พลังงานต่อเนื่อง ต
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.16, 0.21], 'main_face_x': [0.17, 0.34], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.91], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 6}) ปู มัณฑนา-หนุ่ม กรรชัย เดินทางถึงศาล หลังมีนัดสืบพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: POLITICS: ‘โตโต้’ เผยผู้ช่วยโฆษกรัฐบาล ฟ้องหมิ่นประมาทประชาช
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.06, 0.08, 0.16], 'main_face_x': [0.38, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.85], 'face_bottom': 0.62, 'bottom_clear': False, 'score': 8}) รู้พิกัด 827 คนไทยถูกจับในเมียนมา “สีหศักดิ์” เร่ง
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.85], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9}) รู้พิกัด 827 คนไทยถูกจับในเมียนมา “สีหศักดิ์” เร่ง
-  ฝากระบบ X หาภาพแทน: รู้พิกัด 827 คนไทยถูกจับในเมียนมา “สีหศักดิ์” เร่งเจรจาแยกคน
+ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-39) คึกคักลงทะเบียนรถไฟฟ้า 17–45 บาท วันแรก 9 โมงยอดพุ่ง 2.4แสนค
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-39) เปิดลงทะเบียนแล้ว! รถไฟฟ้า 17–45 บาท ผ่านแอพพ์ “เป๋าตัง” เช็
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-39) พิพัฒน์" ยันรถไฟฟ้า17-45บาท ทันใช้1ม.ค.70 เปิดลงทะเบียนวันแร
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jomphlang-dsi) DSI เผยสอบ 5 ชม. ‘กัน จอมพลัง’ ไร้ทนาย ระวังการให้ข้อมูล-เลื
+  รวมเป็นโพสต์เดียว (prachinburi-factory-waste): ชุดเฉพาะกิจ ทส. บุกตรวจ 3 โรงงานคัดแยกขยะ จ.ปราจีน + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (thailand-myanmar-scam-827): ‘สีหศักดิ์’ รู้พิกัด ‘คนไทย 827 คน’ ในเมียนมา เตรี + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (pipat-airport-tax): "พิพัฒน์" แจงดราม่าวาทะ "ให้คนไทยเสียสละ" ปมขึ้นภา + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (tomorrowland-thailand): สุรศักดิ์ สยบดรามาเคลมผลงาน Tomorrowland ย้ำสำเร็จ + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mallika-online-merchant): "มัลลิกา" ยื่นหนังสือนายกฯ เรียกร้องแก้ปัญหาให้ผู้ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (wat-pa-adulyaram-lawsuit): ‘ป้าบัวไข’ ไม่สนศาลไม่รับฎีกาคดีวัดป่าอดุลยาราม จ่ + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (chevron-new-ceo): เชฟรอน แต่งตั้ง ‘ศักดิ์ชัย แซ่เซีย’ เป็นประธานกรรม + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 5/10)
+  9/10 ‘พรรคส้ม’เปิดผลโหวตออนไลน์’18 รัฐมนตรี’ 99% ไม่ไว้วางใจ’อนุทิน’นำโด่ง
+  9/10 รัชนีกร จี้ รบ.เอาจริงปมสารพิษ-กากอุตสาหกรรม ลั่นไทยกำลังเป็นรัฐล้มเหล
+  9/10 ชุดเฉพาะกิจ ทส. บุกตรวจ 3 โรงงานคัดแยกขยะ จ.ปราจีนบุรี พบโรงงานร้างลอบ
+  9/10 ’20 จังหวัด’ จมฝุ่นพิษ เมืองกรุง PM2.5 เกินมาตรฐาน 11 พื้นที่ จับตา 16
+  8/10 ‘สีหศักดิ์’ รู้พิกัด ‘คนไทย 827 คน’ ในเมียนมา เตรียมคุย ‘รองประธานาธิบ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.97], 'face_bottom': 0.42, 'bottom_clear': True, 'score': 8}) ‘พรรคส้ม’เปิดผลโหวตออนไลน์’18 รัฐมนตรี’ 99% ไม่ไว้
+  ฝากระบบ X หาภาพแทน: ‘พรรคส้ม’เปิดผลโหวตออนไลน์’18 รัฐมนตรี’ 99% ไม่ไว้วางใจ’อนุท
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.044, 0.993, 0.113], 'main_face_x': [0.413, 0.609], 'head_cut': False, 'collage': False, 'people_x': [0.316, 0.716], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 8}) รัชนีกร จี้ รบ.เอาจริงปมสารพิษ-กากอุตสาหกรรม ลั่นไ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.903, 0.038, 0.963, 0.975], 'main_face_x': [0.435, 0.548], 'head_cut': False, 'collage': True, 'people_x': [0.355, 0.923], 'face_bottom': 0.288, 'bottom_clear': True, 'score': 7}) รัชนีกร จี้ รบ.เอาจริงปมสารพิษ-กากอุตสาหกรรม ลั่นไ
+  ฝากระบบ X หาภาพแทน: รัชนีกร จี้ รบ.เอาจริงปมสารพิษ-กากอุตสาหกรรม ลั่นไทยกำลังเป็
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.22, 0.72, 0.155, 1.32], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ชุดเฉพาะกิจ ทส. บุกตรวจ 3 โรงงานคัดแยกขยะ จ.ปราจีน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.69, 0.985, 0.117], 'main_face_x': [0.384, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.283, 0.803], 'face_bottom': 0.444, 'bottom_clear': False, 'score': 6}) กมธ.สธ.วุฒิสภา เผยพบสารหนูในร่างกายคนปราจีนฯ บางส่
+  ฝากระบบ X หาภาพแทน: ชุดเฉพาะกิจ ทส. บุกตรวจ 3 โรงงานคัดแยกขยะ จ.ปราจีนบุรี พบโรง
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.088, 0.973, 0.185], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ’20 จังหวัด’ จมฝุ่นพิษ เมืองกรุง PM2.5 เกินมาตรฐาน
+  ฝากระบบ X หาภาพแทน: ’20 จังหวัด’ จมฝุ่นพิษ เมืองกรุง PM2.5 เกินมาตรฐาน 11 พื้นที
+  ฝากระบบ X หาภาพแทน: สว.แฉเทศกาลดนตรีระดับโลกยาเสพติดเพียบ ถาม รมต.ร่วมงาน Tomorr
+  ฝากระบบ X หาภาพแทน: ปริศนา ศพซุกท้ายรถคาคอนโด ตำรวจสอบปากคำเพื่อนชายคนสนิท
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [[0.89, 0.05, 0.98, 0.17]], 'main_face_x': [0.37, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.91, 'bottom_clear': False, 'score': 7}) กล้าธรรม มีลุ้น! พิพัฒน์ ไม่ขัดข้อง รอถกผู้บริหารภ
+  ฝากระบบ X หาภาพแทน: อดุลย์ ยืนยันกองทัพไม่ยอม สั่งฝ่ายกฎหมายเหล่าทัพดูช่องดำเนิน
+  ใช้ข่าวเดียวกันจาก THE STANDARD แทนลิงก์ Google (มีภาพ)
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[83, 102, 116, 172]], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) รถทัวร์เบียดพ่วง 18 ล้อ ก่อนพุ่งชนจุดตรวจ สภ.บ้านแ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.038, 0.995, 0.178], 'main_face_x': [0.359, 0.627], 'head_cut': False, 'collage': False, 'people_x': [0.189, 0.749], 'face_bottom': 0.643, 'bottom_clear': True, 'score': 6}) กล้าธรรม มีลุ้น! พิพัฒน์ ไม่ขัดข้อง รอถกผู้บริหารภ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.041, 0.963, 0.117], 'main_face_x': [0.375, 0.675], 'head_cut': False, 'collage': False, 'people_x': [0.046, 0.992], 'face_bottom': 0.655, 'bottom_clear': False, 'score': 6}) พิพัฒน์ คาด ภท. ถกปรับ ครม. หลังเสร็จงานสำคัญ โยน 
-  ฝากระบบ X หาภาพแทน: ‘พิพัฒน์’คาดผู้บริหาร’ภูมิใจไทย’ ถกปม’ปรับครม.’หลังงานสำคัญโ
+  ใช้ข่าวเดียวกันจาก THE STANDARD แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.14, 0.14], 'main_face_x': [0.13, 0.38], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.93, 'bottom_clear': False, 'score': 8}) นายกฯ รับหนังสือ ‘มัลลิกา’ เรียกร้องแก้ปัญหาผู้ค้า
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ไทยรัฐ: ปู มัณฑนา-หนุ่ม กรรชัย เดินทางถึงศาล หลังมีนัดสืบพยานคดีฟ้องหมิ่นประมาท
+[1] เดลินิวส์: ‘สีหศักดิ์’ รู้พิกัด ‘คนไทย 827 คน’ ในเมียนมา เตรียมคุย ‘รองประธานาธิบดีเมียนมา’
   (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 429,
@@ -45,9 +54,15 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
   (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
   ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
+[2] THE STANDARD: สุรศักดิ์ยกเครดิตทุกภาคส่วนดัน Tomorrowland 2026 เกิดขึ้นในไทย ชี้เอกชนสำคัญไม่แพ้รัฐบาล ยันไม่ขอรับเครดิต ทำตามหน้าที่
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {

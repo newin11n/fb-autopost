@@ -2,100 +2,108 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 28/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 30/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: มติชน (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out. (read timeout=20))
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) ทางแยกพรรคประชาชาติ มติ กก.บห. ‘ถอนตัว’ พรรคร่วมรัฐบาล ทวีชี
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) ประชาชาติมีมติ 12:5 ให้ถอนตัวพรรคร่วมรัฐบาล "ทวี" ประกาศเดิน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) “ทวี สอดส่อง” แถลงมติพรรคประชาชาติ ถอนตัวพรรคร่วมรัฐบาล
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) 'วันนอร์' ลาออกจากพรรคประชาชาติ หลังมติพรรคให้ถอนตัวร่วมรัฐบ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) ประชาชาติ ประกาศเดินหน้าทำหน้าที่ฝ่ายค้าน ขอบคุณ ‘อนุทิน’ ให
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) ตร. แสดงความอาลัย ‘ร.ต.ท.เชษฐา’ เสียชีวิต เหตุรถทัวร์พุ่งเข้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: wannor-south-fire) ‘วันนอร์’ ชี้มีภารกิจที่ ‘อนุทิน’ มอบให้ หากเป็นฝ่ายค้าน รัฐ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) ผบ.ตร. สั่งปูนบำเหน็จ ดูแลสิทธิประโยชน์เต็มที่ “ร.ต.ท.เชษฐา”
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) หลอกไปทำงานเกษตร แต่ส่งไปรบที่รัสเซีย! แม่ใจสลาย วอนนำอัฐิลู
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: wanchana-cambodia-border) "กัมพูชา" ท้าปิดด่าน 100 ปี เสริมอาวุธ สัญญาณปะทะรอบ 3 ?
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-35) เขมรดราม่าเดือด 2 สาวนักวิ่ง ยัดเหรียญนครวัดใต้รองเท้า ทำคอน
-คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 5/10)
-  8/10 ป.ป.ช. ชี้ ‘สุพล จุลใส’ ผิดจริยธรรมร้ายแรง ถือครองที่ดินเกาะเต่า เตรีย
-  8/10 หมอสุภัทรพาชมบ่อขยะเกาะแต้ว ชี้ผู้มีอำนาจได้ประโยชน์จากการขายขยะให้โรง
-  7/10 คนขับฝืนฝ่าไม้กั้น ขับรถตู้นักเรียนข้ามทางรถไฟ ถูกชนกระเด็นตกข้างทาง บ
-  6/10 สลด! ลูกชายวัย 15 ช่วยพ่อบดหมูขาย ถูกเครื่องดูดนิ้วขาด 4 นิ้ว กู้ภัยช่
-  6/10 สลด! เก๋งเสียหลักพุ่งชนเสาไฟฟ้า อัดก๊อบปี้หลวงพ่อวัย 69 ปี ดับคาซาก
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.67], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ป.ป.ช. ชี้ ‘สุพล จุลใส’ ผิดจริยธรรมร้ายแรง ถือครอง
-  ฝากระบบ X หาภาพแทน: ป.ป.ช. ชี้ ‘สุพล จุลใส’ ผิดจริยธรรมร้ายแรง ถือครองที่ดินเกาะ
-  ฝากระบบ X หาภาพแทน: หมอสุภัทรพาชมบ่อขยะเกาะแต้ว ชี้ผู้มีอำนาจได้ประโยชน์จากการขา
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-37) ชาวเน็ตแห่โยง หลัง พิกเล็ท แชร์ภาพฤทธิ์ กาไชยสนิทสนมสาวอื่น 
+  รวมเป็นโพสต์เดียว (gangfu-army-debate): อภิปรายสะเทือนพรรค จับตา “กังฟู” กับไทรวมพลัง หลัง + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (prachachat-leaves-coalition): “ชิดตะวัน” ป้อง “กังฟู” แนะกองทัพกวาดบ้าน-รับความจ + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (train-vs-schoolvan-songkhla): สลด! รถไฟขบวนท้องถิ่น ชนสนั่นรถตู้รับส่งนักเรียน ด + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 5/10)
+  9/10 อภิปรายสะเทือนพรรค จับตา “กังฟู” กับไทรวมพลัง หลังสมาชิกโหวตสวนมติพรรค
+  9/10 สรรเพชญ สั่งตรวจสอบด่วน รถไฟชนรถตู้รับส่งนักเรียน อ.จะนะ สงขลา
+  9/10 “ชิดตะวัน” ป้อง “กังฟู” แนะกองทัพกวาดบ้าน-รับความจริง
+  8/10 สลด! รถไฟขบวนท้องถิ่น ชนสนั่นรถตู้รับส่งนักเรียน ดับ 1 เจ็บ 1
+  8/10 บกปภ.ช. ยังสั่งเฝ้าระวัง 4 แม่น้ำเหนือ พบ ‘สารหนู’ เกินเกณฑ์ 6 จุด แม่
+  ฝากระบบ X หาภาพแทน: อภิปรายสะเทือนพรรค จับตา “กังฟู” กับไทรวมพลัง หลังสมาชิกโหวต
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.41, 0.985, 0.113], 'main_face_x': [0.288, 0.445], 'head_cut': False, 'collage': True, 'people_x': [0.106, 0.985], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 7}) สรรเพชญ สั่งตรวจสอบด่วน รถไฟชนรถตู้รับส่งนักเรียน 
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out.)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.99, 0.957], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.15, 0.75], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สลด! เก๋งเสียหลักพุ่งชนเสาไฟฟ้า อัดก๊อบปี้หลวงพ่อว
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.445, 0.907, 0.555, 0.932], 'main_face_x': [0.0, 0.38], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.87, 'bottom_clear': False, 'score': 6}) อย่าใช้แอร์แบบนี้! ชายตื่นมาชาครึ่งซีก-พูดไม่ชัด ห
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 21 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ใช้ข่าวเดียวกันจาก Sanook แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.447, 0.923, 0.548, 0.95], 'main_face_x': [0.076, 0.415], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.735], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 8}) ผู้เชี่ยวชาญแนะ 4 วิธีป้องกัน "ไฟฟ้าสถิต" ก่อนจับโ
+  ใช้ภาพจากข่าวเดียวกันของ เดลินิวส์ แทน
+  ใช้ข่าวเดียวกันจาก ไทยโพสต์ แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.019, 0.994, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.066, 0.584], 'face_bottom': 0.178, 'bottom_clear': True, 'score': 4}) บกปภ.ช. ยังสั่งเฝ้าระวัง 4 แม่น้ำเหนือ พบ ‘สารหนู’
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.963, 0.119], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.403, 'bottom_clear': True, 'score': 3}) บกปภ.ช. ยังสั่งเฝ้าระวัง 4 แม่น้ำเหนือ พบ ‘สารหนู’
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.817, 0.063, 0.963, 0.938], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) บกปภ.ช. ยังสั่งเฝ้าระวัง 4 แม่น้ำเหนือ พบ ‘สารหนู’
+  ใช้ภาพอื่นในข่าว (ภาพที่ 6) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.444, 0.898, 0.548, 0.916], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) อย่าหาว่าเตือนช้า! เปิดลิสต์ 8 พฤติกรรมการกิน "ก่อ
+  ฝากระบบ X หาภาพแทน: อย่าหาว่าเตือนช้า! เปิดลิสต์ 8 พฤติกรรมการกิน "ก่อมะเร็งแน่น
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 23 | รอบนี้จะโพสต์ 4 (สำรอง 0)
 
-[1] ข่าวสด: คนขับฝืนฝ่าไม้กั้น ขับรถตู้นักเรียนข้ามทางรถไฟ ถูกชนกระเด็นตกข้างทาง บาดเจ็บ 3 คน เสียชีวิต 1
-  ✓ ลงสตอรี่แล้ว id=2404803520293660
-  ✓ โพสต์แล้ว id=533904023765526_1022681147576990
+[1] มติชน: สรรเพชญ สั่งตรวจสอบด่วน รถไฟชนรถตู้รับส่งนักเรียน อ.จะนะ สงขลา
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✓ ลงสตอรี่แล้ว id=1169521065827000
+  ✓ โพสต์แล้ว id=533904023765526_1022735024238269
 
-[2] ข่าวสด: สลด! ลูกชายวัย 15 ช่วยพ่อบดหมูขาย ถูกเครื่องดูดนิ้วขาด 4 นิ้ว กู้ภัยช่วยนำส่งรพ.
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"A4tPQTkIbQ8f-Cx7HhJpiy)
-  ตั้งเวลาโพสต์ 20:31
-  ✓ ลงสตอรี่แล้ว id=1461270122396370
-  ✓ โพสต์แล้ว id=533904023765526_1022681874243584
+[2] เดลินิวส์: ประชาชาติ ประกาศเดินหน้าทำหน้าที่ฝ่ายค้าน ขอบคุณ ‘อนุทิน’ ให้โอกาสร่วมรัฐบาล
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 21:30
+  ✓ ลงสตอรี่แล้ว id=1190811430060083
+  ✓ โพสต์แล้ว id=1022735594238212
+
+[3] ไทยโพสต์: กรมการปกครองพร้อมดูแลประชาชนร่วมพระราชพิธีฯ จนรถคันสุดท้ายถึงภูมิลำเนา
+  ตั้งเวลาโพสต์ 21:45
+  ✓ ลงสตอรี่แล้ว id=1008362708588624
+  ✓ โพสต์แล้ว id=1022736027571502
+
+[4] ข่าวสด: บกปภ.ช. ยังสั่งเฝ้าระวัง 4 แม่น้ำเหนือ พบ ‘สารหนู’ เกินเกณฑ์ 6 จุด แม่น้ำสายเกินทั้ง 3 จุด
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ตั้งเวลาโพสต์ 22:00
+  ✓ ลงสตอรี่แล้ว id=1944928473343616
+  ✓ โพสต์แล้ว id=1022738070904631
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 22/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arbitraje-criticism) Tebas Dismisses Mourinho’s La Liga Refereeing Claims
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) Mourinho invokes Dowman to shut down Pitarch loan talk at Re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) Mourinho won't settle for it: the frightening numbers behind
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-rebuilding-madrid) Mourinho isn’t satisfied despite Real Madrid setting new sea
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: bernabeu-approval-osasuna) เรอัล มาดริด 5-0 โอซาซูนา: กือเลอร์และวินิซิอุส จูเนียร์ยิงส
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) เชลซีส่งแมวมองดูรามอน ขณะที่เรอัล มาดริดถือสิทธิ์ซื้อกลับ 9 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-man-utd-rumour) Jose Mourinho reacts after learning Man Utd want to sign End
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) นักข่าวเผย วินิซิอุส จูเนียร์ รับฟังคนรอบข้าง กำลังทบทวนอนาค
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) Mourinho invokes Dowman to shut down Pitarch loan talk at Re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bernabeu-approval-osasuna) ครึ่งแรก: เรอัล มาดริด 1-0 โอซาซูนา วินิซิอุส จูเนียร์ และบั
-  รวมเป็นโพสต์เดียว (mourinho-alexander-arnold-january-exit): LaLiga: Mourinho Draws the Line—No January Exit fo + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (guler-numbers-mourinho-shackles): Guler smashes his old numbers as Mourinho removes  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mctominay-bellingham-real-madrid-rumour): อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอั + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-copa-del-rey-ban): โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอ + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (haaland-agent-contact-real-madrid-barca): ข่าวลือย้ายทีม: ฟาน ไดจ์กเปิดทางบาร์เซโลนา, แผนเรอ + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-calls-up-academy-copa): Mourinho calls up three Real Madrid academy talent + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 30/60 ข่าว (เกณฑ์ 4/10)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid-transfer) มาร์ก้า: ประธานเรอัล มาดริดดันแผนปฏิรูป Ла Лига ตั้ง 8 สโมสร
+  รวมเป็นโพสต์เดียว (mourinho-100-laliga-wins): Top four Real Madrid managers to win 100 LaLiga ga + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-13-year-suspension-copa): โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอ + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (mctominay-real-madrid-bellingham): อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอั + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-trent-alexander-arnold-january): LaLiga: Mourinho Draws the Line—No January Exit fo + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (militao-praises-mourinho-workload): ‘He’s taking good care of me’: Militao praises Mou + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (guler-numbers-mourinho): Guler smashes his old numbers as Mourinho removes  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-asks-fans-leave-vini): Mourinho asks fans to leave Vini 'in peace' after  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (haaland-real-madrid-barca-contact): นักข่าวเรอัล มาดริดเผยทีมของฮาลันด์ติดต่อเรอัล มาด + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 23/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Mbappe diving row escalates as Valdano and Mourinho defend Real Madrid
+  9/10 ‘He knows very well what the club needs and feels’: Ex-Real Madrid bos
+  9/10 José Mourinho’s astonishing revelations about the Real Madrid locker r
+  9/10 How Jose Mourinho reacted to Vini Jr's super goal vs Osasuna – spotted
   9/10 Liverpool legend backs Real Madrid for Champions League glory; compare
-  9/10 'It was pure poetry': Steven Gerrard compares Kylian Mbappe's explosiv
-  8/10 Mbappe diving row escalates as Valdano and Mourinho defend Real Madrid
-  8/10 Real Madrid boss Jose Mourinho is a 'funny guy' but gets 'f***ed up' w
-  8/10 Tebas Dismisses Mourinho’s La Liga Refereeing Claims
+  ฝากระบบ X หาภาพแทน: Mbappe diving row escalates as Valdano and Mourinho defend R
+  ฝากระบบ X หาภาพแทน: ‘He knows very well what the club needs and feels’: Ex-Real 
+  ฝากระบบ X หาภาพแทน: How Jose Mourinho reacted to Vini Jr's super goal vs Osasuna
   ฝากระบบ X หาภาพแทน: Liverpool legend backs Real Madrid for Champions League glor
   ฝากระบบ X หาภาพแทน: 'It was pure poetry': Steven Gerrard compares Kylian Mbappe'
+  ฝากระบบ X หาภาพแทน: Top four Real Madrid managers to win 100 LaLiga games ft. Jo
   ฝากระบบ X หาภาพแทน: Real Madrid boss Jose Mourinho is a 'funny guy' but gets 'f*
-  ฝากระบบ X หาภาพแทน: Tebas Dismisses Mourinho’s La Liga Refereeing Claims
-  ฝากระบบ X หาภาพแทน: ‘It’s the truth, and the rest is just talk’: La Liga chief T
-  ฝากระบบ X หาภาพแทน: LaLiga: Mourinho Draws the Line—No January Exit for Alexande
-  ฝากระบบ X หาภาพแทน: Mourinho has solved Real Madrid's biggest problem after bold
-  ฝากระบบ X หาภาพแทน: 'His winning track record commands immediate respect': Marc 
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.48], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 9}) La explosión de Güler no tiene límites
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.38, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.48], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) La explosión de Güler no tiene límites
-  ฝากระบบ X หาภาพแทน: Jose Mourinho has found the perfect formula to manage Vinici
-  ฝากระบบ X หาภาพแทน: “The greatest of them all, whether people like it or not, is
-  ฝากระบบ X หาภาพแทน: อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอัล มาดริด แ
-  ฝากระบบ X หาภาพแทน: อันเดร์ เอร์เรรา: ชอบหรือไม่ชอบ เรอัล มาดริดคือสโมสรที่ยิ่งใ
-  ฝากระบบ X หาภาพแทน: José Mourinho’s astonishing revelations about the Real Madri
-  ฝากระบบ X หาภาพแทน: How Jose Mourinho reacted to Vini Jr's super goal vs Osasuna
-  ฝากระบบ X หาภาพแทน: Mourinho Surpasses Guardiola with Historic La Liga Winning R
-  ฝากระบบ X หาภาพแทน: Real Madrid defender opens up on Mourinho's careful manageme
-  ฝากระบบ X หาภาพแทน: Mourinho asks fans to leave Vini 'in peace' after stunning M
-  ฝากระบบ X หาภาพแทน: Mourinho won't settle for it: the frightening numbers behind
-  ฝากระบบ X หาภาพแทน: Mourinho isn’t satisfied despite Real Madrid setting new sea
-  ฝากระบบ X หาภาพแทน: Real Madrid boss Mourinho sends Vinícius Jr. message to the 
-  ฝากระบบ X หาภาพแทน: Arbeloa 'happy' if Mourinho back at Real Madrid next season
   ฝากระบบ X หาภาพแทน: โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอัล มาดริดใ
+  ฝากระบบ X หาภาพแทน: อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอัล มาดริด แ
+  ฝากระบบ X หาภาพแทน: LaLiga: Mourinho Draws the Line—No January Exit for Alexande
+  ฝากระบบ X หาภาพแทน: อันเดร์ เอร์เรรา: ชอบหรือไม่ชอบ เรอัล มาดริดคือสโมสรที่ยิ่งใ
+  ฝากระบบ X หาภาพแทน: ‘He’s taking good care of me’: Militao praises Mourinho for 
+  ฝากระบบ X หาภาพแทน: 'Bravo for standing up for his girl!': Cucurella unfiltered 
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.48], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 8}) La explosión de Güler no tiene límites
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.48], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) La explosión de Güler no tiene límites
+  ฝากระบบ X หาภาพแทน: Mourinho asks fans to leave Vini 'in peace' after stunning M
   ฝากระบบ X หาภาพแทน: Be patient, work - Mourinho tells Real Madrid star over lack
-  ฝากระบบ X หาภาพแทน: ข่าวลือย้ายทีม: ฟาน ไดจ์กเปิดทางบาร์เซโลนา, แผนเรอัล มาดริดล
-ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: ครึ่งแรก: เรอัล มาดริด 1-0 โอซาซูนา วินิซิอุส จูเนียร์ และบั
+ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 0 (สำรอง 0)

@@ -656,20 +656,28 @@
 "533904023765526|https://thestandard.co/?p=1289237",
 "533904023765526|https://www.matichon.co.th/?p=6014296",
 "533904023765526|https://www.khaosod.co.th/?p=10503276",
-"533904023765526|CBMiV0FVX3lxTE50NWNvTXZ2dmRvSm9HZU5HT21TbWQ4Q1E3SGVURzNDdlU4cDBRaEZqMXFIYmE0ekpubHBHZDRoTE9vVHBsTUZwcGRuaXU5dXFLUjhMUWxuYw"
+"533904023765526|CBMiV0FVX3lxTE50NWNvTXZ2dmRvSm9HZU5HT21TbWQ4Q1E3SGVURzNDdlU4cDBRaEZqMXFIYmE0ekpubHBHZDRoTE9vVHBsTUZwcGRuaXU5dXFLUjhMUWxuYw",
+"533904023765526|https://thestandard.co/?p=1289340",
+"533904023765526|https://www.khaosod.co.th/?p=10503780",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6440495",
+"533904023765526|https://www.khaosod.co.th/?p=10503763",
+"533904023765526|CBMiV0FVX3lxTFB5UVY4eTU1bUtzOTg5b2ltVkNaYk9OdVZlNTM3eVB0RVhLa2JWZjRyMGhKdmVfWkZ1LUNodXlJNUxVQkdFNVREdVVtd3lkRlpoZ0FkSVVRcw",
+"533904023765526|https://www.matichon.co.th/?p=6014924",
+"533904023765526|https://www.khaosod.co.th/?p=10503781",
+"498481313357999|https://www.marca.com/radio/2026/12/15/david-sanchez-advierte-mourinho-discurso-llorar-tema-arbitraje-cansa.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/15/ex-barca-denuncia-norma-jugadores-real-madrid-tendencia-tirarse.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261214/1004263149/norma-jugadores-madrid-tienden-tirarse-facilmente.html",
+"498481313357999|Post 4766886 at talkSPORT",
+"498481313357999|https://www.football365.com/?p=936874"
 ],
 "daily": {
 "2026-12-15": {
-"498481313357999": 5,
-"533904023765526": 6
+"498481313357999": 8,
+"533904023765526": 9
 }
 },
 "stories": {
 "533904023765526": {
-"burglary-ex-deputy-pm": {
-"ts": 1797175195.3649704,
-"title": "บุกรวบหนุ่ม ลักทรัพย์ บ้านอดีตรองนายกรัฐมนตรี พรรคพวกโดนจับไปหมดแล้ว"
-},
 "pm25-bangkok-wfh-dec14": {
 "ts": 1797211216.1310668,
 "title": "PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 อันดับเขตกทม. ฝุ่นพิษพุ่งสูงสุด"
@@ -725,13 +733,21 @@
 "phuangpetch-kathatham-cabinet": {
 "ts": 1797304907.3528256,
 "title": "ประเสริฐ โบ้ย ถาม นายกฯ ปรับ ครม. ดึง กล้าธรรม ร่วมรัฐบาลหรือไม่ ยัน พท.โควตาเดิม"
+},
+"wannor-south-fire": {
+"ts": 1797323063.244781,
+"title": "วันนอร์ คุยนายกฯแล้ว ไร้วี่แววถูกเขี่ยพ้นรัฐบาล ลั่นทุ่มสุดตัวแก้ไฟใต้ หลังรอกว่า20ปี"
+},
+"anutin-no-new-year-gift": {
+"ts": 1797323182.2168303,
+"title": "‘นายกฯ’ บอกไม่มี ‘ของขวัญปีใหม่’ แต่มีหน้าที่ ‘บันดาลสิ่งดีๆ’ ให้ประเทศ-ประชาชน"
+},
+"commerce-committee-ecommerce-platform": {
+"ts": 1797323289.0746715,
+"title": "กมธ.พาณิชย์ฯ ชง 4 ข้อเสนอ คุมเข้มแพลตฟอร์ม อีคอมเมิร์ซ จ่อเข้าพบ ศุภจี 21 ธ.ค. นี้"
 }
 },
 "498481313357999": {
-"match-analysis-osasuna": {
-"ts": 1797193089.4355133,
-"title": "Polémica, análisis y reacciones del Real Madrid - Osasuna de LaLiga EA Sports"
-},
 "match-report-osasuna": {
 "ts": 1797200378.914367,
 "title": "Triunfo fácil del Real Madrid ante Osasuna"
@@ -779,6 +795,18 @@
 "endrick-man-utd-rumour": {
 "ts": 1797297699.3196309,
 "title": "Jose Mourinho reacts after learning Man Utd want to sign Endrick from Real Madrid in January"
+},
+"mourinho-arbitraje-criticism": {
+"ts": 1797323388.6648233,
+"title": "David Sánchez advierte a Mourinho: \"El discurso de llorar en el tema del arbitraje ya cansa\""
+},
+"barca-ex-player-real-madrid-diving": {
+"ts": 1797323423.690652,
+"title": "Un ex del Barça denuncia que \"por norma los jugadores del Real Madrid tienen tendencia a tirarse\""
+},
+"vinicius-arsenal-divorce-rumour": {
+"ts": 1797323445.27264,
+"title": "Real Madrid and Vinicius Jr heading for ‘amicable divorce’ as Arsenal told new price tag"
 }
 }
 }

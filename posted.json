@@ -675,12 +675,18 @@
 "533904023765526|https://www.matichon.co.th/?p=6015078",
 "533904023765526|https://www.khaosod.co.th/?p=10503881",
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/15/mbappe-liston-imposible.html",
-"498481313357999|https://www.marca.com/radio/2026/12/15/tenso-enganchon-irene-junquera-david-bernabeu-mbappe-calladita-despues-dos-anos-lleva-madrid.html"
+"498481313357999|https://www.marca.com/radio/2026/12/15/tenso-enganchon-irene-junquera-david-bernabeu-mbappe-calladita-despues-dos-anos-lleva-madrid.html",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6441246",
+"533904023765526|CBMiVEFVX3lxTE51dUlsT2VkM21ZQUR3LWFEUmt5UU9LM3BhYjVEZktpRDEwdC1GVm9QOTFCWGYzaG84c0lGZktBb0s1ZFpudXZSVnF1UWJFVFI1XzJISw",
+"533904023765526|https://www.khaosod.co.th/?p=10504019",
+"533904023765526|https://www.khaosod.co.th/?p=10503929",
+"533904023765526|https://www.khaosod.co.th/?p=10504018",
+"498481313357999|https://www.marca.com/futbol/real-madrid/opinion/2026/12/15/mourinho-frase-rodney-marsh.html"
 ],
 "daily": {
 "2026-12-15": {
-"498481313357999": 10,
-"533904023765526": 13
+"498481313357999": 11,
+"533904023765526": 17
 }
 },
 "stories": {
@@ -752,25 +758,13 @@
 "commerce-committee-ecommerce-platform": {
 "ts": 1797323289.0746715,
 "title": "กมธ.พาณิชย์ฯ ชง 4 ข้อเสนอ คุมเข้มแพลตฟอร์ม อีคอมเมิร์ซ จ่อเข้าพบ ศุภจี 21 ธ.ค. นี้"
+},
+"radklao-criticizes-government-pollution": {
+"ts": 1797333647.1499264,
+"title": "‘รัดเกล้า’ ซัดรัฐบาลขาด ‘เจตจำนงทางการเมือง’ แก้มลพิษ จี้ตั้ง ‘บอร์ดสารพิษระดับชาติ’"
 }
 },
 "498481313357999": {
-"vinicius-stunner-osasuna": {
-"ts": 1797200433.4502277,
-"title": "Vinicius, un golazo con mensaje"
-},
-"gonzalez-fuertes-penalty-osasuna": {
-"ts": 1797200476.9298918,
-"title": "González Fuertes, sobre el penalti de Mbappé: \"Me parece poca cosa para pitar penalti\""
-},
-"mourinho-pitarch-osasuna": {
-"ts": 1797204027.6030335,
-"title": "Mourinho le cierra la puerta a Thiago Pitarch: \"Si viene a hablar conmigo, le digo que no\""
-},
-"table-impact-osasuna": {
-"ts": 1797204039.3609703,
-"title": "Así queda la clasificación de LaLiga tras el triunfo del Real Madrid ante Osasuna"
-},
 "arrasate-reaction-osasuna": {
 "ts": 1797207713.5157363,
 "title": "Arrasate: \"Cuando el Real Madrid huele la sangre, ya sabes lo que pasa\""

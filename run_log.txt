@@ -3,94 +3,104 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 20/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: wannor-prachachat-meeting) ‘วันนอร์’ ยัน ไร้บทลงโทษ สส. ประชาชาติ โหวตสวนซักฟอก ชี้เป็น
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: wannor-prachachat-meeting) ‘วันนอร์’ ยันไม่ลงโทษ สส. โหวตสวน ชี้เป็นเอกสิทธิ์ตาม รธน. ไ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: wannor-south-fire) ‘วันนอร์’ เข้าใจ ‘ทวี-กมลศักดิ์’ ปมการโหวตสวนมติพรรคร่วมรัฐบ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) ครม. อนุมัติ 2 โครงการใหญ่ ‘ช่วยไทยพลัส’ วงเงินรวม 12,800 ล้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: wannor-south-fire) ครม. อนุมัติแต่งตั้งข้าราชการระดับสูง 3 ตำแหน่ง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) ดีเดย์ 4 ม.ค.70 ‘รถเก่าแลกใหม่-มอเตอร์ไซค์ช่วยไทยพลัส’ เงื่อ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) เปิดเงื่อนไขโครงการ “รถเก่าแลกใหม่ช่วยไทยพลัส-มอเตอร์ไซค์ช่ว
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: commerce-committee-ecommerce-platform) ราคาน้ำมันพรุ่งนี้ 16 ธ.ค. 2569 เบนซิน-ดีเซล-แก๊สโซฮอล์ ลิตร
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 5/10)
-  9/10 ยศชนัน เดินหน้า 2 กลไก เจรจา “ว้า” ควบคู่ช่องทางการทูต แก้ปัญหาสารพิษข
-  9/10 "จุลพันธ์" โต้ "ประกันสังคมก้าวหน้า" ซัดแนวคิดเผด็จการ | จับข่าวคุย | 
-  8/10 ไม่ทน "ลิซ่า" ลุยดำเนินคดีถึงที่สุด ปมโซเชียลจีนปล่อยข่าวเท็จโจมตีหนัก
-  8/10 สธ.เผย PM2.5 เกินมาตรฐาน 20 จังหวัด ยังไม่พบพื้นที่สีแดง ดูแลกลุ่มเปรา
-  8/10 ‘บิ๊กโจ๊ก’ สะดุ้ง! ผู้ประกาศข่าวชื่อดังเปิดสถิติคดีบัญชีเท็จ-รวยผิดปกต
-  ฝากระบบ X หาภาพแทน: ยศชนัน เดินหน้า 2 กลไก เจรจา “ว้า” ควบคู่ช่องทางการทูต แก้ปั
-  ฝากระบบ X หาภาพแทน: "จุลพันธ์" โต้ "ประกันสังคมก้าวหน้า" ซัดแนวคิดเผด็จการ | จับ
-  ฝากระบบ X หาภาพแทน: ไม่ทน "ลิซ่า" ลุยดำเนินคดีถึงที่สุด ปมโซเชียลจีนปล่อยข่าวเท็
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.088, 0.985, 0.138], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สธ.เผย PM2.5 เกินมาตรฐาน 20 จังหวัด ยังไม่พบพื้นที
-  ฝากระบบ X หาภาพแทน: สธ.เผย PM2.5 เกินมาตรฐาน 20 จังหวัด ยังไม่พบพื้นที่สีแดง ดูแ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [334, 678], 'head_cut': False, 'collage': False, 'people_x': [115, 862], 'face_bottom': 0.771, 'bottom_clear': False, 'score': 8}) ‘บิ๊กโจ๊ก’ สะดุ้ง! ผู้ประกาศข่าวชื่อดังเปิดสถิติคด
-  ฝากระบบ X หาภาพแทน: ‘บิ๊กโจ๊ก’ สะดุ้ง! ผู้ประกาศข่าวชื่อดังเปิดสถิติคดีบัญชีเท็จ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [824, 87, 983, 138], 'main_face_x': [0.18, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.74], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) ส.ส.โหน่งฮึ่ม! ส่งทนายถามความคืบหน้าคดีกากอะลูมิเน
-  ฝากระบบ X หาภาพแทน: ส.ส.โหน่งฮึ่ม! ส่งทนายถามความคืบหน้าคดีกากอะลูมิเนียมดรอสไปถ
-  ฝากระบบ X หาภาพแทน: "ทักษิณ" ส่อวืดนิรโทษ 4 คดี คาด "คณะกรรมการชุดใหญ่" เห็นตรงก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.046, 0.998, 0.17], 'main_face_x': [0.264, 0.378], 'head_cut': False, 'collage': False, 'people_x': [0.169, 0.941], 'face_bottom': 0.495, 'bottom_clear': True, 'score': 8}) ลาซาด้า จับมือสถานทูตอังกฤษ ดัน UK Pavilion ปี 4 ข
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.957, 0.096], 'main_face_x': [0.05, 0.22], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.57], 'face_bottom': 0.094, 'bottom_clear': True, 'score': 4}) ลาซาด้า จับมือสถานทูตอังกฤษ ดัน UK Pavilion ปี 4 ข
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.016, 0.906, 0.088], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 4}) ลาซาด้า จับมือสถานทูตอังกฤษ ดัน UK Pavilion ปี 4 ข
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.033, 0.99, 0.203], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.098, 0.45], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 3}) ลาซาด้า จับมือสถานทูตอังกฤษ ดัน UK Pavilion ปี 4 ข
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.033, 0.975, 0.117], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [[0.231, 0.407]], 'face_bottom': 0.697, 'bottom_clear': False, 'score': 3}) ลาซาด้า จับมือสถานทูตอังกฤษ ดัน UK Pavilion ปี 4 ข
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.846, 0.37, 0.994, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 2}) ลาซาด้า จับมือสถานทูตอังกฤษ ดัน UK Pavilion ปี 4 ข
-  ฝากระบบ X หาภาพแทน: ลาซาด้า จับมือสถานทูตอังกฤษ ดัน UK Pavilion ปี 4 ขน 8,000 สิ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.51, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9}) ‘หมิว’ เปิดเบื้องหลังประชุม ครม. 4 เรื่องที่ ‘นายก
-  ฝากระบบ X หาภาพแทน: ‘หมิว’ เปิดเบื้องหลังประชุม ครม. 4 เรื่องที่ ‘นายกฯ อนุทิน’ 
-  ฝากระบบ X หาภาพแทน: ลมหนาวเริ่มบุก! 20 ธ.ค. เริ่มที่อีสาน-เหนือตอนบน คาดถึง กทม.
-  ฝากระบบ X หาภาพแทน: อนุทิน ทัวร์ห้องทำงาน ยศชนัน ท่ามกลางกระแสข่าว ปรับ ครม. | จ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.038, 0.985, 0.147], 'main_face_x': [0.372, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.697], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 6}) ‘ทักษิณ’ ขึ้นเวทีเสวนามหิดล บรรยาย‘อาชญากรรมเปลี่ย
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.45], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.91], 'face_bottom': 0.79, 'bottom_clear': True, 'score': 6}) ‘ทักษิณ’ ขึ้นเวทีเสวนามหิดล บรรยาย‘อาชญากรรมเปลี่ย
-  ฝากระบบ X หาภาพแทน: ‘ทักษิณ’ ขึ้นเวทีเสวนามหิดล บรรยาย‘อาชญากรรมเปลี่ยนไป เราเข้
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: kan-jomphlang-dsi) UPDATE: DSI สอบมาราธอน ‘กัน จอมพลัง’ 5 ชั่วโมง ชี้ เจ้าตัวระ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: suan-tod-car-trunk) ☀️ โครงการโซลาร์ภาคประชาชน รัฐช่วยเพิ่ม ติดโซลาร์ง่ายขึ้น ปร
+  รวมเป็นโพสต์เดียว (radklao-criticizes-government-pollution): ‘รัดเกล้า’ ซัดรัฐบาลขาด ‘เจตจำนงทางการเมือง’ แก้มล + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (suchart-welcoming-foreign-dignitaries): “รมว.สุชาติ” ผู้แทนรัฐบาล ต้อนรับรอง นายกฯ กัมพูชา + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (suchart-mangrove-restoration): “สุชาติ” ชูความสำเร็จ “ป่าชายเลนพระเจดีย์กลางน้ำ”  + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 10/60 ข่าว (เกณฑ์ 5/10)
+  9/10 ‘รัดเกล้า’ ซัดรัฐบาลขาด ‘เจตจำนงทางการเมือง’ แก้มลพิษ จี้ตั้ง ‘บอร์ดสา
+  9/10 นายกฯ ขอชมห้องทำงาน “ยศชนัน” ท่ามกลางกระแสข่าวปรับ ครม. – ดึงพรรคกล้าธ
+  8/10 ทักษิณ จ่อ เสวนาพิเศษ ของมหาวิทยาลัยมหิดล 20 ธ.ค.นี้
+  7/10 ฝันร้ายทั้งหมู่บ้าน ชาวบ้านล้างหน้า แปรงฟัน ได้กลิ่นเหม็นเน่า ผงะเจอศพ
+  6/10 คนขับรถพ่วง เล่านาทีรถทัวร์พุ่งชนด่านตรวจ เผยตำรวจโดดหลบแล้ว แต่ไม่ทัน
+  ฝากระบบ X หาภาพแทน: นายกฯ ขอชมห้องทำงาน “ยศชนัน” ท่ามกลางกระแสข่าวปรับ ครม. – ดึ
+  ฝากระบบ X หาภาพแทน: ทักษิณ จ่อ เสวนาพิเศษ ของมหาวิทยาลัยมหิดล 20 ธ.ค.นี้
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.033, 0.992, 0.161], 'main_face_x': [0.548, 0.887], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.989], 'face_bottom': 0.443, 'bottom_clear': False, 'score': 6}) กรมควบคุมโรคเตือน ‘พิษสุนัขบ้า’ ปี 69 คร่าชีวิตแล้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.85], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) กรมควบคุมโรคเตือน ‘พิษสุนัขบ้า’ ปี 69 คร่าชีวิตแล้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.86], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) กรมควบคุมโรคเตือน ‘พิษสุนัขบ้า’ ปี 69 คร่าชีวิตแล้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.81], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) ครม. เคาะเก็บค่าธรรมเนียมนักท่องเที่ยวต่างชาติ 450
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+
+[1] เดลินิวส์: ‘รัดเกล้า’ ซัดรัฐบาลขาด ‘เจตจำนงทางการเมือง’ แก้มลพิษ จี้ตั้ง ‘บอร์ดสารพิษระดับชาติ’
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1743858044125618
+  ✓ โพสต์แล้ว id=533904023765526_1022555774256194
+
+[2] ข่าวสด: ฝันร้ายทั้งหมู่บ้าน ชาวบ้านล้างหน้า แปรงฟัน ได้กลิ่นเหม็นเน่า ผงะเจอศพ จนท.ประปา ในแทงค์น้ำหมู่บ้าน
+  ตั้งเวลาโพสต์ 18:29
+  ✓ ลงสตอรี่แล้ว id=1497840162518467
+  ✓ โพสต์แล้ว id=1022556067589498
+
+[3] ข่าวสด: คนขับรถพ่วง เล่านาทีรถทัวร์พุ่งชนด่านตรวจ เผยตำรวจโดดหลบแล้ว แต่ไม่ทัน
+  ตั้งเวลาโพสต์ 18:44
+  ✓ ลงสตอรี่แล้ว id=1928166611528264
+  ✓ โพสต์แล้ว id=1022557487589356
+
+[4] ข่าวสด: ไรเดอร์ส่งเสื้อโครมฮาร์ท ผ่านไป 2 ชั่วโมง มีคนมาหยิบไป ตั้งคำถามคนเดียวกันมั้ย เจ้าของแจ้งความแล้ว
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 18:59
+  ✓ ลงสตอรี่แล้ว id=1040260921747755
+  ✓ โพสต์แล้ว id=1022557907589314
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 18/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 19/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-100-wins-record) Mourinho Surpasses Guardiola with Historic La Liga Winning R
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) นักข่าวเผย วินิซิอุส จูเนียร์ รับฟังคนรอบข้าง กำลังทบทวนอนาค
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bernabeu-approval-osasuna) เรอัล มาดริด 5-0 โอซาซูนา: กือเลอร์และวินิซิอุส จูเนียร์ยิงส
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-man-utd-rumour) Jose Mourinho reacts after learning Man Utd want to sign End
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) Mourinho mocks criticism over young Real Madrid talents
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) No one asks Arteta: Mourinho makes eye-catching claim over R
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) Vinicius Junior: Euro expert drops Real Madrid 'divorce' bom
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pitarch-osasuna) José Mourinho rules out another Real Madrid youngster’s wint
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) Mourinho invokes Dowman to shut down Pitarch loan talk at Re
-  รวมเป็นโพสต์เดียว (mourinho-vini-critics): Mourinho Hits Back At Boos From Vini Critics + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (trent-january-rumour): Trent Alexander-Arnold: Liverpool reach decision o + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-copa-suspension-myth): Mourinho avoids 13-year-old suspension ahead of Re + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-callup-copa): Mourinho calls up three Real Madrid academy talent + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 32/60 ข่าว (เกณฑ์ 4/10)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) นักข่าวเผย วินิซิอุส จูเนียร์ รับฟังคนรอบข้าง กำลังทบทวนอนาค
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bernabeu-approval-osasuna) El Real Madrid llevará a cabo el 31 de diciembre el tradicio
+  รวมเป็นโพสต์เดียว (mourinho-trent-january-exit): LaLiga: Mourinho Draws the Line—No January Exit fo + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-vini-critics-boos): Mourinho Hits Back At Boos From Vini Critics + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (gerrard-mbappe-henry-comparison): Liverpool legend backs Real Madrid for Champions L + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-13-year-ban-copa): โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอ + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-calls-up-castilla-copa): Mourinho calls up three Real Madrid academy talent + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (guler-shines-mourinho): Guler smashes his old numbers as Mourinho removes  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (ander-herrera-real-madrid-greatest): “The greatest of them all, whether people like it  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mctominay-real-madrid-bellingham): อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอั + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 4/10)
+  9/10 LaLiga: Mourinho Draws the Line—No January Exit for Alexander-Arnold a
   9/10 Mourinho Hits Back At Boos From Vini Critics
   9/10 Liverpool legend backs Real Madrid for Champions League glory; compare
-  9/10 'It was pure poetry': Steven Gerrard compares Kylian Mbappe's explosiv
   9/10 'His winning track record commands immediate respect': Marc Cucurella 
-  8/10 Tenso enganchón entre Irene Junquera y David Bernabéu por Mbappé: "Cal
+  8/10 เชลซีส่งแมวมองดูรามอน ขณะที่เรอัล มาดริดถือสิทธิ์ซื้อกลับ 9 ล้านยูโร
+  ฝากระบบ X หาภาพแทน: LaLiga: Mourinho Draws the Line—No January Exit for Alexande
   ฝากระบบ X หาภาพแทน: Mourinho Hits Back At Boos From Vini Critics
   ฝากระบบ X หาภาพแทน: Liverpool legend backs Real Madrid for Champions League glor
-  ฝากระบบ X หาภาพแทน: 'It was pure poetry': Steven Gerrard compares Kylian Mbappe'
-  ฝากระบบ X หาภาพแทน: 'His winning track record commands immediate respect': Marc 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.53)
-  ฝากระบบ X หาภาพแทน: José Mourinho’s astonishing revelations about the Real Madri
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold: Liverpool reach decision on signing 
-  ฝากระบบ X หาภาพแทน: Mourinho avoids 13-year-old suspension ahead of Real Madrid’
-  ฝากระบบ X หาภาพแทน: Scott McTominay x Jude Bellingham! Why Scotland star would n
-  ฝากระบบ X หาภาพแทน: นักข่าวเรอัล มาดริดเผยทีมของฮาลันด์ติดต่อเรอัล มาดริดและบาร์
-  ฝากระบบ X หาภาพแทน: อันเดร์ เอร์เรรา: ชอบหรือไม่ชอบ เรอัล มาดริดคือสโมสรที่ยิ่งใ
+  ฝากระบบ X หาภาพแทน: เชลซีส่งแมวมองดูรามอน ขณะที่เรอัล มาดริดถือสิทธิ์ซื้อกลับ 9 
+  ฝากระบบ X หาภาพแทน: Real Madrid boss Jose Mourinho is a 'funny guy' but gets 'f*
+  ฝากระบบ X หาภาพแทน: โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอัล มาดริดใ
+  ฝากระบบ X หาภาพแทน: How Jose Mourinho reacted to Vini Jr's super goal vs Osasuna
   ฝากระบบ X หาภาพแทน: Mourinho calls up three Real Madrid academy talents ahead of
-  ฝากระบบ X หาภาพแทน: ข่าวลือย้ายทีม: ฟาน ไดจ์กเปิดทางบาร์เซโลนา, แผนเรอัล มาดริดล
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.375, 0.435], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) La explosión de Güler no tiene límites
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.42], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.5], 'face_bottom': 0.36, 'bottom_clear': True, 'score': 8}) La explosión de Güler no tiene límites
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 6}) El Real Madrid llevará a cabo el 31 de diciembre e
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 7}) El Real Madrid llevará a cabo el 31 de diciembre e
-ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Mourinho has solved Real Madrid's biggest problem after bold
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.375, 0.425], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.48], 'face_bottom': 0.32, 'bottom_clear': True, 'score': 9}) La explosión de Güler no tiene límites
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.48], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) La explosión de Güler no tiene límites
+  ฝากระบบ X หาภาพแทน: Mourinho won't settle for it: the frightening numbers behind
+  ฝากระบบ X หาภาพแทน: Arbeloa 'happy' if Mourinho back at Real Madrid next season
+  ฝากระบบ X หาภาพแทน: Jose Mourinho has found the perfect formula to manage Vinici
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ฝากระบบ X หาภาพแทน: Clip sparks debate: Mourinho decision surprises Vinicius and
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.505, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.155, 0.835], 'face_bottom': 0.252, 'bottom_clear': True, 'score': 8}) El presidente del Como: "Todo puede pasar con Nico
+  ฝากระบบ X หาภาพแทน: El presidente del Como: "Todo puede pasar con Nico Paz"
+  ฝากระบบ X หาภาพแทน: “The greatest of them all, whether people like it or not, is
+  ฝากระบบ X หาภาพแทน: อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอัล มาดริด แ
+  ฝากระบบ X หาภาพแทน: Be patient, work - Mourinho tells Real Madrid star over lack
+  ฝากระบบ X หาภาพแทน: Perez re-elected at Real Madrid paving way for Mourinho retu
+  ฝากระบบ X หาภาพแทน: Mourinho isn’t satisfied despite Real Madrid setting new sea
+  ฝากระบบ X หาภาพแทน: Tebas responds to Mourinho: Barcelona are having an extraord
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.18-0.28)
+ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Marca: Tenso enganchón entre Irene Junquera y David Bernabéu por Mbappé: "Calladita después de los dos años que lleva el Madrid"
-  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ ลงสตอรี่แล้ว id=2718503971914795
-  ✓ โพสต์แล้ว id=498481313357999_122212986938769030
+[1] Marca: Mourinho y la frase de Rodney Marsh
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1597196295546849
+  ✓ โพสต์แล้ว id=498481313357999_122212992494769030

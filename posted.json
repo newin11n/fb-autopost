@@ -709,11 +709,13 @@
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/15/trabajaremos-tema-penaltis-da-casualidad.html",
 "498481313357999|https://www.marca.com/futbol/2026/12/15/lopetegui-marca-me-atribuyo-merito-rodri-bueno.html",
 "498481313357999|https://www.managingmadrid.com/?p=116760",
-"498481313357999|CBMiugFBVV95cUxPaUtNb3phLWJoTEkzMXY0N2pOaHg1ZFBUcDI5eHYyUTZld0N6czNadkt4OUhXc3g4N3VVd0JJd0dIb0tmMkZmYW5ncThSQnNkNGhEdXNSRWhhRDdjc05yMjFLc0xPMHM3eVZWcGNwb2RfNHBYYUZuWWh3dnNUT1NrUENubjc2RVFRQmlVVUFvaWVvb1VkWXFZWUNidFM3SkxreTAwZzRKWTFiVFRxREtNcTRwaHZfbk9YbkE"
+"498481313357999|CBMiugFBVV95cUxPaUtNb3phLWJoTEkzMXY0N2pOaHg1ZFBUcDI5eHYyUTZld0N6czNadkt4OUhXc3g4N3VVd0JJd0dIb0tmMkZmYW5ncThSQnNkNGhEdXNSRWhhRDdjc05yMjFLc0xPMHM3eVZWcGNwb2RfNHBYYUZuWWh3dnNUT1NrUENubjc2RVFRQmlVVUFvaWVvb1VkWXFZWUNidFM3SkxreTAwZzRKWTFiVFRxREtNcTRwaHZfbk9YbkE",
+"498481313357999|https://www.marca.com/futbol/copa-rey/2026/12/15/alcalde-avila-declarado-cule-vaticina-derrota-2-1-madrid.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261215/1004263420/alcalde-avila-declarado-seguidor-barca-vaticina-real-madrid-perdera-2-1.html"
 ],
 "daily": {
 "2026-12-16": {
-"498481313357999": 1
+"498481313357999": 2
 }
 },
 "stories": {
@@ -847,6 +849,10 @@
 "mourinho-asencio-training": {
 "ts": 1797355125.4066055,
 "title": "Asencio rejoins Real Madrid squad in training"
+},
+"avila-mayor-prediction": {
+"ts": 1797358763.070476,
+"title": "El alcalde de Ávila, declarado culé, vaticina una derrota 2-1 del Madrid"
 }
 }
 }

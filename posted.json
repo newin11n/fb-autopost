@@ -707,12 +707,13 @@
 "533904023765526|https://www.khaosod.co.th/?p=10504286",
 "533904023765526|https://www.khaosod.co.th/?p=10504322",
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/15/trabajaremos-tema-penaltis-da-casualidad.html",
-"498481313357999|https://www.marca.com/futbol/2026/12/15/lopetegui-marca-me-atribuyo-merito-rodri-bueno.html"
+"498481313357999|https://www.marca.com/futbol/2026/12/15/lopetegui-marca-me-atribuyo-merito-rodri-bueno.html",
+"498481313357999|https://www.managingmadrid.com/?p=116760",
+"498481313357999|CBMiugFBVV95cUxPaUtNb3phLWJoTEkzMXY0N2pOaHg1ZFBUcDI5eHYyUTZld0N6czNadkt4OUhXc3g4N3VVd0JJd0dIb0tmMkZmYW5ncThSQnNkNGhEdXNSRWhhRDdjc05yMjFLc0xPMHM3eVZWcGNwb2RfNHBYYUZuWWh3dnNUT1NrUENubjc2RVFRQmlVVUFvaWVvb1VkWXFZWUNidFM3SkxreTAwZzRKWTFiVFRxREtNcTRwaHZfbk9YbkE"
 ],
 "daily": {
-"2026-12-15": {
-"498481313357999": 15,
-"533904023765526": 28
+"2026-12-16": {
+"498481313357999": 1
 }
 },
 "stories": {
@@ -842,6 +843,10 @@
 "jj-gabriel-real-madrid-transfer": {
 "ts": 1797337482.8693826,
 "title": "JJ Gabriel agent risks FA breach ahead of Real Madrid transfer from Manchester United"
+},
+"mourinho-asencio-training": {
+"ts": 1797355125.4066055,
+"title": "Asencio rejoins Real Madrid squad in training"
 }
 }
 }

@@ -2,19 +2,15 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 43/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 44/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
 [!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
   "error": {
     "code": 429,
@@ -22,66 +18,55 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 35/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 2
+บนเพจวันนี้มีแล้ว 39/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~39 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: barca-ex-player-real-madrid-diving) อดีตนักเตะบาร์เซโลนาเผยเรอัล มาดริดกดดันผู้ตัดสินเพื่อกลบจุด
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Nico Paz, con el Real Madrid pendiente, habla de su futuro y
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: barca-ex-player-real-madrid-diving) El ex del Barça que acusó al Madrid de 'piscinero' habla "si
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Como president delivers £67m Nico Paz transfer update as Rea
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Real Madrid receive major injury boost as Mourinho welcomes 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arbitraje-criticism) La sanción prescrita de Mourinho en Copa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Ya hay día y hora para el Real Madrid-Levante
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) La Liga claims victory over Real Madrid in Dubai assembly la
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) LaLiga se apunta una batalla más contra el Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-13) Real Madrid travels to China to close the "Mbappé case"
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-13) Real Madrid take fresh step to resolve Mbappe’s China contro
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-13) El Real Madrid viaja a China para cerrar el 'caso Mbappé'
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Despite Mourinho's wishes, Asensio could leave in… | Yalla S
-  รวมเป็นโพสต์เดียว (bellingham-mourinho-relationship): Jude Bellingham opens on his relationship with Rea + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (valverde-right-back-mourinho): Mourinho achieves what Xabi Alonso couldn't as fin + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (stiller-real-madrid-juventus): สื่ออิตาลีเผย สตุ๊ตการ์ทพร้อมขาย อันเจโล ชตีลเลอร์ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (bellingham-valuation-record): Real Madrid player valuations: Bellingham soars wh + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-copa-ban-avila): Mourinho escapes 13-year Copa del Rey ban to lead  + อีก 1 ข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid-transfer) นักข่าว: เรอัล มาดริด ติดต่อ แมนเชสเตอร์ ยูไนเต็ด เพื่อเซ็น 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-17) Real Madrid travels to China to close the "Mbappé case"
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-17) Real Madrid take fresh step to resolve Mbappe’s China contro
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-17) El Real Madrid viaja a China para cerrar el 'caso Mbappé'
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) La Liga claims victory over Real Madrid in Dubai assembly la
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-27) English players’ peak values: Jude Bellingham €200m, Raheem 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) Transfer Rumors: Yamal Threatens Barcelona Exit; Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) LaLiga se apunta una batalla más contra el Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-32) La sanción prescrita de Mourinho en Copa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Ya hay día y hora para el Real Madrid-Levante
+  รวมเป็นโพสต์เดียว (mourinho-endrick-saga): Mourinho opens fire on Endrick and his agent: Real + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-presser-pre-avila): Mourinho: “I approach the Copa with seriousness be + อีก 7 ข่าว
+  รวมเป็นโพสต์เดียว (lineker-mourinho-real-madrid): Lineker: "El ego de Mourinho encaja a la perfecció + อีก 1 ข่าว
 คัดข่าวตามความน่าสนใจ: ผ่าน 30/60 ข่าว (เกณฑ์ 4/10)
-  8/10 Mourinho's ego the perfect fit for Real Madrid - Lineker
-  8/10 Jose Mourinho hits 100 La Liga wins in 131 games — a faster start than
-  8/10 José Mourinho succeeds where Carlo Ancelotti and Xabi Alonso failed at
-  8/10 José Mourinho Sets New LaLiga Record After Real Madrid Victory.
-  8/10 Jose Mourinho hits back at critics by dragging Arsenal boss Mikel Arte
-  ฝากระบบ X หาภาพแทน: Mourinho's ego the perfect fit for Real Madrid - Lineker
-  ฝากระบบ X หาภาพแทน: Jose Mourinho hits 100 La Liga wins in 131 games — a faster 
-  ฝากระบบ X หาภาพแทน: Jose Mourinho hits back at critics by dragging Arsenal boss 
-  ฝากระบบ X หาภาพแทน: Jude Bellingham opens on his relationship with Real Madrid m
-  ฝากระบบ X หาภาพแทน: Mourinho achieves what Xabi Alonso couldn't as final decisio
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.91], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Rueda de prensa de Mourinho, en directo | Previa d
-  ฝากระบบ X หาภาพแทน: Rueda de prensa de Mourinho, en directo | Previa del Real Áv
-  ฝากระบบ X หาภาพแทน: สื่ออิตาลีเผย สตุ๊ตการ์ทพร้อมขาย อันเจโล ชตีลเลอร์ หลังเรอัล
-  ฝากระบบ X หาภาพแทน: Real Madrid player valuations: Bellingham soars while anothe
-  ฝากระบบ X หาภาพแทน: Jose Mourinho just made Thibaut Courtois' job a lot easier
-  ฝากระบบ X หาภาพแทน: สองยักษ์ใหญ่ลา ลีกา เปิดศึกชิงตัว! เรอัล มาดริด และ บาร์เซโล
-  ฝากระบบ X หาภาพแทน: Ferland Mendy faces battle to regain Real Madrid starting pl
-  ฝากระบบ X หาภาพแทน: Mourinho escapes 13-year Copa del Rey ban to lead Real Madri
-  ฝากระบบ X หาภาพแทน: Real Madrid news and rumors today, December 16, 2026: Jude B
+  10/10 Mourinho opens fire on Endrick and his agent: Real Madrid are bigger t
+  9/10 Mourinho: “I approach the Copa with seriousness because these matches 
+  9/10 Lineker: "El ego de Mourinho encaja a la perfección en el Real Madrid"
+  9/10 José Mourinho succeeds where Carlo Ancelotti and Xabi Alonso failed at
+  9/10 José Mourinho Sets New LaLiga Record After Real Madrid Victory.
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.38, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.9], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 6}) Mourinho pasa al ataque contra el agente de Endric
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: "Del Real Madrid me preocupa hasta el escudo"
-  ฝากระบบ X หาภาพแทน: A statistical look at how Jose Mourinho has fared in Copa de
-  ฝากระบบ X หาภาพแทน: อัส: แอตเลติโก มาดริด สนใจ วาเรล่า, AC Monza ตั้งค่าตัว 40 ล
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.63)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.20-0.45)
-ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] Daily Mail: Harry Kane, Jude Bellingham, and Bukayo Saka in running for top prize - as voting for Globe Soccer Awards hots up ahead of glitzy Dubai ceremony later this month
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ ลงสตอรี่แล้ว id=1981249256181044
-  ✓ โพสต์แล้ว id=498481313357999_122213142200769030
-
-[2] Mundo Deportivo: Ya hay árbitro para el Ávila-Real Madrid
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 21:33
-  ✓ ลงสตอรี่แล้ว id=1196596996390777
-  ✓ โพสต์แล้ว id=122213142734769030
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.44, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.94], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 6}) Mourinho reparte descansos y dejará al menos a sei
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.48, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.91], 'face_bottom': 0.62, 'bottom_clear': True, 'score': 6}) Rueda de prensa de Mourinho, en directo | Previa d
+  ฝากระบบ X หาภาพแทน: José Mourinho succeeds where Carlo Ancelotti and Xabi Alonso
+  ฝากระบบ X หาภาพแทน: José Mourinho Sets New LaLiga Record After Real Madrid Victo
+  ฝากระบบ X หาภาพแทน: Real Madrid player valuations: Bellingham soars while anothe
+  ฝากระบบ X หาภาพแทน: Jose Mourinho hits 100 La Liga wins in 131 games — a faster 
+  ฝากระบบ X หาภาพแทน: Jude Bellingham opens on his relationship with Real Madrid m
+  ฝากระบบ X หาภาพแทน: Real Madrid Need to Thank Jose Mourinho for Jude Bellingham’
+  ฝากระบบ X หาภาพแทน: สื่ออิตาลีเผย สตุ๊ตการ์ทพร้อมขาย อันเจโล ชตีลเลอร์ หลังเรอัล
+  ฝากระบบ X หาภาพแทน: Despite Mourinho's wishes, Asensio could leave in… | Yalla S
+  ฝากระบบ X หาภาพแทน: Ex-Real Star: Mourinho Said I Tackled Like A Softie
+  ฝากระบบ X หาภาพแทน: Real Madrid Set Champions League Record That Defies Mourinho
+  ฝากระบบ X หาภาพแทน: How Real Madrid Dismantled Osasuna’s Low Block: Mourinho’s T
+  ฝากระบบ X หาภาพแทน: Goal อ้างอิง AS: เฟเดริโก้ บัลเบร์เด้ ยึดตำแหน่งแบ็คขวาเรอัล
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.54, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.3, 1.0], 'face_bottom': 0.79, 'bottom_clear': True, 'score': 8}) "Del Real Madrid me preocupa hasta el escudo"
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Laporta medita otro discurso incendiario contra el Real Madr
+  ฝากระบบ X หาภาพแทน: Barcelona edge Real Madrid as LaLiga’s Top TV revenue earner
+  ฝากระบบ X หาภาพแทน: An old romance rekindled! Jose Mourinho's impressive Copa de
+ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 16 | รอบนี้จะโพสต์ 0 (สำรอง 0)

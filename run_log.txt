@@ -5,40 +5,40 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Jose Mourinho warns the Real Madrid squad ahead of the Copa 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: barca-ex-player-real-madrid-diving) อดีตนักเตะบาร์เซโลนาเผยเรอัล มาดริดกดดันผู้ตัดสินเพื่อกลบจุด
-  รวมเป็นโพสต์เดียว (mourinho-endrick-agent-drama): “If his agent gave him peace of mind, maybe he wou + อีก 19 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-pre-avila-copa): Mourinho warns Real Madrid before the match with t + อีก 10 ข่าว
-  รวมเป็นโพสต์เดียว (huijsen-injury): Injury ends Real Madrid player’s year, leaving Mou + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-copa-squad-avila): Copa del Rey: Mourinho drops five Real Madrid play + อีก 6 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 4/10)
-  9/10 “If his agent gave him peace of mind, maybe he would play more”: Jose 
-  8/10 Mourinho warns Real Madrid before the match with the fourth division t
+  รวมเป็นโพสต์เดียว (mourinho-endrick-agent-response): Mourinho discusses Endrick links to Milan and hits + อีก 20 ข่าว
+  รวมเป็นโพสต์เดียว (huijsen-injury): Another headache for Mourinho! Real Madrid officia + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-copa-squad-absentees): Real Madrid coach Mourinho leaves Mbappe out of Sp + อีก 10 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Mourinho discusses Endrick links to Milan and hits back at agent: ‘It’
+  8/10 Another headache for Mourinho! Real Madrid officially confirm injury t
+  8/10 Real Madrid coach Mourinho leaves Mbappe out of Spanish Cup match — In
+  8/10 Real Madrid: Endrick angry in training after Mourinho's press conferen
   8/10 Lineker: "El ego de Mourinho encaja a la perfección en el Real Madrid"
-  7/10 Michael Olise wants to join Real Madrid – Spanish journalist
-  7/10 Injury ends Real Madrid player’s year, leaving Mourinho in a bind
   ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.93], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) Mourinho pasa al ataque contra el agente de Endric
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.95], 'head_cut': False, 'collage': False, 'people_x': [0.31, 1.0], 'face_bottom': 0.96, 'bottom_clear': False, 'score': 9}) Mourinho se lanza contra los agentes de Endrick: "
-  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.47-0.61)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.93], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Michael Olise wants to join Real Madrid – Spanish 
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.88], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Michael Olise wants to join Real Madrid – Spanish 
-  ฝากระบบ X หาภาพแทน: Michael Olise wants to join Real Madrid – Spanish journalist
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.69], 'face_bottom': 0.62, 'bottom_clear': True, 'score': 6}) Huijsen, injured in the knee
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.72], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 4}) Huijsen, injured in the knee
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.58)
-  ใช้ภาพจากข่าวเดียวกันของ Marca แทน
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.99], 'head_cut': False, 'collage': False, 'people_x': [0.31, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 9}) Mourinho se lanza contra los agentes de Endrick: "
+  ใช้ข่าวเดียวกันจาก Managing Madrid แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.51-0.59)
+  ใช้ข่าวเดียวกันจาก Managing Madrid แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.40-0.61)
   ฝากระบบ X หาภาพแทน: Real Madrid: Endrick angry in training after Mourinho's pres
-  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.51)
+  ฝากระบบ X หาภาพแทน: Lineker: "El ego de Mourinho encaja a la perfección en el Re
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.93], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Michael Olise wants to join Real Madrid – Spanish 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.91], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Michael Olise wants to join Real Madrid – Spanish 
+  ฝากระบบ X หาภาพแทน: Michael Olise wants to join Real Madrid – Spanish journalist
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.44-0.62)
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 3)
+  ฝากระบบ X หาภาพแทน: 'He's the direct replacement': Mourinho reveals why Endrick 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.315, 0.855], 'head_cut': False, 'collage': False, 'people_x': [0.315, 1.0], 'face_bottom': 0.795, 'bottom_clear': True, 'score': 8}) "Del Real Madrid me preocupa hasta el escudo"
+  ฝากระบบ X หาภาพแทน: Bayern Munich puts Lennart Karl up for sale for 60 million e
+ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 2)
 
-[1] Mundo Deportivo: Mourinho: "Quien traiciona al grupo, una cruz, y una cruz pesada"
-  ✓ ลงสตอรี่แล้ว id=1179420084896824
-  ✓ โพสต์แล้ว id=498481313357999_122213169926769030
+[1] Managing Madrid: OFFICIAL: Huijsen injury report
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=2399990134170015
+  ✓ โพสต์แล้ว id=498481313357999_122213174630769030

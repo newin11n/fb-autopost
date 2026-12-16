@@ -764,11 +764,17 @@
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263837/mourinho-no-avila-broma-luego-cochinillo-autocar-mejor.html",
 "498481313357999|CBMimgFBVV95cUxNUThnbVlRcC1OQWt5Ukp5VjNZWHFWRUh1dC1tekdwaUpYQWpsOVE5N1VXTTFYQ1cxTTZIaVloYnRCNjFSeG4ybm5Od05DRTFoUW1UQkdQbjZRNkFsd0I2RTcxcmVzbFgwdXd0LW82Vkx5cHJEemJOTkhURXNhR3RKcW14NWpNYjVOSmZzTC1OcVZ3cHNCUlVNbXhR",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263242/rueda-prensa-mourinho-directo-previa-real-avila-real-madrid-copa-rey.html",
-"498481313357999|CBMixwFBVV95cUxOTE9Sd2FBOHp0c2xFZG0yY0tmd04xWTVnTmttNnVtRFlkMkhkVlBTX0w2ZW5jaFRhTVlOQjZZYzVGMlJKNDc2MGVzQzlfY3JhTXFFNU1FNnZFdE1xQlZTY0dmeFF3elZZS1UwWEZPUXZZRDBWeV81RXQwMG5lRFAta2xheGwyUGlxeE0zMlhIQ3F3TjFxeDk5Qjc2bXFNZVYwR1ZLVzlmdndZSjNUQ3dDaDBXWjl5TVY5cTJVZTVwdmJuVWZ4RTVz"
+"498481313357999|CBMixwFBVV95cUxOTE9Sd2FBOHp0c2xFZG0yY0tmd04xWTVnTmttNnVtRFlkMkhkVlBTX0w2ZW5jaFRhTVlOQjZZYzVGMlJKNDc2MGVzQzlfY3JhTXFFNU1FNnZFdE1xQlZTY0dmeFF3elZZS1UwWEZPUXZZRDBWeV81RXQwMG5lRFAta2xheGwyUGlxeE0zMlhIQ3F3TjFxeDk5Qjc2bXFNZVYwR1ZLVzlmdndZSjNUQ3dDaDBXWjl5TVY5cTJVZTVwdmJuVWZ4RTVz",
+"498481313357999|https://www.managingmadrid.com/?p=116799",
+"498481313357999|CBMiU0FVX3lxTE9KNkNvd2F0dmtnNDlucm1kb1BPTVhOS3FMNGFraGJaenk5WFdlX3JPYmRJZ1lwcVpkZ3ktUEU0MXhLSENhYklkdElHRXlCb1hhSnRV",
+"498481313357999|CBMivAFBVV95cUxPUE5lTHFJVzBWUXJwUkZqUnZfTDdydTZrdzFPSnNRbVdvOF94UC1YcDFmWHZJYXhhLWZNanBnRzZYQ3IxbC1QbjEyUWVnZzdBR2tyVWdsRkxpMlNqUldOMHpBRUxDQjQzeDk5Ul92ck42Rzk3NmQweUY4TXBWX1NnLXd6WVpjcmk3eFgyaGUzSG5yVFQ2WjJrM294SVRaUEJzTmg5ZWpuUjB6aGFMa3VHOEJSRS1rdmVKRW9nUw",
+"498481313357999|https://www.marca.com/en/football/spanish-football/2026/12/16/huijsen-injured-in-the-knee.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/16/huijsen-lesionado-rodilla.html",
+"498481313357999|CBMisAFBVV95cUxOQ2NkZEc5VjFKYlByLXhrbTliYmxmVkxDNnRaZ2JyZUdOa0E3VTk5V01iTHhNaTJlZW1SeUVVRGJyZkYydjRQanUxZmdLNld5WHlBY0NmM1l4Z09URzJxSC1sTE50M2JlOU5VTGJoVkhBYTRVU2o4QVd3blMtNElxZTlBa0VEeEhoQWhMbGk5bWowdVdzZGl5YkdGeE9JRi15TS00dDlqcjdaaXRhaktvdA"
 ],
 "daily": {
 "2026-12-17": {
-"498481313357999": 1
+"498481313357999": 2
 }
 },
 "stories": {
@@ -894,6 +900,10 @@
 "mourinho-pre-avila-copa": {
 "ts": 1797445146.7226453,
 "title": "Mourinho: \"Quien traiciona al grupo, una cruz, y una cruz pesada\""
+},
+"huijsen-injury": {
+"ts": 1797448726.8197381,
+"title": "OFFICIAL: Huijsen injury report"
 }
 }
 }

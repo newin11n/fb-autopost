@@ -2,82 +2,61 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 28/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dr-kaew-secretary-fake-report) เปิดข้อหาหนัก คนขับรถ ดร.แก้ว หลังศาลออกหมายจับ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) สลด! รถยนต์ไฟฟ้ามีเด็กโดยสารมาเต็มคัน ชนเสาไฟเสียชีวิต 3 บาด
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) วิธีรับคูปองขึ้นรถไฟฟ้าฟรี 16 ธ.ค. 69 เดินทางไปร่วมงานพระราช
-  รวมเป็นโพสต์เดียว (big-suanthai-drama): บิ๊ก ผญบ.ฟินแลนด์ โพสต์แรง หมดผลประโยชน์ถูกเขี่ยทิ + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 5/60 ข่าว (เกณฑ์ 5/10)
-  8/10 ชลบุรี เร่งแก้ไขปัญหาโรงงานส่งกลิ่น-เสียงรบกวน ลดผลกระทบต่อชุมชน
-  8/10 ฝุ่นพิษกับโลกร้อน ต้นตอเดียวกัน โจทย์ใหญ่ภาคธุรกิจเร่งลดมลพิษ
-  7/10 บิ๊ก ผญบ.ฟินแลนด์ โพสต์แรง หมดผลประโยชน์ถูกเขี่ยทิ้ง เผยกลัววงการนี้ขอ
-  7/10 ไรเดอร์โผล่แฉ ออเดอร์ขนลุก โยงคดีหนุ่ม ป.โท อำพรางแม่ยาย
-  5/10 สายเขียวเดือด ซัด ‘หมอแทน’ สูบกัญชาไม่ได้ทำร้ายปอด-สมอง ลั่นไม่รู้จริง
-  ฝากระบบ X หาภาพแทน: ชลบุรี เร่งแก้ไขปัญหาโรงงานส่งกลิ่น-เสียงรบกวน ลดผลกระทบต่อช
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 63, 0.992, 142], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ฝุ่นพิษกับโลกร้อน ต้นตอเดียวกัน โจทย์ใหญ่ภาคธุรกิจ
-  ฝากระบบ X หาภาพแทน: ฝุ่นพิษกับโลกร้อน ต้นตอเดียวกัน โจทย์ใหญ่ภาคธุรกิจเร่งลดมลพิ
-  ใช้ข่าวเดียวกันจาก ไทยรัฐ แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.03, 0.22, 0.19], 'main_face_x': [0.37, 0.59], 'head_cut': False, 'collage': True, 'people_x': [0.25, 0.72], 'face_bottom': 0.35, 'bottom_clear': False, 'score': 6}) ผู้ใหญ่บ้านฟินแลนด์ โพสต์แซ่บ ธุรกิจคือธุรกิจ หมดผ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.53], 'head_cut': False, 'collage': True, 'people_x': [0.24, 0.76], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) ผู้ใหญ่บ้านฟินแลนด์ โพสต์แซ่บ ธุรกิจคือธุรกิจ หมดผ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ไรเดอร์โผล่แฉ ออเดอร์ขนลุก โยงคดีหนุ่ม ป.โท อำพรางแม่ยาย
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.995, 0.165], 'main_face_x': [0.08, 0.34], 'head_cut': False, 'collage': True, 'people_x': [0.05, 1.0], 'face_bottom': 0.44, 'bottom_clear': False, 'score': 6}) สายเขียวเดือด ซัด ‘หมอแทน’ สูบกัญชาไม่ได้ทำร้ายปอด
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.016, 0.932, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สายเขียวเดือด ซัด ‘หมอแทน’ สูบกัญชาไม่ได้ทำร้ายปอด
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.99, 0.17], 'main_face_x': [0.15, 0.38], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.98], 'face_bottom': 0.85, 'bottom_clear': True, 'score': 6}) สายเขียวเดือด ซัด ‘หมอแทน’ สูบกัญชาไม่ได้ทำร้ายปอด
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.015, 0.985, 0.103], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.841], 'face_bottom': 0.231, 'bottom_clear': True, 'score': 4}) สายเขียวเดือด ซัด ‘หมอแทน’ สูบกัญชาไม่ได้ทำร้ายปอด
-ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+บนเพจวันนี้มีแล้ว 31/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gov-tackle-border-mining-toxic-waste-dec19) หลักฐานดาวเทียมกดดันจีน-เมียนมา ไทยลุยคุมแร่ 10 ชนิด ตัดวงจร
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: toxic-factory-prachinburi-raid) "สุชาติ" สั่งบุกโรงงานรีไซเคิลปราจีนบุรี ซุกขยะพิษฝังกลบอื้อ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-suanthai-drama) ชาวเน็ตอ่านแล้วรู้เลย! “บิ๊ก ผู้ใหญ่บ้านฟินแลนด์” โพสต์ข้อคว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-suanthai-drama) อุ๊ยยังไง! "บิ๊ก ผญบ.ฟินแลนด์" โพสต์ฟาดแซ่บ หมดผลประโยชน์ก็เ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dr-kaew-secretary-fake-report) โดนอีก! ออกหมายจับเพิ่มคนขับรถ “ดร.แก้ว” ใส่ร้ายเลขาฯพระปกเก
+  รวมเป็นโพสต์เดียว (rider-doctor-lily-murder): ขนลุกทั้งวงการ ไรเดอร์แฉ ลูกเขย ป.โท ออเดอร์ขนลุก  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (bangkok-cold-weather): มาแน่! ลมหนาวยกกำลังเต็มแมกซ์ ไล่ตีความร้อน กทม. อ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (court-sandalwood-flower): ศาลยุติธรรมทั่วประเทศ 286 แห่ง ร้อยรวมดวงใจถวายดอก + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (pureheart-foundation-sandalwood): มูลนิธิหัวใจบริสุทธิ์ ร่วมวางดอกไม้จันทน์ น้อมถวาย + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 5/10)
+  8/10 ขนลุกทั้งวงการ ไรเดอร์แฉ ลูกเขย ป.โท ออเดอร์ขนลุก โชคดีที่เอะใจทัน
+  8/10 โฆษกรัฐบาล โต้เดือด! แฉเบื้องหลังขบวนการปล่อยเฟกนิวส์ สว.ล้มบัตรทอง
+  8/10 "พิพัฒน์" แจงดรามาขึ้นค่าบริการผู้โดยสารขาออกระหว่างประเทศ 1,120 บาท
+  6/10 ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไปตามอัตราค่าจ้างเหมา
+  6/10 หญิงวัย 60 รักสุขภาพแต่ค่าไตลดฮวบ! หมอซักประวัติ รู้พฤติกรรมกินผลไม้แล
+  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [824, 24, 984, 94], 'main_face_x': [216, 316], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.42], 'face_bottom': 0.41, 'bottom_clear': True, 'score': 6}) เพจดังเผยข้อมูลสำคัญ หนุ่มฆ่าหมอลิลลี่ ไรเดอร์เกือ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.046, 0.99, 0.975], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.021, 0.443], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 4}) เพจดังเผยข้อมูลสำคัญ หนุ่มฆ่าหมอลิลลี่ ไรเดอร์เกือ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.016, 0.991, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) เพจดังเผยข้อมูลสำคัญ หนุ่มฆ่าหมอลิลลี่ ไรเดอร์เกือ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 3}) เพจดังเผยข้อมูลสำคัญ หนุ่มฆ่าหมอลิลลี่ ไรเดอร์เกือ
+  ฝากระบบ X หาภาพแทน: "พิพัฒน์" แจงดรามาขึ้นค่าบริการผู้โดยสารขาออกระหว่างประเทศ 1
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไป
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.963, 0.163], 'main_face_x': [0.37, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.66], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 3}) ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไป
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [[837, 26, 893, 226]], 'main_face_x': [0.0, 0.26], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.44], 'face_bottom': 0.41, 'bottom_clear': True, 'score': 2}) ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไป
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.041, 0.932, 0.165], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.245, 0.893], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 7}) ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไป
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.908, 0.033, 0.985, 0.094], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 3}) ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไป
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] ไทยรัฐ: ผู้ใหญ่บ้านฟินแลนด์ โพสต์แซ่บ ธุรกิจคือธุรกิจ หมดผลประโยชน์ก็เขี่ยทิ้ง ลั่นเจอมากับตัว
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=41274347258822769
-  ✓ โพสต์แล้ว id=533904023765526_1023695047475600
+[1] ไทยโพสต์: โฆษกรัฐบาล โต้เดือด! แฉเบื้องหลังขบวนการปล่อยเฟกนิวส์ สว.ล้มบัตรทอง
+  ✓ ลงสตอรี่แล้ว id=1993213272084610
+  ✓ โพสต์แล้ว id=533904023765526_1023746817470423
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 25/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 4
+บนเพจวันนี้มีแล้ว 27/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 3
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Nico Paz, con el Real Madrid pendiente, habla de su futuro y
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Real Madrid receive major injury boost as Mourinho welcomes 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Como president delivers £67m Nico Paz transfer update as Rea
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid-transfer) นักข่าว: เรอัล มาดริด ติดต่อ แมนเชสเตอร์ ยูไนเต็ด เพื่อเซ็น 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: barca-ex-player-real-madrid-diving) "Si sale el tema, lo comento sin tapujos: los árbitros están
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: barca-ex-player-real-madrid-diving) El ex del Barça que acusó al Madrid de 'piscinero' habla "si
-  รวมเป็นโพสต์เดียว (mourinho-hits-back-arteta): Jose Mourinho hits back at critics by dragging Ars + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (bellingham-mourinho-relationship): Jude Bellingham opens on his relationship with Rea + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-copa-del-rey-ban-expires): Mourinho escapes 13-year Copa del Rey ban to lead  + อีก 5 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-settles-valverde-position): Goal อ้างอิง AS: เฟเดริโก้ บัลเบร์เด้ ยึดตำแหน่งแบ + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-copa-del-rey-record): A statistical look at how Jose Mourinho has fared  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (real-madrid-china-mbappe-case): Real Madrid travels to China to close the "Mbappé  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Jose Mourinho hits back at critics by dragging Arsenal boss Mikel Arte
-  8/10 Jude Bellingham opens on his relationship with Real Madrid manager Jos
-  8/10 Mourinho escapes 13-year Copa del Rey ban to lead Real Madrid at Avila
-  8/10 Avengers star Tom Hiddlestone names one Real Madrid player who can be 
-  8/10 This is the Premier League, and this is Real Madrid: an impressive spe
-  ฝากระบบ X หาภาพแทน: Jose Mourinho hits back at critics by dragging Arsenal boss 
-  ฝากระบบ X หาภาพแทน: Jude Bellingham opens on his relationship with Real Madrid m
-  ฝากระบบ X หาภาพแทน: Mourinho escapes 13-year Copa del Rey ban to lead Real Madri
-  ฝากระบบ X หาภาพแทน: Avengers star Tom Hiddlestone names one Real Madrid player w
-  ฝากระบบ X หาภาพแทน: Mourinho: It's time for Madrid fans to leave Vinicius in pea
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.85], 'face_bottom': 0.35, 'bottom_clear': False, 'score': 3}) Camavinga explica todo lo bueno de Mou
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.85], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) Camavinga explica todo lo bueno de Mou
-  ฝากระบบ X หาภาพแทน: Camavinga explica todo lo bueno de Mou
-  ฝากระบบ X หาภาพแทน: Goal อ้างอิง AS: เฟเดริโก้ บัลเบร์เด้ ยึดตำแหน่งแบ็คขวาเรอัล
-  ฝากระบบ X หาภาพแทน: Jose Mourinho fully trusts 27-year-old fringe Real Madrid st
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.62)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.55-0.64)
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] Marca: Vinicius, ante la sombra de Hazard y Bale: “Ningún jugador renuncia a pasta”
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-[!] AI ผิดพลาด (Invalid control character at: line 1 column 354 (char 353))
-  ✓ ลงสตอรี่แล้ว id=2166523467289002
-  ✓ โพสต์แล้ว id=498481313357999_122213111780769030
-
-[2] Marca: El Madrid va vaciando la enfermería
-[!] AI ผิดพลาด ('headline')
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AVaR5L4CtQ3pQrMbBx9wix)
-  ตั้งเวลาโพสต์ 16:32
-  ✓ ลงสตอรี่แล้ว id=1168511159300770
-  ✓ โพสต์แล้ว id=498481313357999_122213112398769030
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 5)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 5)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing hig) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)

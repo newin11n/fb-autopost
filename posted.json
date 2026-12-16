@@ -730,12 +730,16 @@
 "533904023765526|https://www.khaosod.co.th/?p=10504675",
 "533904023765526|https://www.matichon.co.th/?p=6015773",
 "498481313357999|https://www.managingmadrid.com/?p=116764",
-"498481313357999|https://www.marca.com/en/football/spanish-football/2026/12/15/real-madrid-travels-to-china-to-close-the-mbappe-case.html"
+"498481313357999|https://www.marca.com/en/football/spanish-football/2026/12/15/real-madrid-travels-to-china-to-close-the-mbappe-case.html",
+"533904023765526|https://www.thairath.co.th/entertain/news/2978640",
+"533904023765526|CBMiVkFVX3lxTFBrWnJsZHJtZ1VQWDNBdVVUV2RzdEdJYlpNQUZGc0dWeGtoTzFfdXo3TkhWTWxLUno2QnktcnVhY3haWU51SkJCdDJwQ09kOU1NajlkSkZn",
+"498481313357999|https://www.marca.com/radio/2026/12/15/vinicius-sombra-hazard-bale-jugador-renuncia-pasta.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/opinion/2026/12/16/madrid-vaciando-enfermeria.html"
 ],
 "daily": {
 "2026-12-16": {
-"498481313357999": 7,
-"533904023765526": 13
+"498481313357999": 9,
+"533904023765526": 14
 }
 },
 "stories": {
@@ -811,6 +815,10 @@
 "dr-kaew-secretary-fake-report": {
 "ts": 1797409279.3410347,
 "title": "ออกหมายจับ คนขับรถ ‘ดร.แก้ว’ คดีร่วมกันแจ้งความเท็จใส่ร้าย เลขาฯพระปกเกล้า"
+},
+"big-suanthai-drama": {
+"ts": 1797412862.227866,
+"title": "ผู้ใหญ่บ้านฟินแลนด์ โพสต์แซ่บ ธุรกิจคือธุรกิจ หมดผลประโยชน์ก็เขี่ยทิ้ง ลั่นเจอมากับตัว"
 }
 },
 "498481313357999": {

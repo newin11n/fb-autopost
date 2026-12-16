@@ -717,12 +717,14 @@
 "498481313357999|https://www.marca.com/radio/2026/12/15/penalti-mbappe-sigue-incendiando-debate-penaltitos-carvajal-nunca-le-pitaron.html",
 "533904023765526|https://www.thaipost.net/?p=1129285",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6441766",
-"533904023765526|https://www.thaipost.net/?p=1129284"
+"533904023765526|https://www.thaipost.net/?p=1129284",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6441854",
+"533904023765526|https://www.thaipost.net/?p=1129349"
 ],
 "daily": {
 "2026-12-16": {
 "498481313357999": 5,
-"533904023765526": 3
+"533904023765526": 5
 }
 },
 "stories": {
@@ -782,6 +784,14 @@
 "thawee-prachachat-resign": {
 "ts": 1797376781.7275515,
 "title": "‘ทวี’ เปิดใจถอนตัวร่วมรัฐบาล ลั่นไม่ไว้วางใจนายกฯ ปัดประชาชาติแตกหัก"
+},
+"gov-tackle-border-mining-toxic-waste-dec19": {
+"ts": 1797383989.6587696,
+"title": "รัฐบาล เดินเกมรุก 19 ธ.ค. นี้ ถกแม่ทัพภาคที่ 3 ดึงกลไกทหารลุยแก้สารพิษเหมืองชายแดนตั้งแต่ต้นทาง"
+},
+"smell-garbage-smoke-surin": {
+"ts": 1797384002.4230576,
+"title": "ชาวบ้านสุรินทร์ร้อง! ควันเผาขยะในพื้นที่ราชการ โขมงหลายวัน ผู้ป่วยไทรอยด์หายใจไม่ออก"
 }
 },
 "498481313357999": {

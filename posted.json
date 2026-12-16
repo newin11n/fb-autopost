@@ -724,12 +724,18 @@
 "533904023765526|https://thestandard.co/?p=1289572",
 "533904023765526|https://www.khaosod.co.th/?p=10504437",
 "533904023765526|https://thestandard.co/?p=1289597",
-"533904023765526|https://www.thaipost.net/?p=1129430"
+"533904023765526|https://www.thaipost.net/?p=1129430",
+"533904023765526|https://www.khaosod.co.th/?p=10504711",
+"533904023765526|https://www.matichon.co.th/?p=6016064",
+"533904023765526|https://www.khaosod.co.th/?p=10504675",
+"533904023765526|https://www.matichon.co.th/?p=6015773",
+"498481313357999|https://www.managingmadrid.com/?p=116764",
+"498481313357999|https://www.marca.com/en/football/spanish-football/2026/12/15/real-madrid-travels-to-china-to-close-the-mbappe-case.html"
 ],
 "daily": {
 "2026-12-16": {
-"498481313357999": 5,
-"533904023765526": 10
+"498481313357999": 7,
+"533904023765526": 13
 }
 },
 "stories": {
@@ -801,25 +807,13 @@
 "car-trade-in-policy-excise": {
 "ts": 1797387636.9296472,
 "title": "เปิดเงื่อนไข รัฐบาลเคาะ ‘รถเก่าแลกใหม่-มอเตอร์ไซค์ช่วยไทยพลัส’ อุดหนุนสูงสุด 8 หมื่นบาท เริ่มใช้สิทธ"
+},
+"dr-kaew-secretary-fake-report": {
+"ts": 1797409279.3410347,
+"title": "ออกหมายจับ คนขับรถ ‘ดร.แก้ว’ คดีร่วมกันแจ้งความเท็จใส่ร้าย เลขาฯพระปกเกล้า"
 }
 },
 "498481313357999": {
-"gimenez-suspended-madrid": {
-"ts": 1797247404.442613,
-"title": "El lamento de Giménez: quinta amarilla y baja ante el Real Madrid"
-},
-"mourinho-rebuilding-madrid": {
-"ts": 1797250817.4461722,
-"title": "\"Mourinho está refundando el Real Madrid\""
-},
-"bernabeu-approval-osasuna": {
-"ts": 1797250871.9890823,
-"title": "El Bernabéu aprueba a su equipo antes de Navidad"
-},
-"mourinho-arteta-youngster-comparison": {
-"ts": 1797268711.6908658,
-"title": "Jose Mourinho uses Mikel Arteta example as Real Madrid boss hits back at question"
-},
 "endrick-man-utd-rumour": {
 "ts": 1797297699.3196309,
 "title": "Jose Mourinho reacts after learning Man Utd want to sign Endrick from Real Madrid in January"

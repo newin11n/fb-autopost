@@ -2,70 +2,101 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 25/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 32/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: มติชน (502 Server Error: Bad Gateway for url: https://www.matichon.co.th/region/feed)
-[!] ดึงข่าวไม่ได้: มติชน (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out. (read timeout=20))
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-[!] ดึงข่าวไม่ได้: มติชน (502 Server Error: Bad Gateway for url: https://www.matichon.co.th/politics/feed)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: toxic-factory-prachinburi-raid) ฉก.คพ.-ปปง.-ดีเอสไอ พบอีก 2โรงงานปราจีน ซุกกากตะกรัน-ลักลอบฝ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: car-trade-in-policy-excise) ส.อ.ท. ขานรับมาตรการ ‘รถเก่าแลกใหม่ ช่วยไทยพลัส’ ผนึกโครงสร้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: car-trade-in-policy-excise) เปิดเงื่อนไข รายละเอียด โครงการ "รถเก่าแลกใหม่ช่วยไทยพลัส" เ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) ‘เมสซี’ ขึ้นแท่นนักฟุตบอลคนแรกซิว ‘เอ็มวีพี’ เมเจอร์ลีก 3 สม
-  รวมเป็นโพสต์เดียว (ect-committee-change-senate-cases): กกต. เคาะเปลี่ยน ปธ.ชุดที่ 26 ลุยสางต่อ 3 สำนวนค้า + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (debt-fund-committee-dec17): กมธ.ติดตามเงินกู้ นัดประชุม ตรวจสอบการใช้เงินแผน 2 + อีก 3 ข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: varawut-pm25-sensor-factory) ‘วราวุธ’ กำชับปราบลักลอบทิ้งกากอุตสาหกรรม บังคับใช้กฎหมายเด็
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-8) ประมวลภาพ ในหลวง-พระราชินี พร้อมพระบรมวงศานุวงศ์ ทรงพระดำเนิ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-8) ริ้วขบวนพระบรมราชอิสริยยศที่ 3 อัญเชิญพระโกศประดิษฐานพระเมรุ
+  รวมเป็นโพสต์เดียว (dr-kaew-secretary-fake-report): ออกหมายจับคนขับรถ ดร.แก้ว สมคบแจ้งความเท็จใส่ร้าย  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (queen-mother-funeral-volunteers-flowers): หญิงบุรีรัมย์ น้ำตานอง ร่วมส่งเสด็จ พระพันปีหลวง เ + อีก 10 ข่าว
+  รวมเป็นโพสต์เดียว (iraola-chiesa-analysis): “อิราโอลา” พูดเหตุผลชัด มองเด็กดาวรุ่งมาก่อน “เคีย + อีก 1 ข่าว
 คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 5/10)
-  9/10 กนอ. หารือ ผู้ว่าฯพิจิตร-เกษตรกร เร่งตรวจสอบโรงานกำจัดกากอุตฯจีน หลังป
-  8/10 กทม. พบค่าฝุ่นอยู่ในระดับสีส้มหลายพื้นที่ อัตราระบายอากาศอยู่ในเกณฑ์อ่
-  8/10 จับตา! กกต.เคาะเปลี่ยนประธานชุดที่ 26 ส่งสัญญาณ “ดีเอสไอ” จัดทัพใหม่ ล
-  8/10 กกต. เคาะเปลี่ยน ปธ.ชุดที่ 26 ลุยสางต่อ 3 สำนวนค้าง ปม สว.สีส้ม-ห้องจู
-  8/10 CAAT ชี้น้ำมันเจ็ตพุ่งกดต้นทุนสายการบิน ตั๋วโปรลด-โลว์คอสต์หั่นเที่ยวบ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.046, 0.985, 0.163], 'main_face_x': [0.419, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.252, 0.916], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 8}) กนอ. หารือ ผู้ว่าฯพิจิตร-เกษตรกร เร่งตรวจสอบโรงานก
-  ฝากระบบ X หาภาพแทน: กนอ. หารือ ผู้ว่าฯพิจิตร-เกษตรกร เร่งตรวจสอบโรงานกำจัดกากอุต
-  ฝากระบบ X หาภาพแทน: กทม. พบค่าฝุ่นอยู่ในระดับสีส้มหลายพื้นที่ อัตราระบายอากาศอยู
-  ฝากระบบ X หาภาพแทน: จับตา! กกต.เคาะเปลี่ยนประธานชุดที่ 26 ส่งสัญญาณ “ดีเอสไอ” จั
-  ฝากระบบ X หาภาพแทน: กกต. เคาะเปลี่ยน ปธ.ชุดที่ 26 ลุยสางต่อ 3 สำนวนค้าง ปม สว.สี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.97, 0.2], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) CAAT ชี้น้ำมันเจ็ตพุ่งกดต้นทุนสายการบิน ตั๋วโปรลด-
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.985, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.201, 0.799], 'face_bottom': 0.222, 'bottom_clear': True, 'score': 3}) CAAT ชี้น้ำมันเจ็ตพุ่งกดต้นทุนสายการบิน ตั๋วโปรลด-
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.992, 0.144], 'main_face_x': [0.378, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.063, 0.927], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 4}) CAAT ชี้น้ำมันเจ็ตพุ่งกดต้นทุนสายการบิน ตั๋วโปรลด-
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: CAAT ชี้น้ำมันเจ็ตพุ่งกดต้นทุนสายการบิน ตั๋วโปรลด-โลว์คอสต์ห
-  ฝากระบบ X หาภาพแทน: ระทึกย่านบางเขน! เครนถล่มในพื้นที่ก่อสร้างริมถนนพหลโยธิน เจ็
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.52, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.64], 'face_bottom': 0.9, 'bottom_clear': True, 'score': 8}) ระทึก เครนถล่ม ไซต์ก่อสร้างย่านบางเขน เจ็บ 3 ราย จ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ระทึก เครนถล่ม ไซต์ก่อสร้างย่านบางเขน เจ็บ 3 ราย จนท.รุดหาสา
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  9/10 กกต. ปรับทัพคณะทำงาน ร่วมดีเอสไอ เร่งรวบรวมหลักฐาน คดีฮั้ว ส.ว. สัปดาห
+  9/10 ออกหมายจับคนขับรถ ดร.แก้ว สมคบแจ้งความเท็จใส่ร้าย เลขาฯพระปกเกล้า รับเ
+  9/10 ครม. ไฟเขียวรีดภาษีส่งออก ‘เศษโลหะ 3 กลุ่ม’ เต็มเพดาน 50% นาน 1 ปี สกั
+  9/10 ศิริโชค ชี้กำแพงสีน้ำเงินเริ่มแตกร้าว หลังศาลเปิดทางให้ประชาชนฟ้องได้โ
+  9/10 เกษตรกรเพชรบูรณ์แฉ! รัฐปิดบังสต็อกข้าวโพดนำเข้า GMO เอื้อทุนทุบราคา
+  ฝากระบบ X หาภาพแทน: กกต. ปรับทัพคณะทำงาน ร่วมดีเอสไอ เร่งรวบรวมหลักฐาน คดีฮั้ว ส
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.04, 0.98, 0.98], 'main_face_x': [[0.35, 0.62]], 'head_cut': False, 'collage': True, 'people_x': [0.21, 0.86], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) ออกหมายจับคนขับรถ ดร.แก้ว สมคบแจ้งความเท็จใส่ร้าย 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.038, 0.993, 0.117], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.511, 0.627], 'face_bottom': 0.941, 'bottom_clear': True, 'score': 7}) ออกหมายจับ คนขับรถ ‘ดร.แก้ว’ คดีร่วมกันแจ้งความเท็
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.04, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.82], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 3}) ออกหมายจับ คนขับรถ ‘ดร.แก้ว’ คดีร่วมกันแจ้งความเท็
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ออกหมายจับ คนขับรถ ‘ดร.แก้ว’ คดีร่วมกันแจ้งความเท็
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.033, 0.963, 0.169], 'main_face_x': [0.418, 0.601], 'head_cut': False, 'collage': False, 'people_x': [0.045, 0.932], 'face_bottom': 0.472, 'bottom_clear': True, 'score': 4}) ออกหมายจับ คนขับรถ ‘ดร.แก้ว’ คดีร่วมกันแจ้งความเท็
+  ใช้ภาพอื่นในข่าว (ภาพที่ 5) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด แทน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.985, 0.163], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.012, 0.113], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ครม. ไฟเขียวรีดภาษีส่งออก ‘เศษโลหะ 3 กลุ่ม’ เต็มเพ
+  ฝากระบบ X หาภาพแทน: ครม. ไฟเขียวรีดภาษีส่งออก ‘เศษโลหะ 3 กลุ่ม’ เต็มเพดาน 50% นา
+  ฝากระบบ X หาภาพแทน: ศิริโชค ชี้กำแพงสีน้ำเงินเริ่มแตกร้าว หลังศาลเปิดทางให้ประชา
+  ฝากระบบ X หาภาพแทน: เกษตรกรเพชรบูรณ์แฉ! รัฐปิดบังสต็อกข้าวโพดนำเข้า GMO เอื้อทุน
+  ฝากระบบ X หาภาพแทน: “หมาก ปริญ” ฟาดกลับ! ชาวเน็ตอินบทเจ้าชู้ เจอสวน “แยกแยะ อย่า
+  ฝากระบบ X หาภาพแทน: เรื่องแค่นี้ยังงง?! จักรวาลด้อมส้ม V9 ซัด แม็กซ์ ธีระชาติ ปม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [872, 24, 988, 87], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ฝรั่งร่างใหญ่ หัวร้อน ไม่พอใจบิลค่าอาหาร ตะโกนด่าก
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.99, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) เก๋งไฟฟ้าเสียหลักชนเสาไฟฟ้า-การ์ดเลน บาดเจ็บ 7 เสี
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: DSI เปิดผลสอบ “กัน จอมพลัง” รอบ 2 นานเกือบ 5 ชั่วโมง! ตอบกว้
+  ฝากระบบ X หาภาพแทน: 📣 แกรร ไปใส่ใจประเด็นดรามาในวงการคอสเพลย์ มา คือมีหนุ่มรายหน
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] ข่าวสด: ไวรัลสะเทือนใจ สาวจีนวัย 22 ป่วยมะเร็งระยะสุดท้าย จัดงานแต่งให้ตัวเอง พร้อมพิธีศพ
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[1] ข่าวสด: ออกหมายจับ คนขับรถ ‘ดร.แก้ว’ คดีร่วมกันแจ้งความเท็จใส่ร้าย เลขาฯพระปกเกล้า
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1943294986657545
+  ✓ โพสต์แล้ว id=533904023765526_1023646740813764
+
+[2] ข่าวสด: ฝรั่งร่างใหญ่ หัวร้อน ไม่พอใจบิลค่าอาหาร ตะโกนด่ากราด พุ่งผลักพนักงานหญิงจนตัวปลิว
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AmIRliruE1F1MnE_U490iV)
+  ตั้งเวลาโพสต์ 15:30
+  ✓ ลงสตอรี่แล้ว id=1760614895774527
+  ✓ โพสต์แล้ว id=533904023765526_1023647324147039
+
+[3] มติชน: เก๋งไฟฟ้าเสียหลักชนเสาไฟฟ้า-การ์ดเลน บาดเจ็บ 7 เสียชีวิต 3 ราย
 [!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+  ตั้งเวลาโพสต์ 15:52
+  ✓ ลงสตอรี่แล้ว id=1169881205624870
+  ✓ โพสต์แล้ว id=1023651474146624
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 19/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 6
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+บนเพจวันนี้มีแล้ว 25/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 2
+[!] ดึงข่าวไม่ได้: Mourinho (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Nico Paz, con el Real Madrid pendiente, habla de su futuro y
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid-transfer) นักข่าว: เรอัล มาดริด ติดต่อ แมนเชสเตอร์ ยูไนเต็ด เพื่อเซ็น 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Como president delivers £67m Nico Paz transfer update as Rea
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid-transfer) JJ Gabriel's move from Man United to Real Madrid raises fres
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอัล มาดริดใ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Why can José Mourinho coach Real Madrid in the Copa del Rey 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: barca-ex-player-real-madrid-diving) "Si sale el tema, lo comento sin tapujos: los árbitros están
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: barca-ex-player-real-madrid-diving) El ex del Barça que acusó al Madrid de 'piscinero' habla "si
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) Vinicius, ante la sombra de Hazard y Bale: “Ningún jugador r
+คัดข่าวตามความน่าสนใจ: ผ่าน 13/41 ข่าว (เกณฑ์ 4/10)
+  9/10 This is the Premier League, and this is Real Madrid: an impressive spe
+  9/10 “The greatest of them all, whether people like it or not, is Real Madr
+  7/10 Camavinga explica todo lo bueno de Mou
+  7/10 สื่ออิตาลี: สตุ๊ตการ์ตยอมขายอันเจโล่ สติลเลอร์ เรอัล มาดริดและยูเวนตุส
+  7/10 How Real Madrid Dismantled Osasuna’s Low Block: Mourinho’s Tactical So
+  ฝากระบบ X หาภาพแทน: This is the Premier League, and this is Real Madrid: an impr
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.84], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) Camavinga explica todo lo bueno de Mou
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.85], 'face_bottom': 0.32, 'bottom_clear': True, 'score': 6}) Camavinga explica todo lo bueno de Mou
+  ฝากระบบ X หาภาพแทน: Camavinga explica todo lo bueno de Mou
+  ฝากระบบ X หาภาพแทน: สื่ออิตาลี: สตุ๊ตการ์ตยอมขายอันเจโล่ สติลเลอร์ เรอัล มาดริดแ
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.55)
+  ฝากระบบ X หาภาพแทน: English players’ peak values: Jude Bellingham €200m, Raheem 
+  ฝากระบบ X หาภาพแทน: สองยักษ์ใหญ่ลา ลีกา เปิดศึกชิงตัว! เรอัล มาดริด และ บาร์เซโล
+  ฝากระบบ X หาภาพแทน: Why Kylian Mbappe will be the most affected by Florentino Pe
+  ฝากระบบ X หาภาพแทน: อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอัล มาดริด แ
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.38-0.55)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.55)
+ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 2 (สำรอง 1)
+
+[1] Managing Madrid: How Real Madrid Dismantled Osasuna’s Low Block: Mourinho’s Tactical Solutions
+  ✓ ลงสตอรี่แล้ว id=1922761662507442
+  ✓ โพสต์แล้ว id=498481313357999_122213105366769030
+
+[2] Marca: Real Madrid travels to China to close the "Mbappé case"
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ตั้งเวลาโพสต์ 15:37
+  ✓ ลงสตอรี่แล้ว id=1526865779349883
+  ✓ โพสต์แล้ว id=122213105552769030

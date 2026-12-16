@@ -2,77 +2,86 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 40/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: PPTV (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่อง 3 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Sanook (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Thai PBS (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: TNN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เนชั่นทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: workpoint TODAY (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: กรุงเทพธุรกิจ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abangkokbiznews.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่องวัน31 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: แนวหน้า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวการเมือง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%99%20OR%20%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A2%20OR%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%20OR%20%E0%B8%AA%E0%B8%AA.%20%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%20OR%20%E0%B8%8B%E0%B8%B1%E0%B8%94%20OR%20%E0%B8%AA%E0%B8%A7%E0%B8%99%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวดราม่า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2%20OR%20%E0%B9%84%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%A5%20OR%20%E0%B9%81%E0%B8%89%20OR%20%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%87%20OR%20%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวคดีดัง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B8%E0%B8%A1%20OR%20%E0%B8%A8%E0%B8%B2%E0%B8%A5%20OR%20%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%AA%E0%B9%84%E0%B8%AD%20OR%20%E0%B8%9F%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%20OR%20%E0%B8%97%E0%B8%B8%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: natchanon-cc-petition) ป.ป.ช. ตีตกคำร้อง “ณัฏฐ์ชนน” เร่งชงอัยการสูงสุดส่งฟ้องคดีอาญ
-คัดข่าวตามความน่าสนใจ: ผ่าน 3/60 ข่าว (เกณฑ์ 5/10)
-  8/10 ‘นักวิชาการ’ ชี้ประเทศไทยอ่วม ‘ฤดูซอมบี้’ เจอเอลนีโญกำลังแรง-ฤดูหนาวร้
-  8/10 “บิ๊กดุลย์” เซ็นคำสั่งกลาโหม ออก 11 ข้อแนวปฏิบัติกำลังพล-หน่วยงานใช้สื
-  5/10 ศาลไม่รับฎีกานายจ้างคดี ‘เบอร์รี่สวีเดน’ สั่งจ่ายเงินค่าแรง 17.3 ลบ.ให
-  4/10 หญิงวัย 60 รักสุขภาพแต่ค่าไตลดฮวบ! หมอซักประวัติ รู้พฤติกรรมกินผลไม้แล
-  4/10 คอกาแฟต้องเช็ก! กูรูเตือน "กาแฟดำ 1 ชนิด" ดื่มประจำเสี่ยงโรคตาสูงขึ้นเ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.68, 0.99, 0.98], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 7}) ‘นักวิชาการ’ ชี้ประเทศไทยอ่วม ‘ฤดูซอมบี้’ เจอเอลนี
-  ฝากระบบ X หาภาพแทน: ‘นักวิชาการ’ ชี้ประเทศไทยอ่วม ‘ฤดูซอมบี้’ เจอเอลนีโญกำลังแรง
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.03, 0.1, 0.13], 'main_face_x': [0.37, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.03, 1.0], 'face_bottom': 0.36, 'bottom_clear': True, 'score': 7}) “บิ๊กดุลย์” เซ็นคำสั่งกลาโหม ออก 11 ข้อแนวปฏิบัติก
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.851, 0.041, 0.957, 0.116], 'main_face_x': [0.85, 0.95], 'head_cut': False, 'collage': False, 'people_x': [0.732, 1.0], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 6}) ศาลไม่รับฎีกานายจ้างคดี ‘เบอร์รี่สวีเดน’ สั่งจ่ายเ
-ข่าวใหม่ 3 ข่าว | วันนี้โพสต์แล้ว 19 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ไทยรัฐ: “บิ๊กดุลย์” เซ็นคำสั่งกลาโหม ออก 11 ข้อแนวปฏิบัติกำลังพล-หน่วยงานใช้สื่อโซเชียล
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ ลงสตอรี่แล้ว id=1235189692408104
-  ✓ โพสต์แล้ว id=533904023765526_1023909137454191
+บนเพจวันนี้มีแล้ว 43/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 5)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 32/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 3
-[!] ดึงข่าวไม่ได้: Pundits (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Mourinho (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Leyendas (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+บนเพจวันนี้มีแล้ว 35/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 2
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arbitraje-criticism) La sanción prescrita de Mourinho en Copa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: barca-ex-player-real-madrid-diving) El ex del Barça que acusó al Madrid de 'piscinero' habla "si
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: barca-ex-player-real-madrid-diving) อดีตนักเตะบาร์เซโลนาเผยเรอัล มาดริดกดดันผู้ตัดสินเพื่อกลบจุด
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Nico Paz, con el Real Madrid pendiente, habla de su futuro y
-คัดข่าวตามความน่าสนใจ: ผ่าน 3/16 ข่าว (เกณฑ์ 4/10)
-  5/10 Harry Kane, Jude Bellingham, and Bukayo Saka in running for top prize 
-  4/10 La Justicia vuelve a dar la razón a LaLiga frente al Real Madrid por l
-  4/10 LaLiga se apunta una batalla más contra el Real Madrid
-  3/10 Ya hay árbitro para el Ávila-Real Madrid
-  2/10 Cucurella desvela su charla con Messi cuando pidió su expulsión en la 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.44-0.64)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.49)
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 0.46], 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.46], 'face_bottom': 0.79, 'bottom_clear': True, 'score': 8}) LaLiga se apunta una batalla más contra el Real Ma
-ข่าวใหม่ 3 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: barca-ex-player-real-madrid-diving) El ex del Barça que acusó al Madrid de 'piscinero' habla "si
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Como president delivers £67m Nico Paz transfer update as Rea
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Real Madrid receive major injury boost as Mourinho welcomes 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arbitraje-criticism) La sanción prescrita de Mourinho en Copa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Ya hay día y hora para el Real Madrid-Levante
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) La Liga claims victory over Real Madrid in Dubai assembly la
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) LaLiga se apunta una batalla más contra el Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-13) Real Madrid travels to China to close the "Mbappé case"
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-13) Real Madrid take fresh step to resolve Mbappe’s China contro
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-13) El Real Madrid viaja a China para cerrar el 'caso Mbappé'
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Despite Mourinho's wishes, Asensio could leave in… | Yalla S
+  รวมเป็นโพสต์เดียว (bellingham-mourinho-relationship): Jude Bellingham opens on his relationship with Rea + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (valverde-right-back-mourinho): Mourinho achieves what Xabi Alonso couldn't as fin + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (stiller-real-madrid-juventus): สื่ออิตาลีเผย สตุ๊ตการ์ทพร้อมขาย อันเจโล ชตีลเลอร์ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (bellingham-valuation-record): Real Madrid player valuations: Bellingham soars wh + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-copa-ban-avila): Mourinho escapes 13-year Copa del Rey ban to lead  + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 30/60 ข่าว (เกณฑ์ 4/10)
+  8/10 Mourinho's ego the perfect fit for Real Madrid - Lineker
+  8/10 Jose Mourinho hits 100 La Liga wins in 131 games — a faster start than
+  8/10 José Mourinho succeeds where Carlo Ancelotti and Xabi Alonso failed at
+  8/10 José Mourinho Sets New LaLiga Record After Real Madrid Victory.
+  8/10 Jose Mourinho hits back at critics by dragging Arsenal boss Mikel Arte
+  ฝากระบบ X หาภาพแทน: Mourinho's ego the perfect fit for Real Madrid - Lineker
+  ฝากระบบ X หาภาพแทน: Jose Mourinho hits 100 La Liga wins in 131 games — a faster 
+  ฝากระบบ X หาภาพแทน: Jose Mourinho hits back at critics by dragging Arsenal boss 
+  ฝากระบบ X หาภาพแทน: Jude Bellingham opens on his relationship with Real Madrid m
+  ฝากระบบ X หาภาพแทน: Mourinho achieves what Xabi Alonso couldn't as final decisio
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.91], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Rueda de prensa de Mourinho, en directo | Previa d
+  ฝากระบบ X หาภาพแทน: Rueda de prensa de Mourinho, en directo | Previa del Real Áv
+  ฝากระบบ X หาภาพแทน: สื่ออิตาลีเผย สตุ๊ตการ์ทพร้อมขาย อันเจโล ชตีลเลอร์ หลังเรอัล
+  ฝากระบบ X หาภาพแทน: Real Madrid player valuations: Bellingham soars while anothe
+  ฝากระบบ X หาภาพแทน: Jose Mourinho just made Thibaut Courtois' job a lot easier
+  ฝากระบบ X หาภาพแทน: สองยักษ์ใหญ่ลา ลีกา เปิดศึกชิงตัว! เรอัล มาดริด และ บาร์เซโล
+  ฝากระบบ X หาภาพแทน: Ferland Mendy faces battle to regain Real Madrid starting pl
+  ฝากระบบ X หาภาพแทน: Mourinho escapes 13-year Copa del Rey ban to lead Real Madri
+  ฝากระบบ X หาภาพแทน: Real Madrid news and rumors today, December 16, 2026: Jude B
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: "Del Real Madrid me preocupa hasta el escudo"
+  ฝากระบบ X หาภาพแทน: A statistical look at how Jose Mourinho has fared in Copa de
+  ฝากระบบ X หาภาพแทน: อัส: แอตเลติโก มาดริด สนใจ วาเรล่า, AC Monza ตั้งค่าตัว 40 ล
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.63)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.20-0.45)
+ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
 [1] Daily Mail: Harry Kane, Jude Bellingham, and Bukayo Saka in running for top prize - as voting for Globe Soccer Awards hots up ahead of glitzy Dubai ceremony later this month
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-[!] AI ผิดพลาด (Expecting property name enclosed in double quotes: line 15 column 4 (char 1030))
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✓ ลงสตอรี่แล้ว id=1981249256181044
+  ✓ โพสต์แล้ว id=498481313357999_122213142200769030
 
-[2] Marca: La Justicia vuelve a dar la razón a LaLiga frente al Real Madrid por la Asamblea de Dubái
-  ✓ ลงสตอรี่แล้ว id=1469928264721690
-  ✓ โพสต์แล้ว id=498481313357999_122213136650769030
+[2] Mundo Deportivo: Ya hay árbitro para el Ávila-Real Madrid
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ตั้งเวลาโพสต์ 21:33
+  ✓ ลงสตอรี่แล้ว id=1196596996390777
+  ✓ โพสต์แล้ว id=122213142734769030

@@ -715,20 +715,18 @@
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/15/remontada-dificil-mendy.html",
 "498481313357999|https://www.marca.com/radio/2026/12/15/trampa-copa-rey-grandes-partido-dificil-ano.html",
 "498481313357999|https://www.marca.com/radio/2026/12/15/penalti-mbappe-sigue-incendiando-debate-penaltitos-carvajal-nunca-le-pitaron.html",
-"533904023765526|https://www.thaipost.net/?p=1129285"
+"533904023765526|https://www.thaipost.net/?p=1129285",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6441766",
+"533904023765526|https://www.thaipost.net/?p=1129284"
 ],
 "daily": {
 "2026-12-16": {
 "498481313357999": 5,
-"533904023765526": 1
+"533904023765526": 3
 }
 },
 "stories": {
 "533904023765526": {
-"wannor-prachachat-meeting": {
-"ts": 1797247263.6130407,
-"title": "วันนอร์ จับตา ปช.ถกปม 2 สส.โหวตสวนมติพรรคร่วม ชี้ ‘เอกสิทธิ์’ ใช้ได้ แต่มารยาทการเมืองอีกเรื่อง ไม่ง"
-},
 "suan-tod-car-trunk": {
 "ts": 1797261595.1213894,
 "title": "สลดพบร่าง หนุ่ม LGBT นอนเสียชีวิตปริศนากระโปรงท้ายรถเก๋ง ตร.เร่งคลี่ปมหาสาเหตุ"

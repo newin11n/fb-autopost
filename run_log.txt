@@ -2,98 +2,106 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 9
+บนเพจวันนี้มีแล้ว 6/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 11
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: มติชน (502 Server Error: Bad Gateway for url: https://www.matichon.co.th/region/feed)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
 [!] ดึงข่าวไม่ได้: มติชน (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out. (read timeout=20))
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: wannor-south-fire) “ทวี” เผย ประชาชาติไขก๊อก รบ.เพื่อรักษาจุดยืน “วันนอร์” ลาออ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) ประชาชาติถอนตัวรัฐบาล! “วันนอร์” ไม่เห็นด้วย ขอลาออกจากพรรค 
-  รวมเป็นโพสต์เดียว (kong-top-noi-pu-royal-funeral-fans): ก้อง-ท็อป-หน่อย-ปู ร่วมแจกพัดถวายเป็นพระราชกุศลแด่ + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 5/10)
-  9/10 รัฐบาล เดินเกมรุก 19 ธ.ค. นี้ ถกแม่ทัพภาคที่ 3 ดึงกลไกทหารลุยแก้สารพิษ
-  9/10 ‘วัชระ’ ยื่นโนติส อธิบดีกรมโรงงานฯ ค้านสร้างโรงงานขยะพิษในสุราษฎร์ ขีด
-  8/10 ชาวบ้านสุรินทร์ร้อง! ควันเผาขยะในพื้นที่ราชการ โขมงหลายวัน ผู้ป่วยไทรอ
-  8/10 “พิชาย” จี้รัฐบาลอนุทินอย่ากลัวประชาชนตรวจสอบ ลั่นคิดนอกกรอบได้ แต่อย่
-  8/10 ‘ไอซ์’ ปลุกใจอย่ากลัวที่จะวิจารณ์ผู้ใช้อำนาจรัฐ ยกตัวเองถูกยกฟ้องไปหลา
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.34, 0.64], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9}) ‘วัชระ’ ยื่นโนติส อธิบดีกรมโรงงานฯ ค้านสร้างโรงงาน
-  ฝากระบบ X หาภาพแทน: ‘วัชระ’ ยื่นโนติส อธิบดีกรมโรงงานฯ ค้านสร้างโรงงานขยะพิษในสุ
-  ฝากระบบ X หาภาพแทน: “พิชาย” จี้รัฐบาลอนุทินอย่ากลัวประชาชนตรวจสอบ ลั่นคิดนอกกรอบ
-  ฝากระบบ X หาภาพแทน: ‘ไอซ์’ ปลุกใจอย่ากลัวที่จะวิจารณ์ผู้ใช้อำนาจรัฐ ยกตัวเองถูกย
-  ฝากระบบ X หาภาพแทน: ฤดูหนาวแต่ “ไทยตอนบน” ร้อนตอนกลางวัน ยังมีอากาศเย็นช่วงเช้า 
-  ฝากระบบ X หาภาพแทน: “สว.เทวฤทธิ์” วิงวอนเพื่อไทยรอฟังการอภิปรายไม่ไว้วางใจอย่าเพ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 93, 975, 150], 'main_face_x': [0.187, 0.297], 'head_cut': False, 'collage': False, 'people_x': [0.134, 0.803], 'face_bottom': 0.468, 'bottom_clear': True, 'score': 8}) รวบนักธุรกิจสาว 10 หมายจับซุกภูเก็ต หนีคดีเช็ค-ฉ้อ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.91], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 7}) รวบนักธุรกิจสาว 10 หมายจับซุกภูเก็ต หนีคดีเช็ค-ฉ้อ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.033, 0.993, 0.091], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.985], 'face_bottom': 0.627, 'bottom_clear': True, 'score': 6}) ไฟไหม้ เฟอร์รารี่ เพลิงโหมลุกโชนเผาวอดทั้งคัน บาดเ
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: prachachat-leaves-coalition) 'วันนอร์-ทวี' แยกทาง 'ประชาชาติ' ถอนตัว 'พรรคร่วมรัฐบาล'
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gov-tackle-border-mining-toxic-waste-dec19) รัฐบาล เดินเกมรุก 19 ธ.ค. นี้ ถก แม่ทัพภาคที่3 ดึง ทหาร-ปกคร
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: bhumjaithai-court-fate) รพไฟความเร็วสูงไทย-จีน Archives
+  รวมเป็นโพสต์เดียว (ethnic-group-mourning-queen): ‘กลุ่มชาติพันธ์ุ’ จากแม่ฟ้าหลวง ร่วมถวายความอาลัย  + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 5/10)
+  9/10 ‘สุชาติ’ สั่ง ฉก.คพ. ผนึก ปปง.-DSI บุกโรงงานรีไซเคิลปราจีนฯ พบซุกกากตะ
+  8/10 ลูก ป.โท เขยฆ่าแพทย์หญิง วัย66 ยัดถังอำพรางศพ เจ้าตัวสารภาพ ฉุนถูกด่าไ
+  8/10 หนาวส่งท้ายปี 20–30 ธ.ค. นี้ ฝุ่นลด-กทม. ลุ้น 22 องศาฯ
+  8/10 เปิดเงื่อนไข รัฐบาลเคาะ ‘รถเก่าแลกใหม่-มอเตอร์ไซค์ช่วยไทยพลัส’ อุดหนุน
+  8/10 [FULL EP.] ไทยรัฐนิวส์โชว์ | 15 ธ.ค. 69 | ล่า2หนุ่มลวง "น้ำฝน"ขึ้นซาเล
+  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out. (read )
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [824, 50, 980, 138], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ลูก ป.โท เขยฆ่าแพทย์หญิง วัย66 ยัดถังอำพรางศพ เจ้า
+  ฝากระบบ X หาภาพแทน: ลูก ป.โท เขยฆ่าแพทย์หญิง วัย66 ยัดถังอำพรางศพ เจ้าตัวสารภาพ 
+  ฝากระบบ X หาภาพแทน: หนาวส่งท้ายปี 20–30 ธ.ค. นี้ ฝุ่นลด-กทม. ลุ้น 22 องศาฯ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.37, 0.03, 0.19, 0.18], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) เปิดเงื่อนไข รัฐบาลเคาะ ‘รถเก่าแลกใหม่-มอเตอร์ไซค์
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: [FULL EP.] ไทยรัฐนิวส์โชว์ | 15 ธ.ค. 69 | ล่า2หนุ่มลวง "น้ำฝ
+  ฝากระบบ X หาภาพแทน: ฝุ่น PM2.5 เกินมาตรฐาน กระทบสุขภาพคนไทย ส่งผลต่อกำไรหุ้นโรงพ
+  ฝากระบบ X หาภาพแทน: เก้าอี้ท็อปสั่น! ย้อนอดีต “เนวิน” เคยอยู่บ้าน “บรรหาร” วันนี
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.866, 0.038, 0.985, 0.138], 'main_face_x': [0.267, 0.463], 'head_cut': False, 'collage': False, 'people_x': [0.244, 0.999], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 8}) บุกรวบ นักธุรกิจสาว 10 หมายจับ หลังหนีกบดานโรงแรมห
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] เดลินิวส์: รัฐบาล เดินเกมรุก 19 ธ.ค. นี้ ถกแม่ทัพภาคที่ 3 ดึงกลไกทหารลุยแก้สารพิษเหมืองชายแดนตั้งแต่ต้นทาง
-  ถอดชื่อไทยใหม่ 5 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1190397586871415
-  ✓ โพสต์แล้ว id=533904023765526_1023339300844508
+[1] ไทยโพสต์: ‘สุชาติ’ สั่ง ฉก.คพ. ผนึก ปปง.-DSI บุกโรงงานรีไซเคิลปราจีนฯ พบซุกกากตะกรันกว่า 556 ลบ.ม. ลักลอบฝังกลบกากพิษปนเปื้อนโลหะหนัก จ่อเอาผิดเด็ดขาด!
+  ✓ ลงสตอรี่แล้ว id=1178246275161581
+  ✓ โพสต์แล้ว id=533904023765526_1023379327507172
 
-[2] ไทยโพสต์: ชาวบ้านสุรินทร์ร้อง! ควันเผาขยะในพื้นที่ราชการ โขมงหลายวัน ผู้ป่วยไทรอยด์หายใจไม่ออก
-  ตั้งเวลาโพสต์ 08:30
-  ✓ ลงสตอรี่แล้ว id=2451988032296088
-  ✓ โพสต์แล้ว id=1023339550844483
+[2] THE STANDARD: เปิดเงื่อนไข รัฐบาลเคาะ ‘รถเก่าแลกใหม่-มอเตอร์ไซค์ช่วยไทยพลัส’ อุดหนุนสูงสุด 8 หมื่นบาท เริ่มใช้สิทธิ 4 ม.ค. 70
+  ตั้งเวลาโพสต์ 09:30
+  ✓ ลงสตอรี่แล้ว id=1946689236317274
+  ✓ โพสต์แล้ว id=1023379914173780
 
-[3] ข่าวสด: ไฟไหม้ เฟอร์รารี่ เพลิงโหมลุกโชนเผาวอดทั้งคัน บาดเจ็บ 2 ราย
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[3] ข่าวสด: บุกรวบ นักธุรกิจสาว 10 หมายจับ หลังหนีกบดานโรงแรมหรูภูเก็ต
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Como president delivers £67m Nico Paz transfer update as Rea
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arteta-youngster-comparison) Mourinho aims surprise dig at Arteta as Endrick and Pitarch 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Mourinho settles Valverde's position at Real Madri… | Yalla 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Real Madrid receive major injury boost as Mourinho welcomes 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Como president delivers £67m Nico Paz transfer update as Rea
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Mourinho escapes 13-year Copa del Rey ban to lead Real Madri
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Mourinho makes Valverde decision
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) José Mourinho cleared to lead Real Madrid from touchline as 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Why Jose Mourinho Can Ignore 13-Year-Old Copa del Rey Suspen
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Report: José Mourinho escapes 2013 Copa del Rey ban but face
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Mourinho escapes suspension after 13 years and lea… | Yalla 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid-transfer) JJ Gabriel's move from Man United to Real Madrid raises fres
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arbitraje-criticism) Tebas Dismisses Mourinho’s La Liga Refereeing Claims
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Sent off in the final 13 years ago: Why will Mourinho not ha
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) โชเซ มูรินโญ่พ้นโทษแบน 13 ปี กลับยืนข้างสนามให้เรอัล มาดริดใ
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Mourinho avoids 13-year-old suspension ahead of Real Madrid’
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) Why can José Mourinho coach Real Madrid in the Copa del Rey 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) 'Pending ban': will Mourinho miss a Real Madrid game 13 year
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) Vinicius, ante la sombra de Hazard y Bale: “Ningún jugador r
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Real Madrid receive major injury boost as Mourinho welcomes 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid-transfer) JJ Gabriel's move from Man United to Real Madrid raises fres
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-man-utd-rumour) Real Madrid travels to China to close the "Mbappé case"
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-man-utd-rumour) El Real Madrid viaja a China para cerrar el 'caso Mbappé'
-  รวมเป็นโพสต์เดียว (bellingham-mourinho-relationship): Jude Bellingham opens on his relationship with Rea + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (tebas-mourinho-refereeing-claims): Tebas Dismisses Mourinho’s La Liga Refereeing Clai + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-settles-valverde-position): Goal อ้างอิง AS: เฟเดริโก้ บัลเบร์เด้ ยึดตำแหน่งแบ + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 4/10)
+คัดข่าวตามความน่าสนใจ: ผ่าน 28/60 ข่าว (เกณฑ์ 4/10)
   9/10 Jude Bellingham opens on his relationship with Real Madrid manager Jos
   9/10 Real Madrid Need to Thank Jose Mourinho for Jude Bellingham’s Resurgen
+  9/10 Bellingham reveals what Mourinho told him before accepting new Real Ma
   9/10 Avengers star Tom Hiddlestone names one Real Madrid player who can be 
   9/10 This is the Premier League, and this is Real Madrid: an impressive spe
-  9/10 Mourinho: It's time for Madrid fans to leave Vinicius in peace
   ฝากระบบ X หาภาพแทน: Jude Bellingham opens on his relationship with Real Madrid m
   ฝากระบบ X หาภาพแทน: Real Madrid Need to Thank Jose Mourinho for Jude Bellingham’
+  ฝากระบบ X หาภาพแทน: Bellingham reveals what Mourinho told him before accepting n
   ฝากระบบ X หาภาพแทน: Avengers star Tom Hiddlestone names one Real Madrid player w
   ฝากระบบ X หาภาพแทน: This is the Premier League, and this is Real Madrid: an impr
-  ฝากระบบ X หาภาพแทน: Mourinho: It's time for Madrid fans to leave Vinicius in pea
+  ฝากระบบ X หาภาพแทน: Bellingham explains Mourinho conversation that changed his R
   ฝากระบบ X หาภาพแทน: 'It was pure poetry': Steven Gerrard compares Kylian Mbappe'
   ฝากระบบ X หาภาพแทน: Mbappe diving row escalates as Valdano and Mourinho defend R
-  ฝากระบบ X หาภาพแทน: เชลซีส่งแมวมองดูรามอน ขณะที่เรอัล มาดริดถือสิทธิ์ซื้อกลับ 9 
-  ฝากระบบ X หาภาพแทน: Tebas Dismisses Mourinho’s La Liga Refereeing Claims
+  ฝากระบบ X หาภาพแทน: “The greatest of them all, whether people like it or not, is
   ฝากระบบ X หาภาพแทน: ‘He knows very well what the club needs and feels’: Ex-Real 
-  ฝากระบบ X หาภาพแทน: José Mourinho’s astonishing revelations about the Real Madri
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Vinicius, ante la sombra de Hazard y Bale: “Ningún jugador r
   ฝากระบบ X หาภาพแทน: Goal อ้างอิง AS: เฟเดริโก้ บัลเบร์เด้ ยึดตำแหน่งแบ็คขวาเรอัล
   ฝากระบบ X หาภาพแทน: Alonso couldn't solve it: Mourinho lays down the law on a th
-  ฝากระบบ X หาภาพแทน: Jose Mourinho fully trusts 27-year-old fringe Real Madrid st
   ฝากระบบ X หาภาพแทน: Ander Herrera drops Jose Mourinho truth bomb and reveals Rea
-  ฝากระบบ X หาภาพแทน: Top four Real Madrid managers to win 100 LaLiga games ft. Jo
+  ฝากระบบ X หาภาพแทน: Mourinho: It's time for Madrid fans to leave Vinicius in pea
+  ฝากระบบ X หาภาพแทน: เชลซีส่งแมวมองดูรามอน ขณะที่เรอัล มาดริดถือสิทธิ์ซื้อกลับ 9 
   ฝากระบบ X หาภาพแทน: Real Madrid boss Jose Mourinho is a 'funny guy' but gets 'f*
-  ฝากระบบ X หาภาพแทน: “The greatest of them all, whether people like it or not, is
-  ฝากระบบ X หาภาพแทน: อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอัล มาดริด แ
+  ฝากระบบ X หาภาพแทน: ‘It’s the truth, and the rest is just talk’: La Liga chief T
   ฝากระบบ X หาภาพแทน: LaLiga: Mourinho Draws the Line—No January Exit for Alexande
+  ฝากระบบ X หาภาพแทน: José Mourinho’s astonishing revelations about the Real Madri
   ฝากระบบ X หาภาพแทน: How Jose Mourinho reacted to Vini Jr's super goal vs Osasuna
   ฝากระบบ X หาภาพแทน: ‘He’s taking good care of me’: Militao praises Mourinho for 
-ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Jose Mourinho fully trusts 27-year-old fringe Real Madrid st
+  ฝากระบบ X หาภาพแทน: English players’ peak values: Jude Bellingham €200m, Raheem 
+  ฝากระบบ X หาภาพแทน: สองยักษ์ใหญ่ลา ลีกา เปิดศึกชิงตัว! เรอัล มาดริด และ บาร์เซโล
+  ฝากระบบ X หาภาพแทน: Diaz, Kane give Bayern edge at Real Madrid
+  ฝากระบบ X หาภาพแทน: Top four Real Madrid managers to win 100 LaLiga games ft. Jo
+  ฝากระบบ X หาภาพแทน: อดีตดาวดังสกอตแลนด์ชี้ แมกโทมิเนย์ไม่ควรปฏิเสธเรอัล มาดริด แ
+ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)

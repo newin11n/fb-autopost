@@ -2,61 +2,114 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 31/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 34/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gov-tackle-border-mining-toxic-waste-dec19) หลักฐานดาวเทียมกดดันจีน-เมียนมา ไทยลุยคุมแร่ 10 ชนิด ตัดวงจร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: toxic-factory-prachinburi-raid) "สุชาติ" สั่งบุกโรงงานรีไซเคิลปราจีนบุรี ซุกขยะพิษฝังกลบอื้อ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-suanthai-drama) ชาวเน็ตอ่านแล้วรู้เลย! “บิ๊ก ผู้ใหญ่บ้านฟินแลนด์” โพสต์ข้อคว
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-suanthai-drama) อุ๊ยยังไง! "บิ๊ก ผญบ.ฟินแลนด์" โพสต์ฟาดแซ่บ หมดผลประโยชน์ก็เ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dr-kaew-secretary-fake-report) โดนอีก! ออกหมายจับเพิ่มคนขับรถ “ดร.แก้ว” ใส่ร้ายเลขาฯพระปกเก
-  รวมเป็นโพสต์เดียว (rider-doctor-lily-murder): ขนลุกทั้งวงการ ไรเดอร์แฉ ลูกเขย ป.โท ออเดอร์ขนลุก  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (bangkok-cold-weather): มาแน่! ลมหนาวยกกำลังเต็มแมกซ์ ไล่ตีความร้อน กทม. อ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (court-sandalwood-flower): ศาลยุติธรรมทั่วประเทศ 286 แห่ง ร้อยรวมดวงใจถวายดอก + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (pureheart-foundation-sandalwood): มูลนิธิหัวใจบริสุทธิ์ ร่วมวางดอกไม้จันทน์ น้อมถวาย + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 5/10)
-  8/10 ขนลุกทั้งวงการ ไรเดอร์แฉ ลูกเขย ป.โท ออเดอร์ขนลุก โชคดีที่เอะใจทัน
-  8/10 โฆษกรัฐบาล โต้เดือด! แฉเบื้องหลังขบวนการปล่อยเฟกนิวส์ สว.ล้มบัตรทอง
-  8/10 "พิพัฒน์" แจงดรามาขึ้นค่าบริการผู้โดยสารขาออกระหว่างประเทศ 1,120 บาท
-  6/10 ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไปตามอัตราค่าจ้างเหมา
-  6/10 หญิงวัย 60 รักสุขภาพแต่ค่าไตลดฮวบ! หมอซักประวัติ รู้พฤติกรรมกินผลไม้แล
-  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [824, 24, 984, 94], 'main_face_x': [216, 316], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.42], 'face_bottom': 0.41, 'bottom_clear': True, 'score': 6}) เพจดังเผยข้อมูลสำคัญ หนุ่มฆ่าหมอลิลลี่ ไรเดอร์เกือ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.046, 0.99, 0.975], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.021, 0.443], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 4}) เพจดังเผยข้อมูลสำคัญ หนุ่มฆ่าหมอลิลลี่ ไรเดอร์เกือ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.016, 0.991, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) เพจดังเผยข้อมูลสำคัญ หนุ่มฆ่าหมอลิลลี่ ไรเดอร์เกือ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 3}) เพจดังเผยข้อมูลสำคัญ หนุ่มฆ่าหมอลิลลี่ ไรเดอร์เกือ
-  ฝากระบบ X หาภาพแทน: "พิพัฒน์" แจงดรามาขึ้นค่าบริการผู้โดยสารขาออกระหว่างประเทศ 1
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไป
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.963, 0.163], 'main_face_x': [0.37, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.66], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 3}) ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไป
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [[837, 26, 893, 226]], 'main_face_x': [0.0, 0.26], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.44], 'face_bottom': 0.41, 'bottom_clear': True, 'score': 2}) ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไป
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.041, 0.932, 0.165], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.245, 0.893], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 7}) ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไป
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.908, 0.033, 0.985, 0.094], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 3}) ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไป
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  รวมเป็นโพสต์เดียว (natchanon-cc-petition): “ศิริโชค” เผย ป.ป.ช. ไม่รับคำร้องขอความเป็นธรรม “ณ + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (anutin-flower-sandalwood-ceremony): อนุทิน สั่งมท. เน้นย้ำ ผู้ว่าฯทั่วประเทศ ดูแลประชา + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 5/10)
+  8/10 “ศิริโชค” เผย ป.ป.ช. ไม่รับคำร้องขอความเป็นธรรม “ณัฏฐ์ชนน” เดินหน้าคดี
+  8/10 แร่หายากเมียนมาชะงัก ไทยแบนสารเคมีข้ามพรมแดน ดันราคาแรร์เอิร์ธโลกพุ่งก
+  6/10 ผงะ! พบร่างหัวหน้าวินเสียชีวิตคาห้องเช่า เจ้าของห้องสุดหลอน ยังได้ยินเ
+  5/10 ราคาทองวันนี้ ปิดตลาด ล่าสุด 16 ธ.ค. 69 ลดลงรวม 500 บาท
+  5/10 ประกาศเตือนฉบับ 1 อากาศหนาวเย็นรอบใหม่ 20-24 ธ.ค. อุณหภูมิลดลงสูงสุด 6
+  ใช้ข่าวเดียวกันจาก ไทยโพสต์ แทนลิงก์ Google (มีภาพ)
+  ฝากระบบ X หาภาพแทน: แร่หายากเมียนมาชะงัก ไทยแบนสารเคมีข้ามพรมแดน ดันราคาแรร์เอิร
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.061, 0.941, 0.134], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เตรียมตัวเลย 20-24 ธ.ค. อากาศหนาวเย็น อุตุชี้ อีสา
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.963, 0.144], 'main_face_x': [0.413, 0.655], 'head_cut': False, 'collage': False, 'people_x': [0.155, 0.852], 'face_bottom': 0.384, 'bottom_clear': False, 'score': 6}) ส.อ.ท.ชี้จีดีพีปี 70 ลุ้นโต 3% หาก 2 โครงการรัฐสำเ
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 15 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ไทยโพสต์: โฆษกรัฐบาล โต้เดือด! แฉเบื้องหลังขบวนการปล่อยเฟกนิวส์ สว.ล้มบัตรทอง
-  ✓ ลงสตอรี่แล้ว id=1993213272084610
-  ✓ โพสต์แล้ว id=533904023765526_1023746817470423
+[1] ไทยโพสต์: ป.ป.ช.ยืนมติฟัน ‘ณัฏฐ์ชนน’ ปัดปมเงินกู้ 9 แสน เดินหน้าส่งฟ้องศาล
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=28988547550824247
+  ✓ โพสต์แล้ว id=533904023765526_1023791374132634
+
+[2] มติชน: ส.อ.ท.ชี้จีดีพีปี 70 ลุ้นโต 3% หาก 2 โครงการรัฐสำเร็จ ชี้เปลี่ยนรัฐบาลบ่อย ฉุดเชื่อมั่น-การลงทุน
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"ALlPAu6hs7njnYlTzTQNcQ)
+  ตั้งเวลาโพสต์ 18:31
+  ✓ ลงสตอรี่แล้ว id=1914379086594880
+  ✓ โพสต์แล้ว id=533904023765526_1023793600799078
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 27/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 3
+ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 5
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing hig) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) Real Madrid travels to China to close the "Mbappé case"
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) Real Madrid take fresh step to resolve Mbappe’s China contro
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-divorce-rumour) El Real Madrid viaja a China para cerrar el 'caso Mbappé'
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Real Madrid receive major injury boost as Mourinho welcomes 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arbitraje-criticism) La sanción prescrita de Mourinho en Copa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: barca-ex-player-real-madrid-diving) El ex del Barça que acusó al Madrid de 'piscinero' habla "si
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Mourinho settles Valverde's position at Real Madri… | Yalla 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Mourinho achieves what Xabi Alonso couldn't as final decisio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Alonso couldn't solve it: Mourinho lays down the law on a th
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) Mourinho makes Valverde decision
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-arbitraje-criticism) "Si sale el tema, lo comento sin tapujos: los árbitros están
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Nico Paz, con el Real Madrid pendiente, habla de su futuro y
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid-transfer) English players’ peak values: Jude Bellingham €200m, Raheem 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Como president delivers £67m Nico Paz transfer update as Rea
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mendy-remontada) Ferland Mendy faces battle to regain Real Madrid starting pl
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: nico-paz-buyback-como) Como president makes admission about Nico Paz future as Real
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-mayor-prediction) Ya hay árbitro para el Ávila-Real Madrid
+  รวมเป็นโพสต์เดียว (mourinho-presser-pre-arsenal): Mourinho aims surprise dig at Arteta as Endrick an + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 30/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Mourinho aims surprise dig at Arteta as Endrick and Pitarch face Real 
+  9/10 Avengers star Tom Hiddlestone names one Real Madrid player who can be 
+  9/10 This is the Premier League, and this is Real Madrid: an impressive spe
+  8/10 Jose Mourinho just made Thibaut Courtois' job a lot easier
+  8/10 José Mourinho succeeds where Carlo Ancelotti and Xabi Alonso failed at
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.66)
+  ฝากระบบ X หาภาพแทน: Jose Mourinho just made Thibaut Courtois' job a lot easier
+  ฝากระบบ X หาภาพแทน: José Mourinho succeeds where Carlo Ancelotti and Xabi Alonso
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.35-0.43)
+  ฝากระบบ X หาภาพแทน: Jude Bellingham opens on his relationship with Real Madrid m
+  ฝากระบบ X หาภาพแทน: Real Madrid Need to Thank Jose Mourinho for Jude Bellingham’
+  ฝากระบบ X หาภาพแทน: Bellingham reveals what Mourinho told him before accepting n
+  ฝากระบบ X หาภาพแทน: Ex-Real Star: Mourinho Said I Tackled Like A Softie
+  ฝากระบบ X หาภาพแทน: A statistical look at how Jose Mourinho has fared in Copa de
+  ฝากระบบ X หาภาพแทน: José Mourinho Sets New LaLiga Record After Real Madrid Victo
+  ฝากระบบ X หาภาพแทน: Real Madrid Set Champions League Record That Defies Mourinho
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.94], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) Camavinga explica todo lo bueno de Mou
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.31-0.41)
+  ฝากระบบ X หาภาพแทน: An old romance rekindled! Jose Mourinho's impressive Copa de
+  ฝากระบบ X หาภาพแทน: Goal อ้างอิง AS: เฟเดริโก้ บัลเบร์เด้ ยึดตำแหน่งแบ็คขวาเรอัล
+  ฝากระบบ X หาภาพแทน: Mourinho escapes 13-year Copa del Rey ban to lead Real Madri
+  ฝากระบบ X หาภาพแทน: Jose Mourinho was sent off in the 2013 Copa del Rey final – 
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.72], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 9}) Laporta medita otro discurso incendiario contra el
+  ฝากระบบ X หาภาพแทน: Laporta medita otro discurso incendiario contra el Real Madr
+  ฝากระบบ X หาภาพแทน: How Real Madrid Dismantled Osasuna’s Low Block: Mourinho’s T
+  ฝากระบบ X หาภาพแทน: Real Madrid reach reported agreement with Erling Haaland ove
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.78], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) Tottenham lock on to LaLiga sensation Everton are 
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.32-0.58)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+
+[1] Marca: Aitor Karanka reivindica la esencia de Mourinho: "Iba a venir a competir y a ser él mismo"
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้ Radio Marca บนไมโครโฟน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[2] Mundo Deportivo: Así vio el árbitro el penalti a Mbappé
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🏟️ 79 ปี เบร์นาเบว: นัดเปิดสนาม เรอัล มาดริด ชนะ 3–1
+
+[3] Marca: Camavinga explica todo lo bueno de Mou
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1553645650093371
+  ✓ โพสต์แล้ว id=498481313357999_122213123612769030
+
+[4] TEAMtalk: Tottenham lock on to LaLiga sensation Everton are watching closely – he’s outscored everyone except Mbappe and Raphinha
+  ถอดชื่อไทยใหม่ 6 ชื่อ
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"APiDy2SwFSfjEaWZNCBNfr)
+  ตั้งเวลาโพสต์ 18:36
+  ✓ ลงสตอรี่แล้ว id=1197310929826650
+  ✓ โพสต์แล้ว id=498481313357999_122213123972769030

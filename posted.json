@@ -749,20 +749,18 @@
 "533904023765526|https://www.khaosod.co.th/?p=10504863",
 "533904023765526|https://www.khaosod.co.th/?p=10504864",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263676/sale-tema-comento-tapujos-arbitros-super-influenciados-madrid.html",
-"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263494/real-madrid-busca-roma-pase-directo-cuartos.html"
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263494/real-madrid-busca-roma-pase-directo-cuartos.html",
+"533904023765526|https://www.thairath.co.th/news/politic/2978674",
+"498481313357999|https://www.marca.com/futbol/primera-division/2026/12/16/justicia-vuelve-dar-razon-laliga-frente-real-madrid-asamblea-dubai.html"
 ],
 "daily": {
 "2026-12-16": {
-"498481313357999": 13,
-"533904023765526": 19
+"498481313357999": 14,
+"533904023765526": 20
 }
 },
 "stories": {
 "533904023765526": {
-"market-thonburi-fire": {
-"ts": 1797297566.9645483,
-"title": "ไฟไหม้ตลาดสนามหลวง 2 เพลิงเผาวอด 16 ล็อก จนท.เร่งหาสาเหตุ"
-},
 "varawut-pm25-sensor-factory": {
 "ts": 1797304778.9486628,
 "title": "‘วราวุธ’สั่งติด’เซ็นเซอร์’ปากปล่องโรงงาน คุมเข้มปล่อยมลพิษสร้าง’ฝุ่น PM2.5’"
@@ -842,13 +840,13 @@
 "ftti-thailand-gdp-2070": {
 "ts": 1797420258.3595815,
 "title": "ส.อ.ท.ชี้จีดีพีปี 70 ลุ้นโต 3% หาก 2 โครงการรัฐสำเร็จ ชี้เปลี่ยนรัฐบาลบ่อย ฉุดเชื่อมั่น-การลงทุน"
+},
+"defence-ministry-social-media-guidelines": {
+"ts": 1797427404.9542274,
+"title": "“บิ๊กดุลย์” เซ็นคำสั่งกลาโหม ออก 11 ข้อแนวปฏิบัติกำลังพล-หน่วยงานใช้สื่อโซเชียล"
 }
 },
 "498481313357999": {
-"endrick-man-utd-rumour": {
-"ts": 1797297699.3196309,
-"title": "Jose Mourinho reacts after learning Man Utd want to sign Endrick from Real Madrid in January"
-},
 "mourinho-arbitraje-criticism": {
 "ts": 1797323388.6648233,
 "title": "David Sánchez advierte a Mourinho: \"El discurso de llorar en el tema del arbitraje ya cansa\""

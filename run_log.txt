@@ -2,33 +2,62 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 23/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 25/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: มติชน (502 Server Error: Bad Gateway for url: https://www.matichon.co.th/region/feed)
+[!] ดึงข่าวไม่ได้: มติชน (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out. (read timeout=20))
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+[!] ดึงข่าวไม่ได้: มติชน (502 Server Error: Bad Gateway for url: https://www.matichon.co.th/politics/feed)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: toxic-factory-prachinburi-raid) ฉก.คพ.-ปปง.-ดีเอสไอ พบอีก 2โรงงานปราจีน ซุกกากตะกรัน-ลักลอบฝ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: car-trade-in-policy-excise) ส.อ.ท. ขานรับมาตรการ ‘รถเก่าแลกใหม่ ช่วยไทยพลัส’ ผนึกโครงสร้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: car-trade-in-policy-excise) เปิดเงื่อนไข รายละเอียด โครงการ "รถเก่าแลกใหม่ช่วยไทยพลัส" เ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) ‘เมสซี’ ขึ้นแท่นนักฟุตบอลคนแรกซิว ‘เอ็มวีพี’ เมเจอร์ลีก 3 สม
+  รวมเป็นโพสต์เดียว (ect-committee-change-senate-cases): กกต. เคาะเปลี่ยน ปธ.ชุดที่ 26 ลุยสางต่อ 3 สำนวนค้า + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (debt-fund-committee-dec17): กมธ.ติดตามเงินกู้ นัดประชุม ตรวจสอบการใช้เงินแผน 2 + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 5/10)
+  9/10 กนอ. หารือ ผู้ว่าฯพิจิตร-เกษตรกร เร่งตรวจสอบโรงานกำจัดกากอุตฯจีน หลังป
+  8/10 กทม. พบค่าฝุ่นอยู่ในระดับสีส้มหลายพื้นที่ อัตราระบายอากาศอยู่ในเกณฑ์อ่
+  8/10 จับตา! กกต.เคาะเปลี่ยนประธานชุดที่ 26 ส่งสัญญาณ “ดีเอสไอ” จัดทัพใหม่ ล
+  8/10 กกต. เคาะเปลี่ยน ปธ.ชุดที่ 26 ลุยสางต่อ 3 สำนวนค้าง ปม สว.สีส้ม-ห้องจู
+  8/10 CAAT ชี้น้ำมันเจ็ตพุ่งกดต้นทุนสายการบิน ตั๋วโปรลด-โลว์คอสต์หั่นเที่ยวบ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.046, 0.985, 0.163], 'main_face_x': [0.419, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.252, 0.916], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 8}) กนอ. หารือ ผู้ว่าฯพิจิตร-เกษตรกร เร่งตรวจสอบโรงานก
+  ฝากระบบ X หาภาพแทน: กนอ. หารือ ผู้ว่าฯพิจิตร-เกษตรกร เร่งตรวจสอบโรงานกำจัดกากอุต
+  ฝากระบบ X หาภาพแทน: กทม. พบค่าฝุ่นอยู่ในระดับสีส้มหลายพื้นที่ อัตราระบายอากาศอยู
+  ฝากระบบ X หาภาพแทน: จับตา! กกต.เคาะเปลี่ยนประธานชุดที่ 26 ส่งสัญญาณ “ดีเอสไอ” จั
+  ฝากระบบ X หาภาพแทน: กกต. เคาะเปลี่ยน ปธ.ชุดที่ 26 ลุยสางต่อ 3 สำนวนค้าง ปม สว.สี
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.97, 0.2], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) CAAT ชี้น้ำมันเจ็ตพุ่งกดต้นทุนสายการบิน ตั๋วโปรลด-
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.985, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.201, 0.799], 'face_bottom': 0.222, 'bottom_clear': True, 'score': 3}) CAAT ชี้น้ำมันเจ็ตพุ่งกดต้นทุนสายการบิน ตั๋วโปรลด-
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.992, 0.144], 'main_face_x': [0.378, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.063, 0.927], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 4}) CAAT ชี้น้ำมันเจ็ตพุ่งกดต้นทุนสายการบิน ตั๋วโปรลด-
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: CAAT ชี้น้ำมันเจ็ตพุ่งกดต้นทุนสายการบิน ตั๋วโปรลด-โลว์คอสต์ห
+  ฝากระบบ X หาภาพแทน: ระทึกย่านบางเขน! เครนถล่มในพื้นที่ก่อสร้างริมถนนพหลโยธิน เจ็
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.52, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.64], 'face_bottom': 0.9, 'bottom_clear': True, 'score': 8}) ระทึก เครนถล่ม ไซต์ก่อสร้างย่านบางเขน เจ็บ 3 ราย จ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ระทึก เครนถล่ม ไซต์ก่อสร้างย่านบางเขน เจ็บ 3 ราย จนท.รุดหาสา
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] ข่าวสด: ไวรัลสะเทือนใจ สาวจีนวัย 22 ป่วยมะเร็งระยะสุดท้าย จัดงานแต่งให้ตัวเอง พร้อมพิธีศพ
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 17/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~24 โพสต์ → รอบนี้โพสต์ 7
+บนเพจวันนี้มีแล้ว 19/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 6
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
   "error": {
-    "code": 4)
+    "code": 5)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)

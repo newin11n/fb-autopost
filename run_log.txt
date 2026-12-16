@@ -5,39 +5,35 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) Mourinho confirms Mbappe rest for Copa del Rey tie
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid rocked by new injury blow: Dean Huijsen out unti
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Injury ends Real Madrid player's year as Mourinho faces a di
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Injury ends Real Madrid player's year, leaving Mourinho in a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-14) อดีตนักเตะบาร์เซโลนาเผยเรอัล มาดริดกดดันผู้ตัดสินเพื่อกลบจุด
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Jose Mourinho Announces Team News for Real Madrid's Copa del
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid confirm Dean Huijsen's injury
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Jose Mourinho warns the Real Madrid squad ahead of the Copa 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) The one cup upset that blemishes Mourinho's remarkable recor
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho says Real Madrid will take Avila cup match seriousl
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho says Real Madrid will take Avila cup tie seriously
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho blames complacency for Real Madrid's poor cup recor
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho warns Real Madrid against complacency ahead of Copa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Jose Mourinho warns the Real Madrid squad ahead of the Copa 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) Vinicius no entrena y es duda para Ávila
-  รวมเป็นโพสต์เดียว (mourinho-endrick-agent-feud): Mourinho pulls no punches: "Endrick to Milan? I'd  + อีก 25 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 4/10)
-  10/10 Mourinho pulls no punches: "Endrick to Milan? I'd rather keep quiet. I
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) Vinicius no entrena y es duda para Ávila
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Las grandes ausencias del Real Madrid en Ávila
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) Provincial Court of Madrid dismisses appeal filed by Real Ma
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) ศาลมาดริดยกคำร้องเรอัล มาดริด สั่งจ่ายค่าฤชาธรรมเนียม
+  รวมเป็นโพสต์เดียว (endrick-agent-mourinho): Mourinho pulls no punches: "Endrick to Milan? I'd  + อีก 25 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Mourinho pulls no punches: "Endrick to Milan? I'd rather keep quiet. I
+  8/10 Transfer news LIVE: Real Madrid to open Kylian Mbappé talks as Chelsea
   8/10 Lineker: "El ego de Mourinho encaja a la perfección en el Real Madrid"
-  7/10 Big hint Vinicius Junior will join Arsenal in sensational €130m deal
-  7/10 Michael Olise wants to join Real Madrid – Spanish journalist
+  7/10 Mourinho warns Real Madrid after nine La Liga exits
   7/10 Yan Diomande impressed Mourinho with one quality: it has become known 
   ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.93], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 7}) Mourinho pasa al ataque contra el agente de Endric
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.93], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) Mourinho pasa al ataque contra el agente de Endric
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.99], 'head_cut': False, 'collage': False, 'people_x': [0.31, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) Mourinho se lanza contra los agentes de Endrick: "
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.78], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 8}) Big hint Vinicius Junior will join Arsenal in sens
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [[279, 523]], 'head_cut': False, 'collage': True, 'people_x': [126, 760], 'face_bottom': 0.64, 'bottom_clear': True, 'score': 6}) Big hint Vinicius Junior will join Arsenal in sens
-  ฝากระบบ X หาภาพแทน: Big hint Vinicius Junior will join Arsenal in sensational €1
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.53-0.80)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.32, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.32, 1.0], 'face_bottom': 0.79, 'bottom_clear': False, 'score': 6}) "Del Real Madrid me preocupa hasta el escudo"
-  ฝากระบบ X หาภาพแทน: Cristiano Ronaldo reunites with former Real Madrid teammate 
-ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] TEAMtalk: Michael Olise wants to join Real Madrid – Spanish journalist
-  ✓ ลงสตอรี่แล้ว id=1194791689566956
-  ✓ โพสต์แล้ว id=498481313357999_122213185466769030
+  ฝากระบบ X หาภาพแทน: Mourinho warns Real Madrid after nine La Liga exits
+ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 0 (สำรอง 0)

@@ -2,97 +2,98 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 3/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 10
+บนเพจวันนี้มีแล้ว 6/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 11
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: natchanon-cc-petition) ป.ป.ช.เจอบททดสอบสำคัญปมใช้เวลา 2 ปี 5 เดือนยกคำร้อง ‘ณัฏฐ์ชน
-  รวมเป็นโพสต์เดียว (pm25-bangkok-december): PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 เขตกรุงเทพมหานค + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (toxic-mining-myanmar-export): จับตา! ส่งออกน้ำมันไปขายให้กลุ่มทุนจีนที่ทำเหมืองแ + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (cold-wave-pm25-dec20): กรมอุตุฯ เตือน วันนี้ร้อน ฝุ่นPM2.5 ค่อนข้างมาก ช่ + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (royal-cremation-ceremony): พสกนิกรเฝ้ารอข้ามคืน ร่วมพระราชพิธีเก็บพระบรมอัฐิพ + อีก 1 ข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: natchanon-cc-petition) ‘ศิริโชค’ ขยี้ต่อ! ชำแหละพิรุธสัญญาเงินกู้ 9 แสน ‘ณัฏฐ์ชนน-เ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenic-water-pollution) ‘เลิกอ่อนต่อเมียนมา-กล้ากระทุ้งจีน’ คุยกับ อ.ลลิตา หาญวงศ์ ใ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: arsenic-water-pollution) รัฐบาลจับมือ FAO คลี่ปมสารหนูลุ่มน้ำกก-สาย-รวก ตรวจเข้มตั้งแ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-bangkok-december) ค่าฝุ่นเช้านี้เกินมาตรฐาน 33 พื้นที่การระบายอากาศไม่ดี-อ่อน 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-bangkok-december) นักวิชาการชี้อากาศแห้ง-แล้งทำฝุ่นพีคหนัก เร่งมือเข้มมาตรการร
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) พยากรณ์อากาศวันนี้ 18 ธ.ค.69 เตรียมเสื้อกันหนาว 20-22 ธ.ค. น
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: gov-tackle-border-mining-toxic-waste-dec19) รัฐบาลเปิดเกมรุกหนัก Archives
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) สด! เก็บพระบรมอัฐิ ณ พระเมรุมาศ ท้องสนามหลวง | THE STANDARD
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) ถ่ายทอดสด พระราชพิธีเก็บพระบรมอัฐิ ณ พระเมรุมาศ ท้องสนามหลวง
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) รัฐบาลเตรียมเปิดให้ประชาชนเข้าชมพระเมรุมาศ ณ ท้องสนามหลวง 20
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) ภาพประทับใจ พสกนิกรชู ‘CHUD THAI’ น้อมรำลึกพระมหากรุณาธิคุณส
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) ร่วมพระราชพิธีสำคัญ Archives
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) กทม.ดำเนินพิธีเผาดอกไม้จันทน์ภาคประชาชน เนื่องในพระราชพิธีถว
 คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 5/10)
-  9/10 PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 เขตกรุงเทพมหานคร จมฝุ่นพิษ
-  9/10 จับตา! ส่งออกน้ำมันไปขายให้กลุ่มทุนจีนที่ทำเหมืองแร่ที่ประเทศเมียนมา?
-  9/10 กรมอุตุฯ เตือน วันนี้ร้อน ฝุ่นPM2.5 ค่อนข้างมาก ช่วง 20-24 เตรียมรับมว
-  9/10 “ผู้เชี่ยวชาญยูเอ็น” ร่อนแถลงการณ์เรียกร้องระงับเหมืองในเมียนมาครึ่งปี
-  8/10 ดรามาเดือด! หนุ่มภูเก็ตอัดคลิปโวยแผนกฉุกเฉินโรงพยาบาลดังไร้เจ้าหน้าที่
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.021, 0.993, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 เขตกรุงเทพมหานค
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.19, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 เขตกรุงเทพมหานค
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.046, 0.985, 0.966], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 เขตกรุงเทพมหานค
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: จับตา! ส่งออกน้ำมันไปขายให้กลุ่มทุนจีนที่ทำเหมืองแร่ที่ประเท
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.052, 0.99, 0.957], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.467, 0.669], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) กรมอุตุฯ เตือน วันนี้ร้อน ฝุ่นPM2.5 ค่อนข้างมาก ช่
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.02, 0.17, 0.06], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) กรมอุตุฯ เตือน วันนี้ร้อน ฝุ่นPM2.5 ค่อนข้างมาก ช่
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) อากาศหนาวเย็นมาแล้ว! อุตุฯ เตือน 20-24 ธ.ค.เตรียมต
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.17, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สภาพอากาศวันนี้! อากาศร้อนตอนกลางวันมีฝนฟ้าคะนอง 1
-  ฝากระบบ X หาภาพแทน: กรมอุตุฯ เตือน วันนี้ร้อน ฝุ่นPM2.5 ค่อนข้างมาก ช่วง 20-24 เ
-  ฝากระบบ X หาภาพแทน: “ผู้เชี่ยวชาญยูเอ็น” ร่อนแถลงการณ์เรียกร้องระงับเหมืองในเมีย
-  ฝากระบบ X หาภาพแทน: ดรามาเดือด! หนุ่มภูเก็ตอัดคลิปโวยแผนกฉุกเฉินโรงพยาบาลดังไร้เ
-  ฝากระบบ X หาภาพแทน: ‘วันนอร์’ โต้ข่าวปลอม ยันไม่ย้ายซบภูมิใจไทย ยังทำงานเพื่อสัน
-  ฝากระบบ X หาภาพแทน: ตร.บุกจับชาวนาลอบเผาตอซังข้าว
-  ฝากระบบ X หาภาพแทน: ถอนฟ้องไอลอว์ผลดีหรือเสีย
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [826, 58, 984, 138], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [175, 1000], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ไฟไหม้รถหรูวอดทั้งคัน บนทางด่วนเฉลิมมหานคร เจ็บ 2 
+  9/10 ‘ลลิดา’ โต้ ‘หมอสุภัทร’ อย่าตีกินภาษีนักท่องเที่ยวถ้าอ่านมติ ครม.ไม่คร
+  9/10 'โรม' ซัดรัฐบาลมีเอกภาพปล้นประเทศ ยกมือโหวตซักฟอกรักษาเก้าอี้
+  9/10 ครม.อนุทินดิ้นพล่าน! เมื่อศาลเปิดช่องประชาชนร่วมปราบโกง
+  9/10 สาวไส้งบ SML 1.1 หมื่นล้าน ใต้เงามืดเครือข่ายเส้นใหญ่! ล็อกสเปก-หักหัว
+  8/10 32 กลุ่มอุตสาหกรรมแบกค่าไฟไม่ไหว ‘ส.อ.ท.’ จี้รัฐฯลดต้นทุนพลังงาน
+  ฝากระบบ X หาภาพแทน: 'โรม' ซัดรัฐบาลมีเอกภาพปล้นประเทศ ยกมือโหวตซักฟอกรักษาเก้าอี
+  ฝากระบบ X หาภาพแทน: ครม.อนุทินดิ้นพล่าน! เมื่อศาลเปิดช่องประชาชนร่วมปราบโกง
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.887, 0.72, 0.985, 0.155], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.93], 'face_bottom': 0.26, 'bottom_clear': True, 'score': 6}) สาวไส้งบ SML 1.1 หมื่นล้าน ใต้เงามืดเครือข่ายเส้นใ
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันวันนี้ 17/12/69 ล่าสุดน้ำมัน "เบนซิน-ดีเซล-แก๊สโซฮ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.445, 0.88, 0.555, 0.925], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) น้ำปลา ซีอิ๊ว น้ำมันหอย ซอสปรุงรสอะไรเค็มที่สุด? เ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.435, 0.915, 0.565, 0.935], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.34, 0.68], 'face_bottom': 0.08, 'bottom_clear': True, 'score': 6}) ยายวัย 92 ยกมรดกทั้งหมดให้ "เพื่อนบ้าน" เปิดเหตุผล
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: 32 กลุ่มอุตสาหกรรมแบกค่าไฟไม่ไหว ‘ส.อ.ท.’ จี้รัฐฯลดต้นทุนพลั
+  ฝากระบบ X หาภาพแทน: รวบคาด่านตรวจ ตร.จับหนุ่มสงขลา ซุกยาบ้า 2.1 ล้านเม็ด คารถเก๋
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.088, 0.963, 0.954], 'main_face_x': [0.149, 0.261], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.364], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 7}) สกัดจับคาด่าน! หนุ่มสงขลาขับเก๋งคัมรีขนยาบ้าลอตใหญ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: นายกฯ อนุทิน กำชับ ครม. ยึดแนวทางประธานศาลฎีกา เปิดทางประชาช
+  ฝากระบบ X หาภาพแทน: ก.ล.ต. เชือด 3 อดีตกรรมการ บริษัทย่อย OTO ส่ง บก.ปอศ. ฟันคดี
+  ฝากระบบ X หาภาพแทน: ทางเท้ายุบตัวลึก 2 เมตร พ่อ-ลูกสาว 2 ขวบ กำลังไปซื้อขนม ตกหล
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 4 (สำรอง 0)
 
-[1] ข่าวสด: PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 เขตกรุงเทพมหานคร จมฝุ่นพิษ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ✓ ลงสตอรี่แล้ว id=1774139620988924
-  ✓ โพสต์แล้ว id=533904023765526_1024516027393502
+[1] ไทยโพสต์: ‘ลลิดา’ โต้ ‘หมอสุภัทร’ อย่าตีกินภาษีนักท่องเที่ยวถ้าอ่านมติ ครม.ไม่ครบ!
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✓ ลงสตอรี่แล้ว id=2681271365722222
+  ✓ โพสต์แล้ว id=533904023765526_1024555180722920
 
-[2] มติชน: ไฟไหม้รถหรูวอดทั้งคัน บนทางด่วนเฉลิมมหานคร เจ็บ 2 ราย จนท.กู้ภัยเร่งระงับเหตุ
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 08:30
-  ✓ ลงสตอรี่แล้ว id=996263716582938
-  ✓ โพสต์แล้ว id=1024516317393473
+[2] เดลินิวส์: สาวไส้งบ SML 1.1 หมื่นล้าน ใต้เงามืดเครือข่ายเส้นใหญ่! ล็อกสเปก-หักหัวคิว-บีบเซ็นสัญญาล่วงหน้า
+  ตั้งเวลาโพสต์ 09:29
+  ✓ ลงสตอรี่แล้ว id=3309407622586142
+  ✓ โพสต์แล้ว id=1024555790722859
+
+[3] เดลินิวส์: สกัดจับคาด่าน! หนุ่มสงขลาขับเก๋งคัมรีขนยาบ้าลอตใหญ่ 2.1 ล้านเม็ด
+  ตั้งเวลาโพสต์ 09:44
+  ✓ ลงสตอรี่แล้ว id=1755752396153686
+  ✓ โพสต์แล้ว id=1024555994056172
+
+[4] ไทยโพสต์: เศร้า! พะยูนเพศเมียหนักกว่า 300 กิโลกรัมติดอวนเสียชีวิตเฉียบพลัน
+  ตั้งเวลาโพสต์ 09:59
+  ✓ ลงสตอรี่แล้ว id=3955928477880911
+  ✓ โพสต์แล้ว id=1024556340722804
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 9/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 6
+บนเพจวันนี้มีแล้ว 11/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 6
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: “I am not naive and I know the player who betrays 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Endrick's Agent Sparks Controversy With Real Madrid Manager 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-asencio-training) ราอูล อาเซนซิโอ กลับมาซ้อมกับเรอัล มาดริด ทีมไร้ผู้เล่นบาดเจ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-36) Transfer rumors, news: Real Madrid plan new contract for Kyl
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) "An exceptional Real Madrid": Mourinho's plans pave the way 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho Hints at More Minutes for Brahim Diaz in Copa del R
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho confirms Mbappe rest for Copa del Rey tie
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid rocked by new injury blow: Dean Huijsen out unti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Mourinho discusses Endrick links to Milan and hits back at a
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Injury ends Real Madrid player’s year as Mourinho faces a di
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Injury ends Real Madrid player's year, leaving Mourinho in a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid confirm Dean Huijsen's injury
-  รวมเป็นโพสต์เดียว (mourinho-endrick-agent-drama): ‘Maybe he would play more’ – José Mourinho fires b + อีก 20 ข่าว
-  รวมเป็นโพสต์เดียว (endrick-training-drama): Real Madrid: Endrick angry in training after Mouri + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-presser-pre-avila-copa): Jose Mourinho Announces Team News for Real Madrid' + อีก 4 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Lineker: "El ego de Mourinho encaja a la perfección en el Re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) News | Mourinho wary of lower league teams threat ahead of R
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho Hints at More Minutes for Brahim Diaz in Copa del R
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Jose Mourinho Announces Team News for Real Madrid's Copa del
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Real Madrid rocked by new injury blow: Dean Huijsen out unti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) ศาลมาดริดยกคำร้องเรอัล มาดริด สั่งจ่ายค่าฤชาธรรมเนียม
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-16) Blank cheque: Atletico Madrid plan to lure former Barcelona 
+  รวมเป็นโพสต์เดียว (mourinho-endrick-agent): ‘Maybe he would play more’ – José Mourinho fires b + อีก 19 ข่าว
+  รวมเป็นโพสต์เดียว (lineker-mourinho-real-madrid): Gary Lineker explains why Jose Mourinho’s return t + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (endrick-training-angry): From Zaragoza to Avila: how Flick and Mourinho's C + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (avila-match-preview): Las grandes ausencias del Real Madrid en Ávila + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 4/10)
   9/10 ‘Maybe he would play more’ – José Mourinho fires back at agent of Real
-  9/10 Real Madrid: Endrick angry in training after Mourinho's press conferen
+  9/10 Gary Lineker explains why Jose Mourinho’s return to Real Madrid could 
+  9/10 From Zaragoza to Avila: how Flick and Mourinho's Copa del Rey plans di
   8/10 Mourinho: “There are players who will be happy if they play like Brahi
-  8/10 Mourinho: “The most difficult thing is keeping players happy, and keep
-  8/10 Jose Mourinho Announces Team News for Real Madrid's Copa del Rey Clash
+  8/10 Mourinho blames complacency for Real Madrid's poor cup record
   ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.93], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) Mourinho pasa al ataque contra el agente de Endric
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.99], 'head_cut': False, 'collage': False, 'people_x': [0.31, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) Mourinho se lanza contra los agentes de Endrick: "
-  ฝากระบบ X หาภาพแทน: Real Madrid: Endrick angry in training after Mourinho's pres
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.93], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) Mourinho pasa al ataque contra el agente de Endric
+  ฝากระบบ X หาภาพแทน: From Zaragoza to Avila: how Flick and Mourinho's Copa del Re
   ฝากระบบ X หาภาพแทน: Mourinho: “There are players who will be happy if they play 
-  ฝากระบบ X หาภาพแทน: Mourinho: “The most difficult thing is keeping players happy
-  ฝากระบบ X หาภาพแทน: โรมาโน่: เอ็นดริคอยากไปมิลานจริง แต่ไม่อยากตัดขาดกับเรอัล มา
-  ฝากระบบ X หาภาพแทน: Michael Olise wants to join Real Madrid – Spanish journalist
-  ฝากระบบ X หาภาพแทน: Bayern Munich puts Lennart Karl up for sale for 60 million e
-  ฝากระบบ X หาภาพแทน: Lineker: "El ego de Mourinho encaja a la perfección en el Re
-  ฝากระบบ X หาภาพแทน: The one cup upset that blemishes Mourinho's remarkable recor
-  ฝากระบบ X หาภาพแทน: Mourinho warns Real Madrid after nine La Liga exits
-  ฝากระบบ X หาภาพแทน: ศาลมาดริดยกคำร้องเรอัล มาดริด สั่งจ่ายค่าฤชาธรรมเนียม
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Las grandes ausencias del Real Madrid en Ávila
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.63)
-  ฝากระบบ X หาภาพแทน: Yan Diomande impressed Mourinho with one quality: it has bec
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Mundo Deportivo: Vinicius no entrena y es duda para Ávila
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1588125333121885
-  ✓ โพสต์แล้ว id=498481313357999_122213205272769030
+  ฝากระบบ X หาภาพแทน: Mourinho ชี้ Valverde คือกัปตันเรอัล มาดริด ถ้าต้องลงเฝ้าเสา
+  ฝากระบบ X หาภาพแทน: Transfer news LIVE: Real Madrid to open Kylian Mbappé talks 
+  ฝากระบบ X หาภาพแทน: 'He's the direct replacement': Mourinho reveals why Endrick 
+  ฝากระบบ X หาภาพแทน: Avila vs Real Madrid: previous stats | Copa del Rey 2026/202
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)

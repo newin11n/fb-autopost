@@ -791,32 +791,21 @@
 "533904023765526|https://www.thaipost.net/?p=1129867",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6444164",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6444238",
-"533904023765526|https://www.thaipost.net/?p=1129879"
+"533904023765526|https://www.thaipost.net/?p=1129879",
+"533904023765526|https://www.matichon.co.th/?p=6016566",
+"533904023765526|https://www.thaipost.net/?p=1129888",
+"533904023765526|https://www.matichon.co.th/?p=6016614",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261216/1004263860/grandes-ausencias-real-madrid-avila.html",
+"498481313357999|https://www.marca.com/futbol/copa-rey/2026/12/16/real-avila-real-madrid-alineaciones-probables.html"
 ],
 "daily": {
 "2026-12-17": {
-"498481313357999": 6,
-"533904023765526": 7
+"498481313357999": 7,
+"533904023765526": 8
 }
 },
 "stories": {
 "533904023765526": {
-"bhumjaithai-court-fate": {
-"ts": 1797344398.37827,
-"title": "สรรเพชญ สั่งตรวจสอบด่วน รถไฟชนรถตู้รับส่งนักเรียน อ.จะนะ สงขลา"
-},
-"prachachat-leaves-coalition": {
-"ts": 1797344420.297134,
-"title": "ประชาชาติ ประกาศเดินหน้าทำหน้าที่ฝ่ายค้าน ขอบคุณ ‘อนุทิน’ ให้โอกาสร่วมรัฐบาล"
-},
-"train-vs-schoolvan-songkhla": {
-"ts": 1797344440.2938874,
-"title": "กรมการปกครองพร้อมดูแลประชาชนร่วมพระราชพิธีฯ จนรถคันสุดท้ายถึงภูมิลำเนา"
-},
-"arsenic-water-pollution": {
-"ts": 1797344565.237454,
-"title": "บกปภ.ช. ยังสั่งเฝ้าระวัง 4 แม่น้ำเหนือ พบ ‘สารหนู’ เกินเกณฑ์ 6 จุด แม่น้ำสายเกินทั้ง 3 จุด"
-},
 "thawee-prachachat-resign": {
 "ts": 1797376781.7275515,
 "title": "‘ทวี’ เปิดใจถอนตัวร่วมรัฐบาล ลั่นไม่ไว้วางใจนายกฯ ปัดประชาชาติแตกหัก"
@@ -860,6 +849,10 @@
 "pm25-bangkok-december": {
 "ts": 1797470367.6474397,
 "title": "PM2.5 ค่าฝุ่นวันนี้ เปิดรายชื่อ 12 เขตกรุงเทพมหานคร จมฝุ่นพิษ"
+},
+"ar-arsenic-water-clean": {
+"ts": 1797477536.6898403,
+"title": "รัฐบาลจับมือ FAO ตรวจสารหนู ลุ่มน้ำกก-สาย-รวก พบ 30 จุดเสี่ยงเร่งฟื้นฟู ชี้เจอก็ไม่ได้แปลว่าพืชผลปนเ"
 }
 },
 "498481313357999": {
@@ -886,6 +879,10 @@
 "mourinho-copa-squad-rotation": {
 "ts": 1797452335.0870159,
 "title": "Real Madrid expected to rest seven starters against Ávila"
+},
+"avila-real-madrid-preview": {
+"ts": 1797477591.5813453,
+"title": "Las grandes ausencias del Real Madrid en Ávila"
 }
 }
 }

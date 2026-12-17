@@ -820,12 +820,18 @@
 "533904023765526|https://www.khaosod.co.th/?p=10505626",
 "533904023765526|CBMibkFVX3lxTE9HcF81Tm9uRENmanpOLVdoSGVTV3JQQzdpa1RoOG5oNVdrNjcyVTFLUlZNZjZoQUxLMmdYUmkzWVd3a2syM1hueFNxdmJ4aFMwRGNEelBxZkZ6dm4wRVBpWEJiZUlFU3pUUFZKYlRB",
 "533904023765526|https://www.matichon.co.th/?p=6017199",
-"533904023765526|https://www.khaosod.co.th/?p=10505661"
+"533904023765526|https://www.khaosod.co.th/?p=10505661",
+"533904023765526|https://www.matichon.co.th/?p=6017306",
+"533904023765526|https://www.thaipost.net/?p=1130238",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6445756",
+"533904023765526|https://www.matichon.co.th/?p=6017298",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6445690",
+"533904023765526|https://www.khaosod.co.th/?p=10505675"
 ],
 "daily": {
 "2026-12-17": {
 "498481313357999": 7,
-"533904023765526": 18
+"533904023765526": 23
 }
 },
 "stories": {
@@ -897,6 +903,10 @@
 "prem-job-scam-fraud": {
 "ts": 1797499449.1454504,
 "title": "เปรมศักดิ์ เปิดวงจรหลอกแรงงานไทยไปต่างประเทศ จี้ผ่าตัดกฎหมาย41ปี ปิดช่องโหว่"
+},
+"mukdahan-yaba-1m2": {
+"ts": 1797503374.356259,
+"title": "ตร.มุกดาหาร สกัดจับ 2 หนุ่มนครสวรรค์ ขนยาบ้า 1.2 ล้านเม็ด ส่งยโสธร"
 }
 },
 "498481313357999": {

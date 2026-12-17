@@ -2,123 +2,98 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 56/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 61/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: scrap-metal-tax-excise) ครม.เคาะเก็บอากรส่งออกเศษโลหะ 50% ปิดฉากยกเว้น 41 ปี สกัดขยะ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: suchat-prachinburi-factory-inspect) สระบุรีทุกข์28ปีน้ำดำไม่จบซ้ำยังต้องรอรับกากอุตสาหกรรมปราจีน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-79) พรุ่งนี้ "บิ๊กโจ๊ก" ฟ้อง ป.ป.ช. ปมชี้มูลจงใจปกปิดบัญชีทรัพย์
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-bangkok-december) ฝุ่น PM2.5 ยังครอบกรุง เตือนงดกิจกรรมกลางแจ้ง
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-mercenary-russia-debt) แฉทุนไทยเทา จับมือเอกชนรัสเซีย หลอกคนไปรบ | เข้มข่าวค่ำ Spot
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) DSI รับคดี "กัน จอมพลัง" เป็นคดีพิเศษ เดชาปูดโดนหมายจับยกเข่
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) วงจรปิดจับนาทีชนสนั่น รถนักเรียนชนเก๋งพลิกคว่ำข้างทาง เด็กเจ
-  รวมเป็นโพสต์เดียว (suchat-prachinburi-factory-inspect): ‘สุชาติ’ ส่ง ฉก.ทส.ตรวจเข้ม 3 โรงงานปราจีนฯ พบลอบส + อีก 5 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 5/10)
-  9/10 ‘สุชาติ’ ส่ง ฉก.ทส.ตรวจเข้ม 3 โรงงานปราจีนฯ พบลอบสร้างเตาหลอม-ถมกากอุต
-  9/10 ราชกิจจาฯ ประกาศ ‘เสรีพิศุทธ์’ พร้อม 15 กก.บห.เสรีรวมไทย พ้นตำแหน่งยกค
-  9/10 พรุ่งนี้ "บิ๊กโจ๊ก" ฟ้อง ป.ป.ช. ปมชี้มูลจงใจปกปิดบัญชีทรัพย์สิน | เข้ม
-  8/10 รวบโจรสาวควงมีดอีโต้บุกเดี่ยวชิงเงินธนาคาร กวาด 4 แสนหนี อ้างหาเงินใช้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) เสี้ยววินาทีเฉียดตาย! นาทีรถไฟชนรถเก๋งที่ปาดังเบซาร์ คนขับบา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) โครมสนั่นกลางแยก รถรับส่งนักเรียนชนเก๋ง พลิกคว่ำตกข้างทาง นั
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) สลด! พบนักศึกษาสาววัย 20 ปี เสียชีวิตปริศนาภายในบ้านพัก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) วงจรปิดจับนาทีชนสนั่น รถนักเรียนชนเก๋งพลิกคว่ำข้างทาง เด็กเจ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) กรมพลศึกษาปิดอบรม Active Classroom – After School Program ส่
+คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 5/10)
+  9/10 "วันนอร์" พลิกเกมสู้ "ทวี" ชิงดับไฟใต้-ยึดพรรคคืน | ข่าวข้น คนข่าว | 1
+  8/10 ราชกิจจาฯ ประกาศ ‘เสรีพิศุทธ์’ พร้อม 15 กก.บห.เสรีรวมไทย พ้นตำแหน่งยกค
   8/10 ที่ปรึกษา ‘ทวี’ เปิด 16 ข้อสยบข่าวประชาชาติแตก รับวงประชุมตึงเครียดถึง
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.39, 0.957, 0.106], 'main_face_x': [0.551, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.222, 0.999], 'face_bottom': 0.378, 'bottom_clear': False, 'score': 6}) ‘สุชาติ’ ส่ง ฉก.ทส.ตรวจเข้ม 3 โรงงานปราจีนฯ พบลอบส
+  8/10 สภาองค์กรของผู้บริโภค ค้าน รื้อ กม.บัตรทอง เพิ่มภาระปชช. | เข้มข่าวค่ำ
+  8/10 คุมสอบอดีตรองนายก อบต.หินฮาว พบรายชื่อเงินสดปมเลือกตั้ง | เข้มข่าวค่ำ 
+  ฝากระบบ X หาภาพแทน: "วันนอร์" พลิกเกมสู้ "ทวี" ชิงดับไฟใต้-ยึดพรรคคืน | ข่าวข้น 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ราชกิจจาฯ ประกาศ ‘เสรีพิศุทธ์’ พร้อม 15 กก.บห.เสรี
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) ราชกิจจาฯ ประกาศ ‘เสรีพิศุทธ์’ พร้อม 15 กก.บห.เสรี
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ราชกิจจาฯ ประกาศ ‘เสรีพิศุทธ์’ พร้อม 15 กก.บห.เสรี
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.044, 0.99, 0.155], 'main_face_x': [0.067, 0.413], 'head_cut': False, 'collage': True, 'people_x': [0.048, 0.97], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 6}) ที่ปรึกษา ‘ทวี’ เปิด 16 ข้อสยบข่าวประชาชาติแตก รับ
+  ฝากระบบ X หาภาพแทน: คุมสอบอดีตรองนายก อบต.หินฮาว พบรายชื่อเงินสดปมเลือกตั้ง | เข
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.991, 0.165], 'main_face_x': [0.518, 0.605], 'head_cut': False, 'collage': False, 'people_x': [0.052, 0.875], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 8}) “อนุทิน” ส่งเครื่องบินส่วนตัว สนับสนุนทีมแพทย์ รับ
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (ภาพไม่สวย/ไม่ชัด: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.68], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ราชกิจจาฯ ประกาศ ‘เสรีพิศุทธ์’ พร้อม 15 กก.บห.เสรี
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) ราชกิจจาฯ ประกาศ ‘เสรีพิศุทธ์’ พร้อม 15 กก.บห.เสรี
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) ราชกิจจาฯ ประกาศ ‘เสรีพิศุทธ์’ พร้อม 15 กก.บห.เสรี
-  ฝากระบบ X หาภาพแทน: ราชกิจจาฯ ประกาศ ‘เสรีพิศุทธ์’ พร้อม 15 กก.บห.เสรีรวมไทย พ้น
-  ฝากระบบ X หาภาพแทน: พรุ่งนี้ "บิ๊กโจ๊ก" ฟ้อง ป.ป.ช. ปมชี้มูลจงใจปกปิดบัญชีทรัพย์
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.69, 0.99, 0.83], 'main_face_x': [0.58, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.73], 'face_bottom': 0.48, 'bottom_clear': True, 'score': 6}) รวบโจรสาวควงมีดอีโต้บุกเดี่ยวชิงเงินธนาคาร กวาด 4 
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ที่ปรึกษา ‘ทวี’ เปิด 16 ข้อสยบข่าวประชาชาติแตก รับวงประชุมตึ
-  ฝากระบบ X หาภาพแทน: ทลายแก๊งยาไอซ์ 338 กิโลฯ มูลค่า 66 ล้าน รวบ 3 ราย แฉใช้ไอจีส
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: สภาองค์กรของผู้บริโภค ค้าน รื้อ กม.บัตรทอง เพิ่มภาระปชช. | เ
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: บาดเจ็บ 9 ราย ไฟไหม้โรงงานผลิตโซเดียมซิลิเกต จ.สมุทรสาคร ล่า
-  ฝากระบบ X หาภาพแทน: เข้าคุกอีกรอบ!! "ศาลอาญา" อนุญาตฝากขัง "ชัยรัตน์" แอดมินเพจ 
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.92, 0.94, 0.97], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) ‘หมอเอก’ โต้ ‘หมอสุภัทร’ ยันค่าเหยียบแผ่นดิน 450 บ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.01, 0.07], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.07], 'face_bottom': 0.08, 'bottom_clear': True, 'score': 4}) ‘หมอเอก’ โต้ ‘หมอสุภัทร’ ยันค่าเหยียบแผ่นดิน 450 บ
-  ฝากระบบ X หาภาพแทน: ‘หมอเอก’ โต้ ‘หมอสุภัทร’ ยันค่าเหยียบแผ่นดิน 450 บาท เก็บเฉพ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 37 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.814, 0.038, 0.985, 0.183], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.55], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) ญี่ปุ่นเร่งสอบ “พบชิ้นส่วนทารก” ในบ้านเช่า สาวเนปา
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.033, 0.973, 0.965], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) ญี่ปุ่นเร่งสอบ “พบชิ้นส่วนทารก” ในบ้านเช่า สาวเนปา
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [816, 58, 953, 94], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ญี่ปุ่นเร่งสอบ “พบชิ้นส่วนทารก” ในบ้านเช่า สาวเนปา
+ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 41 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] มติชน: ‘สุชาติ’ ส่ง ฉก.ทส.ตรวจเข้ม 3 โรงงานปราจีนฯ พบลอบสร้างเตาหลอม-ถมกากอุตฯ แจ้งความเอาผิด
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ ลงสตอรี่แล้ว id=2223017988286764
-  ✓ โพสต์แล้ว id=533904023765526_1025189280659510
-
-[2] เดลินิวส์: รวบโจรสาวควงมีดอีโต้บุกเดี่ยวชิงเงินธนาคาร กวาด 4 แสนหนี อ้างหาเงินใช้หนี้ ช่วยแม่กลับไทย
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 22:30
-  ✓ ลงสตอรี่แล้ว id=1474299090937074
-  ✓ โพสต์แล้ว id=1025189673992804
-
-[3] ข่าวสด: พบศพ นศ.สาว วัย 20 ถูกฆ่าโหด รัด-ทุบศีรษะหลายแผล คาบ้านพัก ตำรวจลงพื้นที่เก็บหลักฐาน คลี่ปมฆาตกรรม
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[1] ข่าวสด: “อนุทิน” ส่งเครื่องบินส่วนตัว สนับสนุนทีมแพทย์ รับหัวใจ-อวัยวะ ช่วยเหลือผู้ป่วยอีก 6 ชีวิต
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
   (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 22:45
-  ✓ ลงสตอรี่แล้ว id=1155824370688298
-  ✓ โพสต์แล้ว id=1025190780659360
-
-[4] เดลินิวส์: ระทึก! แก๊งโจรบุกบ้านอินฟลูเอนเซอร์สาว จับเจ้าบ้านมัดมือ-เท้าขณะกวาดทรัพย์สินมูลค่าหลักล้าน
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 23:00
-  ✓ ลงสตอรี่แล้ว id=1657109076164278
-  ✓ โพสต์แล้ว id=1025191683992603
+  ✓ ลงสตอรี่แล้ว id=1668703100776851
+  ✓ โพสต์แล้ว id=533904023765526_1025240427321062
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 30/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~39 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 31/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Real Madrid announce squad for Copa del Rey match against Áv
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) ราอูล อาเซนซิโอ เจ็บซ้ำ เรอัล มาดริด เหลือเซ็นเตอร์แบ็กแค่ 3
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) ราอูล อาเซนซิโอ เจ็บซ้ำ เรอัล มาดริด เหลือเซ็นเตอร์แบ็กแค่ 3
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) โรเมโร่: เรอัล มาดริดปฏิเสธข้อเสนอ 80 ล้านยูโรของเอซี มิลานส
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Asencio se vuelve a fracturar la tibia
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho recadre l'agent d'Endrick : "Mettre la pression à u
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) "Barefoot, with a mother who sold charcoal": the fairytale s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho Singles Out Endrick's Agent With a Firm Warning
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) เรอัล มาดริด ประกาศรายชื่อชุดลงเตะโกปา เดล เรย์ พบ อาเบล่า ม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) What about Vinicius? Mourinho names Real Madrid squad for Co
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) รายชื่อนักเตะเรอัล มาดริด ศึกโกปา เดล เรย์ รอบ 32 ทีม: วินิซ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho gives seven Real stars a rest, Vinicius included in
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho frustrated by Endrick entourage and says player won
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho rests seven key players: Mbappe and Bellingham omit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) ‘If Only’—Jose Mourinho Hits Back After Swipe From Endrick’s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) ❌ José Mourinho leaves Mbappé and six starters out of Ávila-
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) 'The blame would be ours - Jose Mourinho warns Real Madrid c
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho deja en casa a su guardia pretoriana: Mbappé, Court
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho sends clear message to Endrick and Alexander-Arnold
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Jose Mourinho hits back at Endrick's agent and rules out Jan
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Asencio se vuelve a fracturar la tibia
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) GdS: Why Milan are ‘not giving up’ despite Mourinho’s latest
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) A mad offer for Endrick! Mourinho has the final say
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho’s $94 million veto on Endrick: What is Real Madrid’
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Transfer: 'Let's wait until after 31st' - Real Madrid manage
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) "Mou se tomó en serio en su primera etapa la Copa y no conte
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) 'The blame would be ours - Jose Mourinho warns Real Madrid c
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Mourinho Makes Bullish Statement As He Weighs In On Whether 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) "Barefoot, with a mother who sold charcoal": the fairytale s
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-7) El Real Madrid ya está en Ávila
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Mourinho warns Endrick! Arda Güler €120M | Real Ávila vs Rea
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) The chance Mourinho's most lethal pupil has been waiting for
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Arsenal gifted golden chance to sign Real Madrid superstar a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho WARNS Endrick! Arda Güler €120M | REAL ÁVILA VS REA
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Transfer: Mourinho blocks two Real Madrid players from leavi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho wary of lower league teams threat ahead of Real Mad
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Ávila - Real Madrid: horario y dónde ver hoy en TV y online 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Deportivo vs Real Madrid: previous stats | LALIGA EA Sports 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El posible once del Real Madrid en Ávila
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Real Ávila vs Real Madrid 2026 live stream: Time, TV channel
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) ประธานเรอัล อาบีลา หวังเห็นดาวเด่นเรอัล มาดริดครบทีม ชี้เอาช
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Real Ávila vs Real Madrid, 2026 Copa del Rey: Predicted line
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El presidente del Real Ávila desvela cuánto dinero supone re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El Real Madrid no se fía del Ávila
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) "Siempre que hemos pedido ayuda al Real Madrid, nos ha corre
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) LIVE ดูบอลสด เรอัลอวิลา vs เรอัลมาดริด วิเคราะห์ โกปาเดลเรย์
-คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 4/10)
-  7/10 El Real Madrid ya está en Ávila
-  7/10 Real Madrid 'Make Fresh Decision' On Nico Paz's £80m Man Utd Transfer
-  7/10 ‘That record is no small feat’: Deschamps reveals why Mbappe should ha
-  7/10 Jose Mourinho picks Ruben Dias as Real Madrid's top defensive target a
-  7/10 Real Madrid dressing room highly admires Ferland Mendy despite poor in
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.20-0.40)
+  รวมเป็นโพสต์เดียว (mourinho-copa-squad-announcement): Real Madrid announce squad for Copa del Rey match  + อีก 8 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-january-exits-policy): Real Madrid: Mourinho Rules Out January Departures + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (endrick-agent-mourinho): Mourinho recadre l'agent d'Endrick : "Mettre la pr + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (mbappe-ballon-dor-deschamps): Didier Deschamps Says Kylian Mbappé Deserved 2026  + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 4/10)
+  8/10 Real Madrid announce squad for Copa del Rey match against Ávila
+  8/10 Real Madrid: Mourinho Rules Out January Departures, Urges Patience
+  8/10 Mourinho recadre l'agent d'Endrick : "Mettre la pression à un club com
+  8/10 Real Madrid 'Make Fresh Decision' On Nico Paz's £80m Man Utd Transfer
+  7/10 Didier Deschamps Says Kylian Mbappé Deserved 2026 Ballon d'Or Over Kan
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.54)
+  ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho Rules Out January Departures, Urges Pa
+  ฝากระบบ X หาภาพแทน: Mourinho recadre l'agent d'Endrick : "Mettre la pression à u
   ฝากระบบ X หาภาพแทน: Real Madrid 'Make Fresh Decision' On Nico Paz's £80m Man Utd
-  ฝากระบบ X หาภาพแทน: ประธานเรอัล อาบีลา หวังเห็นดาวเด่นเรอัล มาดริดครบทีม ชี้เอาช
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Didier Deschamps Says Kylian Mbappé Deserved 2026 Ballon d'O
+  ฝากระบบ X หาภาพแทน: Jose Mourinho picks Ruben Dias as Real Madrid's top defensiv
+  ฝากระบบ X หาภาพแทน: Jerome Rothen urges PSG to sign Vinicius Jr in January: 'I k
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.06, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 8}) Arsenal gifted golden chance to sign Real Madrid s
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.06, 0.34], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 6}) Arsenal gifted golden chance to sign Real Madrid s
+  ฝากระบบ X หาภาพแทน: Arsenal gifted golden chance to sign Real Madrid superstar a
+  ฝากระบบ X หาภาพแทน: Mourinho seek ‘killer’ Vini as Real face Rayo
+  ฝากระบบ X หาภาพแทน: Real Madrid dressing room highly admires Ferland Mendy despi
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.42-0.58)
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] Mundo Deportivo: El Real Madrid ya está en Ávila
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[1] Managing Madrid: Real Madrid announce squad for Copa del Rey match against Ávila
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → มาดริดออกเดินทางไปอาบีลาแล้ว
+
+[2] Marca: La complicada 'ecuación Haaland' para Madrid y Barça
 [!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+  ✓ ลงสตอรี่แล้ว id=1194973629637585
+  ✓ โพสต์แล้ว id=498481313357999_122213291792769030

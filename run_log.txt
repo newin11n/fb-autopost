@@ -2,65 +2,89 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 23/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 24/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thawee-prachachat-resign) ‘ซูการ์โน มะทา’ไขก็อก‘เลขาพรรคประชาชาติ’แล้ว ยันไม่ทิ้งอุดมก
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: natchanon-cc-petition) ระทึก! ป.ป.ช. ปรับโหมดแข็งกร้าว ตีตกคำร้อง 2 สส.ภูมิใจไทย “ณ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thawee-prachachat-resign) วันนอร์ ขึ้นตึกไทยคู่ฟ้าพบ ‘อนุทิน’ คาดถกใหญ่ หลัง ‘ประชาชาต
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: natchanon-cc-petition) ป.ป.ช. ยืนมติชี้มูล "ณัฏฐ์ชนน" สส.ภูมิใจไทย ผิดอาญา-จริยธรรม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: natchanon-cc-petition) ‘ศิริโชค’ ตั้งคำถามปมสัญญากู้เงิน 9 แสน ‘ณัฏฐ์ชนน-เนวิน’ ทำไ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: smell-garbage-smoke-surin) ชาวบ้านกระสังร้องตรวจน้ำเน่าเสีย ‘ห้วยก้านเหลือง’ หวั่นสารปน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: big-suanthai-drama) โกรธมาก! ดาราสาว พี่คนสนิท ออกโรงป้อง เบสท์ คำสิงห์ โต้กลับก
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 5/10)
-  9/10 ฤดูหนาวที่ร้อนที่สุด! ‘อ.ธรณ์’ เตือนไทยรับมือซูเปอร์เอลนีโญรุนแรงครั้ง
-  9/10 🔴 LIVE ‘หนู’ ขยับ ปรับ ครม.? | ห้องข่าวไทยโพสต์
-  9/10 "โรม" ลั่น "ฝ่ายค้าน" โรยเกลือต่อ | ทันข่าวเที่ยง | 17 ธ.ค. 69
-  9/10 เตือน ไทยรับมือ “ซูเปอร์เอลนีโญ” รุนแรงสุดเป็นประวัติการณ์ ฤดูหนาวร้อน
-  9/10 “โรม” ลั่นศึกซักฟอกไม่จบในสภา เตรียม “โรยเกลือ” เอาผิดรัฐมนตรีเอี่ยวทุ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.88, 0.05, 0.97, 0.16], 'main_face_x': [0.26, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.65], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 6}) ฤดูหนาวที่ร้อนที่สุด! ‘อ.ธรณ์’ เตือนไทยรับมือซูเปอ
-  ฝากระบบ X หาภาพแทน: ฤดูหนาวที่ร้อนที่สุด! ‘อ.ธรณ์’ เตือนไทยรับมือซูเปอร์เอลนีโญร
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.697, 0.033, 0.985, 0.161], 'main_face_x': [0.354, 0.623], 'head_cut': False, 'collage': True, 'people_x': [0.113, 0.985], 'face_bottom': 0.542, 'bottom_clear': False, 'score': 6}) 🔴 LIVE ‘หนู’ ขยับ ปรับ ครม.? | ห้องข่าวไทยโพสต์
-  ฝากระบบ X หาภาพแทน: 🔴 LIVE ‘หนู’ ขยับ ปรับ ครม.? | ห้องข่าวไทยโพสต์
-  ฝากระบบ X หาภาพแทน: "โรม" ลั่น "ฝ่ายค้าน" โรยเกลือต่อ | ทันข่าวเที่ยง | 17 ธ.ค. 
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.88, 0.02, 0.98, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เตือน ไทยรับมือ “ซูเปอร์เอลนีโญ” รุนแรงสุดเป็นประว
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.87, 0.03, 0.98, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) เตือน ไทยรับมือ “ซูเปอร์เอลนีโญ” รุนแรงสุดเป็นประว
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) เตือน ไทยรับมือ “ซูเปอร์เอลนีโญ” รุนแรงสุดเป็นประว
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: เตือน ไทยรับมือ “ซูเปอร์เอลนีโญ” รุนแรงสุดเป็นประวัติการณ์ ฤ
-  ฝากระบบ X หาภาพแทน: “โรม” ลั่นศึกซักฟอกไม่จบในสภา เตรียม “โรยเกลือ” เอาผิดรัฐมนต
-  ฝากระบบ X หาภาพแทน: "ศิริโชค" ชี้ องค์กรอิสระขยับ ทำ "กำแพงสีน้ำเงิน" เริ่มพัง ห
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: วิโรจน์ ปลุกจับตา ยกร่างแก้ไขพ.ร.บ.บัตรทอง มีอิสระจากระบอบสี
+  รวมเป็นโพสต์เดียว (vat-hike-chamber-of-commerce): เปิดแผนการคลัง 2571–2574 ชะลอขึ้น VAT 8.5% ลดขาดดุ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (wannor-prachachat-future): "วันนอร์" ยัน 3 สส.ยะลา ประชาชาติ พร้อมหนุนรัฐบาล  + อีก 4 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 5/10)
+  9/10 กมธ.สธ. แนะ กต.รุกเจรจาจีน จี้รบ.ตั้งเจ้าภาพ เคาะแผนแก้สารพิษข้ามแดน
+  9/10 เปิดแผนการคลัง 2571–2574 ชะลอขึ้น VAT 8.5% ลดขาดดุล แต่หนี้ไม่ลด จับตา
+  8/10 รัฐบาลโต้หมอสุภัทร แจงเก็บค่าเหยียบแผ่นดิน 450 บาท ไม่ได้ทำร้ายเศรษฐกิ
+  8/10 ล่าระทึก! กระบะ “วัยรุ่นสร้างตัว” ลอบขนยาบ้า 2 แสนเม็ด ผู้ต้องหา 1 คน 
+  8/10 นายกฯ สั่งใช้โมเดลแซนด์บ็อกซ์ 37 อำเภอ แก้ชายแดนใต้
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.054, 0.963, 0.115], 'main_face_x': [0.378, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.009, 1.0], 'face_bottom': 0.941, 'bottom_clear': False, 'score': 6}) กมธ.สธ. แนะ กต.รุกเจรจาจีน จี้รบ.ตั้งเจ้าภาพ เคาะแ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.3, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': True, 'score': 8}) กมธ.สธ. แนะ กต.รุกเจรจาจีน จี้รบ.ตั้งเจ้าภาพ เคาะแ
+  ฝากระบบ X หาภาพแทน: กมธ.สธ. แนะ กต.รุกเจรจาจีน จี้รบ.ตั้งเจ้าภาพ เคาะแผนแก้สารพิ
+  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.038, 0.985, 0.138], 'main_face_x': [0.165, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.725], 'face_bottom': 0.771, 'bottom_clear': False, 'score': 8}) หอการค้า ผวาขึ้น VAT 8% ปี 70 ฉุดเศรษฐกิจซึม แนะรอ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.99, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.16, 0.37], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) หอการค้า ผวาขึ้น VAT 8% ปี 70 ฉุดเศรษฐกิจซึม แนะรอ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.96], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 3}) หอการค้า ผวาขึ้น VAT 8% ปี 70 ฉุดเศรษฐกิจซึม แนะรอ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [340, 585], 'head_cut': False, 'collage': False, 'people_x': [259, 618], 'face_bottom': 535, 'bottom_clear': True, 'score': 8}) หอการค้า ผวาขึ้น VAT 8% ปี 70 ฉุดเศรษฐกิจซึม แนะรอ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.963, 0.117], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) หอการค้า ผวาขึ้น VAT 8% ปี 70 ฉุดเศรษฐกิจซึม แนะรอ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.99, 0.09], 'main_face_x': [0.16, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.99], 'face_bottom': 0.85, 'bottom_clear': True, 'score': 3}) หอการค้า ผวาขึ้น VAT 8% ปี 70 ฉุดเศรษฐกิจซึม แนะรอ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.912, 0.052, 0.985, 0.995], 'main_face_x': [0.4, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.174, 0.693], 'face_bottom': 0.322, 'bottom_clear': True, 'score': 8}) รัฐบาลโต้หมอสุภัทร แจงเก็บค่าเหยียบแผ่นดิน 450 บาท
+  ฝากระบบ X หาภาพแทน: รัฐบาลโต้หมอสุภัทร แจงเก็บค่าเหยียบแผ่นดิน 450 บาท ไม่ได้ทำร
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read ti)
+  ฝากระบบ X หาภาพแทน: นายกฯ สั่งใช้โมเดลแซนด์บ็อกซ์ 37 อำเภอ แก้ชายแดนใต้
+  ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.99, 0.16], 'main_face_x': [0.342, 0.531], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.783], 'face_bottom': 0.461, 'bottom_clear': False, 'score': 6}) วันนอร์ รับภารกิจดับไฟใต้ก้าวหน้ามาก มีแนวโน้มดี ย
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [[0.91, 0.05, 0.98, 0.16]], 'main_face_x': [0.13, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.98], 'face_bottom': 0.93, 'bottom_clear': True, 'score': 9}) วันนอร์ ยัน 3สส.ยะลา ประชาชาติ ยังอยู่ทีมน้ำเงิน ป
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.96], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 2}) วันนอร์ ยัน 3สส.ยะลา ประชาชาติ ยังอยู่ทีมน้ำเงิน ป
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [259, 615], 'face_bottom': 530, 'bottom_clear': True, 'score': 2}) วันนอร์ ยัน 3สส.ยะลา ประชาชาติ ยังอยู่ทีมน้ำเงิน ป
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 0.044, 0.957, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) วันนอร์ ยัน 3สส.ยะลา ประชาชาติ ยังอยู่ทีมน้ำเงิน ป
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.97, 0.1], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.99], 'face_bottom': 0.85, 'bottom_clear': False, 'score': 3}) วันนอร์ ยัน 3สส.ยะลา ประชาชาติ ยังอยู่ทีมน้ำเงิน ป
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.855, 0.038, 0.966, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.334, 0.776], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) วันนอร์ ยัน 3สส.ยะลา ประชาชาติ ยังอยู่ทีมน้ำเงิน ป
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.851, 0.046, 0.993, 0.169], 'main_face_x': [0.25, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.98], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) วันนอร์ ยันไม่ลาออกประชาชาติ แต่ทำหน้าที่ปธ.ที่ปรึ
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] มติชน: ล่าระทึก! กระบะ “วัยรุ่นสร้างตัว” ลอบขนยาบ้า 2 แสนเม็ด ผู้ต้องหา 1 คน รถยนต์ 1 คัน
+  ✓ ลงสตอรี่แล้ว id=2269529530652375
+  ✓ โพสต์แล้ว id=533904023765526_1024808040697634
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 17/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 18/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: “I am not naive and I know the player who betrays 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid rocked by new injury blow: Dean Huijsen out unti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) "An exceptional Real Madrid": Mourinho's plans pave the way 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho confirms Mbappe rest for Copa del Rey tie
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Injury ends Real Madrid player’s year as Mourinho faces a di
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Injury ends Real Madrid player's year, leaving Mourinho in a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid confirm Dean Huijsen's injury
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho wary of lower league teams threat ahead of Real Mad
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho WARNS Endrick! Arda Güler €120M | REAL ÁVILA VS REA
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho Hints at More Minutes for Brahim Diaz in Copa del R
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Jose Mourinho Announces Team News for Real Madrid's Copa del
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El Real Madrid no se fía del Ávila
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Real Ávila vs Real Madrid 2026 live stream: Time, TV channel
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Real Ávila vs Real Madrid, 2026 Copa del Rey: Predicted line
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Real Avilla vs Real Madrid: Team news and predicted lineups
+  รวมเป็นโพสต์เดียว (mourinho-endrick-agent-feud): Jose Mourinho Fires Back At Endrick's Agent Amid A + อีก 13 ข่าว
+  รวมเป็นโพสต์เดียว (endrick-angry-training): Real Madrid: Endrick angry in training after Mouri + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (market-value-vinicius-transfer): มูลค่าตลาดลาลีกาดิ่ง! วินิซิอุส จูเนียร์ ร่วง 20 ล + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Jose Mourinho Fires Back At Endrick's Agent Amid AC Milan Interest
+  9/10 Real Madrid: Endrick angry in training after Mourinho's press conferen
+  8/10 ‘Best midfielder in the world’ – Mourinho hails Bellingham after PSV r
+  8/10 Mourinho ชี้ Valverde คือกัปตันเรอัล มาดริด ถ้าต้องลงเฝ้าเสาก็ลง
+  8/10 'He was a monster': Dani Carvajal recalls Cristiano Ronaldo's brillian
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Fires Back At Endrick's Agent Amid AC Milan In
+  ฝากระบบ X หาภาพแทน: ‘Best midfielder in the world’ – Mourinho hails Bellingham a
+  ฝากระบบ X หาภาพแทน: 'He was a monster': Dani Carvajal recalls Cristiano Ronaldo'
+  ฝากระบบ X หาภาพแทน: มูลค่าตลาดลาลีกาดิ่ง! วินิซิอุส จูเนียร์ ร่วง 20 ล้านยูโร ขณ
+  ฝากระบบ X หาภาพแทน: The one cup upset that blemishes Mourinho's remarkable recor
+  ฝากระบบ X หาภาพแทน: Mourinho: “There are players who will be happy if they play 
+  ฝากระบบ X หาภาพแทน: Mourinho warns Real Madrid after nine La Liga exits
+  ฝากระบบ X หาภาพแทน: Mourinho blames complacency for Real Madrid's poor cup recor
+  ฝากระบบ X หาภาพแทน: Arsenal gifted golden chance to sign Real Madrid superstar a
+  ฝากระบบ X หาภาพแทน: Instead of Vini Jr: Arsenal Must Sign Real Madrid Star in Ja
+  ฝากระบบ X หาภาพแทน: ราอูล อาเซนซิโอ กลับมาซ้อมกับเรอัล มาดริด ทีมไร้ผู้เล่นบาดเจ
+  ฝากระบบ X หาภาพแทน: From Zaragoza to Avila: how Flick and Mourinho's Copa del Re
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 0 (สำรอง 0)

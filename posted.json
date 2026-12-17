@@ -809,12 +809,23 @@
 "533904023765526|https://www.matichon.co.th/?p=6016922",
 "533904023765526|https://www.thaipost.net/?p=1130031",
 "533904023765526|https://www.matichon.co.th/?p=6016923",
-"533904023765526|https://www.matichon.co.th/?p=6017179"
+"533904023765526|https://www.matichon.co.th/?p=6017179",
+"533904023765526|https://www.khaosod.co.th/?p=10505669",
+"533904023765526|CBMiU0FVX3lxTE9nMUVYYnh1aWRuaUw0RmZnTnBaRjFqQUF6M3FFVjk5TTJ0eUpsYTBsZHFKSk53SDIwRmNwNThrc3EzemJKSzRDSnBjU2xmS3c3LU9z",
+"533904023765526|https://www.matichon.co.th/?p=6017253",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6445502",
+"533904023765526|https://www.matichon.co.th/?p=6017236",
+"533904023765526|https://www.khaosod.co.th/?p=10505569",
+"533904023765526|https://thestandard.co/?p=1290092",
+"533904023765526|https://www.khaosod.co.th/?p=10505626",
+"533904023765526|CBMibkFVX3lxTE9HcF81Tm9uRENmanpOLVdoSGVTV3JQQzdpa1RoOG5oNVdrNjcyVTFLUlZNZjZoQUxLMmdYUmkzWVd3a2syM1hueFNxdmJ4aFMwRGNEelBxZkZ6dm4wRVBpWEJiZUlFU3pUUFZKYlRB",
+"533904023765526|https://www.matichon.co.th/?p=6017199",
+"533904023765526|https://www.khaosod.co.th/?p=10505661"
 ],
 "daily": {
 "2026-12-17": {
 "498481313357999": 7,
-"533904023765526": 14
+"533904023765526": 18
 }
 },
 "stories": {
@@ -874,6 +885,18 @@
 "scrap-metal-tax-excise": {
 "ts": 1797488382.5355475,
 "title": "สกัดขยะพิษ! รีดภาษีขาออก ‘เศษเหล็ก-ทองแดง-อะลูมิเนียม’ เต็มเพดาน50%"
+},
+"thaksin-amnesty-rejected-dec17": {
+"ts": 1797499238.9142823,
+"title": "ตีตกคำร้องขอนิรโทษล้างมลทิน ‘ทักษิณ’ ชี้เป็นคดีทุจริต ไม่เข้าเงื่อนไข ชงชุดใหญ่พรุ่งนี้"
+},
+"thai-mercenary-russia-debt": {
+"ts": 1797499399.073895,
+"title": "ครอบครัวบุรีรัมย์ เปิดรายได้ ทหารรับจ้างรัสเซีย หลังลูกชายไป หวังหาเงินมาใช้หนี้ ตอนนี้ติดต่อไม่ได้ "
+},
+"prem-job-scam-fraud": {
+"ts": 1797499449.1454504,
+"title": "เปรมศักดิ์ เปิดวงจรหลอกแรงงานไทยไปต่างประเทศ จี้ผ่าตัดกฎหมาย41ปี ปิดช่องโหว่"
 }
 },
 "498481313357999": {

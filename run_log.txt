@@ -2,73 +2,96 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 15/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 17/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 2
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho starts Endrick and Thiago Pitarch in Cup tie at Ávi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho surprise lights up Real Madrid line-up against Avil
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) El once del Real Madrid ante el Ávila: con Vinicius y cambio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho frustrated by Endrick entourage and says player won
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho scuppers Milan plan as Endrick accepts his situatio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Naasei, de estar a punto de dejar el fútbol a ser convocado 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Estos son los cinco canteranos que Mourinho se ha llevado a 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) โรเมโร่: เรอัล มาดริดปฏิเสธข้อเสนอ 80 ล้านยูโรของเอซี มิลานส
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) "Barefoot, with a mother who sold charcoal": the fairytale s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) What about Vinicius? Mourinho names Real Madrid squad for Co
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Thiago Pitarch y Endrick, sentenciados: “Son dos jugadores a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid injury, suspension list and return dates vs. Dep
-  รวมเป็นโพสต์เดียว (mourinho-presser-pre-avila-copa): Mourinho เตือนนักเตะเรอัล มาดริด: ทำหน้าเบื่อหน่าย + อีก 10 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 31/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Real Avila 1-3 Real Madrid: Mourinho gets the response he demanded
-  9/10 Immediate Reaction: Real Avilés 1-3 Real Madrid
-  9/10 Mourinho เตือนนักเตะเรอัล มาดริด: ทำหน้าเบื่อหน่ายมีแต่จะทำให้สถานการณ
-  9/10 Vinicius, gol y celebración especial en Ávila
-  8/10 La sonrisa se la dejó en el vestuario
-  ฝากระบบ X หาภาพแทน: Real Avila 1-3 Real Madrid: Mourinho gets the response he de
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.31-0.44)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-avila-copa) 'The blame would be ours - Jose Mourinho warns Real Madrid c
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Naasei, de estar a punto de dejar el fútbol a ser convocado 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) GdS: Why Milan are ‘not giving up’ despite Mourinho’s latest
+  รวมเป็นโพสต์เดียว (endrick-exit-rumor): Endrick publicly defies Mourinho: 'I want to leave + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-post-avila-presser): Mourinho: “The team performed well, in the sense o + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (real-avila-real-madrid-ratings): Real Avila vs Real Madrid Player Ratings: Vinicius + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (carlos-espi-goal-avila): Carlos Espí marcó otro gol importante + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (real-avila-real-madrid-result): Real Avila vs. Real Madrid: Copa del Rey Highlight + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-avila-lineup): Thiago Pitarch y Endrick, sentenciados: “Son dos j + อีก 7 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-january-transfer-policy): Real Madrid: Mourinho Rules Out January Departures + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-endrick-agent-clash): ‘If Only’—Jose Mourinho Hits Back After Swipe From + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Endrick publicly defies Mourinho: 'I want to leave Real Madrid'
+  9/10 Mourinho: “The team performed well, in the sense of playing a serious 
+  9/10 Real Avila vs Real Madrid Player Ratings: Vinicius and Endrick Lead th
+  8/10 Carlos Espí marcó otro gol importante
+  8/10 Real Avila vs. Real Madrid: Copa del Rey Highlights, Score, Match Resu
   ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.63)
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.73], 'face_bottom': 0.32, 'bottom_clear': True, 'score': 8}) Vinicius, gol y celebración especial en Ávila
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.33-0.43)
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.54)
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.95], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.95], 'face_bottom': 0.69, 'bottom_clear': True, 'score': 8}) El 1X1 del Real Madrid ante el Real Ávila
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.38-0.48)
+  ใช้ภาพจากข่าวเดียวกันของ Marca แทน
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.53-0.64)
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.58-0.73)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.427, 0.512], 'head_cut': False, 'collage': False, 'people_x': [0.176, 0.992], 'face_bottom': 0.228, 'bottom_clear': True, 'score': 5}) La sonrisa se la dejó en el vestuario
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.17, 1.0], 'face_bottom': 0.44, 'bottom_clear': False, 'score': 4}) La sonrisa se la dejó en el vestuario
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ฝากระบบ X หาภาพแทน: Vinicius, gol y celebración especial en Ávila
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.427, 0.505], 'head_cut': False, 'collage': False, 'people_x': [0.176, 0.999], 'face_bottom': 0.169, 'bottom_clear': False, 'score': 3}) La sonrisa se la dejó en el vestuario
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.99], 'face_bottom': 0.18, 'bottom_clear': False, 'score': 4}) La sonrisa se la dejó en el vestuario
-  ฝากระบบ X หาภาพแทน: La sonrisa se la dejó en el vestuario
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.312, 0.375], 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.744], 'face_bottom': 0.472, 'bottom_clear': True, 'score': 8}) Espí ya ha marcado en todas las competiciones
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.37)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.29, 0.39], 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.93], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) Carlos Espí marca para el Real Madrid en Ávila
-  ฝากระบบ X หาภาพแทน: Carlos Espí marca para el Real Madrid en Ávila
-  ฝากระบบ X หาภาพแทน: ครึ่งเวลา: เรอัล อาบีลา 0-1 เรอัล มาดริด เดนเซล ดัมฟรีส์ยิงป
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.73-0.83)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.48)
-  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 31 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 3 (สำรอง 2)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.505, 0.9], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.98], 'face_bottom': 0.817, 'bottom_clear': False, 'score': 8}) Thiago Pitarch y Endrick, sentenciados: “Son dos j
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.62)
+  ใช้ภาพจากข่าวเดียวกันของ Mundo Deportivo แทน
+ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 3)
 
-[1] Managing Madrid: Immediate Reaction: Real Avilés 1-3 Real Madrid
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🏁 จบเกม: เรอัล มาดริด บุกชนะเรอัล อาบีลา 3–1 เข้ารอบ 16 ทีมสุดท้าย โกป
-
-[2] Marca: "Mou se tomó en serio en su primera etapa la Copa y no contempla que el Real Ávila le elimine"
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1084107408033826
-  ✓ โพสต์แล้ว id=498481313357999_122213339000769030
-
-[3] Marca: Espí ya ha marcado en todas las competiciones
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚽️ GOAOOOL!! การ์ลอส เอสปี 63'
-
-[4] Mundo Deportivo: Dumfries adelanta al Madrid tras un serio aviso del Ávila
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AKjRA-HwY0x0r5OATOdjTr)
-  ตั้งเวลาโพสต์ 05:29
-  ✓ ลงสตอรี่แล้ว id=2399819607518304
-  ✓ โพสต์แล้ว id=498481313357999_122213339558769030
-
-[5] Marca: El uno a uno del Real Madrid frente al Ávila: comentarios y valoraciones
+[1] Marca: Endrick suelta la bomba: "Quiero salir"
+  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
   (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
   ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[2] Mundo Deportivo: Mourinho: "Diez 'primeras' están fuera. Los pequeños han hecho historia"
+  ✓ ลงสตอรี่แล้ว id=1201826055535104
+  ✓ โพสต์แล้ว id=498481313357999_122213345858769030
+
+[3] Marca: El uno a uno del Real Madrid frente al Ávila: comentarios y valoraciones
+  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚽️ GOAOOOL!! วินิซิอุส จูเนียร์ 74'
+
+[4] Marca: Carlos Espí marcó otro gol importante
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[5] Mundo Deportivo: El Madrid pasa de ronda con más sufrimiento del esperado
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[6] Mundo Deportivo: El once del Real Madrid ante el Ávila: con Vinicius y cambios de posiciones
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚽️ GOAOOOL!! วินิซิอุส จูเนียร์ 74'

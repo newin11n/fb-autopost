@@ -2,64 +2,77 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 1/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-45) วินาทีที่กลุ่มควันไฟลอยขึ้นเหนือพระเมรุมาศ พสกนิกรร่ำไห้พนมม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-33) ในหลวง พระราชินี และพระบรมวงศานุวงศ์ ถวายพระเพลิงพระบรมศพ สม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) "ทิมเบอร์" จดปากกาต่อสัญญาปืนใหญ่ถึงปี 2031
-  รวมเป็นโพสต์เดียว (anutin-phrom-pramenumas): อนุทิน โพสต์ภาพคู่ภริยาหน้าพระเมรุมาศ สนามหลวง ชวน + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (jin-best-couple-drama): จินเจียหยู เปิดใจเคลียร์ชัด ปมลดช็อตจิ้น เบสท์ สยบ + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 5/10)
+บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 6
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+  รวมเป็นโพสต์เดียว (weather-forecast-dec20-24): อุตุฯ ประกาศเตือนไทยตอนบน จะมีฝนบางพื้นที่ ก่อนอาก + อีก 9 ข่าว
+  รวมเป็นโพสต์เดียว (anutin-cemetery-photo-drama): อนุทิน โพสต์ภาพคู่ภริยาหน้าพระเมรุมาศ สนามหลวง ชวน + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (liverpool-bournemouth-league-cup): หงส์แดงเชือดบอร์นมัธ 4-2 ผ่านเข้าตัดเชือกช้อปปี้คั + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 5/10)
+  9/10 ชลบุรี เร่งแก้ไขปัญหาโรงงานส่งกลิ่น-เสียงรบกวน ลดผลกระทบต่อชุมชน
+  8/10 กรมอุตุฯ เตือน วันนี้ร้อน ฝุ่นPM2.5 ค่อนข้างมาก ช่วง 20-24 เตรียมรับมว
+  8/10 อุตุฯ ประกาศเตือนไทยตอนบน จะมีฝนบางพื้นที่ ก่อนอากาศเย็นลง 2-6 ช่วงวัน
+  8/10 เลขาญปชน.มอบหมาย ‘กิตติชัย’ ปฏิบัติงานแทน กกต.เปลี่ยนปธ.อนุไต่สวนคดีฮั
   8/10 อนุทิน โพสต์ภาพคู่ภริยาหน้าพระเมรุมาศ สนามหลวง ชวนคอมเมนต์Political ดร
-  8/10 รุทธพลเปิดแฟ้มคดีคน ปชน. บอกฝ่ายค้านจับแพะชนแกะ ด้านโรมสวนข้อมูลไม่ตีเ
-  8/10 ‘อนุทิน’ รับคุย ‘ธรรมนัส’ แล้ว ปัดตอบดึงร่วมรัฐบาล ย้ำ! ปรับครม.เป็นสิ
-  8/10 ปู มัณฑนา-หนุ่ม กรรชัย เผชิญหน้ากันครั้งแรกหลังแพ้คดีหมิ่นประมาท ขึ้นศ
-  7/10 อุตุฯ ชี้ อีสาน กลาง ตะวันออก กทม. ร้อนกลางวัน มีฝุ่นมาก จับตา 20–24 ธ
+  ฝากระบบ X หาภาพแทน: ชลบุรี เร่งแก้ไขปัญหาโรงงานส่งกลิ่น-เสียงรบกวน ลดผลกระทบต่อช
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.063, 0.985, 0.134], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กรมอุตุฯ เตือน วันนี้ร้อน ฝุ่นPM2.5 ค่อนข้างมาก ช่
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.8, 0.95], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 5}) กรมอุตุฯ เตือน วันนี้ร้อน ฝุ่นPM2.5 ค่อนข้างมาก ช่
+  ฝากระบบ X หาภาพแทน: กรมอุตุฯ เตือน วันนี้ร้อน ฝุ่นPM2.5 ค่อนข้างมาก ช่วง 20-24 เ
+  ใช้ข่าวเดียวกันจาก ไทยโพสต์ แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สภาพอากาศวันนี้! อากาศร้อนตอนกลางวันมีฝนฟ้าคะนอง 1
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) อากาศหนาวเย็นมาแล้ว! อุตุฯ เตือน 20-24 ธ.ค.เตรียมต
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.081, 0.985, 0.973], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) อุตุฯ ประกาศฉบับ 2 ไทยเตรียมรับลมหนาวระลอกใหม่ 20-
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.024, 0.985, 0.982], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) กรมอุตุฯ ประกาศฉบับที่ 2 ลมหนาวรอบใหม่ ลมแรง อุณหภ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.923, 0.016, 0.984, 0.076], 'main_face_x': [0.134, 0.252], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.902], 'face_bottom': 0.407, 'bottom_clear': True, 'score': 7}) กรมอุตุฯ ประกาศฉบับที่ 2 ลมหนาวรอบใหม่ ลมแรง อุณหภ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.87, 0.03, 0.98, 0.18], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.75], 'face_bottom': 0, 'bottom_clear': True, 'score': 2}) กรมอุตุฯ ประกาศฉบับที่ 2 ลมหนาวรอบใหม่ ลมแรง อุณหภ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.957, 0.098], 'main_face_x': [0.165, 0.283], 'head_cut': False, 'collage': True, 'people_x': [0.024, 0.981], 'face_bottom': 0.771, 'bottom_clear': True, 'score': 3}) กรมอุตุฯ ประกาศฉบับที่ 2 ลมหนาวรอบใหม่ ลมแรง อุณหภ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.038, 0.954, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) กรมอุตุฯ ประกาศฉบับที่ 2 ลมหนาวรอบใหม่ ลมแรง อุณหภ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.57, 0.81], 'head_cut': False, 'collage': False, 'people_x': [0.46, 0.91], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) เลขาญปชน.มอบหมาย ‘กิตติชัย’ ปฏิบัติงานแทน กกต.เปลี
+  ฝากระบบ X หาภาพแทน: เลขาญปชน.มอบหมาย ‘กิตติชัย’ ปฏิบัติงานแทน กกต.เปลี่ยนปธ.อนุไ
   ฝากระบบ X หาภาพแทน: อนุทิน โพสต์ภาพคู่ภริยาหน้าพระเมรุมาศ สนามหลวง ชวนคอมเมนต์Po
   ฝากระบบ X หาภาพแทน: รุทธพลเปิดแฟ้มคดีคน ปชน. บอกฝ่ายค้านจับแพะชนแกะ ด้านโรมสวนข้
-  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ รับคุย ‘ธรรมนัส’ แล้ว ปัดตอบดึงร่วมรัฐบาล ย้ำ! ปรับ
-  ฝากระบบ X หาภาพแทน: ปู มัณฑนา-หนุ่ม กรรชัย เผชิญหน้ากันครั้งแรกหลังแพ้คดีหมิ่นปร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.83, 0.98, 0.98], 'main_face_x': [0.13, 0.26], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.69, 'bottom_clear': False, 'score': 6}) อุตุฯ ชี้ อีสาน กลาง ตะวันออก กทม. ร้อนกลางวัน มีฝ
-  ฝากระบบ X หาภาพแทน: อุตุฯ ชี้ อีสาน กลาง ตะวันออก กทม. ร้อนกลางวัน มีฝุ่นมาก จับ
-  ฝากระบบ X หาภาพแทน: ชลบุรี เร่งแก้ไขปัญหาโรงงานส่งกลิ่น-เสียงรบกวน ลดผลกระทบต่อช
-  ฝากระบบ X หาภาพแทน: ปีนี้หนาวไม่จริง เปิด 5 ปัจจัย ทำไทยร้อนกลางฤดูหนาว
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ข่าวสด: สลด ลุงลุยดับไฟไร่อ้อย สำลักควันหมดสติ ถูกไฟคลอกเสียชีวิตคากองเพลิง
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ✓ ลงสตอรี่แล้ว id=1193184749933983
-  ✓ โพสต์แล้ว id=533904023765526_1024438560734582
+  ฝากระบบ X หาภาพแทน: จับตาบ่าย 2 โมงวันนี้! DSI นัดสอบ "กัน จอมพลัง" ครั้งที่ 2 ข
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 4
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 5
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: “I am not naive and I know the player who betrays 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid rocked by new injury blow: Dean Huijsen out unti
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Injury ends Real Madrid player's year as Mourinho faces a di
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Injury ends Real Madrid player's year, leaving Mourinho in a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid confirm Dean Huijsen's injury
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho Hints at More Minutes for Brahim Diaz in Copa del R
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) "An exceptional Real Madrid": Mourinho's plans pave the way 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Jose Mourinho Announces Team News for Real Madrid's Copa del
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho confirms Mbappe rest for Copa del Rey tie
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Jose Mourinho warns the Real Madrid squad ahead of the Copa 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho warns Real Madrid after nine La Liga exits
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho warns Real Madrid against complacency ahead of Copa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho blames complacency for Real Madrid's poor cup recor
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Las grandes ausencias del Real Madrid en Ávila
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho confirms Mbappe rest for Copa del Rey tie
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Jose Mourinho Announces Team News for Real Madrid's Copa del
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Vinicius no entrena y es duda para Ávila
-  รวมเป็นโพสต์เดียว (mourinho-endrick-agent): Madrid's Mourinho blasts Endrick entourage: 'They  + อีก 26 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 7/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Madrid's Mourinho blasts Endrick entourage: 'They are not helping him'
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Jose Mourinho warns the Real Madrid squad ahead of the Copa 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Las grandes ausencias del Real Madrid en Ávila
+  รวมเป็นโพสต์เดียว (mourinho-presser-endrick-agent): ‘Maybe he would play more’ – José Mourinho fires b + อีก 23 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-copa-tactics-brahim): Mourinho Hints at More Minutes for Brahim Diaz in  + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (endrick-angry-training): Real Madrid: Endrick angry in training after Mouri + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 4/10)
+  9/10 ‘Maybe he would play more’ – José Mourinho fires back at agent of Real
+  8/10 Mourinho Hints at More Minutes for Brahim Diaz in Copa del Rey
+  8/10 Real Madrid: Endrick angry in training after Mourinho's press conferen
   8/10 Lineker: "El ego de Mourinho encaja a la perfección en el Real Madrid"
-  7/10 From Zaragoza to Avila: how Flick and Mourinho's Copa del Rey plans di
-  7/10 Yan Diomande impressed Mourinho with one quality: it has become known 
-  7/10 Bayern Munich puts Lennart Karl up for sale for 60 million euros and R
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.59)
-  ฝากระบบ X หาภาพแทน: From Zaragoza to Avila: how Flick and Mourinho's Copa del Re
-ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  7/10 Mourinho turns to his "failed" plan to get past Osasuna
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.93], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 7}) Mourinho pasa al ataque contra el agente de Endric
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.99], 'head_cut': True, 'collage': False, 'people_x': [0.31, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 8}) Mourinho se lanza contra los agentes de Endrick: "
+  ฝากระบบ X หาภาพแทน: Mourinho Hints at More Minutes for Brahim Diaz in Copa del R
+  ฝากระบบ X หาภาพแทน: Real Madrid: Endrick angry in training after Mourinho's pres
+  ฝากระบบ X หาภาพแทน: Lineker: "El ego de Mourinho encaja a la perfección en el Re
+  ฝากระบบ X หาภาพแทน: Mourinho turns to his "failed" plan to get past Osasuna
+  ฝากระบบ X หาภาพแทน: โรมาโน่: เอ็นดริคอยากไปมิลานจริง แต่ไม่อยากตัดขาดกับเรอัล มา
+  ฝากระบบ X หาภาพแทน: Mourinho blames complacency for Real Madrid's poor cup recor
+  ฝากระบบ X หาภาพแทน: Mourinho warns Real Madrid against complacency ahead of Copa
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.73], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 8}) Big hint Vinicius Junior will join Arsenal in sens
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.52)
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] ESPN: Madrid's Mourinho blasts Endrick entourage: 'They are not helping him'
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → มูรินโญ่ถึงเอเยนต์เอ็นดริก: ถ้าเขาสบายใจขึ้น อาจได้ลงเล่นมากขึ้น
+[1] TEAMtalk: Big hint Vinicius Junior will join Arsenal in sensational €130m deal
+  ✓ ลงสตอรี่แล้ว id=1843112966907209
+  ✓ โพสต์แล้ว id=498481313357999_122213200034769030

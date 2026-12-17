@@ -2,131 +2,129 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 37/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 40/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-[!] ดึงข่าวไม่ได้: ช่องวัน31 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) สะพัด! อนุกรรมการกลั่นกรองฯ ตีตกคำร้อง “ทักษิณ” ขอล้างมลทินค
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) "ทักษิณ" แห้ว! อนุ กก.สันติสุขฯ ยกคำร้องขอนิรโทษกรรม ชี้ไม่เ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) “กัน” พร้อมสู้! หลัง DSI รับเป็นคดีพิเศษ “ทนายเดชา” เตือนชาย
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: car-trade-in-policy-excise) สรรพสามิตเปิดโผ 15 ค่ายรถ “รถเก่าแลกใหม่-มอเตอร์ไซค์ช่วยไทยพ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-14) อีกแล้ว! หญิงยืมรถเก๋งญาติมาขับ ถูกรถไฟชนยับ เจ็บหนัก
-คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 5/10)
-  9/10 คนปากช่องยื่น 4.7 พันชื่อ ค้านออก ร.ง.4 ตั้งโรงไฟฟ้าพลังงานขยะในพื้นที
-  9/10 ชาวปักธงชัยฮือ ค้านโรงงานเผาขยะติดเชื้อ ต.ลำนางแก้ว เทศบาลรับปากไม่ให้
-  9/10 ‘ครม.อนุทิน’สูตรใหม่‘ล้างโควตา’ ศึกนอก-ใน วัดใจ ‘เน-หนู’
-  9/10 ‘สกลธี’ จี้รัฐบาลตั้งเจ้าภาพหลักแก้สารพิษข้ามแดนทั้งระบบ แนะ กต. ทำงาน
-  8/10 อุกอาจ! โจรหญิงควงอีโต้ บุกชิงเงินแบงก์โกสุมพิสัย กวาด 3 แสนหนี
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.51, 0.985, 0.99], 'main_face_x': [0.548, 0.643], 'head_cut': False, 'collage': True, 'people_x': [0.495, 0.982], 'face_bottom': 0.771, 'bottom_clear': True, 'score': 8}) คนปากช่องยื่น 4.7 พันชื่อ ค้านออก ร.ง.4 ตั้งโรงไฟฟ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.88, 'bottom_clear': True, 'score': 7}) คนปากช่องยื่น 4.7 พันชื่อ ค้านออก ร.ง.4 ตั้งโรงไฟฟ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.41], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) คนปากช่องยื่น 4.7 พันชื่อ ค้านออก ร.ง.4 ตั้งโรงไฟฟ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.033, 0.985, 0.119], 'main_face_x': [0.158, 0.316], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.444, 'bottom_clear': False, 'score': 6}) ชาวปักธงชัยฮือ ค้านโรงงานเผาขยะติดเชื้อ ต.ลำนางแก้
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ‘ครม.อนุทิน’สูตรใหม่‘ล้างโควตา’ ศึกนอก-ใน วัดใจ ‘เน-หนู’
-  ฝากระบบ X หาภาพแทน: อุกอาจ! โจรหญิงควงอีโต้ บุกชิงเงินแบงก์โกสุมพิสัย กวาด 3 แสน
-  ฝากระบบ X หาภาพแทน: แร่หายากเมียนมาชะงัก ไทยแบนสารเคมีข้ามพรมแดน ดันราคาแรร์เอิร
-  ฝากระบบ X หาภาพแทน: “Meta” ผนึกกำลัง “สตช.-กสทช.” ตัดวงจรเครือข่ายสแกมเมอร์ในเมี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 52, 986, 138], 'main_face_x': [430, 590], 'head_cut': False, 'collage': False, 'people_x': [308, 714], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) ลูกนักการเมืองท้องถิ่นสงขลา วัย 18 เข้ามอบตัว หลัง
-  ฝากระบบ X หาภาพแทน: ลูกนักการเมืองท้องถิ่นสงขลา วัย 18 เข้ามอบตัว หลังถูกออกหมาย
-  ฝากระบบ X หาภาพแทน: เปิดนาทีเพลิงพิโรธโหมโกดังสินค้า สูญ 5 ล้าน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.053, 0.994, 0.096], 'main_face_x': [0.461, 0.686], 'head_cut': False, 'collage': False, 'people_x': [0.254, 0.796], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 7}) กกต. ไฟเขียวรับรอง ‘สรวงศ์ เทียนทอง’ สส.สระแก้ว เข
-  ฝากระบบ X หาภาพแทน: กกต. ไฟเขียวรับรอง ‘สรวงศ์ เทียนทอง’ สส.สระแก้ว เขต 3 พท. แล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: toxic-factory-prachinburi-raid) “สุชาติ” สั่ง ฉก.คพ. บุกทลายโรงงานรีไซเคิลโลหะปราจีนฯ ฝ่าฝืน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: scrap-metal-tax-excise) กันไทยเป็นถังขยะโลก! รีดภาษีส่งออกเศษโลหะ 3 กลุ่ม 50% นาน 1 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ar-arsenic-water-clean) ไทย จับมือ‘เอฟเอโอ’ ตรวจสารหนูปนเปื้อน กมธ.ผงะเด็กเล็ก 0-5 ข
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) สูตรสำเร็จคดีดัง? ทนายเดชา เปิดสเต็ป หลัง DSI รับคดีพิเศษมูล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) รับคดีพิเศษแล้ว! อธิบดีดีเอสไอ สั่งเดินหน้าสอบมูลนิธิกันจอมพ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) สะดุดด่านแรก! อนุกรรมการฯ ตีตกคำร้อง นิรโทษกรรม “ทักษิณ” ทั้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) จุลพันธ์ ยินดี 104 ลูกจ้าง ชนะคดีเบอร์รี่สวีเดน สั่งจนท.ดูแล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) ด่วน! "กัน" มีผวา! "DSI" รับมูลนิธิกันจอมพลังช่วยสู้เป็นคดีพ
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 5/10)
+  9/10 สำนักข่าวไอเอ็นเอ็น : innnews. . ยกมืออุ้มรัฐบาล! รักษาเก้าอี้ ไปวันๆ 
+  9/10 เดือด! “หมอเอก-วิโรจน์” โต้ดรามาแก้กฎหมายบัตรทอง
+  9/10 ยศชนันสาธิตทำห้องปลอดฝุ่น DIY งบ 3,500 บาท เปิดคู่มือฟรีรับมือซูเปอร์เ
+  9/10 แฉ รง.ทุนจีนปล่อยมลพิษ อ้างนักการเมือง ภท.เอี่ยวรับ 5 ล. | เข้มข่าวค่ำ
+  8/10 ไฟไหม้โรงงานเคมี ต.อ้อมน้อย สมุทรสาคร เจ็บแล้ว 3 จนท.เร่งระงับเหตุ
+  ฝากระบบ X หาภาพแทน: สำนักข่าวไอเอ็นเอ็น : innnews. . ยกมืออุ้มรัฐบาล! รักษาเก้าอ
+  ฝากระบบ X หาภาพแทน: เดือด! “หมอเอก-วิโรจน์” โต้ดรามาแก้กฎหมายบัตรทอง
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.902, 0.8, 0.99, 0.98], 'main_face_x': [0.835, 0.995], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.998], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 6}) ตำรวจลำปาว กาฬสินธุ์ บุกวัดดังจับสึก 2 พระหนุ่มทาส
+  ฝากระบบ X หาภาพแทน: แฉ รง.ทุนจีนปล่อยมลพิษ อ้างนักการเมือง ภท.เอี่ยวรับ 5 ล. | เ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.841, 0.51, 0.963, 0.117], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ไฟไหม้โรงงานเคมี ต.อ้อมน้อย สมุทรสาคร เจ็บแล้ว 3 จ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.54, 0.62], 'face_bottom': 0.69, 'bottom_clear': True, 'score': 7}) ไฟไหม้โรงงานเคมี ต.อ้อมน้อย สมุทรสาคร เจ็บแล้ว 3 จ
+  ฝากระบบ X หาภาพแทน: ไฟไหม้โรงงานเคมี ต.อ้อมน้อย สมุทรสาคร เจ็บแล้ว 3 จนท.เร่งระง
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.862, 0.05, 0.984, 0.198], 'main_face_x': [0.378, 0.476], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.999], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 6}) คอตกนอนคุก! ศาลอาญาพระโขนงไม่ให้ประกันตัว ‘ลูกเขยโ
+  ฝากระบบ X หาภาพแทน: คอตกนอนคุก! ศาลอาญาพระโขนงไม่ให้ประกันตัว ‘ลูกเขยโหด’ สังหาร
+  ฝากระบบ X หาภาพแทน: สว.ถอดถอน "ซารา ดูแตร์เต"​ ปิดทางชิงประธานาธิบดีปี 2028
+  ฝากระบบ X หาภาพแทน: ทีมโฆษก รุมโต้ “หมอสุภัทร” ปมภาษีนักท่องเที่ยว 450 บาท “หมอเ
+  ฝากระบบ X หาภาพแทน: กกต. ประกาศรับรอง "สรวงศ์ เทียนทอง" เป็น สส.สระแก้ว เขต 3
+  ฝากระบบ X หาภาพแทน: กรมอุตุฯ ประกาศฉบับ 3 เตือนอากาศหนาวเย็น-คลื่นลมแรง มีผลกระท
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.963, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ไฟไหม้ไร่อ้อย จ.ชัยภูมิ วอดกว่า 100 ไร่ ทำค่าฝุ่นพ
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 23 | รอบนี้จะโพสต์ 5 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: หนาวจัดส่งท้ายปี ไทยตอนบนอุณหภูมิลด 2-6 องศาฯ 20-24 ธ.ค. นี้
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.55, 0.994, 0.988], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.113, 0.994], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เฝ้าระวัง! โขลงช้างป่ากว่า 10 ตัว พากันเคลื่อนย้าย
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: ขึ้นแบล็กลิสต์ แก๊งหนุ่มรัสเซีย ไลฟ์พิเรนทร์ ปาขวดใส่หน้าสาว
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 25 | รอบนี้จะโพสต์ 4 (สำรอง 0)
 
-[1] มติชน: คนปากช่องยื่น 4.7 พันชื่อ ค้านออก ร.ง.4 ตั้งโรงไฟฟ้าพลังงานขยะในพื้นที่ ปกป้องเขาใหญ่มรดกโลก
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] มติชน: ชาวปักธงชัยฮือ ค้านโรงงานเผาขยะติดเชื้อ ต.ลำนางแก้ว เทศบาลรับปากไม่ให้สร้าง
-  ถอดชื่อไทยใหม่ 6 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=2411287856330469
-  ✓ โพสต์แล้ว id=533904023765526_1024955570682881
-
-[3] ไทยโพสต์: ‘สกลธี’ จี้รัฐบาลตั้งเจ้าภาพหลักแก้สารพิษข้ามแดนทั้งระบบ แนะ กต. ทำงานเชิงรุกคุยจีน
+[1] THE STANDARD: ยศชนันสาธิตทำห้องปลอดฝุ่น DIY งบ 3,500 บาท เปิดคู่มือฟรีรับมือซูเปอร์เอลนีโญปี 2570 ย้ำไม่ทิ้งการแก้ปัญหาฝุ่นเชิงโครงสร้าง
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนไมโครโฟนด้านล่างภาพ) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+  ✓ ลงสตอรี่แล้ว id=1172715592129864
+  ✓ โพสต์แล้ว id=533904023765526_1025008264010945
 
-[4] มติชน: ตร.ลำปาว บุกกุฏิ จับสึก 2 หลวงพี่ทาสยาบ้า อึ้งเห็นสภาพกุฏิ
+[2] เดลินิวส์: ‘จุลพันธ์’ ยินดี 104 แรงงานเก็บผลไม้ป่า หลังศาลฎีกาให้นายจ้างจ่าย 17.3 ล้าน
   ถอดชื่อไทยใหม่ 3 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text — พบตัวหนังสือลางๆ (Ghost text) ซ้อนอยู่ด้านหลังพาดหัวข่าว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AGyTiZggLgT6a0W-3pbjvc)
+  ตั้งเวลาโพสต์ 19:30
+  ✓ ลงสตอรี่แล้ว id=2078642856128682
+  ✓ โพสต์แล้ว id=533904023765526_1025009090677529
 
-[5] เดลินิวส์: ตำรวจลำปาว กาฬสินธุ์ บุกวัดดังจับสึก 2 พระหนุ่มทาสยาบ้า พาค้นกุฏิถึงกับอึ้ง
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"A9NgMFjAh04v67ix4sMiTK)
-  ตั้งเวลาโพสต์ 18:29
-  ✓ ลงสตอรี่แล้ว id=1191977956708238
-  ✓ โพสต์แล้ว id=533904023765526_1024959987349106
+[3] มติชน: ไฟไหม้ไร่อ้อย จ.ชัยภูมิ วอดกว่า 100 ไร่ ทำค่าฝุ่นพุ่ง ชาวบ้านเดือดร้อนหนัก
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 19:44
+  ✓ ลงสตอรี่แล้ว id=1317255840585010
+  ✓ โพสต์แล้ว id=1025009424010829
+
+[4] เดลินิวส์: เฝ้าระวัง! โขลงช้างป่ากว่า 10 ตัว พากันเคลื่อนย้ายข้ามเขต บุกสวนป่าใกล้ถนนเมืองสระแก้ว
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ตั้งเวลาโพสต์ 19:59
+  ✓ ลงสตอรี่แล้ว id=1164533549765973
+  ✓ โพสต์แล้ว id=1025010097344095
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 21/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 24/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~34 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: “I am not naive and I know the player who betrays 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) รายชื่อนักเตะเรอัล มาดริด ศึกโกปา เดล เรย์ รอบ 32 ทีม: วินิซ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) What about Vinicius? Mourinho names Real Madrid squad for Co
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) ❌ José Mourinho leaves Mbappé and six starters out of Ávila-
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho deja en casa a su guardia pretoriana: Mbappé, Court
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho confirms Mbappe rest for Copa del Rey tie
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid rocked by new injury blow: Dean Huijsen out unti
-  รวมเป็นโพสต์เดียว (mourinho-agent-endrick): Mourinho pulls no punches: "Endrick to Milan? I'd  + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-copa-preview): 'The blame would be ours - Jose Mourinho warns Rea + อีก 5 ข่าว
-  รวมเป็นโพสต์เดียว (endrick-milan-transfer): ¿Endrick está sentenciado? "Mourinho no le va a da + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-january-transfers): Mourinho sends clear message to Endrick and Alexan + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (vinicius-market-value-drop): มูลค่าตลาดลาลีกาดิ่ง! วินิซิอุส จูเนียร์ ร่วง 20 ล + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-brahim-copa): Mourinho Hints at More Minutes for Brahim Diaz in  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 4/10)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Óscar Naasei, from unloading trucks to Mourinho's squad
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) 'The blame would be ours - Jose Mourinho warns Real Madrid c
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mou da la alegría de su vida a Naasei, el niño que descargab
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho Hints at More Minutes for Brahim Diaz in Copa del R
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) "An exceptional Real Madrid": Mourinho's plans pave the way 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho: “There are players who will be happy if they play 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho wary of lower league teams threat ahead of Real Mad
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) The one cup upset that blemishes Mourinho's remarkable recor
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho WARNS Endrick! Arda Güler €120M | REAL ÁVILA VS REA
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) ฮันซี ฟลิค ลุ้นชัย 12 นัดติดกับเรอัล โซเซียดาด ทีมที่เคยหยุด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Ávila - Real Madrid: horario y dónde ver hoy en TV y online 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El Madrid, las fiestas de la Santa, goles fantasma, un monum
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El posible once del Real Madrid en Ávila
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) ประธานเรอัล อาบีลา หวังเห็นดาวเด่นเรอัล มาดริดครบทีม ชี้เอาช
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Real Ávila vs Real Madrid 2026 live stream: Time, TV channel
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Real Ávila vs Real Madrid, 2026 Copa del Rey: Predicted line
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El presidente del Real Ávila desvela cuánto dinero supone re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El Real Madrid no se fía del Ávila
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) La Copa: ilusión, engorro, escapatoria...
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) "Siempre que hemos pedido ayuda al Real Madrid, nos ha corre
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) LIVE ดูบอลสด เรอัลอวิลา vs เรอัลมาดริด วิเคราะห์ โกปาเดลเรย์
+  รวมเป็นโพสต์เดียว (mourinho-endrick-agent): Mourinho frustrated by Endrick entourage and says  + อีก 10 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 4/10)
   9/10 ‘Best midfielder in the world’ – Mourinho hails Bellingham after PSV r
   9/10 Gary Lineker explains why Jose Mourinho’s return to Real Madrid could 
-  9/10 Mourinho pulls no punches: "Endrick to Milan? I'd rather keep quiet. I
-  8/10 'The blame would be ours - Jose Mourinho warns Real Madrid cannot be e
-  8/10 Transfer rumors, news: Real Madrid plan new contract for Kylian Mbappé
-  ฝากระบบ X หาภาพแทน: Gary Lineker explains why Jose Mourinho’s return to Real Mad
-  ฝากระบบ X หาภาพแทน: Mourinho pulls no punches: "Endrick to Milan? I'd rather kee
-  ฝากระบบ X หาภาพแทน: 'The blame would be ours - Jose Mourinho warns Real Madrid c
-  ฝากระบบ X หาภาพแทน: 'He was a monster': Dani Carvajal recalls Cristiano Ronaldo'
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 8}) ¿Endrick está sentenciado? "Mourinho no le va a da
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.643, 0.707], 'head_cut': False, 'collage': False, 'people_x': [0.177, 0.902], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 8}) ¿Endrick está sentenciado? "Mourinho no le va a da
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [804, 28, 977, 984], 'main_face_x': [0.39, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.75], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 4}) ¿Endrick está sentenciado? "Mourinho no le va a da
-  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.56-0.64)
-  ฝากระบบ X หาภาพแทน: Mourinho sends clear message to Endrick and Alexander-Arnold
+  8/10 Mourinho frustrated by Endrick entourage and says player won't leave
+  8/10 Mourinho ชี้ Valverde คือกัปตันเรอัล มาดริด ถ้าต้องลงเฝ้าเสาก็ลง
+  7/10 Real Madrid 'Make Fresh Decision' On Nico Paz's £80m Man Utd Transfer
+  ฝากระบบ X หาภาพแทน: ‘Best midfielder in the world’ – Mourinho hails Bellingham a
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.85], 'face_bottom': 1.0, 'bottom_clear': False, 'score': 8}) ¿Endrick está sentenciado? "Mourinho no le va a da
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.605, 0.707], 'head_cut': False, 'collage': False, 'people_x': [0.176, 0.898], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 8}) ¿Endrick está sentenciado? "Mourinho no le va a da
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [823, 29, 990, 978], 'main_face_x': [0.4, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.75], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) ¿Endrick está sentenciado? "Mourinho no le va a da
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.56, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.4, 0.87], 'face_bottom': 0.2, 'bottom_clear': True, 'score': 9}) ¿Endrick está sentenciado? "Mourinho no le va a da
+  ฝากระบบ X หาภาพแทน: Mourinho ชี้ Valverde คือกัปตันเรอัล มาดริด ถ้าต้องลงเฝ้าเสา
+  ฝากระบบ X หาภาพแทน: Real Madrid 'Make Fresh Decision' On Nico Paz's £80m Man Utd
   ฝากระบบ X หาภาพแทน: Jose Mourinho picks Ruben Dias as Real Madrid's top defensiv
-  ฝากระบบ X หาภาพแทน: Mourinho’s $94 million veto on Endrick: What is Real Madrid’
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
   ฝากระบบ X หาภาพแทน: มูลค่าตลาดลาลีกาดิ่ง! วินิซิอุส จูเนียร์ ร่วง 20 ล้านยูโร ขณ
+  ฝากระบบ X หาภาพแทน: Transfermarkt เผยเหตุ วินิซิอุส จูเนียร์ มูลค่าลด เหตุข่าวย้
+  ฝากระบบ X หาภาพแทน: Real Madrid dressing room highly admires Ferland Mendy despi
+  ฝากระบบ X หาภาพแทน: Real Madrid set to resume renewal talks for Endrick amid imm
+  ฝากระบบ X หาภาพแทน: Real Madrid make major Kylian Mbappe contract decision
+  ฝากระบบ X หาภาพแทน: Antonio Rudiger set for Real Madrid exit at end of season as
   ฝากระบบ X หาภาพแทน: ราคานักเตือนเรอัล มาดริดอัปเดต: เบลลิงแฮม, กูเลร์ และเอสปี พ
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.19-0.35)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.64-0.78)
-  ฝากระบบ X หาภาพแทน: Mourinho Defends Endrick Amid Questions Over His Real Madrid
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.09, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 6}) Arsenal gifted golden chance to sign Real Madrid s
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.09, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.99], 'face_bottom': 0.93, 'bottom_clear': True, 'score': 6}) Arsenal gifted golden chance to sign Real Madrid s
-  ฝากระบบ X หาภาพแทน: Arsenal gifted golden chance to sign Real Madrid superstar a
-  ฝากระบบ X หาภาพแทน: Instead of Vini Jr: Arsenal Must Sign Real Madrid Star in Ja
-  ฝากระบบ X หาภาพแทน: Mourinho Hints at More Minutes for Brahim Diaz in Copa del R
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.05, 0.48], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.99], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 8}) Mou da la alegría de su vida a Naasei, el niño que
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.09, 0.47], 'head_cut': False, 'collage': True, 'people_x': [0.09, 0.99], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) Mou da la alegría de su vida a Naasei, el niño que
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.96, 'bottom_clear': False, 'score': 6}) Mou da la alegría de su vida a Naasei, el niño que
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: ราอูล อาเซนซิโอ กลับมาซ้อมกับเรอัล มาดริด ทีมไร้ผู้เล่นบาดเจ
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.19-0.34)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.06, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 8}) Arsenal gifted golden chance to sign Real Madrid s
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.06, 0.34], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 6}) Arsenal gifted golden chance to sign Real Madrid s
+ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Marca: ¿Endrick está sentenciado? "Mourinho no le va a dar ni bola"
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[2] Marca: Matteo Moretto desvela las novedades sobre el futuro de Rodrygo y Endrick en el Real Madrid
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → รายงาน: โรดรีโก้ตั้งเอเยนต์ใหม่ หลังเคยคุยต่อสัญญากับมาดริด
-
-[3] Marca: Isidro: "La mayoría de nuestra época jugaría hoy; muchos de hoy no aguantarían aquello"
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+[1] Marca: Matteo Moretto desvela las novedades sobre el futuro de Rodrygo y Endrick en el Real Madrid
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1776921883398517
+  ✓ โพสต์แล้ว id=498481313357999_122213269736769030

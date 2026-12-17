@@ -830,20 +830,21 @@
 "533904023765526|https://www.matichon.co.th/?p=6017442",
 "533904023765526|https://www.thaipost.net/?p=1130275",
 "533904023765526|https://www.matichon.co.th/?p=6017478",
-"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6445864"
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6445864",
+"533904023765526|https://thestandard.co/?p=1290169",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6445976",
+"533904023765526|https://www.matichon.co.th/?p=6017523",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6445931",
+"498481313357999|https://www.marca.com/radio/2026/12/17/matteo-moretto-desvela-novedades-sobre-futuro-rodrygo-endrick-real-madrid.html"
 ],
 "daily": {
 "2026-12-17": {
-"498481313357999": 7,
-"533904023765526": 25
+"498481313357999": 8,
+"533904023765526": 29
 }
 },
 "stories": {
 "533904023765526": {
-"thawee-prachachat-resign": {
-"ts": 1797376781.7275515,
-"title": "‘ทวี’ เปิดใจถอนตัวร่วมรัฐบาล ลั่นไม่ไว้วางใจนายกฯ ปัดประชาชาติแตกหัก"
-},
 "gov-tackle-border-mining-toxic-waste-dec19": {
 "ts": 1797383989.6587696,
 "title": "รัฐบาล เดินเกมรุก 19 ธ.ค. นี้ ถกแม่ทัพภาคที่ 3 ดึงกลไกทหารลุยแก้สารพิษเหมืองชายแดนตั้งแต่ต้นทาง"
@@ -914,18 +915,6 @@
 }
 },
 "498481313357999": {
-"mourinho-asencio-training": {
-"ts": 1797355125.4066055,
-"title": "Asencio rejoins Real Madrid squad in training"
-},
-"avila-mayor-prediction": {
-"ts": 1797358763.070476,
-"title": "El alcalde de Ávila, declarado culé, vaticina una derrota 2-1 del Madrid"
-},
-"mendy-remontada": {
-"ts": 1797362377.202545,
-"title": "La remontada más difícil de Mendy"
-},
 "mourinho-pre-avila-copa": {
 "ts": 1797445146.7226453,
 "title": "Mourinho: \"Quien traiciona al grupo, una cruz, y una cruz pesada\""

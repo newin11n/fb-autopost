@@ -2,97 +2,106 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 16/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: มติชน (502 Server Error: Bad Gateway for url: https://www.matichon.co.th/feed)
+บนเพจวันนี้มีแล้ว 20/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: มติชน (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out. (read timeout=20))
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-[!] ดึงข่าวไม่ได้: ข่าวดราม่า (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2%20OR%20%E0%B9%84%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%A5%20OR%20%E0%B9%81%E0%B8%89%20OR%20%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%87%20OR%20%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thawee-prachachat-resign) ทวี ยันพรรคประชาชาติ ไม่แตก ทุกอย่างจบในที่ประชุม เตรียมลงพื
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: natchanon-cc-petition) “วัส ติงสมิตร” ผ่าปมคดีค่ารักษา 9 แสน “ณัฏฐ์ชนน ศรีก่อเกื้อ”
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) บุกรวบอดีตรองเลขาฯ คุรุสภา คาบ้านพัก คดี ‘เข็มคุรุสดุดีทองคำ
-  รวมเป็นโพสต์เดียว (accuse-former-dir-technical-college-budget): ป.ป.ช.ชี้มูลอดีต ผอ.วิทยาลัยเทคนิค ทุจริตงบปรับปรุ + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (consumer-council-universal-health): DSI ยังไม่เซ็นรับ "มูลนิธิกันฯ" เป็นคดีพิเศษ เผยไม + อีก 3 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 5/10)
-  9/10 ‘ครม.อนุทิน’สูตรใหม่‘ล้างโควตา’ ศึกนอก-ใน วัดใจ ‘เน-หนู’
-  8/10 สว.สำรอง ส่งบัญชีชี้ช่องพยาน ให้ศาลทุจริตแล้ว คดีฟ้องกกต.-บิ๊กภท. ศาลแ
-  7/10 ผบก.ปอศ.เผยบัญชี ‘พิมพิมล’ โยงลูกน้องกันจอมพลัง-หมอปลา ชี้ปมบัญชีม้าต้
-  7/10 ตร.ปส. สกัดจับแก๊งขนยาเสพติด รวบ 2 ผู้ต้องหา ยึดยาบ้า 4 ล้านเม็ด เตรีย
-  7/10 ‘สภาผู้บริโภค’ จี้ขยายเวลาถกร่าง พ.ร.บ.บัตรทอง อีก 30 วัน หวั่นกลุ่มเป
-  ฝากระบบ X หาภาพแทน: ‘ครม.อนุทิน’สูตรใหม่‘ล้างโควตา’ ศึกนอก-ใน วัดใจ ‘เน-หนู’
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.046, 0.985, 0.169], 'main_face_x': [0.419, 0.609], 'head_cut': False, 'collage': False, 'people_x': [0.091, 0.811], 'face_bottom': 0.26, 'bottom_clear': True, 'score': 8}) สว.สำรอง ส่งบัญชีชี้ช่องพยาน ให้ศาลทุจริตแล้ว คดีฟ
-  ฝากระบบ X หาภาพแทน: สว.สำรอง ส่งบัญชีชี้ช่องพยาน ให้ศาลทุจริตแล้ว คดีฟ้องกกต.-บิ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.887, 0.052, 0.985, 0.165], 'main_face_x': [0.582, 0.835], 'head_cut': False, 'collage': True, 'people_x': [0.015, 0.987], 'face_bottom': 0.536, 'bottom_clear': True, 'score': 6}) ผบก.ปอศ.เผยบัญชี ‘พิมพิมล’ โยงลูกน้องกันจอมพลัง-หม
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.25, 0.72], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ผบก.ปอศ.เผยบัญชี ‘พิมพิมล’ โยงลูกน้องกันจอมพลัง-หม
-  ฝากระบบ X หาภาพแทน: ผบก.ปอศ.เผยบัญชี ‘พิมพิมล’ โยงลูกน้องกันจอมพลัง-หมอปลา ชี้ปม
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [[830, 22, 986, 126]], 'main_face_x': [[0.55, 0.77]], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.96], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) ตร.ปส. สกัดจับแก๊งขนยาเสพติด รวบ 2 ผู้ต้องหา ยึดยา
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.95], 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.98], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) ตร.ปส. สกัดจับแก๊งขนยาเสพติด รวบ 2 ผู้ต้องหา ยึดยา
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: TNN (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-8) ฝากขัง หนุ่มป.โท ลูกเขยเหี้ยม ฆ่าอำพรางศพ หมอลิลลี่ เจ้าของค
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) ดีเอสไอ รอชงคดี “กัน จอมพลัง” เป็นคดีพิเศษ หลังสอบพยานเกือบ5
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) DSI ยันยังไม่รับคดี ‘มูลนิธิกันจอมพลัง’ เป็นคดีพิเศษ ชี้ต้อง
+  รวมเป็นโพสต์เดียว (wannor-meet-anutin-prachachat): วันนอร์ ขึ้นตึกไทยคู่ฟ้า พบ 'นายกฯ อนุทิน' คาดหารื + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (technic-director-corruption): ป.ป.ช.ฟัน "ชนินทร์ ปิ่นทอง" อดีต ผอ.วิทยาลัเทคนิคม + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 5/10)
+  9/10 “โรม” ลั่นศึกซักฟอกไม่จบในสภา เตรียม “โรยเกลือ” เอาผิดรัฐมนตรีเอี่ยวทุ
+  9/10 วันนอร์ ขึ้นตึกไทยคู่ฟ้า พบ 'นายกฯ อนุทิน' คาดหารือหลังพรรคประชาชาติ ม
+  8/10 ตร.ค้านประกัน คุมตัวลูกเขยโหด ฆ่าแม่ยายยัดถัง ฝากขังศาลอาญากรุงเทพใต้
+  8/10 ‘ครูตี๋’ จี้ยกระดับตรวจสอบเหมืองทองริมโขง หวั่นปล่อยสารพิษซ้ำเติมวิกฤต
+  8/10 บุกรวบ อดีตรองเลขาฯคุรุสภา อนุมัติเบิกจ่ายมิชอบ กว่า 2 ล้านบาท คดีเข็ม
+  ฝากระบบ X หาภาพแทน: “โรม” ลั่นศึกซักฟอกไม่จบในสภา เตรียม “โรยเกลือ” เอาผิดรัฐมนต
+  ใช้ข่าวเดียวกันจาก เดลินิวส์ แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.05, 0.985, 0.165], 'main_face_x': [0.13, 0.44], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.51], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 6}) เปิดการ์ดแต่งงาน ‘มิ้นต์-ภูผา’ สองสไตล์สองวัน ละมุ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.957, 0.144], 'main_face_x': [0.28, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.068, 1.0], 'face_bottom': 0.548, 'bottom_clear': False, 'score': 6}) ตร.ค้านประกัน คุมตัวลูกเขยโหด ฆ่าแม่ยายยัดถัง ฝากข
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.908, 0.106, 0.99, 0.187], 'main_face_x': [0.771, 0.932], 'head_cut': False, 'collage': True, 'people_x': [0.589, 0.985], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 6}) ‘ครูตี๋’ จี้ยกระดับตรวจสอบเหมืองทองริมโขง หวั่นปล่
+  ฝากระบบ X หาภาพแทน: ‘ครูตี๋’ จี้ยกระดับตรวจสอบเหมืองทองริมโขง หวั่นปล่อยสารพิษซ้
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.957, 0.147], 'main_face_x': [0.41, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 6}) บุกรวบ อดีตรองเลขาฯคุรุสภา อนุมัติเบิกจ่ายมิชอบ กว
+  ฝากระบบ X หาภาพแทน: บุกรวบ อดีตรองเลขาฯคุรุสภา อนุมัติเบิกจ่ายมิชอบ กว่า 2 ล้านบ
+  ฝากระบบ X หาภาพแทน: “ซูการ์โน มะทา” ประกาศลาออกเลขาธิการพรรคประชาชาติ
+  ฝากระบบ X หาภาพแทน: ป.ป.ช.ฟัน "ชนินทร์ ปิ่นทอง" อดีต ผอ.วิทยาลัเทคนิคมีนบุรี กับ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.033, 0.963, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ป.ป.ช.ฟัน อดีตนายกอบต.กมลา ภูเก็ต – 3 ขรก. ออกใบอน
+  ฝากระบบ X หาภาพแทน: ป.ป.ช.ฟัน อดีตนายกอบต.กมลา ภูเก็ต – 3 ขรก. ออกใบอนุญาตก่อสร้
+  ฝากระบบ X หาภาพแทน: "ประชาชาติ" ผนึก "ประชาชน" ทวงความเป็นธรรม "กมลศักดิ์" ตั้งค
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.034, 0.985, 0.134], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สงขลาอีกแล้ว! หญิงยืมเก๋งญาติใช้ กำลังเอาไปคืน ข้า
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สงขลาอีกแล้ว! หญิงยืมเก๋งญาติใช้ กำลังเอาไปคืน ข้า
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สงขลาอีกแล้ว! หญิงยืมเก๋งญาติใช้ กำลังเอาไปคืน ข้า
   ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 57, 0.992, 134], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ป.ป.ช. ชี้มูลอดีตผอ.เทคนิคดัง ทุจริตงบปรับปรุงสอศ.
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.985, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.467, 0.526], 'face_bottom': 0.697, 'bottom_clear': True, 'score': 8}) ป.ป.ช. ฟันอาญา อดีตผอ.เทคนิคชื่อดัง ซอยงบ-ไม่ตั้งก
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.035, 0.957, 0.098], 'main_face_x': [0.165, 0.285], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.99], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 3}) ป.ป.ช. ฟันอาญา อดีตผอ.เทคนิคชื่อดัง ซอยงบ-ไม่ตั้งก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.866, 0.038, 0.963, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.334, 0.776], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ป.ป.ช. ฟันอาญา อดีตผอ.เทคนิคชื่อดัง ซอยงบ-ไม่ตั้งก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.97, 0.1], 'main_face_x': [0.2, 0.33], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.37], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) ป.ป.ช. ฟันอาญา อดีตผอ.เทคนิคชื่อดัง ซอยงบ-ไม่ตั้งก
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.816, 0.039, 0.96, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ป.ป.ช. ฟันอาญา อดีตผอ.เทคนิคชื่อดัง ซอยงบ-ไม่ตั้งก
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.25, 0.61], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 3}) ป.ป.ช. ฟันอาญา อดีตผอ.เทคนิคชื่อดัง ซอยงบ-ไม่ตั้งก
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 4 (สำรอง 0)
 
-[1] ข่าวสด: ตร.ปส. สกัดจับแก๊งขนยาเสพติด รวบ 2 ผู้ต้องหา ยึดยาบ้า 4 ล้านเม็ด เตรียมส่งลูกค้าภาคใต้
-  ✓ ลงสตอรี่แล้ว id=2379203976226823
-  ✓ โพสต์แล้ว id=533904023765526_1024683984043373
+[1] เดลินิวส์: เปิดการ์ดแต่งงาน ‘มิ้นต์-ภูผา’ สองสไตล์สองวัน ละมุนลูกไม้ปักข้อความสู่ธีมคาวบอยเรียบหรู
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[2] ไทยโพสต์: ‘สภาผู้บริโภค’ จี้ขยายเวลาถกร่าง พ.ร.บ.บัตรทอง อีก 30 วัน หวั่นกลุ่มเปราะเข้าไม่ถึง
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ตั้งเวลาโพสต์ 12:30
-  ✓ ลงสตอรี่แล้ว id=2061985084479756
-  ✓ โพสต์แล้ว id=1024684237376681
+[2] มติชน: ตร.ค้านประกัน คุมตัวลูกเขยโหด ฆ่าแม่ยายยัดถัง ฝากขังศาลอาญากรุงเทพใต้
+  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[3] ไทยโพสต์: สกัดขยะพิษ! รีดภาษีขาออก ‘เศษเหล็ก-ทองแดง-อะลูมิเนียม’ เต็มเพดาน50%
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ✓ ลงสตอรี่แล้ว id=3052908965071609
+  ✓ โพสต์แล้ว id=533904023765526_1024723714039400
+
+[4] มติชน: สงขลาอีกแล้ว! หญิงยืมเก๋งญาติใช้ กำลังเอาไปคืน ข้ามทางรถไฟไร้ที่กั้น เจอม้าเหล็กชนยับ เจ็บสาหัส
+  ตั้งเวลาโพสต์ 13:30
+  ✓ ลงสตอรี่แล้ว id=1533722135616032
+  ✓ โพสต์แล้ว id=1024723967372708
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 16/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 6
+บนเพจวันนี้มีแล้ว 18/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~24 โพสต์ → รอบนี้โพสต์ 6
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid rocked by new injury blow: Dean Huijsen out unti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid confirm Dean Huijsen's injury
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) Mourinho: “I am not naive and I know the player who betrays 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho confirms Mbappe rest for Copa del Rey tie
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-34) โรมาโน่: เอ็นดริคอยากไปมิลานจริง แต่ไม่อยากตัดขาดกับเรอัล มา
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Injury ends Real Madrid player's year as Mourinho faces a di
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Injury ends Real Madrid player's year, leaving Mourinho in a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: “I am not naive and I know the player who betrays 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho confirms Mbappe rest for Copa del Rey tie
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) News | Mourinho wary of lower league teams threat ahead of R
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho Hints at More Minutes for Brahim Diaz in Copa del R
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) "An exceptional Real Madrid": Mourinho's plans pave the way 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho: “There are players who will be happy if they play 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Jose Mourinho Announces Team News for Real Madrid's Copa del
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Mourinho WARNS Endrick! Arda Güler €120M | REAL ÁVILA VS REA
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) News | Mourinho wary of lower league teams threat ahead of R
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho warns Real Madrid against complacency ahead of Copa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Jose Mourinho warns the Real Madrid squad ahead of the Copa 
-  รวมเป็นโพสต์เดียว (mourinho-endrick-agent-row): Jose Mourinho Fires Back At Endrick's Agent Amid A + อีก 19 ข่าว
-  รวมเป็นโพสต์เดียว (lineker-mou-real-madrid-return): Gary Lineker explains why Jose Mourinho’s return t + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (endrick-angry-training-mou-comments): Real Madrid: Endrick angry in training after Mouri + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-brahim-diaz-copa): Mourinho: “There are players who will be happy if  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-copa-record-upset): The one cup upset that blemishes Mourinho's remark + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (vinicius-market-value-drop): มูลค่าตลาดลาลีกาดิ่ง! วินิซิอุส จูเนียร์ ร่วง 20 ล + อีก 1 ข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-23) Provincial Court of Madrid dismisses appeal filed by Real Ma
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-23) ศาลมาดริดยกคำร้องเรอัล มาดริด สั่งจ่ายค่าฤชาธรรมเนียม
+  รวมเป็นโพสต์เดียว (mourinho-endrick-agent): Jose Mourinho Fires Back At Endrick's Agent Amid A + อีก 17 ข่าว
+  รวมเป็นโพสต์เดียว (endrick-angry-training): Real Madrid: Endrick angry in training after Mouri + อีก 1 ข่าว
 คัดข่าวตามความน่าสนใจ: ผ่าน 18/60 ข่าว (เกณฑ์ 4/10)
-  10/10 Jose Mourinho Fires Back At Endrick's Agent Amid AC Milan Interest
+  9/10 Jose Mourinho Fires Back At Endrick's Agent Amid AC Milan Interest
   9/10 ‘Best midfielder in the world’ – Mourinho hails Bellingham after PSV r
-  9/10 Gary Lineker explains why Jose Mourinho’s return to Real Madrid could 
-  9/10 Real Madrid: Endrick angry in training after Mourinho's press conferen
   8/10 Transfer: Mourinho blocks two Real Madrid players from leaving in Janu
+  8/10 Mourinho ชี้ Valverde คือกัปตันเรอัล มาดริด ถ้าต้องลงเฝ้าเสาก็ลง
+  8/10 Gary Lineker explains why Jose Mourinho’s return to Real Madrid could 
   ฝากระบบ X หาภาพแทน: Jose Mourinho Fires Back At Endrick's Agent Amid AC Milan In
   ฝากระบบ X หาภาพแทน: ‘Best midfielder in the world’ – Mourinho hails Bellingham a
-  ฝากระบบ X หาภาพแทน: Gary Lineker explains why Jose Mourinho’s return to Real Mad
-  ฝากระบบ X หาภาพแทน: Real Madrid: Endrick angry in training after Mourinho's pres
   ฝากระบบ X หาภาพแทน: Transfer: Mourinho blocks two Real Madrid players from leavi
   ฝากระบบ X หาภาพแทน: Mourinho ชี้ Valverde คือกัปตันเรอัล มาดริด ถ้าต้องลงเฝ้าเสา
-  ฝากระบบ X หาภาพแทน: Mourinho: “There are players who will be happy if they play 
-  ฝากระบบ X หาภาพแทน: โรมาโน่: เอ็นดริคอยากไปมิลานจริง แต่ไม่อยากตัดขาดกับเรอัล มา
-  ฝากระบบ X หาภาพแทน: Transfer news LIVE: Real Madrid to open Kylian Mbappé talks 
-  ฝากระบบ X หาภาพแทน: "An exceptional Real Madrid": Mourinho's plans pave the way 
-  ฝากระบบ X หาภาพแทน: Mourinho turns to his "failed" plan to get past Osasuna
-  ฝากระบบ X หาภาพแทน: Real Madrid vs Real Ávila Box Score - December 17, 2026 - Th
+  ฝากระบบ X หาภาพแทน: Gary Lineker explains why Jose Mourinho’s return to Real Mad
+  ฝากระบบ X หาภาพแทน: Real Madrid: Endrick angry in training after Mourinho's pres
+  ฝากระบบ X หาภาพแทน: Mourinho: “The most difficult thing is keeping players happy
   ฝากระบบ X หาภาพแทน: Bayern Munich puts Lennart Karl up for sale for 60 million e
-  ฝากระบบ X หาภาพแทน: ราอูล อาเซนซิโอ กลับมาซ้อมกับเรอัล มาดริด ทีมไร้ผู้เล่นบาดเจ
-  ฝากระบบ X หาภาพแทน: From Zaragoza to Avila: how Flick and Mourinho's Copa del Re
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.203, 0.99, 0.282], 'main_face_x': [0.231, 0.407], 'head_cut': False, 'collage': False, 'people_x': [0.103, 0.603], 'face_bottom': 0.472, 'bottom_clear': True, 'score': 6}) "Siempre que hemos pedido ayuda al Real Madrid, no
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [225, 444], 'head_cut': False, 'collage': False, 'people_x': [103, 601], 'face_bottom': 482, 'bottom_clear': True, 'score': 8}) "Siempre que hemos pedido ayuda al Real Madrid, no
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) "Siempre que hemos pedido ayuda al Real Madrid, no
+  ฝากระบบ X หาภาพแทน: มูลค่าตลาดลาลีกาดิ่ง! วินิซิอุส จูเนียร์ ร่วง 20 ล้านยูโร ขณ
+  ฝากระบบ X หาภาพแทน: Transfermarkt เผยเหตุ วินิซิอุส จูเนียร์ มูลค่าลด เหตุข่าวย้
+  ฝากระบบ X หาภาพแทน: ราคานักเตือนเรอัล มาดริดอัปเดต: เบลลิงแฮม, กูเลร์ และเอสปี พ
+  ฝากระบบ X หาภาพแทน: Yan Diomande impressed Mourinho with one quality: it has bec
 ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 0 (สำรอง 0)

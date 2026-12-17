@@ -802,12 +802,18 @@
 "533904023765526|CBMibkFVX3lxTE5oSW1JU0RtRlY1OG0zU3FNSlhUTUNTY3l1ZDcwWDZPTDZOMno2T2FHV0Y0UlVpd3MwYVlTMjdJT1R2NXl2T040LVlsMGd4S0FHWmhDVHctMHF5WHJDajRPelFwaDZPUFRGM2FVSTVB",
 "533904023765526|https://www.matichon.co.th/?p=6016696",
 "533904023765526|https://www.khaosod.co.th/?p=10505279",
-"533904023765526|https://www.thaipost.net/?p=1129997"
+"533904023765526|https://www.thaipost.net/?p=1129997",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6444796",
+"533904023765526|https://www.thaipost.net/?p=1130023",
+"533904023765526|CBMiV0FVX3lxTFB2WDROZEU3MHJYaDN2WFJXZTlnMTNXaHdpVjIxREZ1X1BXdWxoWE1BbzFramhFZm5JaFRMcTROZ01peld6dXdMQS13SlRSVE9JdnlseTdWNA",
+"533904023765526|https://www.matichon.co.th/?p=6016922",
+"533904023765526|https://www.thaipost.net/?p=1130031",
+"533904023765526|https://www.matichon.co.th/?p=6016923"
 ],
 "daily": {
 "2026-12-17": {
 "498481313357999": 7,
-"533904023765526": 11
+"533904023765526": 13
 }
 },
 "stories": {
@@ -863,6 +869,10 @@
 "dsi-kan-jom-palang": {
 "ts": 1797481227.9825218,
 "title": "อธิบดีดีเอสไอ ยังไม่รับ คดีมูลนิธิ กันจอมพลัง ช่วยสู้ เป็นคดีพิเศษ"
+},
+"scrap-metal-tax-excise": {
+"ts": 1797488382.5355475,
+"title": "สกัดขยะพิษ! รีดภาษีขาออก ‘เศษเหล็ก-ทองแดง-อะลูมิเนียม’ เต็มเพดาน50%"
 }
 },
 "498481313357999": {

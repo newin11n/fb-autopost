@@ -5,65 +5,56 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: ‘We Cannot Be Eliminated by Avila’
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) "Mou se tomó en serio en su primera etapa la Copa y no conte
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Real Madrid: Mourinho Rules Out January Departures, Urges Pa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho recadre l'agent d'Endrick : "Mettre la pression à u
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: “We shouldn’t be knocked out by a team like Real Á
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho Singles Out Endrick's Agent With a Firm Warning
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) What about Vinicius? Mourinho names Real Madrid squad for Co
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho frustrated by Endrick entourage and says player won
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) ‘If Only’—Jose Mourinho Hits Back After Swipe From Endrick’s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho sends clear message to Endrick and Alexander-Arnold
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Jose Mourinho hits back at Endrick's agent and rules out Jan
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Transfer: 'Let's wait until after 31st' - Real Madrid manage
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Naasei, de estar a punto de dejar el fútbol a ser convocado 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid’s defense suffers another blow - Raúl Asencio un
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) ราอูล อาเซนซิโอ เจ็บซ้ำ เรอัล มาดริด เหลือเซ็นเตอร์แบ็กแค่ 3
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Another blow for Mourinho! Real Madrid defender could be sid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Asencio se vuelve a fracturar la tibia
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) "Barefoot, with a mother who sold charcoal": the fairytale s
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Endrick’s Real Madrid exit hopes hit as Mourinho and Sportin
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Estos son los cinco canteranos que Mourinho se ha llevado a 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Real Madrid’s defense suffers another blow - Raúl Asencio un
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) ราอูล อาเซนซิโอ เจ็บซ้ำ เรอัล มาดริด เหลือเซ็นเตอร์แบ็กแค่ 3
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-26) RMC Sport: บาเยิร์น มิวนิค เสนอสัญญาใหม่มูลค่ามหาศาลให้โอลิเ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: ‘We Cannot Be Eliminated by Avila’
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) โรเมโร่: เรอัล มาดริดปฏิเสธข้อเสนอ 80 ล้านยูโรของเอซี มิลานส
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) Asencio se vuelve a fracturar la tibia
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) "Barefoot, with a mother who sold charcoal": the fairytale s
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Real Madrid: Mourinho Rules Out January Departures, Urges Pa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho Makes Bullish Statement As He Weighs In On Whether 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho recadre l'agent d'Endrick : "Mettre la pression à u
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: “We shouldn’t be knocked out by a team like Real Á
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Thiago Pitarch set to start against Real Avila as Mourinho p
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho Singles Out Endrick's Agent With a Firm Warning
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) AC Milan explore three ways to sign struggling Real Madrid f
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Mourinho warns Endrick! Arda Güler €120M | Real Ávila vs Rea
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho warns Endrick! Arda Güler €120M | Real Ávila vs Rea
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho frustrated by Endrick entourage and says player won
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) ‘If Only’—Jose Mourinho Hits Back After Swipe From Endrick’s
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Transfer: Mourinho Rules Out January Exits For Two Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho sends clear message to Endrick and Alexander-Arnold
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho scuppers Milan plan as Endrick accepts his situatio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Jose Mourinho hits back at Endrick's agent and rules out Jan
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) GdS: Why Milan are ‘not giving up’ despite Mourinho’s latest
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) A mad offer for Endrick! Mourinho has the final say
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho’s $94 million veto on Endrick: What is Real Madrid’
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Transfer: 'Let's wait until after 31st' - Real Madrid manage
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) The chance Mourinho's most lethal pupil has been waiting for
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho wary of lower league teams threat ahead of Real Mad
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-25) RMC Sport: บาเยิร์น มิวนิค เสนอสัญญาใหม่มูลค่ามหาศาลให้โอลิเ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) See Real Madrid live with tickets and hotel offers for city 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-25) Real Madrid keen on midfield reinforcements for the summer o
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) ประธานเรอัล อาบีลา หวังเห็นดาวเด่นเรอัล มาดริดครบทีม ชี้เอาช
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El Real Madrid no se fía del Ávila
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El posible once del Real Madrid en Ávila
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Real Ávila vs Real Madrid, 2026 Copa del Rey: Predicted line
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-8) El Real Madrid ya está en Ávila
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El presidente del Real Ávila desvela cuánto dinero supone re
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Ávila - Real Madrid: horario y dónde ver hoy en TV y online 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Real Ávila vs Real Madrid 2026 live stream: Time, TV channel
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) La Copa: ilusión, engorro, escapatoria...
-  รวมเป็นโพสต์เดียว (deschamps-mbappe-ballon-dor): Didier Deschamps Says Kylian Mbappé Deserved 2026  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (vinicius-arsenal-rumor): Arsenal’s disadvantage going into January transfer + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 4/10)
-  7/10 Didier Deschamps Says Kylian Mbappé Deserved 2026 Ballon d'Or Over Kan
-  7/10 Thiago Pitarch set to start against Real Avila as Mourinho plans to ke
-  6/10 Arsenal’s disadvantage going into January transfer window amid Antonio
-  6/10 'People in Avila want to see best': Journalist Pedrerol takes aim at M
-  6/10 Jose Mourinho picks Ruben Dias as Real Madrid's top defensive target a
-  ฝากระบบ X หาภาพแทน: Didier Deschamps Says Kylian Mbappé Deserved 2026 Ballon d'O
-  ฝากระบบ X หาภาพแทน: Thiago Pitarch set to start against Real Avila as Mourinho p
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.32-0.48)
-  ฝากระบบ X หาภาพแทน: 'People in Avila want to see best': Journalist Pedrerol take
-  ฝากระบบ X หาภาพแทน: Jose Mourinho picks Ruben Dias as Real Madrid's top defensiv
-  ฝากระบบ X หาภาพแทน: Real Madrid make major Kylian Mbappe contract decision
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho Defends Endrick Amid Questions Over His Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) "Mou se tomó en serio en su primera etapa la Copa y no conte
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) 'People in Avila want to see best': Journalist Pedrerol take
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) What about Vinicius? Mourinho names Real Madrid squad for Co
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Real Madrid’s likely lineup vs Real Ávila: a never-before-se
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) El posible once del Real Madrid en Ávila
+คัดข่าวตามความน่าสนใจ: ผ่าน 10/60 ข่าว (เกณฑ์ 4/10)
+  7/10 After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fitness Ahead
+  7/10 Jose Mourinho picks Ruben Dias as Real Madrid's top defensive target a
+  6/10 Transfer rumour: Petar Sucic from Inter Milan to Real Madrid
+  6/10 Real Madrid 'Make Fresh Decision' On Nico Paz's £80m Man Utd Transfer
+  5/10 Real Madrid news today: Rodrygo, Endrick, Mourinho and latest updates
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ฝากระบบ X หาภาพแทน: Transfer rumour: Petar Sucic from Inter Milan to Real Madrid
+  ฝากระบบ X หาภาพแทน: Real Madrid 'Make Fresh Decision' On Nico Paz's £80m Man Utd
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.20-0.35)
+ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] talkSPORT: Arsenal’s disadvantage going into January transfer window amid Antonio Nusa and Vinicius Jr links
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1108418712217854
-  ✓ โพสต์แล้ว id=498481313357999_122213297456769030
+[1] Mundo Deportivo: El Real Madrid ya está en Ávila
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → โกปา เดล เรย์ รอบ 32 ทีมยังไม่ใช้ VAR

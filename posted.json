@@ -835,12 +835,23 @@
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6445976",
 "533904023765526|https://www.matichon.co.th/?p=6017523",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6445931",
-"498481313357999|https://www.marca.com/radio/2026/12/17/matteo-moretto-desvela-novedades-sobre-futuro-rodrygo-endrick-real-madrid.html"
+"498481313357999|https://www.marca.com/radio/2026/12/17/matteo-moretto-desvela-novedades-sobre-futuro-rodrygo-endrick-real-madrid.html",
+"533904023765526|https://www.thaipost.net/?p=1130333",
+"533904023765526|https://www.matichon.co.th/?p=6017619",
+"533904023765526|https://www.khaosod.co.th/?p=10505855",
+"498481313357999|Post 4768664 at talkSPORT",
+"498481313357999|https://www.marca.com/radio/2026/12/17/endrick-sentenciado-mourinho-le-dar-bola.html",
+"498481313357999|CBMiwwFBVV95cUxPaEI0RG5mRnlKemwzWHUwTl8xZGkxaEx1ZFNGd2FpRUtQRTFhd2otelREZnZuV1RzUEtzVlVPLTBMb2hFVVg0QXZWaWpwdm1QakVqSG42YU1MenFkYi04OFdNUHhTTlpLVzZONFFoUFFvaXU4b0Q1UDZNUFZNMWtLdzFZRTJweE5PYzg1MHRCM0oxRHBpQWx6RUhQdV9tTUVYVF9KZGxqYjJob2VKR1RYRS1GUTFjOTdMbW9XdnJyTEJaY0E",
+"498481313357999|CBMi0wFBVV95cUxQOUVYSFpHUWNfdF83SGJoZWxTZmZrMjlEQkZYYmt2R2taX080QlR0czZiZ0tfVEc2YUVfWlQ4ZUdRcEtHMWRvem1ZUWtmbHBwNkhkTEoxZC1icHFhTm5RQncybTlqTnhLOWRNczlQQWxKQWNYb2tPLVdnX2ZGY3FNelM4MURIYjlYcjZCWFc4bi01WUdHV3JMYl83NVFIOEdnWk05SkJ2WE9jeHN6NFZ4Mm5OMF9TdVFGLVFrZ0g1bWlZUVlKVjBMRS1nOVpVdTFDcGo0",
+"498481313357999|CBMiyAFBVV95cUxPRldJNndiQ1VpNTZEazhhZm9HQTVaTVRrdUZQWkdXZl9ZaEluTHZlRXgwSndQWlMzNXNfRFpPZzQtaVhKX01FWTFxclNWdHJrb3dPMW8tV2NhWjg4UmJNbWZHTU9aMUhFOTA4SkRYQ0x1RjVZX2VjVTJBekJSUEJJSXdIdGQwS2dmY3lobGdJamhidXJZb1cycHJUeFhkTXhUcnV6TnFneVlGTWg5b1k4MWpoNG4wajJTMHNJOWtibmRGa1BGRmNYRNIBzgFBVV95cUxONWNmTVJ5LWRySS1wamVYNVVBMGpaVjVtSHQwelp1LTRsaHlLNTZvWTNpQUM2T0FlZ05Namx0SGRRXzJKMXZhYzBmSHRDdklqR0tTWkhQN056d0pZUC1ETVJRQlhuc0hSZnBwTWdyYnJPQWhEeDVMbmliZHU3VUtKY0U4bGFnSjlpelh1MDNtWUFqZUdiQUpISzVpVnAyODFoODBTemduX2lTNzlpdi1KZlYzU1Q0ckZrSm5Rd1U5dDd4YjhpQlBXWG96aFh0QQ",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/17/mou-da-alegria-vida-naasei-nino-descargaba-camiones.html",
+"498481313357999|CBMingFBVV95cUxOeHEwcXBkdUJCcWtTWjMxUWlhTEwzZzRLZ0RSRzJMZUg1RTRqVzY4TGJNbEoxbkVjTlpYdlVuc2k5MHU0V083bzgzWEYxTzlVSktWcmhDZVpuZmFJeWpYOHU1Y2hPYjNCSGhUcXhCTlRxQVlueFhxMUlkR2hNUmtXUTRpdWp3blFMclV2NVBjdWZXSkxFYjhyNVNTOF9VZw",
+"498481313357999|CBMiU0FVX3lxTFBsLTFyVjI3c1hfWHJtN21ZbzJnMWpNS0MtbVpoV2h2TUY3bzJKcXZWeGJFZEx6Vk43a0xrTTg1M05SWUpicGYzeUhLcjJZOGdSR2tN"
 ],
 "daily": {
 "2026-12-17": {
-"498481313357999": 8,
-"533904023765526": 29
+"498481313357999": 11,
+"533904023765526": 32
 }
 },
 "stories": {
@@ -930,6 +941,14 @@
 "avila-real-madrid-preview": {
 "ts": 1797477591.5813453,
 "title": "Las grandes ausencias del Real Madrid en Ávila"
+},
+"endrick-milan-rumor": {
+"ts": 1797513870.574882,
+"title": "¿Endrick está sentenciado? \"Mourinho no le va a dar ni bola\""
+},
+"oscar-naasei-story": {
+"ts": 1797513907.3494625,
+"title": "Mou da la alegría de su vida a Naasei, el niño que descargaba camiones"
 }
 }
 }

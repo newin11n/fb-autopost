@@ -5,50 +5,59 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) From facing Man City to playing just 11 minutes: The Real Ma
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Naasei, de estar a punto de dejar el fútbol a ser convocado 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: ‘We Cannot Be Eliminated by Avila’
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) "Mou se tomó en serio en su primera etapa la Copa y no conte
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: “We shouldn’t be knocked out by a team like Real Á
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) "Barefoot, with a mother who sold charcoal": the fairytale s
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Thiago Pitarch set to start against Real Avila as Mourinho p
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) José Mourinho fires warning message to Real Madrid squad
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Thiago Pitarch y Endrick, sentenciados: “Son dos jugadores a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) From facing Man City to playing just 11 minutes: The Real Ma
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho starts Endrick and Thiago Pitarch in Cup tie at Ávi
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Trent in midfield, Endrick at right-wing: Explaining Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho surprise lights up Real Madrid line-up against Avil
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) El once del Real Madrid ante el Ávila: con Vinicius y cambio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Endrick vs Carlos Espí: José Mourinho names Real Madrid’s Ky
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Endrick’s Real Madrid exit hopes hit as Mourinho and Sportin
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Estos son los cinco canteranos que Mourinho se ha llevado a 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho: ‘We Cannot Be Eliminated by Avila’
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) โรเมโร่: เรอัล มาดริดปฏิเสธข้อเสนอ 80 ล้านยูโรของเอซี มิลานส
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho seek ‘killer’ Vini as Real face Rayo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) 10 สโมสรมูลค่าสูงสุดในโลก: แมนเชสเตอร์ ซิตี้ ที่ 1 เรอัล มาด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) Mourinho recadre l'agent d'Endrick : "Mettre la pression à u
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho: “We shouldn’t be knocked out by a team like Real Á
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) "Barefoot, with a mother who sold charcoal": the fairytale s
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho warns Endrick! Arda Güler €120M | Real Ávila vs Rea
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) What about Vinicius? Mourinho names Real Madrid squad for Co
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho frustrated by Endrick entourage and says player won
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Transfer: Mourinho Rules Out January Exits For Two Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho scuppers Milan plan as Endrick accepts his situatio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Fernando Torres lined up to replace Diego Simeone at Atletic
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Jose Mourinho hits back at Endrick's agent and rules out Jan
-  รวมเป็นโพสต์เดียว (mourinho-endrick-agent): Mourinho recadre l'agent d'Endrick : "Mettre la pr + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-avila-lineup): Mourinho starts Endrick and Thiago Pitarch in Cup  + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (asencio-surgery-injury): Real Madrid’s defense suffers another blow - Raúl  + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-january-exits): Real Madrid: Mourinho Rules Out January Departures + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-avila-squad): Mourinho warns Endrick! Arda Güler €120M | Real Áv + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (avila-match-build-up): Una canción de Estopa, la banda sonora del Real Áv + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (avila-madrid-broadcast): Real Ávila - Real Madrid, en directo + อีก 2 ข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Jose Mourinho picks Ruben Dias as Real Madrid's top defensiv
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Real Madrid’s likely lineup vs Real Ávila: a never-before-se
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-pre-avila-copa) "Mou se tomó en serio en su primera etapa la Copa y no conte
 คัดข่าวตามความน่าสนใจ: ผ่าน 18/60 ข่าว (เกณฑ์ 4/10)
-  8/10 Didier Deschamps Says Kylian Mbappé Deserved 2026 Ballon d'Or Over Kan
-  8/10 Mourinho recadre l'agent d'Endrick : "Mettre la pression à un club com
-  7/10 Mourinho starts Endrick and Thiago Pitarch in Cup tie at Ávila
-  7/10 Real Madrid’s defense suffers another blow - Raúl Asencio undergoes su
-  7/10 After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fitness Ahead
-  ฝากระบบ X หาภาพแทน: Mourinho recadre l'agent d'Endrick : "Mettre la pression à u
-  ฝากระบบ X หาภาพแทน: Mourinho starts Endrick and Thiago Pitarch in Cup tie at Ávi
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.49-0.63)
+  8/10 CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey
+  8/10 Why isn’t Kylian Mbappé playing for Real Madrid against Real Ávila in 
+  8/10 After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fitness Ahead
+  8/10 Real Madrid: Mourinho Rules Out January Departures, Urges Patience
+  8/10 ‘If Only’—Jose Mourinho Hits Back After Swipe From Endrick’s Agent
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.76], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa
+  ฝากระบบ X หาภาพแทน: CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey
+  ฝากระบบ X หาภาพแทน: Why isn’t Kylian Mbappé playing for Real Madrid against Real
   ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
   ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho Rules Out January Departures, Urges Pa
-  ฝากระบบ X หาภาพแทน: Transfer: Mourinho Rules Out January Exits For Two Real Madr
-  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.22-0.32)
-  ฝากระบบ X หาภาพแทน: Mourinho blames ref committee for Real Madrid derby defeat
+  ฝากระบบ X หาภาพแทน: ‘If Only’—Jose Mourinho Hits Back After Swipe From Endrick’s
   ฝากระบบ X หาภาพแทน: Mourinho sends clear message to Endrick and Alexander-Arnold
-  ฝากระบบ X หาภาพแทน: Jose Mourinho picks Ruben Dias as Real Madrid's top defensiv
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.48)
-ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 2)
-
-[1] Marca: Asencio se vuelve a fracturar la tibia
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1888607248816599
-  ✓ โพสต์แล้ว id=498481313357999_122213320484769030
+  ฝากระบบ X หาภาพแทน: GdS: Why Milan are ‘not giving up’ despite Mourinho’s latest
+  ฝากระบบ X หาภาพแทน: Mourinho’s $94 million veto on Endrick: What is Real Madrid’
+  ฝากระบบ X หาภาพแทน: Mourinho Wants No More Cup Nightmares: His Stormy Fenerbahçe
+  ฝากระบบ X หาภาพแทน: Real Madrid Seeks Redemption: Mourinho Demands the King's Cu
+  ฝากระบบ X หาภาพแทน: 'People in Avila want to see best': Journalist Pedrerol take
+  ฝากระบบ X หาภาพแทน: Deportivo vs Real Madrid: previous stats | LALIGA EA Sports 
+  ฝากระบบ X หาภาพแทน: RMC Sport: บาเยิร์น มิวนิค เสนอสัญญาใหม่มูลค่ามหาศาลให้โอลิเ
+  ฝากระบบ X หาภาพแทน: Real Madrid news today: Rodrygo, Endrick, Mourinho and lates
+ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)

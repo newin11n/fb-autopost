@@ -5,74 +5,67 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Real Madrid - Mourinho : "Une excellente prestation d’Endric
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Copa del Rey: Mourinho hails Real Madrid after 3-1 win again
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho hails Endrick: "Endrick's display was serious; that
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Cañizares señala a los representantes por el caso Endrick: "
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Juanma Rodríguez lanza un aviso a Endrick: "No puedes echarl
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) In pictures: Cold embrace between Endrick and Mourinho deepe
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick's comments anger Mourinho and leave Real Madrid disa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Romano: ‘A crack in Mourinho’s wall’ – Milan ready to ‘pay w
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick, mejor que el dinero
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star up for auction amid open clash with Mourinh
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick Asks to Play and Mourinho Responds
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick Defies Jose Mourinho, Says "I Want To Leave" Real Ma
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-rumor) Arsenal attacking target Endrick reveals eye-opening decisio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Arsenal attacking target Endrick reveals eye-opening decisio
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Real Madrid’s new Endrick tensions: Exit talk annoys Mourinh
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick pushes for Real Madrid exit as Mourinho stands firm 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-rumor) Arsenal: £108m Vinicius Junior deal tipped to reignite amid 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick eyes January exit from Real Madrid after struggling 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: naasei-debut-avila) Breaking the mould! Ghana star Oscar Naasei cracks Jose Mour
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) ‘Leave and Excel Like Nico Paz’: Football fans blast Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Will he back down? Mbappe behind Mourinho's refusal to sanct
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star Endrick publicly declares: 'I want to leave
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick: “Mourinho is a great coach but I want to leave”
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick drops bombshell as he publicly reveals his desire to
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick speaks out, changing everything in Milan's stand-off
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Endrick speaks out, changing everything in Milan's stand-off
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'I Want to Leave': Endrick Seeks Real Madrid Exit Amid Mouri
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick's agent loses his strongest card against Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'I want to leave' insists Endrick despite Mourinho praise af
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) โรมาโน่ เผย!! เอ็นดริค อยากย้ายออกจากราชันชุดขาว เหตุได้ลงสน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) เอ็นดริก เชื่อว่าจะได้ย้ายจาก เรอัล มาดริด ช่วงมกราคมนี้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star tells Mourinho he wants to leave minutes af
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star tells Jose Mourinho he wants to leave minut
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Brazil striker Endrick wants to leave Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Breaking the mould! Ghana star Oscar Naasei cracks Jose Mour
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Mourinho snub tops the list: three reasons behind Endrick's 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Madrid journalist hits out at Endrick: "Keep quiet, Mourinho
-  รวมเป็นโพสต์เดียว (copa-draw-ce-europa): Jose Mourinho's Real Madrid handed giant-killing t + อีก 5 ข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) เอ็นดริก เชื่อว่าจะได้ย้ายจาก เรอัล มาดริด ช่วงมกราคมนี้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Los 'otros Endrick' que pidieron públicamente salir del Madr
   รวมเป็นโพสต์เดียว (jj-gabriel-real-madrid): Manchester United expected to receive seven-figure + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-ce-europa-connection): Mourinho fue socio del Europa + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 4/10)
-  7/10 Quagliata: "Mbappé es imparable en la 'Play', pero también en la reali
-  7/10 Real Madrid - Mourinho : "Une excellente prestation d’Endrick, un matc
-  7/10 Copa del Rey: Mourinho hails Real Madrid after 3-1 win against Avilla
-  7/10 Mourinho hails Endrick: "Endrick's display was serious; that means a l
-  7/10 Endrick praised by Mourinho after Real Madrid's 3-0 cup win
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.48)
-  ฝากระบบ X หาภาพแทน: Real Madrid - Mourinho : "Une excellente prestation d’Endric
-  ฝากระบบ X หาภาพแทน: Copa del Rey: Mourinho hails Real Madrid after 3-1 win again
-  ฝากระบบ X หาภาพแทน: Mourinho hails Endrick: "Endrick's display was serious; that
-  ฝากระบบ X หาภาพแทน: Endrick praised by Mourinho after Real Madrid's 3-0 cup win
-  ฝากระบบ X หาภาพแทน: Barcelona president takes cheeky dig at Real Madrid and Mour
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.65-0.77)
+  รวมเป็นโพสต์เดียว (copa-del-rey-europa-draw): Jose Mourinho's Real Madrid handed giant-killing t + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-europa-history): José Mourinho and his surprising connection with C + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 4/10)
+  8/10 Real Madrid ‘advancing’ for Man Utd star as ‘amicable’ departure takes
+  8/10 Manchester United expected to receive seven-figure fee for JJ Gabriel 
+  7/10 "Entiendo que Endrick quiera salir del Madrid viendo lo que juega Espí
+  7/10 Dumfries se asoma al muro de Valverde
+  7/10 Jose Mourinho's Real Madrid handed giant-killing trap against CE Europ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.73], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Real Madrid ‘advancing’ for Man Utd star as ‘amica
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.73], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 6}) Real Madrid ‘advancing’ for Man Utd star as ‘amica
+  ฝากระบบ X หาภาพแทน: Real Madrid ‘advancing’ for Man Utd star as ‘amicable’ depar
+  ใช้ข่าวเดียวกันจาก Daily Mail แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.32, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.83], 'face_bottom': 0.73, 'bottom_clear': True, 'score': 9}) Man United wonderkid JJ Gabriel can seal Real Madr
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.66-0.76)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.52)
   ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.14, 0.98], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 7}) El Europa, rival del Real Madrid en los octavos de
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.46, 'bottom_clear': True, 'score': 8}) Real Madrid draw CE Europa in Copa del Rey’s Round
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) Real Madrid draw CE Europa in Copa del Rey’s Round
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 7}) El Europa, rival del Real Madrid en octavos de Cop
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 5}) El Real Madrid, el regalo soñado para un Europa qu
-  ฝากระบบ X หาภาพแทน: Copa del Rey draw: Who’ll face Real Madrid and Barcelona in 
-  ฝากระบบ X หาภาพแทน: Didier Deschamps questions Harry Kane’s Ballon d’Or win as h
-  ฝากระบบ X หาภาพแทน: 'A dream since childhood!' - Academy graduate Angel Carvajal
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.15, 0.98], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 7}) El Europa, rival del Real Madrid en los octavos de
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.17-0.39)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.99], 'face_bottom': 0.86, 'bottom_clear': True, 'score': 8}) El Real Madrid cumple dos años sin títulos
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) Real Madrid draw CE Europa in Copa del Rey’s Round
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) El Europa, rival del Real Madrid en octavos de Cop
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) Así quedan los emparejamientos del sorteo de Copa 
   ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 2)
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 1)
 
-[1] Mundo Deportivo: Quagliata: "Mbappé es imparable en la 'Play', pero también en la realidad"
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1854421672545862
-  ✓ โพสต์แล้ว id=498481313357999_122213446964769030
+[1] Marca: "Entiendo que Endrick quiera salir del Madrid viendo lo que juega Espí"
+  ✓ ลงสตอรี่แล้ว id=2133098887332417
+  ✓ โพสต์แล้ว id=498481313357999_122213451998769030

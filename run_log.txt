@@ -3,43 +3,31 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 29/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-mercenary-russia-debt) สุชาติ ปลื้มข่าวดีจาก ทะเลไทย เต่ามะเฟืองวางไข่รังที่ 3 กำชั
-  รวมเป็นโพสต์เดียว (dsi-extortion-kan-jom-palang): จับได้แล้ว 2 ราย แก๊งแอบอ้าง DSI เรียกเงิน 2 ล้าน  + อีก 14 ข่าว
-  รวมเป็นโพสต์เดียว (mod-colonel-female-corruption): กห.แจง 4 เหตุผล ปมคืนตำแหน่ง พ.อ.หญิง เอี่ยวทุจริต + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 5/10)
-  9/10 ในหลวง-พระราชินี ทรงบำเพ็ญพระราชกุศลพระบรมอัฐิ ‘สมเด็จพระพันปีหลวง’
-  9/10 อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือนลูกทีม อาร์เซนอล ห้
-  8/10 จับได้แล้ว 2 ราย แก๊งแอบอ้าง DSI เรียกเงิน 2 ล้าน อ้างช่วยเคลียร์คดีกั
-  8/10 ตร.รวบแล้ว คนขับรถ ‘ดร.แก้ว’ ปมร่วมกันแจ้งความเท็จใส่ร้าย เลขาฯพระปกเก
-  8/10 ศิริโชค หวัง ณัฏฐ์ชนน พา‘เนวิน’ขึ้นศาล หากหลักฐานเท็จส่อโดน จี้ ป.ป.ช.
-  ฝากระบบ X หาภาพแทน: ในหลวง-พระราชินี ทรงบำเพ็ญพระราชกุศลพระบรมอัฐิ ‘สมเด็จพระพัน
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.812, 19, 0.963, 101], 'main_face_x': [0.33, 0.49], 'head_cut': False, 'collage': True, 'people_x': [0.19, 0.58], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.816, 0.045, 0.963, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.18], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.65], 'face_bottom': 0.16, 'bottom_clear': True, 'score': 3}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.024, 0.963, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.322, 0.662], 'face_bottom': 0.635, 'bottom_clear': True, 'score': 2}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.979, 0.169], 'main_face_x': [0.457, 0.626], 'head_cut': False, 'collage': False, 'people_x': [0.237, 0.784], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 4}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.957, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.906], 'face_bottom': 0.621, 'bottom_clear': True, 'score': 2}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
-  ฝากระบบ X หาภาพแทน: อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือนลูกทีม อา
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.857, 0.041, 0.963, 0.133], 'main_face_x': [0.384, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.298, 0.741], 'face_bottom': 0.288, 'bottom_clear': True, 'score': 7}) จับได้แล้ว 2 ราย แก๊งแอบอ้าง DSI เรียกเงิน 2 ล้าน 
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.038, 0.957, 0.147], 'main_face_x': [0.207, 0.407], 'head_cut': False, 'collage': False, 'people_x': [0.116, 0.963], 'face_bottom': 0.468, 'bottom_clear': True, 'score': 7}) ดีเอสไอ ตั้งกก.สอบแล้ว ปมจนท.รีด 2 ล้านแลกไม่ดำเนิ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.887, 0.046, 0.963, 0.169], 'main_face_x': [0.026, 0.419], 'head_cut': False, 'collage': True, 'people_x': [0.023, 0.951], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) “แมท ภีรนีย์” ร่วมงานแต่ง “มิ้นต์-ภูผา” พร้อมอวยพร
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.99, 0.111], 'main_face_x': [0.603, 0.966], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.999], 'face_bottom': 0.536, 'bottom_clear': True, 'score': 3}) หนุ่มเมาหนัก เป่าเมาพุ่ง 242 มก./เปอร์เซ็นต์ บุกบ้
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.045, 0.99, 0.2], 'main_face_x': [0.725, 0.825], 'head_cut': False, 'collage': True, 'people_x': [0.09, 0.875], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 6}) หนุ่มเมาหนัก เป่าเมาพุ่ง 242 มก./เปอร์เซ็นต์ บุกบ้
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.038, 0.966, 0.165], 'main_face_x': [0.584, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.123, 0.985], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 7}) หนุ่มเมาหนัก เป่าเมาพุ่ง 242 มก./เปอร์เซ็นต์ บุกบ้
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.03, 0.96, 0.13], 'main_face_x': [0.18, 0.32], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.88], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) หนุ่มเมาหนัก เป่าเมาพุ่ง 242 มก./เปอร์เซ็นต์ บุกบ้
-  ฝากระบบ X หาภาพแทน: จับได้แล้ว 2 ราย แก๊งแอบอ้าง DSI เรียกเงิน 2 ล้าน อ้างช่วยเค
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 22 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 5)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 22 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 31/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~58 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~60 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Google News ไทย (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: The Athletic (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: AS English (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
@@ -48,7 +36,9 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
 [!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
   "error": {
     "code": 429,

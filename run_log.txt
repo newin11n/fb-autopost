@@ -2,68 +2,10 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 5/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-bangkok-december) กทม.จมฝุ่น PM 2.5 เกินมาตรฐาน 21 เขต – ลมหนาว มาช้าแต่มาแน่!
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) สิ้นสุดทางเลื่อน! DSI รับคดีพิเศษ "มูลนิธิกัน จอมพลัง" | 18 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) สนธิญา บุก DSI จี้ยุบมูลนิธิ กัน จอมพลัง อายัดบัญชี คาดออกหม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) สนธิญา บุก ดีเอสไอ จี้ยุบ “มูลนิธิกัน จอมพลัง ช่วยสู้” อายัด
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) ดีเอสไอแจงรับคดีพิเศษ มูลนิธิ “กันจอมพลัง” ฐานความผิดคอมพ์ ป
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) ดีเอสไอ เตรียมตั้งคณะ พงส.คดีพิเศษ ยันพบข้อมูลเงินบริจาคช่วย
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) เปิดเหตุผล "เสรีพิศุทธ์" และ 15 กก.บห.เสรีรวมไทย พ้นตำแหน่งย
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) โมโห ตร.ตั้งด่าน อดีตทหารพราน เมาชักปืนยิง 3 นัด โดนข้อหาหนั
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) มช. นำส่งหัวใจดวงแรกจากแพร่สู่สวนดอก วอนหลีกทางขบวนรถต่อชีวิ
-  รวมเป็นโพสต์เดียว (thailand-china-pollution-myanmar): ‘ทูตจีน’ รับปาก ‘ยศชนัน’ ไล่บี้ 5 เหมืองเมียนมา ต้ + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (kan-jom-palang-assistant-dsi): ‘กฤตนัย’ คนสนิท ‘กันจอมพลัง’ ร่ำไห้เปิดใจ หลังควง  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (big-joke-lawsuit-ppcl): บิ๊กโจ๊ก ฟ้องป.ป.ช.ต่อศาลแพ่ง เรียก 20 ล้าน ปมชี้ม + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (local-exam-corruption-mo-interior): นายกฯ ชี้โกงสอบท้องถิ่นเป็น ‘เสนียดจัญไรมหาดไทย’ ส + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (gmmtv-santa-concert-postponed): GMMTV ประกาศเลื่อน JASP.ER TEMPTATION CONCERT เนื่ + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 5/10)
-  9/10 ‘ทูตจีน’ รับปาก ‘ยศชนัน’ ไล่บี้ 5 เหมืองเมียนมา ต้นตอมลพิษข้ามแดน
-  8/10 ‘พี่ศรี’ บุกร้อง บอร์ดประกันสังคม จี้รื้อสอบงบ MA แฉส่งงานไม่ตรง TOR ส
-  8/10 ‘กฤตนัย’ คนสนิท ‘กันจอมพลัง’ ร่ำไห้เปิดใจ หลังควง ‘คณิชา’ แจง DSI ปัดฟ
-  8/10 บิ๊กโจ๊ก ฟ้องป.ป.ช.ต่อศาลแพ่ง เรียก 20 ล้าน ปมชี้มูลทรัพย์สิน สัปดาห์ห
-  8/10 อดีตบิ๊กข่าวกรองสวน ‘เท้ง’ ปมสปายแวร์ ข่าวลับในพรรคไม่ต้องดักฟังก็หาได
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘ทูตจีน’ รับปาก ‘ยศชนัน’ ไล่บี้ 5 เหมืองเมียนมา ต้นตอมลพิษข้
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘พี่ศรี’ บุกร้อง บอร์ดประกันสังคม จี้รื้อสอบงบ MA แฉส่งงานไม
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.887, 0.023, 0.978, 0.076], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) “กฤต” คนใกล้ชิด “กัน จอมพลัง” ร่ำไห้ หอบหลักฐาน แจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘กฤตนัย’ คนสนิท ‘กันจอมพลัง’ ร่ำไห้เปิดใจ หลังควง ‘คณิชา’ แจ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 24/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~33 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Mourinho (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
@@ -77,4 +19,56 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 24/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho’s MASSIVE Rotation! | REAL ÁVILA vs REAL MADRID Pre
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: Endrick's performance meant a lot to me, Vinicius 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: «Small clubs have made history in the Cup»
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: “The team performed well, in the sense of playing 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Naasei, de estar a punto de dejar el fútbol a ser convocado 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) La sonrisa se la dejó en el vestuario
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Thiago Pitarch y Endrick, sentenciados: “Son dos jugadores a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Estos son los cinco canteranos que Mourinho se ha llevado a 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-44) Sorteo ante notario de las entradas para el entrenamiento a 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Una canción de Estopa, la banda sonora del Real Ávila para r
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) What Channel Real Avila vs Real Madrid Live Today? Streaming
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El vídeo del Real Ávila para jugar contra el Real Madrid
+  รวมเป็นโพสต์เดียว (avila-real-madrid-match-report): Mourinho left Mbappé and Bellingham at home, and D + อีก 9 ข่าว
+  รวมเป็นโพสต์เดียว (endrick-mourinho-avila): Copa del Rey: What Mourinho said about Endrick, Vi + อีก 11 ข่าว
+  รวมเป็นโพสต์เดียว (vinicius-mourinho-avila): No rest for Vini! Jose Mourinho explains captain's + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (naasei-carvajal-debut): Naasei y Carvajal debutan con el Madrid + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (carlos-espi-goal-avila): Carlos Espí marcó otro gol importante + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (avila-real-madrid-player-ratings): Real Avila vs Real Madrid Player Ratings: Vinicius + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (avila-real-madrid-lineup): Mourinho starts Endrick and Thiago Pitarch in Cup  + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-copa-draw-comments): Mourinho: “An open draw is better competitively an + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Mourinho left Mbappé and Bellingham at home, and Dumfries’ first Real 
+  8/10 Copa del Rey: What Mourinho said about Endrick, Vinicius after Real Ma
+  8/10 No rest for Vini! Jose Mourinho explains captain's Avila shift ahead o
+  8/10 Feisty Mourinho takes swipe at Man City over 'economical corruption'
+  8/10 Mourinho and the Storm of Doubts Shaking Real Madrid: Rebuilding or Ju
+  ใช้ข่าวเดียวกันจาก Managing Madrid แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Copa del Rey: What Mourinho said about Endrick, Vinicius aft
+  ฝากระบบ X หาภาพแทน: No rest for Vini! Jose Mourinho explains captain's Avila shi
+  ฝากระบบ X หาภาพแทน: Feisty Mourinho takes swipe at Man City over 'economical cor
+  ฝากระบบ X หาภาพแทน: Mourinho and the Storm of Doubts Shaking Real Madrid: Rebuil
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)

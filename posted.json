@@ -945,12 +945,17 @@
 "498481313357999|CBMi1wFBVV95cUxNeWVQXzRSTzdKNXJ6S0ZnUVVyQm9zWGMycWNncFNwbFoxR0JHZE9YVzQxMVVJUVYxNmx5bzRiMUxVZVV6TGJGYUVsbnNKclJMSEp4Tkl4eTlxUFpUZ3dKVWVJSUNXSnRZdlRwdEdsNHBJUFhoLUQya2h5anB1VDl2N2hJVlZsTm5jODI1NUNFN3hrcGpHaVI3aUZrTDJrbDNKY2dwRTZUamxqMzFzdmtFdVl5N2xNRW9hRVR0eUkySzVOVmpZVDZDRENFQmVKXzFzNGlGU2NtOA",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264384/1x1-real-madrid-real-avila.html",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264420/vinicius-gol-celebracion-especial-avila.html",
-"498481313357999|https://www.marca.com/radio/2026/12/17/handicap-real-madrid-copa-rey-podrian-llegar-semifinales-jugar-casa.html"
+"498481313357999|https://www.marca.com/radio/2026/12/17/handicap-real-madrid-copa-rey-podrian-llegar-semifinales-jugar-casa.html",
+"533904023765526|https://www.matichon.co.th/?p=6018530",
+"533904023765526|https://www.matichon.co.th/?p=6018337",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6447982",
+"533904023765526|https://www.thaipost.net/?p=1130863",
+"533904023765526|https://www.thaipost.net/?p=1130889"
 ],
 "daily": {
 "2026-12-18": {
 "498481313357999": 12,
-"533904023765526": 4
+"533904023765526": 9
 }
 },
 "stories": {
@@ -990,6 +995,10 @@
 "suchat-prachinburi-factory-inspect": {
 "ts": 1797520814.5278459,
 "title": "‘สุชาติ’ ส่ง ฉก.ทส.ตรวจเข้ม 3 โรงงานปราจีนฯ พบลอบสร้างเตาหลอม-ถมกากอุตฯ แจ้งความเอาผิด"
+},
+"ts-h-env-prc-cntl": {
+"ts": 1797585875.0954125,
+"title": "ทส.เห็นชอบมติบอร์ดสิ่งแวดล้อม กำหนด ปราจีน-เชียงใหม่-เชียงรายควบคุมมลพิษ"
 }
 },
 "498481313357999": {

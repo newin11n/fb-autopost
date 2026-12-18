@@ -3,72 +3,136 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+[!] ดึงข่าวไม่ได้: Sanook (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: เนชั่นทีวี (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: workpoint TODAY (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ar-arsenic-water-clean) เดินหน้าแก้ปัญหาสารปนเปื้อนลุ่มน้ำกก–สาย ชูวิทยาศาสตร์สร้างค
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) เพจดัง เปิดผลสืบพยาน DSI ยัน เงินบริจาคช่วยชายแดน ถูกนำไปซื้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mukdahan-yaba-1m2) จังหวัดมุกดาหาร แถลงผลจับกุมยาบ้าล็อตใหญ่ 1.2 ล้านเม็ด สกัดข
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) ผกก.สภ.บ้านแฮด เตรียมหารือผู้บังคับบัญชา ครอบครัวหมวดตุ๊ดตู่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) ตร.ชงเลื่อนยศตำรวจบ้านแฮด เป็น พ.ต.ท. ถูกรถทัวร์ชนตายคาด่าน 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-63) กองทุน SML กาฬสินธุ์ ชาวบ้านขอซ่อมโรงสี แต่ได้กล้องวงจรปิด ผ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) เสนอเลื่อนยศ ‘ร.ต.ท.เชษฐา’ เป็น พ.ต.ท. สั่งดูแลเต็มที่ ‘จราจ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-46) พลพีร์ โต้ดรามา! โดนตีเก๊ ป้ายโคราช บ้านเฮา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-46) พลพีร์ มองเหมาะสมแล้ว ป้ายต้อนรับ “ผ่านโคราช บ้านเฮา” ต้องกา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) ‘แมนฯ ซิตี’ ดวล ‘เอฟเวอร์ตัน’ ด้าน ‘หงส์แดง’ ชน ‘พาเลซ’ ตัดเ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-30) รมช.มหาดไทย ชี้แจงดราม่าป้าย โคราช บ้านเฮา สื่อถึงบ้านเรา เห
+  รวมเป็นโพสต์เดียว (anutin-local-exam-corruption): “อนุทิน” ซัดปมโกงสอบท้องถิ่นเป็น “เสนียดจัญไรที่สุ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (yingcheep-complaint-police-bhumjaithai): ‘ยิ่งชีพ’ ดอดร้อง ผบ.ตร. อ้างถูกกลั่นแกล้ง หลัง ‘ท + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 5/10)
+  9/10 “อนุทิน” ซัดปมโกงสอบท้องถิ่นเป็น “เสนียดจัญไรที่สุด” ของกระทรวงมหาดไทย
+  9/10 346 เสียงก็เอาไม่อยู่! ‘ถาวร’ ให้อายุรัฐบาลอนุทินอีกแค่ปีเดียว
+  8/10 ‘ยิ่งชีพ’ ดอดร้อง ผบ.ตร. อ้างถูกกลั่นแกล้ง หลัง ‘ทรงศักดิ์’ ใช้สิทธิแจ
+  8/10 ไม่ใช่ทำลาย อย่าเชื่อคำบิดเบือน หมอวี ชี้ทางรอด 30 บาท ต้องปฏิรูป สปสช
+  8/10 นายกฯ แจงให้ ‘ปกรณ์’ ดูข้อแนะนำประธานศาลฎีกา ยืนยันรัฐบาลไม่กลัวถูกฟ้อ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: “อนุทิน” ซัดปมโกงสอบท้องถิ่นเป็น “เสนียดจัญไรที่สุด” ของกระท
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: 346 เสียงก็เอาไม่อยู่! ‘ถาวร’ ให้อายุรัฐบาลอนุทินอีกแค่ปีเดี
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ‘ยิ่งชีพ’ ดอดร้อง ผบ.ตร. อ้างถูกกลั่นแกล้ง หลัง ‘ทรงศักดิ์’ 
+  ฝากระบบ X หาภาพแทน: ไม่ใช่ทำลาย อย่าเชื่อคำบิดเบือน หมอวี ชี้ทางรอด 30 บาท ต้องป
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: นายกฯ แจงให้ ‘ปกรณ์’ ดูข้อแนะนำประธานศาลฎีกา ยืนยันรัฐบาลไม่
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ‘ไอซ์’ เปิดศึก ‘จุลพันธ์’ ร่ายยาว 7 ข้อ ซัดทุกดอกแล้วบอกอยาก
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ธีระชาติ จี้ จุลพันธ์ สอบจ้าง รปภ.ประกันสังคม ผ่านองค์การทหา
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: นายกฯโต้สั่ง‘ปกรณ์’ดูคำแนะนำประธานศาลฎีกา ไม่เกี่ยวรัฐบาลกลั
+  ฝากระบบ X หาภาพแทน: นายกฯลั่นยังไม่ถึงเวลา ‘ปรับ ครม.’ ขอนั่งประเมินช่วงปีใหม่ ส
+  ฝากระบบ X หาภาพแทน: เศร้า! นักเรียน ม.3 พิมายวิทยาเสียชีวิตแล้ว หลังบาดเจ็บสาหัส
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ‘ธนเดช’ ซัดแรงอุบาทว์! คนยืนเข้าเวรได้ค่าแรง คนบริหารได้โบนั
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 24/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~38 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho’s MASSIVE Rotation! | REAL ÁVILA vs REAL MADRID Pre
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: Endrick's performance meant a lot to me, Vinicius 
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) 'I want to leave' - Real Madrid star drops bombshell on Jose
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Real Madrid’s Endrick: “I want to leave” - What did Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) LaLiga: I want to leave Real Madrid - Endrick dares Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Endrick says he wants to leave Real Madrid, but will Jose Mo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Endrick seeks Real Madrid exit as Mourinho praise fails to e
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Real Madrid forward Endrick says he wants to leave club in J
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Endrick wants Madrid exit despite Mourinho praise
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) Endrick publicly defies Mourinho: 'I want to leave Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) ผลบอล เรอัลมาดริด บุกอัด เรอัล อาบิลา ลิ่ว 16 ทีม โกปา เดล เ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) Real Madrid vs Real Ávila Box Score - December 17, 2026 - Th
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) Real Madrid Beat Ávila 3-1 to Reach Copa del Rey Round of 16
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) Real Madrid’s reserves get the job done in Ávila
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) Ghana U23 defender finally makes Real Madrid debut as Mourin
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: «Small clubs have made history in the Cup»
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: “The team performed well, in the sense of playing 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) Naasei y Carvajal debutan con el Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-15) Carlos Espí marcó otro gol importante
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) Real Avila vs. Real Madrid: Copa del Rey Highlights, Score, 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-12) 1-3: El Madrid pasa de ronda en Ávila con más sufrimiento de
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) Vinicius, gol y celebración especial en Ávila
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-15) Carlos Espí marca para el Real Madrid en Ávila
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Naasei, de estar a punto de dejar el fútbol a ser convocado 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) La sonrisa se la dejó en el vestuario
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Thiago Pitarch y Endrick, sentenciados: “Son dos jugadores a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Estos son los cinco canteranos que Mourinho se ha llevado a 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-44) Sorteo ante notario de las entradas para el entrenamiento a 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Una canción de Estopa, la banda sonora del Real Ávila para r
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) What Channel Real Avila vs Real Madrid Live Today? Streaming
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El vídeo del Real Ávila para jugar contra el Real Madrid
-  รวมเป็นโพสต์เดียว (avila-real-madrid-match-report): Mourinho left Mbappé and Bellingham at home, and D + อีก 9 ข่าว
-  รวมเป็นโพสต์เดียว (endrick-mourinho-avila): Copa del Rey: What Mourinho said about Endrick, Vi + อีก 11 ข่าว
-  รวมเป็นโพสต์เดียว (vinicius-mourinho-avila): No rest for Vini! Jose Mourinho explains captain's + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (naasei-carvajal-debut): Naasei y Carvajal debutan con el Madrid + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (carlos-espi-goal-avila): Carlos Espí marcó otro gol importante + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (avila-real-madrid-player-ratings): Real Avila vs Real Madrid Player Ratings: Vinicius + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (avila-real-madrid-lineup): Mourinho starts Endrick and Thiago Pitarch in Cup  + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-copa-draw-comments): Mourinho: “An open draw is better competitively an + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Mourinho left Mbappé and Bellingham at home, and Dumfries’ first Real 
-  8/10 Copa del Rey: What Mourinho said about Endrick, Vinicius after Real Ma
-  8/10 No rest for Vini! Jose Mourinho explains captain's Avila shift ahead o
-  8/10 Feisty Mourinho takes swipe at Man City over 'economical corruption'
-  8/10 Mourinho and the Storm of Doubts Shaking Real Madrid: Rebuilding or Ju
-  ใช้ข่าวเดียวกันจาก Managing Madrid แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) Why isn’t Kylian Mbappé playing for Real Madrid against Real
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Mourinho’s MASSIVE Rotation! | REAL ÁVILA vs REAL MADRID Pre
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-19) Real Ávila - Real Madrid, en directo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) Mourinho surprise lights up Real Madrid line-up against Avil
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-20) El once del Real Madrid ante el Ávila: con Vinicius y cambio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-22) What Channel Real Avila vs Real Madrid Live Today? Streaming
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-copa-squad-rotation) Real Madrid’s likely lineup vs Real Ávila: a never-before-se
+  รวมเป็นโพสต์เดียว (mourinho-post-avila-endrick-vinicius): Copa del Rey: What Mourinho said about Endrick, Vi + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (player-ratings-avila): Real Avila vs Real Madrid Player Ratings: Vinicius + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-thiago-pitarch): Real Madrid : why Jose Mourinho is making a mistak + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (avila-madrid-preview): Una canción de Estopa, la banda sonora del Real Áv + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 4/10)
+  10/10 Barcelona president takes cheeky dig at Real Madrid and Mourinho over 
+  9/10 Real Madrid’s telling response to Endrick’s transfer bombshell
+  9/10 Copa del Rey: What Mourinho said about Endrick, Vinicius after Real Ma
+  9/10 Roncero responde a Endrick: "Tú no eres nadie para enturbiar una victo
+  9/10 Feisty Mourinho takes swipe at Man City over 'economical corruption'
+  ฝากระบบ X หาภาพแทน: Barcelona president takes cheeky dig at Real Madrid and Mour
+  ฝากระบบ X หาภาพแทน: Real Madrid’s telling response to Endrick’s transfer bombshe
   ฝากระบบ X หาภาพแทน: Copa del Rey: What Mourinho said about Endrick, Vinicius aft
-  ฝากระบบ X หาภาพแทน: No rest for Vini! Jose Mourinho explains captain's Avila shi
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Roncero responde a Endrick: "Tú no eres nadie para enturbiar
   ฝากระบบ X หาภาพแทน: Feisty Mourinho takes swipe at Man City over 'economical cor
-  ฝากระบบ X หาภาพแทน: Mourinho and the Storm of Doubts Shaking Real Madrid: Rebuil
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Olise WANTS Real Madrid! Mourinho TARGETS Rúben Dias!
+  ฝากระบบ X หาภาพแทน: Mourinho: “An open draw is better competitively and could
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: El ‘handicap’ del Real Madrid en la Copa del Rey: “Podrían l
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Mourinho: “The team performed well, in the sense of playing 
+  ฝากระบบ X หาภาพแทน: Real Avila 1-3 Real Madrid: Mourinho gets the response he de
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: La sonrisa se la dejó en el vestuario
   ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)

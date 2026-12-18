@@ -1,16 +1,6 @@
 [
  {
   "page": "windista",
-  "story": "https://www.marca.com/futbol/real-madrid/2026/12/17/sonrisa-dejo-vestuario.html",
-  "score": 7,
-  "title": "La sonrisa se la dejó en el vestuario",
-  "source": "Marca",
-  "link": "https://www.marca.com/futbol/real-madrid/2026/12/17/sonrisa-dejo-vestuario.html",
-  "others": [],
-  "ts": "2026-12-18 16:28"
- },
- {
-  "page": "windista",
   "story": "CBMiuAFBVV95cUxOSC1RTjhoVUhmRElBcmVDdzZwSVNnWmR6Wm10NmE0Vm9KRmo1b2FsTWRBZjdFQXViSjEzbDNVbHM3TVE4dmY4ZWlpZnhhVUtObEQ0ek5TaGVKaUlzWGM2aWJLamZtSDVDVklobkRGMWxrRDJWNVN4NDQyU2hlanJnbWtPdVNJV2VhVFBlck5FNmRVY3NxUFRwdzdNLTdhaktFbkdubTk3VC03RFpRNXROVnk2MlhxbWpG",
   "score": 7,
   "title": "Mourinho surprise lights up Real Madrid line-up against Avila",
@@ -405,5 +395,15 @@
    "Tribuna.com: Real Madrid target €65m Inter midfielder Petar Sucic amid four-club Premier League race"
   ],
   "ts": "2026-12-18 18:23"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.matichon.co.th/?p=6018830",
+  "score": 8,
+  "title": "เศร้า เด็ก ม.3 ถูกเพื่อนทำร้ายในโรงเรียน จนหมดสติ เสียชีวิตแล้ว ครอบครัวตั้งบำเพ็ญกุศลศพ",
+  "source": "มติชน",
+  "link": "https://www.matichon.co.th/region/news_6018830",
+  "others": [],
+  "ts": "2026-12-18 19:21"
  }
 ]

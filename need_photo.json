@@ -1,16 +1,6 @@
 [
  {
   "page": "windista",
-  "story": "mourinho-swipe-man-city",
-  "score": 8,
-  "title": "Feisty Mourinho takes swipe at Man City over 'economical corruption'",
-  "source": "AFP.com",
-  "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZQnlPZDloNUZSM3lSWXp4aTk1ZzNOeGxySTliQlhVYV80QWZ5Uk9JT3pqdHBiUElJZ01HWmdpX0IyZ1RDazljcThkQQ?oc=5",
-  "others": [],
-  "ts": "2026-12-18 18:22"
- },
- {
-  "page": "windista",
   "story": "mbappe-rest-avila",
   "score": 7,
   "title": "Why isn’t Kylian Mbappé playing for Real Madrid against Real Ávila in the Copa del Rey?",
@@ -413,5 +403,20 @@
   "link": "https://www.football365.com/news/man-utd-real-madrid-jj-gabriel-amicable-departure",
   "others": [],
   "ts": "2026-12-19 01:18"
+ },
+ {
+  "page": "windista",
+  "story": "copa-del-rey-draw-round-16",
+  "score": 7,
+  "title": "El Madrid, descontento con el sorteo de Copa",
+  "source": "Marca",
+  "link": "https://www.marca.com/futbol/copa-rey/2026/12/18/madrid-descontento-sorteo-copa.html",
+  "others": [
+   "Mundo Deportivo: El Europa, rival del Real Madrid en los octavos de la Copa",
+   "Marca: Así quedan los emparejamientos del sorteo de Copa del Rey: todos los cruces de octavos de final",
+   "Managing Madrid: Real Madrid draw CE Europa in Copa del Rey’s Round of 16",
+   "Marca: El Europa, rival del Real Madrid en octavos de Copa del Rey"
+  ],
+  "ts": "2026-12-19 03:19"
  }
 ]

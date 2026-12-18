@@ -2,123 +2,55 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 28/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 29/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ar-arsenic-water-clean) ‘ยศชนัน’ กางหลักฐานเหมืองพิษให้ทูตจีนดู ลั่นข้าวปนเปื้อนรัฐพ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-mercenary-russia-debt) กต.เร่งช่วย 35 คนไทยถูกหลอกเป็นทหารรัสเซีย ดับ 1 สูญหาย 1 | 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) นางสาว พ. โต้ถูกจัดฉาก ถูกกล่าวหา รีด ‘นับเงิน’ 2 ล้าน แจงเห
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) ทนายวิฑูรย์ เดือดถูกอ้างชื่อช่วยคดี หลังแก๊งตบทรัพย์รีด 'นับ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) เจ้าของร้านทองนับเงิน ซ้อนแผนจับแก๊งตบทรัพย์ อ้างเป็น DSI รี
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) ‘กิ๊ก’ แจ้งตร.ซ้อนแผนรวบ จนท.ดีเอสไอ-หญิงสาว รวมหัวเรียก 2 ล
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) “ปกรณ์” บอก วันนี้คณะกรรมการเสริมสร้างสันติสุขไม่ได้พิจารณา 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) “เจ๊กิ๊ก” ซ้อนแผนจับแก๊งอ้างเป็นดีเอสไอเรียก 2 ล้าน เคลียร์ค
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) ทนายแจงยื่นหนังสือรอบ 3 ขอทราบเหตุผลตีตกคำร้องนิรโทษฯ ‘ทักษิ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) วิญญัติ แจง ยื่นหนังสือถึง คกก.สร้างเสริมสังคมสันติสุข ขอทรา
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) ตีตกคำร้อง ‘ทักษิณ ชินวัตร’ ขอนิรโทษกรรม ชี้เป็นคดีทุจริตไม่
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) "กัน จอมพลัง" ส่งหลักฐานเพิ่ม DSI "นับเงิน" อ้างถูกเรียก 2 ล
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) อ้างเป็น DSI ตบทรัพย์ เรียก 2 ล้าน เคลียร์คดีมูลนิธิ กัน จอม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) นับเงิน ซ้อนแผนจับ แก๊งตบทรัพย์ อ้างดีเอสไอ รีด 2 ล้าน แลกเค
-คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 5/10)
-  8/10 ตอบโจทย์ - เบื้องลึก "วันนอร์" ลาออก แตกหัก "ประชาชาติ"
-  8/10 หลังศึกอภิปราย "รอยปริพรรคร่วม" โผล่ชัดขึ้น
-  8/10 อรรถสิทธิ์ พานแก้ว | ปิดศึกซักฟอก เปิดศึกโรยเกลือ จับตาไทม์ไลน์คดีเขย่
-  8/10 “วัชระ” แฉไม้ปูพื้นสภาไม่ตรงปก ผุพัง! ใช้ไม้พะยอมแทนตะเคียนทอง ผิดสัญญ
-  7/10 โจรปล้นผิดบ้าน เจออดีตผู้ใหญ่บ้าน นักมวยเก่า ใช้กำปั้น-ลูกถีบ ต่อสู้กั
-  ฝากระบบ X หาภาพแทน: หลังศึกอภิปราย "รอยปริพรรคร่วม" โผล่ชัดขึ้น
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.69, 0.993, 0.165], 'main_face_x': [0.373, 0.598], 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.999], 'face_bottom': 0.612, 'bottom_clear': True, 'score': 6}) อรรถสิทธิ์ พานแก้ว | ปิดศึกซักฟอก เปิดศึกโรยเกลือ 
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: กร่างกลางถนน! หนุ่มเมาซิ่งเก๋งชน ท้าต่อยชาวบ้านกลางถนน | 18 
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 21 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ข่าวสด: โจรปล้นผิดบ้าน เจออดีตผู้ใหญ่บ้าน นักมวยเก่า ใช้กำปั้น-ลูกถีบ ต่อสู้กับปืน สุดท้ายหนีไม่รอด
-  ✓ ลงสตอรี่แล้ว id=1084246901347589
-  ✓ โพสต์แล้ว id=533904023765526_1026143890564049
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-mercenary-russia-debt) สุชาติ ปลื้มข่าวดีจาก ทะเลไทย เต่ามะเฟืองวางไข่รังที่ 3 กำชั
+  รวมเป็นโพสต์เดียว (dsi-extortion-kan-jom-palang): จับได้แล้ว 2 ราย แก๊งแอบอ้าง DSI เรียกเงิน 2 ล้าน  + อีก 14 ข่าว
+  รวมเป็นโพสต์เดียว (mod-colonel-female-corruption): กห.แจง 4 เหตุผล ปมคืนตำแหน่ง พ.อ.หญิง เอี่ยวทุจริต + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 5/10)
+  9/10 ในหลวง-พระราชินี ทรงบำเพ็ญพระราชกุศลพระบรมอัฐิ ‘สมเด็จพระพันปีหลวง’
+  9/10 อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือนลูกทีม อาร์เซนอล ห้
+  8/10 จับได้แล้ว 2 ราย แก๊งแอบอ้าง DSI เรียกเงิน 2 ล้าน อ้างช่วยเคลียร์คดีกั
+  8/10 ตร.รวบแล้ว คนขับรถ ‘ดร.แก้ว’ ปมร่วมกันแจ้งความเท็จใส่ร้าย เลขาฯพระปกเก
+  8/10 ศิริโชค หวัง ณัฏฐ์ชนน พา‘เนวิน’ขึ้นศาล หากหลักฐานเท็จส่อโดน จี้ ป.ป.ช.
+  ฝากระบบ X หาภาพแทน: ในหลวง-พระราชินี ทรงบำเพ็ญพระราชกุศลพระบรมอัฐิ ‘สมเด็จพระพัน
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.812, 19, 0.963, 101], 'main_face_x': [0.33, 0.49], 'head_cut': False, 'collage': True, 'people_x': [0.19, 0.58], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.816, 0.045, 0.963, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.18], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.65], 'face_bottom': 0.16, 'bottom_clear': True, 'score': 3}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.024, 0.963, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.322, 0.662], 'face_bottom': 0.635, 'bottom_clear': True, 'score': 2}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.979, 0.169], 'main_face_x': [0.457, 0.626], 'head_cut': False, 'collage': False, 'people_x': [0.237, 0.784], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 4}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.957, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.906], 'face_bottom': 0.621, 'bottom_clear': True, 'score': 2}) อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือ
+  ฝากระบบ X หาภาพแทน: อาร์เตตา เชื่อ แมนยู จะไม่ตกชั้นในฤดูกาลนี้ – เตือนลูกทีม อา
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.857, 0.041, 0.963, 0.133], 'main_face_x': [0.384, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.298, 0.741], 'face_bottom': 0.288, 'bottom_clear': True, 'score': 7}) จับได้แล้ว 2 ราย แก๊งแอบอ้าง DSI เรียกเงิน 2 ล้าน 
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.038, 0.957, 0.147], 'main_face_x': [0.207, 0.407], 'head_cut': False, 'collage': False, 'people_x': [0.116, 0.963], 'face_bottom': 0.468, 'bottom_clear': True, 'score': 7}) ดีเอสไอ ตั้งกก.สอบแล้ว ปมจนท.รีด 2 ล้านแลกไม่ดำเนิ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.887, 0.046, 0.963, 0.169], 'main_face_x': [0.026, 0.419], 'head_cut': False, 'collage': True, 'people_x': [0.023, 0.951], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) “แมท ภีรนีย์” ร่วมงานแต่ง “มิ้นต์-ภูผา” พร้อมอวยพร
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.99, 0.111], 'main_face_x': [0.603, 0.966], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.999], 'face_bottom': 0.536, 'bottom_clear': True, 'score': 3}) หนุ่มเมาหนัก เป่าเมาพุ่ง 242 มก./เปอร์เซ็นต์ บุกบ้
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.045, 0.99, 0.2], 'main_face_x': [0.725, 0.825], 'head_cut': False, 'collage': True, 'people_x': [0.09, 0.875], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 6}) หนุ่มเมาหนัก เป่าเมาพุ่ง 242 มก./เปอร์เซ็นต์ บุกบ้
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.038, 0.966, 0.165], 'main_face_x': [0.584, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.123, 0.985], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 7}) หนุ่มเมาหนัก เป่าเมาพุ่ง 242 มก./เปอร์เซ็นต์ บุกบ้
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.03, 0.96, 0.13], 'main_face_x': [0.18, 0.32], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.88], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) หนุ่มเมาหนัก เป่าเมาพุ่ง 242 มก./เปอร์เซ็นต์ บุกบ้
+  ฝากระบบ X หาภาพแทน: จับได้แล้ว 2 ราย แก๊งแอบอ้าง DSI เรียกเงิน 2 ล้าน อ้างช่วยเค
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 22 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 30/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~55 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 31/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~58 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
-[!] ดึงข่าวไม่ได้: AS English (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) I want to leave Madrid, Endrick tells Mourinho |
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Arsenal attacking target Endrick reveals eye-opening decisio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid’s new Endrick tensions: Exit talk annoys Mourinh
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick pushes for Real Madrid exit as Mourinho stands firm 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick Defies Jose Mourinho, Says "I Want To Leave" Real Ma
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick eyes January exit from Real Madrid after struggling 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star Endrick publicly declares: 'I want to leave
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick: “Mourinho is a great coach but I want to leave”
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick speaks out, changing everything in Milan's stand-off
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'I Want to Leave': Endrick Seeks Real Madrid Exit Amid Mouri
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick's agent loses his strongest card against Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'I want to leave' insists Endrick despite Mourinho praise af
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) โรมาโน่ เผย!! เอ็นดริค อยากย้ายออกจากราชันชุดขาว เหตุได้ลงสน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Mourinho hails Endrick: "Endrick's display was serious; that
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star tells Mourinho he wants to leave minutes af
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star tells Jose Mourinho he wants to leave minut
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick praised by Mourinho after Real Madrid's 3-0 cup win
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick seeks Real Madrid exit as Mourinho praise fails to e
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick publicly defies Mourinho: 'I want to leave Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Real Madrid - Mourinho : "Une excellente prestation d’Endric
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Copa del Rey: Mourinho hails Real Madrid after 3-1 win again
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) เอ็นดริก เชื่อว่าจะได้ย้ายจาก เรอัล มาดริด ช่วงมกราคมนี้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'Impact is also this!' - Jose Mourinho makes bold Endrick cl
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) No rest for Vini! Jose Mourinho explains captain's Avila shi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: Endrick's performance meant a lot to me, Vinicius 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: «Small clubs have made history in the Cup»
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Real Avila vs. Real Madrid REACTION + Jose Mourinho's commen
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: “The team performed well, in the sense of playing 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Real Avila 1-3 Real Madrid: Mourinho gets the response he de
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: naasei-debut-avila) Breaking the mould! Ghana star Oscar Naasei cracks Jose Mour
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Mourinho snub tops the list: three reasons behind Endrick's 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Madrid journalist hits out at Endrick: "Keep quiet, Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-avila-copa) Mourinho’s MASSIVE Rotation! | REAL ÁVILA vs REAL MADRID Pre
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-rumor) Arsenal: £108m Vinicius Junior deal tipped to reignite amid 
-  รวมเป็นโพสต์เดียว (copa-draw-europa): El Madrid, descontento con el sorteo de Copa + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (europa-socio): Mourinho fue socio del Europa + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 4/10)
-  8/10 El Madrid, descontento con el sorteo de Copa
-  8/10 ‘Leave and Excel Like Nico Paz’: Football fans blast Mourinho, Real Ma
-  8/10 Brazil striker Endrick wants to leave Real Madrid • BCE Football News
-  8/10 Feisty Mourinho takes swipe at Man City over 'economical corruption'
-  7/10 Man United wonderkid JJ Gabriel can seal Real Madrid move next week - 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 3}) El Madrid, descontento con el sorteo de Copa
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.14, 0.98], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) El Europa, rival del Real Madrid en los octavos de
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) Así quedan los emparejamientos del sorteo de Copa 
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) Real Madrid draw CE Europa in Copa del Rey’s Round
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) Real Madrid draw CE Europa in Copa del Rey’s Round
-  ฝากระบบ X หาภาพแทน: El Madrid, descontento con el sorteo de Copa
-  ฝากระบบ X หาภาพแทน: ‘Leave and Excel Like Nico Paz’: Football fans blast Mourinh
-  ฝากระบบ X หาภาพแทน: Brazil striker Endrick wants to leave Real Madrid • BCE Foot
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.21, 0.82], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 9}) Man United wonderkid JJ Gabriel can seal Real Madr
-  ฝากระบบ X หาภาพแทน: Man United wonderkid JJ Gabriel can seal Real Madrid move ne
-  ฝากระบบ X หาภาพแทน: Olise WANTS Real Madrid! Mourinho TARGETS Rúben Dias!
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.51-0.60)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 1.0], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 3}) Los 'otros Endrick' que pidieron públicamente sali
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.02, 0.34], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.98], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 3}) Los 'otros Endrick' que pidieron públicamente sali
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.59)
-  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] Mundo Deportivo: La reacción de un jugador coreano del Real Ávila con Vinicius que se ha vuelto viral
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ✓ ลงสตอรี่แล้ว id=29978974155030750
-  ✓ โพสต์แล้ว id=498481313357999_122213432372769030
-
-[2] Marca: Los 'otros Endrick' que pidieron públicamente salir del Madrid: "Me iré donde me quieran de verdad"
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 0 (สำรอง 0)

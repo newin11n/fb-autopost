@@ -2,131 +2,144 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 16/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 18/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: suchat-prachinburi-factory-inspect) นายกฯ สั่งห้ามย้ายขยะอิเล็กทรอนิกส์ข้ามพื้นที่
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) ‘กันจอมพลัง’ สีหน้าอ่อนล้า! หอบหลักฐานแจง DSI เพิ่ม ยันไม่เค
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: suchat-prachinburi-factory-inspect) ฉก.คพ. ทีม 3 เดินหน้า “ปราจีนบุรีโมเดล” ตรวจโรงงานรีไซเคิล ใ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) คกก.สันติสุข เลื่อนถกคำร้องนิรโทษ ทักษิณ เหตุขอชี้แจงเพิ่ม ป
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-bangkok-december) เปิดปฏิบัติการดัดแปรสภาพอากาศสลายฝุ่น PM 2.5 กรุงเทพฯ – ปริม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ts-h-env-prc-cntl) ซินโครตรอนมอบเครื่องฟอกอากาศและระบบวัดฝุ่น PM2.5 ให้เด็กเล็ก
-  รวมเป็นโพสต์เดียว (pattaya-win-scam-chinese-girl): ตามล่าวินพัทยารีดเงิน ‘น้องเต้าหู้’ อินฟลูฯสาวจีน  + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (gypsy-dark-past-story): "ยิปซี" ร่ายยาวดราม่าคลิปเก่า ประสบการณ์เลวร้ายเรื + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 5/10)
-  9/10 นาทีสลด! รถตู้นร.ฝ่าไม้กั้น โดนรถไฟพุ่งชน | Thairath
-  8/10 สงขลา | ยาบ้าทะลักชายแดนใต้ เปิดผลจับกุม 4,276 คดี ผู้ต้องหา 4,370 คน 
-  8/10 พลเมืองดีล็อกตัววุ่น หลานหลอนทำร้ายยาย ฉุนไม่ให้เงินซื้อเม็ดแดง
-  8/10 ‘อ๊ก’ สวน ‘ไอซ์’ 6 คำถามจุกๆ ก่อนถามคนอื่น ลองถามตัวเองหรือยัง?
-  8/10 ประกันสังคม แจงปมจ้าง รปภ. 23,100 บาท ไม่ใช่เงินเดือนสุทธิ ชี้เป็นค่าจ
-  ฝากระบบ X หาภาพแทน: นาทีสลด! รถตู้นร.ฝ่าไม้กั้น โดนรถไฟพุ่งชน | Thairath
-  ฝากระบบ X หาภาพแทน: สงขลา | ยาบ้าทะลักชายแดนใต้ เปิดผลจับกุม 4,276 คดี ผู้ต้องหา
-  ฝากระบบ X หาภาพแทน: พลเมืองดีล็อกตัววุ่น หลานหลอนทำร้ายยาย ฉุนไม่ให้เงินซื้อเม็ด
-  ฝากระบบ X หาภาพแทน: ‘อ๊ก’ สวน ‘ไอซ์’ 6 คำถามจุกๆ ก่อนถามคนอื่น ลองถามตัวเองหรือย
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 55, 984, 128], 'main_face_x': [438, 630], 'head_cut': False, 'collage': False, 'people_x': [342, 746], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 8}) ประกันสังคม แจงปมจ้าง รปภ. 23,100 บาท ไม่ใช่เงินเด
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: อนุทิน กำชับทำงานเชิงรุก ชี้ทุจริตสอบท้องถิ่น เป็นเสนียดจัญไ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.038, 0.98, 0.138], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) กกต. มีมติดำเนินคดี ครีเอเตอร์สร้างคอนเทนต์เท็จ ปม
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.65], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 3}) กกต. มีมติดำเนินคดี ครีเอเตอร์สร้างคอนเทนต์เท็จ ปม
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.033, 0.995, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.324, 0.672], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 4}) กกต. มีมติดำเนินคดี ครีเอเตอร์สร้างคอนเทนต์เท็จ ปม
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.046, 0.991, 0.165], 'main_face_x': [0.461, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.246, 0.785], 'face_bottom': 0.385, 'bottom_clear': True, 'score': 4}) กกต. มีมติดำเนินคดี ครีเอเตอร์สร้างคอนเทนต์เท็จ ปม
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.985, 0.147], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.158, 0.91], 'face_bottom': 0.627, 'bottom_clear': True, 'score': 4}) กกต. มีมติดำเนินคดี ครีเอเตอร์สร้างคอนเทนต์เท็จ ปม
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.912, 0.088], 'main_face_x': [0.373, 0.551], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.702], 'face_bottom': 0.403, 'bottom_clear': True, 'score': 4}) กกต. มีมติดำเนินคดี ครีเอเตอร์สร้างคอนเทนต์เท็จ ปม
-  ฝากระบบ X หาภาพแทน: กกต. มีมติดำเนินคดี ครีเอเตอร์สร้างคอนเทนต์เท็จ ปมผู้สมัครสส
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.04, 0.95, 0.15], 'main_face_x': [0.35, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.74, 'bottom_clear': False, 'score': 6}) ปชน. ลุยฟังเสียงผู้ค้า ตลาดพลาซ่า หาดใหญ่ แห่ค้านค
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.81], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) ‘ปกรณ์’ เผยคำแนะนำประธานศาลฎีกาตรงนโยบายรัฐบาล จ่อ
-  ฝากระบบ X หาภาพแทน: ‘ปกรณ์’ เผยคำแนะนำประธานศาลฎีกาตรงนโยบายรัฐบาล จ่อหารือกรอบฟ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.045, 0.963, 0.165], 'main_face_x': [0.285, 0.515], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.95], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 6}) ตามล่าวินพัทยารีดเงิน ‘น้องเต้าหู้’ อินฟลูฯสาวจีน 
-  ฝากระบบ X หาภาพแทน: ตามล่าวินพัทยารีดเงิน ‘น้องเต้าหู้’ อินฟลูฯสาวจีน ใช้บริการไ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-mercenary-russia-debt) ‘สีหศักดิ์’ เผยคนไทยถูกหลอก-ชักชวนเป็นทหารในรัสเซีย 35 คน เส
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) ‘กัน จอมพลัง’ ยื่นเอกสารเพิ่มดีเอสไอ โวของสร้างชายแดนมีอยู่จ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-mercenary-russia-debt) ยอดพุ่ง 35 คนไทยถูกหลอก-ชักชวนไปรบรัสเซีย ตาย 1 สูญหาย 1 เร่
+คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 5/10)
+  9/10 ‘ยศชนัน’จี้ฑูตจีนสแกนด่วน 5เหมืองรัฐฉาน ลงพื้นที่เชียงรายลั่นรับซื้อข้
+  9/10 ศาลประชาชนจังหวัดฮาติญทั้งสองระดับสามารถพิจารณาและตัดสินคดีทุกประเภทได
+  8/10 เฉลิมพงศ์ จวก ผู้ว่าฯภูเก็ต อยู่มา 8 เดือนผลงานไม่ประจักษ์ แนะ ‘นายกฯ’
+  8/10 ชาวเน็ตหูผึ่ง! 'อ.ตฤณห์' โพสต์ปริศนา ผู้เสียหายเตรียมแจ้งความร็อกเกอร์
+  8/10 ชาวไร่ข้าวโพดจี้รัฐตอบ 5 ข้อ ปมเปิดนำเข้า GMO 1 ล้านตัน หวั่นปนเปื้อนก
+  ฝากระบบ X หาภาพแทน: ศาลประชาชนจังหวัดฮาติญทั้งสองระดับสามารถพิจารณาและตัดสินคดีท
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.046, 0.984, 0.116], 'main_face_x': [0.395, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.113, 0.785], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 6}) เฉลิมพงศ์ จวก ผู้ว่าฯภูเก็ต อยู่มา 8 เดือนผลงานไม่
+  ฝากระบบ X หาภาพแทน: เฉลิมพงศ์ จวก ผู้ว่าฯภูเก็ต อยู่มา 8 เดือนผลงานไม่ประจักษ์ แ
+  ฝากระบบ X หาภาพแทน: ชาวเน็ตหูผึ่ง! 'อ.ตฤณห์' โพสต์ปริศนา ผู้เสียหายเตรียมแจ้งควา
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.956, 0.147], 'main_face_x': [0.704, 0.948], 'head_cut': False, 'collage': True, 'people_x': [0.498, 1.0], 'face_bottom': 0.353, 'bottom_clear': True, 'score': 7}) ชาวไร่ข้าวโพดจี้รัฐตอบ 5 ข้อ ปมเปิดนำเข้า GMO 1 ล้
+  ฝากระบบ X หาภาพแทน: ชาวไร่ข้าวโพดจี้รัฐตอบ 5 ข้อ ปมเปิดนำเข้า GMO 1 ล้านตัน หวั่
+  ฝากระบบ X หาภาพแทน: ดราม่าแก้ พ.ร.บ.บัตรทอง หมอห่วงโรงพยาบาลขาดสภาพคล่อง ภาคประช
+  ฝากระบบ X หาภาพแทน: ธนเดช แฉ กลาโหม ดึง พ.อ.หญิง ผู้ต้องหาคดีทุจริตยา รพ.ทหารผ่า
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.41, 0.957, 0.111], 'main_face_x': [0.28, 0.47], 'head_cut': False, 'collage': False, 'people_x': [0.197, 0.902], 'face_bottom': 0.444, 'bottom_clear': False, 'score': 8}) ปชป.จี้รบ.ตั้ง ‘บอร์ดสารพิษแห่งชาติ’ หลังพบข้าวปรา
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.48, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.76], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) ปชป.จี้รบ.ตั้ง ‘บอร์ดสารพิษแห่งชาติ’ หลังพบข้าวปรา
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.902, 0.038, 0.963, 0.183], 'main_face_x': [0.198, 0.264], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.812], 'face_bottom': 0.252, 'bottom_clear': True, 'score': 8}) แคนาดาปิดดีลเอฟทีเออินเดีย พร้อมให้คำมั่นลงทุน 8 ล
+  ฝากระบบ X หาภาพแทน: แคนาดาปิดดีลเอฟทีเออินเดีย พร้อมให้คำมั่นลงทุน 8 ล้านล้านบาท
+  ฝากระบบ X หาภาพแทน: “ดร.ตฤณห์” โพสต์แฉ พรุ่งนี้ 3 ผู้เสียหาย เตรียมแจ้งความ “ร็อ
+  ฝากระบบ X หาภาพแทน: สหรัฐฯ คุมส่งออกชิป AI ฉุดหุ้นไทยเสี่ยงร่วง-DELTA วูบ 7.3 หม
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.895, 0.067, 0.985, 0.151], 'main_face_x': [0.421, 0.658], 'head_cut': False, 'collage': False, 'people_x': [0.222, 0.854], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 8}) กต.เร่งช่วย 827 คนไทย เผยเมียนมาอนุญาตให้คุยผ่านโท
+  ฝากระบบ X หาภาพแทน: กต.เร่งช่วย 827 คนไทย เผยเมียนมาอนุญาตให้คุยผ่านโทรศัพท์ 21 
+  ฝากระบบ X หาภาพแทน: "ปกรณ์" เผยคำแนะนำ "ประธานศาลฎีกา" ปัดเป็นสัญญาณเตือนรัฐบาล 
+  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read ti)
+  ฝากระบบ X หาภาพแทน: กต. ประสานเมียนมาเร่งสอบ-คัดกรอง 827 คนไทยในเรือนจำ ขอส่งเหย
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [841, 35, 988, 171], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ผัวเมียดับคาบ้านพัก แปะจดหมายน้อย ไม่ได้ทำร้ายฝ่าย
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.041, 0.985, 0.165], 'main_face_x': [0.125, 0.339], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.73], 'face_bottom': 0.449, 'bottom_clear': False, 'score': 6}) เตือนภัย พระปลอม ก่อเหตุทั่วอีสาน หลอกจัดงานกฐินเง
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.48, 0.69], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 3}) เตือนภัย พระปลอม ก่อเหตุทั่วอีสาน หลอกจัดงานกฐินเง
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) เตือนภัย พระปลอม ก่อเหตุทั่วอีสาน หลอกจัดงานกฐินเง
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) เตือนภัย พระปลอม ก่อเหตุทั่วอีสาน หลอกจัดงานกฐินเง
+  ใช้ภาพอื่นในข่าว (ภาพที่ 5) แทนภาพหลัก
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 4 (สำรอง 0)
 
-[1] มติชน: ประกันสังคม แจงปมจ้าง รปภ. 23,100 บาท ไม่ใช่เงินเดือนสุทธิ ชี้เป็นค่าจ้างเหมารวมต้นทุน
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=2250508062533957
-  ✓ โพสต์แล้ว id=533904023765526_1025941230584315
+[1] ไทยโพสต์: ‘ยศชนัน’จี้ฑูตจีนสแกนด่วน 5เหมืองรัฐฉาน ลงพื้นที่เชียงรายลั่นรับซื้อข้าวปนเปื้อนไปทำลาย ยันดันปัญหาขึ้นเวที ยูเอ็น โออีซีดี เวิลดิ์แบงก์
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✓ ลงสตอรี่แล้ว id=2265179397738044
+  ✓ โพสต์แล้ว id=533904023765526_1025982737246831
 
-[2] มติชน: ปชน. ลุยฟังเสียงผู้ค้า ตลาดพลาซ่า หาดใหญ่ แห่ค้านค่าเหยียบแผ่นดิน หวั่นนทท.มาเลย์หาย
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"Aaq3MSqIAKcBi_A2JJuPV5)
-  ตั้งเวลาโพสต์ 17:32
-  ✓ ลงสตอรี่แล้ว id=1555267603098497
-  ✓ โพสต์แล้ว id=533904023765526_1025942427250862
+[2] มติชน: ปชป.จี้รบ.ตั้ง ‘บอร์ดสารพิษแห่งชาติ’ หลังพบข้าวปราจีนฯ ปนเปื้อนแคดเมียมเกินมาตรฐาน
+  ตั้งเวลาโพสต์ 18:30
+  ✓ ลงสตอรี่แล้ว id=1733169241708145
+  ✓ โพสต์แล้ว id=1025983010580137
+
+[3] ข่าวสด: สลด รถบรรทุกมัน เฉี่ยวชน รถคอนเทนเนอร์ พลิกคว่ำ คนขับกระเด็นถูกทับเสียชีวิตคาที่
+  ตั้งเวลาโพสต์ 18:45
+  ✓ ลงสตอรี่แล้ว id=1858555055195432
+  ✓ โพสต์แล้ว id=1025984913913280
+
+[4] มติชน: เตือนภัย พระปลอม ก่อเหตุทั่วอีสาน หลอกจัดงานกฐินเงินล้าน ก่อนชิ่งหนีพร้อมขโมยรถแม่ชี
+  ตั้งเวลาโพสต์ 18:59
+  ✓ ลงสตอรี่แล้ว id=2199441744297728
+  ✓ โพสต์แล้ว id=1025985143913257
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 30/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~45 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick: Mourinho is an excellent coach, but I want to leave
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick: “Mourinho is a great coach but I want to leave”
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star Endrick publicly declares: 'I want to leave
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Copa del Rey: Mourinho hails Real Madrid after 3-1 win again
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'I Want to Leave': Endrick Seeks Real Madrid Exit Amid Mouri
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'I want to leave' insists Endrick despite Jose Mourinho prai
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star tells Mourinho he wants to leave minutes af
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) LaLiga: I want to leave Real Madrid - Endrick dares Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick publicly defies Mourinho: 'I want to leave Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Los 'otros Endrick' que pidieron públicamente salir del Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick speaks out, changing everything in Milan's stand-off
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Copa del Rey: Mourinho hails Real Madrid after 3-1 win again
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) โรมาโน่ เผย!! เอ็นดริค อยากย้ายออกจากราชันชุดขาว เหตุได้ลงสน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Mourinho snub tops the list: three reasons behind Endrick's 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) เอ็นดริก เชื่อว่าจะได้ย้ายจาก เรอัล มาดริด ช่วงมกราคมนี้
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho hails Endrick: "Endrick's display was serious; that
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star tells Jose Mourinho he wants to leave minut
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Copa del Rey: What Mourinho said about Endrick, Vinicius aft
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) 'Impact is also this!' - Jose Mourinho makes bold Endrick cl
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) No rest for Vini! Jose Mourinho explains captain's Avila shi
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick seeks Real Madrid exit as Mourinho praise fails to e
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) LaLiga: I want to leave Real Madrid - Endrick dares Mourinho
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: Endrick's performance meant a lot to me, Vinicius 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: «Small clubs have made history in the Cup»
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick publicly defies Mourinho: 'I want to leave Real Madr
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Real Avila vs. Real Madrid REACTION + Jose Mourinho's commen
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: “An open draw is better competitively and could
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: “The team performed well, in the sense of playing 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Mourinho frustrated by Endrick entourage and says player won
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Real Avila 1-3 Real Madrid: Mourinho gets the response he de
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-goal-avila) La reacción de un jugador coreano del Real Ávila con Viniciu
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Los 'otros Endrick' que pidieron públicamente salir del Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick speaks out, changing everything in Milan's stand-off
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick's agent loses his strongest card against Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) โรมาโน่ เผย!! เอ็นดริค อยากย้ายออกจากราชันชุดขาว เหตุได้ลงสน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Mourinho snub tops the list: three reasons behind Endrick's 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) เอ็นดริก เชื่อว่าจะได้ย้ายจาก เรอัล มาดริด ช่วงมกราคมนี้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Brazil striker Endrick wants to leave Real Madrid • BCE Foot
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: naasei-debut-avila) 'A dream since childhood!' - Academy graduate Angel Carvajal
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick seeks Real Madrid exit as Mourinho praise fails to e
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: “An open draw is better competitively and could
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-avila-copa) Mourinho surprise lights up Real Madrid line-up against Avil
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: player-ratings-avila-madrid) CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Naasei, de estar a punto de dejar el fútbol a ser convocado 
-คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 4/10)
-  8/10 El Real Madrid sigue firme: Endrick no se va
-  8/10 'A dream since childhood!' - Academy graduate Angel Carvajal reveals M
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Mourinho frustrated by Endrick entourage and says player won
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-avila-copa) José Mourinho leaves Mbappé and six starters out of Ávila-Re
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-avila-copa) Mourinho’s MASSIVE Rotation! | REAL ÁVILA vs REAL MADRID Pre
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: player-ratings-avila-madrid) Real Madrid’s likely lineup vs Real Ávila: a never-before-se
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-avila-copa) Estos son los cinco canteranos que Mourinho se ha llevado a 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: avila-real-madrid-preview) El Real Madrid ya está en Ávila
+  รวมเป็นโพสต์เดียว (deschamps-mbappe-ballondor): Didier Deschamps questions Harry Kane’s Ballon d’O + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (thiago-pitarch-madrid): Real Madrid : why Jose Mourinho is making a mistak + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (petar-sucic-madrid-rumor): Transfer rumour: Petar Sucic from Inter Milan to R + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 4/10)
+  8/10 Didier Deschamps questions Harry Kane’s Ballon d’Or win as he backs Ky
+  8/10 Barcelona president takes cheeky dig at Real Madrid and Mourinho over 
   8/10 Olise WANTS Real Madrid! Mourinho TARGETS Rúben Dias!
-  8/10 Real Avila 1-3 Real Madrid: Mourinho gets the response he demanded
-  8/10 Sorteo ante notario de las entradas para el entrenamiento a puerta abi
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.59-0.68)
-  ฝากระบบ X หาภาพแทน: 'A dream since childhood!' - Academy graduate Angel Carvajal
-  ฝากระบบ X หาภาพแทน: Real Avila 1-3 Real Madrid: Mourinho gets the response he de
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 6}) Sorteo ante notario de las entradas para el entren
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.07, 0.92], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.75, 'bottom_clear': True, 'score': 8}) Thiago Pitarch y Endrick, sentenciados: “Son dos j
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.91], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.95], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 6}) Thiago Pitarch y Endrick, sentenciados: “Son dos j
-  ฝากระบบ X หาภาพแทน: Thiago Pitarch y Endrick, sentenciados: “Son dos jugadores a
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.23, 0.32], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.98], 'face_bottom': 0.15, 'bottom_clear': True, 'score': 8}) Estos son los cinco canteranos que Mourinho se ha 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.50-0.58)
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.62)
-  ฝากระบบ X หาภาพแทน: Real Madrid’s likely lineup vs Real Ávila: a never-before-se
+  8/10 Feisty Mourinho takes swipe at Man City over 'economical corruption'
+  7/10 Real Madrid : why Jose Mourinho is making a mistake with Thiago Pitarc
+  ฝากระบบ X หาภาพแทน: Didier Deschamps questions Harry Kane’s Ballon d’Or win as h
+  ฝากระบบ X หาภาพแทน: Barcelona president takes cheeky dig at Real Madrid and Mour
+  ฝากระบบ X หาภาพแทน: Olise WANTS Real Madrid! Mourinho TARGETS Rúben Dias!
+  ฝากระบบ X หาภาพแทน: Feisty Mourinho takes swipe at Man City over 'economical cor
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.509, 0.902], 'head_cut': False, 'collage': True, 'people_x': [0.035, 0.999], 'face_bottom': 0.725, 'bottom_clear': True, 'score': 6}) Thiago Pitarch y Endrick, sentenciados: “Son dos j
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: El Real Madrid ya está en Ávila
-  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Why isn’t Kylian Mbappé playing for Real Madrid against Real
+  ฝากระบบ X หาภาพแทน: Transfer rumour: Petar Sucic from Inter Milan to Real Madrid
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.33-0.41)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.98], 'face_bottom': 0.14, 'bottom_clear': False, 'score': 4}) La sonrisa se la dejó en el vestuario
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.99], 'face_bottom': 0.18, 'bottom_clear': False, 'score': 4}) La sonrisa se la dejó en el vestuario
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.42-0.54)
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.06, 0.1], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) El vídeo del Real Ávila para jugar contra el Real 
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] Mundo Deportivo: El Real Madrid sigue firme: Endrick no se va
+[1] AS: Portería a cero, la misión casi imposible del Depor ante el Real Madrid
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚪️ เอ็นดริกเปิดใจหลังเกมอาบีลา: “ผมอยากย้ายทีม ผมอยากลงเล่น”
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚪ นัดต่อไป: เรอัล มาดริดเยือนเดปอร์ติโบ ส่งท้ายปี 2026
 
-[2] Mundo Deportivo: Endrick se 'saltó' al Real Madrid en Ávila
+[2] Mundo Deportivo: Una canción de Estopa, la banda sonora del Real Ávila para recibir al Real Madrid
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚪ บรรยากาศหลังเกมที่อาบีลา
-
-[3] Mundo Deportivo: El once del Real Madrid ante el Ávila: con Vinicius y cambios de posiciones
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ ลงสตอรี่แล้ว id=3504781049702293
-  ✓ โพสต์แล้ว id=498481313357999_122213408018769030
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🔥 เริ่มแล้ว! เรอัล อาบีล่า vs เรอัล มาดริด

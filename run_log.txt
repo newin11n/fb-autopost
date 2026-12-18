@@ -3,98 +3,110 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-bangkok-december) คนกรุงอ่วม! ฝุ่น PM2.5 กระทบสุขภาพ 21 เขต เปิด 12 อันดับสูงส
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: suchat-prachinburi-factory-inspect) “รมว.ทส.“ สั่งการชุดเฉพาะกิจปราจีนบุรี ชุดที่ 4 ลงพื้นที่ตรว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-58) กรมอุตุฯ เตือน 29 จังหวัดฝนตก กทม.โดนด้วย เหนือ-อีสานหนาว ฝุ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-58) “เหนือ-อีสานตอนบน” ยังคงมีอากาศเย็นถึงหนาวกับมีหมอกในตอนเช้า
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) ผ่ากฎหมาย พ.ร.บ.สร้างเสริมสังคมสันติสุขฯ ทำไมคำร้องนิรโทษฯ ‘
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-bangkok-december) “เหนือ-อีสานตอนบน” ยังคงมีอากาศเย็นถึงหนาวกับมีหมอกในตอนเช้า
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-bangkok-december) เหนือ-อีสาน เช้าอากาศเย็นลง รับมือลมหนาวระลอกใหม่ 20-24 ธ.ค.
-  รวมเป็นโพสต์เดียว (no-reading-football-youth): ฝ่ายค้านตีแผ่ประโยชน์ทับซ้อน เอื้อทุจริต ปรนเปรอผู + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (cold-weather-dec20): ประกาศอุตุฯ ฉบับ 4 เปิดพื้นที่หนาว 20-24 ธ.ค. อุณห + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (weather-rain-cold-dec): อุตุฯ เตือนฝนฟ้าคะนอง 32 จังหวัด ‘เหนือ-อีสาน’ อาก + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (carabao-cup-semis-draw): แมนซิตี้ชนเอฟเวอร์ตัน ลิเวอร์พูลปะทะพาเลซ รอบตัดเช + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (brighton-europa-conference): ไบรตันลิ่วสู่รอบ 16 ทีมยูฟ่า คอนเฟอเรนซ์ ลีก หลังเ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (kimmich-stalker-bayern): หนุ่มเพี้ยนปีนเสาไฟสนามซ้อมเสือใต้ร้องขอพบคิมมิช ( + อีก 1 ข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) ดราม่าหาแสง? ชมคลิปไลฟ์ "กันจอมพลัง" ดับไฟรถหรู | 18 ธ.ค. 69
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-59) เตรียมรับลมหนาวระลอกใหม่! 20-24 ธ.ค. 69 ไทยตอนบนอากาศเย็นลง-
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-59) กรมอุตุฯ ประกาศ ฉ.4 อีสานอุณหภูมิลดลง 4-6 องศาฯ 20-24 ธ.ค.
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-59) ประกาศอุตุฯ ฉบับ 4 เปิดพื้นที่หนาว 20-24 ธ.ค. อุณหภูมิลด 6 อ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-59) ประกาศฉบับ 4 เตือนมวลอากาศเย็นกำลังแรงระลอกใหม่ 20-24 ธ.ค.นี
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-59) กรมอุตุฯ ประกาศฉบับที่ 4 เตือน ลมหนาวรอบใหม่ อุณหภูมิลดฮวบ 5
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) รถรับส่งนักเรียนชนเก๋งกลางแยก ก่อนเสียหลักพลิกคว่ำลงข้างทาง 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-40) เปิดนาทีระทึก! รถไฟชนรถเก๋งสนั่นพังยับ คนขับผู้หญิงเจ็บหนัก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) สลด! นักศึกษาสาววัย 20 ปี ถูกฆ่าโหด โดนกระหน่ำตีศีรษะหลายแผล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-29) ชาวเน็ตเสียงแตก! ผู้ปกครองจวกครูยืนเวรติดมือถือ ไม่รับไหว้ลู
 คัดข่าวตามความน่าสนใจ: ผ่าน 7/60 ข่าว (เกณฑ์ 5/10)
-  10/10 ขนลุกเลย! จัดหนักปลาซิวปลาสร้อย! โกงสอบท้องถิ่น 5,925 ราย จ่อโดนทั้งแพ
-  9/10 ฝ่ายค้านตีแผ่ประโยชน์ทับซ้อน เอื้อทุจริต ปรนเปรอผู้มีพระคุณ วันที่ 2 ข
-  8/10 วันนอร์ ย้ำยังอยู่ปช. ลั่น 3 ส.ส.สนับสนุนรัฐบาล ‘ทวี’ปัดประชาชาติแตก
-  7/10 ศึกชิงเก้าอี้ ก.ตร. เดือด! ‘บิ๊กอู๊ด’ มือปราบผู้พันตึ๋ง ลงสนามแล้ว
-  7/10 มาแล้วพรรคสีส้มผสมน้ำเงิน! ราชกิจจาฯ ประกาศชื่อ ‘พลังไทย’ ชูสถาบัน-คนร
-  ฝากระบบ X หาภาพแทน: ขนลุกเลย! จัดหนักปลาซิวปลาสร้อย! โกงสอบท้องถิ่น 5,925 ราย จ่
-  ฝากระบบ X หาภาพแทน: ฝ่ายค้านตีแผ่ประโยชน์ทับซ้อน เอื้อทุจริต ปรนเปรอผู้มีพระคุณ 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.37, 0.99, 0.69], 'main_face_x': [0.41, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.97], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 7}) วันนอร์ ย้ำยังอยู่ปช. ลั่น 3 ส.ส.สนับสนุนรัฐบาล ‘ท
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ศึกชิงเก้าอี้ ก.ตร. เดือด! ‘บิ๊กอู๊ด’ มือปราบผู้พันตึ๋ง ลงสน
+  9/10 ชาวบ้านอัดคลิปแฉ! โรงงานขยะชักจูงให้ชุมชนยอมรับ อ้างนโยบายรัฐ–คำสั่งรั
+  9/10 ‘ดร.สนธิ’ แนะการฟื้นฟูดินที่ปนเปื้อนขยะอิเล็กทรอนิกส์ เตือนพื้นที่ปราจ
+  8/10 21 ธ.ค.จุดเปลี่ยนคดีฮั้ว สว.? “อนุทิน-เนวิน-กกต.” ลุ้นคำสั่งศาล!
+  8/10 “พิชาย” ซัดปรับ ครม. จ่ายบิลหลังโหวต 57 เสียงกล้าธรรม แลกเก้าอี้ต่ออาย
+  6/10 คนร้ายขี่จยย. ยิงตร.จราจรโคราช 3 นัด คาด่านตรวจกลางดึก เจ็บสาหัส เร่งล
+  ฝากระบบ X หาภาพแทน: ชาวบ้านอัดคลิปแฉ! โรงงานขยะชักจูงให้ชุมชนยอมรับ อ้างนโยบายรั
+  ฝากระบบ X หาภาพแทน: 21 ธ.ค.จุดเปลี่ยนคดีฮั้ว สว.? “อนุทิน-เนวิน-กกต.” ลุ้นคำสั่ง
+  ฝากระบบ X หาภาพแทน: “พิชาย” ซัดปรับ ครม. จ่ายบิลหลังโหวต 57 เสียงกล้าธรรม แลกเก้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.99, 0.155], 'main_face_x': [0.32, 0.44], 'head_cut': False, 'collage': False, 'people_x': [0.201, 0.925], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 6}) คนร้ายขี่จยย. ยิงตร.จราจรโคราช 3 นัด คาด่านตรวจกลา
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: มาแล้วพรรคสีส้มผสมน้ำเงิน! ราชกิจจาฯ ประกาศชื่อ ‘พลังไทย’ ชู
-  ฝากระบบ X หาภาพแทน: “Meta” ผนึกกำลัง “สตช.-กสทช.” ตัดวงจรเครือข่ายสแกมเมอร์ในเมี
-ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] มติชน: วันนอร์ ย้ำยังอยู่ปช. ลั่น 3 ส.ส.สนับสนุนรัฐบาล ‘ทวี’ปัดประชาชาติแตก
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวอื่นๆ บนไมโครโฟน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[1] ไทยโพสต์: ‘ดร.สนธิ’ แนะการฟื้นฟูดินที่ปนเปื้อนขยะอิเล็กทรอนิกส์ เตือนพื้นที่ปราจีนฯ ต้องได้มาตรฐาน
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ✓ ลงสตอรี่แล้ว id=1042609508901370
+  ✓ โพสต์แล้ว id=533904023765526_1025587597286345
+
+[2] ข่าวสด: คนร้ายบุกรัวยิง ตำรวจ กลางด่านตรวจ บาดเจ็บสาหัส ก่อนซิ่งจยย.หนี
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 18/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 2
+ควรมีถึงตอนนี้ ~23 โพสต์ → รอบนี้โพสต์ 5
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: Endrick's performance meant a lot to me, Vinicius 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: «Small clubs have made history in the Cup»
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Mourinho Blocks Endrick Move to AC Milan Despite 94 Million 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho Backs Endrick as Mbappe Replacement at Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: “The team performed well, in the sense of playing 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) "Barefoot, with a mother who sold charcoal": the fairytale s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) GdS: Why Milan are ‘not giving up’ despite Mourinho’s latest
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Naasei, de estar a punto de dejar el fútbol a ser convocado 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: huijsen-injury) Real Madrid injury, suspension list and return dates vs. Dep
-  รวมเป็นโพสต์เดียว (endrick-transfer-mou): Endrick seeks Real Madrid exit as Mourinho praise  + อีก 10 ข่าว
-  รวมเป็นโพสต์เดียว (real-avila-madrid-match-report): Real Avila 1-3 Real Madrid: Mourinho gets the resp + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (carlos-espi-goal): Carlos Espí marcó otro gol importante + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (avila-madrid-player-ratings): Real Avila vs Real Madrid Player Ratings: Vinicius + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (avila-madrid-lineup): Mourinho starts Endrick and Thiago Pitarch in Cup  + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (mbappe-rest-avila): Why isn’t Kylian Mbappé playing for Real Madrid ag + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Endrick seeks Real Madrid exit as Mourinho praise fails to ease frustr
-  9/10 Real Avila 1-3 Real Madrid: Mourinho gets the response he demanded
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Fernando Torres lined up to replace Diego Simeone at Atletic
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) El vídeo del Real Ávila para jugar contra el Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  รวมเป็นโพสต์เดียว (real-madrid-avila-match-report): Real Madrid Beat Ávila 3-1 to Reach Copa del Rey R + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (endrick-transfer-saga): Endrick says he wants to leave Real Madrid, but wi + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-endrick-january-stance): Mourinho frustrated by Endrick entourage and says  + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (naasei-debut-avila): Naasei y Carvajal debutan con el Madrid + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (carlos-espi-goal-avila): Carlos Espí marcó otro gol importante + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (avila-madrid-player-ratings): Real Avila vs Real Madrid Player Ratings: Vinicius + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (avila-madrid-lineup): Thiago Pitarch y Endrick, sentenciados: “Son dos j + อีก 4 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 4/10)
+  10/10 Real Madrid Beat Ávila 3-1 to Reach Copa del Rey Round of 16
+  9/10 Endrick says he wants to leave Real Madrid, but will Jose Mourinho let
+  9/10 Mourinho frustrated by Endrick entourage and says player won't leave
+  8/10 Mourinho Backs Endrick as Mbappe Replacement at Real Madrid
   8/10 Naasei y Carvajal debutan con el Madrid
-  8/10 Carlos Espí marcó otro gol importante
-  8/10 Real Avila vs Real Madrid Player Ratings: Vinicius and Endrick Lead th
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.505, 0.912], 'head_cut': False, 'collage': True, 'people_x': [0.038, 0.912], 'face_bottom': 0.814, 'bottom_clear': True, 'score': 8}) Thiago Pitarch y Endrick, sentenciados: “Son dos j
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.02, 0.91], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.91], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 6}) Thiago Pitarch y Endrick, sentenciados: “Son dos j
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Real Madrid Beat Ávila 3-1 to Reach Copa del Rey Round of 16
+  ใช้ข่าวเดียวกันจาก Managing Madrid แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Mourinho frustrated by Endrick entourage and says player won
+  ฝากระบบ X หาภาพแทน: Mourinho Backs Endrick as Mbappe Replacement at Real Madrid
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.48)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Carlos Espí marcó otro gol importante
   ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Naasei y Carvajal debutan con el Madrid
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.53-0.63)
-  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.33-0.46)
-  ใช้ภาพจากข่าวเดียวกันของ Marca แทน
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.44-0.63)
   ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Marca: Carlos Espí marcó otro gol importante
-  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🔥 เริ่มแล้ว! เรอัล อาบีล่า vs เรอัล มาดริด
-
-[2] Marca: El uno a uno del Real Madrid frente al Ávila: comentarios y valoraciones
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[3] Mundo Deportivo: El once del Real Madrid ante el Ávila: con Vinicius y cambios de posiciones
+[1] Mundo Deportivo: Naasei y Carvajal debutan con el Madrid
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)

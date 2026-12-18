@@ -2,94 +2,124 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 22/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: PPTV (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่อง 3 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Sanook (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Thai PBS (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: TNN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เนชั่นทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: workpoint TODAY (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: กรุงเทพธุรกิจ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abangkokbiznews.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่องวัน31 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: แนวหน้า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวการเมือง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%99%20OR%20%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A2%20OR%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%20OR%20%E0%B8%AA%E0%B8%AA.%20%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%20OR%20%E0%B8%8B%E0%B8%B1%E0%B8%94%20OR%20%E0%B8%AA%E0%B8%A7%E0%B8%99%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวดราม่า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2%20OR%20%E0%B9%84%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%A5%20OR%20%E0%B9%81%E0%B8%89%20OR%20%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%87%20OR%20%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวคดีดัง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B8%E0%B8%A1%20OR%20%E0%B8%A8%E0%B8%B2%E0%B8%A5%20OR%20%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%AA%E0%B9%84%E0%B8%AD%20OR%20%E0%B8%9F%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%20OR%20%E0%B8%97%E0%B8%B8%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-mercenary-russia-debt) ‘จุลพันธ์’ เผยตั้งทีมเฉพาะกิจสอบปมแรงงานไทยถูกหลอกไปรัสเซีย 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) ยศชนัน ลงแม่สายถกเกษตรกรกว่า 500 คน วางแผนรับมือนาปรังเขตสีแ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-mercenary-russia-debt) เยี่ยมญาติ 2 แรงงานบุรีรัมย์ หวังเงินเดือน 8 หมื่นเป็นทหารรั
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) ‘ยศชนัน’ ลุยแม่สาย ถก 500 เกษตรกร วางแผนรับมือนาปรังเขตสีแดง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: pm25-bangkok-december) ประกาศกรมอุตุฯ อัปเดต ‘ลมหนาวกำลังแรง’ เหนือ-อีสานเย็นยะเยือ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) เปิดสาระ หนังสือขอชี้แจง ทักษิณ ยื่นต่อ คกก.สันติสุข ยกคดีหุ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) ‘กัน จอมพลัง’ ยื่นเอกสารเพิ่มดีเอสไอ โวของสร้างชายแดนมีอยู่จ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) “ยิ่งชีพ” ร้อง ผบ.ตร. ชี้ “ทรงศักดิ์” ฟ้องหมิ่นที่บึงกาฬ ใช้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ts-h-env-prc-cntl) เชียงใหม่ เห็นชอบร่างประกาศกำหนดพื้นที่เทศบาลนครเชียงใหม่เป็
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) พระปลอม ตีสนิทเจ้าอาวาส-แม่ชี หลอกเชิดรถเบนซ์แล้วหนี แถมทิ้ง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) กมธ.ความมั่นคงฯ เตือน ‘กลุ่มคนสร้างตัว’ ระวังซ้ำรอยถูกจับในเ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-15) ศรีสมภพ เทียบชัด 2 เลือกตั้ง ฐานเสียงประชาชาติ เจอกลุ่มอิทธิ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-15) ปชช. 3 จังหวัดใต้ รอมอบดอกไม้ ให้กำลังใจ วันนอร์-ซูการ์โน สน
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 5/10)
-  9/10 ทัวร์ลงยับ! วินฯ พัทยาฟันค่าโดยสารอินฟลูฯ จีน ไม่ถึงกิโล เรียก 250 บาท
-  9/10 งานเข้า วินพัทยา เรียกค่าโดยสาร อินฟลูฯจีน 250 บาท ระยะทางไม่ถึง 300 เ
-  8/10 เศร้า เด็ก ม.3 ถูกเพื่อนทำร้ายในโรงเรียน จนหมดสติ เสียชีวิตแล้ว ครอบคร
-  8/10 ‘จุลพันธ์’ รับ 3 ข้อเสนอแรงงาน ดันขึ้นค่าจ้างเป็นธรรม-ศึกษาโครงสร้างเง
-  8/10 ส.ส.ปชน. จวก ผู้ว่าฯภูเก็ต อยู่มา 8 เดือนผลงานไม่ประจักษ์ แนะ ‘นายกฯ’ 
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.08, 0.16, 0.2], 'main_face_x': [0.35, 0.55], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.95], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) ทัวร์ลงยับ! วินฯ พัทยาฟันค่าโดยสารอินฟลูฯ จีน ไม่ถ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+บนเพจวันนี้มีแล้ว 25/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) อ้างเป็น DSI ตบทรัพย์ เรียก 2 ล้าน เคลียร์คดีมูลนิธิ กัน จอม
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ar-arsenic-water-clean) ‘ยศชนัน’ กางหลักฐานเหมืองพิษให้ทูตจีนดู ลั่นข้าวปนเปื้อนรัฐพ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) "กัน จอมพลัง" ส่งหลักฐานเพิ่ม DSI "นับเงิน" อ้างถูกเรียก 2 ล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: dsi-kan-jom-palang) นับเงิน ซ้อนแผนจับ แก๊งตบทรัพย์ อ้างดีเอสไอ รีด 2 ล้าน แลกเค
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ar-arsenic-water-clean) สุชาติ มอบ คพ. ร่วม อว. เดินหน้าแก้ปัญหามลพิษทางน้ำข้ามแดน ป
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) ทนายแจงยื่นหนังสือรอบ 3 ขอทราบเหตุผลตีตกคำร้องนิรโทษฯ ‘ทักษิ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-amnesty-rejected-dec17) วิญญัติ แจง ยื่นหนังสือถึง คกก.สร้างเสริมสังคมสันติสุข ขอทรา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-mercenary-russia-debt) "สีหศักดิ์" เผยมีคนไทยอย่างน้อย 35 ราย ถูกชักชวนหรือถูกหลอกเ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thai-mercenary-russia-debt) เร่งช่วยกลับบ้าน แรงงานไทยไปเป็นทหารรัสเซีย 16 คน เสียชีวิตแ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-43) ราคาน้ำมันพรุ่งนี้ 19 ธ.ค. 69 ราคาน้ำมันแก๊สโซฮอล์ ดีเซล ปั๊
+คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 5/10)
+  9/10 Sushiro สาขาเชียงใหม่ อัปเดตผลตรวจ ผ่านเกณฑ์สาธารณสุขแล้ว ลั่นยกระดับค
+  8/10 ตอบโจทย์ - เบื้องลึก "วันนอร์" ลาออก แตกหัก "ประชาชาติ"
+  8/10 อรรถสิทธิ์ พานแก้ว | ปิดศึกซักฟอก เปิดศึกโรยเกลือ จับตาไทม์ไลน์คดีเขย่
+  8/10 เสรีพิศุทธ์ คัมแบ๊ก หน.เสรีรวมไทย หลังราชกิจจา เผยประกาศพ้นยกชุด ตั้งใ
+  8/10 "อนุทิน" ซัดโกงสอบท้องถิ่นเสนียดจัญไร ต้องทำบุญล้างซวย สั่งผู้บริหารลง
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 80, 950, 160], 'main_face_x': [0.0, 1.0], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': False, 'score': 6}) Sushiro สาขาเชียงใหม่ อัปเดตผลตรวจ ผ่านเกณฑ์สาธารณ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.1, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.85], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) Sushiro สาขาเชียงใหม่ อัปเดตผลตรวจ ผ่านเกณฑ์สาธารณ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.743, 0.898, 0.963, 0.952], 'main_face_x': [0.33, 0.46], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.6], 'face_bottom': 0.37, 'bottom_clear': True, 'score': 8}) Sushiro สาขาเชียงใหม่ อัปเดตผลตรวจ ผ่านเกณฑ์สาธารณ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.74, 0.9, 0.96, 0.96], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) Sushiro สาขาเชียงใหม่ อัปเดตผลตรวจ ผ่านเกณฑ์สาธารณ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.74, 0.89, 0.96, 0.95], 'main_face_x': [0.15, 0.26], 'head_cut': False, 'collage': True, 'people_x': [0.08, 0.89], 'face_bottom': 0.82, 'bottom_clear': True, 'score': 8}) Sushiro สาขาเชียงใหม่ อัปเดตผลตรวจ ผ่านเกณฑ์สาธารณ
+  ฝากระบบ X หาภาพแทน: Sushiro สาขาเชียงใหม่ อัปเดตผลตรวจ ผ่านเกณฑ์สาธารณสุขแล้ว ลั
+  ฝากระบบ X หาภาพแทน: ตอบโจทย์ - เบื้องลึก "วันนอร์" ลาออก แตกหัก "ประชาชาติ"
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.046, 0.995, 0.169], 'main_face_x': [0.377, 0.605], 'head_cut': False, 'collage': False, 'people_x': [0.198, 1.0], 'face_bottom': 0.605, 'bottom_clear': True, 'score': 4}) อรรถสิทธิ์ พานแก้ว | ปิดศึกซักฟอก เปิดศึกโรยเกลือ 
+  ฝากระบบ X หาภาพแทน: อรรถสิทธิ์ พานแก้ว | ปิดศึกซักฟอก เปิดศึกโรยเกลือ จับตาไทม์ไ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.841, 0.035, 0.984, 0.126], 'main_face_x': [0.395, 0.601], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.771], 'face_bottom': 0.369, 'bottom_clear': True, 'score': 7}) เสรีพิศุทธ์ คัมแบ๊ก หน.เสรีรวมไทย หลังราชกิจจา เผย
+  ฝากระบบ X หาภาพแทน: เสรีพิศุทธ์ คัมแบ๊ก หน.เสรีรวมไทย หลังราชกิจจา เผยประกาศพ้นย
+  ฝากระบบ X หาภาพแทน: "อนุทิน" ซัดโกงสอบท้องถิ่นเสนียดจัญไร ต้องทำบุญล้างซวย สั่งผ
+  ฝากระบบ X หาภาพแทน: นายกฯซัด โกงสอบท้องถิ่น เรื่องแดงเพราะฝีแตก ซัดคนโลภเป็นเสนี
+  ฝากระบบ X หาภาพแทน: กระชากคอเดือด! ไรเดอร์ปะทะแท็กซี่ หวิดวางมวยกลางกรุง
+  ฝากระบบ X หาภาพแทน: “วัชระ” แฉไม้ปูพื้นสภาไม่ตรงปก ผุพัง! ใช้ไม้พะยอมแทนตะเคียนท
+  ฝากระบบ X หาภาพแทน: ทองร่วง-ดอลลาร์พุ่ง ฉุดบาทอ่อนสุดรอบ 20 เดือน ปิดตลาด 34.20 
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.041, 0.916, 0.096], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เศร้า เด็ก ม.3 ถูกเพื่อนทำร้ายในโรงเรียน จนหมดสติ 
-  ฝากระบบ X หาภาพแทน: เศร้า เด็ก ม.3 ถูกเพื่อนทำร้ายในโรงเรียน จนหมดสติ เสียชีวิตแ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.72, 0.965, 0.135], 'main_face_x': [0.375, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) ‘จุลพันธ์’ รับ 3 ข้อเสนอแรงงาน ดันขึ้นค่าจ้างเป็นธ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.3, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 7}) ‘จุลพันธ์’ รับ 3 ข้อเสนอแรงงาน ดันขึ้นค่าจ้างเป็นธ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.03, 0.98, 0.11], 'main_face_x': [0.37, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.79], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 8}) ส.ส.ปชน. จวก ผู้ว่าฯภูเก็ต อยู่มา 8 เดือนผลงานไม่ป
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.37, 0.957, 0.147], 'main_face_x': [0.706, 0.949], 'head_cut': False, 'collage': True, 'people_x': [0.499, 0.999], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 6}) ชาวไร่ข้าวโพดจี้รัฐตอบ 5 ข้อ ปมเปิดนำเข้า GMO 1 ล้
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.963, 0.169], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.308, 0.666], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สามีปลอมตัว ใส่วิกซุกกิ๊ก ทิ้งลูกวัย 3 เดือนไม่กลั
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.89, 0.33, 0.99, 0.46], 'main_face_x': [0.16, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.03, 1.0], 'face_bottom': 0.77, 'bottom_clear': False, 'score': 2}) สามีปลอมตัว ใส่วิกซุกกิ๊ก ทิ้งลูกวัย 3 เดือนไม่กลั
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 15 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 18 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] ไทยรัฐ: ทัวร์ลงยับ! วินฯ พัทยาฟันค่าโดยสารอินฟลูฯ จีน ไม่ถึงกิโล เรียก 250 บาท แถมขอทิปเพิ่ม
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=4206701272800109
-  ✓ โพสต์แล้ว id=533904023765526_1026035793908192
+[1] เดลินิวส์: ‘วันนอร์-ซูการ์โน’ ลงพื้นที่ชายแดนใต้ชาวบ้านแห่ให้กำลังใจอบอุ่น เจ้าตัวยัน ยังปฏิบัติหน้าที่ปธ.คณะที่ปรึกษานายกฯต่อ
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ✓ ลงสตอรี่แล้ว id=1170853721989482
+  ✓ โพสต์แล้ว id=533904023765526_1026088297236275
 
-[2] ข่าวสด: งานเข้า วินพัทยา เรียกค่าโดยสาร อินฟลูฯจีน 250 บาท ระยะทางไม่ถึง 300 เมตร แถมขอทิปเพิ่ม
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → 🛵 ระยะทางไม่ถึงหนึ่งกิโลเมตรแต่โดนฟันค่าโดยสารไป 250 บาท แถมยังขอทิปเพ
+[2] ข่าวสด: รวบ2หนุ่มเวียดนาม หนีหมายจับตำรวจสากลฮานอย แอบเข้ามาซุกตัวพื้นที่หัวหิน
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ตั้งเวลาโพสต์ 20:30
+  ✓ ลงสตอรี่แล้ว id=2663051007539036
+  ✓ โพสต์แล้ว id=1026088843902887
 
-[3] มติชน: ‘จุลพันธ์’ รับ 3 ข้อเสนอแรงงาน ดันขึ้นค่าจ้างเป็นธรรม-ศึกษาโครงสร้างเงินเดือนเอกชน ยันปี 70 ขึ้นทัน 1 พ.ค.
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"Ay4re1YYXEadplKYD_Navv)
-  ตั้งเวลาโพสต์ 19:33
-  ✓ ลงสตอรี่แล้ว id=1826665511963081
-  ✓ โพสต์แล้ว id=533904023765526_1026036617241443
-
-[4] ข่าวสด: สามีปลอมตัว ใส่วิกซุกกิ๊ก ทิ้งลูกวัย 3 เดือนไม่กลับบ้าน ภรรยาจ้างนักสืบตาม
-  ตั้งเวลาโพสต์ 19:47
-  ✓ ลงสตอรี่แล้ว id=1681489163772980
-  ✓ โพสต์แล้ว id=1026038307241274
+[3] ไทยโพสต์: หนีคุก 25 ปีมาซุกพัทยา! ตม.รวบชาวตุรกีคดีฆ่าคนตายตามหมายแดง
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ตั้งเวลาโพสต์ 20:52
+  ✓ ลงสตอรี่แล้ว id=1962763951799687
+  ✓ โพสต์แล้ว id=1026089247236180
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 30/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~50 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Pundits (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Mourinho (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Leyendas (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 48 (char 47)) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Arsenal attacking target Endrick reveals eye-opening decisio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick pushes for Real Madrid exit as Mourinho stands firm 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick Defies Jose Mourinho, Says "I Want To Leave" Real Ma
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid’s new Endrick tensions: Exit talk annoys Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick eyes January exit from Real Madrid after struggling 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Real Madrid - Mourinho : "Une excellente prestation d’Endric
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star Endrick publicly declares: 'I want to leave
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick: “Mourinho is a great coach but I want to leave”
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick drops bombshell as he publicly reveals his desire to
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Copa del Rey: Mourinho hails Real Madrid after 3-1 win again
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick speaks out, changing everything in Milan's stand-off
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'I Want to Leave': Endrick Seeks Real Madrid Exit Amid Mouri
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick's agent loses his strongest card against Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'I want to leave' insists Endrick despite Jose Mourinho prai
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) โรมาโน่ เผย!! เอ็นดริค อยากย้ายออกจากราชันชุดขาว เหตุได้ลงสน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Mourinho snub tops the list: three reasons behind Endrick's 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) เอ็นดริก เชื่อว่าจะได้ย้ายจาก เรอัล มาดริด ช่วงมกราคมนี้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star tells Mourinho he wants to leave minutes af
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star tells Jose Mourinho he wants to leave minut
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Brazil striker Endrick wants to leave Real Madrid • BCE Foot
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Copa del Rey: What Mourinho said about Endrick, Vinicius aft
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick seeks Real Madrid exit as Mourinho praise fails to e
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) LaLiga: I want to leave Real Madrid - Endrick dares Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: Endrick's performance meant a lot to me, Vinicius 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: «Small clubs have made history in the Cup»
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick publicly defies Mourinho: 'I want to leave Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Real Avila vs. Real Madrid REACTION + Jose Mourinho's commen
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho: “The team performed well, in the sense of playing 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Real Avila 1-3 Real Madrid: Mourinho gets the response he de
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-rumor) Arsenal: £108m Vinicius Junior deal tipped to reignite amid 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: naasei-debut-avila) Breaking the mould! Ghana star Oscar Naasei cracks Jose Mour
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) ‘Leave and Excel Like Nico Paz’: Football fans blast Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Los 'otros Endrick' que pidieron públicamente salir del Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-avila-copa) Mourinho’s MASSIVE Rotation! | REAL ÁVILA vs REAL MADRID Pre
+  รวมเป็นโพสต์เดียว (mourinho-on-endrick-performance): Mourinho hails Endrick: "Endrick's display was ser + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (copa-round-16-europa): El Europa, rival del Real Madrid en los octavos de + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 4/10)
+  9/10 Mourinho hails Endrick: "Endrick's display was serious; that means a l
+  8/10 'A dream since childhood!' - Academy graduate Angel Carvajal reveals M
+  8/10 No rest for Vini! Jose Mourinho explains captain's Avila shift ahead o
+  7/10 La reacción de un jugador coreano del Real Ávila con Vinicius que se h
+  7/10 Madrid journalist hits out at Endrick: "Keep quiet, Mourinho did you n
+  ฝากระบบ X หาภาพแทน: Mourinho hails Endrick: "Endrick's display was serious; that
+  ฝากระบบ X หาภาพแทน: 'A dream since childhood!' - Academy graduate Angel Carvajal
+  ฝากระบบ X หาภาพแทน: No rest for Vini! Jose Mourinho explains captain's Avila shi
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.72], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 9}) La reacción de un jugador coreano del Real Ávila c
+  ฝากระบบ X หาภาพแทน: La reacción de un jugador coreano del Real Ávila con Viniciu
+  ฝากระบบ X หาภาพแทน: Madrid journalist hits out at Endrick: "Keep quiet, Mourinho
+  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/primera/porteria-a-ce)
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.32, 0.38], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) Portería a cero, la misión casi imposible del Depo
+  ฝากระบบ X หาภาพแทน: Portería a cero, la misión casi imposible del Depor ante el 
+  ฝากระบบ X หาภาพแทน: Olise WANTS Real Madrid! Mourinho TARGETS Rúben Dias!
+  ฝากระบบ X หาภาพแทน: Mourinho: “An open draw is better competitively and could
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.14, 0.98], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) El Europa, rival del Real Madrid en los octavos de
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Real Madrid draw CE Europa in Copa del Rey’s Round
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) Real Madrid draw CE Europa in Copa del Rey’s Round
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 7}) El Europa, rival del Real Madrid en octavos de Cop
+ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 0 (สำรอง 0)

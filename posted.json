@@ -1040,12 +1040,24 @@
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264866/mourinho-lado-personal-desvela-peor-le-pasado-2026.html",
 "498481313357999|https://as.com/futbol/primera/hidalgo-no-podemos-solo-defender-el-real-madrid-tiene-un-talento-brutal-f202612-n/",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264860/tercera-dijeron-esto-real-madrid-dimos-gracias.html",
-"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/19/diego-ribas-desvela-rechazo-real-madrid-sonaba-me-estuvieran-haciendo-favor.html"
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/19/diego-ribas-desvela-rechazo-real-madrid-sonaba-me-estuvieran-haciendo-favor.html",
+"533904023765526|https://www.khaosod.co.th/?p=10507464",
+"533904023765526|https://www.matichon.co.th/?p=6019761",
+"533904023765526|https://www.khaosod.co.th/?p=10507438",
+"533904023765526|https://www.khaosod.co.th/?p=10507535",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-acusa-milan-niega-haya-caso-endrick.html",
+"498481313357999|CBMidkFVX3lxTE1IbUFTWDM0eXpMZ0hoMzh1d2syTl80NnlnUHRFdGpnVTBTNFNqVGVSYlNIa2M0dDRUVjd6TUdiSzFuOFJ1cFpXalpYNVE0TFRfMHUwZzZUTFRUSm1HWUduX093bEJram1QS0RGNTBCcVd3eGQ0T1E",
+"498481313357999|CBMirwFBVV95cUxPZEo3OEMzWFpvZ0FiVXJ2djRad3VQVS0tNXNWQ0k3NkhNZ01JYmdJZXJwVG5sOTVGNENaU3NJNTduejNNSWhTSlRUdDNpRG9kZ1ZqV0Q5ZmJEOHp3SVR6Z0RKaFVEZkZrZzVSYVo4dGlFYWhRT0lwNGhUWkVjUVQ1anNIeUN5UjVEamJYeWJQUGFscS1mLUhqRUtYaXROYlJ1LTZYY1JuSkZ6UjNXM2Ew0gHDAUFVX3lxTE1vWE5nRFZwSy1CdkJ1eFBwU1Y5RFJ1VTB6RWRRYndzR1N3dlZJdjl0UVhKeTJibkZKcjR1OTlBYXM1eTMxWHMxVlRXVE9icTJyZ0oxOExRX2lMUFlhVlBycGhkZnhxVHcwdndCczVaYm0yUjRUV0VnVDZNRGU2WGdXbl8wOENDTWFuVTRkNU9fYWRONW5zTGVrSHNmWU5LZVJpOGNpSlBpN0JvRk4xVktZQWI1SzloNElCdWtZRm82QW1ONA",
+"498481313357999|CBMifEFVX3lxTE1XWmY4RWM1d2h1MFVReFJONE11ZkNwSXNpbFpNQzZNMHE0TTc3d19rTnRQNFNRUE1Sc24tUWEtOWxkQXdpTmFVdmUxLUxJS1paWkpzZnJEV2hHUEFxMHJJTWFSbUJNclJXUS1yTHFXNTloM0FYTGNmRWdjQ2I",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261218/1004264774/madrid-pone-foco-riazor.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264872/madrid-termina-preparar-ultimo-partido-ano-riazor.html",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/19/mbappe-alia-matematica.html",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264804/riazor-maldicion-madrid-duro-18-anos.html"
 ],
 "daily": {
 "2026-12-19": {
-"498481313357999": 13,
-"533904023765526": 13
+"498481313357999": 16,
+"533904023765526": 17
 }
 },
 "stories": {
@@ -1131,6 +1143,18 @@
 "mourinho-worst-2026": {
 "ts": 1797676062.8582711,
 "title": "Lo peor de Mourinho en 2026: “He pedido si podemos saltarnos alguna”"
+},
+"mourinho-acusa-milan-endrick": {
+"ts": 1797679284.9243102,
+"title": "Mourinho acusa al Milan y niega que haya 'caso Endrick'"
+},
+"mbappe-math-stats": {
+"ts": 1797679389.7255101,
+"title": "Mbappé se alía con la matemática"
+},
+"real-madrid-riazor-history": {
+"ts": 1797679402.1860209,
+"title": "Riazor, una maldición para el Madrid que duró 18 años"
 }
 }
 }

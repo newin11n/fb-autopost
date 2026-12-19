@@ -6,64 +6,48 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) José Mourinho: Door 'even more firmly shut' to Endrick exiti
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) 'I can't say anything' - AC Milan CEO Markus Krosche fuels E
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho rules out Endrick departure amid playing-time conce
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho Takes Firmer Stance on Endrick's Real Madrid Exit: 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Milan open Endrick's closed door: will Mourinho change his s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) José Mourinho Says Endrick’s Real Madrid Exit Door "Even Mor
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho says Endrick exit door 'even more closed'
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho says Endrick’s Real Madrid exit door is “even more 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho delivers new warning to Endrick as Real Madrid exit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) 'Firmly shut' - Jose Mourinho insists Endrick respects Real 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho delivers brutal Endrick transfer verdict after exit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) LaLiga: I won't talk to you, door is closed - Mourinho warns
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho Shuts Door On Endrick Exit From Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho responds to Endrick's Real Madrid exit plea with te
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho: Door 'even more closed' on Endrick leaving Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Door 'even more firmly shut' on Endrick departure, says Mour
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho aims dig at ‘unethical’ Milan and shuts Endrick doo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho on Endrick’s Departure: ‘The Door Is Now Even More 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho dismisses the possibility of Endrik leaving Real Ma
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho rules out Endrick exit from Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) José Mourinho blocks Endrick's Real Madrid departure
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho closes door ‘even more’ on Endrick’s urge to leave 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho shuts door on Endrick’s Real Madrid exit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Real Madrid transfer news: Jose Mourinho breaks silence on E
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho vows to keep Endrick at Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho rules out Endrick’s Real Madrid exit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: olise-madrid-psg) Real Madrid and PSG keeping an eye on Michael Olise – report
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho aims dig at ‘unethical’ Milan and shuts Endrick doo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho calls up Endrick and shuts the door on his exit
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho: It's immoral to constantly talk about other teams'
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) What does Mourinho hate about managing Real Madrid?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-january-exits-history) Endrick breaks his silence, joining a long list of Real Madr
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: his worst Real Madrid experience? 48 press confere
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: “The best thing in 2026 was beating Real Madrid… a
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens exit door: could Endrick break his Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: trent-liverpool-real-madrid) Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope A
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Real Madrid on the verge of historic feat against Deportivo 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Aumenta la suma del fichaje de JJ Gabriel por el Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens the exit door: could Endrick break free from
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid announce squad for La Liga match against Deporti
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Deportivo coach explains why his team cannot just defend aga
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Hidalgo: “Contra el Madrid no te puedes dedicar sólo a defen
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho brings out the big guns for Riazor clash
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho responds to Endrick's Real Madrid exit plea with te
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Real Madrid on the verge of historic feat against Deportivo 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names official Real Madrid squa
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names Real Madrid's official sq
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho calls up Endrick and shuts the door on his exit
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: szoboszlai-liverpool-real-madrid) Anfield exit shock? Real Madrid and Bayern Munich on red ale
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) El Madrid podría jugar el partido de Copa con el Europa en e
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
+  รวมเป็นโพสต์เดียว (mourinho-endrick-exit): José Mourinho: Door 'even more firmly shut' to End + อีก 21 ข่าว
+  รวมเป็นโพสต์เดียว (ac-milan-endrick-transfer): Milan open Endrick's closed door: will Mourinho ch + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (deportivo-coach-real-madrid): Deportivo coach explains why his team cannot just  + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
+  9/10 José Mourinho: Door 'even more firmly shut' to Endrick exiting Real Ma
+  8/10 'I can't say anything' - AC Milan CEO Markus Krosche fuels Endrick spe
   8/10 Owen Hargreaves urges Arsenal to sign Real Madrid superstar in January
-  8/10 What does Mourinho hate about managing Real Madrid?
-  8/10 Endrick da su palabra al Milan: “Tienen un acuerdo verbal y están disp
-  8/10 Endrick breaks his silence, joining a long list of Real Madrid players
-  8/10 Mourinho: “The best thing in 2026 was beating Real Madrid… and then co
+  8/10 Milan open Endrick's closed door: will Mourinho change his stance?
+  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
+  ฝากระบบ X หาภาพแทน: 'I can't say anything' - AC Milan CEO Markus Krosche fuels E
   ฝากระบบ X หาภาพแทน: Owen Hargreaves urges Arsenal to sign Real Madrid superstar 
-  ฝากระบบ X หาภาพแทน: What does Mourinho hate about managing Real Madrid?
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.72], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.11, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
-  ฝากระบบ X หาภาพแทน: Endrick da su palabra al Milan: “Tienen un acuerdo verbal y 
-  ฝากระบบ X หาภาพแทน: Endrick breaks his silence, joining a long list of Real Madr
-  ฝากระบบ X หาภาพแทน: Mourinho: “The best thing in 2026 was beating Real Madrid… a
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.72], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.72], 'head_cut': False, 'collage': True, 'people_x': [0.11, 0.98], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
+  ฝากระบบ X หาภาพแทน: Deportivo coach makes big admission about Jude Bellingham ah
   ฝากระบบ X หาภาพแทน: 'Why isn't Arda Güler playing? Real Madrid is that kind of c
-  ฝากระบบ X หาภาพแทน: Mourinho: It's immoral to constantly talk about other teams'
-  ฝากระบบ X หาภาพแทน: Endrick reacts angrily in Real Madrid training after Mourinh
-  ฝากระบบ X หาภาพแทน: Deportivo coach names Real Madrid midfielder as 'best player
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.60-0.74)
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Mundo Deportivo: Hidalgo: “Contra el Madrid no te puedes dedicar sólo a defender”
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚪️ อีดัลโก้ เตือนชัด เรอัล มาดริด มีพรสวรรค์ระดับสัตว์ประหลาด เดปอร์ติ

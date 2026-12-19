@@ -1071,19 +1071,20 @@
 "533904023765526|https://www.khaosod.co.th/?p=10507673",
 "533904023765526|https://www.matichon.co.th/?p=6019792",
 "498481313357999|https://www.teamtalk.com/?p=2503925",
-"498481313357999|https://www.marca.com/radio/2026/12/19/olise-sigue-llegar-acuerdo-bayern-comienza-guerra-fria-madrid-psg-busca-mejora-nuevo-club.html"
+"498481313357999|https://www.marca.com/radio/2026/12/19/olise-sigue-llegar-acuerdo-bayern-comienza-guerra-fria-madrid-psg-busca-mejora-nuevo-club.html",
+"533904023765526|https://www.khaosod.co.th/?p=10507722",
+"533904023765526|https://www.khaosod.co.th/?p=10507714",
+"533904023765526|https://www.khaosod.co.th/?p=10507727",
+"498481313357999|https://www.teamtalk.com/?p=2503937"
 ],
 "daily": {
 "2026-12-20": {
-"498481313357999": 1
+"498481313357999": 2,
+"533904023765526": 2
 }
 },
 "stories": {
 "533904023765526": {
-"ts-h-env-prc-cntl": {
-"ts": 1797585875.0954125,
-"title": "ทส.เห็นชอบมติบอร์ดสิ่งแวดล้อม กำหนด ปราจีน-เชียงใหม่-เชียงรายควบคุมมลพิษ"
-},
 "ronritichai-nacc-wealth": {
 "ts": 1797639560.320378,
 "title": "จากจอแก้วสู่สภา! ป.ป.ช.ฟัน ‘รณฤทธิชัย คานเขต’ รวยผิดปกติ 18.7 ล้าน"
@@ -1114,26 +1115,6 @@
 }
 },
 "498481313357999": {
-"endrick-wants-to-leave": {
-"ts": 1797582362.1098938,
-"title": "Real Madrid star tells Jose Mourinho he wants to leave minutes after playing full 90 minutes in Copa"
-},
-"naasei-debut-avila": {
-"ts": 1797582553.7336054,
-"title": "Naasei y Carvajal debutan con el Madrid"
-},
-"carlos-espi-goal-avila": {
-"ts": 1797582603.1873538,
-"title": "Carlos Espí marcó otro gol importante"
-},
-"player-ratings-avila-madrid": {
-"ts": 1797582654.9638972,
-"title": "El uno a uno del Real Madrid frente al Ávila: comentarios y valoraciones"
-},
-"vinicius-goal-avila": {
-"ts": 1797582697.1171298,
-"title": "Vinicius, gol y celebración especial en Ávila"
-},
 "jj-gabriel-real-madrid": {
 "ts": 1797625179.1111083,
 "title": "JJ Gabriel saga set to end as Real Madrid close in on agreement to sign wantaway Man United starlet"

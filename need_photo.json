@@ -1,105 +1,5 @@
 [
  {
-  "page": "tao",
-  "story": "russian-mercenary-trafficked-thai-arrest",
-  "score": 8,
-  "title": "“สาลิกาดง” บุกทุบ “ผึ้งน้อย” 10 ตัวยับคารัง",
-  "source": "เดลินิวส์",
-  "link": "https://www.dailynews.co.th/news/6450885/",
-  "others": [],
-  "ts": "2026-12-19 23:19"
- },
- {
-  "page": "tao",
-  "story": "hun-manet-scam-shihanoukville",
-  "score": 8,
-  "title": "“ฮุน มาเนต” รับปราบสแกมเมอร์-ทุนเทา ทำเศรษฐกิจสีหนุวิลล์ชะลอตัว | เข้มข่าวค่ำ | 19 ธ.ค. 69",
-  "source": "PPTV",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tMjVscHZ6WlRnN1o1UVlIYmpVSjdJNFRJRE5xSnBYNzZ1aGZicVJ6X1dJUEdyQUx5Q09RTDN2N0hOWVBvX2twczE0M3B3Z3BOdmpSdA?oc=5",
-  "others": [],
-  "ts": "2026-12-19 23:19"
- },
- {
-  "page": "tao",
-  "story": "siha-iran-sanction-warning",
-  "score": 8,
-  "title": "\"สีหศักดิ์\"รับไทยคว่ำบาตรสายการบินอิหร่านนักวิชาการเตือนอย่าหนุน\"สหรัฐฯ\"จนไทยเสี่ยงเอง|เข้มข่าวค่ำ",
-  "source": "PPTV",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1VGM4UmVsZU1tbEIwRWh1bzFTNkRZTmFyZFRaRlAtRVhvOEtxcm9hbHFxMl9EZ1RFTkd4cUZ6WlZMcmlJT0dUaHNYUzIzelVndkJ6aQ?oc=5",
-  "others": [],
-  "ts": "2026-12-19 23:19"
- },
- {
-  "page": "tao",
-  "story": "sirichok-nacc-petition-vote",
-  "score": 8,
-  "title": "ศิริโชค รุกฆาต ร้อง ป.ป.ช. เอาผิด ณัฐชนนท์-ยศวัฒน์ ปมเสียบบัตรแทนกัน ปี 62 | เข้มข่าวค่ำ | 19 ธ.ค. 6",
-  "source": "PPTV",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxRDk5NTNIQ1VGWEJnSzRMS2pyeURlRkhoY1pQSWgzWWhFajk3Mm1OZjF6OVZmV0RJOUpmejgzUzJwSUo3ZF9qN044NnFfYTQ2UkJQTQ?oc=5",
-  "others": [],
-  "ts": "2026-12-19 23:19"
- },
- {
-  "page": "tao",
-  "story": "vastin-court-pakorn-dispute",
-  "score": 8,
-  "title": "วัส ติง รัฐบาล อย่าล้ำเส้นศาล ปมส่ง \"ปกรณ์\" ขอหารือคำแนะนำ ปธ.ศาลฎีกา | เข้มข่าวค่ำ | 19 ธ.ค. 69",
-  "source": "PPTV",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBObURzX1lNOWFObzQtMkhERHlKZVBBUXdrb0hYcTFvMjh1YTFZYXNHSTlQTjE0bnJGUHNfWWpTdFN0T1ZnMXlzVkpPRXctd085QXVXUQ?oc=5",
-  "others": [],
-  "ts": "2026-12-19 23:19"
- },
- {
-  "page": "tao",
-  "story": "ice-murder-investigation-thairath",
-  "score": 7,
-  "title": "ไขคดีฆ่าทุบหัว-รัดคอ\"น้องไอซ์\" เบาะแสล่าสุดเสียงเคาะปริศนาก่อนนาทีฆ่า | 19 ธ.ค. 69 | ไทยรัฐนิวส์โชว์",
-  "source": "ไทยรัฐ",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WUG1pXzZsVGEwWGtGakcwMFItM1VhU1l5N1dBQXlTNjQ3aldzejJKVndXSTNiTmFhU3FpNDNmcEV4TWpFZHBmWFhPUWloR09sbHg1TXF6UTE5clkxMDlONWh4cTU?oc=5",
-  "others": [],
-  "ts": "2026-12-19 23:19"
- },
- {
-  "page": "tao",
-  "story": "CBMiZEFVX3lxTE02UzljZHVlWl9XTmY4bEZjU2tfZ2dGVTFESDhLbVYyc0dPU09hSUNqbXlxN29iUmlBOFV2d3ZRc243RVB6QXR2TEhBNm1rZkJhRlcydHNQWlNiWjU4ekJ2dUVqaUI",
-  "score": 7,
-  "title": "ตชด.ปลอมเป็นคนตัดหญ้าจับเอเย่นต์ค้ายา | 19 ธ.ค. 69 | ไทยรัฐทันข่าว",
-  "source": "ไทยรัฐ",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02UzljZHVlWl9XTmY4bEZjU2tfZ2dGVTFESDhLbVYyc0dPU09hSUNqbXlxN29iUmlBOFV2d3ZRc243RVB6QXR2TEhBNm1rZkJhRlcydHNQWlNiWjU4ekJ2dUVqaUI?oc=5",
-  "others": [],
-  "ts": "2026-12-19 23:19"
- },
- {
-  "page": "windista",
-  "story": "endrick-milan-rumour",
-  "score": 8,
-  "title": "Endrick da su palabra al Milan: “Tienen un acuerdo verbal y están dispuestos a pagar 80 millones”",
-  "source": "Marca",
-  "link": "https://www.marca.com/radio/2026/12/19/endrick-da-palabra-milan-acuerdo-verbal-estan-dispuestos-pagar-80-millones.html",
-  "others": [],
-  "ts": "2026-12-19 23:21"
- },
- {
-  "page": "windista",
-  "story": "https://www.dailymail.com/sport/football/article-16356823/role-model-mum-ANDRI-GUDJOHNSEN-Championship-promotion-Blackburn-Rovers-Barcelona-Real-Madrid-famous-father-Eidur.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-  "score": 8,
-  "title": "'I come from a line of sporting greats but my role model is my mum': ANDRI GUDJOHNSEN on chasing Championship promotion with Blackburn Rovers, academy stints at Barcelona AND Real Madrid - and growing",
-  "source": "Daily Mail",
-  "link": "https://www.dailymail.com/sport/football/article-16356823/role-model-mum-ANDRI-GUDJOHNSEN-Championship-promotion-Blackburn-Rovers-Barcelona-Real-Madrid-famous-father-Eidur.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-  "others": [],
-  "ts": "2026-12-20 00:18"
- },
- {
-  "page": "windista",
-  "story": "endrick-milan-rumor",
-  "score": 8,
-  "title": "Endrick da su palabra al Milan: “Tienen un acuerdo verbal y están dispuestos a pagar 80 millones”",
-  "source": "Marca",
-  "link": "https://www.marca.com/radio/2026/12/19/endrick-da-palabra-milan-acuerdo-verbal-estan-dispuestos-pagar-80-millones.html",
-  "others": [],
-  "ts": "2026-12-20 00:18"
- },
- {
   "page": "windista",
   "story": "endrick-training-anger",
   "score": 8,
@@ -417,5 +317,105 @@
   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzlFQXZvNWc4YlVTMHV2MjBLNWc1QW93ZGhpMTFCWFV3Z3pQa2x5MXA5VXRoV0Zwd3lVWEtiemRZUHNKbTc4a3pPRGdGVHh1SVJZZU03ckV1MVBnWHZPcmJ5UHlPeXMzNjhvQVhCX21xVzk4VTR2VVlTUVRqUlpmOVdDN2ZvQzVTd3lHMGV5QllGbXVKNE9EeUlreklYYlVpV0RLU09FUmJUc1c0NThhckczazBUNm44X0gzVy1PN0Q5Z0VTemRKQXBJZzVxRmV0VE5IR0w1RzE?oc=5",
   "others": [],
   "ts": "2026-12-20 05:18"
+ },
+ {
+  "page": "tao",
+  "story": "CBMia0FVX3lxTE1rUDRDcng0LWZSa294OGQzQXR6Mk51Zy1QZHg1WWJSUmVqR2REUVlMZU9rNVlpbnp2b3B3R2Q5cHVuSUVtZXpwZlR6b1lGZUtsNVVvblBYRlh5MWJOWHpFd2lvN2ZlaktSVWRJ",
+  "score": 9,
+  "title": "“สมชัย” ลุย 2 ศาลวันเดียว! ฟ้อง “ณัฐวุฒิ” เรียก 5 ล้าน แซะหนีหมายจับ บ่ายเป็นพยานคดี สว. สมัครผิดกลุ่ม",
+  "source": "LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rUDRDcng0LWZSa294OGQzQXR6Mk51Zy1QZHg1WWJSUmVqR2REUVlMZU9rNVlpbnp2b3B3R2Q5cHVuSUVtZXpwZlR6b1lGZUtsNVVvblBYRlh5MWJOWHpFd2lvN2ZlaktSVWRJ?oc=5",
+  "others": [],
+  "ts": "2026-12-20 06:18"
+ },
+ {
+  "page": "tao",
+  "story": "watchara-parliament-wood-probe",
+  "score": 9,
+  "title": "“วัชระ” แฉลานไม้รัฐสภา 1.2 หมื่นล้าน ผุพัง-ผิดสเปก ยันไม้พะยอมแทนตะเคียนทอง จ่อฟ้องศาลอาญาทุจริตฯ",
+  "source": "LINE TODAY",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EdXgtYkU4czRfUGFZbGhibms1RE1TZlUySk5UZGRBMDB1YTVLQ3BKdlBaejg3clJ2ZWs2VHotU2FuZzB5LTQ4aDN1UVZ5TG5rQkU0aDFn?oc=5",
+  "others": [],
+  "ts": "2026-12-20 06:18"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.dailynews.co.th/?post_type=news&p=6450977",
+  "score": 8,
+  "title": "อุตุฯเตือน! “ทั่วไทย” เตรียมเจออากาศหนาวเย็น “กทม.-ปริมณฑล” อุณหภูมิลดฮวบ 3 องศาฯ",
+  "source": "เดลินิวส์",
+  "link": "https://www.dailynews.co.th/news/6450977/",
+  "others": [],
+  "ts": "2026-12-20 06:18"
+ },
+ {
+  "page": "tao",
+  "story": "taxi-scam-pattaya-toehou",
+  "score": 8,
+  "title": "ดราม่า น้องเต้าหู้ นั่งวินพัทยา 1 นาทีโดนเรียก 250 บาท ตำรวจรู้ตัวแล้ว โดนแน่",
+  "source": "kapook.com",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKV05UMmZmNENIemZoc041cnRxT0Q1US0wLUlmMm1ncHJRYlFPdTA1bkF6SHg4YVlwUnBGSkxYTjNteXlVa1ZXa0NEQlJvNHc?oc=5",
+  "others": [],
+  "ts": "2026-12-20 06:18"
+ },
+ {
+  "page": "tao",
+  "story": "ticac-cyber-arrest-child-porn",
+  "score": 8,
+  "title": "Ticac Cyber Police รวบชายวัย 47 อัดคลิปอนาจารเด็กหญิงตั้งแต่ 5 ขวบ",
+  "source": "เดลินิวส์",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwd21obGxpZHlPVFJxTjdRQk5nNEdmWFYwZDVoVWFvM2Ftd2VlNC1mQWNZdUhIYUdxcUN2RmJxbkZ1emRsUHJZT3F5NVhIcUNjVnRj?oc=5",
+  "others": [],
+  "ts": "2026-12-20 06:18"
+ },
+ {
+  "page": "tao",
+  "story": "CBMiW0FVX3lxTFBmODRUQ0k4bldGTEw3Y3YxRmEzZzNOWFVnZ1A1bUV0UkFFeFZQanBnYTk0M0hENjltWmRKOGw0RWpXM1RxdFh1R1hZSmJ6eDRWZ2xfbnFMOUVndFE",
+  "score": 7,
+  "title": "ดับ 6 ศพเจ็บอื้อ ม็อบหนุนอดีตผู้นำบังกลาเทศ ปะทะเดือดเจ้าหน้าที่",
+  "source": "Thairath.co.th",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmODRUQ0k4bldGTEw3Y3YxRmEzZzNOWFVnZ1A1bUV0UkFFeFZQanBnYTk0M0hENjltWmRKOGw0RWpXM1RxdFh1R1hZSmJ6eDRWZ2xfbnFMOUVndFE?oc=5",
+  "others": [],
+  "ts": "2026-12-20 06:18"
+ },
+ {
+  "page": "windista",
+  "story": "sport-mourinho-blacklist",
+  "score": 7,
+  "title": "Mourinho: his worst Real Madrid experience? 48 press conferences",
+  "source": "Tu Futbolero",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZseFhsOU1pYno4T2F6VldZam9IcGV2SmxxNVc5VjR2cTlOREkxXzRRZXh0d0ZqWU92VVRxY1dZWEhHRVBjMWZfS2FhUWNUbjdzaXF3SmFjRVBka2lRNnRSZDd1WnhFZHhrTktDWVJxdTBoaXhDNFFzakVQeVdiU3RGYmdxREsyblVvZVZzX0cxNGFZRFByUw?oc=5",
+  "others": [],
+  "ts": "2026-12-20 06:20"
+ },
+ {
+  "page": "windista",
+  "story": "CBMieEFVX3lxTE8yNXgyVkZpTGU3OU9WZ3lmU3RwS1NTQ2RHd3E1ejYyYnJ0V2dIV2YwcGF1VExTUGlZbjZ3bkR3UkRoYl85bE9EZmJHV2pwdFRzcFQ1TWh3VmlQZkVEYTdBVlZKNkphWlhkNFYycmRwb0lrMS0wVFVFdA",
+  "score": 7,
+  "title": "Mourinho shuts door on Endrick’s Real Madrid exit",
+  "source": "Punch Newspapers",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yNXgyVkZpTGU3OU9WZ3lmU3RwS1NTQ2RHd3E1ejYyYnJ0V2dIV2YwcGF1VExTUGlZbjZ3bkR3UkRoYl85bE9EZmJHV2pwdFRzcFQ1TWh3VmlQZkVEYTdBVlZKNkphWlhkNFYycmRwb0lrMS0wVFVFdA?oc=5",
+  "others": [],
+  "ts": "2026-12-20 06:20"
+ },
+ {
+  "page": "windista",
+  "story": "CBMi1wVBVV95cUxNX3B0Tzg5dlRBcjZ1UDlwZFE0eUxVZE5oTVBLN1FOT253STBhYUdUQTdaTW05YURpMUVCdzZXQXFSQWM4VmVJUkhBMm5md2duOXRiamZuVW0xUDNoSjJmZkxRWnZFY2JiMHAyOFZpV3dJSU9MQk1MaUR3SGtLQ29tWFdEMmdyemVMUS1zWmRUajREdUdiaURfS3BLTU5NUG1ucUMwUzl4OF9NYzR4cTAzQ0xkWWRVV0pGdkN5eGlhOEd5WlVCallVbEQ1TmRpZ2lkRVZrS3JZNzZ0bkVvd3RlZnI4ZmFHRG1DeEhqQzdDX0lmLURnaXFvY2duTldnTkdUVXFSN1ZGV2c3R1hVd0tuMnB2blhZOTllMWstd2Z1Y1ZIX25FYUZweHk3cWFmd2s2X3lKRWlPUEc0TDl3VE9ITnN3R0pyVWFibWJiNDZvQnNremI4ZkEtV1kwSG1iS3ZmNDloRTZZN3RmdVc4TzU1UmIya3pQczZ3QmVTREc2SWhiWV9mTEk1bjc3blVHLUFUWjE4M01ScUQzR0dkY29HcGhMbHR0dFQ3MlNCSFItRHlIeVVpbl9UVG9nYXRJNUc0ZEJiTVN2R2dqWURJT1dyTVN6UzBveU5DMk40NXV3cmd2RW5lZk5lY2Zsa0lCRjgwSGpyd2dRanJUdjBheHprSVd5NUtVc29ldUgzaF9UV3dUSk94Nlh2ZU4yTFdpYndwSloxalVxUzJSTHVPUkdzTUotbUllMEZNVEkzR0NPUTZiYXRmcTB0VWxRX21YSWVNYi1mcDk3QW5tSnluWUJQeHpESGRJbWRSVGNTWVA0RjVPZXN4OHNtUXRITUNKRmZtcG05YU5tVHhWTjNXS0o1TDFtbXl1dnZ2VU5WQ0FrRzN6aUdfdW1PVkZFSmU5T0I0bVJGaFdTZjN0S2NrbmJGa2FLTXdkOE1HeGwzZk1MRk94Yzh5RS1N",
+  "score": 6,
+  "title": "ดูบอลสด บาร์เซโลน่า vs เรอัล โซเซียดาด ถ่ายทอดสด ลาลีกา สเปน",
+  "source": "TrueID InTrend",
+  "link": "https://news.google.com/rss/articles/CBMi1wVBVV95cUxNX3B0Tzg5dlRBcjZ1UDlwZFE0eUxVZE5oTVBLN1FOT253STBhYUdUQTdaTW05YURpMUVCdzZXQXFSQWM4VmVJUkhBMm5md2duOXRiamZuVW0xUDNoSjJmZkxRWnZFY2JiMHAyOFZpV3dJSU9MQk1MaUR3SGtLQ29tWFdEMmdyemVMUS1zWmRUajREdUdiaURfS3BLTU5NUG1ucUMwUzl4OF9NYzR4cTAzQ0xkWWRVV0pGdkN5eGlhOEd5WlVCallVbEQ1TmRpZ2lkRVZrS3JZNzZ0bkVvd3RlZnI4ZmFHRG1DeEhqQzdDX0lmLURnaXFvY2duTldnTkdUVXFSN1ZGV2c3R1hVd0tuMnB2blhZOTllMWstd2Z1Y1ZIX25FYUZweHk3cWFmd2s2X3lKRWlPUEc0TDl3VE9ITnN3R0pyVWFibWJiNDZvQnNremI4ZkEtV1kwSG1iS3ZmNDloRTZZN3RmdVc4TzU1UmIya3pQczZ3QmVTREc2SWhiWV9mTEk1bjc3blVHLUFUWjE4M01ScUQzR0dkY29HcGhMbHR0dFQ3MlNCSFItRHlIeVVpbl9UVG9nYXRJNUc0ZEJiTVN2R2dqWURJT1dyTVN6UzBveU5DMk40NXV3cmd2RW5lZk5lY2Zsa0lCRjgwSGpyd2dRanJUdjBheHprSVd5NUtVc29ldUgzaF9UV3dUSk94Nlh2ZU4yTFdpYndwSloxalVxUzJSTHVPUkdzTUotbUllMEZNVEkzR0NPUTZiYXRmcTB0VWxRX21YSWVNYi1mcDk3QW5tSnluWUJQeHpESGRJbWRSVGNTWVA0RjVPZXN4OHNtUXRITUNKRmZtcG05YU5tVHhWTjNXS0o1TDFtbXl1dnZ2VU5WQ0FrRzN6aUdfdW1PVkZFSmU5T0I0bVJGaFdTZjN0S2NrbmJGa2FLTXdkOE1HeGwzZk1MRk94Yzh5RS1N?oc=5",
+  "others": [],
+  "ts": "2026-12-20 06:20"
+ },
+ {
+  "page": "windista",
+  "story": "CBMivwFBVV95cUxNZnE0Sjl0Z2plZm5xQmtQblV2cHQyVEVQeFRrdlRPVjFGWFg5N3NKc2EtajNQRlZpN1pGRzZHR21kYjVxck1zV1VObkhJQVpVOXRZZlp2WnpqU3hhV3BwSVRuRzAyZFYzQ2V5MldadHJBbXJJUm1Fc1N1RFZ5eThLeENVakF0eE1hbmowYmZXbEd1alJQUlpUbGhSQk5qQmlVbExVanFxbjRISVN4a2llQWxyX3E5TU9VWXdhTS1pRQ",
+  "score": 6,
+  "title": "Sport: Mourinho's \"blacklist\" history, from Casillas and De Bruyne to Endrick",
+  "source": "AllFootball",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZnE0Sjl0Z2plZm5xQmtQblV2cHQyVEVQeFRrdlRPVjFGWFg5N3NKc2EtajNQRlZpN1pGRzZHR21kYjVxck1zV1VObkhJQVpVOXRZZlp2WnpqU3hhV3BwSVRuRzAyZFYzQ2V5MldadHJBbXJJUm1Fc1N1RFZ5eThLeENVakF0eE1hbmowYmZXbEd1alJQUlpUbGhSQk5qQmlVbExVanFxbjRISVN4a2llQWxyX3E5TU9VWXdhTS1pRQ?oc=5",
+  "others": [],
+  "ts": "2026-12-20 06:20"
  }
 ]

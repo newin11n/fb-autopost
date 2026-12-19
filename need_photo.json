@@ -1,48 +1,6 @@
 [
  {
   "page": "tao",
-  "story": "tanadet-military-drug-scandal",
-  "score": 8,
-  "title": "\"สส.ธนเดช\" แฉ กลาโหม คืนเก้าอี้ พ.อ.หญิง ผู้ต้องหาคดีทุจริตยา เย้ย “เด็กมีนาย”",
-  "source": "komchadluek",
-  "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBab0JuNzNuaUFUWnlyOTBkNmwyd3Z1M1NOanVYWG5tNHlqdlZaVnRPeTRwQVpPbjFqNGEzdElhc2ZJQlVDYXNhRjI3SkEyWVYxM0ZqWllqV2UzenF3?oc=5",
-  "others": [],
-  "ts": "2026-12-19 10:19"
- },
- {
-  "page": "tao",
-  "story": "https://thestandard.co/?p=1290427",
-  "score": 8,
-  "title": "ปกรณ์เผยยังไม่พิจารณานิรโทษกรรม 4 คดีทักษิณ หลังทนายขอชี้แจงเพิ่มเติม ย้ำให้ความเป็นธรรมทุกคน ขออย่าโยงการเมือง",
-  "source": "THE STANDARD",
-  "link": "https://thestandard.co/pakorn-delays-thaksin-amnesty-review/",
-  "others": [],
-  "ts": "2026-12-19 10:19"
- },
- {
-  "page": "tao",
-  "story": "https://www.dailynews.co.th/?post_type=news&p=6449393",
-  "score": 7,
-  "title": "ตั้งรองอธิบดีกรมพินิจฯ ประธานสอบปม ‘จนท.ดีเอสไอ’ ตบทรัพย์ ‘มาดามกิ๊ก’ ขีดเส้น 1 สัปดาห์ต้องรู้ผล",
-  "source": "เดลินิวส์",
-  "link": "https://www.dailynews.co.th/news/6449393/",
-  "others": [],
-  "ts": "2026-12-19 10:19"
- },
- {
-  "page": "tao",
-  "story": "dsi-extortion-nabuen",
-  "score": 7,
-  "title": "\"นับเงิน\" เจ้าของร้านทองถูกบุคคลอ้าง DSI เรียกรับเงิน 2 ล้าน",
-  "source": "INN News",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhNWhaa2RUdzI4RWpxQ2h1dXVCckM5c3VDOXlQaXNnVVZKcXRid0ZYX09tbEtZMXZMNmRJblVEZW5EMzlnaDZaZlgyajlNM3NUYjQyUWtnNA?oc=5",
-  "others": [
-   "LINE TODAY: “นับเงิน” แฉแก๊งรีด 2 ล้าน อ้างวิ่งเต้น DSI ช่วยพ้นคดี “กัน จอมพลัง” จับได้ 2 ราย | THE ROOM 44 CHANNEL"
-  ],
-  "ts": "2026-12-19 10:19"
- },
- {
-  "page": "tao",
   "story": "https://www.khaosod.co.th/?p=10507040",
   "score": 9,
   "title": "“สุชาติ” สั่งเตรียมพร้อมรับมือไฟป่า–หมอกควัน PM2.5 วางแผนก่อนเข้าสู่ฤดูไฟป่า",
@@ -414,5 +372,47 @@
   "link": "https://www.football365.com/news/arsenal-transfer-news-vinicius-junior-deal-reignite-antonio-nusa-concern",
   "others": [],
   "ts": "2026-12-19 14:19"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.matichon.co.th/?p=6019459",
+  "score": 9,
+  "title": "ผ่าสมการปรับ ครม.หลังปีใหม่ ชี้หาก ‘อนุทิน’ ดึง กธ.ร่วมรัฐบาล ‘ภท.’ อาจต้องเฉือนเนื้อตัวเอง",
+  "source": "มติชน",
+  "link": "https://www.matichon.co.th/politics/news_6019459",
+  "others": [],
+  "ts": "2026-12-19 15:18"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.khaosod.co.th/?p=10507384",
+  "score": 9,
+  "title": "สุชาติ เร่งรับมือไฟป่าปี 70 สั่งกรมอุทยานฯ ผนึกกำลังกาญจนบุรี เปิด War Room เดินเคาะประตูบ้าน",
+  "source": "ข่าวสด",
+  "link": "https://www.khaosod.co.th/politics/news_10507384",
+  "others": [],
+  "ts": "2026-12-19 15:18"
+ },
+ {
+  "page": "tao",
+  "story": "anutin-pm25-smog",
+  "score": 9,
+  "title": "‘อนุทิน’ สั่งผู้ว่าฯ ทั่วประเทศรับมือฝุ่น PM 2.5 งัดกฎหมายคุมเข้มไฟป่า จี้ปภ.ตั้งกองบัญชาการ",
+  "source": "ช่อง 3",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hTDN5bzV5d3lPYWZZWXJ5ajNib3VaX1FKUkpvN25ScEhvX0QxS292V3pNeUZJWUw5UlJMaDhLVHpYcVRCemR5TzBpRVRGaF9DZTJFRnFsendWdw?oc=5",
+  "others": [
+   "TNN: ฝุ่น PM2.5 ภัยเงียบ เล็กร้ายกว่าที่คิด ทำลายชีวิต ยีนส์กลายพันธุ์"
+  ],
+  "ts": "2026-12-19 15:18"
+ },
+ {
+  "page": "windista",
+  "story": "CBMinwhBVV95cUxNSjZtek1hR0hkMHQ5ZVQycW5HZ1RIMy0yY3IwQ0F2T1hxclJpcDJxNUpPZDAzbE9aZUN5b1VrYlZYRDgzcm1xbDlTcjdLdXIyUXE0SkN1OFNkcHZqX3dNWnRpQnFmZzk4T3J6QzltWlJJdVFJbDBJU2I3VDBWRTZGMEEyTWFPVkZxQmhibGV5OEgtQnU5dXJsaHBRLXVHQm15c0w1dVc4dFB6ZDB2NkJzVWIzd1JuZ1RyaWJVUmJ6MnVDR2ZscTB4RG1QRXhkYkMwX2FQMmQ5elh4ZGlVVW5nOHRkWHlISkJ4eDg3WnhuaDg1eUNJVkVkcVA1OWJnVXFsTVF2YzVBVnJxSU4xLWdlVHNCdHRIZnFWcUllNXZyWWFHY1BKWTNfVlpMbm9lcFVVWHFwanpOQnFNbzVqbTYxcE8yZGdnX1h5YzBwaVZwaGVURnFnOE94dVJ1QVV0c0N4ZVZRQm5EZlQ3WWd0d0JoZ29hdnVWTkpnOVFBNHFWS0lGUkR0TXpHLVhRaENDLUQtM01GMkJBalAtdWlaVFMxMUdLMUhhVEdPd0RkU0Q2RldoZHNBbzc5emNwMkFkRGtaUHNQNFRXTmhGakxIYUJ4RTRseTZJeVIwY1UyWnBzaXV2bFF0ZENzYnRKQVFNRW02WERHa1JUbElsbW9LZElqTnpQRXpPdE1MNWgtckRteDBBNlhBSVowNEkyVUZqOVlPdXpIYnFHMEpETDhwbmFMLUliYVZGeFVZSjFEdmM3Z0pWa1VvaUxucnFJUFRKMmxYMkRfMGpRb0FOQ0VsUjVZOWJYaXJLNW94T0J2VDNfQVpSeE54WG1YY1ppNk51WHBiRm1naHpSaGxBNXpybEYxbXNIVC1SWnNUcks5ZW95N3BEMmVSakVnaDJ2bVUwZTVQY3UzWnY3bkk4eWF0RjhQeFFpd3pVWXNrRTA0RjBuTF94N0lZa2ZSeEVKUENKNk5qV3JELXNrUWJZTGdLQ1N5dnVIdjZpUUg5ZFpyclBIZXoyQ2Rrd2lLeWZrcjdkLXpPRHc4bDhEdGlNZW90MHRXMWduVnctNjR3aF9DWkozTmtBeVhCTndJdmhONXdQLXV4QlVHZjFBcEpXZkpyeVNTUzdpSlRqTFFYd3YyWlJZLTB6TmxrVFN1cnpQcWdPWXo4YlBOMGxNUFg1OFhCUEZYZGpfYmJXSWl2Uk9pdEZHUE42d1o4bXNVdmRCR2ZQdjhxZWtaNERiRFlXX0tsZ2NsZFZGTXJESjA5aUdqX2lTc0RNNGl6RUJ1VU1tYUZUSFY3TW5HYmxzWkpsckFqbGFod3U2SngtWTVRTW1qN3dneEZqajFfdG5GbFFEcnhJTkJvZ0d3RVBaZWNmQmtldkc0R1lrZllXdm9WN3VZTm9OTQ",
+  "score": 7,
+  "title": "เหนือกว่าเอ็มบัปเปและวินิซิอุส? ดาวรุ่งเรอัล มาดริด โชว์ฟอร์มโหดทำสถิติยิงประตูสุดคม",
+  "source": "FanPiece",
+  "link": "https://news.google.com/rss/articles/CBMinwhBVV95cUxNSjZtek1hR0hkMHQ5ZVQycW5HZ1RIMy0yY3IwQ0F2T1hxclJpcDJxNUpPZDAzbE9aZUN5b1VrYlZYRDgzcm1xbDlTcjdLdXIyUXE0SkN1OFNkcHZqX3dNWnRpQnFmZzk4T3J6QzltWlJJdVFJbDBJU2I3VDBWRTZGMEEyTWFPVkZxQmhibGV5OEgtQnU5dXJsaHBRLXVHQm15c0w1dVc4dFB6ZDB2NkJzVWIzd1JuZ1RyaWJVUmJ6MnVDR2ZscTB4RG1QRXhkYkMwX2FQMmQ5elh4ZGlVVW5nOHRkWHlISkJ4eDg3WnhuaDg1eUNJVkVkcVA1OWJnVXFsTVF2YzVBVnJxSU4xLWdlVHNCdHRIZnFWcUllNXZyWWFHY1BKWTNfVlpMbm9lcFVVWHFwanpOQnFNbzVqbTYxcE8yZGdnX1h5YzBwaVZwaGVURnFnOE94dVJ1QVV0c0N4ZVZRQm5EZlQ3WWd0d0JoZ29hdnVWTkpnOVFBNHFWS0lGUkR0TXpHLVhRaENDLUQtM01GMkJBalAtdWlaVFMxMUdLMUhhVEdPd0RkU0Q2RldoZHNBbzc5emNwMkFkRGtaUHNQNFRXTmhGakxIYUJ4RTRseTZJeVIwY1UyWnBzaXV2bFF0ZENzYnRKQVFNRW02WERHa1JUbElsbW9LZElqTnpQRXpPdE1MNWgtckRteDBBNlhBSVowNEkyVUZqOVlPdXpIYnFHMEpETDhwbmFMLUliYVZGeFVZSjFEdmM3Z0pWa1VvaUxucnFJUFRKMmxYMkRfMGpRb0FOQ0VsUjVZOWJYaXJLNW94T0J2VDNfQVpSeE54WG1YY1ppNk51WHBiRm1naHpSaGxBNXpybEYxbXNIVC1SWnNUcks5ZW95N3BEMmVSakVnaDJ2bVUwZTVQY3UzWnY3bkk4eWF0RjhQeFFpd3pVWXNrRTA0RjBuTF94N0lZa2ZSeEVKUENKNk5qV3JELXNrUWJZTGdLQ1N5dnVIdjZpUUg5ZFpyclBIZXoyQ2Rrd2lLeWZrcjdkLXpPRHc4bDhEdGlNZW90MHRXMWduVnctNjR3aF9DWkozTmtBeVhCTndJdmhONXdQLXV4QlVHZjFBcEpXZkpyeVNTUzdpSlRqTFFYd3YyWlJZLTB6TmxrVFN1cnpQcWdPWXo4YlBOMGxNUFg1OFhCUEZYZGpfYmJXSWl2Uk9pdEZHUE42d1o4bXNVdmRCR2ZQdjhxZWtaNERiRFlXX0tsZ2NsZFZGTXJESjA5aUdqX2lTc0RNNGl6RUJ1VU1tYUZUSFY3TW5HYmxzWkpsckFqbGFod3U2SngtWTVRTW1qN3dneEZqajFfdG5GbFFEcnhJTkJvZ0d3RVBaZWNmQmtldkc0R1lrZllXdm9WN3VZTm9OTQ?oc=5",
+  "others": [],
+  "ts": "2026-12-19 15:22"
  }
 ]

@@ -3,110 +3,109 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) จบที่โรงพัก วิน จยย.วัย 75 ปี ขอโทษ โขกค่ารถ น้องเต้าหู้ อิน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-16) “เซีย” แฉ ก.แรงงาน เอาเปรียบแรงงานเสียเอง “ธนพร” จี้ “จุลพัน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) ‘นาบิล-อับดาลลาห์’ ควงแขนขึ้นแท่นแชมป์โลก ‘ONE’ มวยไทย คนใหม
-  รวมเป็นโพสต์เดียว (war-room-pm25-north-chen): อ.เชน ตั้งวอร์รูมสู้ไฟป่า-ฝุ่นภาคเหนือ ใช้กล้องจับ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (dsi-bribe-gun-jompalung): “ทนายวิฑูรย์” บุกดีเอสไอ จี้สอบ จนท. รับสินบน “กิ๊ + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (bhumjaithai-weekend-campaign): ภท.เปิดเกมรุก 'นายกฯ-รมต.'วางคิว 'เสาร์-อาทิตย์' ล + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (trump-threatens-withdraw-korea): ทรัมป์ ขู่ถอนทหาร ออกจากเกาหลีใต้ เว้นโซลจ่ายเพิ่ม + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (donmueang-free-parking-newyear): ปีใหม่ ดอนเมือง จอดรถยนต์ฟรี 31 ธ.ค.-3 ม.ค. + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (mint-phupha-wedding): เปิดคอมเมนต์ ลุคล่าสุด แอฟ ทักษอร หลังไปร่วมยินดีง + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (jin-jiayu-drama): ที่ปรึกษาซีรีส์เคลียร์ดราม่า จินเจียหยู ตอบชัดปมต้ + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 5/10)
-  9/10 อ.เชน ตั้งวอร์รูมสู้ไฟป่า-ฝุ่นภาคเหนือ ใช้กล้องจับความร้อน มองทะลุหมอก
-  9/10 เด็กนาย? 'ธนเดช-ปชน.' แฉ คืนตน.ผู้ต้องหาคดีทุจริตยา 'รพ.ทหารผ่านศึก' -
-  9/10 “หมอเอก” แฉขบวนการฮั้วเลือกบอร์ด สปสช. ซัด NGO ใช้ที่อยู่ซ้ำ-สลับชื่อน
-  9/10 “ทนายวิฑูรย์” บุกดีเอสไอ จี้สอบ จนท. รับสินบน “กิ๊ก นับทอง” 2 ล้านบาท 
-  8/10 สนค. ชี้ฝุ่น PM2.5 ต้นทุนแฝงเศรษฐกิจไทย กระทบกำลังซื้อประชาชน
-  ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.207, 0.612], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.725, 'bottom_clear': True, 'score': 9}) ยศชนัน งัด Deep Science ผนึก Google-AIS-NARIT ตั้ง
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: เด็กนาย? 'ธนเดช-ปชน.' แฉ คืนตน.ผู้ต้องหาคดีทุจริตยา 'รพ.ทหาร
-  ฝากระบบ X หาภาพแทน: “หมอเอก” แฉขบวนการฮั้วเลือกบอร์ด สปสช. ซัด NGO ใช้ที่อยู่ซ้ำ
-  ฝากระบบ X หาภาพแทน: “ทนายวิฑูรย์” บุกดีเอสไอ จี้สอบ จนท. รับสินบน “กิ๊ก นับทอง” 
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: สนค. ชี้ฝุ่น PM2.5 ต้นทุนแฝงเศรษฐกิจไทย กระทบกำลังซื้อประชาช
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ts-h-env-prc-cntl) เกษตรฯ-อว. เร่ง 4 มาตรการ คุมสารปนเปื้อนลุ่มน้ำกก-สาย ตรวจเข
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) ดราม่า น้องเต้าหู้ นั่งวินพัทยา 1 นาทีโดนเรียก 250 บาท ตำรวจ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-11) แฉพระ! หลอกทอดกฐิน 1 ล้าน ตุ๋นซื้อเบนซ์-ทิ้งวัดใช้หนี้ 1.8 ล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-29) ‘เสรีรวมไทย’ แจงได้ กก.บห.ชุดใหม่แล้ว ‘เสรีพิศุทธ์’ นั่งหัวห
+  รวมเป็นโพสต์เดียว (pakorn-supreme-court-controversy): “วัชระ” ค้าน “อนุทิน” ส่ง “ปกรณ์” พบประธานศาลฎีกา  + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (anutin-pm25-smog): ‘อนุทิน’ สั่งผู้ว่าฯ ทั่วประเทศรับมือฝุ่น PM 2.5 ง + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (madam-kik-dsi-extortion): ทนายวิฑูรย์ ตั้งข้อสังเกตถึงพิรุธหมายเรียก และพิรุ + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (kan-jomparn-dsi): [ FULL EP. ] ข่าวเช้าหัวเขียว เสาร์-อาทิตย์ | 19 ธ + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (sek-loso-scam): 2 ผู้จัด ร้อง ‘เสก โลโซ-ภรรยา’ เบี้ยวงาน-ขณะเพจ ‘S + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 23/60 ข่าว (เกณฑ์ 5/10)
+  9/10 ผ่าสมการปรับ ครม.หลังปีใหม่ ชี้หาก ‘อนุทิน’ ดึง กธ.ร่วมรัฐบาล ‘ภท.’ อา
+  9/10 “วัชระ” ค้าน “อนุทิน” ส่ง “ปกรณ์” พบประธานศาลฎีกา ถกกรอบคดีทุจริตฯ ก้า
+  9/10 สุชาติ เร่งรับมือไฟป่าปี 70 สั่งกรมอุทยานฯ ผนึกกำลังกาญจนบุรี เปิด War
+  9/10 กวีเหลวไหล โต้ข่าวกากพิษระยอง 3 แสนตัน ซัดสื่อปลุกปั่น ชี้ ‘ของเหลือ’ 
+  9/10 ‘อนุทิน’ สั่งผู้ว่าฯ ทั่วประเทศรับมือฝุ่น PM 2.5 งัดกฎหมายคุมเข้มไฟป่า
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.99, 0.16], 'main_face_x': [0.285, 0.536], 'head_cut': False, 'collage': True, 'people_x': [0.231, 0.985], 'face_bottom': 0.443, 'bottom_clear': False, 'score': 6}) ผ่าสมการปรับ ครม.หลังปีใหม่ ชี้หาก ‘อนุทิน’ ดึง กธ
+  ฝากระบบ X หาภาพแทน: ผ่าสมการปรับ ครม.หลังปีใหม่ ชี้หาก ‘อนุทิน’ ดึง กธ.ร่วมรัฐบา
+  ใช้ข่าวเดียวกันจาก ไทยโพสต์ แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.83], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) ‘วัชระ’ เปิดเหตุผล 5 ข้อ ค้านส่ง ‘ปกรณ์’ หารือประธ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 57, 984, 138], 'main_face_x': [387, 528], 'head_cut': False, 'collage': True, 'people_x': [304, 925], 'face_bottom': 0.511, 'bottom_clear': False, 'score': 8}) สว.อังคณา ติงรองนายกฯปกรณ์ ขอพบปธ.ศาลฎีกา สุ่มเสีย
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.16], 'main_face_x': [0.04, 0.3], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 7}) สุชาติ เร่งรับมือไฟป่าปี 70 สั่งกรมอุทยานฯ ผนึกกำล
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.038, 0.985, 0.163], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.091, 0.865], 'face_bottom': 0.283, 'bottom_clear': True, 'score': 4}) สุชาติ เร่งรับมือไฟป่าปี 70 สั่งกรมอุทยานฯ ผนึกกำล
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.043, 0.963, 0.163], 'main_face_x': [0.347, 0.655], 'head_cut': False, 'collage': False, 'people_x': [0.169, 0.865], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 6}) สุชาติ เร่งรับมือไฟป่าปี 70 สั่งกรมอุทยานฯ ผนึกกำล
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [[845, 59, 893, 115]], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.86], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 4}) สุชาติ เร่งรับมือไฟป่าปี 70 สั่งกรมอุทยานฯ ผนึกกำล
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.039, 0.963, 0.103], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 2}) สุชาติ เร่งรับมือไฟป่าปี 70 สั่งกรมอุทยานฯ ผนึกกำล
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.033, 0.957, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.147, 0.916], 'face_bottom': 0.536, 'bottom_clear': True, 'score': 4}) สุชาติ เร่งรับมือไฟป่าปี 70 สั่งกรมอุทยานฯ ผนึกกำล
+  ฝากระบบ X หาภาพแทน: สุชาติ เร่งรับมือไฟป่าปี 70 สั่งกรมอุทยานฯ ผนึกกำลังกาญจนบุร
+  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ สั่งผู้ว่าฯ ทั่วประเทศรับมือฝุ่น PM 2.5 งัดกฎหมายคุ
+  ใช้ข่าวเดียวกันจาก ช่องวัน31 แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.05, 0.978, 0.165], 'main_face_x': [0.334, 0.603], 'head_cut': False, 'collage': False, 'people_x': [0.222, 0.999], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 5}) “มาดามกิ๊ก” มอบเงิน 1.7 ล้านเป็นหลักฐาน สงสัย จนท.
+  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] ไทยโพสต์: กวีเหลวไหล โต้ข่าวกากพิษระยอง 3 แสนตัน ซัดสื่อปลุกปั่น ชี้ ‘ของเหลือ’ ไม่ใช่สารพิษทั้งหมด
+  ✓ ลงสตอรี่แล้ว id=1170730008989064
+  ✓ โพสต์แล้ว id=533904023765526_1026887570489681
+
+[2] ข่าวสด: ‘อีฟ’ อดีตปธ.มูลนิธิกันจอมพลังช่วยสู้ โต้วางแผนล่อซื้อ ดิสเครดิตดีเอสไอ คาใจข้อมูลให้ปากคำหลุด
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → DSI รับสอบกรณีมูลนิธิกันจอมพลัง ช่วยสู้ เป็นคดีพิเศษแล้ว
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) เอ็นดริก เปิดใจอยากอำลา เรอัล มาดริด หวังหาโอกาสลงสนามต่อเนื
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Jose Mourinho's Endrick transfer stance could open AC Milan 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) José Mourinho takes to social media to smooth over Endrick s
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Jose Mourinho Fires Emphatic Response to Endrick’s Transfer 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) How José Mourinho & Real Madrid reacted to Endrick’s public 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick's comments anger Mourinho and leave Real Madrid disa
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Milan: Mourinho responds to Endrick with photo together and 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick Wants Real Madrid Exit as Jose Mourinho Stands in th
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick Defies Jose Mourinho, Says "I Want To Leave" Real Ma
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick Asks to Play and Mourinho Responds
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Real Madrid reject €80m AC Milan proposal for Endrick as Mou
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick defies Mourinho — Real Madrid star asks to leave clu
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick: Mourinho is an excellent coach, but I want to leave
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) I want to leave Madrid, Endrick tells Mourinho |
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Arsenal attacking target Endrick reveals eye-opening decisio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Real Madrid’s new Endrick tensions: Exit talk annoys Mourinh
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Will he back down? Mbappe behind Mourinho's refusal to sanct
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick sends clear message to Mourinho as he seeks Real Mad
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-january-exits-history) AC Milan ready big offer for Real Madrid but need Endrick to
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick podría marcharse del Real Madrid acogiéndose a la no
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Transfer: Real Madrid, Man Utd make progress over JJ Gabriel
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) แมนยูรับทรัพย์อื้อ! เรอัล มาดริด ยอมจ่ายค่าตัว เจเจ กาเบรียล
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Real Madrid to Pay Man Utd ‘Much Higher’ Fee Than Expected f
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Mourinho opposes Real Madrid winter squad changes; Endrick t
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Man Utd close to seven-figure JJ Gabriel deal as Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) JJ Gabriel saga set to end as Real Madrid close in on agreem
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) เอ็นดริก เปิดใจอยากอำลา เรอัล มาดริด หวังหาโอกาสลงสนามต่อเนื
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Jose Mourinho's Endrick transfer stance could open AC Milan 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Real Madrid holds its Christmas lunch without Florentino Per
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) How José Mourinho & Real Madrid reacted to Endrick’s public 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) In pictures: Cold embrace between Endrick and Mourinho deepe
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick's comments anger Mourinho and leave Real Madrid disa
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Romano: ‘A crack in Mourinho’s wall’ – Milan ready to ‘pay w
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick Wants Real Madrid Exit as Jose Mourinho Stands in th
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick Seeks Real Madrid Exit Despite Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick Defies Jose Mourinho, Says "I Want To Leave" Real Ma
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick Asks to Play and Mourinho Responds
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Real Madrid reject €80m AC Milan proposal for Endrick as Mou
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick defies Mourinho — Real Madrid star asks to leave clu
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick: Mourinho is an excellent coach, but I want to leave
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) I want to leave Madrid, Endrick tells Mourinho |
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) LaLiga: Real Madrid and Mourinho Keep a Close Eye on Benfica
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Two cup finals and a membership card: Mourinho’s history wit
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) LaLiga: Real Madrid and Mourinho Eye Portuguese Defender to 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Before facing Real Madrid.. CE Europa team confirms: “Mourin
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Cañizares señala a los representantes por el caso Endrick: "
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Mourinho's unusual connection with CE Europa, before the cla
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-january-exits-history) Real Madrid’s Top-5 January departures in the 21st century
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 4/10)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Real Madrid set to face CE Europa in Copa del Rey – the club
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Mourinho's unusual connection with CE Europa, before the cla
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Mourinho’s surprising connection with CE Europa ahead of Rea
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Who are CE Europa, Real Madrid’s fourth round Copa del Rey o
+คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 4/10)
   8/10 Jude Bellingham Becomes First €200m English Player At Real Madrid
-  7/10 Lucas Vázquez: “La realidad ha superado a los sueños”
   7/10 After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fitness Ahead
-  7/10 Jose Mourinho is showing shades of Carlo Ancelotti in his management s
-  7/10 Real Madrid - Mourinho : "Une excellente prestation d’Endrick, un matc
-  ฝากระบบ X หาภาพแทน: Jude Bellingham Becomes First €200m English Player At Real M
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Lucas Vázquez: “La realidad ha superado a los sueños”
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  ฝากระบบ X หาภาพแทน: Jose Mourinho is showing shades of Carlo Ancelotti in his ma
-  ฝากระบบ X หาภาพแทน: Real Madrid - Mourinho : "Une excellente prestation d’Endric
-  ฝากระบบ X หาภาพแทน: Breaking the mould! Ghana star Oscar Naasei cracks Jose Mour
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Riazor, una maldición para el Madrid que duró 18 años
-  ฝากระบบ X หาภาพแทน: LaLiga: Real Madrid and Mourinho Keep a Close Eye on Benfica
-  ฝากระบบ X หาภาพแทน: LaLiga: Real Madrid and Mourinho Eye Portuguese Defender to 
-  ฝากระบบ X หาภาพแทน: Manchester United rule out January move for Real Madrid defe
-  ฝากระบบ X หาภาพแทน: Jose Mourinho better not get any ideas after his Trent Alexa
-  ฝากระบบ X หาภาพแทน: Espi helps Real Madrid advance in Copa del Rey
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Arsenal: £108m Vinicius Junior deal tipped to reignite amid 
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  7/10 Lucas Vázquez: “La realidad ha superado a los sueños”
+  7/10 เหนือกว่าเอ็มบัปเปและวินิซิอุส? ดาวรุ่งเรอัล มาดริด โชว์ฟอร์มโหดทำสถิต
+  6/10 Mbappé se alía con la matemática
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.725, 137, 984, 983], 'main_face_x': [0.384, 0.499], 'head_cut': False, 'collage': False, 'people_x': [0.232, 0.675], 'face_bottom': 0.323, 'bottom_clear': True, 'score': 9}) Lucas Vázquez: “La realidad ha superado a los sueñ
+  ฝากระบบ X หาภาพแทน: เหนือกว่าเอ็มบัปเปและวินิซิอุส? ดาวรุ่งเรอัล มาดริด โชว์ฟอร์
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.57)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.52], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.99], 'face_bottom': 0.85, 'bottom_clear': True, 'score': 9}) El Real Madrid cumple dos años sin títulos
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Marca: Mbappé se alía con la matemática
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+  ถอดชื่อไทยใหม่ 16 ชื่อ
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว

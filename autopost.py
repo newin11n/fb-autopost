@@ -133,6 +133,7 @@ def fetch_items(page_cfg, cfg):
                 "title": title,
                 "link": e.get("link"),
                 "summary": summary,
+                "tags": [tag.get("term", "") for tag in (e.get("tags") or [])],
                 "source": source,
                 "google": is_google,
                 "ts": ts,
@@ -141,7 +142,24 @@ def fetch_items(page_cfg, cfg):
     return items
 
 
+def is_entertainment_item(item):
+    """Reject clear entertainment signals, regardless of the feed used."""
+    path = urllib.parse.unquote(urllib.parse.urlsplit(item.get("link") or "").path).lower()
+    if re.search(r"(?:^|/)(?:entertainment|entertain|celebrity|showbiz|บันเทิง|ข่าวบันเทิง)(?:/|$)", path):
+        return True
+    tags = {str(tag).strip().casefold() for tag in item.get("tags", [])}
+    if tags & {"entertainment", "celebrity", "showbiz", "บันเทิง", "ข่าวบันเทิง", "ข่าวดารา"}:
+        return True
+    title = item.get("title") or ""
+    if re.search(r"ข่าวบันเทิง|ข่าวดารา|วงการบันเทิง", title):
+        return True
+    return bool(re.search(r"กานต์|เสก\s*โลโซ", title) and
+                re.search(r"จ้างงาน|ไม่ขึ้นเวที|คอนเสิร์ต", title))
+
+
 def keep(item, page_cfg):
+    if page_cfg.get("block_entertainment") and is_entertainment_item(item):
+        return False
     title = item["title"]
     exc = page_cfg.get("exclude_keywords") or []
     if any(k.lower() in title.lower() for k in exc):

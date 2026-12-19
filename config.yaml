@@ -54,10 +54,11 @@ pages:
       เช่น ผลโหวต ศึกซักฟอก นายกฯ/รัฐมนตรีถูกถล่ม ฝ่ายค้านแฉ ตอบโต้กัน พรรคแตก ยุบสภา ให้คะแนน 8-10)
       (ผู้ใช้สั่ง 2026-12-10: เอาเฉพาะข่าวที่คนสนใจเยอะ ข่าวทั่วไปไม่ต้องโพสต์ เปลืองโควต้า ให้คะแนนข่าวธรรมดาไม่เกิน 5)
       ข่าวดราม่า ข่าวไวรัลที่คนพูดถึงทั้งโซเชียล ข่าวการเมืองที่มีการปะทะ โต้เถียง ตอบโต้กันระหว่างฝ่ายค้านกับฝ่ายรัฐบาล
-      หรือระหว่างนักการเมือง ข่าวอื้อฉาว ทุจริต แฉ ข่าวคดีดัง อาชญากรรมที่สังคมจับตา ข่าวคนดัง/ดารามีประเด็น
+      หรือระหว่างนักการเมือง ข่าวอื้อฉาว ทุจริต แฉ ข่าวคดีดัง อาชญากรรมที่สังคมจับตา
       ข่าวเรื่องปากท้องที่กระทบคนทั้งประเทศ (ราคาน้ำมัน ค่าไฟ ภาษี ค่าแรง) ข่าวด่วนเหตุการณ์ใหญ่
+    block_entertainment: true
     low_interest: >
-      (ผู้ใช้สั่ง 2026-12-11: ข่าวดาราเรื่องความรัก มีแฟน คบใคร เลิกกัน แต่งงาน ข่าวซุบซิบชีวิตส่วนตัวดารา เช่น ข่าวอั้ม พัชราภา ไร้สาระ ห้ามลง ให้คะแนน 1)
+      (ผู้ใช้สั่ง 2026-12-18: ไม่ลงข่าวบันเทิง ข่าวดารา นักร้อง อินฟลูเอนเซอร์ที่เป็นเรื่องส่วนตัว รวมทั้งดราม่า คอนเสิร์ต แฟนคลับ และข้อพิพาทส่วนตัว ให้คะแนน 1 แม้กระแสแรง; เน้นสังคม การเมือง และปากท้อง)
       ข่าวประชาสัมพันธ์ ข่าวบริษัท เปิดตัวสินค้า/แคมเปญ/โปรโมชั่น ข่าว CSR งานสัมมนา พิธีการ ลงนาม MOU
       ข่าวราชการประจำวันที่ไม่มีประเด็น ข่าวหุ้น/ตลาดทั่วไป ข่าวท้องถิ่นเล็กๆ ข่าวต่างประเทศที่ไม่เกี่ยวกับคนไทย บทความความรู้ทั่วไป
     writing_style: >
@@ -75,10 +76,8 @@ pages:
       - { name: ประชาชาติธุรกิจ, url: "https://www.prachachat.net/feed" }
       - { name: ไทยรัฐ, url: "https://www.thairath.co.th/rss/news" }
       - { name: ช่องวัน31, url: "https://www.one31.net/rss" }
-      - { name: ข่าวสด, url: "https://www.khaosod.co.th/entertainment/feed" }
       - { name: ข่าวสด, url: "https://www.khaosod.co.th/crime/feed" }
       - { name: ข่าวสด, url: "https://www.khaosod.co.th/around-thailand/feed" }
-      - { name: มติชน, url: "https://www.matichon.co.th/entertainment/feed" }
       - { name: มติชน, url: "https://www.matichon.co.th/local/crime/feed" }
       - { name: มติชน, url: "https://www.matichon.co.th/region/feed" }
       - { name: มติชน, url: "https://www.matichon.co.th/social/feed" }
@@ -87,7 +86,6 @@ pages:
       - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/hot.news.xml" }
       - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/news.crime.xml" }
       - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/news.social.xml" }
-      - { name: ไทยรัฐ, url: "https://www.thairath.co.th/rss/entertain" }
       - { name: เดลินิวส์, url: "https://www.dailynews.co.th/news/feed/" }
       # ข่าวการเมือง ลิงก์ตรงมีภาพ (ผู้ใช้สั่ง 2026-12-11: เน้นข่าวการเมือง การเมืองกำลังเดือด)
       - { name: มติชน, url: "https://www.matichon.co.th/politics/feed" }

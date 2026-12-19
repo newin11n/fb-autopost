@@ -5,25 +5,24 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) José Mourinho Says Endrick’s Real Madrid Exit Door "Even Mor
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho says Endrick exit door 'even more closed'
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho delivers new warning to Endrick as Real Madrid exit
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) 'Firmly shut' - Jose Mourinho insists Endrick respects Real 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho delivers brutal Endrick transfer verdict after exit
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho says Endrick’s Real Madrid exit door is “even more 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho Shuts Door On Endrick Exit From Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho responds to Endrick's Real Madrid exit plea with te
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: his worst Real Madrid experience? 48 press confere
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Door 'even more firmly shut' on Endrick departure, says Mour
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho aims dig at ‘unethical’ Milan and shuts Endrick doo
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho on Endrick’s Departure: ‘The Door Is Now Even More 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho dismisses the possibility of Endrik leaving Real Ma
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho rules out Endrick exit from Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: “The best thing in 2026 was beating Real Madrid… a
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) José Mourinho blocks Endrick's Real Madrid departure
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho closes door ‘even more’ on Endrick’s urge to leave 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho calls up Endrick and shuts the door on his exit
@@ -36,45 +35,47 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho rules out Endrick’s Real Madrid exit
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Door closed to Endrick exit from Real Madrid: Mourinho
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Door closed to Endrick exit from Madrid: Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: beating Real Madrid is my best memory of 2026, and
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho: “If the door to an Endrick exit was closed before,
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Door 'even more closed' on Endrick exit - Real Madrid manage
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Door 'even more closed' on Endrick exit - Mourinho
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Jose Mourinho Absolves Endrick to Cut Real Madrid’s Actual E
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Transfer latest: Jose Mourinho closes door on Endrick depart
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) What does Mourinho hate about managing Real Madrid?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho responds to Endrick's Real Madrid exit plea with te
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: his worst Real Madrid experience? 48 press confere
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: “The best thing in 2026 was beating Real Madrid… a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) 'Why isn't Arda Güler playing? Real Madrid is that kind of c
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Jose Mourinho Absolves Endrick to Cut Real Madrid’s Actual E
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) LaLiga: Mourinho reveals worst part of his time at Real Madr
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: Beating Real Madrid is my best memory of 2026, and
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho closes door on Endrick’s exit hopes
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho reveals biggest regret of Real Madrid return
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Man Utd reach decision on signing Real Madrid academy gradua
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick breaks his silence, joining a long list of Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens exit door: could Endrick break his Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens the exit door: could Endrick break free from
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Aumenta la suma del fichaje de JJ Gabriel por el Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) El Madrid podría jugar el partido de Copa con el Europa en e
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid Predicted Lineup vs. Deportivo: Big Hitters Retu
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid on the verge of historic feat against Deportivo 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: beating Real Madrid is my best memory of 2026, and
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick da su palabra al Milan: “Tienen un acuerdo verbal y 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick breaks his silence, joining a long list of Real Madr
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names official Real Madrid squa
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names Real Madrid's official sq
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens exit door: could Endrick break his Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens the exit door: could Endrick break free from
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick reacts angrily in Real Madrid training after Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) After Mourinho's comments, Endrick reacts angrily in Real Ma
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Aumenta la suma del fichaje de JJ Gabriel por el Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Hidalgo: “Contra el Madrid no te puedes dedicar sólo a defen
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Esta es la convocatoria del Real Madrid para viajar a Riazor
-  รวมเป็นโพสต์เดียว (endrick-training-anger): Endrick reacts angrily in Real Madrid training aft + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 7/60 ข่าว (เกณฑ์ 6/10)
-  8/10 'I come from a line of sporting greats but my role model is my mum': A
-  8/10 Olise sigue sin llegar a un acuerdo con el Bayern y comienza la guerra
-  8/10 Endrick da su palabra al Milan: “Tienen un acuerdo verbal y están disp
-  8/10 'Why isn't Arda Güler playing? Real Madrid is that kind of club' — Bom
-  8/10 Endrick reacts angrily in Real Madrid training after Mourinho's commen
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.06, 0.95], 'face_bottom': 0.73, 'bottom_clear': False, 'score': 9}) 'I come from a line of sporting greats but my role
-  ฝากระบบ X หาภาพแทน: 'I come from a line of sporting greats but my role model is 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.30-0.45)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 7}) Endrick da su palabra al Milan: “Tienen un acuerdo
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.18, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
-  ฝากระบบ X หาภาพแทน: Endrick da su palabra al Milan: “Tienen un acuerdo verbal y 
-  ฝากระบบ X หาภาพแทน: Endrick reacts angrily in Real Madrid training after Mourinh
-  ฝากระบบ X หาภาพแทน: What does Mourinho hate about managing Real Madrid?
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.81], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 9}) Hidalgo: “Contra el Madrid no te puedes dedicar só
-ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+คัดข่าวตามความน่าสนใจ: ผ่าน 5/60 ข่าว (เกณฑ์ 6/10)
+  7/10 'I come from a line of sporting greats but my role model is my mum': A
+  7/10 Man Utd reach decision on signing Real Madrid academy graduate in Janu
+  6/10 Real Madrid announce squad for La Liga match against Deportivo
+  6/10 Real Madrid Predicted Lineup vs. Deportivo: Big Hitters Return for Fin
+  6/10 Real Madrid on the verge of historic feat against Deportivo La Coruña 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.38, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.06, 0.94], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 9}) 'I come from a line of sporting greats but my role
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.26-0.52)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.44)
+  ฝากระบบ X หาภาพแทน: Real Madrid Predicted Lineup vs. Deportivo: Big Hitters Retu
+  ฝากระบบ X หาภาพแทน: Real Madrid on the verge of historic feat against Deportivo 
+ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 1)
 
-[1] Marca: Olise sigue sin llegar a un acuerdo con el Bayern y comienza la guerra fría entre el Madrid y el PSG: “Busca una mejora o un nuevo club”
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ โพสต์แล้ว id=498481313357999_122213559254769030
+[1] TEAMtalk: Man Utd reach decision on signing Real Madrid academy graduate in January
+  ถอดชื่อไทยใหม่ 7 ชื่อ
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → มาดริดยืนยัน ราอูล อาเซนซิโอผ่าตัดหน้าแข้งขวาแล้ว
+
+[2] Managing Madrid: Real Madrid announce squad for La Liga match against Deportivo
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚪️ มูรินโญ่ ประกาศรายชื่อ 24 นักเตะ เรอัล มาดริด ชุดเตรียมทำศึกกับ เดป

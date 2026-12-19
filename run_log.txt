@@ -3,110 +3,69 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 9
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-14) ยศชนัน ยื่นจีน3ข้อแก้เหมืองพม่าชี้น้ำแม่สายเกินเกณฑ์ 28 เท่า
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) ดรามาวินพัทยา โขกค่าโดยสารสาวจีน 250 บาท ระยะทางไม่ถึง 300 เ
-  รวมเป็นโพสต์เดียว (-): ตร.ปิดล้อม ชายคลั่งยิงแฟนในบ้านพัก ย่านลาดกระบัง เ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (dsi-kan-jomphang-extortion): ดีเอสไอ เร่งหาตัว! จนท.เรียกเงิน ปมคดีกันจอมพลัง | + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (was-pakorn-court-clash): “วัส” เตือน “ปกรณ์” ระวังก้าวล่วงอำนาจศาล ปมหวั่นข + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (oil-price-today): ราคาน้ำมันวันนี้ 19 ธันวาคม 2569 อัปเดตล่าสุด น้ำม + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 29/60 ข่าว (เกณฑ์ 5/10)
-  8/10 ตร.ปิดล้อม ชายคลั่งยิงแฟนในบ้านพัก ย่านลาดกระบัง เสียงปืนดังเป็นระยะ ม
-  8/10 กาฬสินธุ์ระอุ! นายก อบจ. ไม่โกรธ โดนติงทุ่ม 10 ล้านจัดงาน 3 วัน ท่ามกล
-  8/10 ดีเอสไอ เร่งหาตัว! จนท.เรียกเงิน ปมคดีกันจอมพลัง | TOJO NEWS
-  8/10 ศาลฟันโทษ "ลุยจิ แมนจิโอนี" คดีฆ่า CEO บริษัทประกัน หลั่งน้ำตาลั่น "ผม
-  8/10 แฉหลักฐานเด็ด! สอดไส้โครงการ SML Plus ชาวบ้านขอเต็นท์-โต๊ะ-เก้าอี้ แต่
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) โดนอีกแล้ว! “น้องเต้าหู้” วินจยย.ขูดค่ารถแถมขอทิปเพิ่ม | 18 
+  รวมเป็นโพสต์เดียว (pm25-bkk-high): สถานการณ์ฝุ่นละออง PM 2.5 ในกรุงเทพฯ ค่าฝุ่นเกินมา + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (dsi-kan-jomph): อธิบดีดีเอสไอสั่งสอบคนใน ปมร้อนคดี ‘กัน จอมพลัง’ + อีก 5 ข่าว
+  รวมเป็นโพสต์เดียว (mod-col-drug-return): กลาโหมโต้ดรามา คืนราชการ “พ.อ.หญิง” ยึดหลักสันนิษฐ + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (drunk-father-stab-daughter): สลด! พ่อเมาคลั่งแทงลูกสาววัย 11 ขวบดับ | 17 ธ.ค. 6 + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 5/10)
+  9/10 นี่มันสแกมเมอร์! “แขก คำผกา” ฟาดปมแทรกแซงบอร์ดประกันสังคม แฉพรรคการเมื
+  9/10 ศิริโชค รุกฆาต ยื่นปปช.สอบ ณัฏฐ์ชนน-ยศวัฒน์ เสียบบัตรแทนกัน เหตุวันลงค
+  9/10 คืนโรงงานขยะพิษสู่พื้นที่อุตสาหกรรม คืนผืนดินให้เกษตรกรไทย
+  9/10 สถานการณ์ฝุ่นละออง PM 2.5 ในกรุงเทพฯ ค่าฝุ่นเกินมาตรฐาน 22 พื้นที่
+  9/10 นายกฯ สั่งห้ามเคลื่อนย้ายขยะพิษข้ามพื้นที่
+  ฝากระบบ X หาภาพแทน: นี่มันสแกมเมอร์! “แขก คำผกา” ฟาดปมแทรกแซงบอร์ดประกันสังคม แฉ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.697, 0.046, 0.99, 0.169], 'main_face_x': [0.174, 0.375], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.505], 'face_bottom': 0.487, 'bottom_clear': True, 'score': 6}) ศิริโชค รุกฆาต ยื่นปปช.สอบ ณัฏฐ์ชนน-ยศวัฒน์ เสียบบ
+  ฝากระบบ X หาภาพแทน: ศิริโชค รุกฆาต ยื่นปปช.สอบ ณัฏฐ์ชนน-ยศวัฒน์ เสียบบัตรแทนกัน 
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ตร.ปิดล้อม ชายคลั่งยิงแฟนในบ้านพัก ย่านลาดกระบัง เสียงปืนดัง
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.096, 0.978, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 7}) กาฬสินธุ์ระอุ! นายก อบจ. ไม่โกรธ โดนติงทุ่ม 10 ล้า
+  ฝากระบบ X หาภาพแทน: คืนโรงงานขยะพิษสู่พื้นที่อุตสาหกรรม คืนผืนดินให้เกษตรกรไทย
+  ฝากระบบ X หาภาพแทน: สถานการณ์ฝุ่นละออง PM 2.5 ในกรุงเทพฯ ค่าฝุ่นเกินมาตรฐาน 22 พ
+  ฝากระบบ X หาภาพแทน: นายกฯ สั่งห้ามเคลื่อนย้ายขยะพิษข้ามพื้นที่
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) อธิบดีดีเอสไอสั่งสอบคนใน ปมร้อนคดี ‘กัน จอมพลัง’
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: กาฬสินธุ์ระอุ! นายก อบจ. ไม่โกรธ โดนติงทุ่ม 10 ล้านจัดงาน 3 
-  ใช้ข่าวเดียวกันจาก เดลินิวส์ แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ศาลฟันโทษ "ลุยจิ แมนจิโอนี" คดีฆ่า CEO บริษัทประกัน หลั่งน้ำ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: อธิบดีดีเอสไอสั่งสอบคนใน ปมร้อนคดี ‘กัน จอมพลัง’
+  ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.046, 0.99, 0.963], 'main_face_x': [0.598, 0.942], 'head_cut': False, 'collage': True, 'people_x': [0.509, 0.999], 'face_bottom': 0.288, 'bottom_clear': False, 'score': 4}) ธนเดช ถามกลับกลาโหม 4 ข้อ หลังอ้างมนุษยธรรม ให้พ.อ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: แฉหลักฐานเด็ด! สอดไส้โครงการ SML Plus ชาวบ้านขอเต็นท์-โต๊ะ-เ
+  ฝากระบบ X หาภาพแทน: สลด! พ่อเมาคลั่งแทงลูกสาววัย 11 ขวบดับ | 17 ธ.ค. 69 | ไทยรัฐ
+  ฝากระบบ X หาภาพแทน: สาวควงอีโต้บุกชิงเงินธนาคาร 4 แสน
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘ทูตรัศม์’ อัดประกันสังคมก้าวหน้า มัวแต่จับผิดเรื่องหยุมหยิม
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ตั้งข้อหาเจ้าของเดย์แคร์! ปล่อย “แรคคูนสัตว์เลี้ยง” กัดทารกว
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: สลด CRV กลับจากเที่ยวเขาค้อ พุ่งชนท้าย 6 ล้อจอดข้างทาง พ่อแม
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 29 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] ไทยโพสต์: ‘ศิริโชค’ เดินหมากรุกฆาต! ยื่น ป.ป.ช. อีกคดี ปมสัญญากู้เงิน ‘เนวิน’ 9 แสน
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 7
-[!] ดึงข่าวไม่ได้: Mirror (403 Client Error: Forbidden for url: https://www.mirror.co.uk/sport/football/?service=rss)
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
-[!] ดึงข่าวไม่ได้: 90min (403 Client Error: Forbidden for url: https://www.90min.com/feed)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) เอ็นดริก เปิดใจอยากอำลา เรอัล มาดริด หวังหาโอกาสลงสนามต่อเนื
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Jose Mourinho Fires Emphatic Response to Endrick’s Transfer 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick's comments anger Mourinho and leave Real Madrid disa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Milan: Mourinho responds to Endrick with photo together and 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick Defies Jose Mourinho, Says "I Want To Leave" Real Ma
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick Asks to Play and Mourinho Responds
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick: Mourinho is an excellent coach, but I want to leave
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) I want to leave Madrid, Endrick tells Mourinho |
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Real Madrid’s new Endrick tensions: Exit talk annoys Mourinh
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Will he back down? Mbappe behind Mourinho's refusal to sanct
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick sends clear message to Mourinho as he seeks Real Mad
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Real Madrid star Endrick publicly declares: 'I want to leave
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick: “Mourinho is a great coach but I want to leave”
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick drops bombshell as he publicly reveals his desire to
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Endrick speaks out, changing everything in Milan's stand-off
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) 'I Want to Leave': Endrick Seeks Real Madrid Exit Amid Mouri
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) 'I want to leave' insists Endrick despite Jose Mourinho prai
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) โรมาโน่ เผย!! เอ็นดริค อยากย้ายออกจากราชันชุดขาว เหตุได้ลงสน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) เอ็นดริก เชื่อว่าจะได้ย้ายจาก เรอัล มาดริด ช่วงมกราคมนี้
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Real Madrid star tells Mourinho he wants to leave minutes af
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Real Madrid star tells Jose Mourinho he wants to leave minut
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Brazil striker Endrick wants to leave Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Man Utd close to seven-figure JJ Gabriel deal as Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Jose Mourinho's Endrick transfer stance could open AC Milan 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) In pictures: Cold embrace between Endrick and Mourinho deepe
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Romano: ‘A crack in Mourinho’s wall’ – Milan ready to ‘pay w
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Arsenal attacking target Endrick reveals eye-opening decisio
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Real Madrid - Mourinho : "Une excellente prestation d’Endric
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Breaking the mould! Ghana star Oscar Naasei cracks Jose Mour
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Copa del Rey: Mourinho hails Real Madrid after 3-1 win again
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho hails Endrick: "Endrick's display was serious; that
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Endrick praised by Mourinho after Real Madrid's 3-0 cup win
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: naasei-debut-avila) 'A dream since childhood!' - Academy graduate Angel Carvajal
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Copa del Rey: What Mourinho said about Endrick, Vinicius aft
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-rumor) Arsenal: £108m Vinicius Junior deal tipped to reignite amid 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-january-exits-history) Real Madrid’s Top-5 January departures in the 21st century
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: carlos-espi-goal-avila) Espi helps Real Madrid advance in Copa del Rey
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Two cup finals and a membership card: Mourinho’s history wit
-  รวมเป็นโพสต์เดียว (canizares-endrick-agents): Cañizares señala a los representantes por el caso  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 4/10)
-  8/10 Barcelona president takes cheeky dig at Real Madrid and Mourinho over 
-  7/10 Mbappé se alía con la matemática
-  7/10 Cañizares señala a los representantes por el caso Endrick: "Se están m
-  7/10 "Si yo fuera Olise, iría al PSG antes que al Real Madrid para ganar tí
-  6/10 LaLiga: Real Madrid and Mourinho Eye Portuguese Defender to Bolster th
-  ฝากระบบ X หาภาพแทน: Barcelona president takes cheeky dig at Real Madrid and Mour
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: "Si yo fuera Olise, iría al PSG antes que al Real Madrid par
-  ฝากระบบ X หาภาพแทน: LaLiga: Real Madrid and Mourinho Eye Portuguese Defender to 
-  ฝากระบบ X หาภาพแทน: Didier Deschamps questions Harry Kane’s Ballon d’Or win as h
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 0 (สำรอง 0)

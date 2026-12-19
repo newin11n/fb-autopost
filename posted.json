@@ -1068,12 +1068,14 @@
 "533904023765526|https://www.khaosod.co.th/?p=10507599",
 "533904023765526|https://www.matichon.co.th/?p=6019956",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6450854",
-"533904023765526|https://www.khaosod.co.th/?p=10507673"
+"533904023765526|https://www.khaosod.co.th/?p=10507673",
+"533904023765526|https://www.matichon.co.th/?p=6019792",
+"498481313357999|https://www.teamtalk.com/?p=2503925"
 ],
 "daily": {
 "2026-12-19": {
-"498481313357999": 20,
-"533904023765526": 26
+"498481313357999": 21,
+"533904023765526": 27
 }
 },
 "stories": {
@@ -1187,6 +1189,10 @@
 "szoboszlai-liverpool-real-madrid": {
 "ts": 1797686511.3410122,
 "title": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola"
+},
+"trent-liverpool-real-madrid": {
+"ts": 1797697339.9046628,
+"title": "Trent Alexander-Arnold reacts after learning Liverpool actively trying to sign him from Real Madrid "
 }
 }
 }

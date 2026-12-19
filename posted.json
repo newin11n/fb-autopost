@@ -1055,12 +1055,20 @@
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264804/riazor-maldicion-madrid-duro-18-anos.html",
 "533904023765526|https://www.matichon.co.th/?p=6019836",
 "533904023765526|https://www.matichon.co.th/?p=6019811",
-"533904023765526|https://www.khaosod.co.th/?p=10507545"
+"533904023765526|https://www.khaosod.co.th/?p=10507545",
+"533904023765526|https://www.thaipost.net/?p=1131640",
+"533904023765526|https://www.matichon.co.th/?p=6019858",
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/19/mourinho-convoca-endrick-medirse-deportivo.html",
+"498481313357999|CBMi1wFBVV95cUxNTGxFZEotMTY5am1VM1pjZUFWeEVUX0stZlJDR1kxMlFaVzV3Yk1jb1l1ZXdnUU41S2pLbks1U19hbzRKSVBkYlNkRnFib1dxd1NwcnhXOHViUm5XY1RQTXNTb2Q5aGhEdkRsYmhfZmhOb0FNclBvOENXRzBVWFV1WDNRZkk4MWNaQ2pUOFpsZll4czlYUGtOTmpKWFBVZVZ3cjFmemZHa0wzX1dJSlFidWd3MFpmZnFCYWFGTWUwTlkzbUVDR0hJdDhkblVlZXZlYzFxeFpxUQ",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264850/endrick-marcharse-real-madrid-acogiendose-normativa-fifa.html",
+"498481313357999|https://www.managingmadrid.com/116881/daily-thread-dec-18-2026",
+"498481313357999|https://www.football365.com/?p=937680",
+"498481313357999|https://www.teamtalk.com/?p=2503863"
 ],
 "daily": {
 "2026-12-19": {
-"498481313357999": 16,
-"533904023765526": 20
+"498481313357999": 20,
+"533904023765526": 22
 }
 },
 "stories": {
@@ -1092,13 +1100,13 @@
 "sek-loso-concert-fraud-dispute": {
 "ts": 1797675858.6444213,
 "title": "กานต์ วิภากร สาบานไม่เคยโกง เบรก เสก อย่าสนใจดราม่า ลั่นเดี๋ยวจัดการเอง"
+},
+"suchart-factory-inspection": {
+"ts": 1797686353.0222142,
+"title": "สุชาติสั่งห้ามแผ่ว! ฉก.ควบคุมมลพิษ ชุดที่ 2 ลุยตรวจโรงงานรีไซเคิลปราจีนบุรี พบจัดการกากอุตสาหกรรมไม่"
 }
 },
 "498481313357999": {
-"mourinho-post-avila-presser": {
-"ts": 1797549656.412554,
-"title": "Mourinho: \"Diez 'primeras' están fuera. Los pequeños han hecho historia\""
-},
 "endrick-wants-to-leave": {
 "ts": 1797582362.1098938,
 "title": "Real Madrid star tells Jose Mourinho he wants to leave minutes after playing full 90 minutes in Copa"
@@ -1158,6 +1166,22 @@
 "real-madrid-riazor-history": {
 "ts": 1797679402.1860209,
 "title": "Riazor, una maldición para el Madrid que duró 18 años"
+},
+"mourinho-squad-deportivo": {
+"ts": 1797686422.7548962,
+"title": "Mourinho convoca a Endrick para medirse al Deportivo"
+},
+"mbappe-fitness-arsenal": {
+"ts": 1797686434.469286,
+"title": "Endrick podría marcharse del Real Madrid acogiéndose a la normativa FIFA"
+},
+"lucas-vazquez-interview": {
+"ts": 1797686445.9295251,
+"title": "DAILY THREAD | Dec 19, 2026"
+},
+"szoboszlai-liverpool-real-madrid": {
+"ts": 1797686511.3410122,
+"title": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola"
 }
 }
 }

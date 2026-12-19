@@ -1,45 +1,5 @@
 [
  {
-  "page": "tao",
-  "story": "https://www.thaipost.net/?p=1131198",
-  "score": 8,
-  "title": "รอยแยกชายแดนใต้ | ห้องข่าวไทยโพสต์สุดสัปดาห์",
-  "source": "ไทยโพสต์",
-  "link": "https://www.thaipost.net/news-update/1131198/",
-  "others": [],
-  "ts": "2026-12-19 21:18"
- },
- {
-  "page": "tao",
-  "story": "CBMiW0FVX3lxTE81em15dVVET3VpWEluVlQ1dHdSVDlyVDR0YW9jNXVSRUIzVkNwNXZMRFJBd2pfSDVSWUttUy1BNHJnN095SkFLU1cwMHQwLVI2WC1CeTVzX1ExLW8",
-  "score": 7,
-  "title": "“ภคมน” ฟังเสียงพ่อค้าแม่ค้าหาดใหญ่! หวั่นค่าเหยียบแผ่นดิน 450 บาท ไล่นักท่องเที่ยวมาเลเซีย",
-  "source": "เนชั่นทีวี",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81em15dVVET3VpWEluVlQ1dHdSVDlyVDR0YW9jNXVSRUIzVkNwNXZMRFJBd2pfSDVSWUttUy1BNHJnN095SkFLU1cwMHQwLVI2WC1CeTVzX1ExLW8?oc=5",
-  "others": [],
-  "ts": "2026-12-19 21:18"
- },
- {
-  "page": "tao",
-  "story": "CBMiW0FVX3lxTE5Dclp1VGI0WjZDcnhUaFRPWDlsbWJySnpzZGZtXzJOVE9tN2RDcnFka3JNeGpPQnprVGQ4Z21YM0ljS1E2cjZPcWRUb2VSQ0V4UWFVYnB3SnR5djQ",
-  "score": 7,
-  "title": "“สรรเพชญ” เปิดงาน “เนรมิตหาดใหญ่” ดันเศรษฐกิจ–ท่องเที่ยวสงขลาคึกคัก",
-  "source": "เนชั่นทีวี",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dclp1VGI0WjZDcnhUaFRPWDlsbWJySnpzZGZtXzJOVE9tN2RDcnFka3JNeGpPQnprVGQ4Z21YM0ljS1E2cjZPcWRUb2VSQ0V4UWFVYnB3SnR5djQ?oc=5",
-  "others": [],
-  "ts": "2026-12-19 21:18"
- },
- {
-  "page": "windista",
-  "story": "CBMitAFBVV95cUxQZXU1aXpCaHJXSDMwV2ItV2tlM1Nlb20tVE1YaTl0TF9ucC0wRnFRMXZjSnh5N0p4a2U4YlpIUXM4Y2doOF90WnZYTjhReUJlalJLZlNqRmx4TlEtY3V1WEllZDROQ2RwMGUyRGc0Mm4tMVQzOF9YWi1YQVlBQUgtNm1tejdpRlFhY2l6NkkxS29mdlUyeHl2bDAxS21vMUJTclVzUlJsN2c5TFJsM1A2UUtzcm0",
-  "score": 8,
-  "title": "Toni Kroos just exposed the biggest flaw Jose Mourinho fixed at Real Madrid",
-  "source": "The Real Champs",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXU1aXpCaHJXSDMwV2ItV2tlM1Nlb20tVE1YaTl0TF9ucC0wRnFRMXZjSnh5N0p4a2U4YlpIUXM4Y2doOF90WnZYTjhReUJlalJLZlNqRmx4TlEtY3V1WEllZDROQ2RwMGUyRGc0Mm4tMVQzOF9YWi1YQVlBQUgtNm1tejdpRlFhY2l6NkkxS29mdlUyeHl2bDAxS21vMUJTclVzUlJsN2c5TFJsM1A2UUtzcm0?oc=5",
-  "others": [],
-  "ts": "2026-12-19 21:23"
- },
- {
   "page": "windista",
   "story": "CBMivwFBVV95cUxNVVpKOHF2d3otU3VDX3pPdlhCM1ZoVjFTM0h3dFB3S05xSDk2Um9JbkRUbkdReGpyNFVjRDBfZHBILVlaV2phX2JTLV9NSk1UU0VNZjE3TFpZYW9WQXBmTlA0b1ZKNjBWQzBDdUdMUzN6NFVSWVRDUldrSlFnMWRneVo3WGJFRkRHMTNyVXZFbkJmZHZhYTVMa1A1R3BvOG1VRlpuYzhfWGlJUWFFN05EZGJnd3RONkdXRDJPMFNNQQ",
   "score": 7,
@@ -406,5 +366,52 @@
   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSlA1aTVyYzF6UkloYUpfSC1JWVBRUU1oUE9wR1RSR21YX0lpUjlld2NMdlByamNKbEtmcnZvNmttVlBUYllJV1UtZUwta2xMX3FIbFJGZU8xZHdUTjN4YVpWZ0xqMFRfMnA1SlpwbFJPUUtyQW1UMm1WdTNITU9MdGNvUkM5UDRNQ19saFExRFFyREJVc24xOEU5WW1DOFVSbnFFbDJELXdFQmZ0SDczbFBuUlZnakdZbDliLURsU2hIa01seEdJQVAybVBuVHlUb1lnd25hc29EcENHN2lRNVF6UjRwcjM4SC1BZFdsWXI?oc=5",
   "others": [],
   "ts": "2026-12-20 01:18"
+ },
+ {
+  "page": "windista",
+  "story": "mourinho-milan-endrick",
+  "score": 9,
+  "title": "Mourinho: ‘Endrick door is closed, Milan are being unethical’ pursuing Real Madrid talent",
+  "source": "Football Italia",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WcVhQZlREQkJWN3phcUs2TXRaOXF1cXFleFowZmFMcnMtUUJSbTVRNzU1OTRFYXpLVS11MzV0X0lvNkFXSHl1VkhRUzdfUDdwR1lPcWJTUnRYSi1BMXJmcVc4SWV5SF9Vc011ejBsUXRPaVNObXBXVW9RSHdjZ9IBgwFBVV95cUxPVjl3dnN5cUJ2UWpwcWphQUZxNVhMMk9iQzRQeHdOWTk2ZkNMRl9HcE9BWlJieUVkLUxrUXYxVy1CX2d1TDktd1liYnZSeVJaWkFKVEhRbFN4VllrS2xwUEZJS1B5YW8wYURuOVd1V1FxeXdvLTNhYk0xUDI0bHlyajlIMA?oc=5",
+  "others": [
+   "beIN SPORTS: Mourinho Takes Firmer Stance on Endrick's Real Madrid Exit: \"The Door Is Even More Closed Now\"",
+   "Sportscape Magazine: José Mourinho Says Endrick’s Real Madrid Exit Door \"Even More Closed\"",
+   "Geo Super: Mourinho says Endrick exit door 'even more closed'",
+   "roundtable.io: Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants AC Milan"
+  ],
+  "ts": "2026-12-20 02:17"
+ },
+ {
+  "page": "windista",
+  "story": "hargreaves-analysis-madrid",
+  "score": 9,
+  "title": "Owen Hargreaves urges Arsenal to sign Real Madrid superstar in January",
+  "source": "now.arsenal",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3NKNWVCWktVQWh4bnZZVDJ0TEwxYlFJc0IwaUF1ZWtDVFBYV0RzRG5SWTE4MWVLMDJ6QXRuellSbVZaaEpNeEN5MENOVVBxTzBVWUhBajMxZjhrZ01UdFo1dUVkenJHMmltV0dVSXR1Q0J5ejBjSzlUVGVFQXZ0YzRJLXkxeGVyRVh1c3RjQjgtRXhkSWJTT29XM3hsWldDV05fZzQ5SWlnVUxmdldTNER3?oc=5",
+  "others": [],
+  "ts": "2026-12-20 02:17"
+ },
+ {
+  "page": "windista",
+  "story": "milan-endrick-rumor",
+  "score": 8,
+  "title": "'I can't say anything' - AC Milan CEO Markus Krosche fuels Endrick speculation with tight-lipped response to Real Madrid exit talk and Jose Mourinho jab",
+  "source": "Goal.com",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSV9wUGpjR3JaaG1NWTc0U3NkSUJzZld5WWh3cTdyR1MtQXo1WHYzSmtnRThiWGNGd1p5MDFxN19KUzh0Y1N1OE5jSm1QMGRxRWpITDlPMmdwb25mZG5VOThwY19wYnA1cTNGMFR4dXF3UmxWWGYydFByN1dnVC1Pemh2OTcxSGRJRHN4eUFkZWFWSzFnbUZOWmF5ZHhMQ0NmR3BNa3R4UjMxWE1LUlFsSGU3Zw?oc=5",
+  "others": [
+   "LiveScore: Milan open Endrick's closed door: will Mourinho change his stance?"
+  ],
+  "ts": "2026-12-20 02:17"
+ },
+ {
+  "page": "windista",
+  "story": "andri-gudjohnsen-academy",
+  "score": 6,
+  "title": "'I come from a line of sporting greats but my role model is my mum': ANDRI GUDJOHNSEN on chasing Championship promotion with Blackburn Rovers, academy stints at Barcelona AND Real Madrid - and growing",
+  "source": "Daily Mail",
+  "link": "https://www.dailymail.com/sport/football/article-16356823/role-model-mum-ANDRI-GUDJOHNSEN-Championship-promotion-Blackburn-Rovers-Barcelona-Real-Madrid-famous-father-Eidur.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+  "others": [],
+  "ts": "2026-12-20 02:18"
  }
 ]

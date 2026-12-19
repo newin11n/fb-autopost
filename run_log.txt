@@ -2,107 +2,127 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 6
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
-  รวมเป็นโพสต์เดียว (military-drug-scandal-return): ทำไมได้กลับเข้ารับราชการ! กลาโหมแจง 4 เหตุผลคืนตำแ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (fujifilm-xt6): กล้องฟูจิ X-T6 รวมข่าวที่เกี่ยวกับ กล้องฟูจิ X-T6 + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/56 ข่าว (เกณฑ์ 5/10)
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  รวมเป็นโพสต์เดียว (mod-daeng-drug-scandal-return): ทำไมได้กลับเข้ารับราชการ! กลาโหมแจง 4 เหตุผลคืนตำแ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (buntoon-add-carabao-uthen): ‘แอ๊ด คาราบาว’ เผยเรื่องราวดีๆ ‘บัณฑูร ล่ำซำ’ มอบเ + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 5/10)
+  9/10 ยศชนัน ยื่นจีน3ข้อแก้เหมืองพม่าชี้น้ำแม่สายเกินเกณฑ์ 28 เท่า
   9/10 อนุทินถกเดือดบิ๊กมท. ซัดโกงสอบท้องถิ่น เสนียด ทำให้ทั้งกระทรวงเหม็นเน่
-  8/10 ทำไมได้กลับเข้ารับราชการ! กลาโหมแจง 4 เหตุผลคืนตำแหน่ง ‘พ.อ.หญิง’ ปมคด
-  8/10 วงประชุมเดือด! “ศุภชัย” ซัด “โรม” ทำตามอำเภอใจ ค้านถกปมไอเดียร์
-  7/10 ตำรวจสอบสวนกลาง (CIB) ร่วมกับ ป.ป.ท. สืบสวนจับกุม “ปฏิบัติการ 101 ไร้ท
-  7/10 กทม. ปลดล็อกงบสมทบเยียวยาน้ำท่วม เร่งโอนเงินบ่ายนี้ ตั้งเป้าเคลียร์จบใ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.78, 0.07, 0.98, 0.16], 'main_face_x': [0.39, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.8], 'face_bottom': 0.67, 'bottom_clear': False, 'score': 6}) อนุทินถกเดือดบิ๊กมท. ซัดโกงสอบท้องถิ่น เสนียด ทำให
+  8/10 นับถอยหลัง "คนไทยทุกคน" ต้องแจ้งรายได้รัฐบาล! คนรายได้น้อยจ่อรับเงินช่
+  8/10 “วัส” เตือน “ปกรณ์” ระวังก้าวล่วงอำนาจศาล ปมหวั่นข้าราชการใส่เกียร์ว่า
+  8/10 ‘วัส’ เตือนรัฐบาลระวังล้ำเส้นอำนาจศาล หลัง ‘ปกรณ์’ จ่อหารือประธานศาลฎี
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.994, 0.161], 'main_face_x': [0.301, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.994], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) ยศชนัน ยื่นจีน3ข้อแก้เหมืองพม่าชี้น้ำแม่สายเกินเกณ
+  ฝากระบบ X หาภาพแทน: ยศชนัน ยื่นจีน3ข้อแก้เหมืองพม่าชี้น้ำแม่สายเกินเกณฑ์ 28 เท่า
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [760, 33, 983, 116], 'main_face_x': [387, 623], 'head_cut': False, 'collage': False, 'people_x': [216, 773], 'face_bottom': 0.589, 'bottom_clear': True, 'score': 8}) อนุทินถกเดือดบิ๊กมท. ซัดโกงสอบท้องถิ่น เสนียด ทำให
   ฝากระบบ X หาภาพแทน: อนุทินถกเดือดบิ๊กมท. ซัดโกงสอบท้องถิ่น เสนียด ทำให้ทั้งกระทร
+  ฝากระบบ X หาภาพแทน: นับถอยหลัง "คนไทยทุกคน" ต้องแจ้งรายได้รัฐบาล! คนรายได้น้อยจ่
+  ฝากระบบ X หาภาพแทน: “วัส” เตือน “ปกรณ์” ระวังก้าวล่วงอำนาจศาล ปมหวั่นข้าราชการใส
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.87], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 9}) ‘วัส’ เตือนรัฐบาลระวังล้ำเส้นอำนาจศาล หลัง ‘ปกรณ์’
+  ฝากระบบ X หาภาพแทน: ‘วัส’ เตือนรัฐบาลระวังล้ำเส้นอำนาจศาล หลัง ‘ปกรณ์’ จ่อหารือป
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.68, 0.957, 0.155], 'main_face_x': [0.016, 0.2], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 6}) น.ส.เพชร แจ้งจับชุดตลบหลังบุกรวบ ‘จนท.ดีเอสไอ’ เอี
+  ฝากระบบ X หาภาพแทน: น.ส.เพชร แจ้งจับชุดตลบหลังบุกรวบ ‘จนท.ดีเอสไอ’ เอี่ยวรับ 3 แ
+  ฝากระบบ X หาภาพแทน: “พี่กร อีกมุม” ส่งกำลังใจ “กัน จอมพลัง-กฤตนัย” วอนสังคมอย่าด
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.054, 0.998, 0.165], 'main_face_x': [0.344, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.725], 'face_bottom': 0.518, 'bottom_clear': True, 'score': 6}) ภราดร ชี้4หน่วยงานเศรษฐกิจ เคาะงบฯรายจ่ายปี71ทะลุ3
+  ฝากระบบ X หาภาพแทน: ภราดร ชี้4หน่วยงานเศรษฐกิจ เคาะงบฯรายจ่ายปี71ทะลุ3.9ล้านล้าน
   ฝากระบบ X หาภาพแทน: ทำไมได้กลับเข้ารับราชการ! กลาโหมแจง 4 เหตุผลคืนตำแหน่ง ‘พ.อ.
-  ฝากระบบ X หาภาพแทน: วงประชุมเดือด! “ศุภชัย” ซัด “โรม” ทำตามอำเภอใจ ค้านถกปมไอเดี
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.86], 'face_bottom': 0.5, 'bottom_clear': True, 'score': 8}) ‘ทูตรัศม์’ อัดประกันสังคมก้าวหน้า มัวแต่จับผิดเรื่
+  ฝากระบบ X หาภาพแทน: ‘ทูตรัศม์’ อัดประกันสังคมก้าวหน้า มัวแต่จับผิดเรื่องหยุมหยิม
   ฝากระบบ X หาภาพแทน: ตำรวจสอบสวนกลาง (CIB) ร่วมกับ ป.ป.ท. สืบสวนจับกุม “ปฏิบัติกา
-  ฝากระบบ X หาภาพแทน: กทม. ปลดล็อกงบสมทบเยียวยาน้ำท่วม เร่งโอนเงินบ่ายนี้ ตั้งเป้า
-  ฝากระบบ X หาภาพแทน: ปอศ.จ่อประสาน DSI ปมรับคดีพิเศษ ‘มูลนิธิกันจอมพลัง’ สอบสวนปร
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [[0.898, 0.051, 0.97, 0.126]], 'main_face_x': [[0.375, 0.541]], 'head_cut': False, 'collage': False, 'people_x': [[0.0, 0.999]], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) คุมตัวมือมีดทำแผน หลังฆ่าหนุ่มใหญ่เพื่อนร่วมวงเหล้
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.088, 0.978, 0.963], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) อุตุฯเตือน อุณหภูมิลดฮวบ 2-4 องศาฯ “ภาคเหนือ” ยอดด
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.38, 0.62], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) ลมหนาวมาแล้ว! กรมอุตุฯ เผยอีสานเย็นลงก่อน 2-4 องศา
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.449, 0.871, 0.548, 0.893], 'main_face_x': [0.453, 0.598], 'head_cut': False, 'collage': False, 'people_x': [0.197, 632], 'face_bottom': 0.334, 'bottom_clear': True, 'score': 7}) ชีวิตคู่ 13 ปีพัง! เมียเอะใจ ติดโรคทางเพศสัมพันธ์ 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.076, 0.98, 0.984], 'main_face_x': [0.198, 0.327], 'head_cut': False, 'collage': False, 'people_x': [0.065, 0.875], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 8}) “นาบิล” โค่น “นิโค” คืนบัลลังก์แชมป์โลก ONE มวยไทย
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ข่าวสด: รวบบัญชีม้าคาธนาคาร ตุ๋นเล่นเกมแลกส่วนลด ก่อนหลอกโอนเงินกว่า 9 แสน
-  ✓ ลงสตอรี่แล้ว id=1213843281160434
-  ✓ โพสต์แล้ว id=533904023765526_1026544087190696
-
-[2] ข่าวสด: คุมตัวมือมีดทำแผน หลังฆ่าหนุ่มใหญ่เพื่อนร่วมวงเหล้า อ้างเมาหนักจนหลอน
+[1] ไทยโพสต์: จากจอแก้วสู่สภา! ป.ป.ช.ฟัน ‘รณฤทธิชัย คานเขต’ รวยผิดปกติ 18.7 ล้าน
   ถอดชื่อไทยใหม่ 2 ชื่อ
-  ตั้งเวลาโพสต์ 06:29
-  ✓ ลงสตอรี่แล้ว id=1922058585513603
-  ✓ โพสต์แล้ว id=1026544323857339
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ✓ ลงสตอรี่แล้ว id=1595522606969439
+  ✓ โพสต์แล้ว id=533904023765526_1026578847187220
+
+[2] เดลินิวส์: “นาบิล” โค่น “นิโค” คืนบัลลังก์แชมป์โลก ONE มวยไทย
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ตั้งเวลาโพสต์ 07:30
+  ✓ ลงสตอรี่แล้ว id=2261482021417782
+  ✓ โพสต์แล้ว id=1026579323853839
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 7
+บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~14 โพสต์ → รอบนี้โพสต์ 6
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) เอ็นดริก เปิดใจอยากอำลา เรอัล มาดริด หวังหาโอกาสลงสนามต่อเนื
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Jose Mourinho Fires Emphatic Response to Endrick’s Transfer 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick's comments anger Mourinho and leave Real Madrid disa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Milan: Mourinho responds to Endrick with photo together and 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick Defies Jose Mourinho, Says "I Want To Leave" Real Ma
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) I want to leave Madrid, Endrick tells Mourinho |
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star Endrick publicly declares: 'I want to leave
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick: “Mourinho is a great coach but I want to leave”
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick drops bombshell as he publicly reveals his desire to
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'I Want to Leave': Endrick Seeks Real Madrid Exit Amid Mouri
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'I want to leave' insists Endrick despite Jose Mourinho prai
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Romano: ‘A crack in Mourinho’s wall’ – Milan ready to ‘pay w
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick Asks to Play and Mourinho Responds
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Arsenal attacking target Endrick reveals eye-opening decisio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick: Mourinho is an excellent coach, but I want to leave
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) I want to leave Madrid, Endrick tells Mourinho |
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Real Madrid’s new Endrick tensions: Exit talk annoys Mourinh
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Real Madrid - Mourinho : "Une excellente prestation d’Endric
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick sends clear message to Mourinho as he seeks Real Mad
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Copa del Rey: Mourinho hails Real Madrid after 3-1 win again
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Endrick speaks out, changing everything in Milan's stand-off
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) โรมาโน่ เผย!! เอ็นดริค อยากย้ายออกจากราชันชุดขาว เหตุได้ลงสน
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) เอ็นดริก เชื่อว่าจะได้ย้ายจาก เรอัล มาดริด ช่วงมกราคมนี้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star Endrick publicly declares: 'I want to leave
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick: “Mourinho is a great coach but I want to leave”
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Endrick drops bombshell as he publicly reveals his desire to
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick speaks out, changing everything in Milan's stand-off
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) 'I want to leave' insists Endrick despite Jose Mourinho prai
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Mourinho hails Endrick: "Endrick's display was serious; that
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-rumor) Arsenal: £108m Vinicius Junior deal tipped to reignite amid 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Breaking the mould! Ghana star Oscar Naasei cracks Jose Mour
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Man Utd close to seven-figure JJ Gabriel deal as Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star tells Mourinho he wants to leave minutes af
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star tells Jose Mourinho he wants to leave minut
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Brazil striker Endrick wants to leave Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Endrick praised by Mourinho after Real Madrid's 3-0 cup win
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) Copa del Rey: What Mourinho said about Endrick, Vinicius aft
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-post-avila-presser) 'Impact is also this!' - Jose Mourinho makes bold Endrick cl
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Jose Mourinho's Endrick transfer stance could open AC Milan 
-  รวมเป็นโพสต์เดียว (mou-response-endrick-transfer-plea): Jose Mourinho Fires Emphatic Response to Endrick’s + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (endrick-exit-mourinho): "An unexpected dilemma": looming decision puts Rea + อีก 10 ข่าว
-  รวมเป็นโพสต์เดียว (juanma-rodriguez-endrick-warning): Juanma Rodríguez lanza un aviso a Endrick: "No pue + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (endrick-january-exits-history): Endrick wants out, but he wouldn’t be the first: R + อีก 2 ข่าว
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Romano: ‘A crack in Mourinho’s wall’ – Milan ready to ‘pay w
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Arsenal attacking target Endrick reveals eye-opening decisio
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: vinicius-arsenal-rumor) Arsenal: £108m Vinicius Junior deal tipped to reignite amid 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Will he back down? Mbappe behind Mourinho's refusal to sanct
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: oscar-naasei-story) Breaking the mould! Ghana star Oscar Naasei cracks Jose Mour
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) Copa del Rey: Mourinho hails Real Madrid after 3-1 win again
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) โรมาโน่ เผย!! เอ็นดริค อยากย้ายออกจากราชันชุดขาว เหตุได้ลงสน
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-milan-rumor) เอ็นดริก เชื่อว่าจะได้ย้ายจาก เรอัล มาดริด ช่วงมกราคมนี้
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Man Utd close to seven-figure JJ Gabriel deal as Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-january-exits-history) Real Madrid’s Top-5 January departures in the 21st century
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-presser-pre-avila-copa) Mourinho’s MASSIVE Rotation! | REAL ÁVILA vs REAL MADRID Pre
   รวมเป็นโพสต์เดียว (canizares-endrick-agents): Cañizares señala a los representantes por el caso  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 10/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Jose Mourinho Fires Emphatic Response to Endrick’s Transfer Plea Witho
-  8/10 "An unexpected dilemma": looming decision puts Real Madrid and Mourinh
-  8/10 Juanma Rodríguez lanza un aviso a Endrick: "No puedes echarle un pulso
-  8/10 Endrick's comments anger Mourinho and leave Real Madrid disappointed
-  7/10 Endrick wants out, but he wouldn’t be the first: Real Madrid’s 5 most 
-  ฝากระบบ X หาภาพแทน: Jose Mourinho Fires Emphatic Response to Endrick’s Transfer 
-  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.51)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.17-0.37)
-  ฝากระบบ X หาภาพแทน: Endrick's comments anger Mourinho and leave Real Madrid disa
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.31-0.59)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.738, 0.054, 0.957, 0.395], 'main_face_x': [0.33, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.119, 0.852], 'face_bottom': 0.493, 'bottom_clear': True, 'score': 8}) Cañizares señala a los representantes por el caso 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.05, 0.96, 0.37], 'main_face_x': [0.33, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.86], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 9}) Cañizares señala a los representantes por el caso 
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.16, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.86], 'face_bottom': 0.89, 'bottom_clear': False, 'score': 8}) Cañizares señala a los representantes por el caso 
-  ฝากระบบ X หาภาพแทน: Cañizares señala a los representantes por el caso Endrick: "
+คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 4/10)
+  8/10 In pictures: Cold embrace between Endrick and Mourinho deepens uncerta
+  8/10 Didier Deschamps questions Harry Kane’s Ballon d’Or win as he backs Ky
+  8/10 'A dream since childhood!' - Academy graduate Angel Carvajal reveals M
+  8/10 Barcelona president takes cheeky dig at Real Madrid and Mourinho over 
+  7/10 Mbappé se alía con la matemática
   ฝากระบบ X หาภาพแทน: In pictures: Cold embrace between Endrick and Mourinho deepe
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.01, 0.99], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.99], 'face_bottom': 0.85, 'bottom_clear': True, 'score': 8}) El Real Madrid cumple dos años sin títulos
-ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Didier Deschamps questions Harry Kane’s Ballon d’Or win as h
+  ฝากระบบ X หาภาพแทน: 'A dream since childhood!' - Academy graduate Angel Carvajal
+  ฝากระบบ X หาภาพแทน: Barcelona president takes cheeky dig at Real Madrid and Mour
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Mbappé se alía con la matemática
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.58)
+  ฝากระบบ X หาภาพแทน: Dayot Upamecano shuts the door on Real Madrid and Barcelona
+  ฝากระบบ X หาภาพแทน: Real Madrid : why Jose Mourinho is making a mistake with Thi
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.99], 'face_bottom': 0.85, 'bottom_clear': False, 'score': 8}) El Real Madrid cumple dos años sin títulos
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.06, 0.95], 'face_bottom': 0.73, 'bottom_clear': False, 'score': 9}) 'I come from a line of sporting greats but my role
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Mundo Deportivo: ¿Qué postura debe tener el Real Madrid ante el pulso que le lanzó Endrick?
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ ลงสตอรี่แล้ว id=1614160123810866
-  ✓ โพสต์แล้ว id=498481313357999_122213473334769030
-
-[2] Marca: Juanma Rodríguez lanza un aviso a Endrick: "No puedes echarle un pulso a nadie, pero al Madrid menos que a nadie"
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ตั้งเวลาโพสต์ 06:30
-  ✓ ลงสตอรี่แล้ว id=1904178907371523
-  ✓ โพสต์แล้ว id=122213473514769030
-
-[3] Marca: Endrick wants out, but he wouldn’t be the first: Real Madrid’s 5 most shocking january exits this century
+[1] Marca: Cañizares señala a los representantes por el caso Endrick: "Se están metiendo muchas veces en jardines por defender al jugador"
+  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
   (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ตั้งเวลาโพสต์ 06:52
-  ✓ ลงสตอรี่แล้ว id=30450046388016460
-  ✓ โพสต์แล้ว id=122213473670769030
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน

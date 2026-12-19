@@ -1070,12 +1070,12 @@
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6450854",
 "533904023765526|https://www.khaosod.co.th/?p=10507673",
 "533904023765526|https://www.matichon.co.th/?p=6019792",
-"498481313357999|https://www.teamtalk.com/?p=2503925"
+"498481313357999|https://www.teamtalk.com/?p=2503925",
+"498481313357999|https://www.marca.com/radio/2026/12/19/olise-sigue-llegar-acuerdo-bayern-comienza-guerra-fria-madrid-psg-busca-mejora-nuevo-club.html"
 ],
 "daily": {
-"2026-12-19": {
-"498481313357999": 21,
-"533904023765526": 27
+"2026-12-20": {
+"498481313357999": 1
 }
 },
 "stories": {
@@ -1193,6 +1193,10 @@
 "trent-liverpool-real-madrid": {
 "ts": 1797697339.9046628,
 "title": "Trent Alexander-Arnold reacts after learning Liverpool actively trying to sign him from Real Madrid "
+},
+"olise-madrid-psg": {
+"ts": 1797700707.7386458,
+"title": "Olise sigue sin llegar a un acuerdo con el Bayern y comienza la guerra fría entre el Madrid y el PSG"
 }
 }
 }

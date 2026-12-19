@@ -2,83 +2,79 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 27/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: yotchanan-myanmar-mine-talks) รัฐบาลไทยกางหลักฐานวิทยาศาสตร์ ชงทูตจีนตรวจสอบ 5 เหมืองในรัฐ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-0) ปชน.จี้กลาโหม หลัง พ.อ.หญิงถูกกล่าวหาทุจริตยา กลับเข้ารับราช
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: drama-jinjiayu-best) 📣 อัปเดตดราม่า "เบสท์-จินเจียหยู"! จากข่าวลือมั่วจน "เต้ย จร
-  รวมเป็นโพสต์เดียว (us-arms-sales-israel-opposition): แฉทรัมป์เดินหน้า “ขายอาวุธ” กว่า 2 แสนล้านให้อิสรา + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (rangsiman-myanmar-ci-center): รังสิมันต์ เตรียมตรวจสอบศูนย์ซีไอ.แรงงานต่างด้าว เ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (royal-ashes-temple-ceremony): ในหลวง-พระราชินี ทรงอัญเชิญพระผอบพระบรมราชสรีรางคา + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (newcastle-brentford-premier-league): เบรนต์ฟอร์ดนำเร็วแต่แพ้นิวคาสเซิลเละเกม พรีเมียร์ล + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
-  8/10 แฉทรัมป์เดินหน้า “ขายอาวุธ” กว่า 2 แสนล้านให้อิสราเอล-ฝ่ายค้านจวกข้ามข
-  8/10 รังสิมันต์ เตรียมตรวจสอบศูนย์ซีไอ.แรงงานต่างด้าว เตรียมช่วยคนไทย800 คน
-  8/10 “สาลิกาดง” บุกทุบ “ผึ้งน้อย” 10 ตัวยับคารัง
-  8/10 “ฮุน มาเนต” รับปราบสแกมเมอร์-ทุนเทา ทำเศรษฐกิจสีหนุวิลล์ชะลอตัว | เข้ม
-  8/10 "สีหศักดิ์"รับไทยคว่ำบาตรสายการบินอิหร่านนักวิชาการเตือนอย่าหนุน"สหรัฐ
-  ฝากระบบ X หาภาพแทน: แฉทรัมป์เดินหน้า “ขายอาวุธ” กว่า 2 แสนล้านให้อิสราเอล-ฝ่ายค้
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.932, 0.165], 'main_face_x': [0.461, 0.493], 'head_cut': False, 'collage': False, 'people_x': [0.012, 0.995], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) รังสิมันต์ เตรียมตรวจสอบศูนย์ซีไอ.แรงงานต่างด้าว เ
-  ฝากระบบ X หาภาพแทน: รังสิมันต์ เตรียมตรวจสอบศูนย์ซีไอ.แรงงานต่างด้าว เตรียมช่วยค
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 0.063, 0.985, 0.158], 'main_face_x': [0.312, 0.519], 'head_cut': False, 'collage': False, 'people_x': [0.312, 0.841], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 8}) “สาลิกาดง” บุกทุบ “ผึ้งน้อย” 10 ตัวยับคารัง
-  ฝากระบบ X หาภาพแทน: “สาลิกาดง” บุกทุบ “ผึ้งน้อย” 10 ตัวยับคารัง
-  ฝากระบบ X หาภาพแทน: “ฮุน มาเนต” รับปราบสแกมเมอร์-ทุนเทา ทำเศรษฐกิจสีหนุวิลล์ชะลอ
-  ฝากระบบ X หาภาพแทน: "สีหศักดิ์"รับไทยคว่ำบาตรสายการบินอิหร่านนักวิชาการเตือนอย่า
-  ฝากระบบ X หาภาพแทน: ศิริโชค รุกฆาต ร้อง ป.ป.ช. เอาผิด ณัฐชนนท์-ยศวัฒน์ ปมเสียบบั
-  ฝากระบบ X หาภาพแทน: วัส ติง รัฐบาล อย่าล้ำเส้นศาล ปมส่ง "ปกรณ์" ขอหารือคำแนะนำ ป
-  ฝากระบบ X หาภาพแทน: ไขคดีฆ่าทุบหัว-รัดคอ"น้องไอซ์" เบาะแสล่าสุดเสียงเคาะปริศนาก่
-  ฝากระบบ X หาภาพแทน: ตชด.ปลอมเป็นคนตัดหญ้าจับเอเย่นต์ค้ายา | 19 ธ.ค. 69 | ไทยรัฐท
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 26 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] มติชน: ชาวน่านนับพัน ร้องถนนพังกว่า 7 ปี เกิดอุบัติเหตุบ่อยครั้ง วอนเจ้าหน้าที่เร่งซ่อมแซม
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1027280367117068
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 19/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) José Mourinho Says Endrick’s Real Madrid Exit Door "Even Mor
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho delivers new warning to Endrick as Real Madrid exit
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) 'Firmly shut' - Jose Mourinho insists Endrick respects Real 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho delivers brutal Endrick transfer verdict after exit
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho says Endrick’s Real Madrid exit door is “even more 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho Shuts Door On Endrick Exit From Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho responds to Endrick's Real Madrid exit plea with te
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: his worst Real Madrid experience? 48 press confere
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Door 'even more firmly shut' on Endrick departure, says Mour
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho on Endrick’s Departure: ‘The Door Is Now Even More 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho dismisses the possibility of Endrik leaving Real Ma
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho rules out Endrick exit from Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: “The best thing in 2026 was beating Real Madrid… a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) José Mourinho blocks Endrick's Real Madrid departure
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho closes door ‘even more’ on Endrick’s urge to leave 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho calls up Endrick and shuts the door on his exit
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho shuts door on Endrick’s Real Madrid exit
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Real Madrid transfer news: Jose Mourinho breaks silence on E
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) José Mourinho: Door 'even more firmly shut' to Endrick exiti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho vows to keep Endrick at Real Madrid
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) 'The door is even more closed!' - Jose Mourinho takes swipe 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho: It's immoral to constantly talk about other teams'
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Jose Mourinho Absolves Endrick to Cut Real Madrid’s Actual E
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick breaks his silence, joining a long list of Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: “The best thing in 2026 was beating Real Madrid… a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens exit door: could Endrick break his Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) 'Why isn't Arda Güler playing? Real Madrid is that kind of c
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens the exit door: could Endrick break free from
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick reacts angrily in Real Madrid training after Mourinh
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) After Mourinho's comments, Endrick reacts angrily in Real Ma
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho rules out Endrick’s Real Madrid exit
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Door closed to Endrick exit from Real Madrid: Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Door closed to Endrick exit from Madrid: Mourinho
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: beating Real Madrid is my best memory of 2026, and
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho: “If the door to an Endrick exit was closed before,
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Door 'even more closed' on Endrick exit - Real Madrid manage
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Door 'even more closed' on Endrick exit - Mourinho
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Jose Mourinho Absolves Endrick to Cut Real Madrid’s Actual E
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Transfer latest: Jose Mourinho closes door on Endrick depart
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) LaLiga: Mourinho reveals worst part of his time at Real Madr
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: Beating Real Madrid is my best memory of 2026, and
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho on Vinicius not playing: I don't care if a player i
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho closes door on Endrick’s exit hopes
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho reveals biggest regret of Real Madrid return
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Real Madrid star refuses to give up and throws Mourinho's pl
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Real Madrid on the verge of historic feat against Deportivo 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: his worst Real Madrid experience? 48 press confere
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names Real Madrid's official sq
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Man Utd reach decision on signing Real Madrid academy gradua
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick breaks his silence, joining a long list of Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens exit door: could Endrick break his Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens the exit door: could Endrick break free from
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Aumenta la suma del fichaje de JJ Gabriel por el Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Mourinho was a Europa member: Real Madrid visit Gràcia
-  รวมเป็นโพสต์เดียว (mourinho-endrick-exit-door): José Mourinho Says Endrick’s Real Madrid Exit Door + อีก 27 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 3/60 ข่าว (เกณฑ์ 6/10)
-  9/10 José Mourinho Says Endrick’s Real Madrid Exit Door "Even More Closed"
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) El Madrid podría jugar el partido de Copa con el Europa en e
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid Predicted Lineup vs. Deportivo: Big Hitters Retu
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid on the verge of historic feat against Deportivo 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names official Real Madrid squa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names Real Madrid's official sq
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Esta es la convocatoria del Real Madrid para viajar a Riazor
+  รวมเป็นโพสต์เดียว (endrick-training-anger): Endrick reacts angrily in Real Madrid training aft + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 7/60 ข่าว (เกณฑ์ 6/10)
+  8/10 'I come from a line of sporting greats but my role model is my mum': A
+  8/10 Olise sigue sin llegar a un acuerdo con el Bayern y comienza la guerra
   8/10 Endrick da su palabra al Milan: “Tienen un acuerdo verbal y están disp
-  7/10 Trent Alexander-Arnold reacts after learning Liverpool actively trying
-  4/10 Mbappé y Aubameyang, una década a toda velocidad
-  3/10 Football legend José Mourinho on his love for F1
-  ใช้ข่าวเดียวกันจาก ESPN แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.58)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) Endrick da su palabra al Milan: “Tienen un acuerdo
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.91], 'head_cut': False, 'collage': True, 'people_x': [0.09, 1.0], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 8}) Endrick da su palabra al Milan: “Tienen un acuerdo
+  8/10 'Why isn't Arda Güler playing? Real Madrid is that kind of club' — Bom
+  8/10 Endrick reacts angrily in Real Madrid training after Mourinho's commen
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.06, 0.95], 'face_bottom': 0.73, 'bottom_clear': False, 'score': 9}) 'I come from a line of sporting greats but my role
+  ฝากระบบ X หาภาพแทน: 'I come from a line of sporting greats but my role model is 
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.30-0.45)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 7}) Endrick da su palabra al Milan: “Tienen un acuerdo
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.18, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
   ฝากระบบ X หาภาพแทน: Endrick da su palabra al Milan: “Tienen un acuerdo verbal y 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.35-0.65)
-ข่าวใหม่ 3 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Endrick reacts angrily in Real Madrid training after Mourinh
+  ฝากระบบ X หาภาพแทน: What does Mourinho hate about managing Real Madrid?
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.81], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 9}) Hidalgo: “Contra el Madrid no te puedes dedicar só
+ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] ESPN: Endrick exiting Madrid? Door 'even more firmly shut,' Mourinho says
-  ข้าม: editorial recovery gate (no usable original source text)
-
-[2] TEAMtalk: Trent Alexander-Arnold reacts after learning Liverpool actively trying to sign him from Real Madrid – report
-  ✓ โพสต์แล้ว id=498481313357999_122213555390769030
+[1] Marca: Olise sigue sin llegar a un acuerdo con el Bayern y comienza la guerra fría entre el Madrid y el PSG: “Busca una mejora o un nuevo club”
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ โพสต์แล้ว id=498481313357999_122213559254769030

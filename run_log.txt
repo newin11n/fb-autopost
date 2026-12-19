@@ -2,142 +2,113 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 13/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 17/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/entertain)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) เจ้าฟ้าสิริวัณณวรีฯ ทรงม้านำริ้วขบวนอัญเชิญพระบรมราชสรีรางคา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ts-h-env-prc-cntl) สุชาติสั่งห้ามแผ่ว! ฉก.ควบคุมมลพิษ ชุดที่ 2 ลุยตรวจโรงงานรีไ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-2) “ยศชนัน” พร้อมหนุนงบ จ่ายหมู่บ้านละ 5 หมื่นบาท ในเชียงใหม่หา
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) “เจ้าฟ้าสิริวัณณวรีฯ” ทรงม้านำริ้วขบวนที่ 6 อัญเชิญพระผอบพระ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ts-h-env-prc-cntl) ลุยตรวจโรงงานรีไซเคิลปราจีนบุรี เจอกองพลาสติก-กากสีกรดสูง สั
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) “คมนาคม” สั่ง บวท. สนับสนุนภารกิจฝนหลวงรับมือ PM 2.5 กรุงเทพ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) “เจ้าฟ้าสิริวัณณวรีฯ” ทรงม้านำริ้วขบวนที่ 6 อัญเชิญพระบรมราช
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: yotchanan-myanmar-mine-talks) ยศชนันหารือแม่ทัพภาคที่ 3 เดินหน้า 3 กลไกแก้มลพิษข้ามแดน เตร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-5) วิทยุการบินฯ ผนึกกรมฝนหลวงฯ เปิดปฏิบัติการบินลดฝุ่น PM 2.5 ก
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: sek-loso-concert-fraud-dispute) ขอคุยกับเสกคนเดียว! ผู้จัดโร่แจ้งความ “เสก-กานต์” ฉ้อโกง ด้า
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: sek-loso-concert-fraud-dispute) ‘กานต์’ เมีย ‘เสกโลโซ’ แจงแล้ว สาบานให้ตายไม่เคยโกง ลั่น ‘เส
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: ronritichai-nacc-wealth) ป.ป.ช.ฟัน “รณฤทธิชัย” ร่ำรวยผิดปกติ 18 ล้าน จ่อส่งศาลฎีกาฯ ร
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-4) ดินถล่มทับคนงานก่อสร้างสถานีสูบน้ำริมเจ้าพระยา ดับ 2 เจ็บ 1 
-  รวมเป็นโพสต์เดียว (madam-gig-coffee-shop-extortion): “มาดามกิ๊ก” หอบเงินสด–คลิปวงจรปิดให้ตำรวจเพิ่ม แฉช + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (suwat-luang-pho--calendar-2570): ‘สุวัจน์’พุทธาภิเษก ‘หลวงพ่อแจ้ง’จัดทำปฏิทินปีใหม่ + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 5/10)
-  9/10 'อนุทิน' ปิดเกมถอนฟ้อง 'ยิ่งชีพ'กกต.เดินหน้าไฟต์บังคับส่งสำนวน 'ฮั้ว'2
-  9/10 เจ้าฟ้าสิริวัณณวรีฯ ทรงม้านำริ้วขบวนที่ 6 อัญเชิญพระบรมราชสรีรางคาร พร
-  9/10 ยศชนัน บุกวอร์รูมสู้ฝุ่นเชียงใหม่ เปิดทางฝ่ายค้าน-อาสาร่วมแก้ ผู้ว่าฯต
-  9/10 สะเทือนติ่ง! สส.ลพบุรี แฉเส้นทางขยะพิษ จากยุคประยุทธ์ถึงอนุทิน ซัดปล่อ
-  8/10 จ่อออกหมายจับ 3 รายสร้าง ‘ค่ายกักกัน’ เกาะเตาถ่าน เหยื่อแฉถูกขังรีดค่า
-  ฝากระบบ X หาภาพแทน: 'อนุทิน' ปิดเกมถอนฟ้อง 'ยิ่งชีพ'กกต.เดินหน้าไฟต์บังคับส่งสำน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.865, 0.134, 0.925], 'main_face_x': [0.419, 0.495], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 9}) เจ้าฟ้าสิริวัณณวรีฯ ทรงม้านำริ้วขบวนที่ 6 อัญเชิญพ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.47], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9}) เจ้าฟ้าสิริวัณณวรีฯ ทรงม้านำริ้วขบวนที่ 6 อัญเชิญพ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.46], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.658, 'bottom_clear': True, 'score': 9}) เจ้าฟ้าสิริวัณณวรีฯ ทรงม้านำริ้วขบวนที่ 6 อัญเชิญพ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.5, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.35, 1.0], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 9}) เจ้าฟ้าสิริวัณณวรีฯ ทรงม้านำริ้วขบวนที่ 6 อัญเชิญพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 5) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.73, 0.957, 0.106], 'main_face_x': [0.435, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.207, 0.781], 'face_bottom': 0.443, 'bottom_clear': False, 'score': 6}) ยศชนัน บุกวอร์รูมสู้ฝุ่นเชียงใหม่ เปิดทางฝ่ายค้าน-
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: สะเทือนติ่ง! สส.ลพบุรี แฉเส้นทางขยะพิษ จากยุคประยุทธ์ถึงอนุท
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.72, 0.985, 0.982], 'main_face_x': [0.487, 0.579], 'head_cut': False, 'collage': False, 'people_x': [0.487, 0.846], 'face_bottom': 0.187, 'bottom_clear': True, 'score': 6}) จ่อออกหมายจับ 3 รายสร้าง ‘ค่ายกักกัน’ เกาะเตาถ่าน 
-  ฝากระบบ X หาภาพแทน: จ่อออกหมายจับ 3 รายสร้าง ‘ค่ายกักกัน’ เกาะเตาถ่าน เหยื่อแฉถู
-  ฝากระบบ X หาภาพแทน: “ยศชนัน” ผนึกเครือข่าย ตั้งวอร์รูมสู้ไฟป่า-ฝุ่นภาคเหนือ
-  ฝากระบบ X หาภาพแทน: ฝ่ายค้านเปิดยุทธการโรยเกลือ! ถอนราก ‘ระบอบสีน้ำเงิน’ ศาลเปิด
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.64, 0.03, 0.94, 0.13], 'main_face_x': [0.29, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.96], 'face_bottom': 0.3, 'bottom_clear': False, 'score': 7}) ทลาย ‘ค่ายกักกัน’ กลางสวนยางกระบี่ ขังเหยื่อค้ามนุ
-  ฝากระบบ X หาภาพแทน: ทลาย ‘ค่ายกักกัน’ กลางสวนยางกระบี่ ขังเหยื่อค้ามนุษย์บังกลาเ
-  ฝากระบบ X หาภาพแทน: ชุดเฉพาะกิจปราจีนบุรีตรวจโรงงานหลอมอะลูมิเนียม–รีไซเคิลชิ้นส
-  ฝากระบบ X หาภาพแทน: กรมอุตุฯ ประกาศฉบับ 7 เตือนอากาศหนาวเย็น คลื่นลมแรง 20-24 ธ.
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-3) ประมวลภาพ เจ้าฟ้าสิริวัณณวรีฯ ทรงม้านำในริ้วขบวนพระบรมราชอิส
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-8) ดินถล่มทับคนงานก่อสร้างสถานีสูบน้ำริมเจ้าพระยา ดับ 2 เจ็บ 1 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-38) ของขวัญปีใหม่ 70 “สนามบินดอนเมือง”เปิดจอดรถฟรี 4 วัน ที่คลัง
+คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 5/10)
+  9/10 วันที่รอคอย! ‘ลมหนาวกำลังแรง’ เริ่ม 20 ธ.ค. เช็กชื่อจังหวัดมีอุณหภูมิต
+  9/10 สะพัด! อนุกรรมการกลั่นกรองฯ ตีตกคำร้อง “ทักษิณ” ขอล้างมลทินคดีการเมือง
+  8/10 ปลัด ยธ. ขีดเส้น 7 วัน สอบปมอ้าง DSI ตบทรัพย์ "กิ๊ก นับเงิน" | เข้มข่า
+  8/10 อุกอาจ! ชายขับรถ ถืออาวุธบุกทำร้าย นิสิต ม.ดังย่านบางเขน วอนช่วยหาเบาะ
+  8/10 สจ.ทุ่งใหญ่ เมืองคอน โพสต์คลิปกลุ่มนักเลงอ้างชื่อ สส.คนดัง โทรขู่ฮั้วป
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [863, 43, 988, 130], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) วันที่รอคอย! ‘ลมหนาวกำลังแรง’ เริ่ม 20 ธ.ค. เช็กชื
+  ฝากระบบ X หาภาพแทน: วันที่รอคอย! ‘ลมหนาวกำลังแรง’ เริ่ม 20 ธ.ค. เช็กชื่อจังหวัดม
+  ฝากระบบ X หาภาพแทน: สะพัด! อนุกรรมการกลั่นกรองฯ ตีตกคำร้อง “ทักษิณ” ขอล้างมลทินค
+  ฝากระบบ X หาภาพแทน: ปลัด ยธ. ขีดเส้น 7 วัน สอบปมอ้าง DSI ตบทรัพย์ "กิ๊ก นับเงิน"
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.033, 0.992, 0.119], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.621, 0.706], 'face_bottom': 0.328, 'bottom_clear': True, 'score': 4}) อุกอาจ! ชายขับรถ ถืออาวุธบุกทำร้าย นิสิต ม.ดังย่าน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.6, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) อุกอาจ! ชายขับรถ ถืออาวุธบุกทำร้าย นิสิต ม.ดังย่าน
+  ฝากระบบ X หาภาพแทน: อุกอาจ! ชายขับรถ ถืออาวุธบุกทำร้าย นิสิต ม.ดังย่านบางเขน วอน
+  [!] อ่านหน้าข่าวไม่ได้ (Exceeded 30 redirects.)
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: "พล.อ.รังษี" แฉขบวนการหลอกคนไทยไปรบ เชื่อนายหน้าฉ้อฉลกันเอง 
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.038, 0.99, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.303, 0.471], 'face_bottom': 0.814, 'bottom_clear': True, 'score': 7}) เพลิงไหม้ ร้านเฟอร์นิเจอร์ เมืองปทุมธานีวอด หวิดลุ
+  ฝากระบบ X หาภาพแทน: สส.ปชน. แฉกระทรวงแรงงานจ้างเหมาบริการเกือบ 2 พันคน ห่วงไม่ได
+  ฝากระบบ X หาภาพแทน: รวบสาวเอี่ยวแก๊งหลอกสมัครสมาชิกบริการเอนเตอร์เทน ตุ๋นอดีตทหา
+  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ (20 ธ.ค. 69) ปตท. บางจาก เช็ก ราคาน้ำมันล
+  ฝากระบบ X หาภาพแทน: ล่าสุด DSI จ่อตั้งทีมสอบสวนคดีพิเศษ มูลนิธิกันจอมพลัง ช่วยสู
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.73, 0.963, 0.806], 'main_face_x': [0.493, 0.579], 'head_cut': False, 'collage': False, 'people_x': [0.493, 0.842], 'face_bottom': 0.174, 'bottom_clear': True, 'score': 6}) จ่อออกหมายจับ 3 รายสร้าง ‘ค่ายกักกัน’ เกาะเตาถ่าน 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.99], 'face_bottom': 0, 'bottom_clear': False, 'score': 7}) ‘เอกชน’ ชี้ไทยเผชิญปัญหา ‘แก่ก่อนรวย’ คนสูงวัยเพิ่
+  ฝากระบบ X หาภาพแทน: ‘เอกชน’ ชี้ไทยเผชิญปัญหา ‘แก่ก่อนรวย’ คนสูงวัยเพิ่ม ฐานภาษีห
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.963, 0.147], 'main_face_x': [0.509, 0.732], 'head_cut': False, 'collage': False, 'people_x': [0.509, 0.892], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 6}) สภาฯนายจ้าง ชี้ตลาดแรงงานไทย ขาดคนทำงานหนัก เด็กจบ
+  ฝากระบบ X หาภาพแทน: สภาฯนายจ้าง ชี้ตลาดแรงงานไทย ขาดคนทำงานหนัก เด็กจบใหม่แห่เป็
+  ฝากระบบ X หาภาพแทน: สหภาพฯ โตโยต้าเรียกร้อง 'ขึ้นค่าจ้าง' ขอเพิ่ม 15,000 เยน พนั
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 76, 0.985, 139], 'main_face_x': [0.78, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.21, 0.96], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) ทหารพรานสกัดรถบรรทุก ลอบขนต้นประดู่ 11 ท่อน ถูกตัด
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 17 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] ข่าวสด: เจ้าฟ้าสิริวัณณวรีฯ ทรงม้านำริ้วขบวนที่ 6 อัญเชิญพระบรมราชสรีรางคาร พระพันปีหลวง
-  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ✓ ลงสตอรี่แล้ว id=1164573506440769
-  ✓ โพสต์แล้ว id=533904023765526_1027015703810201
+[1] มติชน: สจ.ทุ่งใหญ่ เมืองคอน โพสต์คลิปกลุ่มนักเลงอ้างชื่อ สส.คนดัง โทรขู่ฮั้วประมูล เคลียร์ไม่ลงยกพวกเผาเครื่องจักรกลผู้ชนะประมูล
+  ✓ ลงสตอรี่แล้ว id=1839905137511075
+  ✓ โพสต์แล้ว id=533904023765526_1027063337138771
 
-[2] มติชน: ยศชนัน บุกวอร์รูมสู้ฝุ่นเชียงใหม่ เปิดทางฝ่ายค้าน-อาสาร่วมแก้ ผู้ว่าฯตั้งรางวัล 5 หมื่นหมู่บ้านปลอดเผา
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ตั้งเวลาโพสต์ 18:30
-  ✓ ลงสตอรี่แล้ว id=1158624560479728
-  ✓ โพสต์แล้ว id=1027016067143498
+[2] มติชน: ทหารพรานสกัดรถบรรทุก ลอบขนต้นประดู่ 11 ท่อน ถูกตัดจากเขตอุทยานฯภูสวนทราย
+  ตั้งเวลาโพสต์ 19:29
+  ✓ ลงสตอรี่แล้ว id=1702905938513946
+  ✓ โพสต์แล้ว id=1027063677138737
 
-[3] ข่าวสด: นักโทษในเบลเยียม 2 ราย แหกคุก แอบเลื่อยลูกกรง ก่อนโรยตัวหนี ตร.ไล่ล่าตามจับ
-  ตั้งเวลาโพสต์ 18:44
-  ✓ ลงสตอรี่แล้ว id=1991464015351882
-  ✓ โพสต์แล้ว id=1027016463810125
-
-[4] ข่าวสด: เพลิงไหม้ ร้านเฟอร์นิเจอร์ เมืองปทุมธานีวอด หวิดลุกลามร้านสะดวกซื้อชื่อดัง
-  ตั้งเวลาโพสต์ 18:59
-  ✓ ลงสตอรี่แล้ว id=1468569355346765
-  ✓ โพสต์แล้ว id=1027016820476756
+[3] ข่าวสด: ไวรัลซึ้ง หญิงสิงคโปร์ใจบุญ ทำความสะอาดหลุมศพฟรี สานต่อความคิดถึงยายผู้ล่วงลับ
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 19:51
+  ✓ ลงสตอรี่แล้ว id=1823661688887320
+  ✓ โพสต์แล้ว id=1027065277138577
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 13/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 16/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~34 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho takes dig at Jay-Z’s Roc Nation over Endrick case
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick reacts angrily in Real Madrid training after Mourinh
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) LaLiga: Mourinho reveals worst part of his time at Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: beating Real Madrid is my best memory of 2026, and
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho aims criticism at AC Milan over Endrick saga
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho escalates Endrick row: the door is more closed than
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho drops cheeky Endrick transfer hint with two photos 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) ‘I don’t think it’s ethical’: Mourinho slams Milan over Endr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick podría marcharse del Real Madrid acogiéndose a la no
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Man Utd transfer with Real Madrid ‘will happen’ as INEOS hit
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) "เรอัล มาดริด" พร้อมควักเงินล้านจ่าย "แมนฯ ยูไนเต็ด" เพื่อเอ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) Endrick podría marcharse del Real Madrid acogiéndose a la no
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Real Madrid make progress in move for JJ Gabriel - Romano
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Transfer: Real Madrid, Man Utd make progress over JJ Gabriel
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) แมนยูรับทรัพย์อื้อ! เรอัล มาดริด ยอมจ่ายค่าตัว เจเจ กาเบรียล
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Real Madrid to Pay Man Utd ‘Much Higher’ Fee Than Expected f
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Man Utd close to seven-figure JJ Gabriel deal as Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-wants-to-leave) เอ็นดริก เปิดใจอยากอำลา เรอัล มาดริด หวังหาโอกาสลงสนามต่อเนื
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) JJ Gabriel saga set to end as Real Madrid close in on agreem
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho reveals biggest regret of Real Madrid return
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Mourinho was a Europa member: Real Madrid visit Gràcia
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Real Madrid face one-off Copa del Rey trip to third-tier CE 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Two cup finals and a membership card: Mourinho’s history wit
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Before facing Real Madrid.. CE Europa team confirms: “Mourin
-  รวมเป็นโพสต์เดียว (mourinho-endrick-exit-refusal): Door closed to Endrick exit from Real Madrid: Mour + อีก 9 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-acusa-milan-endrick): Mourinho aims criticism at AC Milan over Endrick s + อีก 3 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-pre-match-depor): Mourinho talks about Vinícius, Arda Güler and defe + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (lucas-vazquez-interview): Lucas Vazquez talks Real Madrid's impact, Zidane,  + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (real-madrid-train-riazor): El Madrid termina de preparar el último partido de + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (tomas-araujo-transfer): LaLiga: Real Madrid and Mourinho Keep a Close Eye  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 4/10)
-  9/10 Door closed to Endrick exit from Real Madrid: Mourinho
-  9/10 Mourinho aims criticism at AC Milan over Endrick saga
-  8/10 Mourinho on Vinicius not playing: I don't care if a player is happier
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Mourinho was a Europa member: Real Madrid visit Gràcia
+  รวมเป็นโพสต์เดียว (mourinho-endrick-exit): Mourinho rules out Endrick’s Real Madrid exit + อีก 13 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 4/10)
+  10/10 Mourinho rules out Endrick’s Real Madrid exit
+  9/10 Mourinho on Vinicius not playing: I don't care if a player is happier
+  9/10 Mourinho to reporters: Have you already set a date for my departure?
+  8/10 Mourinho reveals biggest regret of Real Madrid return
   8/10 Toni Kroos just exposed the biggest flaw Jose Mourinho fixed at Real M
-  8/10 Mourinho talks about Vinícius, Arda Güler and defensive options agains
-  ฝากระบบ X หาภาพแทน: Door closed to Endrick exit from Real Madrid: Mourinho
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.66)
+  ฝากระบบ X หาภาพแทน: Mourinho rules out Endrick’s Real Madrid exit
   ฝากระบบ X หาภาพแทน: Mourinho on Vinicius not playing: I don't care if a player i
+  ฝากระบบ X หาภาพแทน: Mourinho to reporters: Have you already set a date for my de
+  ฝากระบบ X หาภาพแทน: Mourinho reveals biggest regret of Real Madrid return
   ฝากระบบ X หาภาพแทน: Toni Kroos just exposed the biggest flaw Jose Mourinho fixed
+  ฝากระบบ X หาภาพแทน: Real Madrid players join Jose Mourinho to visit children's h
+  ฝากระบบ X หาภาพแทน: Real Madrid star refuses to give up and throws Mourinho's pl
+  ฝากระบบ X หาภาพแทน: Full-back shuffle! Mourinho reveals surprise midfield role f
+  ฝากระบบ X หาภาพแทน: Mourinho explains Benfica exit and Florentino Pérez's call
   ฝากระบบ X หาภาพแทน: Mourinho talks about Vinícius, Arda Güler and defensive opti
-  ฝากระบบ X หาภาพแทน: Real Madrid holds its Christmas lunch without Florentino Per
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.728, 172, 0.985, 290], 'main_face_x': [0.383, 0.493], 'head_cut': False, 'collage': False, 'people_x': [0.231, 0.676], 'face_bottom': 0.32, 'bottom_clear': True, 'score': 8}) Lucas Vázquez: “La realidad ha superado a los sueñ
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  ฝากระบบ X หาภาพแทน: Real Madrid are unbeaten in 9 consecutive away matches for t
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.395, 0.511], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.992, 'bottom_clear': False, 'score': 8}) El Madrid termina de preparar el último partido de
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.55-0.70)
-  ใช้ภาพจากข่าวเดียวกันของ Mundo Deportivo แทน
+  ฝากระบบ X หาภาพแทน: Lucas Vazquez talks Real Madrid's impact, Zidane, Ancelotti 
+  ฝากระบบ X หาภาพแทน: Real find winning formula without Vinicius: Can the Brazilia
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.16, 0.98, 0.28], 'main_face_x': [0.37, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.67], 'face_bottom': 0.32, 'bottom_clear': True, 'score': 8}) Lucas Vázquez: “La realidad ha superado a los sueñ
+  ฝากระบบ X หาภาพแทน: Lucas Vázquez: “La realidad ha superado a los sueños”
+  ฝากระบบ X หาภาพแทน: Real Madrid vs LASK | January 19, 2027 | UCL Matchup
+  ฝากระบบ X หาภาพแทน: Mourinho: “We are playing a crucial match, and it’s essentia
+  ฝากระบบ X หาภาพแทน: Kylian Mbappe and Real Madrid are still not being shown on T
   ฝากระบบ X หาภาพแทน: LaLiga: Real Madrid and Mourinho Keep a Close Eye on Benfica
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.57)
-  ฝากระบบ X หาภาพแทน: เหนือกว่าเอ็มบัปเปและวินิซิอุส? ดาวรุ่งเรอัล มาดริด โชว์ฟอร์
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.38, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 9}) 'I come from a line of sporting greats but my role
-  ฝากระบบ X หาภาพแทน: 'I come from a line of sporting greats but my role model is 
-  ฝากระบบ X หาภาพแทน: Deportivo defender Quagliata makes Mbappe admission ahead of
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.49-0.58)
-ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 4 (สำรอง 0)
-
-[1] Marca: Mourinho acusa al Milan y niega que haya 'caso Endrick'
-  ✓ ลงสตอรี่แล้ว id=2084366205605032
-  ✓ โพสต์แล้ว id=498481313357999_122213528312769030
-
-[2] Mundo Deportivo: El Madrid ya pone el foco en Riazor
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚪ นัดต่อไป: เรอัล มาดริดเยือนเดปอร์ติโบ ส่งท้ายปี 2026
-
-[3] Marca: Mbappé se alía con la matemática
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ตั้งเวลาโพสต์ 18:32
-  ✓ ลงสตอรี่แล้ว id=1187628414232473
-  ✓ โพสต์แล้ว id=122213528900769030
-
-[4] Mundo Deportivo: Riazor, una maldición para el Madrid que duró 18 años
-  ตั้งเวลาโพสต์ 18:46
-  ✓ ลงสตอรี่แล้ว id=1153142924167085
-  ✓ โพสต์แล้ว id=122213529050769030
+  ฝากระบบ X หาภาพแทน: LaLiga: Real Madrid and Mourinho Eye Portuguese Defender to 
+  ฝากระบบ X หาภาพแทน: Dayot Upamecano shuts the door on Real Madrid and Barcelona
+ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 16 | รอบนี้จะโพสต์ 0 (สำรอง 0)

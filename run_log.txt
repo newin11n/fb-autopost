@@ -5,54 +5,36 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~11 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 46/60 ข่าว (เกณฑ์ 6/10)
-  10/10 CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga
-  10/10 Deportivo de A Coruna vs Real Madrid Confirmed Lineups
-  10/10 What is Real Madrid’s starting line-up against Deportivo in LaLiga?
-  9/10 Mourinho Benches Vinicius for Real Madrid vs Deportivo
-  9/10 Mourinho Rules Out Endrick Exit After Real Madrid Request
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) CONFIRMED lineups: Deportivo vs Real Madrid, 2026 
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) CONFIRMED lineups: Deportivo vs Real Madrid, 2026 
-  ฝากระบบ X หาภาพแทน: What is Real Madrid’s starting line-up against Deportivo in 
-  ฝากระบบ X หาภาพแทน: Mourinho Benches Vinicius for Real Madrid vs Deportivo
-  ฝากระบบ X หาภาพแทน: Mourinho Rules Out Endrick Exit After Real Madrid Request
-  ฝากระบบ X หาภาพแทน: Mourinho makes surprise call in Real Madrid line-up to face 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.49)
-  ฝากระบบ X หาภาพแทน: Why isn’t Vinicius playing for Real Madrid against Deportivo
-  ฝากระบบ X หาภาพแทน: Mourinho confronts Vinicius with a harsh new reality at Real
-  ฝากระบบ X หาภาพแทน: Key reason why Mourinho is unwilling to sanction Endrick’s J
-  ฝากระบบ X หาภาพแทน: AC Milan break silence after Jose Mourinho questions club's 
-  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/polemica-analisis-y-r)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.32-0.41)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.39], 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.89], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Mbappé, de penalti, adelanta al Real Madrid en Ria
-  ฝากระบบ X หาภาพแทน: Mbappé, de penalti, adelanta al Real Madrid en Riazor
-  ฝากระบบ X หาภาพแทน: Mourinho's tactical setup for Deportivo confirmed – big star
-  ฝากระบบ X หาภาพแทน: Liverpool Renew Interest in Endrick as Real Madrid Loan Move
-  ฝากระบบ X หาภาพแทน: Mourinho's decision: Will Vinicius start against Deportivo?
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.78], 'head_cut': False, 'collage': False, 'people_x': [0.35, 1.0], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 4}) Liverpool submit offer to sign Real Madrid star in
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.77], 'head_cut': False, 'collage': False, 'people_x': [0.38, 1.0], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 7}) Liverpool submit offer to sign Real Madrid star in
-  ฝากระบบ X หาภาพแทน: Liverpool submit offer to sign Real Madrid star in impressiv
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.78], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 8}) Trent Alexander-Arnold ‘desperate’ for Liverpool r
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.79], 'face_bottom': 0.73, 'bottom_clear': False, 'score': 7}) Trent Alexander-Arnold ‘desperate’ for Liverpool r
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold ‘desperate’ for Liverpool return afte
-  ฝากระบบ X หาภาพแทน: Mourinho set to make major Real Madrid changes against Depor
-  ฝากระบบ X หาภาพแทน: From 120 injuries to a sudden turnaround: how did Mourinho a
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.59)
-  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 46 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 2)
+คัดข่าวตามความน่าสนใจ: ผ่าน 49/60 ข่าว (เกณฑ์ 6/10)
+  9/10 LaLiga: It hurts me when I bench Vinicius Jr - Mourinho
+  9/10 José Mourinho confirms exactly why Vinícius Jr. has been benched
+  9/10 Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
+  9/10 Mourinho explains why Vinicius is not regular starter: 'It hurts me wh
+  9/10 Mbappé celebrates his birthday with a brace and a Real Madrid victory
+  ฝากระบบ X หาภาพแทน: LaLiga: It hurts me when I bench Vinicius Jr - Mourinho
+  ฝากระบบ X หาภาพแทน: José Mourinho confirms exactly why Vinícius Jr. has been ben
+  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/primera/deportivo-de-)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.73-0.87)
+  ฝากระบบ X หาภาพแทน: Mourinho explains why Vinicius is not regular starter: 'It h
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.22-0.32)
+  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/videos/resumen-y-gole)
+  ฝากระบบ X หาภาพแทน: Resumen y goles del Deportivo vs. Real Madrid, jornada 17 de
+  ฝากระบบ X หาภาพแทน: ผลบอล อา กอรุนญ่า 0-3 เรอัล มาดริด: เอ็มบัปเป้เบิ้ลฉลองวันเก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.35-0.55)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.375, 0.481], 'head_cut': False, 'collage': False, 'people_x': [0.103, 0.932], 'face_bottom': 0.323, 'bottom_clear': True, 'score': 8}) Immediate Reaction: Deportivo de A Coruña 0-3 Real
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.93], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 9}) Immediate Reaction: Deportivo de A Coruña 0-3 Real
+  ฝากระบบ X หาภาพแทน: Immediate Reaction: Deportivo de A Coruña 0-3 Real Madrid
+  ฝากระบบ X หาภาพแทน: Outdoing Harry Kane and Raphinha: Mbappé continues to make h
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.18-0.47)
+ข่าวใหม่ 49 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 3)
 
-[1] Mundo Deportivo: Vinicius, al banquillo del Real Madrid en Riazor
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] AS: Polémica, análisis y reacciones del Deportivo - Real Madrid de LaLiga EA Sports
+[1] AS: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
   ข้าม: editorial recovery gate (no usable original source text)
 
-[3] Mundo Deportivo: Mbappé celebra su cumpleaños con su quinto gol de penalti
+[2] Marca: Mbappé celebrates his birthday with a brace and a Real Madrid victory
   ถอดชื่อไทยใหม่ 2 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ข้าม: editorial recovery gate (gate unavailable)
+  ✓ โพสต์แล้ว id=498481313357999_122213706836769030

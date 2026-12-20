@@ -1130,11 +1130,12 @@
 "533904023765526|https://www.thaipost.net/?p=1132023",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6452415",
 "533904023765526|https://www.thaipost.net/?p=1131994",
-"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/20/real-madrid-deportivo-valoracion-comentarios.html"
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/20/real-madrid-deportivo-valoracion-comentarios.html",
+"498481313357999|https://www.marca.com/en/football/spanish-football/2026/12/20/mbappe-celebrates-his-birthday-with-brace-and-real-madrid-victory.html"
 ],
 "daily": {
 "2026-12-21": {
-"498481313357999": 1
+"498481313357999": 2
 }
 },
 "stories": {
@@ -1185,14 +1186,6 @@
 }
 },
 "498481313357999": {
-"mourinho-endrick-photo-meaning": {
-"ts": 1797672562.7737427,
-"title": "Mourinho, la intrahistoria de la fotografía con Endrick y el verdadero significado de su “RM Nation”"
-},
-"mourinho-worst-2026": {
-"ts": 1797676062.8582711,
-"title": "Lo peor de Mourinho en 2026: “He pedido si podemos saltarnos alguna”"
-},
 "mourinho-acusa-milan-endrick": {
 "ts": 1797679284.9243102,
 "title": "Mourinho acusa al Milan y niega que haya 'caso Endrick'"

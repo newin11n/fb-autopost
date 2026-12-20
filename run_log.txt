@@ -3,71 +3,114 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 5/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: democrat-sue-anutin-newin) ‘ปชป.’ เตรียมฟ้องศาลอาญาคดีทุจริตฯ ก่อน 25 ธ.ค. เอาผิด ‘อนุท
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: raburi-river-fish-disease) วินจยย.วัย 75 ยกมือไหว้ขอโทษ ปมฟันค่ารถ 'น้องเต้าหู้' 250 แถ
-  รวมเป็นโพสต์เดียว (thaksin-amnesty-rejected-2026): ‘ทักษิณ’ ตัดขาดการเมือง ทนทุกข์ 20 ปี คนปฎิวัติได้ + อีก 11 ข่าว
-  รวมเป็นโพสต์เดียว (bhumjaithai-local-tour-grorrasate): กรวีร์ เผยอนุทินลงทุกพื้นที่ ประชาชนได้ประโยชน์ ได + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘ทักษิณ’ ตัดขาดการเมือง ทนทุกข์ 20 ปี คนปฎิวัติได้นิรโทษกรรมหมด
-  9/10 9 จังหวัดอ่วมฝุ่นพิษ ‘กทม.-ปริมณฑล’ PM2.5 เกินมาตรฐาน 31 พื้นที่
-  8/10 ‘ปชป.’ จี้ ‘พิพัฒน์’ ลาออก ปมขึ้นค่าบริการสนามบิน พุ่ง 53% ซ้ำเติมประช
-  8/10 มัดรวมวิกฤติสิ่งแวดล้อม ปี 69 โลกเดือด น้ำแล้ง อาหารตึงตัว- โอกาสใหม่ท
-  8/10 'ศิริโชค' ถามไทม์ไลน์ 'ยศวัฒน์' ปมเซ็นสัญญากู้บุรีรัมย์ ย้ำตรวจสอบไม่ใ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘ปชป.’ จี้ ‘พิพัฒน์’ ลาออก ปมขึ้นค่าบริการสนามบิน พุ่ง 53% ซ
-  ฝากระบบ X หาภาพแทน: มัดรวมวิกฤติสิ่งแวดล้อม ปี 69 โลกเดือด น้ำแล้ง อาหารตึงตัว- 
-  ฝากระบบ X หาภาพแทน: 'ศิริโชค' ถามไทม์ไลน์ 'ยศวัฒน์' ปมเซ็นสัญญากู้บุรีรัมย์ ย้ำต
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: กรวีร์ เผยอนุทินลงทุกพื้นที่ ประชาชนได้ประโยชน์ ได้รับฟังปัญ
-  ฝากระบบ X หาภาพแทน: ‘หงอกเจียม’ เคลมเร็ว จี้พรรคส้มตั้งเงื่อนไข พรรคร่วมรัฐบาลต้
-  ฝากระบบ X หาภาพแทน: กสทช. อัมพาต! ติดหล่มอำนาจ บอร์ดล่มนับไม่ถ้วน 117 วาระค้าง เ
-  ฝากระบบ X หาภาพแทน: คาหนังคาเขา! รวบแม่เล้าส่งเด็กต่ำกว่า 18 ขายบริการคาโรงแรมย่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.05, 0.98, 0.984], 'main_face_x': [0.463, 0.574], 'head_cut': False, 'collage': False, 'people_x': [0.252, 0.774], 'face_bottom': 0.493, 'bottom_clear': True, 'score': 8}) แวนซ์โดนโห่กลางเวทีอนุรักษนิยม สะท้อนรีพับลิกันแตก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.864, 27, 981, 102], 'main_face_x': [0.443, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.032, 1.0], 'face_bottom': 0.999, 'bottom_clear': False, 'score': 8}) แวนซ์โดนโห่กลางเวทีอนุรักษนิยม สะท้อนรีพับลิกันแตก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.97, 0.992, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 7}) แวนซ์โดนโห่กลางเวทีอนุรักษนิยม สะท้อนรีพับลิกันแตก
-  ฝากระบบ X หาภาพแทน: แวนซ์โดนโห่กลางเวทีอนุรักษนิยม สะท้อนรีพับลิกันแตกแยกปมสงครา
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.3], 'head_cut': False, 'collage': True, 'people_x': [0.15, 0.88], 'face_bottom': 0.73, 'bottom_clear': True, 'score': 6}) จับ 5 ผู้ต้องหาก๊วนกำนัน คดียิงถล่ม นายก ทต.บานา เ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: จับ 5 ผู้ต้องหาก๊วนกำนัน คดียิงถล่ม นายก ทต.บานา เร่งล่าอดีต
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: democrat-sue-anutin-newin) คึกคัก! นายกฯ เยี่ยมชมงาน OTOP City 2026 วันที่ 2 ปชช.แห่ขอถ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: democrat-sue-anutin-newin) ทักษิณ ลั่นแก่แล้วไม่เล่นการเมือง พ้อคนปฏิวัติแฮปปี้แต่ตนทนท
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: democrat-sue-anutin-newin) ขยี้ตารัวๆ "กฤษณ์ ศรีภูมิเศรษฐ์" ลุคใหม่เวอร์ชั่น 2027 รอยสั
+  รวมเป็นโพสต์เดียว (thaksin-seminar-justice-system): “ทักษิณ” ชี้ไทยคนฉลาดแต่ขาดการจัดการ เก่งโยกย้าย แ + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (thaksin-interview-pptv): "ทักษิณ" ลั่นแก่แล้วไม่หวนคืนการเมือง พ้อคนปฏิวัติ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (yotchanan-nikorn-smart-room): “ยศชนัน-นิกร” ผนึกกำลัง อว.-พม. เปิด “ห้องปลอดฝุ่น + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (otop-city-2026-visit): ‘นายกฯ อนุทิน’ เยี่ยมชมงาน OTOP CITY SAWADEEKA 202 + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 6/10)
+  9/10 “ทักษิณ” ชี้ไทยคนฉลาดแต่ขาดการจัดการ เก่งโยกย้าย แต่บริหารไม่เป็น
+  9/10 ‘ปชป.’จี้ รัฐชงปมมลพิษแม่น้ำกระบุรี จ.ระนอง ถกเมียนมาเวทีแม่โขง-ล้านช้
+  9/10 "ทักษิณ" ลั่นแก่แล้วไม่หวนคืนการเมือง พ้อคนปฏิวัติมีความสุข ตัวเองทนทุ
+  9/10 “ยศชนัน-นิกร” ผนึกกำลัง อว.-พม. เปิด “ห้องปลอดฝุ่นอัจฉริยะ” สู้ PM2.5 
+  9/10 ยศชนัน ลุยอมก๋อย ลั่นพร้อมดูแลสวัสดิการ-แก้ฝุ่นพิษ ดันเศรษฐกิจชุมชน สู
+  ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.697, 0.038, 0.95, 0.134], 'main_face_x': [0.315, 0.543], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.712], 'face_bottom': 0.542, 'bottom_clear': False, 'score': 8}) ทักษิณ มองกระบวนการยุติธรรมทางอาญา ต่างคนต่างอยู่ 
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.04, 0.22], 'head_cut': False, 'collage': False, 'people_x': [0.04, 1.0], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) ทักษิณ มองกระบวนการยุติธรรมทางอาญา ต่างคนต่างอยู่ 
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: "ทักษิณ" ลั่นแก่แล้วไม่หวนคืนการเมือง พ้อคนปฏิวัติมีความสุข 
+  ใช้ข่าวเดียวกันจาก เดลินิวส์ แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.046, 0.985, 0.973], 'main_face_x': [0.395, 0.493], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.573], 'face_bottom': 0.222, 'bottom_clear': True, 'score': 4}) “ฟาน เฮคเคอ” สุดทน ลั่นจังหวะ “อูโดกี” โดนสะกิด ถ้
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.11, 0.33], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.44, 'bottom_clear': False, 'score': 4}) ‘ปิยบุตร’ ดี๊ด๊า! ผลนิด้าโพล ‘ปชน.’ ครองอันดับ 1 บ
+  ฝากระบบ X หาภาพแทน: ‘ปิยบุตร’ ดี๊ด๊า! ผลนิด้าโพล ‘ปชน.’ ครองอันดับ 1 บอกผลลัพธ์ก
+  ฝากระบบ X หาภาพแทน: ไฟไหม้โรงงานแผ่นวงจรฯ บางกระเจ้า สมุทรสาคร คุมเพลิงได้แล้ว ไ
+  ฝากระบบ X หาภาพแทน: นายกฯ เยี่ยมชมงาน ‘OTOP City 2026’ เป็นวันที่สอง ปชช.ขอถ่ายร
+  ฝากระบบ X หาภาพแทน: 'ซีเอ็ด' ชวนช้อปหนังสือ-ของขวัญส่งท้ายปี ลดสูงสุด 90%
+  ฝากระบบ X หาภาพแทน: รัฐบาลชวนช้อปไทยช่วยไทยทั่วประเทศ ลดเก่าแลกใหม่ 1 หมื่น ซ่อม
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.83, 0.05, 0.99, 0.16], 'main_face_x': [0.58, 0.85], 'head_cut': False, 'collage': True, 'people_x': [0.53, 1.0], 'face_bottom': 0.58, 'bottom_clear': False, 'score': 3}) ท็อป นรากร ขอโทษพร้อมเยียวยา ตร.เผย‘แม่’เป็นคนขับ 
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.67, 0.98], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.99], 'face_bottom': 0.92, 'bottom_clear': True, 'score': 6}) ท็อป นรากร ขอโทษพร้อมเยียวยา ตร.เผย‘แม่’เป็นคนขับ 
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.106, 0.978, 0.198], 'main_face_x': [0.803, 0.985], 'head_cut': False, 'collage': True, 'people_x': [0.052, 0.985], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 7}) สตง.ลุยตรวจสอบ ‘มหกรรมกินกุ้งก้ามกราม’ ปมคำถามคุ้ม
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สตง.ลุยตรวจสอบ ‘มหกรรมกินกุ้งก้ามกราม’ ปมคำถามคุ้ม
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.669, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.58, 0.77], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 7}) สตง.ลุยตรวจสอบ ‘มหกรรมกินกุ้งก้ามกราม’ ปมคำถามคุ้ม
+  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 5 (สำรอง 0)
 
-[1] ไทยโพสต์: ‘ทักษิณ’ ตัดขาดการเมือง ทนทุกข์ 20 ปี คนปฎิวัติได้นิรโทษกรรมหมด
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[1] มติชน: ทักษิณ มองกระบวนการยุติธรรมทางอาญา ต่างคนต่างอยู่ ชี้คนไทยฉลาด แต่ขาดการจัดการ ถนัดแต่โยกย้าย
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ โพสต์แล้ว id=533904023765526_1027893010389137
 
-[2] เดลินิวส์: 9 จังหวัดอ่วมฝุ่นพิษ ‘กทม.-ปริมณฑล’ PM2.5 เกินมาตรฐาน 31 พื้นที่
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+[2] เดลินิวส์: ‘ปชป.’จี้ รัฐชงปมมลพิษแม่น้ำกระบุรี จ.ระนอง ถกเมียนมาเวทีแม่โขง-ล้านช้าง ปลาย ธ.ค.นี้
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"ASrM7257zSp5xezDcsYphg)
+  ตั้งเวลาโพสต์ 15:30
+  ✓ โพสต์แล้ว id=533904023765526_1027894260389012
+
+[3] มติชน: ยศชนัน ลุยอมก๋อย ลั่นพร้อมดูแลสวัสดิการ-แก้ฝุ่นพิษ ดันเศรษฐกิจชุมชน สู่การท่องเที่ยวยั่งยืน
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ข้าม: editorial recovery gate (duplicate)
+
+[4] มติชน: ท็อป นรากร ขอโทษพร้อมเยียวยา ตร.เผย‘แม่’เป็นคนขับ จ่อแจ้งข้อหาหนัก สามีร่ำไห้ใจสลายสูญเสียภรรยา-ลูก
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 15:41
+  ✓ โพสต์แล้ว id=1027895660388872
+
+[5] เดลินิวส์: สตง.ลุยตรวจสอบ ‘มหกรรมกินกุ้งก้ามกราม’ ปมคำถามคุ้มไหมงบจ่อพุ่ง 12 ล้าน
+  ตั้งเวลาโพสต์ 15:52
+  ✓ โพสต์แล้ว id=1027896713722100
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: AS English (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho aims dig at ‘unethical’ Milan and shuts Endrick doo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) El Real Madrid despide el año en Riazor
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Deportivo de A Coruna vs. Real Madrid Predictions: Why Histo
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Real Madrid on the verge of historic feat against Deportivo 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid vs Deportivo: Mourinho’s team news and lineup
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid announce squad for La Liga match against Deporti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho brings out the big guns for Riazor clash
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names official Real Madrid squa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) El Europa estudia implantar unas gradas supletorias para rec
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) El Madrid podría jugar el partido de Copa con el Europa en e
+  รวมเป็นโพสต์เดียว (mourinho-best-2026-beating-real-madrid): ปั่นส่งท้ายปี ! "โชเซ่ มูรินโญ่" ยกช็อตตบ เรอัล มา + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-endrick-january-exit): Mourinho Makes Final Decision On Endrick's Exit Re + อีก 15 ข่าว
+  รวมเป็นโพสต์เดียว (mourinho-48-press-conferences): ‘48 press conferences in six months’: Even Mourinh + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (milan-endrick-interest): AC Milan ready to launch second attempt to sign Re + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (arsenal-vinicius-transfer): Arsenal chances of ‘elite’ January signing reveale + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (real-madrid-predicted-lineup-deportivo): Este es el once probable del Real Madrid ante el D + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 6/10)
+  10/10 ปั่นส่งท้ายปี ! "โชเซ่ มูรินโญ่" ยกช็อตตบ เรอัล มาดริด คว่ำก่อนคัมแบ็ก
+  10/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
+  9/10 Mourinho Makes Final Decision On Endrick's Exit Request
+  9/10 ‘48 press conferences in six months’: Even Mourinho is tired of talkin
+  9/10 AC Milan ready to launch second attempt to sign Real Madrid forward En
+  ฝากระบบ X หาภาพแทน: ปั่นส่งท้ายปี ! "โชเซ่ มูรินโญ่" ยกช็อตตบ เรอัล มาดริด คว่ำก
+  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
+  ฝากระบบ X หาภาพแทน: Mourinho Makes Final Decision On Endrick's Exit Request
+  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.52, 0.72], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.99], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) Endrick da su palabra al Milan: “Tienen un acuerdo
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.72], 'head_cut': False, 'collage': True, 'people_x': [0.11, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
+  ฝากระบบ X หาภาพแทน: Mourinho: “I cannot work miracles.. the players must realise
+  ฝากระบบ X หาภาพแทน: 'I can't say anything' - AC Milan CEO Markus Krosche fuels E
+  ฝากระบบ X หาภาพแทน: JJ Gabriel to Real Madrid: Man Utd Set for Seven-Figure Fee
+  ใช้ข่าวเดียวกันจาก Daily Mail แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.51-0.60)
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope A
+  ฝากระบบ X หาภาพแทน: Owen Hargreaves urges Arsenal to sign Real Madrid superstar 
+  ฝากระบบ X หาภาพแทน: "ลิเวอร์พูล" หวังคว้า "เทรนต์" คืนรัง หลังหลุดสำรองยาวกับ "เ
+  ฝากระบบ X หาภาพแทน: Real Madrid coach Mourinho: Dumfries is a full-back in a fou
+ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Daily Mail: Arsenal never planned to rely on Christos Tzolis but missing out on Vinicius Jr forced their hand. He's thrilled and infuriated fans in equal measure, but is becoming Mikel Arteta's agent of chaos
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚽️ GOAOOOL!! วินิซิอุส จูเนียร์ 74'

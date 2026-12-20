@@ -1078,12 +1078,17 @@
 "498481313357999|https://www.teamtalk.com/?p=2503937",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6451000",
 "498481313357999|https://www.teamtalk.com/?p=2503946",
-"533904023765526|https://www.thaipost.net/?p=1131709"
+"533904023765526|https://www.thaipost.net/?p=1131709",
+"533904023765526|https://www.thairath.co.th/news/politic/2979301",
+"533904023765526|CBMiU0FVX3lxTE00eEpDYWZHSV9tUmF0WWJjMU5wdVJuQWs0eGFXSWVEVk50UHJ4OFNWcUQ1VU5EejlWZ1NZblFyNVo5N1hJTkhYM1AwMlFDZ0JnUnJn",
+"533904023765526|CBMiV0FVX3lxTE9XVVlsMnVxR3NpakdxMzU0OUI5WTF0YUN5bjlaOWM5QnVZaHBxN3VKSGw3UEJub1RGVU94VjgzTTlIdGNIRG9qbVRtNVMxTkItQ1k2RGRrbw",
+"533904023765526|https://www.khaosod.co.th/?p=10507860",
+"533904023765526|https://www.matichon.co.th/?p=6020226"
 ],
 "daily": {
 "2026-12-20": {
 "498481313357999": 3,
-"533904023765526": 4
+"533904023765526": 5
 }
 },
 "stories": {
@@ -1119,6 +1124,10 @@
 "watchara-parliament-wood-scandal": {
 "ts": 1797725928.5467908,
 "title": "“เสือเหลือง” 9 ตัวต้านไม่ไหวโดน “ไลป์ซิก” ทุบดิ้น"
+},
+"democrat-sue-anutin-newin": {
+"ts": 1797743988.357195,
+"title": "รองโฆษกปชป. ซัด “พิพัฒน์” คิดตื้น จี้ลาออก ปมขึ้นค่าบริการสนามบิน"
 }
 },
 "498481313357999": {

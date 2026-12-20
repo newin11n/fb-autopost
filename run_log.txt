@@ -3,73 +3,105 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-8) เปิดนรกกลางเกาะกระบี่! แฉค่ายกักกันแก๊งค้ามนุษย์ ขังเหยื่อนั
-  รวมเป็นโพสต์เดียว (dsi-kan-jom-palang-case): อธิบดีดีเอสไอสั่งโละใหม่ยกแผง ชุดทำคดี “มูลนิธิ กั + อีก 4 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 5/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ฝุ่นท่วมเมือง PM2.5 กทม. พุ่งเกินมาตรฐานทุกเขต บางขุนเทียนนำโด่ง
-  9/10 ‘รัฐบาล’ อัดฉีด 50ล้าน 1,095หมู่บ้าน ในเชียงใหม่ แก้PM2.5 หากเผาเป็นศู
-  8/10 อธิบดีดีเอสไอสั่งโละใหม่ยกแผง ชุดทำคดี “มูลนิธิ กันจอมพลัง ช่วยสู้”
-  8/10 นอกสภา ฝ่ายค้านรุมขย้ำ "ไชยชนก"ไล่ตรวจสอบ "TH-AI Passport" : 20-12-69 
-  8/10 ชัยชนะ จี้คลัง เลิกล็อกสเปกประมูลถนน ชี้บังคับใช้ใบ รง.4 เปิดทางแข่งขั
-  ฝากระบบ X หาภาพแทน: ฝุ่นท่วมเมือง PM2.5 กทม. พุ่งเกินมาตรฐานทุกเขต บางขุนเทียนนำ
-  ฝากระบบ X หาภาพแทน: ‘รัฐบาล’ อัดฉีด 50ล้าน 1,095หมู่บ้าน ในเชียงใหม่ แก้PM2.5 หา
+ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: sek-loso-concert-fraud-dispute) "เสก โลโซ" เคลื่อนไหวขอบคุณกำลังใจที่เชื่อมั่น พร้อมย้ำมีปัญ
+  รวมเป็นโพสต์เดียว (democrat-sue-anutin-newin): รองโฆษกปชป. ซัด “พิพัฒน์” คิดตื้น จี้ลาออก ปมขึ้นค + อีก 4 ข่าว
+  รวมเป็นโพสต์เดียว (nida-poll-q4-2026): ‘นิด้าโพล’ เผยผลสำรวจ ‘ณัฐพงษ์’ นำโด่งโพลนายกฯ ไตร + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (blue-senate-split-committee): สว.สีน้ำเงิน แตกคอ เปิดศึกชิงประธาน กมธ.กฎหมายฯ ล็ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (thanakorn-support-pm-fieldwork): ของขวัญปีใหม่ ปชป.เตรียมฟ้องศาลคดีทุจริตฯ เอาผิด “ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (israel-protest-new-gov): ประท้วงอิสราเอลยืดเยื้อ ต้านรัฐบาลใหม่ ตำรวจปะทะปร + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (bangladesh-protest-hasina): ม็อบหนุนอดีตนายกฯ หญิงบังกลาเทศ “ปะทะเดือดเจ้าหน้า + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (focus-james-breakup): ใจหาย! “โฟกัส จีระกุล” ประกาศโสดกลางไอจี แถมไม่ติด + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
+  9/10 รองโฆษกปชป. ซัด “พิพัฒน์” คิดตื้น จี้ลาออก ปมขึ้นค่าบริการสนามบิน
+  9/10 ‘นิด้าโพล’ เผยผลสำรวจ ‘ณัฐพงษ์’ นำโด่งโพลนายกฯ ไตรมาส 4 ขณะ ‘อนุทิน’ ร
+  9/10 สว.สีน้ำเงิน แตกคอ เปิดศึกชิงประธาน กมธ.กฎหมายฯ ล็อกเก้าอี้ ดัน ‘ฉัตรว
+  9/10 ‘ก่อแก้ว’ ฟันธง ‘เท้ง ณัฐพงษ์’ หมดโอกาสเป็น‘นายกฯ’ สังเวย ปชน.โหวต‘อนุ
+  8/10 “มท.2 พลพีร์” เปิดปฏิบัติการ “DOPA AVENGERS” จับกุม FLY CLUB กลางเมือง
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.09, 0.12], 'main_face_x': [0.5, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.31, 0.91], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 8}) รองโฆษกปชป. ซัด “พิพัฒน์” คิดตื้น จี้ลาออก ปมขึ้นค
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.07, 0.19], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.96], 'face_bottom': 0.9, 'bottom_clear': False, 'score': 8}) ‘นิด้าโพล’ เผยผลสำรวจ ‘ณัฐพงษ์’ นำโด่งโพลนายกฯ ไตร
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.93, 0.2, 0.99], 'main_face_x': [0.07, 0.18], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.92], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ‘นิด้าโพล’ เผยผลสำรวจ ‘ณัฐพงษ์’ นำโด่งโพลนายกฯ ไตร
+  ฝากระบบ X หาภาพแทน: ‘นิด้าโพล’ เผยผลสำรวจ ‘ณัฐพงษ์’ นำโด่งโพลนายกฯ ไตรมาส 4 ขณะ 
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ฝากระบบ X หาภาพแทน: ‘ก่อแก้ว’ ฟันธง ‘เท้ง ณัฐพงษ์’ หมดโอกาสเป็น‘นายกฯ’ สังเวย ปช
+  ฝากระบบ X หาภาพแทน: “มท.2 พลพีร์” เปิดปฏิบัติการ “DOPA AVENGERS” จับกุม FLY CLUB
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.07, 0.08, 0.15], 'main_face_x': [0.45, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.99], 'face_bottom': 0.61, 'bottom_clear': True, 'score': 7}) “พลพีร์” นำทีมบุกผับกลางเมืองนครปฐม พบอายุไม่ถึง 2
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
   ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.04, 0.11, 0.16], 'main_face_x': [0.02, 0.41], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.99], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 6}) เจาะเบื้องหลัง ดีเอสไอ โละชุดสอบเดิมคดี กันจอมพลัง
-  ฝากระบบ X หาภาพแทน: นอกสภา ฝ่ายค้านรุมขย้ำ "ไชยชนก"ไล่ตรวจสอบ "TH-AI Passport" :
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.985, 0.144], 'main_face_x': [0.354, 0.625], 'head_cut': False, 'collage': False, 'people_x': [0.312, 0.965], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ชัยชนะ จี้คลัง เลิกล็อกสเปกประมูลถนน ชี้บังคับใช้ใ
-  ฝากระบบ X หาภาพแทน: ชัยชนะ จี้คลัง เลิกล็อกสเปกประมูลถนน ชี้บังคับใช้ใบ รง.4 เปิ
-ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.053, 0.99, 0.161], 'main_face_x': [0.08, 0.32], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.92], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 6}) ทำงานเชิงรุก! ธนกร หนุนนายกฯ ลงพื้นที่ร่วมกับ สส. 
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.057, 0.992, 0.141], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) กรมอุตุฯ เตือน 20–24 ธ.ค. กทม.-ปริมณฑล อุณหภูมิลด 
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.035, 0.963, 0.068], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กรมอุตุฯ เตือน 20–24 ธ.ค. กทม.-ปริมณฑล อุณหภูมิลด 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กรมอุตุฯ เตือน 20–24 ธ.ค. กทม.-ปริมณฑล อุณหภูมิลด 
+  ฝากระบบ X หาภาพแทน: กรมอุตุฯ เตือน 20–24 ธ.ค. กทม.-ปริมณฑล อุณหภูมิลด 2–5 องศาฯ 
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+
+[1] ไทยรัฐ: รองโฆษกปชป. ซัด “พิพัฒน์” คิดตื้น จี้ลาออก ปมขึ้นค่าบริการสนามบิน
+  ✓ โพสต์แล้ว id=533904023765526_1027772870401151
+
+[2] ข่าวสด: สว.สีน้ำเงิน แตกคอ เปิดศึกชิงประธาน กมธ.กฎหมายฯ ล็อกเก้าอี้ ดัน ‘ฉัตรวรรษ’ จุดชนวนกบฏขั้วอำนาจ
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
+[!] AI ผิดพลาด (Extra data: line 7 column 17 (char 1164))
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[3] ไทยรัฐ: “พลพีร์” นำทีมบุกผับกลางเมืองนครปฐม พบอายุไม่ถึง 20 ปี นับร้อย แจ้ง 4 ข้อกล่าวหา
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
+  ข้าม: editorial recovery gate (gate unavailable)
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho aims dig at ‘unethical’ Milan and shuts Endrick doo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: “The best thing in 2026 was beating Real Madrid… a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho calls up Endrick and shuts the door on his exit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: trent-bayern-munich-january) Transfer Rumors: Alexander-Arnold’s Liverpool Return; Endric
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: trent-liverpool-real-madrid) Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope A
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: trent-bayern-munich-january) Bayern Munich rule out January move for Real Madrid defender
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid announce squad for La Liga match against Deporti
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) What does Mourinho hate about managing Real Madrid?
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho brings out the big guns for Riazor clash
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid Predicted Lineup vs. Deportivo: Big Hitters Retu
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick breaks his silence, joining a long list of Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: his worst Real Madrid experience? 48 press confere
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names official Real Madrid squa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Real Madrid increase offer to Manchester United to secure JJ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens exit door: could Endrick break his Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Esta es la convocatoria del Real Madrid para viajar a Riazor
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Real Madrid on the verge of historic feat against Deportivo 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Deportivo de A Coruna vs. Real Madrid Predictions: Why Histo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) El Madrid podría jugar el partido de Copa con el Europa en e
-  รวมเป็นโพสต์เดียว (mourinho-endrick-door-closed): Endrick’s Real exit door is closed: Jose Mourinho + อีก 14 ข่าว
-  รวมเป็นโพสต์เดียว (endrick-milan-rumor): AC Milan ready to launch second attempt to sign Re + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (deportivo-coach-bellingham-praise): Deportivo coach makes big admission about Jude Bel + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (hidalgo-pre-deportivo): Deportivo coach explains why his team cannot just  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho: Door 'even more closed' on Endrick leaving Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho rules out Endrick exit from Real Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) El Madrid podría jugar el partido de Copa con el Europa en e
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Endrick da su palabra al Milan: “Tienen un acuerdo verbal y 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Real Madrid Predicted Lineup vs. Deportivo: Big Hitters Retu
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Real Madrid on the verge of historic feat against Deportivo 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) Mourinho calls up Endrick and shuts the door on his exit
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) What about Endrick? Mourinho names official Real Madrid squa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho Takes Firmer Stance on Endrick's Real Madrid Exit: 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Mbappé y Aubameyang, una década a toda velocidad
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho: “The best thing in 2026 was beating Real Madrid… a
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) José Mourinho blocks Endrick's Real Madrid departure
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Mourinho Rules Out Further Talks With Endrick Over Real Madr
+  รวมเป็นโพสต์เดียว (mourinho-endrick-exit-door-closed): Endrick’s Real exit door is closed: Jose Mourinho + อีก 16 ข่าว
+  รวมเป็นโพสต์เดียว (deportivo-coach-on-bellingham): Mourinho: “I cannot work miracles.. the players mu + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (milan-endrick-rumor): Real Madrid announce squad for La Liga match again + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (hidalgo-pre-deportivo): 'I come from a line of sporting greats but my role + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (deportivo-real-madrid-preview): Mourinho brings out the big guns for Riazor clash + อีก 3 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 6/10)
   9/10 Endrick’s Real exit door is closed: Jose Mourinho
+  9/10 Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope Amid Real M
   9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
-  9/10 Mourinho: “I cannot work miracles.. the players must realise they are 
-  8/10 Arsenal never planned to rely on Christos Tzolis but missing out on Vi
   8/10 Mourinho's Real Madrid must 'speak on the pitch' in Liga battle
-  ฝากระบบ X หาภาพแทน: Endrick’s Real exit door is closed: Jose Mourinho
-  ฝากระบบ X หาภาพแทน: Mourinho: “I cannot work miracles.. the players must realise
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.491, 0.601], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.692], 'face_bottom': 0.169, 'bottom_clear': True, 'score': 4}) Arsenal never planned to rely on Christos Tzolis b
-  ฝากระบบ X หาภาพแทน: Arsenal never planned to rely on Christos Tzolis but missing
-  ฝากระบบ X หาภาพแทน: Mourinho's Real Madrid must 'speak on the pitch' in Liga bat
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.06, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.19, 0.35], 'head_cut': False, 'collage': True, 'people_x': [0.11, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
-  ฝากระบบ X หาภาพแทน: Owen Hargreaves urges Arsenal to sign Real Madrid superstar 
-  ฝากระบบ X หาภาพแทน: Deportivo coach makes big admission about Jude Bellingham ah
-  ฝากระบบ X หาภาพแทน: 'I can't say anything' - AC Milan CEO Markus Krosche fuels E
+  8/10 Mourinho: “I cannot work miracles.. the players must realise they are 
   ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.74], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.81], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 9}) Hidalgo: “Contra el Madrid no te puedes dedicar só
-  ฝากระบบ X หาภาพแทน: Real Madrid coach Mourinho: Dumfries is a full-back in a fou
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.74], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.81], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) Hidalgo: “Contra el Madrid no te puedes dedicar só
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope A
+  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
+  ฝากระบบ X หาภาพแทน: Mourinho's Real Madrid must 'speak on the pitch' in Liga bat
+  ฝากระบบ X หาภาพแทน: Mourinho: “I cannot work miracles.. the players must realise
+  ฝากระบบ X หาภาพแทน: Bayern Munich rule out January move for Real Madrid defender
+  ฝากระบบ X หาภาพแทน: Transfer Rumors: Alexander-Arnold’s Liverpool Return; Endric
+  ฝากระบบ X หาภาพแทน: AC Milan ready to launch second attempt to sign Real Madrid 
+  ฝากระบบ X หาภาพแทน: Mourinho rules out Endrick departure amid playing-time conce
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.44)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: 'I come from a line of sporting greats but my role model is 
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Mourinho brings out the big guns for Riazor clash
+  ฝากระบบ X หาภาพแทน: Mourinho: his worst Real Madrid experience? 48 press confere
+ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Managing Madrid: Real Madrid announce squad for La Liga match against Deportivo
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ข้าม: editorial recovery gate (gate unavailable)

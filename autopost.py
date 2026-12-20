@@ -159,7 +159,31 @@ def is_entertainment_item(item):
                 re.search(r"จ้างงาน|ไม่ขึ้นเวที|คอนเสิร์ต", title))
 
 
+TAO_TEAMS = re.compile(
+    r"\b(?:manchester united|man utd|liverpool|arsenal|real madrid|barcelona|manchester city|man city)\b"
+    r"|แมนเชสเตอร์\s*(?:ยูไนเต็ด|ซิตี้)|แมน\s*ฯ?\s*(?:ยูไนเต็ด|ซิตี[้]?|ยู)\b"
+    r"|ลิเวอร์พูล|อาร์เซนอล|เรอัล\s*มาดริด|บาร์เซโลน[า่า]|ราชันชุดขาว|หงส์แดง|ปืนใหญ่|เรือใบสีฟ้า|ผีแดง",
+    re.I,
+)
+TAO_FOOTBALL = re.compile(
+    r"\b(?:football|soccer|bundesliga|dortmund|leipzig|la liga|premier league|serie a|ligue 1)\b"
+    r"|ฟุตบอล|ผลบอล|โปรแกรมบอล|บุนเดสลีกา|ดอร์ทมุนด์|ไลป์ซิก|เสือเหลือง|พรีเมียร์ลีก|ลาลีกา",
+    re.I,
+)
+
+
+def tao_out_of_scope_match(item):
+    """Early rejection only when football is evident and no allowed team is named."""
+    title = item.get("title") or ""
+    tags = " ".join(str(t) for t in (item.get("tags") or []))
+    path = urllib.parse.unquote(urllib.parse.urlsplit(item.get("link") or "").path)
+    evidence = " ".join((title, tags, path))
+    return bool(TAO_FOOTBALL.search(evidence) and not TAO_TEAMS.search(title))
+
+
 def keep(item, page_cfg):
+    if page_cfg.get("block_entertainment") and tao_out_of_scope_match(item):
+        return False
     if page_cfg.get("block_entertainment") and is_entertainment_item(item):
         return False
     title = item["title"]
@@ -904,11 +928,16 @@ def rank_items(items, page_cfg, cfg, stories=None):
         print(f"[!] ให้คะแนนข่าวไม่ได้ ({str(e)[:120]}) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด")
         return []
     floor = page_cfg.get("min_interest", 6)
+    recovery = page_cfg.get("quality_recovery")
     ranked = sorted(((scores.get(n, 0), n, i) for n, i in enumerate(cand)), key=lambda x: (-x[0], x[1]))
     # รวมข่าวเรื่องเดียวกัน: ข่าวคะแนนสูงสุดเป็นตัวหลัก ที่เหลือแนบเป็นข้อมูลเสริม (ไม่โพสต์แยก)
     groups, out = {}, []
     for sc, n, i in ranked:
-        k = keys.get(n, "")
+        # Headline-only keys are suggestions, not proof of event identity.
+        # Recovery mode checks source text against actual posts in recovery_gate.
+        k = "" if recovery else keys.get(n, "")
+        if recovery:
+            i.pop("_extra", None)
         i["_story"] = k
         if k and k in stories:
             print(f"  ข้าม (เรื่องนี้โพสต์ไปแล้ว: {k}) {i['title'][:60]}")
@@ -1613,6 +1642,14 @@ def dup_of(texts, heads, thr=DUP_THRESHOLD):
     return None
 
 
+def exact_duplicate(texts, heads):
+    """Do not use shared fragments or entity names as a hard block."""
+    def key(value):
+        return re.sub(r"[^\w\u0e00-\u0e7f]", "", unicodedata.normalize("NFKC", value or "").casefold())
+    seen = {key(t) for t in texts if len(key(t)) >= 18}
+    return next((h for h in heads if key(h) in seen), None)
+
+
 def recovery_gate(item, post, page, cfg, heads):
     """Fail closed before publishing: the source must support a timely, distinct story."""
     source = (item.get("_text") or item.get("summary") or "").strip()
@@ -1638,8 +1675,13 @@ def recovery_gate(item, post, page, cfg, heads):
         "headlines, even when worded differently or from another source. Do not reject a materially new update "
         "merely because it involves the same player, team or case. Reject unsupported dates, numbers, identities "
         "or speculation presented as fact. When uncertain use unsupported. "
-        "Windista: men's Real Madrid first team, no routine former-player anecdotes. "
-        "Tao: public-interest news, not celebrity gossip.\nSOURCE DATA:\n"
+        "A goal announcement during a match is never a duplicate of a transfer report about that player. "
+        "Judge the main news event, not an incidental player, club or anecdote. "
+        "Windista: the main news must directly concern the men's Real Madrid first team, "
+        "not another club's player with a passing Madrid reference or routine former-player anecdotes. "
+        "Tao: public-interest news, not celebrity gossip. Football only if the main subject is the men's first team "
+        "of Manchester United, Liverpool, Arsenal, Real Madrid, Barcelona or Manchester City. "
+        "A mention in passing or in a league table does not count; reject all other sports.\nSOURCE DATA:\n"
         + json.dumps(payload, ensure_ascii=False)
     )
     try:
@@ -1783,7 +1825,8 @@ def main():
                  if keep(i, page) and f"{page_id}|{i['id']}" not in posted]
         unique = []
         for i in items:  # กันข่าวพาดหัวซ้ำจากหลายสำนัก
-            key = page_id + re.sub(r"\W", "", i["title"])[:40]
+            title_key = re.sub(r"\W", "", i["title"])
+            key = (page_id, title_key if page.get("quality_recovery") else title_key[:40])
             if key not in seen_titles:
                 seen_titles.add(key)
                 unique.append(i)
@@ -1878,13 +1921,15 @@ def main():
                 print("  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว")
                 continue
             first = post["caption"].split("\n")[0]
-            same = dup_of([first, post.get("headline", "")], PAGE_HEADS.get(page_id, []))
+            duplicate_check = exact_duplicate if page.get("quality_recovery") else dup_of
+            same = duplicate_check([first, post.get("headline", "")], PAGE_HEADS.get(page_id, []))
             if same:
                 # ผู้ใช้สั่ง 2026-12-12: ห้ามลงข่าวซ้ำ (เช็กกับทุกโพสต์บนเพจ 30 ชม. รวมของระบบ X)
                 print(f"  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → {same[:70]}")
-                for it in [item] + (item.get("_extra") or []):
-                    posted.add(f"{page_id}|{it['id']}")
-                    state["posted"].append(f"{page_id}|{it['id']}")
+                if not page.get("quality_recovery"):
+                    for it in [item] + (item.get("_extra") or []):
+                        posted.add(f"{page_id}|{it['id']}")
+                        state["posted"].append(f"{page_id}|{it['id']}")
                 continue
             if page.get("quality_recovery"):
                 valid, reason = recovery_gate(item, post, page, cfg, PAGE_HEADS.get(page_id, []))
@@ -1915,9 +1960,10 @@ def main():
                     if not good_card:
                         print(f"  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน ({why}) — ไม่โพสต์ ใช้ข่าวสำรองแทน")
                         attempts -= 1
-                        for it in [item] + (item.get("_extra") or []):   # ไม่หยิบภาพเดิมมาทำซ้ำรอบหน้า
-                            posted.add(f"{page_id}|{it['id']}")
-                            state["posted"].append(f"{page_id}|{it['id']}")
+                        if not page.get("quality_recovery"):
+                            for it in [item] + (item.get("_extra") or []):
+                                posted.add(f"{page_id}|{it['id']}")
+                                state["posted"].append(f"{page_id}|{it['id']}")
                         continue
                     when = slots[done_n] if cfg.get("spread_posts", True) and done_n < len(slots) else None
                     res = post_photo(page_id, token, message, card, when)

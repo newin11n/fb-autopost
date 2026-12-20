@@ -57,9 +57,12 @@
   "done": [
    "preview",
    "lineup",
-   "kickoff:56667096"
+   "kickoff:56667096",
+   "penalty---scored:56668296"
   ],
   "first_seen": "2026-12-20T18:40:40.210625+00:00",
-  "seen": {}
+  "seen": {
+   "penalty---scored:56668296": "2026-12-20T20:21:24.354866+00:00"
+  }
  }
 }

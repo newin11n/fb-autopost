@@ -2,87 +2,46 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 6
+บนเพจวันนี้มีแล้ว 3/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 10
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  รวมเป็นโพสต์เดียว (dsi-kan-jomph-bribe-probe): โปรแกรมบอลและผลบอลสดคาราบาว คัพ วันพุธ 3 ก.พ. 2570 + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (juventus-roma-dec-20-2026): ผลฟุตบอล กัลโช่ เซเรีย อา อิตาลี 2026-27 : ยูเวนตุ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (liverpool-spurs-match-report): ด่วน! อธิบดี DSI ตั้งคณะพนักงานสอบสวนชุดใหม่ ลุยคด + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
-  10/10 ฝุ่นจิ๋วทำศก.วูบ ไทยเสียหาย 1.5 ล้านล้าน ‘ยศชนัน’ ดึงเอไอโลกสู้ PM2.5 
-  9/10 “นิติสงคราม” รุกฆาตเกมกินรวบ
-  9/10 ผ่ายุทธการโรยเกลือ ขย่ม“รัฐบาลอนุทิน”
-  9/10 The Secret Chapter : UNSEEN EP1
-  9/10 พระราชดำริสู่ชัยแห่งแผ่นดิน 100 ปี พระบรมราชสมภพ รัชกาลที่ 9
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.942, 0.098], 'main_face_x': [0.395, 0.635], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.865], 'face_bottom': 0.445, 'bottom_clear': True, 'score': 8}) ฝุ่นจิ๋วทำศก.วูบ ไทยเสียหาย 1.5 ล้านล้าน ‘ยศชนัน’ 
-  ฝากระบบ X หาภาพแทน: ฝุ่นจิ๋วทำศก.วูบ ไทยเสียหาย 1.5 ล้านล้าน ‘ยศชนัน’ ดึงเอไอโลก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 102, 0.985, 143], 'main_face_x': [0.114, 0.366], 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.963], 'face_bottom': 0.613, 'bottom_clear': True, 'score': 8}) “นิติสงคราม” รุกฆาตเกมกินรวบ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: drama-jinjiayu-best) เสียงแตก2ฝั่ง! อดีตภรรยาจินเจียหยู ตอบชาวเน็ตไทย หลังมีคนเข้
+  รวมเป็นโพสต์เดียว (dsi-kan-jom-palang-investigation): อธิบดี DSI ตั้งคณะพนักงานสอบสวนคดี "มูลนิธิกันฯ" ใ + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ลมหนาวจะมาแล้ว! เช็กจังหวัดอากาศเย็น 20-24 ธ.ค. 69 กรุงเทพฯ อุณหภูมิลด
+  9/10 นิด้าโพลเปิดผลสำรวจคะแนนนิยมล่าสุด ‘อนุทิน-ภท.’ คะแนนดิ่งต่อเนื่อง
+  9/10 พื้นที่ไหน? หนาวสุด ใน 4 วันนี้ กรมอุตุฯ ประกาศฉบับที่ 8 ประเทศไทยอุณห
+  9/10 หน้าหนาวจริงเริ่มวันนี้ กรุงเทพ เย็นลง 3°C อีสานหนาวสุด แตะ 15°C
+  9/10 ‘ศิริโชค’ยื่น ป.ป.ช.เอาผิด 2 สส.ภูมิใจไทย ‘ณัฏฐ์ชนน-ยศวัฒน์’คดีเสียบบั
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.435, 0.898, 0.565, 0.923], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.513, 'bottom_clear': True, 'score': 8}) ลมหนาวจะมาแล้ว! เช็กจังหวัดอากาศเย็น 20-24 ธ.ค. 69
+  ฝากระบบ X หาภาพแทน: ลมหนาวจะมาแล้ว! เช็กจังหวัดอากาศเย็น 20-24 ธ.ค. 69 กรุงเทพฯ 
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) นิด้าโพลเปิดผลสำรวจคะแนนนิยมล่าสุด ‘อนุทิน-ภท.’ คะ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.96, 0.21, 0.99], 'main_face_x': [0.07, 0.18], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.91], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) นิด้าโพลเปิดผลสำรวจคะแนนนิยมล่าสุด ‘อนุทิน-ภท.’ คะ
+  ฝากระบบ X หาภาพแทน: นิด้าโพลเปิดผลสำรวจคะแนนนิยมล่าสุด ‘อนุทิน-ภท.’ คะแนนดิ่งต่อ
+  ฝากระบบ X หาภาพแทน: พื้นที่ไหน? หนาวสุด ใน 4 วันนี้ กรมอุตุฯ ประกาศฉบับที่ 8 ประ
+  ฝากระบบ X หาภาพแทน: หน้าหนาวจริงเริ่มวันนี้ กรุงเทพ เย็นลง 3°C อีสานหนาวสุด แตะ 
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.917, 0.05, 0.98, 0.187], 'main_face_x': [0.197, 0.66], 'head_cut': False, 'collage': True, 'people_x': [0.197, 1.0], 'face_bottom': 0.817, 'bottom_clear': True, 'score': 6}) ‘ศิริโชค’ยื่น ป.ป.ช.เอาผิด 2 สส.ภูมิใจไทย ‘ณัฏฐ์ชน
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.165, 0.32], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 7}) ‘ศิริโชค’ยื่น ป.ป.ช.เอาผิด 2 สส.ภูมิใจไทย ‘ณัฏฐ์ชน
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.48], 'head_cut': False, 'collage': True, 'people_x': [0.14, 0.64], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 7}) ‘ศิริโชค’ยื่น ป.ป.ช.เอาผิด 2 สส.ภูมิใจไทย ‘ณัฏฐ์ชน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.02, 1.0], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 6}) ‘ศิริโชค’ยื่น ป.ป.ช.เอาผิด 2 สส.ภูมิใจไทย ‘ณัฏฐ์ชน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.62], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ‘ศิริโชค’ยื่น ป.ป.ช.เอาผิด 2 สส.ภูมิใจไทย ‘ณัฏฐ์ชน
+  ฝากระบบ X หาภาพแทน: ‘ศิริโชค’ยื่น ป.ป.ช.เอาผิด 2 สส.ภูมิใจไทย ‘ณัฏฐ์ชนน-ยศวัฒน์’
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.04], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) เหนือ-อีสานและไทยตอนบนรอรับลมหนาวได้เลยวันนี้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.06], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เหนือ-อีสานและไทยตอนบนรอรับลมหนาวได้เลยวันนี้
+  ฝากระบบ X หาภาพแทน: เหนือ-อีสานและไทยตอนบนรอรับลมหนาวได้เลยวันนี้
+  ฝากระบบ X หาภาพแทน: สภาพอากาศวันนี้ มวลอากาศเย็นแผ่ปกคลุมไทยตอนบน ภาคใต้ยังมีฝน
   ฝากระบบ X หาภาพแทน: “นิติสงคราม” รุกฆาตเกมกินรวบ
-  ฝากระบบ X หาภาพแทน: ผ่ายุทธการโรยเกลือ ขย่ม“รัฐบาลอนุทิน”
-  ฝากระบบ X หาภาพแทน: The Secret Chapter : UNSEEN EP1
-  ฝากระบบ X หาภาพแทน: พระราชดำริสู่ชัยแห่งแผ่นดิน 100 ปี พระบรมราชสมภพ รัชกาลที่ 9
-  ฝากระบบ X หาภาพแทน: โปรแกรมบอลและผลบอลสดคาราบาว คัพ วันพุธ 3 ก.พ. 2570
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.053, 0.985, 0.165], 'main_face_x': [0.395, 0.672], 'head_cut': False, 'collage': False, 'people_x': [0.222, 0.983], 'face_bottom': 0.518, 'bottom_clear': True, 'score': 7}) “เสือเหลือง” 9 ตัวต้านไม่ไหวโดน “ไลป์ซิก” ทุบดิ้น
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ตำรวจสอบสวนกลาง (CIB) ร่วมกับ ป.ป.ท. สืบสวนจับกุม “ปฏิบัติกา
-  ฝากระบบ X หาภาพแทน: บางแสน21 ฉลองยิ่งใหญ่ครบ 12 ปี ตอกย้ำยืนหนึ่งสนามฮาล์ฟมาราธอ
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] เดลินิวส์: “เสือเหลือง” 9 ตัวต้านไม่ไหวโดน “ไลป์ซิก” ทุบดิ้น
-  ถอดชื่อไทยใหม่ 6 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1027577970420641
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.03, 0.97, 0.11], 'main_face_x': [0.39, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.93], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) ฝุ่นจิ๋วทำศก.วูบ ไทยเสียหาย 1.5 ล้านล้าน ‘ยศชนัน’ 
+  ฝากระบบ X หาภาพแทน: ฝุ่นจิ๋วทำศก.วูบ ไทยเสียหาย 1.5 ล้านล้าน ‘ยศชนัน’ ดึงเอไอโลก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.046, 0.963, 0.117], 'main_face_x': [0.395, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.785], 'face_bottom': 0.445, 'bottom_clear': True, 'score': 8}) ภท.เปิดเกมรุกจัดคิวนายกฯ-รมต.ลงพื้นที่ร่วมส.ส.ไปทุ
+  ฝากระบบ X หาภาพแทน: ภท.เปิดเกมรุกจัดคิวนายกฯ-รมต.ลงพื้นที่ร่วมส.ส.ไปทุกเขต เท้งท
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho responds to Endrick's Real Madrid exit plea with te
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho aims dig at ‘unethical’ Milan and shuts Endrick doo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick breaks his silence, joining a long list of Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) What does Mourinho hate about managing Real Madrid?
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: szoboszlai-liverpool-real-madrid) Anfield exit shock? Real Madrid and Bayern Munich on red ale
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: his worst Real Madrid experience? 48 press confere
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Real Madrid increase offer to Manchester United to secure JJ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens exit door: could Endrick break his Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Real Madrid on the verge of historic feat against Deportivo 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid announce squad for La Liga match against Deporti
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho brings out the big guns for Riazor clash
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names official Real Madrid squa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names Real Madrid's official sq
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Esta es la convocatoria del Real Madrid para viajar a Riazor
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) El Madrid podría jugar el partido de Copa con el Europa en e
-  รวมเป็นโพสต์เดียว (mourinho-endrick-exit-door-closed): José Mourinho: Door 'even more firmly shut' to End + อีก 18 ข่าว
-  รวมเป็นโพสต์เดียว (endrick-milan-transfer-rumors): AC Milan ready to launch second attempt to sign Re + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (hidalgo-preview-deportivo-madrid): Deportivo coach explains why his team cannot just  + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
-  9/10 Mourinho: “I cannot work miracles.. the players must realise they are 
-  9/10 José Mourinho: Door 'even more firmly shut' to Endrick exiting Real Ma
-  8/10 'I can't say anything' - AC Milan CEO Markus Krosche fuels Endrick spe
-  8/10 Owen Hargreaves urges Arsenal to sign Real Madrid superstar in January
-  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
-  ฝากระบบ X หาภาพแทน: Mourinho: “I cannot work miracles.. the players must realise
-  ฝากระบบ X หาภาพแทน: José Mourinho: Door 'even more firmly shut' to Endrick exiti
-  ฝากระบบ X หาภาพแทน: 'I can't say anything' - AC Milan CEO Markus Krosche fuels E
-  ฝากระบบ X หาภาพแทน: Owen Hargreaves urges Arsenal to sign Real Madrid superstar 
-  ฝากระบบ X หาภาพแทน: Mourinho: “The best thing in 2026 was beating Real Madrid… a
-  ฝากระบบ X หาภาพแทน: 'Why isn't Arda Güler playing? Real Madrid is that kind of c
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.98], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.19, 0.35], 'head_cut': False, 'collage': True, 'people_x': [0.12, 0.98], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
-  ฝากระบบ X หาภาพแทน: Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope A
-  ฝากระบบ X หาภาพแทน: Deportivo coach names Real Madrid midfielder as 'best player
-  ฝากระบบ X หาภาพแทน: Deportivo coach makes big admission about Jude Bellingham ah
-  ฝากระบบ X หาภาพแทน: Sport: Mourinho's "blacklist" history, from Casillas and De 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.30-0.51)
-  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.81], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) Hidalgo: “Contra el Madrid no te puedes dedicar só
-  ฝากระบบ X หาภาพแทน: Real Madrid coach Mourinho: Dumfries is a full-back in a fou
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] TEAMtalk: Trent Alexander-Arnold: Bayern Munich reach decision on signing Real Madrid flop in January
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ โพสต์แล้ว id=498481313357999_122213592398769030
+[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)

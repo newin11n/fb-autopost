@@ -1681,7 +1681,9 @@ def recovery_gate(item, post, page, cfg, heads):
         "not another club's player with a passing Madrid reference or routine former-player anecdotes. "
         "Tao: public-interest news, not celebrity gossip. Football only if the main subject is the men's first team "
         "of Manchester United, Liverpool, Arsenal, Real Madrid, Barcelona or Manchester City. "
-        "A mention in passing or in a league table does not count; reject all other sports.\nSOURCE DATA:\n"
+        "A mention in passing or in a league table does not count; reject all other sports. "
+        + (page.get("recovery_editorial") or "")
+        + "\nSOURCE DATA:\n"
         + json.dumps(payload, ensure_ascii=False)
     )
     try:

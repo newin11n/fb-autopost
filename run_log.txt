@@ -2,112 +2,111 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 12/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: suchart-factory-inspection) วราวุธ เร่งปฏิรูป ร่างกม.จัดการกากอุตสาหกรรม-พ.ร.บ.โรงงาน ชง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-33) “นาบิล” เผยความรู้สึกหลังโค่น “นิโค คาร์ริลโล” ผงาดครองบัลลั
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: thaksin-seminar-justice-system) ‘ทักษิณ’ ขยี้ 4 M เก่งแต่งตั้งโยกย้าย จัดงบประมาณแต่บริหารไม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-13) ผงะ! พบ ‘ชาวบังกลาเทศ-โรฮีนจา’ อดอาหารนับร้อยราย ถูกทิ้งกลาง
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) “ท็อป นรากร” ร่วมรับศพสาวท้อง ตำรวจจ่อแจ้งข้อหาแม่ ขับรถประม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-1) 'ท็อป นรากร' โพสต์สตอรีพร้อมเพลงเศร้า ชาวเน็ตจี้ถามใครเป็นคน
-  รวมเป็นโพสต์เดียว (dsi): โดนแล้ว! “ดีเอสไอ” อายัดบัญชีมูลนิธิ “กันจอมพลัง”  + อีก 8 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
-  9/10 โดนแล้ว! “ดีเอสไอ” อายัดบัญชีมูลนิธิ “กันจอมพลัง” และบัญชีเกี่ยวข้อง ป
-  9/10 “สุดารัตน์” ลั่นถึงเวลาล้างบางโคตรโกง ซัดบางพรรคเป็นแหล่งฟอกเงินทุนเทา
-  9/10 สุดารัตน์ ชี้ หลังศึกอภิปรายไม่ไว้วางใจ ถึงเวลาต้อง ‘ล้างบางพวกโคตรโกง
-  8/10 เดือด! ผู้รับเหมาทำถนนร่อนพิบูลย์ถูกบุกเจาะยาง-ตัดสายเครื่องจักร แฉคลิ
-  8/10 “ทวี” โต้หักหลัง “วันนอร์” กาง 6 ปมยิง สส.กมลศักดิ์ ถอนตัวรัฐบาล
+[!] ดึงข่าวไม่ได้: PPTV (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: watchara-parliament-wood-scandal) “ทักษิณ” วางมือแต่ไม่วางบทบาท ขอความเป็นธรรม-สอนรัฐบาลบริหาร
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: drama-jinjiayu-best) ที่ปรึกษาซีรีส์เคลียร์ดราม่า จินเจียหยู ตอบชัดปมต้นสังกัดใหม
+  รวมเป็นโพสต์เดียว (kan-jomparn-dsi-investigation): DSI มีมติอายัดบัญชีล็อตแรก 2 กลุ่ม มูลนิธิกันจอมพล + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (sudarat-clean-corruption-no-confidence): กรมอุตุ ประกาศฉบับที่ 9 20–24 ธ.ค. ไทยตอนบนเตรียมเ + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (cold-wave-dec-2569): 24 ธ.ค.มาแน่! รอรับอากาศหนาว 'อีสาน' อุณหภูมิลง 4- + อีก 3 ข่าว
+  รวมเป็นโพสต์เดียว (new-year-discount-2570): 'ไทยช่วยไทย ต้อนรับปีใหม่ 2570' ลดเครื่องใช้ไฟฟ้า  + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (samchuk-model-health): จอร์แดนประหารชีวิต 9 นักโทษคดีก่อการร้าย ครั้งใหญ่ + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
+  9/10 DSI มีมติอายัดบัญชีล็อตแรก 2 กลุ่ม มูลนิธิกันจอมพลังฯ บ.ไม้เรียวแม่
+  9/10 กรมอุตุ ประกาศฉบับที่ 9 20–24 ธ.ค. ไทยตอนบนเตรียมเจออากาศเย็น-ลมแรง
+  8/10 “จอมยุทธ” เฉือนเพลย์ออฟคว้าแชมป์วันเดย์ทัวร์สนามแรก
+  8/10 จับตา 2 คดีฮั้ว สว.ในมือศาล กกต.ระทึกปมปัดทิ้งหลักฐาน DSI
+  8/10 คนเกิดวันที่ 18 มีอะไรพิเศษ? เปิดความหมายเลข 18/9 ที่ซ่อนนิสัยสองด้าน
   ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.033, 0.99, 0.119], 'main_face_x': [0.395, 0.473], 'head_cut': False, 'collage': False, 'people_x': [0.315, 0.655], 'face_bottom': 0.231, 'bottom_clear': False, 'score': 7}) DSI สั่งอายัดบัญชีมูลนิธิ กันจอมพลัง ช่วยสู้ พร้อม
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด แทน
-  ฝากระบบ X หาภาพแทน: “สุดารัตน์” ลั่นถึงเวลาล้างบางโคตรโกง ซัดบางพรรคเป็นแหล่งฟอก
-  ฝากระบบ X หาภาพแทน: เดือด! ผู้รับเหมาทำถนนร่อนพิบูลย์ถูกบุกเจาะยาง-ตัดสายเครื่อง
-  ฝากระบบ X หาภาพแทน: “ทวี” โต้หักหลัง “วันนอร์” กาง 6 ปมยิง สส.กมลศักดิ์ ถอนตัวรั
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.99, 0.147], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ไฟไหม้โรงงานผลิตแผ่นวงจรอิเล็กทรอนิกส์รายใหญ่ นิคม
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.37, 0.98], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 7}) ไฟไหม้โรงงานผลิตแผ่นวงจรอิเล็กทรอนิกส์รายใหญ่ นิคม
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: **เดือด! วัชระค้านอนุทินส่งปกรณ์พบประธานศาลฎีกา ชี้ฝ่ายบริหา
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: ตร. ระดมกำลังรับเทศกาลปีใหม่ 2570 ตั้งเป้าลดอุบัติเหตุ 5%
-  ฝากระบบ X หาภาพแทน: เกมลึกชะลอปรับ ครม. รอวัด KPI ก่อนเปิดหน้า ครม.ใหม่ เม.ย.-พ.
-  ฝากระบบ X หาภาพแทน: “ทักษิณ” เปิดใจปมนิรโทษกรรม เผยอายุเยอะแล้วไม่กลับไปเล่นการเ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) รอรับอากาศหนาว! หลัง 24 ธ.ค. ‘อีสาน’ อุณหภูมิลง 4-
-  ฝากระบบ X หาภาพแทน: รอรับอากาศหนาว! หลัง 24 ธ.ค. ‘อีสาน’ อุณหภูมิลง 4-6 องศาฯ ‘เ
-  ฝากระบบ X หาภาพแทน: รวบแล้ว 5 คดีลอบยิงนายกฯเล็กบานา พบปืนอาก้าโยงเหตุความไม่สงบ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.74, 0.88], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) จับแล้ว 5 ผู้ต้องหา บุกยิงถล่มนายกเล็กบานา สาหัส เ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.015, 0.994, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.177, 0.479], 'face_bottom': 0.457, 'bottom_clear': True, 'score': 4}) จับแล้ว 5 ผู้ต้องหา บุกยิงถล่มนายกเล็กบานา สาหัส เ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 0.041, 0.957, 0.985], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.012, 0.998], 'face_bottom': 0.612, 'bottom_clear': True, 'score': 3}) จับแล้ว 5 ผู้ต้องหา บุกยิงถล่มนายกเล็กบานา สาหัส เ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.046, 0.985, 0.163], 'main_face_x': None, 'head_cut': True, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) จับแล้ว 5 ผู้ต้องหา บุกยิงถล่มนายกเล็กบานา สาหัส เ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.024, 0.985, 0.207], 'main_face_x': [0.208, 0.364], 'head_cut': False, 'collage': True, 'people_x': [0.141, 1.0], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 3}) จับแล้ว 5 ผู้ต้องหา บุกยิงถล่มนายกเล็กบานา สาหัส เ
-  ฝากระบบ X หาภาพแทน: จับแล้ว 5 ผู้ต้องหา บุกยิงถล่มนายกเล็กบานา สาหัส เหลืออีก1 อ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+  [!] อ่านหน้าข่าวไม่ได้ (Exceeded 30 redirects.)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 33, 0.993, 115], 'main_face_x': [0.536, 0.806], 'head_cut': False, 'collage': True, 'people_x': [0.495, 0.985], 'face_bottom': 0.492, 'bottom_clear': True, 'score': 7}) ดีเอสไอ ยัน คดีกันจอมพลัง ยึดถือข้อเท็จจริง-พยายาน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.851, 0.041, 0.99, 0.117], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ธนาคารไทยเครดิต ยันข้อมูลทางการเงินลูกค้ายังปลอดภั
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) ธนาคารไทยเครดิต ยันข้อมูลทางการเงินลูกค้ายังปลอดภั
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ธนาคารไทยเครดิต ยันข้อมูลทางการเงินลูกค้ายังปลอดภั
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.041, 0.963, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) กรมอุตุ ประกาศฉบับที่ 9 20–24 ธ.ค. ไทยตอนบนเตรียมเ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 42, 0.99, 93], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0, 1], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กรมอุตุ ประกาศฉบับที่ 9 20–24 ธ.ค. ไทยตอนบนเตรียมเ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) กรมอุตุ ประกาศฉบับที่ 9 20–24 ธ.ค. ไทยตอนบนเตรียมเ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.024, 0.957, 0.063], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กรมอุตุ ประกาศฉบับที่ 9 20–24 ธ.ค. ไทยตอนบนเตรียมเ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.447, 0.911, 0.551, 0.932], 'main_face_x': [0.607, 0.998], 'head_cut': False, 'collage': False, 'people_x': [0.607, 0.998], 'face_bottom': 0.235, 'bottom_clear': True, 'score': 8}) กินกระเทียมทุกวัน ส่งผลต่อหัวใจและลำไส้อย่างไร? ผู
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[0.912, 0.63, 0.983, 0.16]], 'main_face_x': [0.493, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.092, 0.887], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) สน.หนองค้างพลู อัญเชิญเงินขวัญถุงพระราชทาน ผลักดัน
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ เดลินิวส์ แทน
+  ฝากระบบ X หาภาพแทน: “จอมยุทธ” เฉือนเพลย์ออฟคว้าแชมป์วันเดย์ทัวร์สนามแรก
+  ฝากระบบ X หาภาพแทน: จับตา 2 คดีฮั้ว สว.ในมือศาล กกต.ระทึกปมปัดทิ้งหลักฐาน DSI
+  ฝากระบบ X หาภาพแทน: คนเกิดวันที่ 18 มีอะไรพิเศษ? เปิดความหมายเลข 18/9 ที่ซ่อนนิส
+  ฝากระบบ X หาภาพแทน: แกะรอยค้ามนุษย์ข้ามชาติกระบี่ เร่งช่วยผู้เสียหายกลางทะเล
+  ฝากระบบ X หาภาพแทน: AI ไทย ไม่ใช่แค่ Prompt! AIEI จับมือ CMKL ถอดรหัสอนาคต AI ไท
+  ฝากระบบ X หาภาพแทน: สกัดจับ 4 ชาวกัมพูชา ลักลอบข้ามแดน อ้างหนีวิกฤตตกงาน-อดอยาก
+  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 0.26], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': False, 'score': 4}) บทบรรณาธิการ – แรงงานไทยในรัสเซีย
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.85, 'bottom_clear': False, 'score': 4}) บทบรรณาธิการ – แรงงานไทยในรัสเซีย
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 4}) บทบรรณาธิการ – แรงงานไทยในรัสเซีย
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.99], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 3}) บทบรรณาธิการ – แรงงานไทยในรัสเซีย
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.038, 0.995, 0.201], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.912], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 4}) บทบรรณาธิการ – แรงงานไทยในรัสเซีย
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.88, 0.05, 0.97, 0.16], 'main_face_x': [0.29, 0.44], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.54], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 7}) พีทีจี ร่วมม.เกษตรจัดกอล์ฟการกุศล
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.032, 0.985, 0.138], 'main_face_x': [0.222, 0.375], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.678], 'face_bottom': 0.495, 'bottom_clear': False, 'score': 7}) ค้นบ้านหรูกลางกรุง ตำรวจไซเบอร์ขยายผลกลุ่มลับ ‘หลว
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ มติชน แทน
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ข่าวสด: DSI อายัดบัญชีมูลนิธิ กันจอมพลัง ช่วยสู้ และผู้เกี่ยวข้อง หลังสอบพยานปากเอกแล้วหลักฐานเพียงพอ
+[1] เดลินิวส์: สน.หนองค้างพลู อัญเชิญเงินขวัญถุงพระราชทาน ผลักดันเสริมความเข้มแข็งชุมชนแก้ปัญหายาเสพติด
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → DSI รับสอบกรณีมูลนิธิกันจอมพลัง ช่วยสู้ เป็นคดีพิเศษแล้ว
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ โพสต์แล้ว id=533904023765526_1028017923709979
 
-[2] ข่าวสด: สุดารัตน์ ชี้ หลังศึกอภิปรายไม่ไว้วางใจ ถึงเวลาต้อง ‘ล้างบางพวกโคตรโกง’ กำลังฆ่าชีวิตคนไทย
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1027974850380953
-
-[3] มติชน: ไฟไหม้โรงงานผลิตแผ่นวงจรอิเล็กทรอนิกส์รายใหญ่ นิคมอุตสาหกรรมสมุทรสาคร จนท.เร่งหาสาเหตุ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AMEy77ws0U_ElqUULvBQPh)
-  ตั้งเวลาโพสต์ 17:30
-  ✓ โพสต์แล้ว id=533904023765526_1027976003714171
-
-[4] ข่าวสด: “วัชระพล” เปิดฉากไล่ล่าปลาหมอคางดำ พร้อมคิกออฟ “ชุดปฏิบัติการชะโด” ลุยกำจัด–สกัดแพร่พันธุ์
-  ตั้งเวลาโพสต์ 17:44
-  ✓ โพสต์แล้ว id=1027977653714006
+[2] มติชน: ค้นบ้านหรูกลางกรุง ตำรวจไซเบอร์ขยายผลกลุ่มลับ ‘หลวงพี่จัสติน JWDYM’
+  ตั้งเวลาโพสต์ 18:30
+  ✓ โพสต์แล้ว id=1028018130376625
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Lío Endrick en el Real Madrid: "Tiene todo el derecho"
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) La Liga Predicted XI: Deportivo vs. Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) วิเคราะห์บอล ลา กอรุนญ่า พบ เรอัล มาดริด 20 ธ.ค. 69 ราชันล่า
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho Takes Firmer Stance on Endrick's Real Madrid Exit: 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho brings out the big guns for Riazor clash
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-january-exits-history) Real Madrid Predicted Lineup vs. Deportivo: Big Hitters Retu
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Este es el once probable del Real Madrid ante el Deportivo d
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Endrick agrees Real Madrid exit as Mourinho fires 'lack of e
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) AC Milan break silence after Jose Mourinho questions club's 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) ปั่นส่งท้ายปี ! "โชเซ่ มูรินโญ่" ยกช็อตตบ เรอัล มาดริด คว่ำก
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) ‘48 press conferences in six months’: Even Mourinho is tired
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: trent-liverpool-real-madrid) Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope A
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) 'I can't say anything' - AC Milan CEO Markus Krosche fuels E
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) What does Mourinho hate about managing Real Madrid?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: trent-liverpool-real-madrid) "ลิเวอร์พูล" หวังคว้า "เทรนต์" คืนรัง หลังหลุดสำรองยาวกับ "เ
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) JJ Gabriel to Real Madrid: Man Utd Set for Seven-Figure Fee
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Deportivo de A Coruna vs. Real Madrid Predictions: Why Histo
-  รวมเป็นโพสต์เดียว (mourinho-endrick-milan-ethics): Endrick agrees Real Madrid exit as Mourinho fires  + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-endrick-exit-decision): LIVE ดูบอลสด คอรุนญ่า vs เรอัล มาดริด สด วิเคราะห์ + อีก 10 ข่าว
-  รวมเป็นโพสต์เดียว (mourinho-presser-complaints): ปั่นส่งท้ายปี ! "โชเซ่ มูรินโญ่" ยกช็อตตบ เรอัล มา + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Endrick agrees Real Madrid exit as Mourinho fires 'lack of ethics' acc
-  9/10 LIVE ดูบอลสด คอรุนญ่า vs เรอัล มาดริด สด วิเคราะห์บอล ลาลีกา
-  9/10 Este es el once probable del Real Madrid ante el Deportivo de la Coruñ
-  9/10 Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope Amid Real M
-  8/10 Mourinho Makes Final Decision On Endrick's Exit Request
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.72], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.98], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.85], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.46)
-  ใช้ภาพจากข่าวเดียวกันของ Managing Madrid แทน
-  ใช้ข่าวเดียวกันจาก AS แทนลิงก์ Google (มีภาพ)
-  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/primera/alineacion-po)
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Este es el once probable del Real Madrid ante el Deportivo d
-  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.846, 0.771, 0.992, 0.929], 'main_face_x': [0.301, 0.358], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.369, 'bottom_clear': True, 'score': 8}) El Madrid podría jugar el partido de Copa con el E
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.73, 0.77, 0.98, 0.93], 'main_face_x': [0.3, 0.37], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) El Madrid podría jugar el partido de Copa con el E
-  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
-  ฝากระบบ X หาภาพแทน: AC Milan ready to launch second attempt to sign Real Madrid 
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid announce squad for La Liga match against Deporti
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho brings out the big guns for Riazor clash
+  รวมเป็นโพสต์เดียว (mourinho-endrick-january): Endrick’s Real exit door is closed: Jose Mourinho + อีก 9 ข่าว
+  รวมเป็นโพสต์เดียว (endrick-exit-milan): Real Madrid Stars Wants Out, Mourinho Responds! + อีก 6 ข่าว
+  รวมเป็นโพสต์เดียว (vinicius-arsenal-transfer): Real Madrid ready to pull the Bernabéu from the 20 + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Endrick’s Real exit door is closed: Jose Mourinho
+  9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
+  9/10 Mourinho: “I cannot work miracles.. the players must realise they are 
+  8/10 Real Madrid Stars Wants Out, Mourinho Responds!
+  8/10 Deportivo - Real Madrid: La incómoda nueva realidad de Vinicius
+  ฝากระบบ X หาภาพแทน: Endrick’s Real exit door is closed: Jose Mourinho
   ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
-  ฝากระบบ X หาภาพแทน: Mourinho rules out Endrick departure amid playing-time conce
-  ฝากระบบ X หาภาพแทน: 'I can't say anything' - AC Milan CEO Markus Krosche fuels E
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: 'I come from a line of sporting greats but my role model is 
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Mourinho: “I cannot work miracles.. the players must realise
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.51)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.18-0.40)
+  ฝากระบบ X หาภาพแทน: Real Madrid vs Deportivo: Mourinho’s team news and lineup
+  ใช้ข่าวเดียวกันจาก Daily Mail แทนลิงก์ Google (มีภาพ)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.51-0.60)
+  ฝากระบบ X หาภาพแทน: Owen Hargreaves urges Arsenal to sign Real Madrid superstar 
+  ฝากระบบ X หาภาพแทน: JJ Gabriel to Real Madrid: Man Utd Set for Seven-Figure Fee
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] Managing Madrid: Real Madrid announce squad for La Liga match against Deportivo
-  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚪ นัดต่อไป: เรอัล มาดริดเยือนเดปอร์ติโบ ส่งท้ายปี 2026
+[1] Mundo Deportivo: Lío Endrick en el Real Madrid: "Tiene todo el derecho"
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ โพสต์แล้ว id=498481313357999_122213648048769030
+
+[2] Marca: Deportivo - Real Madrid: La incómoda nueva realidad de Vinicius
+  ตั้งเวลาโพสต์ 18:32
+  ✓ โพสต์แล้ว id=122213648168769030
+
+[3] Daily Mail: Arsenal never planned to rely on Christos Tzolis but missing out on Vinicius Jr forced their hand. He's thrilled and infuriated fans in equal measure, but is becoming Mikel Arteta's agent of chaos
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ข้าม: ซ้ำกับโพสต์ที่มีแล้ว → ⚽️ GOAOOOL!! วินิซิอุส จูเนียร์ 74'

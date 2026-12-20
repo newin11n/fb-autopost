@@ -5,51 +5,9 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 41/60 ข่าว (เกณฑ์ 6/10)
-  9/10 CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga
-  9/10 Deportivo de A Coruna vs Real Madrid Confirmed Lineups
-  9/10 "He's right behind you": Negreira haunts Mourinho ahead of Real Madrid
-  8/10 Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, ho
-  8/10 Mourinho Rules Out Endrick Exit From Real Madrid
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) CONFIRMED lineups: Deportivo vs Real Madrid, 2026 
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) CONFIRMED lineups: Deportivo vs Real Madrid, 2026 
-  ฝากระบบ X หาภาพแทน: CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga
-  ฝากระบบ X หาภาพแทน: Deportivo de A Coruna vs Real Madrid Confirmed Lineups
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.53-0.72)
-  ฝากระบบ X หาภาพแทน: Mourinho Rules Out Endrick Exit From Real Madrid
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.33-0.44)
-  ฝากระบบ X หาภาพแทน: Mourinho Resists Endrick Exit as Milan Eyes Reported €80 Mil
-  ฝากระบบ X หาภาพแทน: Mourinho Resists Endrick Exit as Milan Pursues 80 Million Eu
-  ฝากระบบ X หาภาพแทน: “Negreira lives next to Europa’s stadium”: Mourinho receives
-  ฝากระบบ X หาภาพแทน: "ลิเวอร์พูล" หวังคว้า "เทรนต์" คืนรัง หลังหลุดสำรองยาวกับ "เ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.835, 0.234, 0.917], 'main_face_x': [0.395, 0.723], 'head_cut': False, 'collage': False, 'people_x': [0.106, 0.966], 'face_bottom': 0.741, 'bottom_clear': True, 'score': 6}) Why Real Madrid are thriving in Europe but stumbli
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.19, 0.82], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 3}) Why Real Madrid are thriving in Europe but stumbli
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.05, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) Why Real Madrid are thriving in Europe but stumbli
-  ฝากระบบ X หาภาพแทน: Why Real Madrid are thriving in Europe but stumbling in La L
-  ฝากระบบ X หาภาพแทน: Mourinho closes door on Endrick’s exit hopes
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.69], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) Polémica, análisis y reacciones del Deportivo - Re
-  ฝากระบบ X หาภาพแทน: Polémica, análisis y reacciones del Deportivo - Real Madrid 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.62)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.49)
-ข่าวใหม่ 41 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 3)
-
-[1] AS: Deportivo de la Coruña - Real Madrid, en directo: LaLiga EA Sports, hoy en vivo
-  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] Mundo Deportivo: Deportivo de A Coruña - Real Madrid, en directo
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
-[3] Marca: Uno a uno del Real Madrid contra el Deportivo: valoración y comentarios
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ โพสต์แล้ว id=498481313357999_122213692358769030
+[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)

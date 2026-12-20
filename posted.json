@@ -1075,12 +1075,14 @@
 "533904023765526|https://www.khaosod.co.th/?p=10507722",
 "533904023765526|https://www.khaosod.co.th/?p=10507714",
 "533904023765526|https://www.khaosod.co.th/?p=10507727",
-"498481313357999|https://www.teamtalk.com/?p=2503937"
+"498481313357999|https://www.teamtalk.com/?p=2503937",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6451000",
+"498481313357999|https://www.teamtalk.com/?p=2503946"
 ],
 "daily": {
 "2026-12-20": {
-"498481313357999": 2,
-"533904023765526": 2
+"498481313357999": 3,
+"533904023765526": 3
 }
 },
 "stories": {
@@ -1112,6 +1114,10 @@
 "suchart-factory-inspection": {
 "ts": 1797686353.0222142,
 "title": "สุชาติสั่งห้ามแผ่ว! ฉก.ควบคุมมลพิษ ชุดที่ 2 ลุยตรวจโรงงานรีไซเคิลปราจีนบุรี พบจัดการกากอุตสาหกรรมไม่"
+},
+"watchara-parliament-wood-scandal": {
+"ts": 1797725928.5467908,
+"title": "“เสือเหลือง” 9 ตัวต้านไม่ไหวโดน “ไลป์ซิก” ทุบดิ้น"
 }
 },
 "498481313357999": {
@@ -1178,6 +1184,10 @@
 "olise-madrid-psg": {
 "ts": 1797700707.7386458,
 "title": "Olise sigue sin llegar a un acuerdo con el Bayern y comienza la guerra fría entre el Madrid y el PSG"
+},
+"trent-bayern-munich-january": {
+"ts": 1797725977.0926292,
+"title": "Trent Alexander-Arnold: Bayern Munich reach decision on signing Real Madrid flop in January"
 }
 }
 }

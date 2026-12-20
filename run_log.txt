@@ -2,116 +2,87 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 6
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: drama-jinjiayu-best) ที่ปรึกษาซีรีส์เคลียร์ดราม่า จินเจียหยู ตอบชัดปมต้นสังกัดใหม
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: drama-jinjiayu-best) ดราม่า!! “จินเจียหยู – เบสท์ คำสิงห์” หลังประกาศยุติการร่วมง
-  รวมเป็นโพสต์เดียว (dsi-extortion-investigation-team): สะเทือน DSI ! กระทรวงยุติธรรม ตั้งทีมสอบปมเรียกเงิ + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (liverpool-spurs-match-report): หงส์แดง เปิดบ้านเฉือน ไก่เดือยทอง 2-1 คว้า 3 แต้ม  + อีก 2 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 6/10)
-  9/10 “สมชัย” ลุย 2 ศาลวันเดียว! ฟ้อง “ณัฐวุฒิ” เรียก 5 ล้าน แซะหนีหมายจับ บ
-  9/10 สะเทือน DSI ! กระทรวงยุติธรรม ตั้งทีมสอบปมเรียกเงิน 2 ล้าน พยานคดีมูลน
-  9/10 “วัชระ” แฉลานไม้รัฐสภา 1.2 หมื่นล้าน ผุพัง-ผิดสเปก ยันไม้พะยอมแทนตะเคี
-  8/10 อุตุฯเตือน! “ทั่วไทย” เตรียมเจออากาศหนาวเย็น “กทม.-ปริมณฑล” อุณหภูมิลด
-  8/10 ดราม่า น้องเต้าหู้ นั่งวินพัทยา 1 นาทีโดนเรียก 250 บาท ตำรวจรู้ตัวแล้ว
-  ฝากระบบ X หาภาพแทน: “สมชัย” ลุย 2 ศาลวันเดียว! ฟ้อง “ณัฐวุฒิ” เรียก 5 ล้าน แซะหน
-  ใช้ข่าวเดียวกันจาก เดลินิวส์ แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.855, 0.038, 0.991, 0.231], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ‘อธิบดีดีเอสไอ’ เซ็นตั้งคณะพนักงานสอบสวนใหม่ยกชุด 
-  ฝากระบบ X หาภาพแทน: “วัชระ” แฉลานไม้รัฐสภา 1.2 หมื่นล้าน ผุพัง-ผิดสเปก ยันไม้พะย
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.913, 0.046, 0.978, 0.169], 'main_face_x': [0.038, 0.187], 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.187], 'face_bottom': 0.655, 'bottom_clear': False, 'score': 6}) อุตุฯเตือน! “ทั่วไทย” เตรียมเจออากาศหนาวเย็น “กทม.
-  ฝากระบบ X หาภาพแทน: อุตุฯเตือน! “ทั่วไทย” เตรียมเจออากาศหนาวเย็น “กทม.-ปริมณฑล” 
-  ฝากระบบ X หาภาพแทน: ดราม่า น้องเต้าหู้ นั่งวินพัทยา 1 นาทีโดนเรียก 250 บาท ตำรวจ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.024, 0.99, 0.165], 'main_face_x': [0.465, 0.612], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) ชาวบ้านลุกฮือ บุกขับไล่สีกาสาวพ้นวัด หลังมาอาศัยอย
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.814, 0.016, 0.963, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.175, 0.718], 'face_bottom': 0.169, 'bottom_clear': True, 'score': 2}) ชาวบ้านลุกฮือ บุกขับไล่สีกาสาวพ้นวัด หลังมาอาศัยอย
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: Ticac Cyber Police รวบชายวัย 47 อัดคลิปอนาจารเด็กหญิงตั้งแต่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [[0.864, 0.016, 0.994, 0.088]], 'main_face_x': [0.198, 0.36], 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.999], 'face_bottom': 0.542, 'bottom_clear': True, 'score': 7}) ยายใจสลาย ถูกสายปริศนาโทรขู่ เรียกเงินแสน อ้างจับห
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.739, 0.016, 0.98, 0.089], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.091, 0.865], 'face_bottom': 0.286, 'bottom_clear': True, 'score': 3}) ยายใจสลาย ถูกสายปริศนาโทรขู่ เรียกเงินแสน อ้างจับห
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ดับ 6 ศพเจ็บอื้อ ม็อบหนุนอดีตผู้นำบังกลาเทศ ปะทะเดือดเจ้าหน้
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  รวมเป็นโพสต์เดียว (dsi-kan-jomph-bribe-probe): โปรแกรมบอลและผลบอลสดคาราบาว คัพ วันพุธ 3 ก.พ. 2570 + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (juventus-roma-dec-20-2026): ผลฟุตบอล กัลโช่ เซเรีย อา อิตาลี 2026-27 : ยูเวนตุ + อีก 1 ข่าว
+  รวมเป็นโพสต์เดียว (liverpool-spurs-match-report): ด่วน! อธิบดี DSI ตั้งคณะพนักงานสอบสวนชุดใหม่ ลุยคด + อีก 2 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
+  10/10 ฝุ่นจิ๋วทำศก.วูบ ไทยเสียหาย 1.5 ล้านล้าน ‘ยศชนัน’ ดึงเอไอโลกสู้ PM2.5 
+  9/10 “นิติสงคราม” รุกฆาตเกมกินรวบ
+  9/10 ผ่ายุทธการโรยเกลือ ขย่ม“รัฐบาลอนุทิน”
+  9/10 The Secret Chapter : UNSEEN EP1
+  9/10 พระราชดำริสู่ชัยแห่งแผ่นดิน 100 ปี พระบรมราชสมภพ รัชกาลที่ 9
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.942, 0.098], 'main_face_x': [0.395, 0.635], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.865], 'face_bottom': 0.445, 'bottom_clear': True, 'score': 8}) ฝุ่นจิ๋วทำศก.วูบ ไทยเสียหาย 1.5 ล้านล้าน ‘ยศชนัน’ 
+  ฝากระบบ X หาภาพแทน: ฝุ่นจิ๋วทำศก.วูบ ไทยเสียหาย 1.5 ล้านล้าน ‘ยศชนัน’ ดึงเอไอโลก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 102, 0.985, 143], 'main_face_x': [0.114, 0.366], 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.963], 'face_bottom': 0.613, 'bottom_clear': True, 'score': 8}) “นิติสงคราม” รุกฆาตเกมกินรวบ
+  ฝากระบบ X หาภาพแทน: “นิติสงคราม” รุกฆาตเกมกินรวบ
+  ฝากระบบ X หาภาพแทน: ผ่ายุทธการโรยเกลือ ขย่ม“รัฐบาลอนุทิน”
+  ฝากระบบ X หาภาพแทน: The Secret Chapter : UNSEEN EP1
+  ฝากระบบ X หาภาพแทน: พระราชดำริสู่ชัยแห่งแผ่นดิน 100 ปี พระบรมราชสมภพ รัชกาลที่ 9
+  ฝากระบบ X หาภาพแทน: โปรแกรมบอลและผลบอลสดคาราบาว คัพ วันพุธ 3 ก.พ. 2570
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.053, 0.985, 0.165], 'main_face_x': [0.395, 0.672], 'head_cut': False, 'collage': False, 'people_x': [0.222, 0.983], 'face_bottom': 0.518, 'bottom_clear': True, 'score': 7}) “เสือเหลือง” 9 ตัวต้านไม่ไหวโดน “ไลป์ซิก” ทุบดิ้น
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: ตำรวจสอบสวนกลาง (CIB) ร่วมกับ ป.ป.ท. สืบสวนจับกุม “ปฏิบัติกา
+  ฝากระบบ X หาภาพแทน: บางแสน21 ฉลองยิ่งใหญ่ครบ 12 ปี ตอกย้ำยืนหนึ่งสนามฮาล์ฟมาราธอ
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] ข่าวสด: ชาวบ้านลุกฮือ บุกขับไล่สีกาสาวพ้นวัด หลังมาอาศัยอยู่กุฏิเจ้าอาวาสนานหลายปี
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[2] ข่าวสด: ยายใจสลาย ถูกสายปริศนาโทรขู่ เรียกเงินแสน อ้างจับหลานสาวเป็นตัวประกัน
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1027546130423825
-
-[3] ข่าวสด: สลด หนุ่มขับเครนจอดรถปัสสาวะ รถไหลประตูหนีบ ร่างอัดเสาไฟเสียชีวิต
-  ตั้งเวลาโพสต์ 06:29
-  ✓ โพสต์แล้ว id=1027546273757144
+[1] เดลินิวส์: “เสือเหลือง” 9 ตัวต้านไม่ไหวโดน “ไลป์ซิก” ทุบดิ้น
+  ถอดชื่อไทยใหม่ 6 ชื่อ
+  ✓ โพสต์แล้ว id=533904023765526_1027577970420641
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho hails 'special' Mbappé after Real star leaves Arsen
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Anfield exit shock? Real Madrid and Bayern Munich on red ale
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mbappé y Aubameyang, una década a toda velocidad
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: “I cannot work miracles.. the players must realise
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) José Mourinho: Door 'even more firmly shut' to Endrick exiti
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho rules out Endrick departure amid playing-time conce
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) 'I can't say anything' - AC Milan CEO Markus Krosche fuels E
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho Takes Firmer Stance on Endrick's Real Madrid Exit: 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Milan open Endrick's closed door: will Mourinho change his s
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho Rules Out Further Talks With Endrick Over Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Deportivo coach explains why his team cannot just defend aga
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Real Madrid Predicted Lineup vs. Deportivo: Big Hitters Retu
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Endrick breaks his silence, joining a long list of Real Madr
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Door 'even more firmly shut' on Endrick departure, says Mour
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho delivers new warning to Endrick as Real Madrid exit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) 'Firmly shut' - Jose Mourinho insists Endrick respects Real 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho says Endrick’s Real Madrid exit door is “even more 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Real Madrid coach Mourinho: Dumfries is a full-back in a fou
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho: Door 'even more closed' on Endrick leaving Madrid
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-endrick-photo-meaning) Mourinho responds to Endrick's Real Madrid exit plea with te
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho aims dig at ‘unethical’ Milan and shuts Endrick doo
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho on Endrick’s Departure: ‘The Door Is Now Even More 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Hidalgo: “Contra el Madrid no te puedes dedicar sólo a defen
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho rules out Endrick exit from Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho closes door ''even more'' on Endrick''s urge to lea
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) What about Endrick? Mourinho names official Real Madrid squa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names Real Madrid's official sq
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Esta es la convocatoria del Real Madrid para viajar a Riazor
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) 'Why isn't Arda Güler playing? Real Madrid is that kind of c
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Real Madrid transfer news: Jose Mourinho breaks silence on E
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-january-exits-history) AC Milan ready to launch second attempt to sign Real Madrid 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: trent-liverpool-real-madrid) Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope A
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-january-exits-history) Deportivo coach makes big admission about Jude Bellingham ah
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: szoboszlai-liverpool-real-madrid) Endrick da su palabra al Milan: “Tienen un acuerdo verbal y 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Real Madrid on the verge of historic feat against Deportivo 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) Mourinho calls up Endrick and shuts the door on his exit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: trent-liverpool-real-madrid) Trent Alexander-Arnold: Bayern Munich reach decision on sign
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Deportivo coach names Real Madrid midfielder as 'best player
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) José Mourinho Says Endrick’s Real Madrid Exit Door "Even Mor
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) Mourinho dismisses the possibility of Endrik leaving Real Ma
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) กอรุนญ่าฟอร์มดีช่วงหลัง แต่ไม่น่าต้านมาดริดที่สถิติข่มมิด
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Endrick breaks his silence, joining a long list of Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) What does Mourinho hate about managing Real Madrid?
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: szoboszlai-liverpool-real-madrid) Anfield exit shock? Real Madrid and Bayern Munich on red ale
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho: his worst Real Madrid experience? 48 press confere
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) Real Madrid increase offer to Manchester United to secure JJ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) FIFA rule opens exit door: could Endrick break his Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Real Madrid on the verge of historic feat against Deportivo 
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid announce squad for La Liga match against Deporti
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho brings out the big guns for Riazor clash
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Mourinho responds to Endrick's Real Madrid exit plea with te
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho: “The best thing in 2026 was beating Real Madrid… a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) José Mourinho blocks Endrick's Real Madrid departure
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) FIFA rule opens exit door: could Endrick break his Real Madr
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names official Real Madrid squa
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) What about Endrick? Mourinho names Real Madrid's official sq
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Esta es la convocatoria del Real Madrid para viajar a Riazor
   ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) El Madrid podría jugar el partido de Copa con el Europa en e
-คัดข่าวตามความน่าสนใจ: ผ่าน 7/60 ข่าว (เกณฑ์ 6/10)
-  7/10 Owen Hargreaves urges Arsenal to sign Real Madrid superstar in January
-  7/10 Mourinho: his worst Real Madrid experience? 48 press conferences
-  7/10 Mourinho shuts door on Endrick’s Real Madrid exit
-  6/10 What does Mourinho hate about managing Real Madrid?
-  6/10 Man Utd reach decision on signing Real Madrid academy graduate in Janu
-  ฝากระบบ X หาภาพแทน: Mourinho: his worst Real Madrid experience? 48 press confere
-  ฝากระบบ X หาภาพแทน: Mourinho shuts door on Endrick’s Real Madrid exit
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.26-0.51)
-  ฝากระบบ X หาภาพแทน: ดูบอลสด บาร์เซโลน่า vs เรอัล โซเซียดาด ถ่ายทอดสด ลาลีกา สเปน
+  รวมเป็นโพสต์เดียว (mourinho-endrick-exit-door-closed): José Mourinho: Door 'even more firmly shut' to End + อีก 18 ข่าว
+  รวมเป็นโพสต์เดียว (endrick-milan-transfer-rumors): AC Milan ready to launch second attempt to sign Re + อีก 2 ข่าว
+  รวมเป็นโพสต์เดียว (hidalgo-preview-deportivo-madrid): Deportivo coach explains why his team cannot just  + อีก 1 ข่าว
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
+  9/10 Mourinho: “I cannot work miracles.. the players must realise they are 
+  9/10 José Mourinho: Door 'even more firmly shut' to Endrick exiting Real Ma
+  8/10 'I can't say anything' - AC Milan CEO Markus Krosche fuels Endrick spe
+  8/10 Owen Hargreaves urges Arsenal to sign Real Madrid superstar in January
+  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
+  ฝากระบบ X หาภาพแทน: Mourinho: “I cannot work miracles.. the players must realise
+  ฝากระบบ X หาภาพแทน: José Mourinho: Door 'even more firmly shut' to Endrick exiti
+  ฝากระบบ X หาภาพแทน: 'I can't say anything' - AC Milan CEO Markus Krosche fuels E
+  ฝากระบบ X หาภาพแทน: Owen Hargreaves urges Arsenal to sign Real Madrid superstar 
+  ฝากระบบ X หาภาพแทน: Mourinho: “The best thing in 2026 was beating Real Madrid… a
+  ฝากระบบ X หาภาพแทน: 'Why isn't Arda Güler playing? Real Madrid is that kind of c
+  ใช้ข่าวเดียวกันจาก Marca แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.98], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.19, 0.35], 'head_cut': False, 'collage': True, 'people_x': [0.12, 0.98], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Endrick da su palabra al Milan: “Tienen un acuerdo
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope A
+  ฝากระบบ X หาภาพแทน: Deportivo coach names Real Madrid midfielder as 'best player
+  ฝากระบบ X หาภาพแทน: Deportivo coach makes big admission about Jude Bellingham ah
   ฝากระบบ X หาภาพแทน: Sport: Mourinho's "blacklist" history, from Casillas and De 
-ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.30-0.51)
+  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.81], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) Hidalgo: “Contra el Madrid no te puedes dedicar só
+  ฝากระบบ X หาภาพแทน: Real Madrid coach Mourinho: Dumfries is a full-back in a fou
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] TEAMtalk: Man Utd reach decision on signing Real Madrid academy graduate in January
+[1] TEAMtalk: Trent Alexander-Arnold: Bayern Munich reach decision on signing Real Madrid flop in January
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ โพสต์แล้ว id=498481313357999_122213587310769030
+  ✓ โพสต์แล้ว id=498481313357999_122213592398769030

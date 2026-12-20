@@ -2,78 +2,69 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 16/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
-คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘เท้ง’ ปลื้มแรงหนุนอยากให้เป็น ‘นายกฯ’ ลั่นจะทำความหวัง-ความฝันประชาชน
-  9/10 ปลาหมอคางดำบุกชายทะเล! เปิดชลบุรีโมเดลเร่งสกัด | เข้มข่าวค่ำ | 20 ธ.ค.
-  9/10 DSI ยันทีมสอบชุดใหม่ คดีมูลนิธิกันจอมพลัง ช่วยสู้ โปร่งใสเป็นธรรม แจงป
-  9/10 DSI เร่งสอบปมเจ้าหน้าที่เรียกรับเงิน แลกไม่ดำเนินคดีมูลนิธิ ‘กัน จอมพล
-  9/10 ตร.ไซเบอร์ขยายผลกลุ่มคลิปโป๊ “หลวงพี่จัสติน JWDYM” บุกยึดอุปกรณ์อิเล็ก
+บนเพจวันนี้มีแล้ว 19/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
+  9/10 DSI อายัดบัญชี “มูลนิธิกันจอมพลัง ช่วยสู้” พ่วงบัญชีผู้เกี่ยวข้อง หลัง
+  9/10 “กัน จอมพลัง” ซัดข่าวปลอม ปมมีหนอนใน DSI ส่งข้อมูลให้
+  9/10 “ศิริโชค” ท้า “ยศวัฒน์” ไขข้อสงสัยปมลงคะแนนในสภา-ไม่ต้องรอถูกสอบ
+  9/10 ‘ศิริโชค’ ฟาดกลับ ‘ยศวัฒน์’ ความจริงมีหนึ่งเดียว จี้ตอบใช้ชัด ปมเซ็นสั
+  9/10 "กัน จอมพลัง" โต้ข่าวมีหนอนใน DSI ย้อนถามข้อมูลห้องสอบสวนหลุดได้อย่างไ
+  ฝากระบบ X หาภาพแทน: DSI อายัดบัญชี “มูลนิธิกันจอมพลัง ช่วยสู้” พ่วงบัญชีผู้เกี่ย
+  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” ซัดข่าวปลอม ปมมีหนอนใน DSI ส่งข้อมูลให้
+  ฝากระบบ X หาภาพแทน: “ศิริโชค” ท้า “ยศวัฒน์” ไขข้อสงสัยปมลงคะแนนในสภา-ไม่ต้องรอถู
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ฝากระบบ X หาภาพแทน: "กัน จอมพลัง" โต้ข่าวมีหนอนใน DSI ย้อนถามข้อมูลห้องสอบสวนหลุ
+  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” โต้ข่าวมีหนอนใน DSI ตั้งข้อสงสัยข้อมูลห้องสอบส
+  ฝากระบบ X หาภาพแทน: “ศิริโชค” ฟาดกลับ “ยศวัฒน์” ความจริงมีหนึ่งเดียว ต้องตอบให้ช
+  ฝากระบบ X หาภาพแทน: “มาดามกิ๊ก” หอบเงินสด–คลิปวงจรปิดให้ตำรวจเพิ่ม แฉชายชุดดำ 2 
+  ฝากระบบ X หาภาพแทน: จับตา ย้าย ผอ.กองคดีสิ่งแวดล้อมดีเอสไอ ท่ามกลางศึกขยะพิษ | เ
+  ฝากระบบ X หาภาพแทน: ฤดูหนาวของความเหลื่อมล้ำ: แนะปฏิรูป ทลายข้อจำกัดขวางกลไกภาษี
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 0.054, 0.985, 0.141], 'main_face_x': [0.51, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.98], 'face_bottom': 0.64, 'bottom_clear': False, 'score': 6}) ร่ำไห้เข่าทรุด! แม่ ‘ท็อป นรากร’ ร่วมรับร่างสาวท้อ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: (คลิป)สลดรับร่างสาวโนนสูงตั้งครรภ์ 2 เดือน เหยื่อรถตู้แม่พระ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.99, 0.165], 'main_face_x': [0.41, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.999], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) ทรุดร้องไห้โฮ แม่พระเอกหมอลำดังร่วมรับศพสาวท้อง 2 
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: ตร.จ่อแจ้งข้อหา แม่ "ท็อป นรากร" พระเอกหมอลำดัง ขับรถตู้ชนสา
   ฝากระบบ X หาภาพแทน: ปลาหมอคางดำบุกชายทะเล! เปิดชลบุรีโมเดลเร่งสกัด | เข้มข่าวค่ำ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.88, 0.02, 0.99, 0.1], 'main_face_x': [0.35, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.21, 0.87], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 4}) DSI ยันทีมสอบชุดใหม่ คดีมูลนิธิกันจอมพลัง ช่วยสู้ 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.046, 0.957, 0.956], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) DSI ยันทีมสอบชุดใหม่ คดีมูลนิธิกันจอมพลัง ช่วยสู้ 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.043, 0.985, 0.098], 'main_face_x': [0.016, 0.419], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.985], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 3}) DSI ยันทีมสอบชุดใหม่ คดีมูลนิธิกันจอมพลัง ช่วยสู้ 
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.033, 0.932, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.627, 0.745], 'face_bottom': 0.428, 'bottom_clear': True, 'score': 4}) DSI ยันทีมสอบชุดใหม่ คดีมูลนิธิกันจอมพลัง ช่วยสู้ 
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.857, 0.015, 0.985, 0.218], 'main_face_x': [0.738, 0.91], 'head_cut': False, 'collage': True, 'people_x': [0.103, 0.999], 'face_bottom': 0.548, 'bottom_clear': True, 'score': 6}) DSI ยันทีมสอบชุดใหม่ คดีมูลนิธิกันจอมพลัง ช่วยสู้ 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.89, 0.05, 0.99, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.17, 0.99], 'face_bottom': 0.28, 'bottom_clear': False, 'score': 3}) DSI ยันทีมสอบชุดใหม่ คดีมูลนิธิกันจอมพลัง ช่วยสู้ 
-  ฝากระบบ X หาภาพแทน: DSI ยันทีมสอบชุดใหม่ คดีมูลนิธิกันจอมพลัง ช่วยสู้ โปร่งใสเป็
-  ฝากระบบ X หาภาพแทน: DSI เร่งสอบปมเจ้าหน้าที่เรียกรับเงิน แลกไม่ดำเนินคดีมูลนิธิ 
-  ฝากระบบ X หาภาพแทน: ตร.ไซเบอร์ขยายผลกลุ่มคลิปโป๊ “หลวงพี่จัสติน JWDYM” บุกยึดอุป
-  ฝากระบบ X หาภาพแทน: คนกรุงอ่วม! ฝุ่น PM2.5 เย็นนี้ คลุม 21 พื้นที่ จับตาสัปดาห์พ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.044, 0.985, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ประกันสังคม แจงปมบริจาครถ 5 ปีตีค่า 0 บาท กางสถิติ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ประกันสังคม แจงปมบริจาครถ 5 ปีตีค่า 0 บาท กางสถิติ
-  ฝากระบบ X หาภาพแทน: กิ๊ก นับเงิน หมดความเชื่อมั่นดีเอสไอ ถูกรีด 2 ล้าน หวั่นไม่ป
-  ฝากระบบ X หาภาพแทน: DSI สั่งอายัดบัญชีมูลนิธิ 'กัน จอมพลัง' เดินหน้าตรวจสอบเส้นท
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.07, 0.1, 0.15], 'main_face_x': [0.28, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.9, 0.99], 'face_bottom': 0.89, 'bottom_clear': False, 'score': 4}) ตร.จ่อแจ้งข้อหา แม่ "ท็อป นรากร" พระเอกหมอลำดัง ขั
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.52], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.84], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 6}) ตร.จ่อแจ้งข้อหา แม่ "ท็อป นรากร" พระเอกหมอลำดัง ขั
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 16 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.992, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สมชัย ชวนจับตาพรุ่งนี้ ศาลไต่สวนคดี 3 ส.ว.-ผู้สมัค
+  ฝากระบบ X หาภาพแทน: สมชัย ชวนจับตาพรุ่งนี้ ศาลไต่สวนคดี 3 ส.ว.-ผู้สมัคร สมัครผิด
+  ฝากระบบ X หาภาพแทน: สส.ชลบุรี โต้เพจ "รู้ทันจีน" ปล่อยข่าวเรียกรับทุนจีน | เข้มข
+  ฝากระบบ X หาภาพแทน: จับตามรสุม! สทนช. เตือน ใต้ฝนหนัก 21–25 ธ.ค. เช็กน้ำในเขื่อน
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 17 | รอบนี้จะโพสต์ 4 (สำรอง 0)
 
-[1] ไทยโพสต์: ‘เท้ง’ ปลื้มแรงหนุนอยากให้เป็น ‘นายกฯ’ ลั่นจะทำความหวัง-ความฝันประชาชนให้เป็นจริง
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1028115430366895
+[1] ข่าวสด: ‘ศิริโชค’ ฟาดกลับ ‘ยศวัฒน์’ ความจริงมีหนึ่งเดียว จี้ตอบใช้ชัด ปมเซ็นสัญญากู้เงิน-ลงมติสภา
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ✓ โพสต์แล้ว id=533904023765526_1028168000361638
 
-[2] ไทยรัฐ: ตร.จ่อแจ้งข้อหา แม่ "ท็อป นรากร" พระเอกหมอลำดัง ขับรถตู้ชนสาวท้อง 2 เดือนเสียชีวิต
+[2] ข่าวสด: เศร้า ชาวบ้านแห่อาลัย สาววัย 28 ตั้งครรภ์ 2 เดือน หลังถูกรถตู้แม่ ท็อป นรากร พุ่งชนเสียชีวิต
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ตั้งเวลาโพสต์ 21:30
+  ✓ โพสต์แล้ว id=1028168723694899
+
+[3] มติชน: ร่ำไห้เข่าทรุด! แม่ ‘ท็อป นรากร’ ร่วมรับร่างสาวท้อง 2 เดือน ครอบครัวจัดงานศพบรรยากาศสุดเศร้า
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ตั้งเวลาโพสต์ 21:44
+  ✓ โพสต์แล้ว id=1028169057028199
+
+[4] ข่าวสด: ทรุดร้องไห้โฮ แม่พระเอกหมอลำดังร่วมรับศพสาวท้อง 2 เดือน ตร.นัดแจ้งข้อหาขับประมาทเป็นเหตุให้ผู้อื่นถึงแก่ความตาย
   ข้าม: editorial recovery gate (duplicate)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
-  9/10 Real Madrid announce squad for La Liga match against Deportivo
+คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Endrick agrees Real Madrid exit as Mourinho fires 'lack of ethics' acc
   8/10 Mourinho Resists Endrick Exit as Milan Pursues 80 Million Euro Deal
   8/10 Key reason why Mourinho is unwilling to sanction Endrick’s January dep
-  8/10 Endrick agrees Real Madrid exit as Mourinho fires 'lack of ethics' acc
+  8/10 AC Milan break silence after Jose Mourinho questions club's conduct ov
+  8/10 Mourinho closes door on Endrick’s exit hopes
+  ฝากระบบ X หาภาพแทน: Mourinho closes door 'even more' on Endrick's urge to leave 
+  ฝากระบบ X หาภาพแทน: Mourinho: Door firmly shut to Endrick exiting Madrid
   ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.44)
-  ฝากระบบ X หาภาพแทน: Mourinho Resists Endrick Exit as Milan Pursues 80 Million Eu
-  ฝากระบบ X หาภาพแทน: Key reason why Mourinho is unwilling to sanction Endrick’s J
-  ฝากระบบ X หาภาพแทน: Endrick agrees Real Madrid exit as Mourinho fires 'lack of e
-  ฝากระบบ X หาภาพแทน: AC Milan break silence after Jose Mourinho questions club's 
-  ฝากระบบ X หาภาพแทน: Mourinho closes door on Endrick’s exit hopes
-  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
-  ฝากระบบ X หาภาพแทน: Endrick’s Real exit door is closed: Jose Mourinho
-  ฝากระบบ X หาภาพแทน: Mourinho insists Endrick will not be leaving Real Madrid in 
-  ฝากระบบ X หาภาพแทน: José Mourinho Says Endrick’s Real Madrid Exit Door "Even Mor
-  ฝากระบบ X หาภาพแทน: Door ‘even more closed’ on Endrick exit – Mourinho
-  ฝากระบบ X หาภาพแทน: Mourinho: “I cannot work miracles.. the players must realise
-  ฝากระบบ X หาภาพแทน: José Mourinho: Door 'even more firmly shut' to Endrick exiti
-  ฝากระบบ X หาภาพแทน: Mourinho rules out Endrick departure amid playing-time conce
-  ฝากระบบ X หาภาพแทน: 'I can't say anything' - AC Milan CEO Markus Krosche fuels E
-  ฝากระบบ X หาภาพแทน: José Mourinho sends harsh public message to wantaway Real Ma
-  ฝากระบบ X หาภาพแทน: Owen Hargreaves urges Arsenal to sign Real Madrid superstar 
-  ฝากระบบ X หาภาพแทน: Mourinho Takes Firmer Stance on Endrick's Real Madrid Exit: 
-  ฝากระบบ X หาภาพแทน: Mourinho Rules Out Further Talks With Endrick Over Real Madr
-  ฝากระบบ X หาภาพแทน: Krösche: ‘Milan right place for Camarda, won’t comment on En
-  ฝากระบบ X หาภาพแทน: Door closed to Endrick exit from Real Madrid: Mourinho
-  ฝากระบบ X หาภาพแทน: Mourinho shuts door on Endrick exit from Real Madrid
-  ฝากระบบ X หาภาพแทน: JJ Gabriel to Real Madrid: Man Utd Set for Seven-Figure Fee
-  ฝากระบบ X หาภาพแทน: Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope A
-ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Managing Madrid: Real Madrid announce squad for La Liga match against Deportivo
-  ✓ โพสต์แล้ว id=498481313357999_122213661704769030
+  ฝากระบบ X หาภาพแทน: Endrick reaches verbal agreement with AC Milan as Jose Mouri
+ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 0 (สำรอง 0)

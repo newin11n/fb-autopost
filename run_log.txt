@@ -2,69 +2,47 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 19/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 22/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
-  9/10 DSI อายัดบัญชี “มูลนิธิกันจอมพลัง ช่วยสู้” พ่วงบัญชีผู้เกี่ยวข้อง หลัง
-  9/10 “กัน จอมพลัง” ซัดข่าวปลอม ปมมีหนอนใน DSI ส่งข้อมูลให้
-  9/10 “ศิริโชค” ท้า “ยศวัฒน์” ไขข้อสงสัยปมลงคะแนนในสภา-ไม่ต้องรอถูกสอบ
-  9/10 ‘ศิริโชค’ ฟาดกลับ ‘ยศวัฒน์’ ความจริงมีหนึ่งเดียว จี้ตอบใช้ชัด ปมเซ็นสั
-  9/10 "กัน จอมพลัง" โต้ข่าวมีหนอนใน DSI ย้อนถามข้อมูลห้องสอบสวนหลุดได้อย่างไ
-  ฝากระบบ X หาภาพแทน: DSI อายัดบัญชี “มูลนิธิกันจอมพลัง ช่วยสู้” พ่วงบัญชีผู้เกี่ย
-  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” ซัดข่าวปลอม ปมมีหนอนใน DSI ส่งข้อมูลให้
-  ฝากระบบ X หาภาพแทน: “ศิริโชค” ท้า “ยศวัฒน์” ไขข้อสงสัยปมลงคะแนนในสภา-ไม่ต้องรอถู
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: "กัน จอมพลัง" โต้ข่าวมีหนอนใน DSI ย้อนถามข้อมูลห้องสอบสวนหลุ
-  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” โต้ข่าวมีหนอนใน DSI ตั้งข้อสงสัยข้อมูลห้องสอบส
-  ฝากระบบ X หาภาพแทน: “ศิริโชค” ฟาดกลับ “ยศวัฒน์” ความจริงมีหนึ่งเดียว ต้องตอบให้ช
-  ฝากระบบ X หาภาพแทน: “มาดามกิ๊ก” หอบเงินสด–คลิปวงจรปิดให้ตำรวจเพิ่ม แฉชายชุดดำ 2 
-  ฝากระบบ X หาภาพแทน: จับตา ย้าย ผอ.กองคดีสิ่งแวดล้อมดีเอสไอ ท่ามกลางศึกขยะพิษ | เ
-  ฝากระบบ X หาภาพแทน: ฤดูหนาวของความเหลื่อมล้ำ: แนะปฏิรูป ทลายข้อจำกัดขวางกลไกภาษี
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 0.054, 0.985, 0.141], 'main_face_x': [0.51, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.98], 'face_bottom': 0.64, 'bottom_clear': False, 'score': 6}) ร่ำไห้เข่าทรุด! แม่ ‘ท็อป นรากร’ ร่วมรับร่างสาวท้อ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: (คลิป)สลดรับร่างสาวโนนสูงตั้งครรภ์ 2 เดือน เหยื่อรถตู้แม่พระ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.99, 0.165], 'main_face_x': [0.41, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.999], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) ทรุดร้องไห้โฮ แม่พระเอกหมอลำดังร่วมรับศพสาวท้อง 2 
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ตร.จ่อแจ้งข้อหา แม่ "ท็อป นรากร" พระเอกหมอลำดัง ขับรถตู้ชนสา
-  ฝากระบบ X หาภาพแทน: ปลาหมอคางดำบุกชายทะเล! เปิดชลบุรีโมเดลเร่งสกัด | เข้มข่าวค่ำ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.992, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สมชัย ชวนจับตาพรุ่งนี้ ศาลไต่สวนคดี 3 ส.ว.-ผู้สมัค
-  ฝากระบบ X หาภาพแทน: สมชัย ชวนจับตาพรุ่งนี้ ศาลไต่สวนคดี 3 ส.ว.-ผู้สมัคร สมัครผิด
-  ฝากระบบ X หาภาพแทน: สส.ชลบุรี โต้เพจ "รู้ทันจีน" ปล่อยข่าวเรียกรับทุนจีน | เข้มข
-  ฝากระบบ X หาภาพแทน: จับตามรสุม! สทนช. เตือน ใต้ฝนหนัก 21–25 ธ.ค. เช็กน้ำในเขื่อน
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 17 | รอบนี้จะโพสต์ 4 (สำรอง 0)
-
-[1] ข่าวสด: ‘ศิริโชค’ ฟาดกลับ ‘ยศวัฒน์’ ความจริงมีหนึ่งเดียว จี้ตอบใช้ชัด ปมเซ็นสัญญากู้เงิน-ลงมติสภา
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1028168000361638
-
-[2] ข่าวสด: เศร้า ชาวบ้านแห่อาลัย สาววัย 28 ตั้งครรภ์ 2 เดือน หลังถูกรถตู้แม่ ท็อป นรากร พุ่งชนเสียชีวิต
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ตั้งเวลาโพสต์ 21:30
-  ✓ โพสต์แล้ว id=1028168723694899
-
-[3] มติชน: ร่ำไห้เข่าทรุด! แม่ ‘ท็อป นรากร’ ร่วมรับร่างสาวท้อง 2 เดือน ครอบครัวจัดงานศพบรรยากาศสุดเศร้า
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 21:44
-  ✓ โพสต์แล้ว id=1028169057028199
-
-[4] ข่าวสด: ทรุดร้องไห้โฮ แม่พระเอกหมอลำดังร่วมรับศพสาวท้อง 2 เดือน ตร.นัดแจ้งข้อหาขับประมาทเป็นเหตุให้ผู้อื่นถึงแก่ความตาย
-  ข้าม: editorial recovery gate (duplicate)
+คัดข่าวตามความน่าสนใจ: ผ่าน 4/60 ข่าว (เกณฑ์ 6/10)
+  8/10 ฤดูหนาวของความเหลื่อมล้ำ: แนะปฏิรูป ทลายข้อจำกัดขวางกลไกภาษี 4 ด้าน สู
+  8/10 จับตามรสุม! สทนช. เตือน ใต้ฝนหนัก 21–25 ธ.ค. เช็กน้ำในเขื่อนล่าสุด
+  8/10 “ศิริโชค” ท้า “ยศวัฒน์” ไขข้อสงสัยปมลงคะแนนในสภา-ไม่ต้องรอถูกสอบ
+  8/10 "แม่ทัพกุ้ง" ร่วมงานวิ่ง เส้นทางประวัติศาสตร์ ตาควาย-เนิน350 | เข้มข่า
+  5/10 DSI อายัดบัญชี “มูลนิธิกันจอมพลัง ช่วยสู้” พ่วงบัญชีผู้เกี่ยวข้อง หลัง
+  ฝากระบบ X หาภาพแทน: "แม่ทัพกุ้ง" ร่วมงานวิ่ง เส้นทางประวัติศาสตร์ ตาควาย-เนิน350
+ข่าวใหม่ 4 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~38 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
+คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 6/10)
+  9/10 "Door closed!" - Jose Mourinho categorically rules out Endrick leaving
+  9/10 Mourinho delivers blunt response to Endrick's Real Madrid exit request
   9/10 Endrick agrees Real Madrid exit as Mourinho fires 'lack of ethics' acc
-  8/10 Mourinho Resists Endrick Exit as Milan Pursues 80 Million Euro Deal
-  8/10 Key reason why Mourinho is unwilling to sanction Endrick’s January dep
-  8/10 AC Milan break silence after Jose Mourinho questions club's conduct ov
-  8/10 Mourinho closes door on Endrick’s exit hopes
-  ฝากระบบ X หาภาพแทน: Mourinho closes door 'even more' on Endrick's urge to leave 
-  ฝากระบบ X หาภาพแทน: Mourinho: Door firmly shut to Endrick exiting Madrid
-  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
-  ฝากระบบ X หาภาพแทน: Endrick reaches verbal agreement with AC Milan as Jose Mouri
-ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  9/10 Mourinho Resists Endrick Exit as Milan Eyes Reported €80 Million Deal
+  9/10 Mourinho Resists Endrick Exit as Milan Pursues 80 Million Euro Deal
+  ฝากระบบ X หาภาพแทน: "Door closed!" - Jose Mourinho categorically rules out Endri
+  ฝากระบบ X หาภาพแทน: Mourinho delivers blunt response to Endrick's Real Madrid ex
+  ฝากระบบ X หาภาพแทน: Endrick agrees Real Madrid exit as Mourinho fires 'lack of e
+  ฝากระบบ X หาภาพแทน: Mourinho Resists Endrick Exit as Milan Eyes Reported €80 Mil
+  ฝากระบบ X หาภาพแทน: Mourinho Resists Endrick Exit as Milan Pursues 80 Million Eu
+  ฝากระบบ X หาภาพแทน: “Negreira lives next to Europa’s stadium”: Mourinho receives
+  ฝากระบบ X หาภาพแทน: Key reason why Mourinho is unwilling to sanction Endrick’s J
+  ฝากระบบ X หาภาพแทน: AC Milan break silence after Jose Mourinho questions club's 
+  ฝากระบบ X หาภาพแทน: Mourinho closes door on Endrick’s exit hopes
+  ฝากระบบ X หาภาพแทน: Endrick’s Real exit door is closed: Jose Mourinho
+  ฝากระบบ X หาภาพแทน: Mourinho insists Endrick will not be leaving Real Madrid in 
+  ฝากระบบ X หาภาพแทน: José Mourinho Says Endrick’s Real Madrid Exit Door "Even Mor
+  ฝากระบบ X หาภาพแทน: Door ‘even more closed’ on Endrick exit – Mourinho
+  ฝากระบบ X หาภาพแทน: Mourinho confronts Vinicius with a harsh new reality at Real
+  ฝากระบบ X หาภาพแทน: Mourinho set to make major Real Madrid changes against Depor
+  ฝากระบบ X หาภาพแทน: Mourinho: “I cannot work miracles.. the players must realise
+  ฝากระบบ X หาภาพแทน: Barcelona see red twice after Mourinho’s Real Madrid referee
+  ฝากระบบ X หาภาพแทน: Liga: José Mourinho breaks Pep Guardiola’s winning record
+  ฝากระบบ X หาภาพแทน: After Mourinho's red card comparison, Barcelona hit by two d
+ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 0 (สำรอง 0)

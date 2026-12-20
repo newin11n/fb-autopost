@@ -2,57 +2,22 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 23/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
-  8/10 เดือดข้ามโพสต์! “รณณรงค์” ปะทะ “วิฑูรย์” ปมสินบน DSI 2 ล้านบาท
-  8/10 โอ้โห! ‘เท้ง’ ลุยโคลนทำนา ด้อมส้มปลื้มถึงขั้นยกเป็นนายกฯ ในใจ
-  8/10 นายกฯ อิสราเอลลั่นไม่ยอมจำนน หลัง'เนทันยาฮู'ปลุกผู้สนับสนุนออกมาประท้ว
-  8/10 “วัชระพล” ชู “ชลบุรีโมเดล” ลุยกำจัดปลาหมอคางดำ ทุก 2 เดือน ตั้งเป้าลดพ
-  8/10 ล่าเครือข่ายกลุ่มคลิปโป๊ ‘หลวงพี่จัสติน JWDYM’ ค้นบ้านหรูย่านรามอินทรา
-  ฝากระบบ X หาภาพแทน: เดือดข้ามโพสต์! “รณณรงค์” ปะทะ “วิฑูรย์” ปมสินบน DSI 2 ล้านบ
-  ฝากระบบ X หาภาพแทน: นายกฯ อิสราเอลลั่นไม่ยอมจำนน หลัง'เนทันยาฮู'ปลุกผู้สนับสนุนอ
-  ฝากระบบ X หาภาพแทน: “วัชระพล” ชู “ชลบุรีโมเดล” ลุยกำจัดปลาหมอคางดำ ทุก 2 เดือน ต
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.05, 0.98, 0.99], 'main_face_x': [0.28, 0.39], 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.85], 'face_bottom': 0.53, 'bottom_clear': False, 'score': 6}) ล่าเครือข่ายกลุ่มคลิปโป๊ ‘หลวงพี่จัสติน JWDYM’ ค้น
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: DSI อายัดบัญชี “มูลนิธิกันจอมพลัง ช่วยสู้” พ่วงบัญชีผู้เกี่ย
-  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” ซัดข่าวปลอม ปมมีหนอนใน DSI ส่งข้อมูลให้
-  ฝากระบบ X หาภาพแทน: ผลสำรวจคะแนนนิยมส่งท้ายปี จับตาหลักเขต 73 | ข่าวข้น คนข่าว |
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 3 (สำรอง 0)
-
-[1] ไทยโพสต์: โอ้โห! ‘เท้ง’ ลุยโคลนทำนา ด้อมส้มปลื้มถึงขั้นยกเป็นนายกฯ ในใจ
-  ✓ โพสต์แล้ว id=533904023765526_1028274120351026
-
-[2] เดลินิวส์: ล่าเครือข่ายกลุ่มคลิปโป๊ ‘หลวงพี่จัสติน JWDYM’ ค้นบ้านหรูย่านรามอินทราเตรียมกวาดล้างยกแก๊ง
-  ตั้งเวลาโพสต์ 23:29
-  ✓ โพสต์แล้ว id=1028274337017671
-
-[3] ไทยโพสต์: พยากรณ์อากาศ 24 ชม.ข้างหน้า ทั่วไทยอากาศเย็นตอนเช้า ภาคใต้ฝนตกคลื่นสูง 2-3 เมตร
-  ตั้งเวลาโพสต์ 23:51
-  ✓ โพสต์แล้ว id=1028274567017648
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Athletic (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 30/60 ข่าว (เกณฑ์ 6/10)
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Mourinho Rules Out Talks With Endrick, Dismisses Club Exit
+  9/10 Mourinho shuts door on Endrick’s January move away from Real Madrid
   9/10 "He's right behind you": Negreira haunts Mourinho ahead of Real Madrid
   9/10 "Door closed!" - Jose Mourinho categorically rules out Endrick leaving
   9/10 Mourinho delivers blunt response to Endrick's Real Madrid exit request
-  9/10 Endrick agrees Real Madrid exit as Mourinho fires 'lack of ethics' acc
-  9/10 Mourinho Resists Endrick Exit as Milan Eyes Reported €80 Million Deal
-  ฝากระบบ X หาภาพแทน: "He's right behind you": Negreira haunts Mourinho ahead of R
-  ฝากระบบ X หาภาพแทน: ปั่นส่งท้ายปี ! "โชเซ่ มูรินโญ่" ยกช็อตตบ เรอัล มาดริด คว่ำก
-  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  ฝากระบบ X หาภาพแทน: Real Madrid: José Mourinho is succeeding in his crazy bet
-  ฝากระบบ X หาภาพแทน: Real Madrid Boss Settles Future Of 20-Year-Old Brazilian For
-  ฝากระบบ X หาภาพแทน: Mourinho's record in danger: Can Barcelona break the histori
-  ฝากระบบ X หาภาพแทน: Mourinho's record under threat: can Barcelona break the hist
-  ฝากระบบ X หาภาพแทน: After Mourinho's red card comparison, Barcelona hit by two d
-  ฝากระบบ X หาภาพแทน: Arsenal chances of ‘elite’ January signing revealed as Vinic
-  ฝากระบบ X หาภาพแทน: Mourinho's Real Madrid must 'speak on the pitch' in Liga bat
-ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Mourinho Rules Out Talks With Endrick, Dismisses Club Exit
+  ฝากระบบ X หาภาพแทน: Mourinho shuts door on Endrick’s January move away from Real
+  ฝากระบบ X หาภาพแทน: "Door closed!" - Jose Mourinho categorically rules out Endri
+  ฝากระบบ X หาภาพแทน: Endrick agrees Real Madrid exit as Mourinho fires 'lack of e
+  ฝากระบบ X หาภาพแทน: Door closed to Endrick exit from Real Madrid: Mourinho
+  ฝากระบบ X หาภาพแทน: Mourinho closes door 'even more' on Endrick's urge to leave 
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)

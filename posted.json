@@ -1118,12 +1118,15 @@
 "498481313357999|https://www.marca.com/radio/2026/12/19/endrick-da-palabra-milan-acuerdo-verbal-estan-dispuestos-pagar-80-millones.html",
 "498481313357999|CBMi0wFBVV95cUxNQ1JZVXhfNVdlN2xSUGVHLXFTbzBHMmlwU2tfTzNOTldzTGlBanFpN0xYUEYxU2JCWGlyZzRkdF9oYUxrZVpLZGxvRVcwVHFrLUZnMmhZa21kaE81Q2hfLU95cTZLQ2hIZGQ3N0s0dUlJbVVxa3NlUGZXXzV1eXVmbGxTZ3RaSlp6NzJ5ZHRjb3RqVDVWTzVHMXlMSW90ZXItMUdVT25NMjZOOFhUWnpOSHFuUGVkTFhleE4zX0o1dHdSOGVEeFdvd0RiN2VBeTRBR1dB0gHnAUFVX3lxTE13WUpBU1BGRVRPazBjWGo1bWozVFc1TEdlZHlUTFlTMGR0b0VsNWpJLXlwU3BzM25zMG8tTFBmVm1xX21Eem9PWGtWa3FQLUc4UkhBOFFZYjJQNktoamZwNlhaYlRMOXhnY1Y5NmZFMWVWRGQzb2FqU19zRGtLRHlGRUNvVTUwUzBDQmJKYzNUMGNRazZwRnBBbE1BSGZsa192cm80bGtlV2dRUG40YjBtY0VOb3lKS0ZENTMzWDU3NExJRzdRTlVMbDVLZFE0RlNveHVZU19DeEdFbjZPNGswUTZtRHZFZw",
 "498481313357999|CBMivwFBVV95cUxPVmViRlNhTVozS1NDUjk3anJSWWZGVUNPVmE0ZExpeWhZVW5LcjFDSVpJSHR1dzRmOGxXQzZOMUtyX0xMeFJOeFN6cUdpRmN1N3FURW4xbllQakVzcE1ERHMxUE8zVF9JejE5SE1nV2h2WUVrbzJ1SXQ2eVhnQ3B5NlJlV09GcEJZZTFIMUVIaUh4cEMwYnBYUTFwTU04YTBnWXp4WXBFbURMcUthZFRieGxNdGNqQXhwdnNWQmtnOA",
-"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/20/deportivo-real-madrid-incomoda-nueva-realidad-vinicius.html"
+"498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/20/deportivo-real-madrid-incomoda-nueva-realidad-vinicius.html",
+"533904023765526|https://www.khaosod.co.th/?p=10508346",
+"533904023765526|https://www.thaipost.net/?p=1131900",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265212/mourinho-negreira-vive-justito-lado-campo-europa.html"
 ],
 "daily": {
 "2026-12-20": {
-"498481313357999": 5,
-"533904023765526": 14
+"498481313357999": 6,
+"533904023765526": 16
 }
 },
 "stories": {
@@ -1233,6 +1236,10 @@
 "vinicius-deportivo": {
 "ts": 1797765755.3849328,
 "title": "Deportivo - Real Madrid: La incómoda nueva realidad de Vinicius"
+},
+"mourinho-europa-negreira": {
+"ts": 1797769420.655909,
+"title": "\"Mourinho, que lo sepas. Negreira vive justito al lado del campo del Europa\""
 }
 }
 }

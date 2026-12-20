@@ -2,106 +2,80 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: sek-loso-concert-fraud-dispute) "เสก โลโซ" เคลื่อนไหวขอบคุณกำลังใจที่เชื่อมั่น พร้อมย้ำมีปัญ
-  รวมเป็นโพสต์เดียว (democrat-sue-anutin-newin): รองโฆษกปชป. ซัด “พิพัฒน์” คิดตื้น จี้ลาออก ปมขึ้นค + อีก 4 ข่าว
-  รวมเป็นโพสต์เดียว (nida-poll-q4-2026): ‘นิด้าโพล’ เผยผลสำรวจ ‘ณัฐพงษ์’ นำโด่งโพลนายกฯ ไตร + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (blue-senate-split-committee): สว.สีน้ำเงิน แตกคอ เปิดศึกชิงประธาน กมธ.กฎหมายฯ ล็ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (thanakorn-support-pm-fieldwork): ของขวัญปีใหม่ ปชป.เตรียมฟ้องศาลคดีทุจริตฯ เอาผิด “ + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (israel-protest-new-gov): ประท้วงอิสราเอลยืดเยื้อ ต้านรัฐบาลใหม่ ตำรวจปะทะปร + อีก 2 ข่าว
-  รวมเป็นโพสต์เดียว (bangladesh-protest-hasina): ม็อบหนุนอดีตนายกฯ หญิงบังกลาเทศ “ปะทะเดือดเจ้าหน้า + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (focus-james-breakup): ใจหาย! “โฟกัส จีระกุล” ประกาศโสดกลางไอจี แถมไม่ติด + อีก 1 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
-  9/10 รองโฆษกปชป. ซัด “พิพัฒน์” คิดตื้น จี้ลาออก ปมขึ้นค่าบริการสนามบิน
-  9/10 ‘นิด้าโพล’ เผยผลสำรวจ ‘ณัฐพงษ์’ นำโด่งโพลนายกฯ ไตรมาส 4 ขณะ ‘อนุทิน’ ร
-  9/10 สว.สีน้ำเงิน แตกคอ เปิดศึกชิงประธาน กมธ.กฎหมายฯ ล็อกเก้าอี้ ดัน ‘ฉัตรว
-  9/10 ‘ก่อแก้ว’ ฟันธง ‘เท้ง ณัฐพงษ์’ หมดโอกาสเป็น‘นายกฯ’ สังเวย ปชน.โหวต‘อนุ
-  8/10 “มท.2 พลพีร์” เปิดปฏิบัติการ “DOPA AVENGERS” จับกุม FLY CLUB กลางเมือง
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.09, 0.12], 'main_face_x': [0.5, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.31, 0.91], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 8}) รองโฆษกปชป. ซัด “พิพัฒน์” คิดตื้น จี้ลาออก ปมขึ้นค
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.07, 0.19], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.96], 'face_bottom': 0.9, 'bottom_clear': False, 'score': 8}) ‘นิด้าโพล’ เผยผลสำรวจ ‘ณัฐพงษ์’ นำโด่งโพลนายกฯ ไตร
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.93, 0.2, 0.99], 'main_face_x': [0.07, 0.18], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.92], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ‘นิด้าโพล’ เผยผลสำรวจ ‘ณัฐพงษ์’ นำโด่งโพลนายกฯ ไตร
-  ฝากระบบ X หาภาพแทน: ‘นิด้าโพล’ เผยผลสำรวจ ‘ณัฐพงษ์’ นำโด่งโพลนายกฯ ไตรมาส 4 ขณะ 
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: ‘ก่อแก้ว’ ฟันธง ‘เท้ง ณัฐพงษ์’ หมดโอกาสเป็น‘นายกฯ’ สังเวย ปช
-  ฝากระบบ X หาภาพแทน: “มท.2 พลพีร์” เปิดปฏิบัติการ “DOPA AVENGERS” จับกุม FLY CLUB
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.07, 0.08, 0.15], 'main_face_x': [0.45, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.99], 'face_bottom': 0.61, 'bottom_clear': True, 'score': 7}) “พลพีร์” นำทีมบุกผับกลางเมืองนครปฐม พบอายุไม่ถึง 2
+บนเพจวันนี้มีแล้ว 5/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: democrat-sue-anutin-newin) ปชป. ลุยฟ้อง ศาลอาญาคดีทุจริต อนุทิน-เนวิน-ตนัยศิริ ปล่อยโฆษ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: raburi-river-fish-disease) ชาวกระบุรี ‘ไม่ไหวแล้ว’ จี้รัฐบาลชงปมมลพิษแม่น้ำกับเพื่อนบ้า
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-18) ‘รัฐบาล’ ชูนวัตกรรมฝีมือคนไทยสู้ฝุ่น PM2.5 ใช้กล้อง AI สแกนไ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: democrat-sue-anutin-newin) ปชป. จ่อฟ้องศาลอาญาคดีทุจริตฯ กับ 5 กลุ่ม รมต.ถูกซักฟอก ปมเอ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: democrat-sue-anutin-newin) ปชป.เตรียมฟ้องก่อน 25 ธ.ค. เอาผิด “อนุทิน-รมต.-เนวิน” เอื้อเ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-6) 'ธนเดช' ลั่นเฮงซวย ปมกลาโหมแจง รับ 'พ.อ.หญิง' คดีทุจริตยา กล
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-10) ทำไม K-Shape ว่าแย่แล้ว แต่ O-Shape น่ากลัวกว่า? เปิดภาพรายไ
+  ข้าม (เรื่องนี้โพสต์ไปแล้ว: onpage-9) ช่วย 42 เหยื่อแก๊งค้ามนุษย์ถูกทิ้งเกาะ จ.กระบี่ เร่งตาม 3 คน
+คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ‘อว.-พม.’แท็กทีมทำห้องปลอดฝุ่น IoT เช็กค่าฝุ่นแบบเรียลไทม์
+  9/10 'ก่อแก้ว' ยินดี 'ณัฐพงษ์' นำโด่งนิด้าโพล ชี้พลาดโหวต 'อนุทิน' ทำดุลอำน
+  8/10 คลิปแฉกลุ่มชายฉกรรจ์ อ้างเป็น ตร.กรรโชกทรัพย์วัยรุ่น จ.ขอนแก่น
+  8/10 ตร.บุกช่วย "น้องครีม" กลางโรงแรม มิจฉาชีพหลอกเรียกค่าไถ่
+  8/10 สุวัจน์ เห็นใจรัฐบาล เจอเกมหนักทั้งใน-นอกสภา จี้เร่งแก้ปากท้อง ชี้ปรับ
+  ฝากระบบ X หาภาพแทน: 'ก่อแก้ว' ยินดี 'ณัฐพงษ์' นำโด่งนิด้าโพล ชี้พลาดโหวต 'อนุทิน
+  ฝากระบบ X หาภาพแทน: คลิปแฉกลุ่มชายฉกรรจ์ อ้างเป็น ตร.กรรโชกทรัพย์วัยรุ่น จ.ขอนแก
+  ฝากระบบ X หาภาพแทน: ตร.บุกช่วย "น้องครีม" กลางโรงแรม มิจฉาชีพหลอกเรียกค่าไถ่
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.814, 0.076, 0.985, 0.138], 'main_face_x': [0.375, 0.598], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.998], 'face_bottom': 0.513, 'bottom_clear': False, 'score': 3}) สุวัจน์ เห็นใจรัฐบาล เจอเกมหนักทั้งใน-นอกสภา จี้เร
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.053, 0.99, 0.161], 'main_face_x': [0.08, 0.32], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.92], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 6}) ทำงานเชิงรุก! ธนกร หนุนนายกฯ ลงพื้นที่ร่วมกับ สส. 
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.057, 0.992, 0.141], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) กรมอุตุฯ เตือน 20–24 ธ.ค. กทม.-ปริมณฑล อุณหภูมิลด 
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.035, 0.963, 0.068], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กรมอุตุฯ เตือน 20–24 ธ.ค. กทม.-ปริมณฑล อุณหภูมิลด 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กรมอุตุฯ เตือน 20–24 ธ.ค. กทม.-ปริมณฑล อุณหภูมิลด 
-  ฝากระบบ X หาภาพแทน: กรมอุตุฯ เตือน 20–24 ธ.ค. กทม.-ปริมณฑล อุณหภูมิลด 2–5 องศาฯ 
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: สุวัจน์ เห็นใจรัฐบาล เจอเกมหนักทั้งใน-นอกสภา จี้เร่งแก้ปากท้
+  ฝากระบบ X หาภาพแทน: ‘พิชาย‘อินจัด ยกภาพ’เท้ง’ลงนา สัมผัสโคลนตม เทียบ‘อนุทิน‘เป่า
+  ฝากระบบ X หาภาพแทน: ม็อบค่าครองชีพฝรั่งเศสลุกลาม | ทันข่าวเที่ยง | 20 ธ.ค. 69
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ส.ซาเล้ง เตรียมบุกคลัง-พาณิชย์ ค้านอากรขาออก 50% หวั่นส่งออก
+  ฝากระบบ X หาภาพแทน: ฝรั่งเศสระดมตำรวจ 7 หมื่นนาย ยิงแก๊สน้ำตาสลายม็อบค่าครองชีพ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: สส.ปชน. ค้านเก็บภาษีส่งออกเศษโลหะ 50% จี้รัฐทบทวน หวั่นกดราค
+  ฝากระบบ X หาภาพแทน: "อ.โบราณคดี ศิลปากร" กาง GPS แฉ เสียดินแดนบก 2 กม. โป่งน้ำร้
+  ฝากระบบ X หาภาพแทน: "สมภพ พอดี" กางคู่มือ "นิสิต พ.ศ. 2564" ชี้แนวพิจารณาความผิด
+  ฝากระบบ X หาภาพแทน: รักสามเส้า! แฟนเก่าพ้นคุกยกพวกบุกทำร้ายแฟนใหม่สาหัส
+  ฝากระบบ X หาภาพแทน: หนุ่มป่วยจิตโดดขึ้นโต๊ะชกลุงไม่ยั้ง ป้าเบ้าตาเขียว
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: “เนทันยาฮู” เรียกร้องโค่มล้มรัฐบาลไอเซนคอต ปลุกม็อบลงถนนปะทะ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: วินจยย.-ไรเดอร์ รุมเคาะกระจกแท็กซี่ แย่งผู้โดยสารกลางรถติดงา
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] ไทยรัฐ: รองโฆษกปชป. ซัด “พิพัฒน์” คิดตื้น จี้ลาออก ปมขึ้นค่าบริการสนามบิน
-  ✓ โพสต์แล้ว id=533904023765526_1027772870401151
-
-[2] ข่าวสด: สว.สีน้ำเงิน แตกคอ เปิดศึกชิงประธาน กมธ.กฎหมายฯ ล็อกเก้าอี้ ดัน ‘ฉัตรวรรษ’ จุดชนวนกบฏขั้วอำนาจ
+[1] ไทยโพสต์: ‘อว.-พม.’แท็กทีมทำห้องปลอดฝุ่น IoT เช็กค่าฝุ่นแบบเรียลไทม์
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (Extra data: line 7 column 17 (char 1164))
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[3] ไทยรัฐ: “พลพีร์” นำทีมบุกผับกลางเมืองนครปฐม พบอายุไม่ถึง 20 ปี นับร้อย แจ้ง 4 ข้อกล่าวหา
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
   ข้าม: editorial recovery gate (gate unavailable)
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~24 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Mourinho: Door 'even more closed' on Endrick leaving Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Mourinho rules out Endrick exit from Real Madrid
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) El Madrid podría jugar el partido de Copa con el Europa en e
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-acusa-milan-endrick) Endrick da su palabra al Milan: “Tienen un acuerdo verbal y 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: endrick-exit-mourinho) Real Madrid Predicted Lineup vs. Deportivo: Big Hitters Retu
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-worst-2026) Real Madrid on the verge of historic feat against Deportivo 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mbappe-fitness-arsenal) Mourinho calls up Endrick and shuts the door on his exit
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: jj-gabriel-real-madrid) What about Endrick? Mourinho names official Real Madrid squa
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho Takes Firmer Stance on Endrick's Real Madrid Exit: 
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Real Madrid Boss Jose Mourinho Takes Dig at Italian Giants A
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: real-madrid-riazor-history) Mbappé y Aubameyang, una década a toda velocidad
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) Mourinho: “The best thing in 2026 was beating Real Madrid… a
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-squad-deportivo) José Mourinho blocks Endrick's Real Madrid departure
-  ข้าม (เรื่องนี้โพสต์ไปแล้ว: mourinho-europa-copa) Mourinho Rules Out Further Talks With Endrick Over Real Madr
-  รวมเป็นโพสต์เดียว (mourinho-endrick-exit-door-closed): Endrick’s Real exit door is closed: Jose Mourinho + อีก 16 ข่าว
-  รวมเป็นโพสต์เดียว (deportivo-coach-on-bellingham): Mourinho: “I cannot work miracles.. the players mu + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (milan-endrick-rumor): Real Madrid announce squad for La Liga match again + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (hidalgo-pre-deportivo): 'I come from a line of sporting greats but my role + อีก 1 ข่าว
-  รวมเป็นโพสต์เดียว (deportivo-real-madrid-preview): Mourinho brings out the big guns for Riazor clash + อีก 3 ข่าว
-คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Endrick’s Real exit door is closed: Jose Mourinho
-  9/10 Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope Amid Real M
-  9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
-  8/10 Mourinho's Real Madrid must 'speak on the pitch' in Liga battle
-  8/10 Mourinho: “I cannot work miracles.. the players must realise they are 
-  ใช้ข่าวเดียวกันจาก Mundo Deportivo แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.74], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.81], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) Hidalgo: “Contra el Madrid no te puedes dedicar só
-  ฝากระบบ X หาภาพแทน: Jose Mourinho Gives Trent Alexander-Arnold Glimmer of Hope A
-  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
-  ฝากระบบ X หาภาพแทน: Mourinho's Real Madrid must 'speak on the pitch' in Liga bat
-  ฝากระบบ X หาภาพแทน: Mourinho: “I cannot work miracles.. the players must realise
-  ฝากระบบ X หาภาพแทน: Bayern Munich rule out January move for Real Madrid defender
-  ฝากระบบ X หาภาพแทน: Transfer Rumors: Alexander-Arnold’s Liverpool Return; Endric
-  ฝากระบบ X หาภาพแทน: AC Milan ready to launch second attempt to sign Real Madrid 
-  ฝากระบบ X หาภาพแทน: Mourinho rules out Endrick departure amid playing-time conce
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.44)
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: 'I come from a line of sporting greats but my role model is 
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Mourinho brings out the big guns for Riazor clash
-  ฝากระบบ X หาภาพแทน: Mourinho: his worst Real Madrid experience? 48 press confere
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Managing Madrid: Real Madrid announce squad for La Liga match against Deportivo
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: editorial recovery gate (gate unavailable)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)

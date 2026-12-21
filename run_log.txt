@@ -3,116 +3,106 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 13/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: แนวหน้า (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
-  9/10 "กัน จอมพลัง" ร้องขอความเป็นธรรม ถามกลับ DSI นี่คือความยุติธรรมเลือกข้
-  9/10 "กระทรวงแรงงาน" นัด 2 ฝ่ายเจรจาหาข้อยุติ พนักงานถูกสั่งหยุดงาน หลังเจร
-  9/10 ‘ป้าดา’ บุกประชิดตัว ‘อนุทิน’ ทวงความชัดเจนมหากาพย์ที่ดินวัดป่าอดุลยาร
-  9/10 “กัน จอมพลัง” ควง “ทนายเพชร” ยื่นหนังสือดีเอสไอ
-  9/10 ราคาน้ำมันพรุ่งนี้ 22 ธ.ค. 2569 เบนซิน-ดีเซล-แก๊สโซฮอล์ ลิตรละกี่บาท
-  ฝากระบบ X หาภาพแทน: "กัน จอมพลัง" ร้องขอความเป็นธรรม ถามกลับ DSI นี่คือความยุติธ
-  ฝากระบบ X หาภาพแทน: "กระทรวงแรงงาน" นัด 2 ฝ่ายเจรจาหาข้อยุติ พนักงานถูกสั่งหยุดง
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.081, 0.978, 0.165], 'main_face_x': [0.373, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.536, 'bottom_clear': True, 'score': 6}) ‘ป้าดา’ บุกประชิดตัว ‘อนุทิน’ ทวงความชัดเจนมหากาพย
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” ควง “ทนายเพชร” ยื่นหนังสือดีเอสไอ
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ 22 ธ.ค. 2569 เบนซิน-ดีเซล-แก๊สโซฮอล์ ลิตร
-  ฝากระบบ X หาภาพแทน: "ป้าดา" บุกประชิดตัว "อนุทิน" ทวงความชัดเจนที่ดินวัดป่าอดุลย
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.87, 0.16], 'main_face_x': [0.41, 0.69], 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.016, 0.99, 0.985], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 8}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.862, 0.012, 0.963, 0.088], 'main_face_x': [0.34, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.262, 0.985], 'face_bottom': 0.385, 'bottom_clear': True, 'score': 6}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.91, 0.16], 'main_face_x': [0.71, 0.88], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 4}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.05, 0.985, 0.175], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.771], 'face_bottom': 0.284, 'bottom_clear': True, 'score': 3}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.735, 0.045, 0.912, 0.147], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.021, 0.954], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 4}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
-  ฝากระบบ X หาภาพแทน: “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน ปมที่ดินวั
-  ฝากระบบ X หาภาพแทน: ‘รัดเกล้า’ หนุนแก้กฎหมายโรงงาน-จัดการกากพิษ จี้รัฐกางรายละเอ
-  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง - ทนายเพชร” ยื่นหนังสือดีเอสไอชุดใหม่ พร้อมแจงท
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.34, 0.73], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ‘กรมควบคุมมลพิษ’ ชี้สถานการณ์ฝุ่นดีขึ้นเพราะลมช่วย
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: Recap 2569: 52 ชีวิตในกองเพลิง โศกนาฏกรรมปีม้าไฟ 2569 กับช่อ
-  ฝากระบบ X หาภาพแทน: "อ.โบราณคดี" แฉไทยเสี่ยงเสียพื้นที่ 800 ไร่
-  ฝากระบบ X หาภาพแทน: “ตฤณ”มีหนาว! ปลัดยุติธรรมจ่อปลดพ้นราชการ DSI อายัด 45 ล้าน ล
-  ฝากระบบ X หาภาพแทน: คลังเคาะเป้า "เงินเฟ้อไทย" ปี 2570 คงกรอบเดิม 1-3% เชื่อมั่น
-  ฝากระบบ X หาภาพแทน: รื้อโครงสร้าง ‘บอร์ด สปสช.’ วัดใจ ‘อนุทิน’ ผ่าวิกฤติสุมไฟ?
-  ฝากระบบ X หาภาพแทน: "ภราดร" น้อมรับผลโพล หลังคะแนนนิยม "ภท.-นายกฯ" ร่วง มั่นใจไม
+คัดข่าวตามความน่าสนใจ: ผ่าน 23/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ปลัดยุติธรรมจ่อปลด “ตฤณ” ออกจากราชการ อายัดแล้ว 45 ล้าน บัญชีเอี่ยวมูล
+  9/10 "ปลัดยุติธรรม" ขอเวลา 7 วัน รู้ผลชัด "ตฤณ" เอี่ยวตบทรัพย์ ? ขอให้มั่นใ
+  9/10 ปลัด ยธ. จ่อปลด “ตฤณ” พ้นราชการ ย้ำไม่ทำตามกระแสสังคม
+  9/10 ผวา! ระดมทีมเก็บตัวอย่าง ‘น้ำแม่สะเรียง’ หลังเจอสารหนู-โลหะหนักใน ‘แม่
+  9/10 ขุนคลัง ย้ำเดินหน้าเก็บภาษี ส่งออกเศษโลหะ 50% สกัดไทยเป็นฐานฟอกขยะพิษ
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: "ปลัดยุติธรรม" ขอเวลา 7 วัน รู้ผลชัด "ตฤณ" เอี่ยวตบทรัพย์ ? 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.39, 0.985, 0.165], 'main_face_x': [0.435, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.495, 'bottom_clear': False, 'score': 6}) ปลัด ยธ. จ่อปลด “ตฤณ” พ้นราชการ ย้ำไม่ทำตามกระแสสั
+  ฝากระบบ X หาภาพแทน: ปลัด ยธ. จ่อปลด “ตฤณ” พ้นราชการ ย้ำไม่ทำตามกระแสสังคม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.866, 0.64, 0.978, 0.155], 'main_face_x': [0.373, 0.551], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.875], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) ผวา! ระดมทีมเก็บตัวอย่าง ‘น้ำแม่สะเรียง’ หลังเจอสา
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.05, 0.985, 0.98], 'main_face_x': [0.378, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.233, 0.725], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 9}) ขุนคลัง ย้ำเดินหน้าเก็บภาษี ส่งออกเศษโลหะ 50% สกัด
+  ฝากระบบ X หาภาพแทน: ขุนคลัง ย้ำเดินหน้าเก็บภาษี ส่งออกเศษโลหะ 50% สกัดไทยเป็นฐาน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.98, 0.16], 'main_face_x': [0.81, 0.92], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.92], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 7}) ปลัดกทม.สั่ง 50 เขต เคลียร์คำร้องเยียวยาน้ำท่วมตกค
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.59, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.83], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 7}) ปลัดกทม.สั่ง 50 เขต เคลียร์คำร้องเยียวยาน้ำท่วมตกค
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.37, 0.985, 0.14], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กรมบัญชีกลาง รัดเข็มขัด จ่อจำกัดเพดานเบิกยา นำร่อง
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) กรมบัญชีกลาง รัดเข็มขัด จ่อจำกัดเพดานเบิกยา นำร่อง
+  ฝากระบบ X หาภาพแทน: กรมบัญชีกลาง รัดเข็มขัด จ่อจำกัดเพดานเบิกยา นำร่อง NCDs หากเ
+  ฝากระบบ X หาภาพแทน: ผบก.น.2 ยัน "กิ๊ก นับเงิน" พร้อม 2 ตำรวจ เข้าให้ปากคำปมตบทรั
+  ฝากระบบ X หาภาพแทน: พนักงาน บ.ชิ้นส่วนยานยนต์ กว่า 400 ชีวิต บุก ก.แรงงาน บริษัท
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.05, 0.993, 0.174], 'main_face_x': [0.387, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.187, 1.0], 'face_bottom': 0.817, 'bottom_clear': False, 'score': 8}) “กัน จอมพลัง” ลั่นไม่หนี-พร้อมเข้าสู่กระบวนการ ยัน
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': False, 'score': 8}) “กัน จอมพลัง” ลั่นไม่หนี-พร้อมเข้าสู่กระบวนการ ยัน
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.3, 0.78], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 9}) “กัน จอมพลัง” ลั่นไม่หนี-พร้อมเข้าสู่กระบวนการ ยัน
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.82, 'bottom_clear': False, 'score': 8}) “กัน จอมพลัง” ลั่นไม่หนี-พร้อมเข้าสู่กระบวนการ ยัน
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) “กัน จอมพลัง” ลั่นไม่หนี-พร้อมเข้าสู่กระบวนการ ยัน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.99, 0.16], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.67], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 4}) “กัน จอมพลัง” ลั่นไม่หนี-พร้อมเข้าสู่กระบวนการ ยัน
+  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” ลั่นไม่หนี-พร้อมเข้าสู่กระบวนการ ยันบัญชีมูลนิ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] เดลินิวส์: ‘ป้าดา’ บุกประชิดตัว ‘อนุทิน’ ทวงความชัดเจนมหากาพย์ที่ดินวัดป่าอดุลยาราม
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[1] ข่าวสด: ปลัดยุติธรรมจ่อปลด “ตฤณ” ออกจากราชการ อายัดแล้ว 45 ล้าน บัญชีเอี่ยวมูลนิธิกันจอมพลัง
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนไมโครโฟนหลายตัว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[2] เดลินิวส์: ‘กรมควบคุมมลพิษ’ ชี้สถานการณ์ฝุ่นดีขึ้นเพราะลมช่วย เฝ้าระวังอีกครั้ง 23-25 ธ.ค.
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ข้าม: editorial recovery gate (gate unavailable)
+[2] เดลินิวส์: ผวา! ระดมทีมเก็บตัวอย่าง ‘น้ำแม่สะเรียง’ หลังเจอสารหนู-โลหะหนักใน ‘แม่นํ้าสาละวิน’
+  ✓ โพสต์แล้ว id=533904023765526_1029008210277617
+
+[3] ข่าวสด: ปลัดกทม.สั่ง 50 เขต เคลียร์คำร้องเยียวยาน้ำท่วมตกค้าง ชี้ค่าซ่อมบ้าน-ทุนอาชีพ-จัดการศพ รอปภ.อนุมัติเพิ่ม
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ตั้งเวลาโพสต์ 18:31
+  ✓ โพสต์แล้ว id=1029008910277547
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 19/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~45 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 20/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-คัดข่าวตามความน่าสนใจ: ผ่าน 49/60 ข่าว (เกณฑ์ 6/10)
-  10/10 Mbappé scores twice and Courtois makes seven saves as Real Madrid win 
-  10/10 เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด สกอร์ 0-3
-  10/10 Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
-  10/10 "เอ็มบัปเป้" เหมาเบิ้ล "เบลลิงแฮม" ปิดกล่อง เรอัล มาดริด บุกถล่ม ลา กอ
-  10/10 Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) Mbappé scores twice and Courtois makes seven saves
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.69, 0.99], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) Mbappé scores twice and Courtois makes seven saves
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) Mbappé scores twice and Courtois makes seven saves
-  ฝากระบบ X หาภาพแทน: Mbappé scores twice and Courtois makes seven saves as Real M
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.50-0.62)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.23-0.41)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.42-0.58)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.19, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.09, 0.46], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 8}) Vini se marcha a Brasil huyendo de la polémica: "U
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.16, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.08, 0.36], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 6}) Vini se marcha a Brasil huyendo de la polémica: "U
-  ฝากระบบ X หาภาพแทน: Vini se marcha a Brasil huyendo de la polémica: "Una semana 
-  ฝากระบบ X หาภาพแทน: Mourinho explains why it 'breaks my heart' to bench Vinicius
-  ฝากระบบ X หาภาพแทน: Mourinho Calls Vinicius Benching 'Extraordinarily Difficult'
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
+คัดข่าวตามความน่าสนใจ: ผ่าน 47/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Jose Mourinho claims 'dark hand' cost Real Madrid points despite 3-0 w
+  9/10 Mourinho admits it 'hurts my heart' to leave Vinicius on Madrid bench
+  9/10 Mourinho explains why it 'breaks my heart' to bench Vinicius
+  9/10 Mourinho Calls Vinicius Benching 'Extraordinarily Difficult' After Rea
+  9/10 Mourinho Defends Decision to Bench Real Madrid Star Vinicius Junior
+  ฝากระบบ X หาภาพแทน: Jose Mourinho claims 'dark hand' cost Real Madrid points des
+  ฝากระบบ X หาภาพแทน: Mourinho admits it 'hurts my heart' to leave Vinicius on Mad
   ฝากระบบ X หาภาพแทน: Mourinho Defends Decision to Bench Real Madrid Star Vinicius
-  ฝากระบบ X หาภาพแทน: Jose Mourinho labels Vinicius Junior benching as 'heartbreak
-  ฝากระบบ X หาภาพแทน: Jose Mourinho Sends Clear Message To Vinicius Junior After B
-  ฝากระบบ X หาภาพแทน: Vinicius Junior: José Mourinho explains real reason behind h
-  ฝากระบบ X หาภาพแทน: LaLiga: Real reason I'm benching Vinicius Jr - Mourinho open
-  ฝากระบบ X หาภาพแทน: Jose Mourinho: Benching Vinicius Junior 'Hurts My Heart'
-  ฝากระบบ X หาภาพแทน: Mourinho causes controversy because of Vinicius: "The decisi
-  ฝากระบบ X หาภาพแทน: Mbappe scores twice on his 28th birthday, but Mourinho says 
-  ฝากระบบ X หาภาพแทน: Mourinho Admits It Hurts to Leave Vinícius on the Bench
-  ฝากระบบ X หาภาพแทน: Jose Mourinho: “The scoreline doesn’t reflect the difficulty
-  ฝากระบบ X หาภาพแทน: Mourinho defends Vini Jr. benching as Mbappé brace lifts Rea
-  ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CL
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) Mbappé scores twice and Courtois makes seven saves
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.69, 0.86], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) Mbappé scores twice and Courtois makes seven saves
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.51, 0.54], 'face_bottom': 0.48, 'bottom_clear': True, 'score': 7}) Mbappé scores twice and Courtois makes seven saves
+  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
+  ฝากระบบ X หาภาพแทน: Jose Mourinho explains why he benched Vinicius Jr. amidst Ya
+  ฝากระบบ X หาภาพแทน: What is Real Madrid’s record with and without Vinicius in th
+  ฝากระบบ X หาภาพแทน: Mourinho angers referees for a third time as official compla
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.207, 0.776], 'head_cut': False, 'collage': False, 'people_x': [0.161, 0.999], 'face_bottom': 0.947, 'bottom_clear': False, 'score': 8}) José Mourinho: 'Mano negra' y Navidades oscuras
+  ฝากระบบ X หาภาพแทน: José Mourinho: 'Mano negra' y Navidades oscuras
   ฝากระบบ X หาภาพแทน: New development: Mourinho stops Vinicius from clashing with 
-  ฝากระบบ X หาภาพแทน: Mourinho quietly tames Vinicius: the Brazilian star is no lo
-  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Vinicius Jr to Arsenal
-  ฝากระบบ X หาภาพแทน: Valdano opens up on a sensitive issue: Vinicius situation le
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด ทำไมสกอร์ 0-3 ถึงหลอกตา
-  ฝากระบบ X หาภาพแทน: Real Madrid coach Jose Mourinho responds after Vinicius Juni
-  ฝากระบบ X หาภาพแทน: Mourinho on Vinícius Júnior's new role at Real Madrid
-  ฝากระบบ X หาภาพแทน: LaLiga: They're doing great job - Mourinho singles out two R
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) Valdano revisa el nuevo "estatus" de Vinicus en el
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.15, 'bottom_clear': True, 'score': 8}) Valdano revisa el nuevo "estatus" de Vinicus en el
-  ฝากระบบ X หาภาพแทน: Valdano revisa el nuevo "estatus" de Vinicus en el Madrid y 
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด จับตาแข้งตัวตัดสินเกม
+  ฝากระบบ X หาภาพแทน: LaLiga: Dark forces behind Real Madrid's defeats to Atletico
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด สกอร์ 0-3
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.49-0.62)
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 7}) Valdano revisa el nuevo "estatus" de Vinicus en el
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.9], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 6}) Valdano revisa el nuevo "estatus" de Vinicus en el
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.78)
+  ฝากระบบ X หาภาพแทน: เช็กที่นี่! สรุปผลบอล 3 ลีก "อาร์เซนอล" เฉือน "แมนยู" 3-2 "เ
+  ฝากระบบ X หาภาพแทน: "เอ็มบัปเป้" เหมาเบิ้ล "เบลลิงแฮม" ปิดกล่อง เรอัล มาดริด บุก
+  ฝากระบบ X หาภาพแทน: Mourinho backtracks when asked about 'dark hand' in Real Mad
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.22-0.41)
+  ฝากระบบ X หาภาพแทน: ผลบอล เรอัลมาดริด บุกอัด ลา คอรุนญ่า ตามจ่าฝูงห่างๆ ศึกลาลีก
+  ฝากระบบ X หาภาพแทน: Jose Mourinho makes Vinicius Jr claim after Arsenal transfer
+  ฝากระบบ X หาภาพแทน: Mourinho cites “black hand” against Atlético and Betis
+  ฝากระบบ X หาภาพแทน: ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด บุกถล่ม อา กอรุ
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.42-0.57)
   ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 49 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+ข่าวใหม่ 47 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 3 (สำรอง 1)
 
 [1] AS: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
   ข้าม: editorial recovery gate (duplicate)
 
-[2] Managing Madrid: Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+[2] Marca: Más resultado que partido
   ข้าม: editorial recovery gate (duplicate)
 
-[3] Marca: La explicación del metodo Mourinho: "Cuando funciona, no lo toca"
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ถอดชื่อไทยใหม่ 1 ชื่อ
+[3] Managing Madrid: Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
   (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ โพสต์แล้ว id=498481313357999_122213761484769030
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[4] Marca: David Sánchez, a Mourinho: "No eres líder porque hay un equipo y un entrenador que lo están haciendo infinitamente mejor que tú"
+  ✓ โพสต์แล้ว id=498481313357999_122213765414769030

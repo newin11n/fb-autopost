@@ -6,46 +6,28 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 28/60 ข่าว (เกณฑ์ 6/10)
+คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
+  10/10 Mbappé scores twice and Courtois makes seven saves as Real Madrid win 
+  10/10 เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด สกอร์ 0-3
   9/10 Mourinho Reveals 'Truth' Behind Vinicius' Limited Minutes
   9/10 'It breaks my heart' - Mourinho defends benching 'one of the best in t
   9/10 José Mourinho Says Benching Vini Jr. "Hurts" In Real Madrid 3-0 Win
-  9/10 Real Madrid head coach Jose Mourinho comments on "extraordinarily diff
-  9/10 Vinicius bites back at opposition fans after latest Mourinho snub
-  ฝากระบบ X หาภาพแทน: Mourinho Reveals 'Truth' Behind Vinicius' Limited Minutes
-  ฝากระบบ X หาภาพแทน: Real Madrid head coach Jose Mourinho comments on "extraordin
-  ฝากระบบ X หาภาพแทน: LaLiga 2026-27 midseason awards: José Mourinho, Lamine Yamal
-  ฝากระบบ X หาภาพแทน: LaLiga: Dark forces behind Real Madrid's defeats to Atletico
-  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด สกอร์ 0-3
-  ฝากระบบ X หาภาพแทน: Jose Mourinho drops fresh Vinicius Jr transfer hint
-  ฝากระบบ X หาภาพแทน: Mourinho makes Vinicius Jr admission as Arsenal get new tran
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.09-0.36)
-  ฝากระบบ X หาภาพแทน: Vinicius Jr transfer latest as Arsenal get update on £109m d
-  ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CL
-  ฝากระบบ X หาภาพแทน: Mourinho drops huge Vini Jr transfer update after leaving hi
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.45)
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) Mbappé scores twice and Courtois makes seven saves
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Mourinho angers referees for a third time as official compla
-  ฝากระบบ X หาภาพแทน: Mourinho quietly tames Vinicius: the Brazilian star is no lo
-  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด จับตาแข้งตัวตัดสินเกม
-  ฝากระบบ X หาภาพแทน: Michael Olise picks Real Madrid as Bayern talks stall
-  ฝากระบบ X หาภาพแทน: New development: Mourinho stops Vinicius from clashing with 
-ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 1)
-
-[1] Marca: "Diomande es más jugador ahora mismo que Vini, y él tiene que asumirlo y revertirlo"
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] talkSPORT: Jose Mourinho drops huge Vinicius Jr transfer update after leaving him on bench
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+  ฝากระบบ X หาภาพแทน: Mbappé scores twice and Courtois makes seven saves as Real M
+  ฝากระบบ X หาภาพแทน: 'Extraordinarily difficult..': Jose Mourinho on benching Vin
+  ฝากระบบ X หาภาพแทน: Mourinho admits it 'hurts my heart' to leave Vinicius on Mad
+  ฝากระบบ X หาภาพแทน: Mourinho constructs a Real Madrid built on defensive steel
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Visible frustration and Mourinho’s snub: Milan’s Endrick hop
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: José Mourinho: 'Mano negra' y Navidades oscuras
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.26, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.38], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 9}) El Real Madrid termina 2026 como equipo menos gole
+  ฝากระบบ X หาภาพแทน: El Real Madrid termina 2026 como equipo menos goleado de LaL
+  ฝากระบบ X หาภาพแทน: Mbappe faces a new reality under Mourinho
+ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)

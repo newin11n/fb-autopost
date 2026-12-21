@@ -2,93 +2,53 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 27/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: PPTV (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่อง 3 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Sanook (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Thai PBS (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: TNN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เนชั่นทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: workpoint TODAY (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: กรุงเทพธุรกิจ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abangkokbiznews.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่องวัน31 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: แนวหน้า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวการเมือง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%99%20OR%20%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A2%20OR%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%20OR%20%E0%B8%AA%E0%B8%AA.%20%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%20OR%20%E0%B8%8B%E0%B8%B1%E0%B8%94%20OR%20%E0%B8%AA%E0%B8%A7%E0%B8%99%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวดราม่า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2%20OR%20%E0%B9%84%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%A5%20OR%20%E0%B9%81%E0%B8%89%20OR%20%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%87%20OR%20%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวคดีดัง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B8%E0%B8%A1%20OR%20%E0%B8%A8%E0%B8%B2%E0%B8%A5%20OR%20%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%AA%E0%B9%84%E0%B8%AD%20OR%20%E0%B8%9F%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%20OR%20%E0%B8%97%E0%B8%B8%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘สุชาติ’ สั่งติดตามเสือโคร่งแม่วงก์ หลังบุกกัดหมู 3 ตัว ล่าสุดพบอยู่ใน
-  9/10 ‘ปลัด มท.’ เด้งด่วน 2 ผู้ว่าฯ ‘ภูเก็ต- นครปฐม’ ปมปล่อยปละสถานบริการ พร
-  9/10 คำสั่งร้อน! เด้ง ‘นายอำเภอเมืองนครปฐม’ ช่วยราชการปค. 1 เดือน พิษผับเถื
-  9/10 เด้งแล้ว! ผู้ว่าฯนครปฐม กวดขันไม่เข้มงวด ปล่อยผับเถื่อนโผล่กลางเมือง ห
-  9/10 สุชาติ สั่งตั้งศูนย์ติดตาม เสือโคร่งแม่วงก์ หลังบุกกัดหมู 3 ตัว ล่าสุด
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.04, 0.99], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.99], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 6}) ‘ปลัด มท.’ เด้งด่วน 2 ผู้ว่าฯ ‘ภูเก็ต- นครปฐม’ ปมป
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ‘ปลัด มท.’ เด้งด่วน 2 ผู้ว่าฯ ‘ภูเก็ต- นครปฐม’ ปมป
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘ปลัด มท.’ เด้งด่วน 2 ผู้ว่าฯ ‘ภูเก็ต- นครปฐม’ ปมปล่อยปละสถา
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.19, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.48], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 6}) คำสั่งร้อน! เด้ง ‘นายอำเภอเมืองนครปฐม’ ช่วยราชการป
-  ฝากระบบ X หาภาพแทน: คำสั่งร้อน! เด้ง ‘นายอำเภอเมืองนครปฐม’ ช่วยราชการปค. 1 เดือน
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.37, 0.985, 0.11], 'main_face_x': [0.584, 0.903], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.354, 'bottom_clear': False, 'score': 5}) เด้งแล้ว! ผู้ว่าฯนครปฐม กวดขันไม่เข้มงวด ปล่อยผับเ
-  ฝากระบบ X หาภาพแทน: เด้งแล้ว! ผู้ว่าฯนครปฐม กวดขันไม่เข้มงวด ปล่อยผับเถื่อนโผล่ก
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ปลัดมท. สั่งเด้ง ‘ผู้ว่าฯภูเก็ต’ ช่วยราชการ เซ่นทำงานล่าช้า-
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.89, 0.32, 0.98, 0.41], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ปลัดมหาดไทย สั่งเด้ง ผู้ว่าฯภูเก็ต-ผู้ว่าฯนครปฐม เ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ปลัดมหาดไทย สั่งเด้ง ผู้ว่าฯภูเก็ต-ผู้ว่าฯนครปฐม เซ่นปมชุดปฏ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 17 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] ข่าวสด: ‘สุชาติ’ สั่งติดตามเสือโคร่งแม่วงก์ หลังบุกกัดหมู 3 ตัว ล่าสุดพบอยู่ในไร่อ้อย
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] มติชน: สุชาติ สั่งตั้งศูนย์ติดตาม เสือโคร่งแม่วงก์ หลังบุกกัดหมู 3 ตัว ล่าสุดบินโดรนพบตัวในไร่อ้อย
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 26/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~60 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Pundits (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Mourinho (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Leyendas (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing hig) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+คัดข่าวตามความน่าสนใจ: ผ่าน 42/60 ข่าว (เกณฑ์ 6/10)
+  9/10 'It breaks my heart' - Mourinho defends benching 'one of the best in t
+  9/10 Mourinho defends Endrick and turns attention toward AC Milan
+  9/10 José Mourinho Says Benching Vini Jr. "Hurts" In Real Madrid 3-0 Win
+  9/10 Jose Mourinho drops fresh Vinicius Jr transfer hint
+  9/10 Real Madrid head coach Jose Mourinho comments on "extraordinarily diff
+  ฝากระบบ X หาภาพแทน: 'It breaks my heart' - Mourinho defends benching 'one of the
+  ฝากระบบ X หาภาพแทน: Mourinho defends Endrick and turns attention toward AC Milan
+  ฝากระบบ X หาภาพแทน: José Mourinho Says Benching Vini Jr. "Hurts" In Real Madrid 
+  ฝากระบบ X หาภาพแทน: Milan in chess match with Real Madrid over Endrick: Cardinal
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.38, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.7], 'face_bottom': 0.24, 'bottom_clear': True, 'score': 9}) Jose Mourinho drops huge Vinicius Jr transfer upda
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.73, 0.98], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 9}) Jose Mourinho drops huge Vinicius Jr transfer upda
+  ฝากระบบ X หาภาพแทน: Jose Mourinho drops huge Vinicius Jr transfer update after l
+  ฝากระบบ X หาภาพแทน: Mourinho explains why it 'breaks my heart' to bench Vinicius
+  ฝากระบบ X หาภาพแทน: Mourinho Calls Vinicius Benching 'Extraordinarily Difficult'
+  ฝากระบบ X หาภาพแทน: Mourinho Defends Decision to Bench Real Madrid Star Vinicius
+  ฝากระบบ X หาภาพแทน: Jose Mourinho labels Vinicius Junior benching as 'heartbreak
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Sends Clear Message To Vinicius Junior After B
+  ฝากระบบ X หาภาพแทน: Mourinho explained by saying, "There were dark forces in tha
+  ฝากระบบ X หาภาพแทน: He has lost credibility and tops La Liga by his own maths: M
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: "Diomande es más jugador ahora mismo que Vini, y él tiene qu
+  ฝากระบบ X หาภาพแทน: Real Madrid, Mourinho: "8 points behind Barcelona? There was
+  ฝากระบบ X หาภาพแทน: Mourinho Points to a Dark Hand Behind Real Madrid's Setbacks
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Vinicius Jr sent eight-word warning over Real Madrid future 
+  ฝากระบบ X หาภาพแทน: Vinicius bites back at opposition fans after latest Mourinho
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Forget Fergie’s Man Utd or Klopp’s Liverpool… Arsenal must b
+  ฝากระบบ X หาภาพแทน: Jose Mourinho claims 'dark hand' cost Real Madrid points des
+  ฝากระบบ X หาภาพแทน: Barcelona are eight points clear, but Jose Mourinho claims a
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Vini se marcha a Brasil huyendo de la polémica: "Una semana 
+  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 42 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)

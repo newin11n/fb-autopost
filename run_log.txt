@@ -2,100 +2,75 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 1/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
-  9/10 พ้อทุกข์ทรมานมา20ปี ทักษิณเปิดใจ แก่แล้ววางมือการเมือง หลังวืดนิรโทษกร
-  9/10 ทักษิณ พูดถึงคนที่ปฏิวัติผม!! | TOJO NEWS
-  9/10 ทักษิณ ลั่นแก่แล้ว-ขอทำมาหากิน ไม่หวนการเมือง โอดทุกข์ทรมานมา20ปี ชี้ค
-  9/10 รร.สัตหีบ เขตกองเรือยุทธการ จัดใหญ่ เปิดบ้านพื้นเมือง 4 ภาค วันวิชาการ
-  9/10 แมนฯ ยูฯ บุกพ่าย อาร์เซนอล 2-3 ประตู จมบ๊วยในลีกหนแรก 52 ปี
-  ฝากระบบ X หาภาพแทน: พ้อทุกข์ทรมานมา20ปี ทักษิณเปิดใจ แก่แล้ววางมือการเมือง หลังว
-  ฝากระบบ X หาภาพแทน: ทักษิณ พูดถึงคนที่ปฏิวัติผม!! | TOJO NEWS
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.985, 0.14], 'main_face_x': [0.347, 0.672], 'head_cut': False, 'collage': False, 'people_x': [0.138, 0.982], 'face_bottom': 0.702, 'bottom_clear': False, 'score': 6}) ทักษิณ ลั่นแก่แล้ว-ขอทำมาหากิน ไม่หวนการเมือง โอดท
-  ฝากระบบ X หาภาพแทน: รร.สัตหีบ เขตกองเรือยุทธการ จัดใหญ่ เปิดบ้านพื้นเมือง 4 ภาค 
-  ฝากระบบ X หาภาพแทน: แมนฯ ยูฯ บุกพ่าย อาร์เซนอล 2-3 ประตู จมบ๊วยในลีกหนแรก 52 ปี
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.65], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 6}) แกะรอย ‘ณัฐพล ใจจริง’ เจ้าของวิทยานิพนธ์อื้อฉาว จา
-  ฝากระบบ X หาภาพแทน: แกะรอย ‘ณัฐพล ใจจริง’ เจ้าของวิทยานิพนธ์อื้อฉาว จากทุนภูมิพล
-  ฝากระบบ X หาภาพแทน: สิ้นตำนาน บิ๊กจิ๋ว พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ ถึงแก่อสัญก
-  ฝากระบบ X หาภาพแทน: อาลัย "บิ๊กจิ๋ว" พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ คนที่ 22 ของไ
-  ฝากระบบ X หาภาพแทน: "พล.อ.ชวลิต ยงใจยุทธ" อดีตนายกฯ ถึงแก่อสัญกรรม อายุ 95 ปี
-  ฝากระบบ X หาภาพแทน: อาลัย “พ่อใหญ่จิ๋ว” พล.อ.ชวลิต ยงใจยุทธ ถึงแก่อนิจกรรมอย่างส
-  ฝากระบบ X หาภาพแทน: สิ้นตำนาน 'บิ๊กจิ๋ว' พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ ถึงแก่อสั
-  ฝากระบบ X หาภาพแทน: “สาธิต” ลั่น! ของขวัญก่อนปีใหม่ พี่น้องประชาชนคนไทย ฟ้องศาลท
-  ฝากระบบ X หาภาพแทน: อช.สาละวินแม่ฮ่องสอน ชวนเช็กอิน3จุด ทะเลหมอกบูเดอฉ่า ศาลา100
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.963, 0.165], 'main_face_x': [0.54, 0.76], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.99], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 9}) ‘เชน’ เร่งห้องปลอดฝุ่น ลุยแก้วิกฤตPM2.5 ปูพรมติดตั
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.088, 0.983, 0.165], 'main_face_x': [0.169, 0.456], 'head_cut': False, 'collage': True, 'people_x': [0.106, 0.959], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 6}) เปิดเส้นทางชีวิต ‘บิ๊กจิ๋ว’ พล.อ.ชวลิต ยงใจยุทธ อด
-  ฝากระบบ X หาภาพแทน: เปิดเส้นทางชีวิต ‘บิ๊กจิ๋ว’ พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ คน
-  ฝากระบบ X หาภาพแทน: นราธิวาสเปิดศึกบอลเยาวชน7คน ชิงถ้วย รมว.ศธ. ระดมทุนช่วยเด็ก
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+[!] ดึงข่าวไม่ได้: ข่าวคดีดัง (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B8%E0%B8%A1%20OR%20%E0%B8%A8%E0%B8%B2%E0%B8%A5%20OR%20%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%AA%E0%B9%84%E0%B8%AD%20OR%20%E0%B8%9F%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%20OR%20%E0%B8%97%E0%B8%B8%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ‘เท้ง’ ไม่พุ่ง! ‘พรรคส้ม’ อยากแลนด์สไลด์ ต้องเปลี่ยนหัวหน้า
+  9/10 ปชป.จ่อฟ้องเอาผิด “อนุทิน-รมต.”
+  9/10 ยื่นภาษี 2569 เปิดคู่มือลดหย่อนภาษีประกันสังคม "ม.33 ม.39 ม.40" ได้สิท
+  9/10 โหมประดังทุกทิศทาง! ศึก 9 ทัพระดมตีระบอบสีน้ำเงิน มุ่งเป้า ภท.-เน-หนู-
+  9/10 เท้ง ขอบคุณปชช. โหวตนิด้าโพลหนุนนั่งนายกฯ-เลือกปชน.ที่ 1 พร้อมทำงานหนั
+  ฝากระบบ X หาภาพแทน: ปชป.จ่อฟ้องเอาผิด “อนุทิน-รมต.”
+  ฝากระบบ X หาภาพแทน: ยื่นภาษี 2569 เปิดคู่มือลดหย่อนภาษีประกันสังคม "ม.33 ม.39 ม.
+  ฝากระบบ X หาภาพแทน: โหมประดังทุกทิศทาง! ศึก 9 ทัพระดมตีระบอบสีน้ำเงิน มุ่งเป้า ภ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.73, 0.993, 0.99], 'main_face_x': [0.413, 0.627], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.655, 'bottom_clear': False, 'score': 6}) เท้ง ขอบคุณปชช. โหวตนิด้าโพลหนุนนั่งนายกฯ-เลือกปชน
+  ฝากระบบ X หาภาพแทน: เท้ง ขอบคุณปชช. โหวตนิด้าโพลหนุนนั่งนายกฯ-เลือกปชน.ที่ 1 พร้
+  ฝากระบบ X หาภาพแทน: “ศิริโชค” จี้ “ยศวัฒน์” ชี้แจงเลย ไม่ต้องรอ ป.ป.ช. ปมกู้เงิน
+  ฝากระบบ X หาภาพแทน: สิ้น “บิ๊กจิ๋ว” พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ คนที่ 22 ถึงแก
+  ฝากระบบ X หาภาพแทน: สิ้น “บิ๊กจิ๋ว” พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ คนที่ 22 ปิดตำ
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ฝากระบบ X หาภาพแทน: เปิดตำนาน 'บิ๊กจิ๋ว' ขงเบ้งกองทัพ โซ่ข้อกลาง 'วิกฤตการเมือง'
+  ฝากระบบ X หาภาพแทน: สิ้น “บิ๊กจิ๋ว” พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ วัย 94 ปี
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ไทยโพสต์: ด่วน! สิ้น ‘บิ๊กจิ๋ว’ พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ คนที่ 22
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (text_wrong — ข้อมูลพาดหัวในภาพระบุว่า พล.อ.ชวลิต ยงใจยุทธ ถึงแก่อสัญกรรม ซึ่งเป็นข่าวปลอมหรือข้อมูลที่คลาดเคลื่อนจากความเป็นจริง เนื่องจากท่านยังไม่ได้เสียชีวิต) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[1] ไทยโพสต์: ‘เท้ง’ ไม่พุ่ง! ‘พรรคส้ม’ อยากแลนด์สไลด์ ต้องเปลี่ยนหัวหน้า
+[!] AI ผิดพลาด (Extra data: line 7 column 17 (char 1267))
+  ✓ โพสต์แล้ว id=533904023765526_1028609000317538
 
-[2] เดลินิวส์: ‘บิ๊กจิ๋ว’ พล.อ.ชวลิต ยงใจยุทธ ถึงแก่อสัญกรรมในวัย 95 ปี
-  ✓ โพสต์แล้ว id=533904023765526_1028575166987588
+[2] THE STANDARD: ปิดตำนาน ‘ชวลิต ยงใจยุทธ’ อดีตนายกฯ ‘ขงเบ้งแห่งกองทัพบก’ ถึงแก่อสัญกรรมในวัย 95 ปี
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ตั้งเวลาโพสต์ 08:29
+  ✓ โพสต์แล้ว id=1028609156984189
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 12/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 14/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~23 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-คัดข่าวตามความน่าสนใจ: ผ่าน 40/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Jose Mourinho: “The scoreline doesn’t reflect the difficulty of the ma
-  9/10 TOP 10 PLAYERS: Deportivo La Coruña 0-3 Real Madrid
-  9/10 Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid
-  9/10 "Me duele en el corazón lo de Vinicius"
-  9/10 McCoist Backs Alexander-Arnold Move Away From Real Madrid
-  ฝากระบบ X หาภาพแทน: Jose Mourinho: “The scoreline doesn’t reflect the difficulty
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.47-0.63)
-  ฝากระบบ X หาภาพแทน: Mourinho defends Vini Jr. benching as Mbappé brace lifts Rea
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 6}) "Me duele en el corazón lo de Vinicius"
-  ฝากระบบ X หาภาพแทน: McCoist Backs Alexander-Arnold Move Away From Real Madrid
-  ฝากระบบ X หาภาพแทน: Outdoing Harry Kane and Raphinha: Mbappé continues to make h
-  ฝากระบบ X หาภาพแทน: Mourinho: "I’m very happy with the group and with the player
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.62, 0.7], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.88], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) El 1X1 del Real Madrid ante el Deportivo
+คัดข่าวตามความน่าสนใจ: ผ่าน 53/60 ข่าว (เกณฑ์ 6/10)
+  10/10 Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
+  10/10 ผลบอล ลา กอรุนญ่า 0-3 เรอัล มาดริด: เอ็มบัปเป้เบิ้ลฉลองวันเกิด! ราชันเ
+  9/10 Mourinho explains Vinicius’ benching against Deportivo
+  9/10 Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
+  9/10 Mourinho blames refereeing errors for Real Madrid’s dropped points
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.23-0.41)
+  ฝากระบบ X หาภาพแทน: ผลบอล ลา กอรุนญ่า 0-3 เรอัล มาดริด: เอ็มบัปเป้เบิ้ลฉลองวันเก
+  ฝากระบบ X หาภาพแทน: Mourinho explains Vinicius’ benching against Deportivo
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.47)
+  ฝากระบบ X หาภาพแทน: Mourinho blames refereeing errors for Real Madrid’s dropped 
+  ฝากระบบ X หาภาพแทน: Mourinho: “There was a hidden hand in the defeats against Be
+  ฝากระบบ X หาภาพแทน: José Mourinho admits Real Madrid star ‘saved’ his team vs De
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 8}) "Me duele en el corazón lo de Vinicius"
+  ฝากระบบ X หาภาพแทน: "Me duele en el corazón lo de Vinicius"
+  ฝากระบบ X หาภาพแทน: LaLiga: It hurts me when I bench Vinicius Jr - Mourinho
+  ฝากระบบ X หาภาพแทน: José Mourinho confirms exactly why Vinícius Jr. has been ben
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.04, 0.62], 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.85], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) Mourinho denuncia una "mano negra"
+  ฝากระบบ X หาภาพแทน: Mourinho denuncia una "mano negra"
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.14-0.46)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.98], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 6}) Mou: "Hubo mano negra en las derrotas ante Betis y
+  ฝากระบบ X หาภาพแทน: Mou: "Hubo mano negra en las derrotas ante Betis y Atleti"
+  ฝากระบบ X หาภาพแทน: Mourinho explains why Vinicius is not regular starter: 'It h
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.44-0.57)
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.89], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Vinicius manda a llorar a la afición del Dépor y '
-  ฝากระบบ X หาภาพแทน: Vinicius manda a llorar a la afición del Dépor y 'Mou' lo ma
-  ฝากระบบ X หาภาพแทน: Mourinho's tactical setup for Deportivo confirmed – big star
-  ฝากระบบ X หาภาพแทน: Mourinho Benches Vinicius for Real Madrid vs Deportivo
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.49)
-  ฝากระบบ X หาภาพแทน: Why isn’t Vinicius playing for Real Madrid against Deportivo
-  ฝากระบบ X หาภาพแทน: Mourinho's decision: Will Vinicius start against Deportivo?
-  ฝากระบบ X หาภาพแทน: ผลบอล เรอัลมาดริด บุกอัด ลา คอรุนญ่า ตามจ่าฝูงห่างๆ ศึกลาลีก
-  ฝากระบบ X หาภาพแทน: Jose Mourinho makes Vinicius Jr claim after Arsenal transfer
-  ฝากระบบ X หาภาพแทน: Mourinho cites “black hand” against Atlético and Betis
-  ฝากระบบ X หาภาพแทน: ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด บุกถล่ม อา กอรุ
-  ฝากระบบ X หาภาพแทน: Deportivo de A Coruña vs Real Madrid Box Score - December 20
-  ฝากระบบ X หาภาพแทน: Vinicius involved in heated staff confrontation as Mourinho 
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.78, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.98], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 9}) Deportivo de la Coruña 0-3 Real Madrid: resumen, g
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.23-0.43)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.60-0.74)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.04, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.89], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) Mourinho denuncia una "mano negra"
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.22-0.46)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.59)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.89], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) Mbappé, de penalti, adelanta al Real Madrid en Ria
+  ฝากระบบ X หาภาพแทน: Mbappé, de penalti, adelanta al Real Madrid en Riazor
   ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 40 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 3 (สำรอง 2)
+ข่าวใหม่ 53 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 2)
 
-[1] Managing Madrid: TOP 10 PLAYERS: Deportivo La Coruña 0-3 Real Madrid
+[1] Managing Madrid: Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ โพสต์แล้ว id=498481313357999_122213713574769030
-
-[2] Mundo Deportivo: Vinicius, al banquillo del Real Madrid en Riazor
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ข้าม: editorial recovery gate (duplicate)
-
-[3] AS: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (text_wrong — พบอักษรผิดพลาดในคำว่า บุกสחบ (มีตัวสี่เหลี่ยมผิดพลาด/ตกหล่น)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[4] Mundo Deportivo: Leo Román: "Jugamos contra el Real Madrid, sabemos del talento individual"
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 07:31
-  ✓ โพสต์แล้ว id=122213713940769030
-
-[5] Marca: El Madrid hizo lo que tenía que hacer
-  ข้าม: editorial recovery gate (duplicate)
+  ข้าม: editorial recovery gate (gate unavailable)

@@ -1137,20 +1137,17 @@
 "498481313357999|https://www.managingmadrid.com/?p=116933",
 "498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265449/leo-roman-jugamos-real-madrid-talento-individual.html",
 "533904023765526|https://www.thaipost.net/?p=1132099",
-"533904023765526|https://thestandard.co/?p=1290805"
+"533904023765526|https://thestandard.co/?p=1290805",
+"533904023765526|https://thestandard.co/?p=1290842"
 ],
 "daily": {
 "2026-12-21": {
 "498481313357999": 5,
-"533904023765526": 3
+"533904023765526": 4
 }
 },
 "stories": {
 "533904023765526": {
-"suchart-factory-inspection": {
-"ts": 1797686353.0222142,
-"title": "สุชาติสั่งห้ามแผ่ว! ฉก.ควบคุมมลพิษ ชุดที่ 2 ลุยตรวจโรงงานรีไซเคิลปราจีนบุรี พบจัดการกากอุตสาหกรรมไม่"
-},
 "watchara-parliament-wood-scandal": {
 "ts": 1797725928.5467908,
 "title": "“เสือเหลือง” 9 ตัวต้านไม่ไหวโดน “ไลป์ซิก” ทุบดิ้น"

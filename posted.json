@@ -1150,12 +1150,14 @@
 "498481313357999|https://www.marca.com/radio/2026/12/21/explicacion-metodo-mourinho-funciona-toca.html",
 "533904023765526|https://www.dailynews.co.th/?post_type=news&p=6454779",
 "533904023765526|https://www.khaosod.co.th/?p=10509269",
-"498481313357999|https://www.marca.com/radio/2026/12/21/david-sanchez-mourinho-lider-hay-equipo-entrenador-estan-haciendo-infinitamente-mejor.html"
+"498481313357999|https://www.marca.com/radio/2026/12/21/david-sanchez-mourinho-lider-hay-equipo-entrenador-estan-haciendo-infinitamente-mejor.html",
+"533904023765526|https://www.khaosod.co.th/?p=10509320",
+"498481313357999|https://www.marca.com/futbol/real-madrid/opinion/2026/12/21/resultado-partido.html"
 ],
 "daily": {
 "2026-12-21": {
-"498481313357999": 9,
-"533904023765526": 12
+"498481313357999": 10,
+"533904023765526": 13
 }
 },
 "stories": {
@@ -1182,10 +1184,6 @@
 }
 },
 "498481313357999": {
-"trent-bayern-munich-january": {
-"ts": 1797725977.0926292,
-"title": "Trent Alexander-Arnold: Bayern Munich reach decision on signing Real Madrid flop in January"
-},
 "endrick-exit-milan": {
 "ts": 1797765741.6116993,
 "title": "Lío Endrick en el Real Madrid: \"Tiene todo el derecho\""

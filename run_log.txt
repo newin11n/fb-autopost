@@ -2,67 +2,133 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 5/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 6/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยโพสต์ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read timeout=20))
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘อนุทิน’ ชี้ แนวทาง ‘ปธ.ศาลฎีกา’ ช่วยรัฐบาลสุจริต สวน พวกแซะหยุดนั่งเท
-  9/10 ศาลนัด 10 มี.ค.70 รับฟ้อง ‘แสวง-อนุทิน-เนวิน’ กับพวกรวม 19 คนฮั้ว สว.ห
-  9/10 เริ่มโรยเกลือ! 22 ธ.ค. 'ไอซ์' หอบหลักฐานชง ป.ป.ช.สอบ TH-AI Passport
-  9/10 ‘จุลพันธ์’ ยันสอบปม Skyy9 ไม่ล่าช้า ตั้งกรรมการชุดใหม่แทนปลัดยุติธรรม-
-  9/10 ‘คลัง’ หนุนรีดภาษีส่งออกเศษโลหะ50% ยันเพื่อสกัดขบวนการนำเข้าขยะอิเล็กท
-  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ ชี้ แนวทาง ‘ปธ.ศาลฎีกา’ ช่วยรัฐบาลสุจริต สวน พวกแซะ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.106, 0.985, 0.197], 'main_face_x': [0.297, 0.514], 'head_cut': False, 'collage': False, 'people_x': [0.294, 0.854], 'face_bottom': 0.435, 'bottom_clear': True, 'score': 7}) ศาลนัด 10 มี.ค.70 รับฟ้อง ‘แสวง-อนุทิน-เนวิน’ กับพ
+คัดข่าวตามความน่าสนใจ: ผ่าน 23/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ชัชชาติ ชู 6 มาตรการดูแลเด็ก ยกระดับ 437 โรงเรียน กทม. ป้องกันก่อนเกิด
+  9/10 'สว.นันทนา’ ค้านแก้ ‘กม.บัตรทอง’ สุดเหี้ยม เปิดทางร่วมจ่ายเพิ่มจากสิทธ
+  9/10 ศาลภาษีอากรกลางเดินหน้าสืบพยาน คดี “ทักษิณ” ฟ้องกรมสรรพากร เพิกถอนคำสั
+  9/10 ศาล นัดมิ.ย. สืบพยานคดี ‘ทักษิณ’ ฟ้องกรมสรรพากร ถอนคำสั่งชำระหนี้ภาษีข
+  9/10 สระแก้ววิกฤตขยะพิษ แหล่งน้ำแดง ชาวบ้านย้ายหนีกลิ่นเหม็น| เที่ยงทันข่าว
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.41, 0.99, 0.14], 'main_face_x': [0.6, 0.82], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 4}) ชัชชาติ ชู 6 มาตรการดูแลเด็ก ยกระดับ 437 โรงเรียน 
+  ฝากระบบ X หาภาพแทน: ชัชชาติ ชู 6 มาตรการดูแลเด็ก ยกระดับ 437 โรงเรียน กทม. ป้องก
+  ฝากระบบ X หาภาพแทน: 'สว.นันทนา’ ค้านแก้ ‘กม.บัตรทอง’ สุดเหี้ยม เปิดทางร่วมจ่ายเพ
+  ฝากระบบ X หาภาพแทน: ศาลภาษีอากรกลางเดินหน้าสืบพยาน คดี “ทักษิณ” ฟ้องกรมสรรพากร เ
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ฝากระบบ X หาภาพแทน: สระแก้ววิกฤตขยะพิษ แหล่งน้ำแดง ชาวบ้านย้ายหนีกลิ่นเหม็น| เที
+  ฝากระบบ X หาภาพแทน: แจกเงินทะลุ 1.4 หมื่นล้าน วันนี้โอนเงินเยียวยาชาวกรุงเทพฯ-13
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.849, 0.37, 0.978, 0.138], 'main_face_x': [0.301, 0.648], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.771], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 6}) ภราดร รับโพล ภท. หล่นที่ 4 เป็นกระจกสะท้อนงาน พร้อ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [340, 615], 'head_cut': False, 'collage': False, 'people_x': [160, 900], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 8}) ภราดร รับโพล ภท. หล่นที่ 4 เป็นกระจกสะท้อนงาน พร้อ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.41, 0.96, 0.6, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [[0.05, 0.95]], 'face_bottom': 0.46, 'bottom_clear': True, 'score': 6}) ภราดร รับโพล ภท. หล่นที่ 4 เป็นกระจกสะท้อนงาน พร้อ
+  ฝากระบบ X หาภาพแทน: ภราดร รับโพล ภท. หล่นที่ 4 เป็นกระจกสะท้อนงาน พร้อมปรับแก้-ด
+  ฝากระบบ X หาภาพแทน: "กัน จอมพลัง" ยื่นเอกสารเพิ่มเติมให้ DSI ทนายมั่นใจชี้แจงเส้
+  ฝากระบบ X หาภาพแทน: “ภราดร” น้อมรับผลโพล หลัง “ภูมิใจไทย” ได้อันดับ 4 เปรียบเสีย
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.804, 0.038, 0.963, 0.169], 'main_face_x': [0.306, 0.601], 'head_cut': False, 'collage': False, 'people_x': [0.188, 0.875], 'face_bottom': 0.835, 'bottom_clear': False, 'score': 6}) ภราดร ชี้ คะแนนนิยม ภท. หล่นฮวบ สะท้อนผลงานรัฐบาล 
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: ราชกิจจานุเบกษา ประกาศขึ้นทางด่วนฟรีปีใหม่ 2570 มีเส้นทางไหน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.35, 0.985, 0.55], 'main_face_x': [0.34, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': False, 'score': 6}) ภราดร ไม่ทราบ สัมมนาพรรค 14-15 ม.ค.70 คุยเรื่องปรั
+  ฝากระบบ X หาภาพแทน: ภราดร ไม่ทราบ สัมมนาพรรค 14-15 ม.ค.70 คุยเรื่องปรับครม.-จัดท
+  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” บุกยื่นหนังสือ DSI ยันพร้อมพิสูจน์ความจริง หลั
+  ฝากระบบ X หาภาพแทน: ‘วัส’ ชำแหละข้อเสนอ ‘ทักษิณ’ ปฏิรูปยุติธรรมต้องเชื่อมทั้งระบ
+  ฝากระบบ X หาภาพแทน: ค้านเปลี่ยนสีผังเมือง จ.ราชบุรี เอื้อประโยชน์ DATA CENTER I 
+  ฝากระบบ X หาภาพแทน: "ปกรณ์" โต้พบประธานศาลฎีกา ไม่แทรกแซงตุลาการ ชี้ 3 อำนาจต้อง
+  ฝากระบบ X หาภาพแทน: สว.สีน้ำเงินแตกคอ!? เปิดศึกชิงเก้าอี้ ปธ.กมธ.กฎหมายฯ| เที่ยง
+  ฝากระบบ X หาภาพแทน: มาดามกิ๊ก ขอเลื่อนพบพนักงานสอบสวนเป็นพรุ่งนี้ อ้างถูก DSI รี
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.41, 0.963, 0.119], 'main_face_x': [0.107, 0.499], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 8}) กัน จอมพลัง ทนายเพชร ยื่นหนังสือ DSI ชุดใหม่ แจงทุ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.99], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 8}) กัน จอมพลัง ทนายเพชร ยื่นหนังสือ DSI ชุดใหม่ แจงทุ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: เริ่มโรยเกลือ! 22 ธ.ค. 'ไอซ์' หอบหลักฐานชง ป.ป.ช.สอบ TH-AI P
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘จุลพันธ์’ ยันสอบปม Skyy9 ไม่ล่าช้า ตั้งกรรมการชุดใหม่แทนปลั
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘คลัง’ หนุนรีดภาษีส่งออกเศษโลหะ50% ยันเพื่อสกัดขบวนการนำเข้า
-  ฝากระบบ X หาภาพแทน: 'เอกนิติ' หนุน 'ศุลกากร' เก็บภาษีส่งออกโลหะ สกัดไทยเป็นฐานฟอ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: เปิดข้อมูลกรมแผนที่ทหาร โต้ 5 ข้อ รั้วชายแดนไทย-กัมพูชา ปมเส
-  ฝากระบบ X หาภาพแทน: ทาสแมวสูญ 5.6 ล้าน บล็อกเงินทัน 9 แสน จับ 6 มิจฯหลอกลงทุนทำก
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: 🔴 LIVE คะแนน ‘หนู’ ดิ่ง | ห้องข่าวไทยโพสต์
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: มงคลกิตติ์ ยื่นผู้ตรวจฯ ส่งศาล รธน.ชี้ขาดปม กกต.จัดเลือกตั้ง
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘จุลพันธ์’ เผยแรงงานไทยถูกหลอกไปรัสเซีย เสียชีวิต 2 ราย จับน
+  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] เดลินิวส์: ศาลนัด 10 มี.ค.70 รับฟ้อง ‘แสวง-อนุทิน-เนวิน’ กับพวกรวม 19 คนฮั้ว สว.หรือไม่
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+[1] ข่าวสด: ศาล นัดมิ.ย. สืบพยานคดี ‘ทักษิณ’ ฟ้องกรมสรรพากร ถอนคำสั่งชำระหนี้ภาษีขายหุ้นชิน
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ โพสต์แล้ว id=533904023765526_1028879010290537
+
+[2] ข่าวสด: ภราดร ชี้ คะแนนนิยม ภท. หล่นฮวบ สะท้อนผลงานรัฐบาล ยัน พร้อมปรับแก้
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[3] มติชน: กัน จอมพลัง ทนายเพชร ยื่นหนังสือ DSI ชุดใหม่ แจงทุกประเด็น ยันเส้นเงิน97% ช่วยประชาชน
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวอื่นๆ บนไมโครโฟน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 16/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~38 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+คัดข่าวตามความน่าสนใจ: ผ่าน 47/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Pablo Villa se rinde a Mbappé: "Hemos llegado a un punto en el que esp
+  9/10 Mourinho Calls Vinicius Benching 'Extraordinarily Difficult' After Rea
+  9/10 Mbappé scores twice and Courtois makes seven saves as Real Madrid win 
+  9/10 เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด สกอร์ 0-3
+  9/10 Jose Mourinho labels Vinicius Junior benching as 'heartbreaking' in Re
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.17-0.26)
+  ฝากระบบ X หาภาพแทน: Mourinho Calls Vinicius Benching 'Extraordinarily Difficult'
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) Mbappé scores twice and Courtois makes seven saves
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) Mbappé scores twice and Courtois makes seven saves
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.51, 0.54], 'face_bottom': 0.5, 'bottom_clear': True, 'score': 8}) Mbappé scores twice and Courtois makes seven saves
+  ฝากระบบ X หาภาพแทน: Mbappé scores twice and Courtois makes seven saves as Real M
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด สกอร์ 0-3
+  ฝากระบบ X หาภาพแทน: Jose Mourinho labels Vinicius Junior benching as 'heartbreak
+  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/primera/deportivo-de-)
+  ฝากระบบ X หาภาพแทน: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y res
+  ฝากระบบ X หาภาพแทน: Jose Mourinho explains Vinicius decision and reflects on Rea
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Sends Clear Message To Vinicius Junior After B
+  ฝากระบบ X หาภาพแทน: Real Madrid coach Jose Mourinho responds after Vinicius Juni
+  ฝากระบบ X หาภาพแทน: Vinicius Junior: José Mourinho explains real reason behind h
+  ฝากระบบ X หาภาพแทน: Mourinho on Vinícius Júnior's new role at Real Madrid
+  ฝากระบบ X หาภาพแทน: LaLiga: They're doing great job - Mourinho singles out two R
+  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
+  ฝากระบบ X หาภาพแทน: LaLiga: Real reason I'm benching Vinicius Jr - Mourinho open
+  ฝากระบบ X หาภาพแทน: Jose Mourinho: Benching Vinicius Junior 'Hurts My Heart'
+  ฝากระบบ X หาภาพแทน: Mourinho causes controversy because of Vinicius: "The decisi
+  ฝากระบบ X หาภาพแทน: "เอ็มบัปเป้" เหมาเบิ้ล "เบลลิงแฮม" ปิดกล่อง เรอัล มาดริด บุก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.24-0.41)
+  ฝากระบบ X หาภาพแทน: Mbappe scores twice on his 28th birthday, but Mourinho says 
+  ฝากระบบ X หาภาพแทน: Mourinho Admits It Hurts to Leave Vinícius on the Bench
+  ฝากระบบ X หาภาพแทน: Mourinho defends Vini Jr. benching as Mbappé brace lifts Rea
+  ฝากระบบ X หาภาพแทน: Jose Mourinho explains why he benched Vinicius Jr. amidst Ya
+  ฝากระบบ X หาภาพแทน: José Mourinho admits Real Madrid star ‘saved’ his team vs De
+  ฝากระบบ X หาภาพแทน: 'Oh my God': Mourinho gives honest assessment of Real Madrid
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 6}) "Me duele en el corazón lo de Vinicius"
+  ฝากระบบ X หาภาพแทน: "Me duele en el corazón lo de Vinicius"
+  ฝากระบบ X หาภาพแทน: LaLiga: It hurts me when I bench Vinicius Jr - Mourinho
+  ฝากระบบ X หาภาพแทน: Outdoing Harry Kane and Raphinha: Mbappé continues to make h
+  ฝากระบบ X หาภาพแทน: 'They put in exceptional performance': Mourinho praises four
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด จับตาแข้งตัวตัดสินเกม
+  ฝากระบบ X หาภาพแทน: Deportivo manager reacts to Mourinho's changes and questions
+  ฝากระบบ X หาภาพแทน: LaLiga: Dark forces behind Real Madrid's defeats to Atletico
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด ทำไมสกอร์ 0-3 ถึงหลอกตา
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.18, 'bottom_clear': True, 'score': 7}) Valdano revisa el nuevo "estatus" de Vinicus en el
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.86], 'face_bottom': 0.16, 'bottom_clear': True, 'score': 6}) Valdano revisa el nuevo "estatus" de Vinicus en el
+  ฝากระบบ X หาภาพแทน: Valdano revisa el nuevo "estatus" de Vinicus en el Madrid y 
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.78)
+  ฝากระบบ X หาภาพแทน: เช็กที่นี่! สรุปผลบอล 3 ลีก "อาร์เซนอล" เฉือน "แมนยู" 3-2 "เ
+  ฝากระบบ X หาภาพแทน: Mourinho backtracks when asked about 'dark hand' in Real Mad
+  ฝากระบบ X หาภาพแทน: Mourinho blames refereeing errors for Real Madrid’s dropped 
+  ฝากระบบ X หาภาพแทน: Jose Mourinho: “The scoreline doesn’t reflect the difficulty
+  ฝากระบบ X หาภาพแทน: ผลบอล เรอัลมาดริด บุกอัด ลา คอรุนญ่า ตามจ่าฝูงห่างๆ ศึกลาลีก
+  ฝากระบบ X หาภาพแทน: Mourinho cites “black hand” against Atlético and Betis
+  ฝากระบบ X หาภาพแทน: ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด บุกถล่ม อา กอรุ
+  ฝากระบบ X หาภาพแทน: Deportivo de A Coruña vs Real Madrid Box Score - December 20
+  ฝากระบบ X หาภาพแทน: Mourinho: “There was a hidden hand in the defeats against Be
+  ฝากระบบ X หาภาพแทน: Mourinho blames VAR and 'hidden hand' for Real Madrid's drop
+  ฝากระบบ X หาภาพแทน: Jose Mourinho delivers clear Vinicius Jr verdict amid Arsena
+  ฝากระบบ X หาภาพแทน: Jose Mourinho makes Vinicius Jr claim after Arsenal transfer
+  ฝากระบบ X หาภาพแทน: Can Jose Mourinho's Man-Management end in SILVERWARE for Rea
+ข่าวใหม่ 47 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+
+[1] Marca: Pablo Villa se rinde a Mbappé: "Hemos llegado a un punto en el que esperamos el gol antes de que se produzca"
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (duplicate)
+
+[2] Managing Madrid: Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
+  ข้าม: editorial recovery gate (duplicate)
+
+[3] Marca: Más resultado que partido
+  ข้าม: editorial recovery gate (duplicate)

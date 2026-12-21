@@ -2,97 +2,118 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 5/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 6/10)
-  9/10 สิ้นตำนาน “บิ๊กจิ๋ว” พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ ถึงแก่อสัญกรรมในวัย
-  9/10 เช้านี้หายใจโล่งค่าฝุ่นกรุงเทพฯ ไม่เกินมาตรฐานทุกพื้นที่ มีลมแรงช่วยเพ
-  8/10 สะเทือน! ดีเอสไอสั่งล้างไพ่ เปลี่ยนทีมสอบ "กันจอมพลัง" ยกชุด | 21 ธ.ค.
-  8/10 อธิบดีบัญชีกลาง แจงรื้อใหญ่เบิกจ่ายยา ขรก. เริ่ม 1 มี.ค. หนุน รพ.ช่วยเ
-  8/10 หลานสาวเล่านาทีสุดท้าย ‘บิ๊กจิ๋ว’ ครอบครัวยงใจยุทธ เคียงข้างตลอด ก่อนจ
-  ฝากระบบ X หาภาพแทน: สิ้นตำนาน “บิ๊กจิ๋ว” พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ ถึงแก่อสั
-  ฝากระบบ X หาภาพแทน: เช้านี้หายใจโล่งค่าฝุ่นกรุงเทพฯ ไม่เกินมาตรฐานทุกพื้นที่ มีล
-  ฝากระบบ X หาภาพแทน: สะเทือน! ดีเอสไอสั่งล้างไพ่ เปลี่ยนทีมสอบ "กันจอมพลัง" ยกชุด
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.908, 97, 981, 155], 'main_face_x': [0.36, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.72], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) อธิบดีบัญชีกลาง แจงรื้อใหญ่เบิกจ่ายยา ขรก. เริ่ม 1
-  ฝากระบบ X หาภาพแทน: อธิบดีบัญชีกลาง แจงรื้อใหญ่เบิกจ่ายยา ขรก. เริ่ม 1 มี.ค. หนุ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.99, 0.134], 'main_face_x': [0.55, 0.93], 'head_cut': False, 'collage': True, 'people_x': [0.01, 0.97], 'face_bottom': 0.63, 'bottom_clear': False, 'score': 5}) หลานสาวเล่านาทีสุดท้าย ‘บิ๊กจิ๋ว’ ครอบครัวยงใจยุทธ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [[0.02, 0.05, 0.16, 0.12], [0.82, 0.07, 0.96, 0.2]], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.32, 0.59], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ปี 2570 ยิ่งร้อน ยิ่งจน? เปิดภาพเศรษฐกิจไทยใต้เงา 
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
+  9/10 หวาดเสียว! ศึก 9 ทัพ โหมกระหน่ำตี ‘ระบอบสีน้ำเงิน’
+  9/10 ลุยสกัดไฟป่า-ลดPM2.5 ‘ทส.’ เปิดวอร์รูมเคาะประตูบ้าน รณรงค์งดเผาป่า สร้
+  9/10 'ทักษิณ' ลั่นแก่แล้ว ไม่หวนเล่นการเมือง พ้อทนทุกข์ทรมาน 20 ปี คนปฏิวัต
+  9/10 ฝุ่น PM2.5 กทม. เช้านี้อยู่ในเกณฑ์ดี ค่าเฉลี่ย 22.6 มคก./ลบ.ม. ยานนาวา
+  9/10 DSI เตรียมเปิดปฏิบัติการ! หลังพบพิรุธโยกย้าย-แปรสภาพทรัพย์สินคดีมูลนิธ
+  ฝากระบบ X หาภาพแทน: 'ทักษิณ' ลั่นแก่แล้ว ไม่หวนเล่นการเมือง พ้อทนทุกข์ทรมาน 20 ป
+  ฝากระบบ X หาภาพแทน: ฝุ่น PM2.5 กทม. เช้านี้อยู่ในเกณฑ์ดี ค่าเฉลี่ย 22.6 มคก./ลบ.
+  ฝากระบบ X หาภาพแทน: DSI เตรียมเปิดปฏิบัติการ! หลังพบพิรุธโยกย้าย-แปรสภาพทรัพย์สิ
+  ฝากระบบ X หาภาพแทน: อาลัย 'พล.อ.ชวลิต ยงใจยุทธ' ถึงแก่อสัญกรรมแล้ว ในวัย 95 ปี
+  ฝากระบบ X หาภาพแทน: ช่วยเหยื่อค้ามนุษย์ ชาวบังกลาเทศ-โรฮิงญา 254 ราย ในค่ายกักกั
+  ฝากระบบ X หาภาพแทน: นายกฯ อนุทิน โพสต์อาลัย "พล.อ.ชวลิต" ถึงแก่อสัญกรรม
+  [!] อ่านหน้าข่าวไม่ได้ (Exceeded 30 redirects.)
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ล่าสุด DSI จ่อตั้งทีมสอบสวนคดีพิเศษ มูลนิธิกันจอมพลัง ช่วยสู
-  ฝากระบบ X หาภาพแทน: สบอ.16 สาขาแม่สะเรียง สั่งเร่งสอบทุจริต เงินตอบแทนไฟป่า ถูกอ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.85, 0.985, 0.985], 'main_face_x': [0.115, 0.222], 'head_cut': False, 'collage': False, 'people_x': [0.111, 0.461], 'face_bottom': 0.322, 'bottom_clear': True, 'score': 6}) สั่งย้ายด่วน! ‘ตฤณ’ เจ้าหน้าที่ DSI ปมเอี่ยวเรียกเ
-  ฝากระบบ X หาภาพแทน: สั่งย้ายด่วน! ‘ตฤณ’ เจ้าหน้าที่ DSI ปมเอี่ยวเรียกเงิน 2 ล้าน
-  ฝากระบบ X หาภาพแทน: ‘จักรภพ’ ยก ‘บิ๊กจิ๋ว’ นักประชาธิปไตย ลาออกจากตำแหน่งมีอำนาจ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.42, 0.03, 0.15, 0.13], 'main_face_x': [0.33, 0.59], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.98], 'face_bottom': 0.65, 'bottom_clear': False, 'score': 8}) 12 เดือน 24 โควท ย้อนคำพูดแห่งปี 2569 จากวันที่เป็
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.792, 0.865, 0.95, 0.941], 'main_face_x': [0.511, 0.781], 'head_cut': False, 'collage': False, 'people_x': [0.419, 0.963], 'face_bottom': 0.435, 'bottom_clear': True, 'score': 6}) 12 เดือน 24 โควท ย้อนคำพูดแห่งปี 2569 จากวันที่เป็
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.812, 0.887, 0.947, 0.923], 'main_face_x': [0.428, 0.835], 'head_cut': False, 'collage': False, 'people_x': [0.383, 1.0], 'face_bottom': 0.403, 'bottom_clear': True, 'score': 6}) 12 เดือน 24 โควท ย้อนคำพูดแห่งปี 2569 จากวันที่เป็
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.792, 0.875, 0.95, 0.916], 'main_face_x': [0.603, 0.884], 'head_cut': False, 'collage': False, 'people_x': [0.419, 0.998], 'face_bottom': 0.457, 'bottom_clear': True, 'score': 6}) 12 เดือน 24 โควท ย้อนคำพูดแห่งปี 2569 จากวันที่เป็
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [795, 796, 922, 946], 'main_face_x': [0.52, 0.82], 'head_cut': False, 'collage': False, 'people_x': [0.38, 0.99], 'face_bottom': 0.43, 'bottom_clear': True, 'score': 8}) 12 เดือน 24 โควท ย้อนคำพูดแห่งปี 2569 จากวันที่เป็
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.796, 0.871, 0.941, 0.947], 'main_face_x': [0.627, 0.873], 'head_cut': False, 'collage': False, 'people_x': [0.366, 1.0], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 8}) 12 เดือน 24 โควท ย้อนคำพูดแห่งปี 2569 จากวันที่เป็
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.792, 0.887, 0.947, 0.923], 'main_face_x': [0.569, 0.916], 'head_cut': False, 'collage': False, 'people_x': [0.412, 1.0], 'face_bottom': 0.493, 'bottom_clear': True, 'score': 8}) 12 เดือน 24 โควท ย้อนคำพูดแห่งปี 2569 จากวันที่เป็
-  ฝากระบบ X หาภาพแทน: 12 เดือน 24 โควท ย้อนคำพูดแห่งปี 2569 จากวันที่เป็นข่าว สู่ส
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: “ดิเรกฤทธิ์” ตั้งคำถามคดีทุจริต หลักฐานสาวถึงผู้สั่งการหรือไ
+  ฝากระบบ X หาภาพแทน: เปิดประวัติ "บิ๊กจิ๋ว" พล.อ.ชวลิต ยงใจยุทธ จากขงเบ้ง ทบ. สู่
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.99, 0.155], 'main_face_x': [0.803, 0.999], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.362, 'bottom_clear': True, 'score': 3}) ท่องเที่ยวไทยหืดขึ้นคอ รัฐกดคันเร่งรีดค่าเหยียบแผ่
+  ฝากระบบ X หาภาพแทน: ท่องเที่ยวไทยหืดขึ้นคอ รัฐกดคันเร่งรีดค่าเหยียบแผ่นดิน ซ้ำแผ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.868, 0.041, 0.99, 0.169], 'main_face_x': [0.589, 0.748], 'head_cut': False, 'collage': False, 'people_x': [0.395, 0.852], 'face_bottom': 0.362, 'bottom_clear': True, 'score': 8}) หลานสาว “บิ๊กจิ๋ว” โพสต์ภาพสุดท้าย บอกลาปู่ผู้เลี้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [165, 950], 'face_bottom': 0.435, 'bottom_clear': True, 'score': 6}) หลานสาว “บิ๊กจิ๋ว” โพสต์ภาพสุดท้าย บอกลาปู่ผู้เลี้
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.855, 0.039, 0.963, 0.098], 'main_face_x': [0.169, 0.413], 'head_cut': False, 'collage': False, 'people_x': [0.057, 0.965], 'face_bottom': 0.457, 'bottom_clear': True, 'score': 6}) หลานสาว “บิ๊กจิ๋ว” โพสต์ภาพสุดท้าย บอกลาปู่ผู้เลี้
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.024, 0.985, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.071, 0.999], 'face_bottom': 0.323, 'bottom_clear': True, 'score': 3}) หลานสาว “บิ๊กจิ๋ว” โพสต์ภาพสุดท้าย บอกลาปู่ผู้เลี้
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [[0.916, 0.024, 0.992, 0.081]], 'main_face_x': [0.718, 0.947], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.941, 'bottom_clear': False, 'score': 6}) หลานสาว “บิ๊กจิ๋ว” โพสต์ภาพสุดท้าย บอกลาปู่ผู้เลี้
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: หลานสาว “บิ๊กจิ๋ว” โพสต์ภาพสุดท้าย บอกลาปู่ผู้เลี้ยงดูเสมือน
+  ฝากระบบ X หาภาพแทน: สุดซึ้ง! หลานสาว “บิ๊กจิ๋ว” โพสต์อาลัยปู่ เผยความทรงจำครั้งส
+  ฝากระบบ X หาภาพแทน: ออกหมายจับล่า 3 คนไทย เอี่ยวค้ามนุษย์ ทิ้งเกาะ | เนชั่นทั่วไ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.91, 0.7, 0.98, 0.19], 'main_face_x': [0.43, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.82], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 9}) แนวร่วมแห่งชาติถอนรัฐมนตรีพ้นรัฐบาลอันวาร์ เพิ่มคว
+  ฝากระบบ X หาภาพแทน: แนวร่วมแห่งชาติถอนรัฐมนตรีพ้นรัฐบาลอันวาร์ เพิ่มความเสี่ยงยุ
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] มติชน: หลานสาวเล่านาทีสุดท้าย ‘บิ๊กจิ๋ว’ ครอบครัวยงใจยุทธ เคียงข้างตลอด ก่อนจากไปอย่างสงบ
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+[1] ไทยโพสต์: หวาดเสียว! ศึก 9 ทัพ โหมกระหน่ำตี ‘ระบอบสีน้ำเงิน’
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ข้าม: editorial recovery gate (stale)
+
+[2] ไทยโพสต์: ลุยสกัดไฟป่า-ลดPM2.5 ‘ทส.’ เปิดวอร์รูมเคาะประตูบ้าน รณรงค์งดเผาป่า สร้างเครือข่ายเฝ้าระวัง
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
   ข้าม: editorial recovery gate (duplicate)
 
-[2] THE STANDARD: ปี 2570 ยิ่งร้อน ยิ่งจน? เปิดภาพเศรษฐกิจไทยใต้เงา ‘Godzilla El Niño’ เมื่ออาหารแพงขึ้น แต่คนปลูกอาจจนลง
-  ✓ โพสต์แล้ว id=533904023765526_1028647133647058
+[3] มติชน: วัส ถอดรหัส ทักษิณ ชงปฏิรูปกระบวนการยุติธรรม ชี้หัวใจสำคัญ อิสระในการใช้อำนาจ-รับผิดชอบร่วมกัน
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ข้าม: editorial recovery gate (no usable original source text)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 14/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 15/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~28 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Leyendas (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Mirror (403 Client Error: Forbidden for url: https://www.mirror.co.uk/sport/football/?service=rss)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-คัดข่าวตามความน่าสนใจ: ผ่าน 50/60 ข่าว (เกณฑ์ 6/10)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+คัดข่าวตามความน่าสนใจ: ผ่าน 45/60 ข่าว (เกณฑ์ 6/10)
   10/10 "เอ็มบัปเป้" เหมาเบิ้ล "เบลลิงแฮม" ปิดกล่อง เรอัล มาดริด บุกถล่ม ลา กอ
-  10/10 CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga
-  10/10 Mourinho makes surprise call in Real Madrid line-up to face Deportivo 
-  10/10 Deportivo de A Coruna vs Real Madrid Confirmed Lineups
-  9/10 เช็กที่นี่! สรุปผลบอล 3 ลีก "อาร์เซนอล" เฉือน "แมนยู" 3-2 "เรอัล มาดริ
-  ฝากระบบ X หาภาพแทน: "เอ็มบัปเป้" เหมาเบิ้ล "เบลลิงแฮม" ปิดกล่อง เรอัล มาดริด บุก
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) CONFIRMED lineups: Deportivo vs Real Madrid, 2026 
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) CONFIRMED lineups: Deportivo vs Real Madrid, 2026 
-  ฝากระบบ X หาภาพแทน: CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga
-  ฝากระบบ X หาภาพแทน: Mourinho makes surprise call in Real Madrid line-up to face 
-  ฝากระบบ X หาภาพแทน: Deportivo de A Coruna vs Real Madrid Confirmed Lineups
+  10/10 Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
+  10/10 ผลบอล ลา กอรุนญ่า 0-3 เรอัล มาดริด: เอ็มบัปเป้เบิ้ลฉลองวันเกิด! ราชันเ
+  9/10 Jose Mourinho: Benching Vinicius Junior 'Hurts My Heart'
+  9/10 Mourinho explains Vinicius’ bench role in 3-0 win over Deportivo
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Sea
+  ฝากระบบ X หาภาพแทน: ผลบอล ลา กอรุนญ่า 0-3 เรอัล มาดริด: เอ็มบัปเป้เบิ้ลฉลองวันเก
+  ฝากระบบ X หาภาพแทน: Jose Mourinho: Benching Vinicius Junior 'Hurts My Heart'
+  ฝากระบบ X หาภาพแทน: Mourinho explains Vinicius’ bench role in 3-0 win over Depor
+  ฝากระบบ X หาภาพแทน: Mourinho causes controversy because of Vinicius: "The decisi
+  ฝากระบบ X หาภาพแทน: Mbappe scores twice on his 28th birthday, but Mourinho says 
+  ฝากระบบ X หาภาพแทน: Jose Mourinho: “The scoreline doesn’t reflect the difficulty
+  ฝากระบบ X หาภาพแทน: José Mourinho admits Real Madrid star ‘saved’ his team vs De
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: "Me duele en el corazón lo de Vinicius"
+  ฝากระบบ X หาภาพแทน: LaLiga: It hurts me when I bench Vinicius Jr - Mourinho
+  ฝากระบบ X หาภาพแทน: José Mourinho confirms exactly why Vinícius Jr. has been ben
+  ฝากระบบ X หาภาพแทน: Mourinho explains why Vinicius is not regular starter: 'It h
+  ฝากระบบ X หาภาพแทน: '3-0 doesn't reflect difficulty': Mourinho on Real Madrid's 
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Mbappé celebra su cumpleaños con su quinto gol de penalti
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Mbappé, de penalti, adelanta al Real Madrid en Riazor
+  ฝากระบบ X หาภาพแทน: Mourinho's tactical setup for Deportivo confirmed – big star
+  ฝากระบบ X หาภาพแทน: Mourinho Benches Vinicius for Real Madrid vs Deportivo
   ฝากระบบ X หาภาพแทน: เช็กที่นี่! สรุปผลบอล 3 ลีก "อาร์เซนอล" เฉือน "แมนยู" 3-2 "เ
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.25-0.41)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.48)
-  ฝากระบบ X หาภาพแทน: Mourinho Admits It Hurts to Leave Vinícius on the Bench
-  ฝากระบบ X หาภาพแทน: Mourinho defends Vini Jr. benching as Mbappé brace lifts Rea
+  ฝากระบบ X หาภาพแทน: Mourinho backtracks when asked about 'dark hand' in Real Mad
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.395, 0.46], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.88], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 9}) Deportivo de la Coruña 0-3 Real Madrid: resumen, g
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.24-0.43)
+  ฝากระบบ X หาภาพแทน: Mourinho blames refereeing errors for Real Madrid’s dropped 
   ฝากระบบ X หาภาพแทน: ผลบอล เรอัลมาดริด บุกอัด ลา คอรุนญ่า ตามจ่าฝูงห่างๆ ศึกลาลีก
   ฝากระบบ X หาภาพแทน: Jose Mourinho makes Vinicius Jr claim after Arsenal transfer
+  ฝากระบบ X หาภาพแทน: Mourinho cites “black hand” against Atlético and Betis
   ฝากระบบ X หาภาพแทน: ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด บุกถล่ม อา กอรุ
-  ฝากระบบ X หาภาพแทน: Jose Mourinho explains why he benched Vinicius Jr. amidst Ya
+  ฝากระบบ X หาภาพแทน: Deportivo de A Coruña vs Real Madrid Box Score - December 20
+  ฝากระบบ X หาภาพแทน: Mourinho: “There was a hidden hand in the defeats against Be
   ฝากระบบ X หาภาพแทน: 'Oh my God': Mourinho gives honest assessment of Real Madrid
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.04, 1.0], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 4}) "Me duele en el corazón lo de Vinicius"
-  ฝากระบบ X หาภาพแทน: Outdoing Harry Kane and Raphinha: Mbappé continues to make h
-  ฝากระบบ X หาภาพแทน: 'They put in exceptional performance': Mourinho praises four
-  ฝากระบบ X หาภาพแทน: Mourinho: "I’m very happy with the group and with the player
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.019, 0.985, 0.169], 'main_face_x': [0.435, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.999], 'face_bottom': 0.222, 'bottom_clear': True, 'score': 9}) ผลฟุตบอล 20 ธันวาคม 2569 เรอัล มาดริด บุกถล่ม ลา ก
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.915, 0.115], 'main_face_x': [0.41, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.99], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 3}) ผลฟุตบอล 20 ธันวาคม 2569 เรอัล มาดริด บุกถล่ม ลา ก
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.954, 0.103], 'main_face_x': [0.178, 0.354], 'head_cut': False, 'collage': True, 'people_x': [0.068, 1.0], 'face_bottom': 0.316, 'bottom_clear': True, 'score': 3}) ผลฟุตบอล 20 ธันวาคม 2569 เรอัล มาดริด บุกถล่ม ลา ก
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.738, 0.033, 0.992, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 4}) ผลฟุตบอล 20 ธันวาคม 2569 เรอัล มาดริด บุกถล่ม ลา ก
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.95, 0.105], 'main_face_x': [0.472, 0.655], 'head_cut': False, 'collage': False, 'people_x': [0.169, 0.865], 'face_bottom': 0.407, 'bottom_clear': True, 'score': 3}) ผลฟุตบอล 20 ธันวาคม 2569 เรอัล มาดริด บุกถล่ม ลา ก
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.99, 0.16], 'main_face_x': [0.345, 0.655], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.865], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 3}) ผลฟุตบอล 20 ธันวาคม 2569 เรอัล มาดริด บุกถล่ม ลา ก
-  ฝากระบบ X หาภาพแทน: ผลฟุตบอล 20 ธันวาคม 2569 เรอัล มาดริด บุกถล่ม ลา กอรุนญา – อ
+  ฝากระบบ X หาภาพแทน: Mourinho blames VAR and 'hidden hand' for Real Madrid's drop
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Mourinho denuncia una "mano negra"
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.22-0.47)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Mou: "Hubo mano negra en las derrotas ante Betis y Atleti"
   ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 50 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 45 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] Managing Madrid: Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (face_covered, head_cut — ใบหน้าของนักกีฬาในภาพถูกบังและถูกตัดส่วนหัวออก เห็นเพียงด้านหลังและลำตัว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[2] AS: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+[1] AS: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
+  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ข้าม: editorial recovery gate (gate unavailable)

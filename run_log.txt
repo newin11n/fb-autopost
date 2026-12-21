@@ -2,137 +2,117 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 8/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
-คัดข่าวตามความน่าสนใจ: ผ่าน 18/60 ข่าว (เกณฑ์ 6/10)
-  9/10 “สว.สุนทร” แนะนายกรัฐมนตรี นั่งหัวโต๊ะ สางวิกฤตมลพิษปราจีนบุรี เ
-  9/10 “ยศชนัน” เผยชลบุรีโมเดล ใช้เครื่องสตั๊นต์ปลา 4 วัน จับ “หมอคางดำ” มากก
-  9/10 "ทนายวิฑูรย์" แฉเบื้องหลังล่อซื้อ DSI เรียกรับ 2 ล้าน พร้อมชนกลุ่มจ้อง
-  8/10 ราคาน้ำมันพรุ่งนี้ (22 ธ.ค. 69) อัปเดตราคาน้ำมันล่าสุดปั๊มใหญ่
-  8/10 จุลพันธ์ จับนายหน้าหลอกคนไทยไปรบรัสเซียได้แล้ว 1 ราย สั่งดำเนินคดีขั้น
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.02, 0.08, 0.09], 'main_face_x': [0.33, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.67], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 7}) “สว.สุนทร” แนะนายกรัฐมนตรี นั่งหัวโต๊ะ สางวิกฤตมลพ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.68], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) “สว.สุนทร” แนะนายกรัฐมนตรี นั่งหัวโต๊ะ สางวิกฤตมลพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.04, 0.15, 0.12], 'main_face_x': [0.65, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': False, 'score': 6}) “ยศชนัน” เผยชลบุรีโมเดล ใช้เครื่องสตั๊นต์ปลา 4 วัน
+บนเพจวันนี้มีแล้ว 13/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: แนวหน้า (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
+  9/10 "กัน จอมพลัง" ร้องขอความเป็นธรรม ถามกลับ DSI นี่คือความยุติธรรมเลือกข้
+  9/10 "กระทรวงแรงงาน" นัด 2 ฝ่ายเจรจาหาข้อยุติ พนักงานถูกสั่งหยุดงาน หลังเจร
+  9/10 ‘ป้าดา’ บุกประชิดตัว ‘อนุทิน’ ทวงความชัดเจนมหากาพย์ที่ดินวัดป่าอดุลยาร
+  9/10 “กัน จอมพลัง” ควง “ทนายเพชร” ยื่นหนังสือดีเอสไอ
+  9/10 ราคาน้ำมันพรุ่งนี้ 22 ธ.ค. 2569 เบนซิน-ดีเซล-แก๊สโซฮอล์ ลิตรละกี่บาท
+  ฝากระบบ X หาภาพแทน: "กัน จอมพลัง" ร้องขอความเป็นธรรม ถามกลับ DSI นี่คือความยุติธ
+  ฝากระบบ X หาภาพแทน: "กระทรวงแรงงาน" นัด 2 ฝ่ายเจรจาหาข้อยุติ พนักงานถูกสั่งหยุดง
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.081, 0.978, 0.165], 'main_face_x': [0.373, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.536, 'bottom_clear': True, 'score': 6}) ‘ป้าดา’ บุกประชิดตัว ‘อนุทิน’ ทวงความชัดเจนมหากาพย
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: "ทนายวิฑูรย์" แฉเบื้องหลังล่อซื้อ DSI เรียกรับ 2 ล้าน พร้อมช
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ (22 ธ.ค. 69) อัปเดตราคาน้ำมันล่าสุดปั๊มให
+  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” ควง “ทนายเพชร” ยื่นหนังสือดีเอสไอ
+  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ 22 ธ.ค. 2569 เบนซิน-ดีเซล-แก๊สโซฮอล์ ลิตร
+  ฝากระบบ X หาภาพแทน: "ป้าดา" บุกประชิดตัว "อนุทิน" ทวงความชัดเจนที่ดินวัดป่าอดุลย
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.87, 0.16], 'main_face_x': [0.41, 0.69], 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.016, 0.99, 0.985], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 8}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.862, 0.012, 0.963, 0.088], 'main_face_x': [0.34, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.262, 0.985], 'face_bottom': 0.385, 'bottom_clear': True, 'score': 6}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.91, 0.16], 'main_face_x': [0.71, 0.88], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 4}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.05, 0.985, 0.175], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.771], 'face_bottom': 0.284, 'bottom_clear': True, 'score': 3}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.735, 0.045, 0.912, 0.147], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.021, 0.954], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 4}) “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน 
+  ฝากระบบ X หาภาพแทน: “ป้าดา” บุกประชิดตัว “นายกฯ อนุทิน” ทวงความชัดเจน ปมที่ดินวั
+  ฝากระบบ X หาภาพแทน: ‘รัดเกล้า’ หนุนแก้กฎหมายโรงงาน-จัดการกากพิษ จี้รัฐกางรายละเอ
+  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง - ทนายเพชร” ยื่นหนังสือดีเอสไอชุดใหม่ พร้อมแจงท
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.34, 0.73], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ‘กรมควบคุมมลพิษ’ ชี้สถานการณ์ฝุ่นดีขึ้นเพราะลมช่วย
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: Recap 2569: 52 ชีวิตในกองเพลิง โศกนาฏกรรมปีม้าไฟ 2569 กับช่อ
+  ฝากระบบ X หาภาพแทน: "อ.โบราณคดี" แฉไทยเสี่ยงเสียพื้นที่ 800 ไร่
+  ฝากระบบ X หาภาพแทน: “ตฤณ”มีหนาว! ปลัดยุติธรรมจ่อปลดพ้นราชการ DSI อายัด 45 ล้าน ล
+  ฝากระบบ X หาภาพแทน: คลังเคาะเป้า "เงินเฟ้อไทย" ปี 2570 คงกรอบเดิม 1-3% เชื่อมั่น
+  ฝากระบบ X หาภาพแทน: รื้อโครงสร้าง ‘บอร์ด สปสช.’ วัดใจ ‘อนุทิน’ ผ่าวิกฤติสุมไฟ?
+  ฝากระบบ X หาภาพแทน: "ภราดร" น้อมรับผลโพล หลังคะแนนนิยม "ภท.-นายกฯ" ร่วง มั่นใจไม
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.04, 0.08, 0.15, 0.12], 'main_face_x': [0.38, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 8}) ภราดร รับนิด้าโพลเป็นกระจกสะท้อนรัฐบาล หลังภูมิใจไ
-  ฝากระบบ X หาภาพแทน: ภราดร รับนิด้าโพลเป็นกระจกสะท้อนรัฐบาล หลังภูมิใจไทยร่วงอันด
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: 'สนธิญา' มาแปลก ยื่น DSI ค้านเปลี่ยนพงส.DSI 'คดีมูลนิธิกัน จ
-  ฝากระบบ X หาภาพแทน: ศาลภาษีนัดสืบพยาน"ทักษิณ"ฟ้องสรรพากร ปมยึดทรัพย์1.7หมื่นล้าน
-  ฝากระบบ X หาภาพแทน: กอ.รมน. แจง ขบวนการค้าโรฮิงญา คัมแบ็ค ยัน ไทยแค่ทางผ่าน ขยาย
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: กอ.รมน.แจงพบบังกลาเทศ-โรฮิงญา 254 คน ใช้ไทยทางผ่าน เร่งสอบโย
-  ฝากระบบ X หาภาพแทน: ปราบเว็บพนันแต่ปิดกั้นเว็บงานวิจัยระดับโลก! “ศิริโชค” จี้ “ไ
-  ฝากระบบ X หาภาพแทน: เปิดสาระสำคัญร่างกฎหมายพรรคเศรษฐกิจ ชงทุจริตร้ายแรงโทษถึงประ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.044, 0.998, 0.208], 'main_face_x': [0.589, 0.927], 'head_cut': False, 'collage': True, 'people_x': [0.551, 0.985], 'face_bottom': 0.613, 'bottom_clear': True, 'score': 6}) ชัชชาติ เซ็นแล้ว จ่ายโบนัส ลูกจ้าง-ขรก. 89,566 คน 
-  ฝากระบบ X หาภาพแทน: ชัชชาติ เซ็นแล้ว จ่ายโบนัส ลูกจ้าง-ขรก. 89,566 คน สูงสุด 1 เ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.45, 0.91, 0.54, 0.95], 'main_face_x': [0.6, 0.9], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.99], 'face_bottom': 0.55, 'bottom_clear': False, 'score': 6}) ครอบครัว "พล.อ.ชวลิต" เล่าอาการสุดท้าย ขณะลูกหลานก
-  ฝากระบบ X หาภาพแทน: ครอบครัว "พล.อ.ชวลิต" เล่าอาการสุดท้าย ขณะลูกหลานกราบลา ก่อน
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 5 (สำรอง 1)
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] ไทยรัฐ: “สว.สุนทร” แนะนายกรัฐมนตรี นั่งหัวโต๊ะ สางวิกฤตมลพิษปราจีนบุรี เ
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1028919550286483
+[1] เดลินิวส์: ‘ป้าดา’ บุกประชิดตัว ‘อนุทิน’ ทวงความชัดเจนมหากาพย์ที่ดินวัดป่าอดุลยาราม
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[2] ไทยรัฐ: “ยศชนัน” เผยชลบุรีโมเดล ใช้เครื่องสตั๊นต์ปลา 4 วัน จับ “หมอคางดำ” มากกว่า 4 ตัน
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าว/ช่องทีวีบนไมโครโฟน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[3] ข่าวสด: จุลพันธ์ จับนายหน้าหลอกคนไทยไปรบรัสเซียได้แล้ว 1 ราย สั่งดำเนินคดีขั้นสูงสุด
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AdSzBHAUT17yd9luaQ44PO)
-  ตั้งเวลาโพสต์ 16:30
-  ✓ โพสต์แล้ว id=533904023765526_1028921000286338
-
-[4] THE STANDARD: ณัฐพล ใจจริง ยืนยันผู้ทรงคุณวุฒิ 4 คนไม่เคยชี้ว่าผิดจริยธรรม ตั้งคำถามข้อสรุปรายงานสอบชุดบวรศักดิ์ส่อพิรุธ
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ตั้งเวลาโพสต์ 16:41
-  ✓ โพสต์แล้ว id=1028922000286238
-
-[5] ข่าวสด: ‘ชัชชาติ’ ไฟเขียว 1.7 พันล้าน จ่ายโบนัสข้าราชการ-ลูกจ้าง กทม.
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 16:52
-  ✓ โพสต์แล้ว id=1028922396952865
-
-[6] ไทยโพสต์: รู้ตัวแล้ว! ออกหมายจับ 2 อดีตอาสาสมัครตำรวจสวมรอยรีดเงินกลางดึก
-  ตั้งเวลาโพสต์ 17:03
-  ✓ โพสต์แล้ว id=1028923486952756
+[2] เดลินิวส์: ‘กรมควบคุมมลพิษ’ ชี้สถานการณ์ฝุ่นดีขึ้นเพราะลมช่วย เฝ้าระวังอีกครั้ง 23-25 ธ.ค.
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
+  ข้าม: editorial recovery gate (gate unavailable)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 17/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~43 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Pundits (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+บนเพจวันนี้มีแล้ว 19/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~45 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-คัดข่าวตามความน่าสนใจ: ผ่าน 41/60 ข่าว (เกณฑ์ 6/10)
-  10/10 Mourinho explains why it 'breaks my heart' to bench Vinicius
-  10/10 Mourinho Calls Vinicius Benching 'Extraordinarily Difficult' After Rea
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+คัดข่าวตามความน่าสนใจ: ผ่าน 49/60 ข่าว (เกณฑ์ 6/10)
   10/10 Mbappé scores twice and Courtois makes seven saves as Real Madrid win 
-  10/10 Jose Mourinho labels Vinicius Junior benching as 'heartbreaking' in Re
-  10/10 Jose Mourinho explains Vinicius decision and reflects on Real Madrid's
-  ฝากระบบ X หาภาพแทน: Mourinho explains why it 'breaks my heart' to bench Vinicius
-  ฝากระบบ X หาภาพแทน: Mourinho Calls Vinicius Benching 'Extraordinarily Difficult'
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) Mbappé scores twice and Courtois makes seven saves
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.65, 0.95], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) Mbappé scores twice and Courtois makes seven saves
+  10/10 เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด สกอร์ 0-3
+  10/10 Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
+  10/10 "เอ็มบัปเป้" เหมาเบิ้ล "เบลลิงแฮม" ปิดกล่อง เรอัล มาดริด บุกถล่ม ลา กอ
+  10/10 Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) Mbappé scores twice and Courtois makes seven saves
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.69, 0.99], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) Mbappé scores twice and Courtois makes seven saves
   ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) Mbappé scores twice and Courtois makes seven saves
   ฝากระบบ X หาภาพแทน: Mbappé scores twice and Courtois makes seven saves as Real M
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.50-0.62)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.23-0.41)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.42-0.58)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.19, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.09, 0.46], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 8}) Vini se marcha a Brasil huyendo de la polémica: "U
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.16, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.08, 0.36], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 6}) Vini se marcha a Brasil huyendo de la polémica: "U
+  ฝากระบบ X หาภาพแทน: Vini se marcha a Brasil huyendo de la polémica: "Una semana 
+  ฝากระบบ X หาภาพแทน: Mourinho explains why it 'breaks my heart' to bench Vinicius
+  ฝากระบบ X หาภาพแทน: Mourinho Calls Vinicius Benching 'Extraordinarily Difficult'
+  ฝากระบบ X หาภาพแทน: Mourinho Defends Decision to Bench Real Madrid Star Vinicius
   ฝากระบบ X หาภาพแทน: Jose Mourinho labels Vinicius Junior benching as 'heartbreak
-  ฝากระบบ X หาภาพแทน: Jose Mourinho explains Vinicius decision and reflects on Rea
   ฝากระบบ X หาภาพแทน: Jose Mourinho Sends Clear Message To Vinicius Junior After B
   ฝากระบบ X หาภาพแทน: Vinicius Junior: José Mourinho explains real reason behind h
-  ฝากระบบ X หาภาพแทน: Mourinho on Vinícius Júnior's new role at Real Madrid
   ฝากระบบ X หาภาพแทน: LaLiga: Real reason I'm benching Vinicius Jr - Mourinho open
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.53)
   ฝากระบบ X หาภาพแทน: Jose Mourinho: Benching Vinicius Junior 'Hurts My Heart'
   ฝากระบบ X หาภาพแทน: Mourinho causes controversy because of Vinicius: "The decisi
   ฝากระบบ X หาภาพแทน: Mbappe scores twice on his 28th birthday, but Mourinho says 
   ฝากระบบ X หาภาพแทน: Mourinho Admits It Hurts to Leave Vinícius on the Bench
+  ฝากระบบ X หาภาพแทน: Jose Mourinho: “The scoreline doesn’t reflect the difficulty
   ฝากระบบ X หาภาพแทน: Mourinho defends Vini Jr. benching as Mbappé brace lifts Rea
-  ฝากระบบ X หาภาพแทน: Complete stats behind Real Madrid's unbeaten December run wi
+  ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CL
+  ฝากระบบ X หาภาพแทน: New development: Mourinho stops Vinicius from clashing with 
   ฝากระบบ X หาภาพแทน: Mourinho quietly tames Vinicius: the Brazilian star is no lo
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.48-0.62)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.17-0.25)
-  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด สกอร์ 0-3
-  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/primera/deportivo-de-)
-  ฝากระบบ X หาภาพแทน: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y res
-  ฝากระบบ X หาภาพแทน: Real Madrid coach Jose Mourinho responds after Vinicius Juni
-  ฝากระบบ X หาภาพแทน: LaLiga: They're doing great job - Mourinho singles out two R
-  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
-  ฝากระบบ X หาภาพแทน: เช็กที่นี่! สรุปผลบอล 3 ลีก "อาร์เซนอล" เฉือน "แมนยู" 3-2 "เ
-  ฝากระบบ X หาภาพแทน: "เอ็มบัปเป้" เหมาเบิ้ล "เบลลิงแฮม" ปิดกล่อง เรอัล มาดริด บุก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.23-0.41)
-  ฝากระบบ X หาภาพแทน: ผลบอล เรอัลมาดริด บุกอัด ลา คอรุนญ่า ตามจ่าฝูงห่างๆ ศึกลาลีก
-  ฝากระบบ X หาภาพแทน: ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด บุกถล่ม อา กอรุ
-  ฝากระบบ X หาภาพแทน: Jose Mourinho explains why he benched Vinicius Jr. amidst Ya
-  ฝากระบบ X หาภาพแทน: José Mourinho admits Real Madrid star ‘saved’ his team vs De
-  ฝากระบบ X หาภาพแทน: 'Oh my God': Mourinho gives honest assessment of Real Madrid
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.58-0.84)
-  ฝากระบบ X หาภาพแทน: Real Madrid Head Coach Jose Mourinho Has Suggested That
+  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Vinicius Jr to Arsenal
   ฝากระบบ X หาภาพแทน: Valdano opens up on a sensitive issue: Vinicius situation le
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.83], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) La bravuconada de Vinicius a Chendo
-  ฝากระบบ X หาภาพแทน: La bravuconada de Vinicius a Chendo
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด ทำไมสกอร์ 0-3 ถึงหลอกตา
+  ฝากระบบ X หาภาพแทน: Real Madrid coach Jose Mourinho responds after Vinicius Juni
+  ฝากระบบ X หาภาพแทน: Mourinho on Vinícius Júnior's new role at Real Madrid
+  ฝากระบบ X หาภาพแทน: LaLiga: They're doing great job - Mourinho singles out two R
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) Valdano revisa el nuevo "estatus" de Vinicus en el
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.15, 'bottom_clear': True, 'score': 8}) Valdano revisa el nuevo "estatus" de Vinicus en el
+  ฝากระบบ X หาภาพแทน: Valdano revisa el nuevo "estatus" de Vinicus en el Madrid y 
   ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 41 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 2)
+ข่าวใหม่ 49 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] ESPN: 'It hurts my heart': Mourinho defends Vinícius Jr. benching in Madrid's win
-  ข้าม: editorial recovery gate (no usable original source text)
-
-[2] Mundo Deportivo: La jugada con la que Diomande enamora al madridismo: por esto ha sentado a Vinicius
+[1] AS: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ โพสต์แล้ว id=498481313357999_122213756798769030
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ข้าม: editorial recovery gate (duplicate)
 
-[3] Marca: Pablo Villa se rinde a Mbappé: "Hemos llegado a un punto en el que esperamos el gol antes de que se produzca"
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน:
+[2] Managing Madrid: Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ข้าม: editorial recovery gate (duplicate)
+
+[3] Marca: La explicación del metodo Mourinho: "Cuando funciona, no lo toca"
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✓ โพสต์แล้ว id=498481313357999_122213761484769030

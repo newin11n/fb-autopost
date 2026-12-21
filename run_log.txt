@@ -6,28 +6,47 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
-  10/10 Mbappé scores twice and Courtois makes seven saves as Real Madrid win 
-  10/10 เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด สกอร์ 0-3
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+คัดข่าวตามความน่าสนใจ: ผ่าน 35/60 ข่าว (เกณฑ์ 6/10)
   9/10 Mourinho Reveals 'Truth' Behind Vinicius' Limited Minutes
   9/10 'It breaks my heart' - Mourinho defends benching 'one of the best in t
+  9/10 Mourinho explained by saying, "There were dark forces in that match."
+  9/10 Mourinho defends Endrick and turns attention toward AC Milan
   9/10 José Mourinho Says Benching Vini Jr. "Hurts" In Real Madrid 3-0 Win
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) Mbappé scores twice and Courtois makes seven saves
+  ฝากระบบ X หาภาพแทน: 'It breaks my heart' - Mourinho defends benching 'one of the
+  ฝากระบบ X หาภาพแทน: Mourinho defends Endrick and turns attention toward AC Milan
+  ฝากระบบ X หาภาพแทน: José Mourinho Says Benching Vini Jr. "Hurts" In Real Madrid 
+  ฝากระบบ X หาภาพแทน: Mourinho Points to a Dark Hand Behind Real Madrid's Setbacks
+  ฝากระบบ X หาภาพแทน: Mourinho explains why it 'breaks my heart' to bench Vinicius
+  ฝากระบบ X หาภาพแทน: Mourinho Calls Vinicius Benching 'Extraordinarily Difficult'
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.14-0.26)
+  ฝากระบบ X หาภาพแทน: Deportivo de A Coruna 0-3 Real Madrid: Match review | La Lig
+  ฝากระบบ X หาภาพแทน: Spanish journalist: Mourinho's method is to stick with a sta
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Valdano opens up on a sensitive issue: Vinicius situation le
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: La bravuconada de Vinicius a Chendo después del "¡Suplente, 
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Mbappé scores twice and Courtois makes seven saves as Real M
-  ฝากระบบ X หาภาพแทน: 'Extraordinarily difficult..': Jose Mourinho on benching Vin
-  ฝากระบบ X หาภาพแทน: Mourinho admits it 'hurts my heart' to leave Vinicius on Mad
-  ฝากระบบ X หาภาพแทน: Mourinho constructs a Real Madrid built on defensive steel
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Visible frustration and Mourinho’s snub: Milan’s Endrick hop
+  ฝากระบบ X หาภาพแทน: Un Madrid de muro y martillo
+  ฝากระบบ X หาภาพแทน: Milan in chess match with Real Madrid over Endrick: Cardinal
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: José Mourinho: 'Mano negra' y Navidades oscuras
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.26, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.38], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 9}) El Real Madrid termina 2026 como equipo menos gole
-  ฝากระบบ X หาภาพแทน: El Real Madrid termina 2026 como equipo menos goleado de LaL
-  ฝากระบบ X หาภาพแทน: Mbappe faces a new reality under Mourinho
-ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Vinicius Jr sent eight-word warning over Real Madrid future 
+  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 35 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Marca: "Diomande es más jugador ahora mismo que Vini, y él tiene que asumirlo y revertirlo"
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว

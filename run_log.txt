@@ -2,132 +2,142 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 20/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 23/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
-  9/10 มหาสารคามแจงไม่จับชาวนาเผาตอซังข้าว เตือน 22-28 ธ.ค. ฝุ่นส้มบุกกรุง
-  8/10 เหตุผลที่ต้องดิ้นหนัก! 'หมอเอก' ใช้ AI แฉความเชื่อมโยง บอร์ด สปสช.-สภา
-  8/10 ส.ภัตตาคารไทย หนุนเก็บ ‘ค่าเหยียบแผ่นดิน’ ต่างชาติคนละ 450 ชี้ประเทศอื
-  8/10 ไทม์ไลน์คดีฮั้วสว. จากยื่นฟ้องถึงรวมสำนวน ชี้ชะตา 10 มี.ค. 70
-  8/10 ส.ว. เห็นต่างร่างแก้บัตรทอง หวั่นรอนสิทธิสธ.ปชช. นันทนา ชี้มีวาระซ่อนเ
-  ฝากระบบ X หาภาพแทน: มหาสารคามแจงไม่จับชาวนาเผาตอซังข้าว เตือน 22-28 ธ.ค. ฝุ่นส้ม
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ยศชนัน-รมช.กษ.-บุรีรัตน์ ลุยเชียงราย แก้สารปนเปื้อนลุ่มน้ำกก-สาย
+  9/10 “นายกฯ อนุทิน” สั่งทุกหน่วยงานเตรียมรับมือไฟป่าปี 70 “สุชาติ” ขานรับข้
+  9/10 กรมพัฒนาที่ดิน หารือแก้ปัญหาสารปนเปื้อนลุ่มน้ำกก–สาย ฟื้นฟูดินระยะยาว
+  9/10 ทูตพิศาล ชง 5 ข้อเสนอ ‘อนุทิน’ ดึงจีน-เมียนมา ถกแก้ ‘น้ำปนเปื้อนสารพิษ
+  9/10 จุฬาฯ ผงาดแชมป์ขนไก่ ยู แชมเปี้ยนชิพ 2026 รับ 150,000 บาท
+  ฝากระบบ X หาภาพแทน: ยศชนัน-รมช.กษ.-บุรีรัตน์ ลุยเชียงราย แก้สารปนเปื้อนลุ่มน้ำกก
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: กรมพัฒนาที่ดิน หารือแก้ปัญหาสารปนเปื้อนลุ่มน้ำกก–สาย ฟื้นฟูด
+  ฝากระบบ X หาภาพแทน: ทูตพิศาล ชง 5 ข้อเสนอ ‘อนุทิน’ ดึงจีน-เมียนมา ถกแก้ ‘น้ำปนเป
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.95], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 8}) จุฬาฯ ผงาดแชมป์ขนไก่ ยู แชมเปี้ยนชิพ 2026 รับ 150,
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: กางขั้นตอนคดีฮั้ว สว. ก่อนศาลอาญาคดีทุจริตฯ ชี้ขาด | ข่าวข้น
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.38, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.31, 0.72], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 9}) “สุชาติ” สั่งตั้งศูนย์ติดตามเสือโคร่งแม่วงก์ หลังบ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) “สุชาติ” สั่งตั้งศูนย์ติดตามเสือโคร่งแม่วงก์ หลังบ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.015, 0.985, 0.089], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.134, 0.207], 'face_bottom': 0.32, 'bottom_clear': True, 'score': 4}) ปลัดมหาดไทย สั่งเด้ง ผู้ว่าฯภูเก็ต-ผู้ว่าฯนครปฐม เ
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: มหาดไทยสั่งเด้ง 2 ผู้ว่าฯ ภูเก็ต-นครปฐม ปมปล่อยผับเถื่อน
+  ฝากระบบ X หาภาพแทน: GROREIT แจ้งคดีพิพาท ROH เลื่อนนัดพิจารณา 2 คดีออกไปก.พ. ปี 
   ฝากระบบ X หาภาพแทน: เหตุผลที่ต้องดิ้นหนัก! 'หมอเอก' ใช้ AI แฉความเชื่อมโยง บอร์ด
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: ไทม์ไลน์คดีฮั้วสว. จากยื่นฟ้องถึงรวมสำนวน ชี้ชะตา 10 มี.ค. 7
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.73, 0.04, 0.95, 0.16], 'main_face_x': [0.53, 0.76], 'head_cut': False, 'collage': True, 'people_x': [0.12, 0.85], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) ส.ว. เห็นต่างร่างแก้บัตรทอง หวั่นรอนสิทธิสธ.ปชช. น
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.785, 0.038, 0.923, 0.138], 'main_face_x': [0.178, 0.313], 'head_cut': False, 'collage': True, 'people_x': [0.121, 0.835], 'face_bottom': 0.403, 'bottom_clear': False, 'score': 6}) ส.ว. เห็นต่างร่างแก้บัตรทอง หวั่นรอนสิทธิสธ.ปชช. น
   ฝากระบบ X หาภาพแทน: ส.ว. เห็นต่างร่างแก้บัตรทอง หวั่นรอนสิทธิสธ.ปชช. นันทนา ชี้ม
-  ฝากระบบ X หาภาพแทน: ปลัด ยธ.เร่งปิดคดี “กัน จอมพลัง” จ่อสรุปผลศุกร์นี้ เผยเบื้อง
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.96, 'bottom_clear': True, 'score': 8}) ‘วุฒิสภา’ ไฟเขียวเสนอรายงาน – ข้อเสนอแนะ ‘ปฎิรูปบั
-  ฝากระบบ X หาภาพแทน: ‘วุฒิสภา’ ไฟเขียวเสนอรายงาน – ข้อเสนอแนะ ‘ปฎิรูปบัตรทอง’ ต่อ
-  ฝากระบบ X หาภาพแทน: ศาลสั่งรวมสำนวนฟ้องฮั้วสว. เป็นคดีเดียว ลาก กกต.-ฝ่ายการเมือ
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ฝากระบบ X หาภาพแทน: “ฮุนเซน” อาลัย “บิ๊กจิ๋ว” ถึงแก่อสัญกรรม ส่ง “เตีย บันห์” ร่
+  ฝากระบบ X หาภาพแทน: แรงขายกดหุ้นโรงพยาบาล BH ร่วงนำ 2.13% ‘โบรก’ ชี้พื้นฐานไม่เป
   ฝากระบบ X หาภาพแทน: “อนุทิน” โยนกองทัพดูปมรั้วชายแดนจันทบุรี-ตราด | เนชั่นทันข่า
-  ฝากระบบ X หาภาพแทน: จับตา! 10 มี.ค.70 ศาลนัดชี้ชะตาคดีฟ้องตรงฮั้ว สว. | ยุคลชนข่
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.046, 0.985, 0.116], 'main_face_x': [0.461, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.312, 'bottom_clear': False, 'score': 6}) ส.ภัตตาคารไทย หนุนเก็บค่าเหยียบแผ่นดิน ประเทศอื่นก
-  ฝากระบบ X หาภาพแทน: ส.ภัตตาคารไทย หนุนเก็บค่าเหยียบแผ่นดิน ประเทศอื่นก็ทำ ยันไม่
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.033, 0.999, 0.133], 'main_face_x': [0.536, 0.701], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.353, 'bottom_clear': False, 'score': 4}) วุฒิสภา ถกรายงานปฏิรูปบัตรทอง แก้ 5 ด้าน ปรับสัดส่
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.806, 0.923], 'head_cut': False, 'collage': True, 'people_x': [0.738, 0.941], 'face_bottom': 0.617, 'bottom_clear': True, 'score': 6}) วุฒิสภา ถกรายงานปฏิรูปบัตรทอง แก้ 5 ด้าน ปรับสัดส่
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.902, 0.038, 0.963, 0.076], 'main_face_x': [0.413, 0.54], 'head_cut': False, 'collage': True, 'people_x': [0.364, 0.932], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 6}) วุฒิสภา ถกรายงานปฏิรูปบัตรทอง แก้ 5 ด้าน ปรับสัดส่
-  ฝากระบบ X หาภาพแทน: วุฒิสภา ถกรายงานปฏิรูปบัตรทอง แก้ 5 ด้าน ปรับสัดส่วนบอร์ดสปส
-  ฝากระบบ X หาภาพแทน: ฝากขังนายหน้าเถื่อนหลอกเป็นทหารรับจ้าง พบเดินทางเข้า-ออกรัสเ
-  ฝากระบบ X หาภาพแทน: "ปลัดยธ." แจงละเอียดที่มา "ตฤณ" โดนโทษคุกยังรับราชการดีเอสไอ
-  ฝากระบบ X หาภาพแทน: THE STANDARD. . สมชัยเผยฉากทัศน์ต่อไป คดีฮั้ว สว. ในปี 2027 
-  ฝากระบบ X หาภาพแทน: ฝากขังนายหน้าหลอกคนไทยเป็นทหารรับจ้างรัสเซีย เสียชีวิตเพิ่ม 
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.046, 0.985, 0.169], 'main_face_x': [0.435, 0.565], 'head_cut': False, 'collage': True, 'people_x': [0.355, 0.932], 'face_bottom': 0.772, 'bottom_clear': True, 'score': 6}) ‘นพ.อนุกูล’เผยคณะทำงานยกร่างแก้กฎหมาย หวังปฏิรูปบั
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.81, 0.12, 0.99], 'main_face_x': [0.81, 0.95], 'head_cut': False, 'collage': True, 'people_x': [0.77, 0.98], 'face_bottom': 0.18, 'bottom_clear': True, 'score': 4}) ‘นพ.อนุกูล’เผยคณะทำงานยกร่างแก้กฎหมาย หวังปฏิรูปบั
-  ฝากระบบ X หาภาพแทน: ‘นพ.อนุกูล’เผยคณะทำงานยกร่างแก้กฎหมาย หวังปฏิรูปบัตรทอง 5 ด้
-  ฝากระบบ X หาภาพแทน: “ภราดร” เร่งปิดช่องโหว่สินบนภาครัฐ ชู 5 มาตรการปราบทุจริต ดั
-  ฝากระบบ X หาภาพแทน: ‘วุฒิฯ’ถกรายงานปฏิรูปบัตรทอง ‘นพ.อนุกูล’เผยคณะทำงานยกร่างแก้
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.39, 0.05, 0.15, 0.15], 'main_face_x': [0.5, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.98], 'face_bottom': 0.58, 'bottom_clear': False, 'score': 6}) จับตาข้อครหา ‘ระดม อสม.’ แก้กฎหมายบัตรทอง ทำไมคนไท
-  ฝากระบบ X หาภาพแทน: จับตาข้อครหา ‘ระดม อสม.’ แก้กฎหมายบัตรทอง ทำไมคนไทย 47 ล้านค
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.03, 0.99, 0.16], 'main_face_x': [0.16, 0.32], 'head_cut': False, 'collage': False, 'people_x': [0.06, 0.6], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 7}) คุมตัวนายหน้า จัดหางานเถื่อนฝากขัง เจ้าตัวเครียด ไ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.038, 0.995, 0.165], 'main_face_x': [0.158, 0.222], 'head_cut': False, 'collage': False, 'people_x': [0.116, 0.354], 'face_bottom': 0.635, 'bottom_clear': True, 'score': 4}) รวบชาย แอบทุบแผ่นปูน เอาเหล็กกลางรางรถไฟ สารภาพนำไ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.016, 0.99, 0.093], 'main_face_x': [0.046, 0.198], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.898, 'bottom_clear': False, 'score': 3}) รวบชาย แอบทุบแผ่นปูน เอาเหล็กกลางรางรถไฟ สารภาพนำไ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.737, 0.015, 0.892, 0.141], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) รวบชาย แอบทุบแผ่นปูน เอาเหล็กกลางรางรถไฟ สารภาพนำไ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.0, 0.992, 0.088], 'main_face_x': [0.697, 0.804], 'head_cut': False, 'collage': True, 'people_x': [0.147, 0.938], 'face_bottom': 0.222, 'bottom_clear': True, 'score': 3}) รวบชาย แอบทุบแผ่นปูน เอาเหล็กกลางรางรถไฟ สารภาพนำไ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.035, 0.985, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) รวบชาย แอบทุบแผ่นปูน เอาเหล็กกลางรางรถไฟ สารภาพนำไ
+  ฝากระบบ X หาภาพแทน: รวบชาย แอบทุบแผ่นปูน เอาเหล็กกลางรางรถไฟ สารภาพนำไปขาย
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 5 (สำรอง 1)
 
-[1] ข่าวสด: ส.ภัตตาคารไทย หนุนเก็บ ‘ค่าเหยียบแผ่นดิน’ ต่างชาติคนละ 450 ชี้ประเทศอื่นเก็บเป็นปกติ
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+[1] ไทยโพสต์: “นายกฯ อนุทิน” สั่งทุกหน่วยงานเตรียมรับมือไฟป่าปี 70 “สุชาติ” ขานรับข้อสั่งการ เร่งยกระดับกำลังพล ผนึกทัพภาค 3-ปภ. ฝึกเข้ม 219 นาย 70 ชั่วโมง รับมือซูเปอร์เอลนีโญ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✓ โพสต์แล้ว id=533904023765526_1029219713589800
 
-[2] ข่าวสด: คุมตัวนายหน้า จัดหางานเถื่อนฝากขัง เจ้าตัวเครียด ไร้ญาติเยี่ยม พบประวัติเข้า-ออกรัสเซีย 7 ครั้ง
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[2] มติชน: จุฬาฯ ผงาดแชมป์ขนไก่ ยู แชมเปี้ยนชิพ 2026 รับ 150,000 บาท
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ข้าม: editorial recovery gate (off_scope)
+
+[3] ไทยโพสต์: “สุชาติ” สั่งตั้งศูนย์ติดตามเสือโคร่งแม่วงก์ หลังบุกกัดหมู 3 ตัว ล่าสุดบินโดรนพบตัวในไร่อ้อย เร่งคุมสถานการณ์ เยียวยาชาวบ้าน ย้ำความปลอดภัยทั้งคนและเสือ
+  ตั้งเวลาโพสต์ 22:32
+  ✓ โพสต์แล้ว id=1029220406923064
+
+[4] ข่าวสด: ปลัดมหาดไทย สั่งเด้ง ผู้ว่าฯภูเก็ต-ผู้ว่าฯนครปฐม เซ่นปมชุดปฏิบัติการพิเศษบุกจับผับ
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนไมโครโฟนหลายตัว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[5] ข่าวสด: ส.ภัตตาคารไทย หนุนเก็บ ‘ค่าเหยียบแผ่นดิน’ ต่างชาติคนละ 450 ชี้ประเทศอื่นเก็บเป็นปกติ
+  ตั้งเวลาโพสต์ 22:43
+  ✓ โพสต์แล้ว id=1029220980256340
+
+[6] เดลินิวส์: ‘สมเด็จพระสังฆราช’ ประทานไฟพระฤกษ์-น้ำพระพุทธมนต์ ‘พศ.’ จัดสวดมนต์ปฏิบัติธรรมข้ามปี 70
+  ตั้งเวลาโพสต์ 22:54
+  ✓ โพสต์แล้ว id=1029221190256319
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 24/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~55 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 26/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~58 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
-  "error": {
-    "code": 4)
-คัดข่าวตามความน่าสนใจ: ผ่าน 52/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Valverde: “They key was to get the early lead”
-  9/10 Real Madrid, Mourinho: "8 points behind Barcelona? There was a 'dark h
-  9/10 Mourinho makes Vinicius Jr admission as Arsenal get new transfer updat
-  9/10 Mourinho Points to a Dark Hand Behind Real Madrid's Setbacks
-  9/10 Mourinho drops huge Vini Jr transfer update after leaving him on bench
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.40-0.58)
+คัดข่าวตามความน่าสนใจ: ผ่าน 46/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Despite long odds, pundit thinks Real Madrid star should make Bayern M
+  9/10 Jose Mourinho claims 'dark hand' cost Real Madrid points despite 3-0 w
+  9/10 Mourinho explains why it 'breaks my heart' to bench Vinicius
+  9/10 LaLiga: Dark forces behind Real Madrid's defeats to Atletico, Betis - 
+  9/10 Mourinho Calls Vinicius Benching 'Extraordinarily Difficult' After Rea
+  ฝากระบบ X หาภาพแทน: Despite long odds, pundit thinks Real Madrid star should mak
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) Mbappé scores twice and Courtois makes seven saves
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.69, 0.95], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) Mbappé scores twice and Courtois makes seven saves
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) Mbappé scores twice and Courtois makes seven saves
+  ฝากระบบ X หาภาพแทน: LaLiga: They're doing great job - Mourinho singles out two R
+  ฝากระบบ X หาภาพแทน: Jose Mourinho drops fresh Vinicius Jr transfer hint
+  ฝากระบบ X หาภาพแทน: Real Madrid head coach Jose Mourinho comments on "extraordin
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.13-0.25)
   ฝากระบบ X หาภาพแทน: Real Madrid, Mourinho: "8 points behind Barcelona? There was
+  ฝากระบบ X หาภาพแทน: Vinicius Jr transfer latest as Arsenal get update on £109m d
   ฝากระบบ X หาภาพแทน: Mourinho makes Vinicius Jr admission as Arsenal get new tran
   ฝากระบบ X หาภาพแทน: Mourinho Points to a Dark Hand Behind Real Madrid's Setbacks
   ฝากระบบ X หาภาพแทน: Mourinho drops huge Vini Jr transfer update after leaving hi
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.45)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.33-0.46)
   ฝากระบบ X หาภาพแทน: 'Extraordinarily difficult..': Jose Mourinho on benching Vin
   ฝากระบบ X หาภาพแทน: Mourinho Reveals 'Truth' Behind Vinicius' Limited Minutes
-  ฝากระบบ X หาภาพแทน: Jose Mourinho claims 'dark hand' cost Real Madrid points des
-  ฝากระบบ X หาภาพแทน: Mourinho admits it 'hurts my heart' to leave Vinicius on Mad
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.78], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.85], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 9}) José Mourinho: 'Mano negra' y Navidades oscuras
+  ฝากระบบ X หาภาพแทน: What is Real Madrid’s record with and without Vinicius in th
+  ฝากระบบ X หาภาพแทน: Visible frustration and Mourinho’s snub: Milan’s Endrick hop
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.78], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.85], 'face_bottom': 0.95, 'bottom_clear': True, 'score': 9}) José Mourinho: 'Mano negra' y Navidades oscuras
   ฝากระบบ X หาภาพแทน: José Mourinho: 'Mano negra' y Navidades oscuras
   ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CL
+  ฝากระบบ X หาภาพแทน: New development: Mourinho stops Vinicius from clashing with 
+  ฝากระบบ X หาภาพแทน: Mourinho quietly tames Vinicius: the Brazilian star is no lo
   ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Vinicius Jr to Arsenal
-  ฝากระบบ X หาภาพแทน: Mourinho explains why it 'breaks my heart' to bench Vinicius
-  ฝากระบบ X หาภาพแทน: LaLiga: Dark forces behind Real Madrid's defeats to Atletico
-  ฝากระบบ X หาภาพแทน: Mourinho Calls Vinicius Benching 'Extraordinarily Difficult'
-  ฝากระบบ X หาภาพแทน: Mourinho Defends Decision to Bench Real Madrid Star Vinicius
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) Mbappé scores twice and Courtois makes seven saves
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.69, 0.98], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) Mbappé scores twice and Courtois makes seven saves
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.52, 0.54], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) Mbappé scores twice and Courtois makes seven saves
-  ฝากระบบ X หาภาพแทน: Mbappé scores twice and Courtois makes seven saves as Real M
-  ฝากระบบ X หาภาพแทน: Jose Mourinho labels Vinicius Junior benching as 'heartbreak
-  ฝากระบบ X หาภาพแทน: Jose Mourinho Sends Clear Message To Vinicius Junior After B
-  ฝากระบบ X หาภาพแทน: Vinicius Junior: José Mourinho explains real reason behind h
-  ฝากระบบ X หาภาพแทน: Mourinho says benching Vinicius ‘hurts my heart’ after Real’
-  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
-  ฝากระบบ X หาภาพแทน: LaLiga: Real reason I'm benching Vinicius Jr - Mourinho open
-  ฝากระบบ X หาภาพแทน: Jose Mourinho: Benching Vinicius Junior 'Hurts My Heart'
-  ฝากระบบ X หาภาพแทน: Mourinho causes controversy because of Vinicius: "The decisi
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.27, 0.33], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.38], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 9}) El Real Madrid termina 2026 como equipo menos gole
+  ฝากระบบ X หาภาพแทน: Valdano opens up on a sensitive issue: Vinicius situation le
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด ทำไมสกอร์ 0-3 ถึงหลอกตา
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด สกอร์ 0-3
+  ฝากระบบ X หาภาพแทน: Real Madrid coach Jose Mourinho responds after Vinicius Juni
+  ฝากระบบ X หาภาพแทน: Mourinho on Vinícius Júnior's new role at Real Madrid
+  ฝากระบบ X หาภาพแทน: Mourinho's Real Madrid must 'speak on the pitch' in Liga bat
+  ฝากระบบ X หาภาพแทน: Mbappe faces a new reality under Mourinho
+  ฝากระบบ X หาภาพแทน: Michael Olise picks Real Madrid as Bayern talks stall
+  ฝากระบบ X หาภาพแทน: Mourinho constructs a Real Madrid built on defensive steel
+  ฝากระบบ X หาภาพแทน: Liverpool ‘submit offer’ for Real Madrid star as Jose Mourin
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.27, 0.33], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.38], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 9}) El Real Madrid termina 2026 como equipo menos gole
   ฝากระบบ X หาภาพแทน: El Real Madrid termina 2026 como equipo menos goleado de LaL
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.315, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.193, 0.843], 'face_bottom': 0.671, 'bottom_clear': True, 'score': 9}) Vinicius Jr sent eight-word warning over Real Madr
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.85], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 9}) Vinicius Jr sent eight-word warning over Real Madr
-  ฝากระบบ X หาภาพแทน: Vinicius Jr sent eight-word warning over Real Madrid future 
-  ฝากระบบ X หาภาพแทน: Spanish journalist: Mourinho's method is to stick with a sta
-  ฝากระบบ X หาภาพแทน: Vinicius bites back at opposition fans after latest Mourinho
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.51)
-  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 52 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.31-0.57)
+  ฝากระบบ X หาภาพแทน: Mourinho admits it 'hurts my heart' to leave Vinicius on Mad
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.84], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 3}) La bravuconada de Vinicius a Chendo
+  ฝากระบบ X หาภาพแทน: La bravuconada de Vinicius a Chendo
+ข่าวใหม่ 46 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] Managing Madrid: Valverde: “They key was to get the early lead”
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ โพสต์แล้ว id=498481313357999_122213781218769030
+[1] Marca: "Diomande es más jugador ahora mismo que Vini, y él tiene que asumirlo y revertirlo"
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ข้าม: editorial recovery gate (duplicate)
 
 [2] talkSPORT: Jose Mourinho drops huge Vinicius Jr transfer update after leaving him on bench
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: editorial recovery gate (duplicate)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
-[3] Mundo Deportivo: Vinicius se va de vacaciones en mitad del huracán: "Una semana en paz"
-  ตั้งเวลาโพสต์ 21:37
-  ✓ โพสต์แล้ว id=122213781560769030
+[3] Football365: Vinicius Jr sent eight-word warning over Real Madrid future as Endrick labelled ‘a small fish’
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว

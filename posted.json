@@ -1132,11 +1132,15 @@
 "533904023765526|https://www.thaipost.net/?p=1131994",
 "498481313357999|https://www.marca.com/futbol/real-madrid/2026/12/20/real-madrid-deportivo-valoracion-comentarios.html",
 "498481313357999|https://www.marca.com/en/football/spanish-football/2026/12/20/mbappe-celebrates-his-birthday-with-brace-and-real-madrid-victory.html",
-"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265437/real-madrid-acaba-2026-ganando-riazor.html"
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265437/real-madrid-acaba-2026-ganando-riazor.html",
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6452574",
+"498481313357999|https://www.managingmadrid.com/?p=116933",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265449/leo-roman-jugamos-real-madrid-talento-individual.html"
 ],
 "daily": {
 "2026-12-21": {
-"498481313357999": 3
+"498481313357999": 5,
+"533904023765526": 1
 }
 },
 "stories": {
@@ -1167,14 +1171,6 @@
 }
 },
 "498481313357999": {
-"mbappe-math-stats": {
-"ts": 1797679389.7255101,
-"title": "Mbappé se alía con la matemática"
-},
-"real-madrid-riazor-history": {
-"ts": 1797679402.1860209,
-"title": "Riazor, una maldición para el Madrid que duró 18 años"
-},
 "mourinho-squad-deportivo": {
 "ts": 1797686422.7548962,
 "title": "Mourinho convoca a Endrick para medirse al Deportivo"

@@ -3,89 +3,99 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: PPTV (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่อง 3 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Sanook (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Thai PBS (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: TNN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เนชั่นทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: workpoint TODAY (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: กรุงเทพธุรกิจ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abangkokbiznews.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่องวัน31 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: แนวหน้า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวการเมือง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%99%20OR%20%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A2%20OR%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%20OR%20%E0%B8%AA%E0%B8%AA.%20%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%20OR%20%E0%B8%8B%E0%B8%B1%E0%B8%94%20OR%20%E0%B8%AA%E0%B8%A7%E0%B8%99%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวดราม่า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2%20OR%20%E0%B9%84%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%A5%20OR%20%E0%B9%81%E0%B8%89%20OR%20%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%87%20OR%20%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวคดีดัง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B8%E0%B8%A1%20OR%20%E0%B8%A8%E0%B8%B2%E0%B8%A5%20OR%20%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%AA%E0%B9%84%E0%B8%AD%20OR%20%E0%B8%9F%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%20OR%20%E0%B8%97%E0%B8%B8%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-คัดข่าวตามความน่าสนใจ: ผ่าน 5/26 ข่าว (เกณฑ์ 6/10)
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
+  9/10 พ้อทุกข์ทรมานมา20ปี ทักษิณเปิดใจ แก่แล้ววางมือการเมือง หลังวืดนิรโทษกร
+  9/10 ทักษิณ พูดถึงคนที่ปฏิวัติผม!! | TOJO NEWS
   9/10 ทักษิณ ลั่นแก่แล้ว-ขอทำมาหากิน ไม่หวนการเมือง โอดทุกข์ทรมานมา20ปี ชี้ค
-  9/10 ‘เชน’ เร่งห้องปลอดฝุ่น ลุยแก้วิกฤตPM2.5 ปูพรมติดตั้ง 8 จว.เหนือ โชว์แด
-  9/10 เดลินิวส์ 21 ธ.ค. ทักษิณอำลาการเมือง ปัดเอี่ยวทุจริต โอดทุกข์ระทมมา 20
-  8/10 บัญชีกลาง รื้อ ค่ายาข้าราชการ นำร่องคุมเพดานNCDs
-  7/10 มวลอากาศเย็นจากประเทศจีนถึงไทยแล้ว “กทม.” หนาวแน่! อุณหภูมิลด 2-3 องศา
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.826, 0.038, 0.97, 0.147], 'main_face_x': [0.347, 0.672], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.985], 'face_bottom': 0.722, 'bottom_clear': False, 'score': 6}) ทักษิณ ลั่นแก่แล้ว-ขอทำมาหากิน ไม่หวนการเมือง โอดท
-  ฝากระบบ X หาภาพแทน: ทักษิณ ลั่นแก่แล้ว-ขอทำมาหากิน ไม่หวนการเมือง โอดทุกข์ทรมานม
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.963, 0.163], 'main_face_x': [0.54, 0.76], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.98], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ‘เชน’ เร่งห้องปลอดฝุ่น ลุยแก้วิกฤตPM2.5 ปูพรมติดตั
-  ฝากระบบ X หาภาพแทน: ‘เชน’ เร่งห้องปลอดฝุ่น ลุยแก้วิกฤตPM2.5 ปูพรมติดตั้ง 8 จว.เห
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.16, 0.22], 'head_cut': False, 'collage': True, 'people_x': [0.06, 0.39], 'face_bottom': 0.9, 'bottom_clear': False, 'score': 4}) เดลินิวส์ 21 ธ.ค. ทักษิณอำลาการเมือง ปัดเอี่ยวทุจร
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.38], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.98], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 3}) เดลินิวส์ 21 ธ.ค. ทักษิณอำลาการเมือง ปัดเอี่ยวทุจร
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.01, 0.99], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 1}) เดลินิวส์ 21 ธ.ค. ทักษิณอำลาการเมือง ปัดเอี่ยวทุจร
-  ฝากระบบ X หาภาพแทน: เดลินิวส์ 21 ธ.ค. ทักษิณอำลาการเมือง ปัดเอี่ยวทุจริต โอดทุกข
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.05, 0.98, 0.98], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) บัญชีกลาง รื้อ ค่ายาข้าราชการ นำร่องคุมเพดานNCDs
-  ฝากระบบ X หาภาพแทน: บัญชีกลาง รื้อ ค่ายาข้าราชการ นำร่องคุมเพดานNCDs
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.053, 0.99, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) มวลอากาศเย็นจากประเทศจีนถึงไทยแล้ว “กทม.” หนาวแน่!
-  ฝากระบบ X หาภาพแทน: มวลอากาศเย็นจากประเทศจีนถึงไทยแล้ว “กทม.” หนาวแน่! อุณหภูมิล
-ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  9/10 รร.สัตหีบ เขตกองเรือยุทธการ จัดใหญ่ เปิดบ้านพื้นเมือง 4 ภาค วันวิชาการ
+  9/10 แมนฯ ยูฯ บุกพ่าย อาร์เซนอล 2-3 ประตู จมบ๊วยในลีกหนแรก 52 ปี
+  ฝากระบบ X หาภาพแทน: พ้อทุกข์ทรมานมา20ปี ทักษิณเปิดใจ แก่แล้ววางมือการเมือง หลังว
+  ฝากระบบ X หาภาพแทน: ทักษิณ พูดถึงคนที่ปฏิวัติผม!! | TOJO NEWS
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.985, 0.14], 'main_face_x': [0.347, 0.672], 'head_cut': False, 'collage': False, 'people_x': [0.138, 0.982], 'face_bottom': 0.702, 'bottom_clear': False, 'score': 6}) ทักษิณ ลั่นแก่แล้ว-ขอทำมาหากิน ไม่หวนการเมือง โอดท
+  ฝากระบบ X หาภาพแทน: รร.สัตหีบ เขตกองเรือยุทธการ จัดใหญ่ เปิดบ้านพื้นเมือง 4 ภาค 
+  ฝากระบบ X หาภาพแทน: แมนฯ ยูฯ บุกพ่าย อาร์เซนอล 2-3 ประตู จมบ๊วยในลีกหนแรก 52 ปี
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.65], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 6}) แกะรอย ‘ณัฐพล ใจจริง’ เจ้าของวิทยานิพนธ์อื้อฉาว จา
+  ฝากระบบ X หาภาพแทน: แกะรอย ‘ณัฐพล ใจจริง’ เจ้าของวิทยานิพนธ์อื้อฉาว จากทุนภูมิพล
+  ฝากระบบ X หาภาพแทน: สิ้นตำนาน บิ๊กจิ๋ว พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ ถึงแก่อสัญก
+  ฝากระบบ X หาภาพแทน: อาลัย "บิ๊กจิ๋ว" พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ คนที่ 22 ของไ
+  ฝากระบบ X หาภาพแทน: "พล.อ.ชวลิต ยงใจยุทธ" อดีตนายกฯ ถึงแก่อสัญกรรม อายุ 95 ปี
+  ฝากระบบ X หาภาพแทน: อาลัย “พ่อใหญ่จิ๋ว” พล.อ.ชวลิต ยงใจยุทธ ถึงแก่อนิจกรรมอย่างส
+  ฝากระบบ X หาภาพแทน: สิ้นตำนาน 'บิ๊กจิ๋ว' พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ ถึงแก่อสั
+  ฝากระบบ X หาภาพแทน: “สาธิต” ลั่น! ของขวัญก่อนปีใหม่ พี่น้องประชาชนคนไทย ฟ้องศาลท
+  ฝากระบบ X หาภาพแทน: อช.สาละวินแม่ฮ่องสอน ชวนเช็กอิน3จุด ทะเลหมอกบูเดอฉ่า ศาลา100
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.963, 0.165], 'main_face_x': [0.54, 0.76], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.99], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 9}) ‘เชน’ เร่งห้องปลอดฝุ่น ลุยแก้วิกฤตPM2.5 ปูพรมติดตั
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.088, 0.983, 0.165], 'main_face_x': [0.169, 0.456], 'head_cut': False, 'collage': True, 'people_x': [0.106, 0.959], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 6}) เปิดเส้นทางชีวิต ‘บิ๊กจิ๋ว’ พล.อ.ชวลิต ยงใจยุทธ อด
+  ฝากระบบ X หาภาพแทน: เปิดเส้นทางชีวิต ‘บิ๊กจิ๋ว’ พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ คน
+  ฝากระบบ X หาภาพแทน: นราธิวาสเปิดศึกบอลเยาวชน7คน ชิงถ้วย รมว.ศธ. ระดมทุนช่วยเด็ก
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] ไทยโพสต์: ด่วน! สิ้น ‘บิ๊กจิ๋ว’ พล.อ.ชวลิต ยงใจยุทธ อดีตนายกฯ คนที่ 22
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (text_wrong — ข้อมูลพาดหัวในภาพระบุว่า พล.อ.ชวลิต ยงใจยุทธ ถึงแก่อสัญกรรม ซึ่งเป็นข่าวปลอมหรือข้อมูลที่คลาดเคลื่อนจากความเป็นจริง เนื่องจากท่านยังไม่ได้เสียชีวิต) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[2] เดลินิวส์: ‘บิ๊กจิ๋ว’ พล.อ.ชวลิต ยงใจยุทธ ถึงแก่อสัญกรรมในวัย 95 ปี
+  ✓ โพสต์แล้ว id=533904023765526_1028575166987588
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 11/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~18 โพสต์ → รอบนี้โพสต์ 7
-[!] ดึงข่าวไม่ได้: Pundits (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Mourinho (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Leyendas (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
-[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+บนเพจวันนี้มีแล้ว 12/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-คัดข่าวตามความน่าสนใจ: ผ่าน 27/38 ข่าว (เกณฑ์ 6/10)
-  10/10 Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
-  10/10 Resumen y goles del Deportivo vs. Real Madrid, jornada 17 de LaLiga EA
-  10/10 0-3: El Real Madrid acaba 2026 ganando en Riazor
-  10/10 CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga
-  10/10 Deportivo de A Coruña - Real Madrid, en directo: resultado, goles y po
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.74-0.88)
-  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/videos/resumen-y-gole)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.35-0.55)
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) CONFIRMED lineups: Deportivo vs Real Madrid, 2026 
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) CONFIRMED lineups: Deportivo vs Real Madrid, 2026 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.58)
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 8}) "Me duele en el corazón lo de Vinicius"
-  ฝากระบบ X หาภาพแทน: "Me duele en el corazón lo de Vinicius"
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.04, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) Mourinho denuncia una "mano negra"
-  ฝากระบบ X หาภาพแทน: Mourinho denuncia una "mano negra"
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.57)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.7, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.88], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) El 1X1 del Real Madrid ante el Deportivo
-  ฝากระบบ X หาภาพแทน: El 1X1 del Real Madrid ante el Deportivo
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.39], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) Así queda la clasificación tras el triunfo del Rea
-  ฝากระบบ X หาภาพแทน: Así queda la clasificación tras el triunfo del Real Madrid e
+คัดข่าวตามความน่าสนใจ: ผ่าน 40/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Jose Mourinho: “The scoreline doesn’t reflect the difficulty of the ma
+  9/10 TOP 10 PLAYERS: Deportivo La Coruña 0-3 Real Madrid
+  9/10 Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid
+  9/10 "Me duele en el corazón lo de Vinicius"
+  9/10 McCoist Backs Alexander-Arnold Move Away From Real Madrid
+  ฝากระบบ X หาภาพแทน: Jose Mourinho: “The scoreline doesn’t reflect the difficulty
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.47-0.63)
+  ฝากระบบ X หาภาพแทน: Mourinho defends Vini Jr. benching as Mbappé brace lifts Rea
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 6}) "Me duele en el corazón lo de Vinicius"
+  ฝากระบบ X หาภาพแทน: McCoist Backs Alexander-Arnold Move Away From Real Madrid
+  ฝากระบบ X หาภาพแทน: Outdoing Harry Kane and Raphinha: Mbappé continues to make h
+  ฝากระบบ X หาภาพแทน: Mourinho: "I’m very happy with the group and with the player
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.62, 0.7], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.88], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) El 1X1 del Real Madrid ante el Deportivo
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.89], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Vinicius manda a llorar a la afición del Dépor y '
+  ฝากระบบ X หาภาพแทน: Vinicius manda a llorar a la afición del Dépor y 'Mou' lo ma
+  ฝากระบบ X หาภาพแทน: Mourinho's tactical setup for Deportivo confirmed – big star
+  ฝากระบบ X หาภาพแทน: Mourinho Benches Vinicius for Real Madrid vs Deportivo
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.49)
+  ฝากระบบ X หาภาพแทน: Why isn’t Vinicius playing for Real Madrid against Deportivo
+  ฝากระบบ X หาภาพแทน: Mourinho's decision: Will Vinicius start against Deportivo?
+  ฝากระบบ X หาภาพแทน: ผลบอล เรอัลมาดริด บุกอัด ลา คอรุนญ่า ตามจ่าฝูงห่างๆ ศึกลาลีก
+  ฝากระบบ X หาภาพแทน: Jose Mourinho makes Vinicius Jr claim after Arsenal transfer
+  ฝากระบบ X หาภาพแทน: Mourinho cites “black hand” against Atlético and Betis
+  ฝากระบบ X หาภาพแทน: ผลฟุตบอล ลา ลีกา สเปน 2026-27 : เรอัล มาดริด บุกถล่ม อา กอรุ
+  ฝากระบบ X หาภาพแทน: Deportivo de A Coruña vs Real Madrid Box Score - December 20
+  ฝากระบบ X หาภาพแทน: Vinicius involved in heated staff confrontation as Mourinho 
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.78, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.98], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 9}) Deportivo de la Coruña 0-3 Real Madrid: resumen, g
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.23-0.43)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.60-0.74)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.04, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.89], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) Mourinho denuncia una "mano negra"
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.22-0.46)
   ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 3 (สำรอง 1)
+ข่าวใหม่ 40 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 3 (สำรอง 2)
 
-[1] AS: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
+[1] Managing Madrid: TOP 10 PLAYERS: Deportivo La Coruña 0-3 Real Madrid
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ โพสต์แล้ว id=498481313357999_122213713574769030
+
+[2] Mundo Deportivo: Vinicius, al banquillo del Real Madrid en Riazor
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
   ข้าม: editorial recovery gate (duplicate)
 
-[2] Mundo Deportivo: 0-3: El Real Madrid acaba 2026 ganando en Riazor
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ โพสต์แล้ว id=498481313357999_122213708804769030
+[3] AS: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (text_wrong — พบอักษรผิดพลาดในคำว่า บุกสחบ (มีตัวสี่เหลี่ยมผิดพลาด/ตกหล่น)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[3] Mundo Deportivo: Deportivo de A Coruña - Real Madrid, en directo: resultado, goles y polémica del partido de LaLiga EA Sports de fútbol de Primera división
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ข้าม: editorial recovery gate (gate unavailable)
+[4] Mundo Deportivo: Leo Román: "Jugamos contra el Real Madrid, sabemos del talento individual"
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 07:31
+  ✓ โพสต์แล้ว id=122213713940769030
+
+[5] Marca: El Madrid hizo lo que tenía que hacer
+  ข้าม: editorial recovery gate (duplicate)

@@ -2,126 +2,138 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 17/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 18/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 23/60 ข่าว (เกณฑ์ 6/10)
-  9/10 บทเรียน 3 ประเทศ เมื่อ”เงินประกันสังคม”ถูกเอาไปถลุง มีเรื่องเล่ากับวิโ
-  9/10 รัฐบาลล้นๆ! วันชัย มอง 8 เดือน รบ.อนุทินไม่เกิดผลงาน เห็นแต่ข่าวโกง ปช
-  9/10 “อนุทิน” เชิญทีมที่ปรึกษาหารือ ยันไม่สั่งลุยคดีฮั้ว สว.
-  9/10 เงินบาทผันผวนหนัก! ร่วงแตะ 34.27 บาท อ่อนค่าสุดรอบ 20 เดือน
-  9/10 บทบรรณาธิการ – ปากท้องปี2570
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.54, 0.97, 0.14], 'main_face_x': [0.68, 0.86], 'head_cut': False, 'collage': False, 'people_x': [0.53, 0.99], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 9}) บทเรียน 3 ประเทศ เมื่อ”เงินประกันสังคม”ถูกเอาไปถลุ
+[!] ดึงข่าวไม่ได้: TNN (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: แนวหน้า (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 6/10)
+  9/10 จับตาข้อครหา ‘ระดม อสม.’ แก้กฎหมายบัตรทอง ทำไมคนไทย 47 ล้านคน ไม่ควรมอ
+  9/10 THE STANDARD. . ปริญญา-สมชัยซัดอนุทิน ไม่ควรพูดแบบนี้ ปมส่งปกรณ์หารือป
+  9/10 PM2.5 วันนี้ อากาศดี จับตา! กทม.-ภาคกลาง-เหนือ ฝุ่นพุ่ง 22-28 ธ.ค.
+  8/10 “ภราดร” เร่งปิดช่องโหว่สินบนภาครัฐ ชู 5 มาตรการปราบทุจริต ดัน อปท.ดิจิ
+  8/10 กระทรวง DE เตรียมยื่นศาล ขอปิดเฟซบุ๊กในประเทศไทย ภายในสิ้นเดือนนี้
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.34, 58, 155, 137], 'main_face_x': [0.505, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.49, 0.98], 'face_bottom': 0.45, 'bottom_clear': False, 'score': 6}) จับตาข้อครหา ‘ระดม อสม.’ แก้กฎหมายบัตรทอง ทำไมคนไท
+  ฝากระบบ X หาภาพแทน: จับตาข้อครหา ‘ระดม อสม.’ แก้กฎหมายบัตรทอง ทำไมคนไทย 47 ล้านค
+  ฝากระบบ X หาภาพแทน: THE STANDARD. . ปริญญา-สมชัยซัดอนุทิน ไม่ควรพูดแบบนี้ ปมส่งป
+  ฝากระบบ X หาภาพแทน: PM2.5 วันนี้ อากาศดี จับตา! กทม.-ภาคกลาง-เหนือ ฝุ่นพุ่ง 22-2
+  ฝากระบบ X หาภาพแทน: “ภราดร” เร่งปิดช่องโหว่สินบนภาครัฐ ชู 5 มาตรการปราบทุจริต ดั
+  ฝากระบบ X หาภาพแทน: กระทรวง DE เตรียมยื่นศาล ขอปิดเฟซบุ๊กในประเทศไทย ภายในสิ้นเด
+  ฝากระบบ X หาภาพแทน: "กองทุนหมู่บ้าน" ไฟเขียวเพิ่มทุน 31 ล้าน ครอบคลุม 7 จังหวัด
+  ฝากระบบ X หาภาพแทน: ปลัด ยธ. ย้าย “ตฤณ” เข้ากรุเอี่ยวคดีตบทรัพย์ 2 ล้าน สร้างควา
+  [!] อ่านหน้าข่าวไม่ได้ (Exceeded 30 redirects.)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [846, 57, 981, 115], 'main_face_x': [0.39, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) ธนเดช ฉะกลาโหมกริบ จ่อบุกถาม ปมคืนตำแหน่ง พ.อ.หญิง
+  ฝากระบบ X หาภาพแทน: ธนเดช ฉะกลาโหมกริบ จ่อบุกถาม ปมคืนตำแหน่ง พ.อ.หญิง หวังไม่ใช
+  ฝากระบบ X หาภาพแทน: บอร์ด กทบ. ไฟเขียวเพิ่มทุนระยะ 3 จำนวน 31 กองทุน ครอบคลุม 7 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.985, 0.78], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.864], 'face_bottom': 0.942, 'bottom_clear': False, 'score': 3}) สว.สุนทรแนะนายกฯ นั่งหัวโต๊ะสางวิกฤตมลพิษปราจีนฯ เ
+  ฝากระบบ X หาภาพแทน: สว.สุนทรแนะนายกฯ นั่งหัวโต๊ะสางวิกฤตมลพิษปราจีนฯ เตือนอย่าปล
+  ฝากระบบ X หาภาพแทน: สส.ปชน. จี้คลังทบทวนขึ้นอากรส่งออกเศษโลหะ 50% ลั่น กระทบซาเล
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.73, 0.985, 0.147], 'main_face_x': [0.384, 0.609], 'head_cut': False, 'collage': False, 'people_x': [0.306, 0.992], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 8}) ทนายแจม ชี้เป็นสิทธิ ทักษิณ ยื่นนิรโทษ แต่ต้องใช้ม
+  ฝากระบบ X หาภาพแทน: ทนายแจม ชี้เป็นสิทธิ ทักษิณ ยื่นนิรโทษ แต่ต้องใช้มาตรฐานเดีย
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.05, 0.98, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.99], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 7}) วุฒิสภาเดือดปมตั้ง ‘ฉัตรวรรษ’ เป็น กมธ.กฎหมาย-‘นัน
+  ฝากระบบ X หาภาพแทน: วุฒิสภาเดือดปมตั้ง ‘ฉัตรวรรษ’ เป็น กมธ.กฎหมาย-‘นันทนา’ โวยหว
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.04, 0.97, 0.15], 'main_face_x': [0.68, 0.87], 'head_cut': False, 'collage': False, 'people_x': [0.5, 0.99], 'face_bottom': 0.32, 'bottom_clear': True, 'score': 9}) บทเรียน 3 ประเทศ เมื่อ”เงินประกันสังคม”ถูกเอาไปถลุ
   ฝากระบบ X หาภาพแทน: บทเรียน 3 ประเทศ เมื่อ”เงินประกันสังคม”ถูกเอาไปถลุง มีเรื่อง
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.62], 'head_cut': False, 'collage': True, 'people_x': [0.18, 0.96], 'face_bottom': 0.53, 'bottom_clear': False, 'score': 7}) รัฐบาลล้นๆ! วันชัย มอง 8 เดือน รบ.อนุทินไม่เกิดผลง
-  ฝากระบบ X หาภาพแทน: รัฐบาลล้นๆ! วันชัย มอง 8 เดือน รบ.อนุทินไม่เกิดผลงาน เห็นแต่
-  ฝากระบบ X หาภาพแทน: “อนุทิน” เชิญทีมที่ปรึกษาหารือ ยันไม่สั่งลุยคดีฮั้ว สว.
-  ฝากระบบ X หาภาพแทน: เงินบาทผันผวนหนัก! ร่วงแตะ 34.27 บาท อ่อนค่าสุดรอบ 20 เดือน
-  [!] อ่านหน้าข่าวไม่ได้ (500 Server Error: Internal Server Error for url: https://www.khaosod.co.th/polit)
-  ฝากระบบ X หาภาพแทน: บทบรรณาธิการ – ปากท้องปี2570
-  ฝากระบบ X หาภาพแทน: ศาลสั่งรวมสำนวนฟ้องฮั้วสว. เป็นคดีเดียว ลาก กกต.-ฝ่ายการเมือ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': True, 'score': 8}) ‘วุฒิสภา’ เดือด ปมตั้ง ‘ฉัตรวรรษ’ เป็น กมธ.กฎหมาย 
-  ฝากระบบ X หาภาพแทน: ‘วุฒิสภา’ เดือด ปมตั้ง ‘ฉัตรวรรษ’ เป็น กมธ.กฎหมาย – ‘นันทนา’
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.046, 0.963, 0.969], 'main_face_x': [0.347, 0.627], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.999], 'face_bottom': 0.499, 'bottom_clear': True, 'score': 8}) ปลัด ยธ. ขีดเส้น 7 วันรู้ผลสอบปมเจ้าหน้าที่ DSI เอ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.897, 0.038, 0.985, 0.151], 'main_face_x': [0.354, 0.609], 'head_cut': False, 'collage': False, 'people_x': [0.222, 1.0], 'face_bottom': 0.493, 'bottom_clear': True, 'score': 8}) ปลัด ยธ. ขีดเส้น 7 วันรู้ผลสอบปมเจ้าหน้าที่ DSI เอ
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.13], 'main_face_x': [0.65, 0.98], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.98], 'face_bottom': 0.82, 'bottom_clear': False, 'score': 6}) ทักษิณ ชินวัตร : คนไทยรู้ทุกเรื่อง เป็นประเทศที่คน
-  ฝากระบบ X หาภาพแทน: ทักษิณ ชินวัตร : คนไทยรู้ทุกเรื่อง เป็นประเทศที่คนฉลาด แต่ขา
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.071, 0.985, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) สนง.เลขานุการ ประธาน กสทช. เปิดหนังสือ ชี้ตั้งคนแท
-  ฝากระบบ X หาภาพแทน: สนง.เลขานุการ ประธาน กสทช. เปิดหนังสือ ชี้ตั้งคนแทนประธานฯ ส
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [148, 30, 250, 115], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [297, 917], 'face_bottom': 0.942, 'bottom_clear': False, 'score': 6}) พ.ร.บ.สร้างเสริมสังคมสันติสุข มีปัญหาตั้งแต่ต้นทาง
-  ฝากระบบ X หาภาพแทน: พ.ร.บ.สร้างเสริมสังคมสันติสุข มีปัญหาตั้งแต่ต้นทาง
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.89, 0.04, 0.98, 0.09], 'main_face_x': [0.04, 0.19], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': True, 'score': 6}) ขานรับ นายกฯสั่ง เร่งยกระดับกำลังพลฝึกเข้ม 219 นาย
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.046, 0.985, 0.144], 'main_face_x': [0.435, 0.575], 'head_cut': False, 'collage': True, 'people_x': [0.359, 0.932], 'face_bottom': 0.772, 'bottom_clear': True, 'score': 6}) ‘วุฒิฯ’ถกรายงานปฏิรูปบัตรทอง ‘นพ.อนุกูล’เผยคณะทำงา
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.932, 98, 0.995, 129], 'main_face_x': [0.812, 0.942], 'head_cut': False, 'collage': True, 'people_x': [0.772, 0.975], 'face_bottom': 0.165, 'bottom_clear': False, 'score': 6}) ‘วุฒิฯ’ถกรายงานปฏิรูปบัตรทอง ‘นพ.อนุกูล’เผยคณะทำงา
+  ฝากระบบ X หาภาพแทน: ‘วุฒิฯ’ถกรายงานปฏิรูปบัตรทอง ‘นพ.อนุกูล’เผยคณะทำงานยกร่างแก้
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] ไทยโพสต์: ปลัด ยธ. ขีดเส้นสอบปมเจ้าหน้าที่ดีเอสไอ เอี่ยวรีดเงิน 2 ล้าน ให้จบใน 7 วัน
+[1] ไทยโพสต์: กองทุนละ 1 ล้านบาท! ‘สุขสมรวย’ นำบอร์ด กทบ. ไฟเขียวเพิ่มทุน 31 กองทุน
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
   ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[2] เดลินิวส์: ปลัด ยธ. ขีดเส้น 7 วันรู้ผลสอบปมเจ้าหน้าที่ DSI เอี่ยวตบทรัพย์ ยันไม่ละเว้นอาญา-วินัย
+[2] ไทยโพสต์: ปลัด ยธ. ขีดเส้นสอบปมเจ้าหน้าที่ดีเอสไอ เอี่ยวรีดเงิน 2 ล้าน ให้จบใน 7 วัน
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนหัวไมโครโฟนหลายตัว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนไมโครโฟนด้านล่างภาพ) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[3] มติชน: ณัฐพล แถลงโต้รายงานสอบวิทยานิพนธ์ ชุดบวรศักดิ์ ยัน 5 ผู้เชี่ยวชาญไม่มีใครชี้ผิดจริยธรรม
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
-[4] ข่าวสด: ขานรับ นายกฯสั่ง เร่งยกระดับกำลังพลฝึกเข้ม 219 นาย รับมือไฟป่า-ซูเปอร์เอลนีโญ
+[3] เดลินิวส์: ปลัด ยธ. ขีดเส้น 7 วันรู้ผลสอบปมเจ้าหน้าที่ DSI เอี่ยวตบทรัพย์ ยันไม่ละเว้นอาญา-วินัย
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
   (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ✓ โพสต์แล้ว id=533904023765526_1029057886939316
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวอื่นๆ บนไมโครโฟนหลายตัว (PPTV 36, One News, Top News, ช่อง 3)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 22/60 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~50 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 23/60 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 วันหลังแข่ง: เล่นข่าวเกมที่เพิ่งแข่งหนักๆ
-คัดข่าวตามความน่าสนใจ: ผ่าน 49/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Vinicius bites back at opposition fans after latest Mourinho snub
+คัดข่าวตามความน่าสนใจ: ผ่าน 53/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Real Madrid, Mourinho: "8 points behind Barcelona? There was a 'dark h
   9/10 'Extraordinarily difficult..': Jose Mourinho on benching Vinicius Jr
   9/10 Mourinho Reveals 'Truth' Behind Vinicius' Limited Minutes
-  9/10 Mourinho admits it ‘hurts my heart’ to leave Vinicius on Madrid bench
-  9/10 Mourinho explains why it 'breaks my heart' to bench Vinicius
-  ฝากระบบ X หาภาพแทน: Vinicius bites back at opposition fans after latest Mourinho
+  9/10 Jose Mourinho claims 'dark hand' cost Real Madrid points despite 3-0 w
+  9/10 Mourinho admits it 'hurts my heart' to leave Vinicius on Madrid bench
+  ฝากระบบ X หาภาพแทน: Real Madrid, Mourinho: "8 points behind Barcelona? There was
   ฝากระบบ X หาภาพแทน: 'Extraordinarily difficult..': Jose Mourinho on benching Vin
   ฝากระบบ X หาภาพแทน: Mourinho Reveals 'Truth' Behind Vinicius' Limited Minutes
-  ฝากระบบ X หาภาพแทน: Mourinho admits it ‘hurts my heart’ to leave Vinicius on Mad
+  ฝากระบบ X หาภาพแทน: Jose Mourinho claims 'dark hand' cost Real Madrid points des
+  ฝากระบบ X หาภาพแทน: Mourinho admits it 'hurts my heart' to leave Vinicius on Mad
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.207, 0.781], 'head_cut': False, 'collage': False, 'people_x': [0.161, 0.916], 'face_bottom': 0.957, 'bottom_clear': True, 'score': 9}) José Mourinho: 'Mano negra' y Navidades oscuras
   ฝากระบบ X หาภาพแทน: Mourinho explains why it 'breaks my heart' to bench Vinicius
   ฝากระบบ X หาภาพแทน: Mourinho Calls Vinicius Benching 'Extraordinarily Difficult'
+  ฝากระบบ X หาภาพแทน: Mourinho Defends Decision to Bench Real Madrid Star Vinicius
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) Mbappé scores twice and Courtois makes seven saves
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.65, 0.95], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) Mbappé scores twice and Courtois makes seven saves
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.51, 0.54], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) Mbappé scores twice and Courtois makes seven saves
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ฝากระบบ X หาภาพแทน: Mbappé scores twice and Courtois makes seven saves as Real M
   ฝากระบบ X หาภาพแทน: Jose Mourinho labels Vinicius Junior benching as 'heartbreak
   ฝากระบบ X หาภาพแทน: Jose Mourinho Sends Clear Message To Vinicius Junior After B
   ฝากระบบ X หาภาพแทน: Vinicius Junior: José Mourinho explains real reason behind h
   ฝากระบบ X หาภาพแทน: Mourinho says benching Vinicius ‘hurts my heart’ after Real’
-  ฝากระบบ X หาภาพแทน: LaLiga: They're doing great job - Mourinho singles out two R
+  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
   ฝากระบบ X หาภาพแทน: LaLiga: Real reason I'm benching Vinicius Jr - Mourinho open
   ฝากระบบ X หาภาพแทน: Jose Mourinho: Benching Vinicius Junior 'Hurts My Heart'
   ฝากระบบ X หาภาพแทน: Mourinho causes controversy because of Vinicius: "The decisi
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.23-0.42)
-  ฝากระบบ X หาภาพแทน: Mourinho Admits It Hurts to Leave Vinícius on the Bench
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.41], 'head_cut': False, 'collage': True, 'people_x': [0.03, 1.0], 'face_bottom': 0.97, 'bottom_clear': True, 'score': 6}) Forget Fergie’s Man Utd or Klopp’s Liverpool… Arse
-  ฝากระบบ X หาภาพแทน: Forget Fergie’s Man Utd or Klopp’s Liverpool… Arsenal must b
-  ฝากระบบ X หาภาพแทน: Jose Mourinho claims 'dark hand' cost Real Madrid points des
+  ฝากระบบ X หาภาพแทน: "เอ็มบัปเป้" เหมาเบิ้ล "เบลลิงแฮม" ปิดกล่อง เรอัล มาดริด บุก
+  ฝากระบบ X หาภาพแทน: Mourinho drops huge Vini Jr transfer update after leaving hi
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.45)
+  ฝากระบบ X หาภาพแทน: Liverpool ‘submit offer’ for Real Madrid star as Jose Mourin
+  ฝากระบบ X หาภาพแทน: Vinicius bites back at opposition fans after latest Mourinho
   ฝากระบบ X หาภาพแทน: What is Real Madrid’s record with and without Vinicius in th
   ฝากระบบ X หาภาพแทน: Mbappe faces a new reality under Mourinho
   ฝากระบบ X หาภาพแทน: Mourinho angers referees for a third time as official compla
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.78], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.85], 'face_bottom': 0.96, 'bottom_clear': True, 'score': 8}) José Mourinho: 'Mano negra' y Navidades oscuras
-  ฝากระบบ X หาภาพแทน: José Mourinho: 'Mano negra' y Navidades oscuras
+  ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CL
   ฝากระบบ X หาภาพแทน: New development: Mourinho stops Vinicius from clashing with 
   ฝากระบบ X หาภาพแทน: Mourinho quietly tames Vinicius: the Brazilian star is no lo
+  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Vinicius Jr to Arsenal
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด จับตาแข้งตัวตัดสินเกม
   ฝากระบบ X หาภาพแทน: Valdano opens up on a sensitive issue: Vinicius situation le
-  ฝากระบบ X หาภาพแทน: LaLiga: Dark forces behind Real Madrid's defeats to Atletico
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ฝากระบบ X หาภาพแทน: ไฮไลท์บอลสด เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด ลาลีกา สเปน
   ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด ทำไมสกอร์ 0-3 ถึงหลอกตา
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.49-0.62)
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด สกอร์ 0-3
+  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/primera/deportivo-de-)
+  ฝากระบบ X หาภาพแทน: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y res
   ฝากระบบ X หาภาพแทน: Real Madrid coach Jose Mourinho responds after Vinicius Juni
   ฝากระบบ X หาภาพแทน: Mourinho on Vinícius Júnior's new role at Real Madrid
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.93], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) Valdano revisa el nuevo "estatus" de Vinicus en el
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.18, 'bottom_clear': True, 'score': 7}) Valdano revisa el nuevo "estatus" de Vinicus en el
+  ฝากระบบ X หาภาพแทน: LaLiga: They're doing great job - Mourinho singles out two R
+  ฝากระบบ X หาภาพแทน: Mourinho's Real Madrid must 'speak on the pitch' in Liga bat
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) Valdano revisa el nuevo "estatus" de Vinicus en el
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.85], 'face_bottom': 0.17, 'bottom_clear': True, 'score': 7}) Valdano revisa el nuevo "estatus" de Vinicus en el
   ฝากระบบ X หาภาพแทน: Valdano revisa el nuevo "estatus" de Vinicus en el Madrid y 
+  ฝากระบบ X หาภาพแทน: Door 'even more closed' on Endrick exit - Real Madrid manage
   ฝากระบบ X หาภาพแทน: เช็กที่นี่! สรุปผลบอล 3 ลีก "อาร์เซนอล" เฉือน "แมนยู" 3-2 "เ
-  ฝากระบบ X หาภาพแทน: Mourinho backtracks when asked about 'dark hand' in Real Mad
-  ฝากระบบ X หาภาพแทน: Mbappe scores twice on his 28th birthday, but Mourinho says 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.85], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9}) Vinicius Jr sent eight-word warning over Real Madr
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.83], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 9}) Vinicius Jr sent eight-word warning over Real Madr
+  ฝากระบบ X หาภาพแทน: Vinicius Jr sent eight-word warning over Real Madrid future 
   ฝากระบบ X หาภาพแทน: Spanish journalist: Mourinho's method is to stick with a sta
-  ฝากระบบ X หาภาพแทน: Visible frustration and Mourinho’s snub: Milan’s Endrick hop
-  ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CL
-  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Vinicius Jr to Arsenal
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.78)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.51)
   ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 49 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+ข่าวใหม่ 53 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] Managing Madrid: Real Madrid Beat Deportivo 3-0 to Close Out 2026 La Liga Season
+[1] talkSPORT: Jose Mourinho drops huge Vinicius Jr transfer update after leaving him on bench
   ข้าม: editorial recovery gate (duplicate)
 
-[2] AS: Deportivo de la Coruña 0-3 Real Madrid: resumen, goles y resultado
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check your plan and billing details. For more information on t)
-  ข้าม: editorial recovery gate (duplicate)
-
-[3] Marca: Más resultado que partido
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ โพสต์แล้ว id=498481313357999_122213770418769030
+[2] Mundo Deportivo: Vinicius se va de vacaciones en mitad del huracán: "Una semana en paz"
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน

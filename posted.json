@@ -1139,12 +1139,19 @@
 "533904023765526|https://www.thaipost.net/?p=1132099",
 "533904023765526|https://thestandard.co/?p=1290805",
 "533904023765526|https://thestandard.co/?p=1290842",
-"533904023765526|https://www.khaosod.co.th/?p=10508949"
+"533904023765526|https://www.khaosod.co.th/?p=10508949",
+"533904023765526|https://www.thairath.co.th/news/politic/2979508",
+"533904023765526|https://www.khaosod.co.th/?p=10509054",
+"533904023765526|https://thestandard.co/?p=1291007",
+"533904023765526|https://www.khaosod.co.th/?p=10508980",
+"533904023765526|https://www.thaipost.net/?p=1132405",
+"498481313357999|https://www.mundodeportivo.com/futbol/real-madrid/20261221/1004265483/jugada-diomande-enamora-madridismo-esto-sentado-vinicius.html",
+"498481313357999|https://www.marca.com/radio/2026/12/21/pablo-villa-rinde-mbappe-hemos-llegado-punto-esperamos-gol-produzca.html"
 ],
 "daily": {
 "2026-12-21": {
-"498481313357999": 5,
-"533904023765526": 5
+"498481313357999": 7,
+"533904023765526": 10
 }
 },
 "stories": {
@@ -1171,30 +1178,6 @@
 }
 },
 "498481313357999": {
-"mourinho-squad-deportivo": {
-"ts": 1797686422.7548962,
-"title": "Mourinho convoca a Endrick para medirse al Deportivo"
-},
-"mbappe-fitness-arsenal": {
-"ts": 1797686434.469286,
-"title": "Endrick podría marcharse del Real Madrid acogiéndose a la normativa FIFA"
-},
-"lucas-vazquez-interview": {
-"ts": 1797686445.9295251,
-"title": "DAILY THREAD | Dec 19, 2026"
-},
-"szoboszlai-liverpool-real-madrid": {
-"ts": 1797686511.3410122,
-"title": "Real Madrid on alert as Szoboszlai ‘rocked’ by Liverpool situation under Iraola"
-},
-"trent-liverpool-real-madrid": {
-"ts": 1797697339.9046628,
-"title": "Trent Alexander-Arnold reacts after learning Liverpool actively trying to sign him from Real Madrid "
-},
-"olise-madrid-psg": {
-"ts": 1797700707.7386458,
-"title": "Olise sigue sin llegar a un acuerdo con el Bayern y comienza la guerra fría entre el Madrid y el PSG"
-},
 "trent-bayern-munich-january": {
 "ts": 1797725977.0926292,
 "title": "Trent Alexander-Arnold: Bayern Munich reach decision on signing Real Madrid flop in January"

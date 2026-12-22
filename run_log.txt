@@ -3,10 +3,15 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
+ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: Thai PBS (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
@@ -18,7 +23,8 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {

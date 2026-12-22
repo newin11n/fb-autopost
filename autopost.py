@@ -23,6 +23,7 @@ import unicodedata
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 
+import quota_guard as qg
 import feedparser
 import requests
 import yaml
@@ -377,6 +378,42 @@ def note_need_photo(page_key, item):
     print(f"  ฝากระบบ X หาภาพแทน: {item['title'][:60]}")
 
 
+def gemini_request(model, **kwargs):
+    status = qg.blocked(model)
+    if status:
+        raise requests.RequestException(f"Gemini {model} {status}: cooldown")
+    try:
+        response = requests.post(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+            headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()}, **kwargs)
+    except requests.RequestException:
+        qg.record(model,"network")
+        raise
+    qg.record(model,str(response.status_code))
+    qg.block_model(model, response)
+    return response
+
+
+def vision_json(model, buf, prompt, cache_key, required):
+    cached = qg.get(cache_key)
+    if isinstance(cached, dict) and all(type(cached.get(k)) is bool for k in required):
+        return cached
+    r = gemini_request(model,
+        json={"contents": [{"parts": [
+            {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}},
+            {"text": prompt}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0}},
+        timeout=40)
+    if r.status_code != 200:
+        raise RuntimeError(f"Gemini {model} {r.status_code}")
+    m = re.search(r"\{.*\}", r.json()["candidates"][0]["content"]["parts"][0]["text"], re.S)
+    v = json.loads(m.group(0))
+    if not isinstance(v, dict) or not all(type(v.get(k)) is bool for k in required):
+        raise ValueError("incomplete vision result")
+    qg.put(cache_key, v, ttl=43200)
+    return v
+
+
 def card_qc(card_bytes, page_cfg, headline=""):
     """ตรวจการ์ดที่ทำเสร็จแล้วก่อนโพสต์ (ผู้ใช้สั่ง 2026-12-10: ตรวจก่อนโพสต์ ไม่ใช่โพสต์แล้วตามลบ)
     คืน (ผ่าน?, เหตุผล) — ถ้า AI ใช้ไม่ได้ ให้ผ่าน (ไม่ให้ระบบหยุดโพสต์)"""
@@ -409,18 +446,8 @@ def card_qc(card_bytes, page_cfg, headline=""):
     models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
     for model in models:
         try:
-            r = requests.post(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()},
-                json={"contents": [{"parts": [
-                    {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}},
-                    {"text": prompt}]}],
-                    "generationConfig": {"responseMimeType": "application/json", "temperature": 0}},
-                timeout=40)
-            if r.status_code != 200:
-                continue
-            m = re.search(r"\{.*\}", r.json()["candidates"][0]["content"]["parts"][0]["text"], re.S)
-            v = json.loads(m.group(0))
+            v = vision_json(model, buf, prompt, qg.key("card-v1", models, prompt, qg.hashlib.sha256(card_bytes).hexdigest()),
+                ["ghost_text", "other_logo", "face_covered", "head_cut", "foreign_text", "weak", "text_wrong", "text_overlap"])
             keys = ["ghost_text", "other_logo", "face_covered", "foreign_text", "weak", "text_overlap"] + (["text_wrong"] if headline else [])
             if page_cfg.get("card_style") == "windista_x":
                 keys.append("head_cut")
@@ -467,20 +494,13 @@ def photo_looks_good(im, item, page_cfg):
    (เช่น ท่าทางยิงประตู ฉลองประตู มือที่กำลังชี้/ชูถ้วย สีหน้า) — ถ้ามีแค่ลำตัว ขา พื้นสนาม ฉากหลัง โต๊ะ ถือว่า true,
  "score": 1-10 ความสวยและคมชัดของภาพ และความเหมาะกับการเป็นภาพข่าวที่มีพาดหัว (เบลอ แตก มืด ภาพเล็กต่อกันหลายรูป ซูมไกลจนเห็นคนเล็กนิดเดียว = ต่ำ)}"""
     models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
+    photo_key = qg.key("photo-v1", models, prompt, im.size, qg.hashlib.sha256(im.tobytes()).hexdigest())
+    if qg.get(photo_key) is not None:
+        PHOTO_AI_CALLS -= 1
     for model in models:
         try:
-            r = requests.post(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()},
-                json={"contents": [{"parts": [
-                    {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(buf.getvalue()).decode()}},
-                    {"text": prompt}]}],
-                    "generationConfig": {"responseMimeType": "application/json", "temperature": 0}},
-                timeout=40)
-            if r.status_code != 200:
-                continue
-            m = re.search(r"\{.*\}", r.json()["candidates"][0]["content"]["parts"][0]["text"], re.S)
-            v = json.loads(m.group(0))
+            v = vision_json(model, buf, prompt, photo_key,
+                ["relevant", "photo", "text_overlay", "text_bottom", "watermark", "head_cut", "collage", "bottom_clear"])
             wm = bool(v.get("watermark", False))
             item["_wm"] = wm
             try:
@@ -805,9 +825,7 @@ def ai_gemini(prompt, cfg, raw=False):
     last = ""
     for model in models:  # ถ้าโมเดลแรกคนใช้เยอะ (503/429) หรือค้าง/ต่อไม่ได้ ลองโมเดลสำรอง
         try:
-            r = requests.post(
-                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()},
+            r = gemini_request(model,
                 json={
                     "contents": [{"parts": [{"text": prompt}]}],
                     "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7},
@@ -886,7 +904,20 @@ def rank_items(items, page_cfg, cfg, stories=None):
     if not focus or not items:
         return items
     cand = items[:60]
-    lines = "\n".join(f"{n}. {i['title']}" for n, i in enumerate(cand))
+    recovery = page_cfg.get("quality_recovery")
+    policy = qg.key("rank-v1", page_cfg.get("id", page_cfg["name"]), focus, page_cfg.get("low_interest"),
+                    page_cfg.get("_match_note"), cfg.get("gemini_model"), cfg.get("gemini_fallback_models"))
+    score_keys = {n: qg.key(policy, i.get("id"), i.get("title"), i.get("summary"), i.get("ts")) for n, i in enumerate(cand)}
+    scores = {}
+    if recovery:
+        for n, sk in score_keys.items():
+            score = qg.get(sk)
+            if type(score) is int and 0 <= score <= 10:
+                scores[n] = score
+    pending = [(n,i) for n,i in enumerate(cand) if n not in scores]
+    lines = "\n".join(f"{j}. {i['title']}" for j, (_,i) in enumerate(pending))
+    if recovery and scores:
+        print(f"  AI score cache: {len(scores)}/{len(cand)} unchanged items")
     done = "\n".join(f"- {k}: {t}" for k, t in stories.items()) or "(ยังไม่มี)"
     prompt = f"""คุณคือบรรณาธิการเพจ "{page_cfg['name']}" บน Facebook
 ให้คะแนนพาดหัวข่าวแต่ละข่าว 1-10 ว่าคนดูเพจนี้จะสนใจ กดอ่าน คอมเมนต์ แชร์ มากแค่ไหน
@@ -909,24 +940,31 @@ def rank_items(items, page_cfg, cfg, stories=None):
 
 พาดหัว:
 {lines}"""
-    try:
-        for attempt in range(4):      # AI คนใช้เยอะ (503) ลองใหม่ ไม่งั้นข่าวไม่ผ่านคัดจะหลุดไปโพสต์
-            try:
-                text = ai_gemini(prompt, cfg, raw=True)
-                break
-            except Exception as e:
-                if attempt == 3:
-                    raise
-                print(f"  (ให้คะแนนข่าวไม่ได้ ลองใหม่: {str(e)[:60]})")
-                time.sleep(20 * (attempt + 1))
-        m = re.search(r"\{.*\}", text, re.S)
-        data = json.loads(m.group(0))["scores"]
-        scores = {int(x["n"]): int(x["s"]) for x in data}
-        keys = {int(x["n"]): re.sub(r"[^a-z0-9-]", "", str(x.get("k") or "").lower())[:60] for x in data}
-    except Exception as e:
-        # AI ใช้ไม่ได้จริงๆ: ข้ามรอบนี้ไปก่อน ดีกว่าโพสต์ข่าวที่ไม่ผ่านการคัด (รอบหน้าค่อยไล่ตามเป้า)
-        print(f"[!] ให้คะแนนข่าวไม่ได้ ({str(e)[:120]}) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด")
-        return []
+    keys = {}
+    if pending:
+        try:
+            for attempt in range(4):
+                try:
+                    text = ai_gemini(prompt, cfg, raw=True)
+                    break
+                except Exception as e:
+                    if attempt == 3 or "429" in str(e) or "cooldown" in str(e):
+                        raise
+                    print(f"  (ให้คะแนนข่าวไม่ได้ ลองใหม่: {str(e)[:60]})")
+                    time.sleep(20 * (attempt + 1))
+            m = re.search(r"\{.*\}", text, re.S)
+            data = json.loads(m.group(0))["scores"]
+            fresh = {int(x["n"]): (int(x["s"]), re.sub(r"[^a-z0-9-]", "", str(x.get("k") or "").lower())[:60]) for x in data}
+            for j, (n, _) in enumerate(pending):
+                if j not in fresh or not 0 <= fresh[j][0] <= 10:
+                    continue  # missing/malformed scores cannot pass
+                scores[n], keys[n] = fresh[j]
+                if recovery:
+                    qg.put(score_keys[n], scores[n], ttl=7200)
+        except Exception as e:
+            print(f"[!] ให้คะแนนข่าวไม่ได้ ({str(e)[:120]}) — ไม่ใช้ข่าวที่ยังไม่ได้คัด")
+            if not scores:
+                return []
     floor = page_cfg.get("min_interest", 6)
     recovery = page_cfg.get("quality_recovery")
     ranked = sorted(((scores.get(n, 0), n, i) for n, i in enumerate(cand)), key=lambda x: (-x[0], x[1]))
@@ -1048,6 +1086,8 @@ def write_post(item, cfg, page_cfg):
             return post, True
         except Exception as e:
             print(f"[!] AI ผิดพลาด ({' '.join(str(e).split())[:200]})")
+            if "429" in str(e) or "cooldown" in str(e):
+                break
             time.sleep(10 * (attempt + 1))
     return fallback, False
 
@@ -1650,6 +1690,19 @@ def exact_duplicate(texts, heads):
     return next((h for h in heads if key(h) in seen), None)
 
 
+def rejection_key(item, page):
+    return qg.key("editorial-reject-v1", page.get("id", page["name"]), page.get("recovery_editorial"),
+                  page.get("interest_focus"), item.get("id"), item.get("title"), item.get("summary"), item.get("ts"))
+
+
+def unchanged_rejected(item, page):
+    entry = qg.get(rejection_key(item, page))
+    if not isinstance(entry, dict):
+        return False
+    body = fetch_article_text(item).strip()
+    return bool(body and qg.key(body) == entry.get("body"))
+
+
 def recovery_gate(item, post, page, cfg, heads):
     """Fail closed before publishing: the source must support a timely, distinct story."""
     source = (item.get("_text") or item.get("summary") or "").strip()
@@ -1692,6 +1745,8 @@ def recovery_gate(item, post, page, cfg, heads):
         decision = json.loads(match.group(1)).get("decision") if match else None
     except Exception:
         decision = None
+    if decision in ("duplicate", "off_scope", "stale"):
+        qg.put(rejection_key(item, page), {"body": qg.key(source), "reason": decision}, ttl=7200)
     return decision == "publish", decision if isinstance(decision, str) and decision in {
         "publish", "duplicate", "stale", "off_scope", "unsupported"
     } else "gate unavailable"
@@ -1844,6 +1899,11 @@ def main():
         known = {k: v.get("title", "") for k, v in stories.items()}
         for n_, h_ in enumerate(PAGE_HEADS.get(page_id, [])[:160]):   # โพสต์บนเพจจริง (รวมระบบ X)
             known[f"onpage-{n_}"] = h_
+        if page.get("quality_recovery"):
+            prior = len(unique)
+            unique = [i for i in unique if not unchanged_rejected(i, page)]
+            if prior != len(unique):
+                print(f"  Editorial reject cache: {prior-len(unique)} unchanged sources skipped")
         unique = rank_items(unique, page, cfg, known)
         todo = []
         if page.get("prefer_photo", True):

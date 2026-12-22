@@ -52,6 +52,7 @@ jobs:
           git add posted.json run_log.txt 2>/dev/null || git add posted.json
           if [ -f names_cache.json ]; then git add names_cache.json; fi
           if [ -f need_photo.json ]; then git add need_photo.json; fi
+          if [ -f ai_cache.json ]; then git add ai_cache.json; fi
           git diff --cached --quiet && exit 0
           git commit -m "update posted list"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done

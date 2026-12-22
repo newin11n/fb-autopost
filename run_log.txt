@@ -2,111 +2,115 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 7/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: ข่าวการเมือง (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%99%20OR%20%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A2%20OR%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%20OR%20%E0%B8%AA%E0%B8%AA.%20%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%20OR%20%E0%B8%8B%E0%B8%B1%E0%B8%94%20OR%20%E0%B8%AA%E0%B8%A7%E0%B8%99%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 6/10)
-  9/10 AIS สนับสนุน อว. และ สถาบันวิจัยดาราศาสตร์แห่งชาติ ขับเคลื่อนนวัตกรรมแ
-  9/10 นายกฯ สั่งทุกหน่วยงานลดขั้นตอนราชการสู่ดิจิทัล รับกฎหมายอำนวยความสะดวก
-  9/10 ครม. เคาะกรอบงบปี 71 วงเงิน 3.915 ล้านล้านบาท ลดขาดดุลเหลือ 3.02% ของ 
-  9/10 ‘สุชาติ’ สั่งกรมอุทยานฯ เข้มงวด ‘ขบวนการค้ามนุษย์’ ไม่ให้ใช้เส้นทางลำเ
-  9/10 จากโครงการแก้มลพิษ สู่มหากาพย์ทุจริต! กวาง ทัสนันทน์ ย้อนรอยคลองด่าน ง
-  ฝากระบบ X หาภาพแทน: AIS สนับสนุน อว. และ สถาบันวิจัยดาราศาสตร์แห่งชาติ ขับเคลื่อ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [31, 64, 149, 138], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [444, 663], 'face_bottom': 0.082, 'bottom_clear': True, 'score': 8}) นายกฯ สั่งทุกหน่วยงานลดขั้นตอนราชการสู่ดิจิทัล รับ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.91], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) นายกฯ สั่งทุกหน่วยงานลดขั้นตอนราชการสู่ดิจิทัล รับ
-  ฝากระบบ X หาภาพแทน: นายกฯ สั่งทุกหน่วยงานลดขั้นตอนราชการสู่ดิจิทัล รับกฎหมายอำนว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.05, 0.03, 0.18, 0.16], 'main_face_x': [0.45, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.31, 0.76], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 7}) ครม. เคาะกรอบงบปี 71 วงเงิน 3.915 ล้านล้านบาท ลดขา
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ครม. เคาะกรอบงบปี 71 วงเงิน 3.915 ล้านล้านบาท ลดขา
-  ฝากระบบ X หาภาพแทน: ครม. เคาะกรอบงบปี 71 วงเงิน 3.915 ล้านล้านบาท ลดขาดดุลเหลือ 
-  ฝากระบบ X หาภาพแทน: จากโครงการแก้มลพิษ สู่มหากาพย์ทุจริต! กวาง ทัสนันทน์ ย้อนรอย
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.05, 0.16, 0.13], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ACT เปิด 10 ข่าวคอร์รัปชันแห่งปี 69 ชี้กลโกงซ้ำรอย
-  ฝากระบบ X หาภาพแทน: ACT เปิด 10 ข่าวคอร์รัปชันแห่งปี 69 ชี้กลโกงซ้ำรอย–กลไกตรวจส
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.106, 0.985, 0.181], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ‘วราวุธ’ เร่งปราบแก๊งทิ้งขยะพิษ ดึงปปง.ฟันยึดทรัพย
-  ฝากระบบ X หาภาพแทน: ‘วราวุธ’ เร่งปราบแก๊งทิ้งขยะพิษ ดึงปปง.ฟันยึดทรัพย์ ประสานพา
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [37, 58, 155, 139], 'main_face_x': [0.38, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.305, 0.675], 'face_bottom': 0.4, 'bottom_clear': True, 'score': 9}) ‘ชัชชาติ’ เคาะโบนัส กทม. ปี 69 วงเงิน 1,700 ล้านบา
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.86], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) ‘ชัชชาติ’ เคาะโบนัส กทม. ปี 69 วงเงิน 1,700 ล้านบา
-  ฝากระบบ X หาภาพแทน: ‘ชัชชาติ’ เคาะโบนัส กทม. ปี 69 วงเงิน 1,700 ล้านบาท ครอบคลุม
-  ฝากระบบ X หาภาพแทน: 10 มี.ค. ชี้ชะตานายกฯ และ 19 ชื่อ ถ้าศาลรับฟ้อง หวังว่าจะได้
+คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ขนลุก หนาวแทนไชยชนก! หมอวรงค์เปิดหลักฐานใหม่ เอไอ Passport ชี้ TOR มัด
+  8/10 ‘นายกฯ’ยันศก.ดี ไม่ใช่’รายได้’ปชช.เพิ่มขึ้น บอกทุกปท.มี’คนจน-ทุกชนชั้น
+  8/10 ‘เท้ง’ ชี้ปิดสมัยสภาฯ ลุยลงพื้นที่ ใช้ ครม.เงา หลังปีใหม่
+  8/10 นายกฯ รับร่วมโต๊ะอาหาร ‘เตีย บัญ-เตีย เซ็ยฮา’ สัญญาณบวกฟื้นเจรจาเขตแดน
+  8/10 โฆษกรัฐบาล งัดภาพ ‘อภิสิทธิ์’ ใส่เสื้อติดโลโก้ 88 ถามเข้าข่ายโฆษณาเว็บ
+  ฝากระบบ X หาภาพแทน: ขนลุก หนาวแทนไชยชนก! หมอวรงค์เปิดหลักฐานใหม่ เอไอ Passport ช
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) ‘นายกฯ’ยันศก.ดี ไม่ใช่’รายได้’ปชช.เพิ่มขึ้น บอกทุก
+  ฝากระบบ X หาภาพแทน: ‘นายกฯ’ยันศก.ดี ไม่ใช่’รายได้’ปชช.เพิ่มขึ้น บอกทุกปท.มี’คนจน
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.15, 0.65], 'head_cut': True, 'collage': False, 'people_x': [0.15, 1.0], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 8}) ‘เท้ง’ ชี้ปิดสมัยสภาฯ ลุยลงพื้นที่ ใช้ ครม.เงา หลั
+  ฝากระบบ X หาภาพแทน: ‘เท้ง’ ชี้ปิดสมัยสภาฯ ลุยลงพื้นที่ ใช้ ครม.เงา หลังปีใหม่
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: นายกฯ รับร่วมโต๊ะอาหาร ‘เตีย บัญ-เตีย เซ็ยฮา’ สัญญาณบวกฟื้นเ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: โฆษกรัฐบาล งัดภาพ ‘อภิสิทธิ์’ ใส่เสื้อติดโลโก้ 88 ถามเข้าข่า
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: เท้ง ยันยุทธการโรยเกลือ เตรียมเอาผิดกว่า 10 คดี มีทั้ง TH-AI
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: โฆษกรัฐบาลย้อนถาม ปชป. อภิสิทธิ์สวมเสื้อติดโลโก้ ‘88’ เข้าข่
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ยังได้เฮ’โบนัส’ข้าราชการ-ลูกจ้าง เกือบ 9 แสนคน เน้นดูแลกลุ่ม
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: เท้ง แนะเปิดรายละเอียด ปม ‘ปกรณ์’ จ่อหารือ ‘ปธ.ศาลฎีกา’ หวั่
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ส.ว.ลุกฉะป.ป.ช. ดองคำร้องหมื่นเรื่อง ยกคดีกกต. ย้อนตู้แช่ไวน
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 4 (สำรอง 0)
-
-[1] เดลินิวส์: ‘สุชาติ’ สั่งกรมอุทยานฯ เข้มงวด ‘ขบวนการค้ามนุษย์’ ไม่ให้ใช้เส้นทางลำเลียง-พักพิง
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ โพสต์แล้ว id=533904023765526_1029890003522771
-
-[2] THE STANDARD: เพื่อไทยค้านร่วมจ่ายบัตรทอง ย้ำประชาชนต้องไม่ล้มละลายทางสุขภาพ
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 15:30
-  ✓ โพสต์แล้ว id=1029890180189420
-
-[3] ไทยโพสต์: ‘หน่อย’ ลั่นไม่ยอม! แก้กฎหมายบัตรทอง แบ่งเกรดคนไข้ ดึงคนจนกลับไปเป็นผู้ป่วยอนาถา
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
-  ตั้งเวลาโพสต์ 15:45
-  ✓ โพสต์แล้ว id=1029890686856036
-
-[4] ไทยโพสต์: รู้จักบริการรับจำนำรถใกล้ฉัน ตัวช่วยเงินด่วน
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 429: { "error": { "code": 429, "message": "You exceeded your current quota, please check yo)
-  ข้าม: editorial recovery gate (off_scope)
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 36/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Mourinho backs Real Madrid progress as 2026 ends on winning note
-  9/10 เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด เจาะชัยชนะ 3-0
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+คัดข่าวตามความน่าสนใจ: ผ่าน 46/60 ข่าว (เกณฑ์ 6/10)
   9/10 José Mourinho admits ‘it hurts my heart’ to bench Real Madrid star
   9/10 Mourinho Admits Benching Vinicius ‘Hurts’, Slams VAR Decisions After R
+  9/10 Manolo Sanchís on José Mourinho: “The second season will be more his r
   9/10 Mourinho heartbroken to leave Vinicius on bench
-  ฝากระบบ X หาภาพแทน: Mourinho backs Real Madrid progress as 2026 ends on winning 
-  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด เจาะชัยชนะ 3-0
+  9/10 'It breaks my heart' - Mourinho defends benching 'one of the best in t
+  ฝากระบบ X หาภาพแทน: José Mourinho admits ‘it hurts my heart’ to bench Real Madri
   ฝากระบบ X หาภาพแทน: Mourinho Admits Benching Vinicius ‘Hurts’, Slams VAR Decisio
   ฝากระบบ X หาภาพแทน: Mourinho heartbroken to leave Vinicius on bench
-  ฝากระบบ X หาภาพแทน: Mbappe scores twice on his 28th birthday, but Mourinho says 
-  ฝากระบบ X หาภาพแทน: 'It breaks my heart' - Mourinho defends benching 'one of the
-  ฝากระบบ X หาภาพแทน: José Mourinho Says Benching Vini Jr. "Hurts" In Real Madrid 
+  ฝากระบบ X หาภาพแทน: Real Madrid head coach Jose Mourinho comments on "extraordin
+  ฝากระบบ X หาภาพแทน: ‘You Have to Be Serious’—Jose Mourinho Gives Blunt Explanati
+  ฝากระบบ X หาภาพแทน: ‘We tend to be very critical’ - Former Real Madrid midfielde
+  ฝากระบบ X หาภาพแทน: A cut above: Diomande dazzles for Real Madrid
   ฝากระบบ X หาภาพแทน: Former Real Madrid midfielder explains why Mourinho deserves
-  ฝากระบบ X หาภาพแทน: Spanish referees’ union requests emergency meeting over Jose
-  ฝากระบบ X หาภาพแทน: Spanish referees' union puts Mourinho under watch after 'hid
+  ฝากระบบ X หาภาพแทน: Mourinho backs Real Madrid progress as 2026 ends on winning 
   ฝากระบบ X หาภาพแทน: Hidden hand row follows the Special One: Referees' union giv
-  ฝากระบบ X หาภาพแทน: Manolo Sanchís on José Mourinho: “The second season will be 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.53)
+  ฝากระบบ X หาภาพแทน: Mbappe scores twice on his 28th birthday, but Mourinho says 
   ฝากระบบ X หาภาพแทน: Mbappé & Henry React To Real Madrid Win Vs. Arsenal 👀 | UCL 
-  ฝากระบบ X หาภาพแทน: Mourinho explained by saying, "There were dark forces in tha
-  ฝากระบบ X หาภาพแทน: Real Madrid, Mourinho: "8 points behind Barcelona? There was
-  ฝากระบบ X หาภาพแทน: Mourinho Points to a Dark Hand Behind Real Madrid's Setbacks
-  ฝากระบบ X หาภาพแทน: 72 goals, 84% win rate: A statistical look at Real Madrid’s 
+  ฝากระบบ X หาภาพแทน: Real Madrid summer signing’s statistics explain why Mourinho
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Serio aviso a Diomande: "Es por ser Vinicius"
+  ฝากระบบ X หาภาพแทน: Spanish referees’ union requests emergency meeting over Jose
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.60)
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด เจาะชัยชนะ 3-0
   ฝากระบบ X หาภาพแทน: Real Madrid - Mourinho défend son bilan en attaquant les arb
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.26, 0.34], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.39], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 9}) El Real Madrid termina 2026 como equipo menos gole
-  ฝากระบบ X หาภาพแทน: El Real Madrid termina 2026 como equipo menos goleado de LaL
+  ฝากระบบ X หาภาพแทน: Spanish referees' union puts Mourinho under watch after 'hid
+  ฝากระบบ X หาภาพแทน: Five centre-backs who are in the final year of their contrac
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.53)
+  ฝากระบบ X หาภาพแทน: Mourinho explained by saying, "There were dark forces in tha
+  ฝากระบบ X หาภาพแทน: Mourinho constructs a Real Madrid built on defensive steel
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.38-0.74)
+  ฝากระบบ X หาภาพแทน: Vinicius Jr sent eight-word warning over Real Madrid future 
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.26-0.33)
+  ฝากระบบ X หาภาพแทน: 72 goals, 84% win rate: A statistical look at Real Madrid’s 
+  ฝากระบบ X หาภาพแทน: UEFA Champions League: Ronaldo leads all-time scorers as Mba
   ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
-  ฝากระบบ X หาภาพแทน: Mourinho makes Vinicius Jr admission as Arsenal get new tran
   ฝากระบบ X หาภาพแทน: Mourinho’s First-Half Approach Against Deportivo La Coruña C
   ฝากระบบ X หาภาพแทน: Liverpool ‘submit offer’ for Real Madrid star as Jose Mourin
-  ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CL
+  ฝากระบบ X หาภาพแทน: Despite Mourinho's criticism, Spanish refereeing officially 
+  ฝากระบบ X หาภาพแทน: Olise, Bayern push for renewal as PSG and Real Madrid watch
   ฝากระบบ X หาภาพแทน: Vinicius involved in heated staff confrontation as Mourinho 
-  ฝากระบบ X หาภาพแทน: Mourinho defends Endrick and turns attention toward AC Milan
-  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on Vinicius Jr sale to Arsenal af
-  ฝากระบบ X หาภาพแทน: Jose Mourinho drops fresh Vinicius Jr transfer hint
-  ฝากระบบ X หาภาพแทน: Numbers reveal Vinicius' uncomfortable reality at Real Madri
-  ฝากระบบ X หาภาพแทน: Vinicius Jr transfer latest as Arsenal get update on £109m d
-  ฝากระบบ X หาภาพแทน: Mourinho drops huge Vini Jr transfer update after leaving hi
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [345, 448], 'head_cut': False, 'collage': False, 'people_x': [280, 872], 'face_bottom': 0.32, 'bottom_clear': True, 'score': 9}) Jose Mourinho drops huge Vinicius Jr transfer upda
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.45)
-  ฝากระบบ X หาภาพแทน: Spanish journalist: Mourinho's method is to stick with a sta
-ข่าวใหม่ 36 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: He has lost credibility and tops La Liga by his own maths: M
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.09, 0.95], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 8}) Un Madrid de muro y martillo
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.09, 0.96], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 9}) Un Madrid de muro y martillo
+  ฝากระบบ X หาภาพแทน: Un Madrid de muro y martillo
+  ฝากระบบ X หาภาพแทน: Michael Olise picks Real Madrid as Bayern talks stall
+ข่าวใหม่ 46 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 3 (สำรอง 1)
 
-[1] Mundo Deportivo: El sindicato de árbitros no denunciará a Mourinho por su "mano negra"
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] talkSPORT: Jose Mourinho drops huge Vinicius Jr transfer update after leaving him on bench
+[1] Marca: La advertencia de Mario Suárez que Yan Diomande no debería pasar por alta
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
 [!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
-[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[2] Mundo Deportivo: El sindicato de árbitros no denunciará a Mourinho por su "mano negra"
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[3] Marca: "Diomande es más jugador ahora mismo que Vini, y él tiene que asumirlo y revertirlo"
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[4] Mundo Deportivo: El Real Madrid termina 2026 como equipo menos goleado de LaLiga
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=3, gemini-flash-latest 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=4, gemini-flash-lite-latest 503=3

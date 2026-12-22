@@ -6,22 +6,32 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 55/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 41)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Jose Mourinho Is Successfully Defying His Greatest Meme at Real Madrid
-  9/10 Code cracked: Mourinho achieves what seemed impossible at Real Madrid!
-  9/10 ‘They’ve improved a lot’: Ex-Spain star Benito praises Madrid’s resurg
-  9/10 Why I benched Vinicius Jr. – Mourinho
-  9/10 ‘We tend to be very critical’ - Former Real Madrid midfielder insists 
+คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
+  8/10 After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fitness Ahead
+  8/10 Is Jose Mourinho Right to Back Yan Diomande Over Vinicius Junior?
+  8/10 Jose Mourinho is making Vinicius Junior realise the obvious Yan Dioman
+  8/10 Bernardo Silva talks Real Madrid move, Mourinho, Guardiola, Mbappe, El
+  8/10 Bernardo Silva: “Learning from Mourinho after spending nine years with
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ฝากระบบ X หาภาพแทน: Jose Mourinho is making Vinicius Junior realise the obvious 
+  ฝากระบบ X หาภาพแทน: Bernardo Silva talks Real Madrid move, Mourinho, Guardiola, 
+  ฝากระบบ X หาภาพแทน: Kylian Mbappé closing in on Vinicius Junior in Real Madrid's
+  ฝากระบบ X หาภาพแทน: Mourinho highlights Brahim Diaz’s lack of game time as Real 
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.89], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Vinicius: "Tengo que pelearme con mis rivales y de
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) "Tener la oportunidad de estar con Mourinho no la 
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.11, 0.95], 'face_bottom': 0.48, 'bottom_clear': True, 'score': 3}) Vinicius: "Paso por un momento difícil"
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.505, 0.648], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 9}) Real Madrid to hold open-door training session at 
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.99], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Real Madrid to hold open-door training session at 
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=1
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.37)
+  ฝากระบบ X หาภาพแทน: Mourinho’s Real Madrid return has been a failure but he does
+  ฝากระบบ X หาภาพแทน: Mourinho’s Real Madrid outperform Alonso but fall further be
+  ฝากระบบ X หาภาพแทน: Mourinho edges Alonso with Real Madrid as Flick co… | Yalla 
+ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Mundo Deportivo: Así fue el 'pique' entre Casadó y Mbappé en Riazor
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✓ โพสต์แล้ว id=498481313357999_122213918648769030
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=2, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=2

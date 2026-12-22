@@ -2,125 +2,105 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 8/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 28/60 ข่าว (เกณฑ์ 6/10)
-  9/10 คำศัพท์คริสต์มาสภาษาอังกฤษ
-  9/10 DSI อายัดแล้ว46ล้าน จ่อเชิญเจ้าของบัญชีชี้แจง พบมูลนิธิกันจอมพลัง มีเง
-  9/10 DSI อายัดเพิ่มอีก 1 ล้านบาท โยงคดีมูลนิธิ กันจอมพลัง จ่อเรียกพยานซ้ำยื
-  9/10 **ปกรณ์เจอของจริง! อดีตประธานศาลฎีกางัดรัฐธรรมนูญโต้ ย้ำรัฐบาลต้องเคาร
-  9/10 นายกฯ ยืนยันไม่ยกเลิก 30 บาทรักษาทุกโรค ย้ำเดินหน้าต่อยอดสิทธิ
-  ฝากระบบ X หาภาพแทน: คำศัพท์คริสต์มาสภาษาอังกฤษ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.97, 0.11], 'main_face_x': [0.5, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.82], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 4}) DSI อายัดแล้ว46ล้าน จ่อเชิญเจ้าของบัญชีชี้แจง พบมู
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.019, 0.912, 0.081], 'main_face_x': [0.395, 0.583], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.865], 'face_bottom': 0.354, 'bottom_clear': False, 'score': 4}) DSI อายัดแล้ว46ล้าน จ่อเชิญเจ้าของบัญชีชี้แจง พบมู
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.932, 0.038, 0.985, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.142, 0.204], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) DSI อายัดแล้ว46ล้าน จ่อเชิญเจ้าของบัญชีชี้แจง พบมู
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) DSI อายัดแล้ว46ล้าน จ่อเชิญเจ้าของบัญชีชี้แจง พบมู
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.09], 'main_face_x': [0.05, 0.95], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.95], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 4}) DSI อายัดแล้ว46ล้าน จ่อเชิญเจ้าของบัญชีชี้แจง พบมู
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.99, 0.09], 'main_face_x': [0.49, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.65], 'face_bottom': 0.15, 'bottom_clear': True, 'score': 4}) DSI อายัดแล้ว46ล้าน จ่อเชิญเจ้าของบัญชีชี้แจง พบมู
-  ฝากระบบ X หาภาพแทน: DSI อายัดแล้ว46ล้าน จ่อเชิญเจ้าของบัญชีชี้แจง พบมูลนิธิกันจอ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.963, 0.134], 'main_face_x': [0.378, 0.625], 'head_cut': False, 'collage': False, 'people_x': [0.025, 0.998], 'face_bottom': 0.613, 'bottom_clear': False, 'score': 6}) DSI อายัดเพิ่มอีก 1 ล้านบาท โยงคดีมูลนิธิ กันจอมพล
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.04, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9}) DSI อายัดเพิ่มอีก 1 ล้านบาท โยงคดีมูลนิธิ กันจอมพล
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: **ปกรณ์เจอของจริง! อดีตประธานศาลฎีกางัดรัฐธรรมนูญโต้ ย้ำรัฐบ
-  ฝากระบบ X หาภาพแทน: นายกฯ ยืนยันไม่ยกเลิก 30 บาทรักษาทุกโรค ย้ำเดินหน้าต่อยอดสิท
-  ฝากระบบ X หาภาพแทน: “ดีเอสไอ” อายัดเงินในบัญชีเพิ่ม 1 ล้าน โยงคดีมูลนิธิ “กันจอม
-  ฝากระบบ X หาภาพแทน: เตือน 6 จังหวัดภาคกลาง-กทม. "น้ำทะเลหนุน" 23 ธ.ค. 69 – 1 ม.ค
-  ฝากระบบ X หาภาพแทน: พนักงานฝ่ายรักษาความสะอาด กทม. ดีใจได้โบนัส 1 เดือน แม้น้อยก
-  ฝากระบบ X หาภาพแทน: ตอบโจทย์ - หารือ "ศาล" เปิดช่องฟ้องตรง เสี่ยงแทรกแซง "ตุลากา
-  ฝากระบบ X หาภาพแทน: กิ๊ก นับเงิน-ทนายวิฑูรย์ ให้ข้อมูลตร.ยันถูก จนท.ดีเอสไอตบทรั
-  ฝากระบบ X หาภาพแทน: ‘กันจอมพลัง’ มองถูกอายัดบัญชีเป็นการปิดทางสู้หรือไม่ . #TheS
-  ฝากระบบ X หาภาพแทน: ช้อปดีมีคืน ช่วงปีใหม่ 2569 นายกฯ ตอบแล้วจะมีไหม
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.887, 0.052, 0.985, 0.187], 'main_face_x': [0.09, 0.54], 'head_cut': False, 'collage': True, 'people_x': [0.08, 1.0], 'face_bottom': 0.523, 'bottom_clear': False, 'score': 6}) ‘ศิริโชค’ ซัด ‘เอกภพ’ เอาเสื้อบอล ‘อภิสิทธิ์’ เบี่
-  ฝากระบบ X หาภาพแทน: ‘ศิริโชค’ ซัด ‘เอกภพ’ เอาเสื้อบอล ‘อภิสิทธิ์’ เบี่ยงกลบปมเว็
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.86, 'bottom_clear': False, 'score': 8}) ‘อนุทิน’ ลั่นเศรษฐกิจดีขึ้น ไม่ใช่ทุกคนในประเทศจะม
-  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ ลั่นเศรษฐกิจดีขึ้น ไม่ใช่ทุกคนในประเทศจะมีรายได้เพิ
-  ฝากระบบ X หาภาพแทน: โพสต์อ้างประกาศเคอร์ฟิว พื้นที่ จ.ตราด: Fact-Check ให้ชัวร์ 
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมัน 23 ธันวาคม 2569
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 3/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 6/10)
+  9/10 นายกฯ ยันรัฐบาลไม่ยกเลิกบัตรทอง ลั่น 30 บาทรักษาทุกโรค เกิดในยุค รมว.ส
+  9/10 พล.อ. เตีย บัญห์ อดีตรัฐมนตรีว่าการกระทรวงกลาโหมกัมพูชา เดินทางมาร่วมร
+  9/10 อนุทินนำรดน้ำศพ ‘ชวลิต’ คนการเมืองร่วมอาลัย ด้าน เตีย บันห์ นำสารฮุน เ
+  9/10 THE STANDARD. . ดราม่าบัตรทอง ทำไมหมอถึงอยากแก้กฎหมายบัตรทอง? #TheStan
+  9/10 กัน จอมพลัง-ทนายเพชร ฉะเดือด DSI ตั้งธงเอาผิด ปมเปิด QR Code-อายัดบัญช
+  ฝากระบบ X หาภาพแทน: พล.อ. เตีย บัญห์ อดีตรัฐมนตรีว่าการกระทรวงกลาโหมกัมพูชา เดิน
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] มติชน: DSI อายัดเพิ่มอีก 1 ล้านบาท โยงคดีมูลนิธิ กันจอมพลัง จ่อเรียกพยานซ้ำยืนยันข้อมูล
+  ฝากระบบ X หาภาพแทน: THE STANDARD. . ดราม่าบัตรทอง ทำไมหมอถึงอยากแก้กฎหมายบัตรทอง
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.046, 0.985, 0.141], 'main_face_x': [0.165, 0.536], 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.941], 'face_bottom': 0.548, 'bottom_clear': False, 'score': 6}) กัน จอมพลัง-ทนายเพชร ฉะเดือด DSI ตั้งธงเอาผิด ปมเป
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.99], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 9}) กัน จอมพลัง-ทนายเพชร ฉะเดือด DSI ตั้งธงเอาผิด ปมเป
+  ฝากระบบ X หาภาพแทน: กัน จอมพลัง-ทนายเพชร ฉะเดือด DSI ตั้งธงเอาผิด ปมเปิด QR Code
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
 Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
-  ข้าม: editorial recovery gate (duplicate)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: สุชาติเร่งเครื่อง! ฉก.ควบคุมมลพิษ ชุดที่ 2 บุกเช็ก 3 โรงงานป
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ เป็นประธานรดน้ำศพ ‘พล.อ.ชวลิต’ นักการเมืองคับคั่ง ‘
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[2] ข่าวสด: ธอส. ปักธงปี 70 ปล่อยกู้ 2.51 แสนล้าน จ่อชงครม. สินเชื่อดอกเบี้ยต่ำ “บ้านพร้อมอยู่”
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
-  ✓ โพสต์แล้ว id=533904023765526_1030060606839044
+[1] ไทยโพสต์: นายกฯ ยันรัฐบาลไม่ยกเลิกบัตรทอง ลั่น 30 บาทรักษาทุกโรค เกิดในยุค รมว.สธ. ชื่ออนุทิน
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[2] THE STANDARD: อนุทินนำรดน้ำศพ ‘ชวลิต’ คนการเมืองร่วมอาลัย ด้าน เตีย บันห์ นำสารฮุน เซน มอบครอบครัว หวังค่อยๆ ฟื้นความสัมพันธ์ไทย-กัมพูชา
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[3] ไทยโพสต์: ‘ทักษิณ’ จับมือ ‘เตีย บันห์’ กลางงานศพ ‘บิ๊กจิ๋ว’ ด้าน ‘โสภณ’ ปรี่ไหว้ เจ้านายสวัสดีครับ
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~34 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 9/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Pundits (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Mourinho (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: AS English (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 3 unchanged sources skipped
-  AI score cache: 15/60 unchanged items
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 7/26 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/26 ข่าว (เกณฑ์ 6/10)
+  9/10 เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด เจาะชัยชนะ 3-0
+  9/10 Manolo Sanchís on José Mourinho: “The second season will be more his r
+  9/10 "Diomande es más jugador ahora mismo que Vini, y él tiene que asumirlo
+  8/10 Bernardo Silva defiende a Vinicius: "Es para partidos grandes"
+  8/10 Así fue el 'pique' entre Casadó y Mbappé en Riazor
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด เจาะชัยชนะ 3-0
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.16-0.33)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.38-0.74)
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-คัดข่าวตามความน่าสนใจ: ผ่าน 42/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Mourinho explains difficult Vinicius decision as Real Madrid star's ro
-  9/10 Why I benched Vinicius Jr. – Mourinho
-  9/10 'Bordering on becoming a meme': Spanish pundit slams Jose Mourinho's '
-  9/10 Garlic against dark arts? Mourinho sends Real Madrid staff gathering g
-  9/10 Mourinho rules out Endrick exit
-  ฝากระบบ X หาภาพแทน: Mourinho explains difficult Vinicius decision as Real Madrid
-  ฝากระบบ X หาภาพแทน: Why I benched Vinicius Jr. – Mourinho
-  ฝากระบบ X หาภาพแทน: 'Bordering on becoming a meme': Spanish pundit slams Jose Mo
-  ฝากระบบ X หาภาพแทน: Garlic against dark arts? Mourinho sends Real Madrid staff g
-  ฝากระบบ X หาภาพแทน: Mourinho rules out Endrick exit
-  ฝากระบบ X หาภาพแทน: Mourinho backs Real Madrid progress as 2026 ends on winning 
-  ฝากระบบ X หาภาพแทน: Mourinho makes Vinicius Jr admission as Arsenal get new tran
-  ฝากระบบ X หาภาพแทน: José Mourinho admits ‘it hurts my heart’ to bench Real Madri
-  ฝากระบบ X หาภาพแทน: Hidden hand row follows the Special One: Referees' union giv
-  ฝากระบบ X หาภาพแทน: Manolo Sanchís on José Mourinho: “The second season will be 
-  ฝากระบบ X หาภาพแทน: Jose Mourinho's Real Madrid have one-upped Pep Guardiola's B
-  ฝากระบบ X หาภาพแทน: 'It breaks my heart' - Mourinho defends benching 'one of the
-  ฝากระบบ X หาภาพแทน: Vinícius dropped from starting lineup: José Mourinho explain
-  ฝากระบบ X หาภาพแทน: Mourinho blocks Endrick exit as Milan prepare major offer fo
-  ฝากระบบ X หาภาพแทน: José Mourinho Says Benching Vini Jr. "Hurts" In Real Madrid 
-  ฝากระบบ X หาภาพแทน: Real Madrid head coach Jose Mourinho comments on "extraordin
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.58)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.41)
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.37)
-  ฝากระบบ X หาภาพแทน: ‘We tend to be very critical’ - Former Real Madrid midfielde
-  ฝากระบบ X หาภาพแทน: Because of the “hidden hand”.. Mourinho receives a warning f
-  ฝากระบบ X หาภาพแทน: Referees' union decides against complaint over Mourinho's 'h
-  ฝากระบบ X หาภาพแทน: Real Madrid summer signing’s statistics explain why Mourinho
-  ฝากระบบ X หาภาพแทน: Former Real Madrid midfielder explains why Mourinho deserves
-  ฝากระบบ X หาภาพแทน: Spanish referees’ union requests emergency meeting over Jose
-  ฝากระบบ X หาภาพแทน: 72 goals, 84% win rate: A statistical look at Real Madrid’s 
-  ฝากระบบ X หาภาพแทน: Real Madrid - Mourinho défend son bilan en attaquant les arb
-  ฝากระบบ X หาภาพแทน: Spanish referees' union puts Mourinho under watch after 'hid
-  ฝากระบบ X หาภาพแทน: Five centre-backs who are in the final year of their contrac
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.16, 0.3], 'head_cut': False, 'collage': True, 'people_x': [0.08, 0.86], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Cucurella sorprende a Trent con el nombre del famo
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.16, 0.35], 'head_cut': False, 'collage': True, 'people_x': [0.08, 0.85], 'face_bottom': 0.19, 'bottom_clear': True, 'score': 6}) Cucurella sorprende a Trent con el nombre del famo
-  ฝากระบบ X หาภาพแทน: Cucurella sorprende a Trent con el nombre del famoso con el 
-  ฝากระบบ X หาภาพแทน: Mbappe scores twice on his 28th birthday, but Mourinho says 
-  ฝากระบบ X หาภาพแทน: Mourinho explained by saying, "There were dark forces in tha
-  ฝากระบบ X หาภาพแทน: He has lost credibility and tops La Liga by his own maths: M
-  ฝากระบบ X หาภาพแทน: Real Madrid plan Endrick stay as Mourinho maps out Mbappe ba
-  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on Vinicius Jr sale to Arsenal af
-  ฝากระบบ X หาภาพแทน: Jose Mourinho drops fresh Vinicius Jr transfer hint
-  ฝากระบบ X หาภาพแทน: Real Madrid: Vinicius vs Diomandé, a statistic tips the bala
-  ฝากระบบ X หาภาพแทน: Mourinho heartbroken to leave Vinicius on bench
-  ฝากระบบ X หาภาพแทน: 'It hurts me': Real Madrid legend Iker Casillas reacts to Un
-  ฝากระบบ X หาภาพแทน: UEFA Champions League: Ronaldo leads all-time scorers as Mba
-  ฝากระบบ X หาภาพแทน: Olise, Bayern push for renewal as PSG and Real Madrid watch
-  ฝากระบบ X หาภาพแทน: Striking results in Madrid poll: do you think Mourinho is ri
-ข่าวใหม่ 42 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.505, 0.648], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 9}) Real Madrid to hold open-door training session at 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.99], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Real Madrid to hold open-door training session at 
+  ฝากระบบ X หาภาพแทน: Real Madrid to hold open-door training session at Valdebebas
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.20-0.38)
+  ฝากระบบ X หาภาพแทน: A cut above: Diomande dazzles for Real Madrid
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.60)
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 3 (สำรอง 3)
 
-[1] Marca: Mourinho consigue lo que parecía imposible
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ✓ โพสต์แล้ว id=498481313357999_122213874332769030
-
-[2] Mundo Deportivo: Así fue el 'pique' entre Casadó y Mbappé en Riazor
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
+[1] Managing Madrid: Manolo Sanchís on José Mourinho: “The second season will be more his responsibility”
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=17, gemini-3.5-flash-lite 503=3, gemini-flash-latest 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=15, gemini-flash-lite-latest 503=1
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[2] Marca: "Diomande es más jugador ahora mismo que Vini, y él tiene que asumirlo y revertirlo"
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[3] Mundo Deportivo: Bernardo Silva defiende a Vinicius: "Es para partidos grandes"
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[4] Mundo Deportivo: Así fue el 'pique' entre Casadó y Mbappé en Riazor
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[5] Mundo Deportivo: Serio aviso a Diomande: "Es por ser Vinicius"
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[6] Marca: La advertencia de Mario Suárez que Yan Diomande no debería pasar por alta
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=2, gemini-flash-latest 503=2, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 503=2

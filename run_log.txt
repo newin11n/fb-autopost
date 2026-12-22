@@ -3,8 +3,8 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
@@ -22,7 +22,8 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~14 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
@@ -30,28 +31,11 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
-คัดข่าวตามความน่าสนใจ: ผ่าน 32/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Mourinho Admits Benching Vinicius ‘Hurts’, Slams VAR Decisions After R
-  9/10 Mourinho heartbroken to leave Vinicius on bench
-  9/10 'It breaks my heart' - Mourinho defends benching 'one of the best in t
-  9/10 José Mourinho Says Benching Vini Jr. "Hurts" In Real Madrid 3-0 Win
-  9/10 Real Madrid head coach Jose Mourinho comments on "extraordinarily diff
-  ฝากระบบ X หาภาพแทน: 'It breaks my heart' - Mourinho defends benching 'one of the
-  ฝากระบบ X หาภาพแทน: José Mourinho Says Benching Vini Jr. "Hurts" In Real Madrid 
-  ฝากระบบ X หาภาพแทน: 'Extraordinarily difficult..': Jose Mourinho on benching Vin
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: El sindicato de árbitros no denunciará a Mourinho por su "ma
-  ฝากระบบ X หาภาพแทน: Jose Mourinho's Real Madrid have one-upped Pep Guardiola's B
-  ฝากระบบ X หาภาพแทน: Mourinho defends Endrick and turns attention toward AC Milan
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Mourinho Points to a Dark Hand Behind Real Madrid's Setbacks
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Mourinho angers referees for a third time as official compla
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Deportivo de A Coruna 0-3 Real Madrid: Match review | La Lig
-  ฝากระบบ X หาภาพแทน: Mourinho constructs a Real Madrid built on defensive steel
-  ฝากระบบ X หาภาพแทน: Spanish journalist: Mourinho's method is to stick with a sta
-  ฝากระบบ X หาภาพแทน: What is Real Madrid’s record with and without Vinicius in th
-ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)

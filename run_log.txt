@@ -3,9 +3,23 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: Thai PBS (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 4)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 429: {
   "error": {
     "code": 4)
@@ -20,55 +34,3 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
     "code": 429,
     "message": "You exceeded your current quota, please ) — รอบนี้ไม่โพสต์ข่าวที่ยังไม่ได้คัด
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~19 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 47/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Mbappé & Henry React To Real Madrid Win Vs. Arsenal 👀 | UCL Today
-  8/10 ‘48 press conferences in six months’: Even Mourinho is tired of talkin
-  8/10 Real Madrid - Mourinho défend son bilan en attaquant les arbitres
-  8/10 José Mourinho admits ‘it hurts my heart’ to bench Real Madrid star
-  8/10 Mourinho Admits Benching Vinicius ‘Hurts’, Slams VAR Decisions After R
-  ฝากระบบ X หาภาพแทน: Mbappé & Henry React To Real Madrid Win Vs. Arsenal 👀 | UCL 
-  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
-  ฝากระบบ X หาภาพแทน: José Mourinho admits ‘it hurts my heart’ to bench Real Madri
-  ฝากระบบ X หาภาพแทน: Manolo Sanchís on José Mourinho: “The second season will be 
-  ฝากระบบ X หาภาพแทน: Mourinho’s First-Half Approach Against Deportivo La Coruña C
-  ฝากระบบ X หาภาพแทน: Despite Mourinho's criticism, Spanish refereeing officially 
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Olise, Bayern push for renewal as PSG and Real Madrid watch
-  ฝากระบบ X หาภาพแทน: Striking results in Madrid poll: do you think Mourinho is ri
-  ฝากระบบ X หาภาพแทน: Jose Mourinho drops fresh Vinicius Jr transfer hint
-  ฝากระบบ X หาภาพแทน: Real Madrid head coach Jose Mourinho comments on "extraordin
-  ฝากระบบ X หาภาพแทน: Mourinho makes Vinicius Jr admission as Arsenal get new tran
-  ฝากระบบ X หาภาพแทน: Michael Olise picks Real Madrid as Bayern talks stall
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: "Diomande es más jugador ahora mismo que Vini, y él tiene qu
-  ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CL
-  ฝากระบบ X หาภาพแทน: Vinicius Jr transfer latest as Arsenal get update on £109m d
-  ฝากระบบ X หาภาพแทน: Milan in chess match with Real Madrid over Endrick: Cardinal
-  ฝากระบบ X หาภาพแทน: Mourinho drops huge Vini Jr transfer update after leaving hi
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Jose Mourinho drops huge Vinicius Jr transfer update after l
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Vinicius Jr sent eight-word warning over Real Madrid future 
-  ฝากระบบ X หาภาพแทน: Mourinho Reveals 'Truth' Behind Vinicius' Limited Minutes
-  ฝากระบบ X หาภาพแทน: Spanish journalist: Mourinho's method is to stick with a sta
-  ฝากระบบ X หาภาพแทน: Jose Mourinho claims 'dark hand' cost Real Madrid points des
-  ฝากระบบ X หาภาพแทน: Mourinho admits it 'hurts my heart' to leave Vinicius on Mad
-  ฝากระบบ X หาภาพแทน: Barcelona are eight points clear, but Jose Mourinho claims a
-  ฝากระบบ X หาภาพแทน: Mbappe faces a new reality under Mourinho
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Vini se marcha a Brasil huyendo de la polémica: "Una semana 
-  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 47 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)

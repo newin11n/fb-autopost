@@ -6,37 +6,33 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 48/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 39/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 49/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 36/60 ข่าว (เกณฑ์ 6/10)
   9/10 Jose Mourinho Is Successfully Defying His Greatest Meme at Real Madrid
   9/10 Code cracked: Mourinho achieves what seemed impossible at Real Madrid!
   9/10 ‘They’ve improved a lot’: Ex-Spain star Benito praises Madrid’s resurg
-  9/10 Mourinho’s Real Madrid surge draws praise from pundit Benito ahead of 
-  9/10 Mourinho explains difficult Vinicius decision as Real Mad...
-  ฝากระบบ X หาภาพแทน: Jose Mourinho Is Successfully Defying His Greatest Meme at R
-  ฝากระบบ X หาภาพแทน: Code cracked: Mourinho achieves what seemed impossible at Re
-  ฝากระบบ X หาภาพแทน: Mourinho’s Real Madrid surge draws praise from pundit Benito
-  ฝากระบบ X หาภาพแทน: Mourinho explains difficult Vinicius decision as Real Mad...
+  9/10 Mourinho explains difficult Vinicius decision as Real Madrid star's ro
+  9/10 Why I benched Vinicius Jr. – Mourinho
+  ฝากระบบ X หาภาพแทน: Kylian Mbappé, unhappy at being subbed by Mourinho in Riazor
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.35-0.65)
+  ฝากระบบ X หาภาพแทน: Jose Mourinho's preferred Real Madrid starting XI is now abu
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.39-0.52)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 39 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.55)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.31], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.98], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 5}) Bellingham rompe a llorar en su regreso a casa: "E
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.31], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.99], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) Bellingham rompe a llorar en su regreso a casa: "E
+  ฝากระบบ X หาภาพแทน: Bellingham rompe a llorar en su regreso a casa: "Es la perso
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.264, 0.722], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.985, 'bottom_clear': True, 'score': 9}) Jude Bellingham reduced to tears as England supers
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.91], 'face_bottom': 0.86, 'bottom_clear': True, 'score': 9}) Jude Bellingham reduced to tears as England supers
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.48, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 8}) Jude Bellingham reduced to tears as England supers
+  ใช้ภาพอื่นในข่าว (ภาพที่ 6) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.78-0.89)
+ข่าวใหม่ 36 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 3)
 
-[1] Daily Mail: The people's player! Jude Bellingham breaks down in tears as he makes moving tribute to his grandmother after being awarded the Freedom of Dudley - and jokes that answering questions from Black Country accents is 'refreshing'!
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=2, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 503=1
+[1] Mundo Deportivo: Mbappé y su gesto cuando Mourinho le cambió en Riazor
+Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
+  ✓ โพสต์แล้ว id=498481313357999_122213901932769030
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=12, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 200=1

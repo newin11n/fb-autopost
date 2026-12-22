@@ -6,35 +6,22 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 55/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 41)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
   9/10 Jose Mourinho Is Successfully Defying His Greatest Meme at Real Madrid
   9/10 Code cracked: Mourinho achieves what seemed impossible at Real Madrid!
   9/10 ‘They’ve improved a lot’: Ex-Spain star Benito praises Madrid’s resurg
-  9/10 Mourinho’s Real Madrid surge draws praise from pundit Benito ahead of 
   9/10 Why I benched Vinicius Jr. – Mourinho
-  ฝากระบบ X หาภาพแทน: ‘We tend to be very critical’ - Former Real Madrid midfielde
-  ฝากระบบ X หาภาพแทน: Is Jose Mourinho Right to Back Yan Diomande Over Vinicius Ju
+  9/10 ‘We tend to be very critical’ - Former Real Madrid midfielder insists 
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.89], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Vinicius: "Tengo que pelearme con mis rivales y de
-  ฝากระบบ X หาภาพแทน: Vinicius: "Tengo que pelearme con mis rivales y decirle a la
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) "Tener la oportunidad de estar con Mourinho no la 
-  ฝากระบบ X หาภาพแทน: "Tener la oportunidad de estar con Mourinho no la podía deja
-  ฝากระบบ X หาภาพแทน: Jose Mourinho is making Vinicius Junior realise the obvious 
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.11, 0.95], 'face_bottom': 0.48, 'bottom_clear': True, 'score': 3}) Vinicius: "Paso por un momento difícil"
-  ฝากระบบ X หาภาพแทน: Vinicius: "Paso por un momento difícil"
-  ฝากระบบ X หาภาพแทน: Did Vinicius just throw shade at Mourinho? The Brazilian mak
-  ฝากระบบ X หาภาพแทน: Silva: “Working with Mourinho after 9 years with Guardiola i
-  ฝากระบบ X หาภาพแทน: Bernardo Silva: “Learning from Mourinho after spending nine 
-  ฝากระบบ X หาภาพแทน: News | Mourinho explains difficult Vinicius decision as Real
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.41)
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.505, 0.648], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 9}) Real Madrid to hold open-door training session at 
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.99], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Real Madrid to hold open-door training session at 
-  ฝากระบบ X หาภาพแทน: Real Madrid to hold open-door training session at Valdebebas
-  ฝากระบบ X หาภาพแทน: Real Madrid: Vinicius vs Diomandé, a statistic tips the bala
-ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Mundo Deportivo: Bernardo Silva defiende a Vinicius: "Es para partidos grandes"
-  ข้าม: editorial recovery gate (duplicate)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=7
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=1

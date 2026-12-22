@@ -3,67 +3,117 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 7/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: PPTV (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+คัดข่าวตามความน่าสนใจ: ผ่าน 29/60 ข่าว (เกณฑ์ 6/10)
+  9/10 "รักชนก" เดินหน้าโรยเกลือ ยื่นข้อมูล ป.ป.ช.เอาผิด "ไชยชนก" ลั่นไม่คาดห
+  9/10 ‘อนุทิน’ แจงเด้งผู้ว่าฯภูเก็ต-นครปฐม เซ่นผับเถื่อน ไม่สนใครยิ่งใหญ่
+  9/10 'เท้ง' ติง 'ปกรณ์' จ่อพบ ปธ.ศาลฎีกา แนะเปิดเผย หวั่นแทรกแซงตุลาการ
+  9/10 นายกฯ ยันเอาผิด ‘โกงสอบท้องถิ่น’ จัดการถึงผู้มีอำนาจสูงสุดแล้ว
+  9/10 กวาดล้างโรงงานผิดกม. ฉก.ควบคุมมลพิษบุกตรวจโรงงานปราจีนฯ พบ กองยิปซั่ม 
+  ฝากระบบ X หาภาพแทน: "รักชนก" เดินหน้าโรยเกลือ ยื่นข้อมูล ป.ป.ช.เอาผิด "ไชยชนก" ล
+  ฝากระบบ X หาภาพแทน: 'เท้ง' ติง 'ปกรณ์' จ่อพบ ปธ.ศาลฎีกา แนะเปิดเผย หวั่นแทรกแซงต
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 58, 988, 138], 'main_face_x': [0.499, 0.64], 'head_cut': False, 'collage': True, 'people_x': [0.038, 0.985], 'face_bottom': 0.222, 'bottom_clear': True, 'score': 8}) กวาดล้างโรงงานผิดกม. ฉก.ควบคุมมลพิษบุกตรวจโรงงานปร
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.771, 0.05, 0.993, 0.203], 'main_face_x': [0.387, 0.613], 'head_cut': False, 'collage': False, 'people_x': [0.141, 0.858], 'face_bottom': 0.457, 'bottom_clear': True, 'score': 8}) เพื่อไทย หนุน ‘ยศชนัน’ เดินหน้าลุยแก้ 3 เรื่องใหญ่
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: ACT เปิด 10 ข่าวทุจริต 69 โกงสอบ-ไอเดียร์ ติดโผ ไทยเสี่ยงทุน
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.054, 0.976, 0.14], 'main_face_x': [0.217, 0.323], 'head_cut': False, 'collage': True, 'people_x': [0.144, 1.0], 'face_bottom': 0.74, 'bottom_clear': False, 'score': 5}) นายกฯ ผนึก 7 หน่วยงาน ลุยปราบกากอุตสาหกรรม เข้มสิ่
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.48, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 6}) นายกฯ ผนึก 7 หน่วยงาน ลุยปราบกากอุตสาหกรรม เข้มสิ่
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.875, 0.019, 0.991, 0.091], 'main_face_x': [0.046, 0.354], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.548, 'bottom_clear': True, 'score': 6}) สุชาติ เดินหน้ากวาดล้างโรงงานผิดกฎหมาย ฉก.ควบคุมมล
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
 Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: สุชาติ เดินหน้ากวาดล้างโรงงานผิดกฎหมาย ฉก.ควบคุมมลพิษบุกตรวจ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 29 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 5 (สำรอง 0)
+
+[1] ไทยโพสต์: ‘อนุทิน’ แจงเด้งผู้ว่าฯภูเก็ต-นครปฐม เซ่นผับเถื่อน ไม่สนใครยิ่งใหญ่
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[2] ไทยโพสต์: นายกฯ ยันเอาผิด ‘โกงสอบท้องถิ่น’ จัดการถึงผู้มีอำนาจสูงสุดแล้ว
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[3] มติชน: กวาดล้างโรงงานผิดกม. ฉก.ควบคุมมลพิษบุกตรวจโรงงานปราจีนฯ พบ กองยิปซั่ม 14,000 ตันกองกลางแจ้ง
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[4] ข่าวสด: เพื่อไทย หนุน ‘ยศชนัน’ เดินหน้าลุยแก้ 3 เรื่องใหญ่ สารหนู-ฝุ่น PM2.5 -ปลาหมอคางดำ
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[5] มติชน: นายกฯ ผนึก 7 หน่วยงาน ลุยปราบกากอุตสาหกรรม เข้มสิ่งแวดล้อม ยันผู้ว่ามีอำนาจเต็มปิดรง.
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 51/60 unchanged items
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 40/60 ข่าว (เกณฑ์ 6/10)
-  9/10 José Mourinho admits ‘it hurts my heart’ to bench Real Madrid star
-  9/10 Mourinho Admits Benching Vinicius ‘Hurts’, Slams VAR Decisions After R
-  9/10 Manolo Sanchís on José Mourinho: “The second season will be more his r
-  9/10 Mourinho heartbroken to leave Vinicius on bench
-  9/10 'It breaks my heart' - Mourinho defends benching 'one of the best in t
-  ฝากระบบ X หาภาพแทน: Manolo Sanchís on José Mourinho: “The second season will be 
-  ฝากระบบ X หาภาพแทน: 'It breaks my heart' - Mourinho defends benching 'one of the
-  ฝากระบบ X หาภาพแทน: José Mourinho Says Benching Vini Jr. "Hurts" In Real Madrid 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.20-0.38)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.60)
+  Editorial reject cache: 2 unchanged sources skipped
+  AI score cache: 42/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 45/60 ข่าว (เกณฑ์ 6/10)
+  9/10 News | Mourinho explains difficult Vinicius decision as Real Madrid st
+  9/10 Why I benched Vinicius Jr. – Mourinho
+  9/10 'Bordering on becoming a meme': Spanish pundit slams Jose Mourinho's '
+  9/10 Garlic against dark arts? Mourinho sends Real Madrid staff gathering g
+  9/10 Mourinho rules out Endrick exit
+  ฝากระบบ X หาภาพแทน: News | Mourinho explains difficult Vinicius decision as Real
+  ฝากระบบ X หาภาพแทน: Why I benched Vinicius Jr. – Mourinho
+  ฝากระบบ X หาภาพแทน: 'Bordering on becoming a meme': Spanish pundit slams Jose Mo
+  ฝากระบบ X หาภาพแทน: Garlic against dark arts? Mourinho sends Real Madrid staff g
+  ฝากระบบ X หาภาพแทน: Mourinho rules out Endrick exit
+  ฝากระบบ X หาภาพแทน: Mourinho makes Vinicius Jr admission as Arsenal get new tran
+  ฝากระบบ X หาภาพแทน: José Mourinho admits ‘it hurts my heart’ to bench Real Madri
+  ฝากระบบ X หาภาพแทน: Mourinho Admits Benching Vinicius ‘Hurts’, Slams VAR Decisio
+  ฝากระบบ X หาภาพแทน: Mourinho heartbroken to leave Vinicius on bench
+  ฝากระบบ X หาภาพแทน: Vinícius dropped from starting lineup: José Mourinho explain
+  ฝากระบบ X หาภาพแทน: Mourinho blocks Endrick exit as Milan prepare major offer fo
+  ฝากระบบ X หาภาพแทน: Real Madrid head coach Jose Mourinho comments on "extraordin
+  ฝากระบบ X หาภาพแทน: ‘We tend to be very critical’ - Former Real Madrid midfielde
+  ฝากระบบ X หาภาพแทน: A cut above: Diomande dazzles for Real Madrid
+  ฝากระบบ X หาภาพแทน: Former Real Madrid midfielder explains why Mourinho deserves
+  ฝากระบบ X หาภาพแทน: Mourinho backs Real Madrid progress as 2026 ends on winning 
+  ฝากระบบ X หาภาพแทน: Hidden hand row follows the Special One: Referees' union giv
+  ฝากระบบ X หาภาพแทน: Mbappe scores twice on his 28th birthday, but Mourinho says 
+  ฝากระบบ X หาภาพแทน: Mbappé & Henry React To Real Madrid Win Vs. Arsenal 👀 | UCL 
+  ฝากระบบ X หาภาพแทน: Real Madrid plan Endrick stay as Mourinho maps out Mbappe ba
+  ฝากระบบ X หาภาพแทน: Real Madrid: Vinicius vs Diomandé, a statistic tips the bala
+  ฝากระบบ X หาภาพแทน: Real Madrid summer signing’s statistics explain why Mourinho
+  ฝากระบบ X หาภาพแทน: Spanish referees’ union requests emergency meeting over Jose
+  ฝากระบบ X หาภาพแทน: เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด เจาะชัยชนะ 3-0
+  ฝากระบบ X หาภาพแทน: Real Madrid - Mourinho défend son bilan en attaquant les arb
+  ฝากระบบ X หาภาพแทน: Spanish referees' union puts Mourinho under watch after 'hid
+  ฝากระบบ X หาภาพแทน: Five centre-backs who are in the final year of their contrac
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.53)
-  ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho makes Vinicius Jr to Arsenal stance CL
-  ฝากระบบ X หาภาพแทน: Mourinho defends Endrick and turns attention toward AC Milan
-  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on Vinicius Jr sale to Arsenal af
-  ฝากระบบ X หาภาพแทน: Jose Mourinho drops fresh Vinicius Jr transfer hint
-  ฝากระบบ X หาภาพแทน: Numbers reveal Vinicius' uncomfortable reality at Real Madri
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.38-0.74)
+  ฝากระบบ X หาภาพแทน: Mourinho explained by saying, "There were dark forces in tha
+  ฝากระบบ X หาภาพแทน: 72 goals, 84% win rate: A statistical look at Real Madrid’s 
+  ฝากระบบ X หาภาพแทน: UEFA Champions League: Ronaldo leads all-time scorers as Mba
+  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
+  ฝากระบบ X หาภาพแทน: Mourinho’s First-Half Approach Against Deportivo La Coruña C
+  ฝากระบบ X หาภาพแทน: Despite Mourinho's criticism, Spanish refereeing officially 
+  ฝากระบบ X หาภาพแทน: Olise, Bayern push for renewal as PSG and Real Madrid watch
+  ฝากระบบ X หาภาพแทน: Vinicius involved in heated staff confrontation as Mourinho 
+  ฝากระบบ X หาภาพแทน: He has lost credibility and tops La Liga by his own maths: M
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.09, 0.95], 'face_bottom': 0.25, 'bottom_clear': True, 'score': 8}) Un Madrid de muro y martillo
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.09, 0.96], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 9}) Un Madrid de muro y martillo
-ข่าวใหม่ 40 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 3 (สำรอง 1)
+  ฝากระบบ X หาภาพแทน: Un Madrid de muro y martillo
+ข่าวใหม่ 45 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Mundo Deportivo: Serio aviso a Diomande: "Es por ser Vinicius"
-  ถอดชื่อไทยใหม่ 1 ชื่อ
+[1] Mundo Deportivo: El sindicato de árbitros no denunciará a Mourinho por su "mano negra"
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 2 ชื่อ
 Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
   (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
   ข้าม: editorial recovery gate (duplicate)
-
-[2] Marca: La advertencia de Mario Suárez que Yan Diomande no debería pasar por alta
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
-  ข้าม: editorial recovery gate (duplicate)
-
-[3] Mundo Deportivo: El sindicato de árbitros no denunciará a Mourinho por su "mano negra"
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[4] Marca: "Diomande es más jugador ahora mismo que Vini, y él tiene que asumirlo y revertirlo"
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-Gemini actual HTTP requests: gemini-3.5-flash-lite 503=3, gemini-flash-latest 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=8, gemini-flash-lite-latest 503=3
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=7, gemini-3.5-flash-lite 503=2, gemini-flash-latest 503=2, gemini-flash-lite-latest 200=8, gemini-flash-lite-latest 503=1

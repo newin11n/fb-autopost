@@ -3,84 +3,71 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 18/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ป.ป.ช. ชี้มูล จนท.ที่ดิน ทุจริตออกโฉนดมิชอบ "เขาค้อ" 29 ไร่ ชงเพิกถอนโ
+  AI score cache: 28/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 6/10)
+  10/10 อึ้ง!พบกากอุตสาหกรรม 1 แสนตัน -ล็อกตัว ทสม.ไม่ให้เข้าพท. | เข้มข่าวค่ำ
+  9/10 สั่งปิด ‘บ่อขยะ’ ชั่วคราว หลังชาวบ้านคัดค้าน หวั่นมีขยะพิษนอกพื้นที่เน
+  9/10 ป.ป.ช. ชี้มูล จนท.ที่ดิน ทุจริตออกโฉนดมิชอบ "เขาค้อ" 29 ไร่ ชงเพิกถอนค
   9/10 เปิดกำหนดการ นายกฯ อนุทิน ลงพื้นที่ดู "เขื่อนดักตะกอนกัมพูชา" บ้านหาดเ
   9/10 กาญจนบุรีประกาศเขตควบคุมห้ามเผาทั้งจังหวัด ฝ่าฝืนคุก 3 เดือน ปรับ 2.5 
-  9/10 ลุยต่อเนื่อง !! ชุดเฉพาะกิจควบคุมมลพิษ ชุดที่ 4 เดินหน้าตรวจเข้ม 3 โรง
-  9/10 11 ปีไม่มีอะไรเปลี่ยน "พล.ต.ต.ปวีณ" ชี้รัฐบาลไม่จริงใจแก้ปัญหา "โรฮิงญ
-  ฝากระบบ X หาภาพแทน: ป.ป.ช. ชี้มูล จนท.ที่ดิน ทุจริตออกโฉนดมิชอบ "เขาค้อ" 29 ไร่ 
-  ฝากระบบ X หาภาพแทน: เปิดกำหนดการ นายกฯ อนุทิน ลงพื้นที่ดู "เขื่อนดักตะกอนกัมพูชา
-  ฝากระบบ X หาภาพแทน: กาญจนบุรีประกาศเขตควบคุมห้ามเผาทั้งจังหวัด ฝ่าฝืนคุก 3 เดือน
-  ฝากระบบ X หาภาพแทน: 11 ปีไม่มีอะไรเปลี่ยน "พล.ต.ต.ปวีณ" ชี้รัฐบาลไม่จริงใจแก้ปัญ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.895, 0.061, 0.957, 0.187], 'main_face_x': [0.33, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.285, 0.99], 'face_bottom': 0.495, 'bottom_clear': True, 'score': 7}) ‘ป.ป.ช.ฉะเชิงเทรา’ ลุยตรวจ ‘ดินแจกฟรี’ พนมสารคาม ผ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: เหมืองทองฝั่งเมียนมาขยายตัวเร็ว ประชิดแนวชายแดนไทย หวั่นดินภ
-  ฝากระบบ X หาภาพแทน: ACE ประกาศรับซื้อวัสดุเหลือใช้ทางการเกษตร 11 พื้นที่ เดินหน้
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: สุชาติเร่งเครื่อง! ฉก.ควบคุมมลพิษ ชุดที่2 บุกเช็ก 3โรงงานปรา
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘ผู้การเมืองคอน’ แย้มอีก 2-3 วันเตรียมมีข่าวดี สั่งปราบผู้มี
-  ฝากระบบ X หาภาพแทน: ผ่าสถิติอุบัติเหตุทางถนนปี 2568 ระยองมีอัตราเสียชีวิตสูงสุด
-  ฝากระบบ X หาภาพแทน: กทม. จับมือ ป.ป.ท. ดัน BMA OSS ขออนุญาตสร้างอาคารช่องทางเดีย
-  ฝากระบบ X หาภาพแทน: “พงศกร” ซัด “หมอเอก” เบี่ยงประเด็น หวดอย่าทำหน้าที่เป็น “โฆษ
-  ฝากระบบ X หาภาพแทน: “ศุภชัย” ตั้งคำถามกลับ! หารือฝ่ายบริหาร-ตุลาการ เท่ากับแทรกแ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ประชาชนถวายอาลัย ”พระพันปีหลวง“ เข้าชมพระเมรุมาศวันสุดท้ายเน
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: อึ้ง!พบกากอุตสาหกรรม 1 แสนตัน -ล็อกตัว ทสม.ไม่ให้เข้าพท. | เ
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ฝากระบบ X หาภาพแทน: "เตีย บัญ" ร่วมงานศพ "บิ๊กจิ๋ว" รับหวังฟื้นสัมพันธ์ไทย | เข้
+  ฝากระบบ X หาภาพแทน: รัฐบาลกลัวอะไร? “ปกรณ์” ขอพบประธานศาลฎีกา ปมเปิดทางประชาชนฟ้
+  ฝากระบบ X หาภาพแทน: ลึกแต่ไม่ลับ! กางโผปรับ ครม.ดึงกล้าธรรม | ข่าวข้น คนข่าว | 2
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.071, 0.99, 0.165], 'main_face_x': [0.41, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.32, 'bottom_clear': False, 'score': 6}) ‘ผู้การเมืองคอน’ แย้มอีก 2-3 วันเตรียมมีข่าวดี สั่
+  ฝากระบบ X หาภาพแทน: RWS พร้อมควักโบนัส 6 ล้าน รับศึกใหญ่ R81 ฉลอง 81 ปีเวทีราชดำ
+ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ไทยโพสต์: ลุยต่อเนื่อง !! ชุดเฉพาะกิจควบคุมมลพิษ ชุดที่ 4 เดินหน้าตรวจเข้ม 3 โรงงาน พบจุดเสี่ยงมลพิษ สั่งเร่งแก้ไข คุมเข้มผลกระทบสิ่งแวดล้อม
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+[1] ข่าวสด: สั่งปิด ‘บ่อขยะ’ ชั่วคราว หลังชาวบ้านคัดค้าน หวั่นมีขยะพิษนอกพื้นที่เนียนปนมา
+  ✓ โพสต์แล้ว id=533904023765526_1030260746819030
 
-[2] เดลินิวส์: ‘ป.ป.ช.ฉะเชิงเทรา’ ลุยตรวจ ‘ดินแจกฟรี’ พนมสารคาม ผงะกองวัสดุมรณะ 1,000 ตันชี้เข้าข่ายวัตถุอันตราย
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+[2] ไทยโพสต์: ลุยต่อเนื่อง !! ชุดเฉพาะกิจควบคุมมลพิษ ชุดที่ 4 เดินหน้าตรวจเข้ม 3 โรงงาน พบจุดเสี่ยงมลพิษ สั่งเร่งแก้ไข คุมเข้มผลกระทบสิ่งแวดล้อม
+  ข้าม: editorial recovery gate (duplicate)
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~38 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Leyendas (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 27/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 2 unchanged sources skipped
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+คัดข่าวตามความน่าสนใจ: ผ่าน 42/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Jose Mourinho Is Successfully Defying His Greatest Meme at Real Madrid
+  9/10 Code cracked: Mourinho achieves what seemed impossible at Real Madrid!
+  9/10 ‘They’ve improved a lot’: Ex-Spain star Benito praises Madrid’s resurg
   9/10 Mourinho explains difficult Vinicius decision as Real Madrid star's ro
   9/10 Why I benched Vinicius Jr. – Mourinho
-  9/10 Spanish La Liga | Vinicius Junior Is Dressed Now Real Madrid Head Coac
-  9/10 เดปอร์ติโบเดลาโกรุญญา พบ เรอัลมาดริด เจาะชัยชนะ 3-0
-  8/10 Real Madrid to hold open-door training session at Valdebebas on Decemb
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.505, 0.648], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 9}) Real Madrid to hold open-door training session at 
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.99], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Real Madrid to hold open-door training session at 
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.20-0.38)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.60)
-  ฝากระบบ X หาภาพแทน: 72 goals, 84% win rate: A statistical look at Real Madrid’s 
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] Mundo Deportivo: Serio aviso a Diomande: "Es por ser Vinicius"
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] Marca: La advertencia de Mario Suárez que Yan Diomande no debería pasar por alta
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Is Successfully Defying His Greatest Meme at R
+  ฝากระบบ X หาภาพแทน: Code cracked: Mourinho achieves what seemed impossible at Re
+  ฝากระบบ X หาภาพแทน: ‘They’ve improved a lot’: Ex-Spain star Benito praises Madri
+  ฝากระบบ X หาภาพแทน: Mourinho explains difficult Vinicius decision as Real Madrid
+  ฝากระบบ X หาภาพแทน: Why I benched Vinicius Jr. – Mourinho
+  ฝากระบบ X หาภาพแทน: Spanish La Liga | Vinicius Junior Is Dressed Now Real Madrid
+  ฝากระบบ X หาภาพแทน: Mourinho backs Real Madrid progress as 2026 ends on winning 
+  ฝากระบบ X หาภาพแทน: Mourinho makes Vinicius Jr admission as Arsenal get new tran
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.38-0.51)
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Bellingham honored by his hometown Dudley
+  ฝากระบบ X หาภาพแทน: Yan Diomande vs Vinicius Jr: Stats Justify Jose Mourinho’s S
+  ฝากระบบ X หาภาพแทน: Jose Mourinho is unfortunately making yet another Denzel Dum
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Bellingham takes nan as he is honoured by hometown
+  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 42 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Daily Mail: The people's player! Jude Bellingham breaks down in tears as he makes moving tribute to his grandmother after being awarded the Freedom of Dudley - and jokes that answering questions from Black Country accents is 'refreshing'!
 [!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=8, gemini-3.5-flash-lite 503=2, gemini-flash-lite-latest 503=2
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=2, gemini-flash-lite-latest 503=1

@@ -3,73 +3,56 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘ปชป.’ โต้ ‘โฆษกรัฐบาล’ อย่าเป็น ‘โฆษกเว็บพนัน’ เบี่ยงประเด็น ‘ภิสิทธิ
+  AI score cache: 25/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ปกรณ์เจอของจริง! อดีตผู้พิพากษาอาวุโสในศาลฎีกางัดรัฐธรรมนูญโต้ ย้ำรัฐบ
+  9/10 มติ ครม.เคาะงบฯ71 วงเงิน 3.9 ล้านล้าน เปิดข้อสั่งการ ‘อนุทิน‘ เบรกโครง
+  9/10 ปชน.เดินหน้ายุทธการโรยเกลือ ‘เท้ง’ ฮึ่มฟ้องอีก 10 คดี รวบรวมหลักฐานยื่
   9/10 Recap 2569 รอยร้าวแห่งความเชื่อมั่น : บทเรียนราคาแพงปี 2569 จากมหาอุทก
   9/10 ถอดเกม ‘ตุลาการภิวัฒน์’ ฮั้ว สว. จุดเปลี่ยนการเมืองรัฐบาลอนุทิน
-  9/10 “กัน จอมพลัง” น้ำตาคลอ ถูกอายัดบัญชีส่วนตัว ถาม DSI สะใจแล้วหรือยัง?
-  9/10 “กัน จอมพลัง” เปิดหลักฐานมอบ 5 แสนให้มูลนิธิ รพ.หาดใหญ่ ก่อนถูกอายัดบั
-  ฝากระบบ X หาภาพแทน: Recap 2569 รอยร้าวแห่งความเชื่อมั่น : บทเรียนราคาแพงปี 2569 
-  ฝากระบบ X หาภาพแทน: ถอดเกม ‘ตุลาการภิวัฒน์’ ฮั้ว สว. จุดเปลี่ยนการเมืองรัฐบาลอนุ
-  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” น้ำตาคลอ ถูกอายัดบัญชีส่วนตัว ถาม DSI สะใจแล้ว
-  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” เปิดหลักฐานมอบ 5 แสนให้มูลนิธิ รพ.หาดใหญ่ ก่อน
-  ฝากระบบ X หาภาพแทน: “ทนายตั้ม” เปิดปมเงินมูลนิธิ 5 แสนถึงมือ “ป้อโก้” จี้ “กัน จ
-  ฝากระบบ X หาภาพแทน: “สุดารัตน์” ค้านแก้กฎหมายบัตรทอง หวั่นแบ่งชนชั้นผู้ป่วย ลั่น
-  ฝากระบบ X หาภาพแทน: บัตรทองกำลังถูกเปลี่ยนกติกา? พท.ค้านร่วมจ่าย -“อนุทิน”ยันไม่
+  ฝากระบบ X หาภาพแทน: ปกรณ์เจอของจริง! อดีตผู้พิพากษาอาวุโสในศาลฎีกางัดรัฐธรรมนูญโ
+  ฝากระบบ X หาภาพแทน: มติ ครม.เคาะงบฯ71 วงเงิน 3.9 ล้านล้าน เปิดข้อสั่งการ ‘อนุทิน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.35, 0.98, 0.78], 'main_face_x': [0.38, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.74], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 7}) ปชน.เดินหน้ายุทธการโรยเกลือ ‘เท้ง’ ฮึ่มฟ้องอีก 10 
+  ฝากระบบ X หาภาพแทน: ปชน.เดินหน้ายุทธการโรยเกลือ ‘เท้ง’ ฮึ่มฟ้องอีก 10 คดี รวบรวม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.895, 0.063, 0.985, 0.198], 'main_face_x': [0.413, 0.593], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.722], 'face_bottom': 0.446, 'bottom_clear': True, 'score': 8}) 3 แผลฉุดแต้ม ‘หนู’ ติดกับดัก
+  ฝากระบบ X หาภาพแทน: 3 แผลฉุดแต้ม ‘หนู’ ติดกับดัก
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.052, 0.99, 0.134], 'main_face_x': [0.392, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.998], 'face_bottom': 0.463, 'bottom_clear': True, 'score': 7}) คมนาคม-เกษตร-พณ. เคาะมอบของขวัญปีใหม่ให้ปชช. ‘ศุภจ
-  ฝากระบบ X หาภาพแทน: คมนาคม-เกษตร-พณ. เคาะมอบของขวัญปีใหม่ให้ปชช. ‘ศุภจี’ หั่นราค
-  ฝากระบบ X หาภาพแทน: เดลินิวส์ 23 ธ.ค. ศาลสั่งประหารธง-ป๋อง ฆาตกรอำมหิต ฆ่าฝังดิน
+  ฝากระบบ X หาภาพแทน: “คมนาคม” มอบ 6 มาตรการ ของขวัญปีใหม่ให้ประชาชน ลดค่าใช้จ่าย 
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.97, 0.19], 'main_face_x': [0.18, 0.38], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': False, 'score': 6}) ‘ทนายอนันต์ชัย’ ลั่น! ลุยตรวจสอบพระวัดดังเมืองปทุม
-  ฝากระบบ X หาภาพแทน: ‘ทนายอนันต์ชัย’ ลั่น! ลุยตรวจสอบพระวัดดังเมืองปทุมฯ ศาลออกหม
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ฝากระบบ X หาภาพแทน: ตุลาการภิวัฒน์มุ่งปราบทุจริต
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ไตรมาส 3/70 ค่าเหยียบแผ่นดินมาแน่ เปิดโครงสร้างบริหารกองทุน 
-  ฝากระบบ X หาภาพแทน: แฉกลลวง หลอกชายไทย เป็นทหารรับจ้างรัสเซีย
-  ฝากระบบ X หาภาพแทน: หมอวรงค์ยื่นฟ้อง 10 ตัวบุคคล รวม รมว.ดี-es ซัดล็อกสเปกโครงกา
-  ฝากระบบ X หาภาพแทน: แค่เติม NEWS ก็พ้นกฎหมาย? “ศิริโชค” เปิดปม BK8 NEWS จี้สอบโฆ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ระวังถูกปรับ "ค่าทางด่วน" 10 เท่า! เห็นทางแบบนี้ไม่ใช่ฟรี เป
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] ไทยโพสต์: ‘ปชป.’ โต้ ‘โฆษกรัฐบาล’ อย่าเป็น ‘โฆษกเว็บพนัน’ เบี่ยงประเด็น ‘ภิสิทธิ์’ สวมเสื้อนิวคาสเซิล
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] เดลินิวส์: “คมนาคม” มอบ 6 มาตรการ ของขวัญปีใหม่ให้ประชาชน ลดค่าใช้จ่าย เพิ่มเที่ยวเดินทาง
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+[1] ไทยโพสต์: ‘อดีตผู้พิพากษา’ ถอดรหัสคดีรวมสำนวนฟ้องกกต.-บิ๊กภท. 19 คน ถึงเส้นทางหลังประทับรับฟ้อง
+[!] AI ผิดพลาด (Expecting property name enclosed in double quotes: line 7 column 3 (char 890))
+  ✓ โพสต์แล้ว id=533904023765526_1030626860115752
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~14 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 57/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Bernardo Silva defiende a Vinicius: "Es para partidos grandes"
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 2/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
   8/10 Is Jose Mourinho Right to Back Yan Diomande Over Vinicius Junior?
   8/10 Jose Mourinho is making Vinicius Junior realise the obvious Yan Dioman
-  8/10 Bernardo Silva talks Real Madrid move, Mourinho, Guardiola, Mbappe, El
-  8/10 Bernardo Silva: “Learning from Mourinho after spending nine years with
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.41)
-  ฝากระบบ X หาภาพแทน: Jose Mourinho Is Successfully Defying His Greatest Meme at R
-  ฝากระบบ X หาภาพแทน: Yan Diomande vs Vinicius Jr: Stats Justify Jose Mourinho’s S
-  ฝากระบบ X หาภาพแทน: Code cracked: Mourinho achieves what seemed impossible at Re
-  ฝากระบบ X หาภาพแทน: ‘They’ve improved a lot’: Ex-Spain star Benito praises Madri
-  ฝากระบบ X หาภาพแทน: Mourinho explains difficult Vinicius decision as Real Madrid
+  8/10 Kylian Mbappé, unhappy at being subbed by Mourinho in Riazor
+  8/10 Jose Mourinho Is Successfully Defying His Greatest Meme at Real Madrid
+  8/10 Yan Diomande vs Vinicius Jr: Stats Justify Jose Mourinho’s Selection a
+  ฝากระบบ X หาภาพแทน: Is Jose Mourinho Right to Back Yan Diomande Over Vinicius Ju
+  ฝากระบบ X หาภาพแทน: Kylian Mbappé, unhappy at being subbed by Mourinho in Riazor
+  ฝากระบบ X หาภาพแทน: Will Real Madrid move quickly? Nico Paz overtakes Lautaro by
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.89], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Vinicius: "Tengo que pelearme con mis rivales y de
+  ฝากระบบ X หาภาพแทน: Vinicius: "Tengo que pelearme con mis rivales y decirle a la
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) "Tener la oportunidad de estar con Mourinho no la 
+  ฝากระบบ X หาภาพแทน: "Tener la oportunidad de estar con Mourinho no la podía deja
+  ฝากระบบ X หาภาพแทน: Did Vinicius just throw shade at Mourinho? The Brazilian mak
+  ฝากระบบ X หาภาพแทน: Jose Mourinho's preferred Real Madrid starting XI is now abu
+  ฝากระบบ X หาภาพแทน: Real Madrid Journalist Defends Vinicius Jr. After Mourinho's
+  ฝากระบบ X หาภาพแทน: Kylian Mbappé closing in on Vinicius Junior in Real Madrid's
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.11, 0.95], 'face_bottom': 0.48, 'bottom_clear': True, 'score': 3}) Vinicius: "Paso por un momento difícil"
-  ฝากระบบ X หาภาพแทน: Bernardo Silva opens up on Real Madrid transfer, Mourinho an
-  ฝากระบบ X หาภาพแทน: Jose Mourinho is unfortunately making yet another Denzel Dum
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Mundo Deportivo: Bernardo Silva defiende a Vinicius: "Es para partidos grandes"
-  ข้าม: editorial recovery gate (duplicate)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=8, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=1, gemini-flash-lite-latest 503=1
+  ฝากระบบ X หาภาพแทน: Vinicius: "Paso por un momento difícil"
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10

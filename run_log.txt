@@ -2,72 +2,41 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 7/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ธอส.หนุนโซลาร์ประชาชน ปล่อยกู้ส่วนเกินรัฐ 2.50% ผ่อนเริ่ม 1,300 บาท
-  9/10 จับตากรมโรงงาน ขีดเส้นตายปิดโรงงานต้นตอน้ำสีรุ้ง จ.ปราจีนบุรี I ตรงประ
-  9/10 ชัชชาติ จัดโบนัส 1,700 ล้าน เน้นคนรายได้น้อย กวาดถนน-เก็บขยะรับเต็มเดื
-  9/10 ด่วน! กกต.เตรียมขนสำนวนฮั้วสว. 1 แสนแผ่น ยื่นศาลฎีกา 24 ธ.ค. เอาผิด 77
-  9/10 ชาวสวนหวั่นราคาพืชผลดิ่ง หากประกาศเขตควบคุมมลพิษ จ.เชียงราย I ตรงประเด
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.613, 0.016, 0.697, 0.076], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) ธอส.หนุนโซลาร์ประชาชน ปล่อยกู้ส่วนเกินรัฐ 2.50% ผ่
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.05, 0.98, 0.16], 'main_face_x': [0.0, 0.43], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.83], 'face_bottom': 0.22, 'bottom_clear': False, 'score': 3}) ธอส.หนุนโซลาร์ประชาชน ปล่อยกู้ส่วนเกินรัฐ 2.50% ผ่
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: จับตากรมโรงงาน ขีดเส้นตายปิดโรงงานต้นตอน้ำสีรุ้ง จ.ปราจีนบุร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.895, 0.548, 0.916], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.252, 0.457], 'face_bottom': 0, 'bottom_clear': False, 'score': 4}) ชัชชาติ จัดโบนัส 1,700 ล้าน เน้นคนรายได้น้อย กวาดถ
-  ฝากระบบ X หาภาพแทน: ชัชชาติ จัดโบนัส 1,700 ล้าน เน้นคนรายได้น้อย กวาดถนน-เก็บขยะ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 0.038, 0.963, 0.165], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.627, 0.999], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 6}) ด่วน! กกต.เตรียมขนสำนวนฮั้วสว. 1 แสนแผ่น ยื่นศาลฎี
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.804, 0.038, 0.912, 0.165], 'main_face_x': [0.64, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 4}) ด่วน! กกต.เตรียมขนสำนวนฮั้วสว. 1 แสนแผ่น ยื่นศาลฎี
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.99, 0.161], 'main_face_x': [0.638, 0.803], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.851], 'face_bottom': 0.231, 'bottom_clear': True, 'score': 3}) ด่วน! กกต.เตรียมขนสำนวนฮั้วสว. 1 แสนแผ่น ยื่นศาลฎี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.739, 0.041, 0.963, 0.207], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.316, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 4}) ด่วน! กกต.เตรียมขนสำนวนฮั้วสว. 1 แสนแผ่น ยื่นศาลฎี
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.781, 0.046, 0.912, 0.219], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ด่วน! กกต.เตรียมขนสำนวนฮั้วสว. 1 แสนแผ่น ยื่นศาลฎี
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.11], 'main_face_x': [0.05, 0.95], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.95], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 3}) ด่วน! กกต.เตรียมขนสำนวนฮั้วสว. 1 แสนแผ่น ยื่นศาลฎี
-  ฝากระบบ X หาภาพแทน: ด่วน! กกต.เตรียมขนสำนวนฮั้วสว. 1 แสนแผ่น ยื่นศาลฎีกา 24 ธ.ค.
-  ฝากระบบ X หาภาพแทน: ชาวสวนหวั่นราคาพืชผลดิ่ง หากประกาศเขตควบคุมมลพิษ จ.เชียงราย 
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: 'กมธ.สว.' ห่วงข้าวปราจีน ปนเปื้อนสารหนู จี้หน่วยงานเร่งตรวจ
-  ฝากระบบ X หาภาพแทน: ปชน. เล็งฟ้องตรง TH-AI Passport รอเขย่าปมฮั้ว สว. ต่อศาลอาญา
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ด่วน! พรุ่งนี้ กกต.เตรียมขนสำนวนกว่าแสนแผ่น ยื่นฟ้องศาลฎีกา 
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] ข่าวสด: ธอส.หนุนโซลาร์ประชาชน ปล่อยกู้ส่วนเกินรัฐ 2.50% ผ่อนเริ่ม 1,300 บาท
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)
-  ✓ โพสต์แล้ว id=533904023765526_1030996430078795
-
-[2] ข่าวสด: ณัฐพงษ์ สำรวจด่านอย.เชียงของ จี้อุดช่องโหว่ผัก-ผลไม้นำเข้าเปื้อนสารพิษ ชง 4ข้อเสนอ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"A2uKamTSeKwlmuLd74kb-X)
-  ตั้งเวลาโพสต์ 16:31
-  ✓ โพสต์แล้ว id=533904023765526_1030997776745327
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 5)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Athletic (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 52/60 unchanged items
 คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
+  9/10 El aviso sobre el papel de Vinicius en el Real Madrid: "No puede ser c
   8/10 Watch: Real Madrid star visibly unhappy with Mourinho’s decision to ta
-  8/10 David Sánchez: "Se elogia exageradamente a Diomande para atizar a Vini
   8/10 Real Madrid Journalist Defends Vinicius Jr. After Mourinho's Decision
   8/10 Is Jose Mourinho Right to Back Yan Diomande Over Vinicius Junior?
   8/10 Jose Mourinho is making Vinicius Junior realise the obvious Yan Dioman
-  ฝากระบบ X หาภาพแทน: Watch: Real Madrid star visibly unhappy with Mourinho’s deci
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.8], 'face_bottom': 0.2, 'bottom_clear': True, 'score': 6}) David Sánchez: "Se elogia exageradamente a Diomand
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.33-0.45)
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.67)
+  ฝากระบบ X หาภาพแทน: มาดริดรวยสุดในโลก 3 ปีติด ทำสถิติใหม่ 1.22 พันล้านยูโร
+  ฝากระบบ X หาภาพแทน: Transfer: Mourinho blocks Real Madrid defender from joining 
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Marca: David Sánchez: "Se elogia exageradamente a Diomande para atizar a Vinicius"
-  ถอดชื่อไทยใหม่ 1 ชื่อ
+[1] Marca: El aviso sobre el papel de Vinicius en el Real Madrid: "No puede ser considerado por Mourinho un futbolista de rotación"
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
 Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ✓ โพสต์แล้ว id=498481313357999_122213965622769030
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=18, gemini-3.5-flash-lite 503=4, gemini-flash-latest 503=1, gemini-flash-latest network=4, gemini-flash-lite-latest 200=10, gemini-flash-lite-latest 503=2
+[!] AI ผิดพลาด (Gemini gemini-flash-latest 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try a)
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=2, gemini-3.5-flash-lite 503=2, gemini-flash-latest 503=2, gemini-flash-lite-latest 503=2

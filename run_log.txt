@@ -2,91 +2,46 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 10/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 11/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 19/60 unchanged items
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 12/60 unchanged items
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-คัดข่าวตามความน่าสนใจ: ผ่าน 18/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ผอ.รพ.ขอนแก่น ยันแก้กฎหมายบัตรทอง สิทธิพื้นฐานคงเดิม เปิดช่องร่วมจ่ายไ
-  9/10 “อนุทิน” ลั่นรัฐบาลไม่ยกเลิกบัตรทอง 30 บาท | ยุคลชนข่าว | 23 ธ.ค. 69
-  9/10 ณัฐพงษ์นำฝ่ายค้านลงพื้นที่แม่สาย ดันแผนเฝ้าระวังสารพิษ ‘3 ระยะ 4 มิติ’
-  9/10 กทม. ปรับเกณฑ์เข้ม พบฝุ่น PM2.5 สีแดง 5 เขต ประกาศเขตมลพิษต่ำ 48 ชม.
-  9/10 งามไส้! ทนายอั๋นแฉไลน์กลุ่ม อสม.บุรีรัมย์ อ้างถูกระดมลงชื่อหนุนแก้กฎหม
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 2/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ผอ.รพ.ขอนแก่น ยันแก้กฎหมายบัตรทอง สิทธิพื้นฐานคงเดิม เปิดช่องร่วมจ่ายไ
+  8/10 ปลัด ยธ.ปัดตั้งธงเอาผิด “กัน จอมพลัง” ย้ำใช้คิวอาร์โค้ดรับแจ้งเหตุ ไม่
+  4/10 ก.ล.ต.-ตลท. แจงปม ‘Short Sell’ ยืด Uptick Rule อีก 6 เดือน พร้อมกางข้อ
+  4/10 คนชายแดนหวั่นฟื้นสัมพันธ์กัมพูชาปูทางเปิดด่าน | เนชั่นทันข่าวค่ำ | 23 
+  3/10 สลด รถบดเสียหลักพุ่งตกคลอง ทับศีรษะคนขับเสียชีวิตคาที่ อีกชั่วโมงเดียว
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ผอ.รพ.ขอนแก่น ยันแก้กฎหมายบัตรทอง สิทธิพื้นฐานคงเดิม เปิดช่อ
-  ฝากระบบ X หาภาพแทน: “อนุทิน” ลั่นรัฐบาลไม่ยกเลิกบัตรทอง 30 บาท | ยุคลชนข่าว | 23
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [24, 24, 145, 138], 'main_face_x': [0.22, 0.28], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 7}) ณัฐพงษ์นำฝ่ายค้านลงพื้นที่แม่สาย ดันแผนเฝ้าระวังสา
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 6) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: กทม. ปรับเกณฑ์เข้ม พบฝุ่น PM2.5 สีแดง 5 เขต ประกาศเขตมลพิษต่
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.05, 0.985, 0.158], 'main_face_x': [0.288, 0.756], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.767], 'face_bottom': 0.528, 'bottom_clear': False, 'score': 6}) ปลัด ยธ.ปัดตั้งธงเอาผิด “กัน จอมพลัง” ย้ำใช้คิวอาร
-  ฝากระบบ X หาภาพแทน: ปลัด ยธ.ปัดตั้งธงเอาผิด “กัน จอมพลัง” ย้ำใช้คิวอาร์โค้ดรับแจ
-  ฝากระบบ X หาภาพแทน: เดือดรับการกลับมา! กำนันมะโนขึ้นเวทีครั้งแรกหลังสัญจรใต้ 11 
-  ฝากระบบ X หาภาพแทน: “ทักษิณ” พบ เตีย บันห์ ร่วมฟังสวดพระอภิธรรมพล.อ.ชวลิต หวังสั
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.41, 0.957, 0.959], 'main_face_x': [0.37, 0.548], 'head_cut': False, 'collage': False, 'people_x': [0.169, 0.7], 'face_bottom': 0.446, 'bottom_clear': True, 'score': 8}) ปลัดยธ. ยันยังไม่โยกย้าย หน.ชุดสอบสวนคดีลอบนำเข้าข
-  ฝากระบบ X หาภาพแทน: ปลัดยธ. ยันยังไม่โยกย้าย หน.ชุดสอบสวนคดีลอบนำเข้าขยะ สงสัยข่
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] THE STANDARD: ณัฐพงษ์นำฝ่ายค้านลงพื้นที่แม่สาย ดันแผนเฝ้าระวังสารพิษ ‘3 ระยะ 4 มิติ’
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-flash-latest 429: daily reset; no repeated request during wait
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
-  ✓ โพสต์แล้ว id=533904023765526_1031240653387706
-
-[2] เดลินิวส์: ‘กัน จอมพลัง’ บุกร้องผู้ตรวจการแผ่นดิน อ้างถูกดีเอสไอสอบสวน-อายัดบัญชีมิชอบ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
-  ข้าม: editorial recovery gate (duplicate)
+ข่าวใหม่ 2 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~38 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   Editorial reject cache: 2 unchanged sources skipped
-  AI score cache: 53/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 64)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 35/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 18/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
   9/10 Hierro: Mourinho will succeed in his mission with Vinicius, and Barcel
   9/10 ‘People got used to seeing him at a high level’: Ex-Real Madrid star H
-  9/10 ‘He wants the players to understand that the collective comes first’: 
-  8/10 Bernardo Silva compares Mourinho with Pep: «it's very different»
-  8/10 Bernardo Silva: Jose Mourinho move to Real Madrid was ‘impossible to t
-  ฝากระบบ X หาภาพแทน: ‘He wants the players to understand that the collective come
-  ฝากระบบ X หาภาพแทน: Bernardo Silva compares Mourinho with Pep: «it's very differ
-  ฝากระบบ X หาภาพแทน: Bernardo Silva: Jose Mourinho move to Real Madrid was ‘impos
-  ฝากระบบ X หาภาพแทน: Bernardo Silva explains why he could not turn down Jose Mour
-  ฝากระบบ X หาภาพแทน: LaLiga: Real Madrid's Bernardo Silva compares Mourinho, Guar
-  ฝากระบบ X หาภาพแทน: Bernardo Silva opens up on Real Madrid transfer, Mourinho an
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.91], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) "Tener la oportunidad de estar con Mourinho no la 
-  ฝากระบบ X หาภาพแทน: "Tener la oportunidad de estar con Mourinho no la podía deja
+  8/10 ‘He has grown a lot defensively’: Ex-Real Madrid legend Hierro praises
+  8/10 Real Madrid plans new Kylian Mbappé contract until 2032
+  7/10 Luis Enrique elogia al Barça de Flick pero 'se pide' al Madrid: "Me gu
+  ฝากระบบ X หาภาพแทน: Hierro: Mourinho will succeed in his mission with Vinicius, 
+  ฝากระบบ X หาภาพแทน: ‘People got used to seeing him at a high level’: Ex-Real Mad
+  ฝากระบบ X หาภาพแทน: ‘He has grown a lot defensively’: Ex-Real Madrid legend Hier
+  ฝากระบบ X หาภาพแทน: Real Madrid plans new Kylian Mbappé contract until 2032
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.26, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.76], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 8}) Luis Enrique elogia al Barça de Flick pero 'se pid
-  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
-  ฝากระบบ X หาภาพแทน: สื่อเผย!! มาดริด ต้องการเซ็นคว้า 'ฮาแลนด์' มากกว่า 'โอลิเซ่'
-  ฝากระบบ X หาภาพแทน: 'Mourinho's ghosts': fiery Catalan attack on Real Madrid coa
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.89], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 9}) Vinicius: "Tengo que pelearme con mis rivales y de
-  ฝากระบบ X หาภาพแทน: Vinicius: "Tengo que pelearme con mis rivales y decirle a la
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.11, 0.99], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 3}) Vinicius: "Paso por un momento difícil"
-  ฝากระบบ X หาภาพแทน: Vinicius: "Paso por un momento difícil"
-  ฝากระบบ X หาภาพแทน: มาดริดรวยสุดในโลก 3 ปีติด ทำสถิติใหม่ 1.22 พันล้านยูโร
-  ฝากระบบ X หาภาพแทน: Transfer: Mourinho blocks Real Madrid defender from joining 
-  ฝากระบบ X หาภาพแทน: ไม่มี "แมนยู" ทีมเก่า ผุดชื่อ 4 ยักษ์ยุโรป จ้องพราก "การ์เรร
-  ฝากระบบ X หาภาพแทน: “ดอนนารุมมา" ส่อชิ่งแมนฯ ซิตี้ รอลุ้นชี้ชะตาคดีการเงิน อินเต
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.52, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.31, 0.75], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) Valverde ha encajado en el lateral derecho
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.75], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 9}) Valverde ha encajado en el lateral derecho
-  ฝากระบบ X หาภาพแทน: Valverde ha encajado en el lateral derecho
-  ฝากระบบ X หาภาพแทน: 406 Minutes Only: Brahim Diaz Faces a Hard Decision at Real 
-ข่าวใหม่ 35 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=7, gemini-3.5-flash-lite 503=2, gemini-flash-latest 429=1, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=7, gemini-flash-lite-latest 503=1
+  ฝากระบบ X หาภาพแทน: Luis Enrique elogia al Barça de Flick pero 'se pide' al Madr
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 503=1

@@ -3,57 +3,70 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
-คัดข่าวตามความน่าสนใจ: ผ่าน 28/60 ข่าว (เกณฑ์ 6/10)
-  9/10 POLITICS: นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนไทย-กัมพูชา จ.ตราด ดูหลักเ
-  9/10 "วีระ" บอก "อนุทิน" อย่ากลัวกระบวนการยุติธรรม คนไม่ผิดไม่ต้องกลัวติดคุ
-  9/10 "หมอวรงค์" เคยเตือน ไชยชนกแล้ว แต่ในเมื่อไม่ฟัง ก็ต้องโดนหมัดน็อก l NE
-  9/10 DSI ยืนยัน ‘มูลนิธิ กันจอมพลัง ช่วยสู้’ ใช้เงินบริจาคผิดวัตถุประสงค์ แ
-  9/10 "ฤทธิรงค์" สส.ภูมิใจไทย สวนเดือดปม "อภิสิทธิ์" สวมเสื้อติดโลโก้เว็บพนั
-  ฝากระบบ X หาภาพแทน: POLITICS: นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนไทย-กัมพูชา จ.ตร
-  ฝากระบบ X หาภาพแทน: "วีระ" บอก "อนุทิน" อย่ากลัวกระบวนการยุติธรรม คนไม่ผิดไม่ต้อ
-  ฝากระบบ X หาภาพแทน: "หมอวรงค์" เคยเตือน ไชยชนกแล้ว แต่ในเมื่อไม่ฟัง ก็ต้องโดนหมั
-  ฝากระบบ X หาภาพแทน: DSI ยืนยัน ‘มูลนิธิ กันจอมพลัง ช่วยสู้’ ใช้เงินบริจาคผิดวัตถ
-  ฝากระบบ X หาภาพแทน: "ฤทธิรงค์" สส.ภูมิใจไทย สวนเดือดปม "อภิสิทธิ์" สวมเสื้อติดโล
-  ฝากระบบ X หาภาพแทน: UPDATE :​ DSI ยืนยัน ‘มูลนิธิ กันจอมพลัง ช่วยสู้’ ใช้เงินบริ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 1.0], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 8}) ‘อังคณา’ ขอต่อล้อต่อเถียง ‘ปกรณ์’ อีกรอบ โต้หลักมา
-  ฝากระบบ X หาภาพแทน: ‘อังคณา’ ขอต่อล้อต่อเถียง ‘ปกรณ์’ อีกรอบ โต้หลักมาศาลด้วยมือ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.993, 0.163], 'main_face_x': [0.207, 0.419], 'head_cut': False, 'collage': True, 'people_x': [0.048, 0.985], 'face_bottom': 0.542, 'bottom_clear': True, 'score': 7}) นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนตราด ทร.จัดทหารถ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 4}) นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนตราด ทร.จัดทหารถ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.85], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนตราด ทร.จัดทหารถ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.016, 0.985, 0.088], 'main_face_x': [0.046, 0.449], 'head_cut': False, 'collage': True, 'people_x': [0.046, 0.954], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 1}) นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนตราด ทร.จัดทหารถ
-  ฝากระบบ X หาภาพแทน: นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนตราด ทร.จัดทหารถือโล่อารัก
-  ฝากระบบ X หาภาพแทน: "ศิริโชค" VS "หมอเอก" ปมเว็บพนันเจาะตลาดไทย | เที่ยงทันข่าว 
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.963, 0.144], 'main_face_x': [0.165, 0.264], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.97], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) ครอบครัวซาเล้ง บุกคลัง! เคาะหม้อขอเจรจา ค้านเพิ่มภ
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+คัดข่าวตามความน่าสนใจ: ผ่าน 30/60 ข่าว (เกณฑ์ 6/10)
+  9/10 เครือข่ายปราจีนเข้มแข็ง ยื่นหนังสือ DSI ค้านย้าย ‘พ.ต.ต.ณฐพล’ หัวหน้าช
+  9/10 ป.ป.ช. เชือดยกแก๊ง ชี้มูลอดีตปลัดเทศบาลเมืองท่าโขลง เรียกเงินทุจริต
+  9/10 ผบ.ตร. บินด่วนพังงา ล่า ไอ้บิน ผู้ต้องหาคดียาเสพติด ยิง ส.ต.อ. เสียชีว
+  9/10 ป.ป.ช.ฟัน อดีตส.ส.รวมไทยสร้างชาติ ผิดจริยธรรม ใช้งบหลวง จัดสัมมนาทิพย์
+  9/10 ป.ป.ช.ฟันอดีต สส.พรรคเล็ก จัดสัมมนาเท็จ แฉพฤติการณ์หลอกชาวบ้านลงชื่อแล
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.985, 0.144], 'main_face_x': [0.478, 0.559], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.993], 'face_bottom': 0.444, 'bottom_clear': False, 'score': 6}) เครือข่ายปราจีนเข้มแข็ง ยื่นหนังสือ DSI ค้านย้าย ‘
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.044, 0.978, 0.169], 'main_face_x': [0.34, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.85], 'face_bottom': 0.44, 'bottom_clear': False, 'score': 8}) “ไม่มีใครบีบคอมาให้เป็น! ทำงานกันแค่นี้พอหรือยัง?”
-  ฝากระบบ X หาภาพแทน: “ไม่มีใครบีบคอมาให้เป็น! ทำงานกันแค่นี้พอหรือยัง?” ศุภัช ซัด
-  ฝากระบบ X หาภาพแทน: “ไม่มีใครบีบคอมาให้เป็น! ทำงานกันแค่นี้พอหรือยัง? ” ศุภัช ซั
-  ฝากระบบ X หาภาพแทน: "ธนเดช" บี้ "ปลัดกลาโหม" แจงปมคืนเก้าอี้ "พ.อ.หญิง" คดีทุจริ
-  ฝากระบบ X หาภาพแทน: ภท.สวนเดือดปม BK8 NEWS–FUN88 จี้ใช้มาตรฐานเดียวกัน ตั้งคำถาม
-  ฝากระบบ X หาภาพแทน: “นายกฯ อนุทิน” สวมชุดนักบินตรวจหลักเขตแดน 73 - เขื่อนดักตะกอ
-  ฝากระบบ X หาภาพแทน: "หมอธีระวัฒน์" เตือนระบบ สธ. กำลังล่มสลาย กางปัญหาเรื้อรัง |
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.16], 'main_face_x': [0.38, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.79], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) DSI พบเส้นเงิน บัญชีมูลนิธิ กันจอมพลัง ช่วยสู้ นำเ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) DSI พบเส้นเงิน บัญชีมูลนิธิ กันจอมพลัง ช่วยสู้ นำเ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.015, 0.99, 0.985], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) DSI พบเส้นเงิน บัญชีมูลนิธิ กันจอมพลัง ช่วยสู้ นำเ
-Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-flash-lite-latest 429: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: DSI พบเส้นเงิน บัญชีมูลนิธิ กันจอมพลัง ช่วยสู้ นำเงินบริจาคไ
+  ฝากระบบ X หาภาพแทน: ป.ป.ช. เชือดยกแก๊ง ชี้มูลอดีตปลัดเทศบาลเมืองท่าโขลง เรียกเงิ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.866, 0.035, 0.957, 0.098], 'main_face_x': [0.134, 0.427], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.96], 'face_bottom': 0.603, 'bottom_clear': False, 'score': 6}) ผบ.ตร. บินด่วนพังงา ล่า ไอ้บิน ผู้ต้องหาคดียาเสพติ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.849, 0.054, 0.967, 0.155], 'main_face_x': [0.378, 0.536], 'head_cut': False, 'collage': False, 'people_x': [0.245, 0.623], 'face_bottom': 0.231, 'bottom_clear': True, 'score': 8}) ป.ป.ช.ฟัน อดีตส.ส.รวมไทยสร้างชาติ ผิดจริยธรรม ใช้ง
+  ฝากระบบ X หาภาพแทน: ป.ป.ช.ฟัน อดีตส.ส.รวมไทยสร้างชาติ ผิดจริยธรรม ใช้งบหลวง จัดส
+  ฝากระบบ X หาภาพแทน: ป.ป.ช.ฟันอดีต สส.พรรคเล็ก จัดสัมมนาเท็จ แฉพฤติการณ์หลอกชาวบ้
+  ฝากระบบ X หาภาพแทน: 'พริษฐ์' เร่ง กกต.ส่งสำนวนคดีโกง สว.เชื่อศาลฎีกาไต่สวนเกิน 7
+  ฝากระบบ X หาภาพแทน: News1. . อยู่ไม่สุขแล้ว อนุทินและพวก ถูกฟ้องฮั้วสว. รั้นจะพบ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.76], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 9}) ‘บิ๊กราญ’ บินด่วนลงพังงาติดตามคนร้ายยิงตำรวจดับ
+  ฝากระบบ X หาภาพแทน: ‘บิ๊กราญ’ บินด่วนลงพังงาติดตามคนร้ายยิงตำรวจดับ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[833, 13, 915, 78]], 'main_face_x': [325, 623], 'head_cut': False, 'collage': False, 'people_x': [247, 686], 'face_bottom': 0.525, 'bottom_clear': True, 'score': 8}) ป.ป.ช. ฟัน ‘บุญญาพร’ อดีตสส.รวมไทยสร้างชาติ ผิดอาญ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 4}) ป.ป.ช. ฟัน ‘บุญญาพร’ อดีตสส.รวมไทยสร้างชาติ ผิดอาญ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [[0.86, 0.05, 0.98, 0.17]], 'main_face_x': [[0.0, 0.42], [0.61, 0.79]], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.83], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 6}) ป.ป.ช. ฟัน ‘บุญญาพร’ อดีตสส.รวมไทยสร้างชาติ ผิดอาญ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.015, 0.999, 0.14], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ป.ป.ช. ฟัน ‘บุญญาพร’ อดีตสส.รวมไทยสร้างชาติ ผิดอาญ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.038, 0.957, 0.169], 'main_face_x': [0.05, 0.94], 'head_cut': False, 'collage': True, 'people_x': [0.01, 0.96], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) ป.ป.ช. ฟัน ‘บุญญาพร’ อดีตสส.รวมไทยสร้างชาติ ผิดอาญ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.985, 0.183], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ป.ป.ช. ฟัน ‘บุญญาพร’ อดีตสส.รวมไทยสร้างชาติ ผิดอาญ
+  ฝากระบบ X หาภาพแทน: ป.ป.ช. ฟัน ‘บุญญาพร’ อดีตสส.รวมไทยสร้างชาติ ผิดอาญา-จริยธรรม
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] มติชน: ครอบครัวซาเล้ง บุกคลัง! เคาะหม้อขอเจรจา ค้านเพิ่มภาษีส่งออกเศษเหล็ก 50% ลั่น ‘จะเอาอะไรกิน ?’
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+[1] มติชน: เครือข่ายปราจีนเข้มแข็ง ยื่นหนังสือ DSI ค้านย้าย ‘พ.ต.ต.ณฐพล’ หัวหน้าชุดสอบสวนคดีลักลอบนำเข้าขยะ
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนไมโครโฟน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[2] ข่าวสด: ผบ.ตร. บินด่วนพังงา ล่า ไอ้บิน ผู้ต้องหาคดียาเสพติด ยิง ส.ต.อ. เสียชีวิต
+  ถอดชื่อไทยใหม่ 5 ชื่อ
+  ✓ โพสต์แล้ว id=533904023765526_1030875546757550
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~24 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=6, gemini-flash-lite-latest 429=1
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
+  8/10 Real Madrid Journalist Defends Vinicius Jr. After Mourinho's Decision
+  8/10 Is Jose Mourinho Right to Back Yan Diomande Over Vinicius Junior?
+  8/10 Jose Mourinho is making Vinicius Junior realise the obvious Yan Dioman
+  8/10 Kylian Mbappé, unhappy at being subbed by Mourinho in Riazor
+  8/10 Jose Mourinho Is Successfully Defying His Greatest Meme at Real Madrid
+  ฝากระบบ X หาภาพแทน: Real Madrid Journalist Defends Vinicius Jr. After Mourinho's
+  ฝากระบบ X หาภาพแทน: Is Jose Mourinho Right to Back Yan Diomande Over Vinicius Ju
+  ฝากระบบ X หาภาพแทน: Jose Mourinho is making Vinicius Junior realise the obvious 
+  ฝากระบบ X หาภาพแทน: Kylian Mbappé, unhappy at being subbed by Mourinho in Riazor
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Is Successfully Defying His Greatest Meme at R
+  ฝากระบบ X หาภาพแทน: Yan Diomande vs Vinicius Jr: Stats Justify Jose Mourinho’s S
+  ฝากระบบ X หาภาพแทน: Code cracked: Mourinho achieves what seemed impossible at Re
+  ฝากระบบ X หาภาพแทน: News | Mourinho explains difficult Vinicius decision as Real
+  ฝากระบบ X หาภาพแทน: 'Mourinho's ghosts': fiery Catalan attack on Real Madrid coa
+  ฝากระบบ X หาภาพแทน: Kylian Mbappé closing in on Vinicius Junior in Real Madrid's
+  ฝากระบบ X หาภาพแทน: Mourinho highlights Brahim Diaz’s lack of game time as Real 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) "Tener la oportunidad de estar con Mourinho no la 
+  ฝากระบบ X หาภาพแทน: "Tener la oportunidad de estar con Mourinho no la podía deja
+  ฝากระบบ X หาภาพแทน: Jose Mourinho's preferred Real Madrid starting XI is now abu
+  ฝากระบบ X หาภาพแทน: Jose Mourinho is unfortunately making yet another Denzel Dum
+  ฝากระบบ X หาภาพแทน: Mourinho’s Real Madrid outperform Alonso but fall further be
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=23

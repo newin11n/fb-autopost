@@ -6,33 +6,18 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 4 unchanged sources skipped
-  AI score cache: 47/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 6 unchanged sources skipped
+  AI score cache: 12/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 10/60 ข่าว (เกณฑ์ 6/10)
   9/10 Mourinho leads Real Madrid Christmas message to fans: 'Together we wil
+  9/10 Mourinho: We will fight together for everything in… | Yalla Shoot
+  9/10 Bernardo Silva compares Mourinho with Pep: «it's very different»
+  9/10 Hierro: Mourinho will succeed in his mission with Vinicius, and Barcel
   9/10 Bernardo Silva: Jose Mourinho move to Real Madrid was ‘impossible to t
-  9/10 Bernardo Silva explains why he could not turn down Jose Mourinho and R
-  9/10 Real Madrid plans new Kylian Mbappé contract until 2032
-  8/10 Luis Enrique on the Champions League final: I don't even want to see B
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.26, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.76], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 8}) Luis Enrique elogia al Barça de Flick pero 'se pid
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.82], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Real Madrid reach decision on selling Eder Militao
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.82], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Real Madrid reach decision on selling Eder Militao
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.26-0.51)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.40-0.48)
-  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
-  ฝากระบบ X หาภาพแทน: ไม่มี "แมนยู" ทีมเก่า ผุดชื่อ 4 ยักษ์ยุโรป จ้องพราก "การ์เรร
-  ฝากระบบ X หาภาพแทน: How Real Madrid look six months into José Mourinho's new rei
-ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 1)
-
-[1] TEAMtalk: Real Madrid respond to Man Utd enquiry to sign Eder Militao – report
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] Mundo Deportivo: 'No' del Real Madrid al Manchester United por Militao
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 200=1
+  ฝากระบบ X หาภาพแทน: Mourinho: We will fight together for everything in… | Yalla 
+ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=1

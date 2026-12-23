@@ -3,80 +3,126 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
-คัดข่าวตามความน่าสนใจ: ผ่าน 30/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ฉก.ควบคุมมลพิษ ชุดที่ 1 ลุยตรวจ 2 โรงงานหลอมโลหะปราจีนบุรี พบกากตะกรัน
-  9/10 “สุชาติ” สั่งเดินหน้าลุยไม่หยุด! ฉก.ควบคุมมลพิษ ชุดที่ 4 ลุยตรวจ 3 โรง
-  9/10 กมธ.สธ.วุฒิสภา ยันไม่ล้มบัตรทอง แฉ รพ.เป็นหนี้พุ่ง 6 หมื่นล้าน
-  9/10 สตช.เร่งล่า “นายบิน” บุคคลอันตราย ยิงตำรวจพังงาดับ
-  9/10 WHO เตือน “PM0.1” ฝุ่นพิษขนาดจิ๋วเล็กเท่าไวรัส ทะลุสู่กระแสเลือด
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ฝากระบบ X หาภาพแทน: กมธ.สธ.วุฒิสภา ยันไม่ล้มบัตรทอง แฉ รพ.เป็นหนี้พุ่ง 6 หมื่นล้
-  ฝากระบบ X หาภาพแทน: สตช.เร่งล่า “นายบิน” บุคคลอันตราย ยิงตำรวจพังงาดับ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.16], 'main_face_x': [0.18, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.48], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) WHO เตือน “PM0.1” ฝุ่นพิษขนาดจิ๋วเล็กเท่าไวรัส ทะล
+ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  Editorial reject cache: 3 unchanged sources skipped
+คัดข่าวตามความน่าสนใจ: ผ่าน 33/60 ข่าว (เกณฑ์ 6/10)
+  9/10 LIVE : "กัน จอมพลัง" ควง "ทนายเพชร" ร้องผู้ตรวจการแผ่นดิน ทวงความยุติธ
+  9/10 สำนักข่าวไอเอ็นเอ็น : innnews. . เปิดฉากโรยเกลือ! ฝ่ายค้านจัดหนัก TH-A
+  9/10 ไม่จบง่ายๆ! "กัน จอมพลัง" ร้องผู้ตรวจการฯ ลั่นไม่เป็นธรรม ด้าน "ปลัด ย
+  9/10 ป.ป.ช. ชี้มูลความผิด ‘บุญญาพร นาตะธนภัทร’ อดีต สส.พรรครวมไทยสร้างชาติ 
+  9/10 3Plus Special Talk X หยู่ยู้ อรณิชา
+  ฝากระบบ X หาภาพแทน: LIVE : "กัน จอมพลัง" ควง "ทนายเพชร" ร้องผู้ตรวจการแผ่นดิน ทว
+  ฝากระบบ X หาภาพแทน: สำนักข่าวไอเอ็นเอ็น : innnews. . เปิดฉากโรยเกลือ! ฝ่ายค้านจั
+  ฝากระบบ X หาภาพแทน: ไม่จบง่ายๆ! "กัน จอมพลัง" ร้องผู้ตรวจการฯ ลั่นไม่เป็นธรรม ด้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 0.052, 0.993, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) ป.ป.ช. ชี้มูลความผิด ‘บุญญาพร นาตะธนภัทร’ อดีต สส.
+  ฝากระบบ X หาภาพแทน: ป.ป.ช. ชี้มูลความผิด ‘บุญญาพร นาตะธนภัทร’ อดีต สส.พรรครวมไทย
+  ฝากระบบ X หาภาพแทน: 3Plus Special Talk X หยู่ยู้ อรณิชา
+  ฝากระบบ X หาภาพแทน: ฝุ่น PM2.5 วันนี้ กทม เกินมาตรฐาน 10 จุด เตือนเฝ้าระวังยาวถึ
+  ฝากระบบ X หาภาพแทน: คลิปกลุ่มควันอ้างรถถังกัมพูชา 4 คัน ประชิดชายแดนศรีสะเกษ แท้
+  ฝากระบบ X หาภาพแทน: คดีพลิก! BYD คว้าชัยเหนือ JLR ศาลเนเธอร์แลนด์ไม่เห็นด้วยว่า 
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.54, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.97], 'face_bottom': 0.82, 'bottom_clear': True, 'score': 8}) กมธ.สธ. วุฒิสภา เปิดเวทีถกบัตรทอง ชำแหละจุดอ่อนนวั
+  ฝากระบบ X หาภาพแทน: กมธ.สธ. วุฒิสภา เปิดเวทีถกบัตรทอง ชำแหละจุดอ่อนนวัตกรรม 7 นา
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.908, 0.053, 0.99, 0.165], 'main_face_x': [0.384, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.228, 0.776], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 8}) “ปลัดยุติธรรม” โต้ “กันจอมพลัง” ปม QR Code DSI ลั่
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: ปลัด ยธ. โต้ "กัน จอมพลัง" ยัน DSI ใช้ QR Code-อายัดบัญชีส่ว
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) ฟูจิฟิล์ม เผยโฉมกล้องอินสแตนท์ระบบอนาล็อกรุ่นพิเศษ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) ฟูจิฟิล์ม เผยโฉมกล้องอินสแตนท์ระบบอนาล็อกรุ่นพิเศษ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.05, 0.98, 0.18], 'main_face_x': [0.4, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.25, 0.76], 'face_bottom': 0.5, 'bottom_clear': True, 'score': 6}) แง้มผลโหวตร่าง พ.ร.บ.บัตรทอง ค้าน 57.19% หนุน 39.3
-  ฝากระบบ X หาภาพแทน: แง้มผลโหวตร่าง พ.ร.บ.บัตรทอง ค้าน 57.19% หนุน 39.3% ‘พัฒนา’ 
-  ฝากระบบ X หาภาพแทน: ร่างแก้ไขพระราชบัญญัติหลักประกันสุขภาพแห่งชาติ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 0.046, 0.985, 0.144], 'main_face_x': [0.395, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.865], 'face_bottom': 0.655, 'bottom_clear': False, 'score': 6}) กพช. รื้อทบทวน ค่าไฟอุตสาหกรรม งวด ม.ค.-เม.ย. เคาะ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.99, 0.147], 'main_face_x': [0.316, 0.867], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.867], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 6}) กพช. รื้อทบทวน ค่าไฟอุตสาหกรรม งวด ม.ค.-เม.ย. เคาะ
-  ฝากระบบ X หาภาพแทน: กพช. รื้อทบทวน ค่าไฟอุตสาหกรรม งวด ม.ค.-เม.ย. เคาะ โซลาร์ประ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.063, 0.985, 0.134], 'main_face_x': [0.312, 0.686], 'head_cut': False, 'collage': False, 'people_x': [0.134, 0.941], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 7}) ลุ้นฟื้นช้อปดีมีคืน ‘เอกนิติ’ เผยคลังเร่งออกแบบมาต
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.71], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.99], 'face_bottom': 0.64, 'bottom_clear': True, 'score': 9}) ลุ้นฟื้นช้อปดีมีคืน ‘เอกนิติ’ เผยคลังเร่งออกแบบมาต
-Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ตำรวจภาค 8 นำหมายศาลค้นบ้าน ไอ้ “บิน ” ผู้ต้องหายิงตำรวจดับ 
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.091, 0.985, 0.208], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ลดให้แน่! ค่าไฟภาคอุตสาหกรรม “กพช.” โยน กกพ.กลับไป
-  ฝากระบบ X หาภาพแทน: ลดให้แน่! ค่าไฟภาคอุตสาหกรรม “กพช.” โยน กกพ.กลับไปคิดราคาใหม
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) ฟูจิฟิล์ม เผยโฉมกล้องอินสแตนท์ระบบอนาล็อกรุ่นพิเศษ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ฟูจิฟิล์ม เผยโฉมกล้องอินสแตนท์ระบบอนาล็อกรุ่นพิเศษ
+  ฝากระบบ X หาภาพแทน: ฟูจิฟิล์ม เผยโฉมกล้องอินสแตนท์ระบบอนาล็อกรุ่นพิเศษ “instax S
+  ฝากระบบ X หาภาพแทน: น้ำท่วม อ.สุคิริน-อ.แว้ง นราธิวาส คลี่คลายแล้ว ปภ. เร่งสำรวจ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.34, 0.985, 0.96], 'main_face_x': [0.245, 0.358], 'head_cut': False, 'collage': False, 'people_x': [0.147, 0.998], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 8}) ฉก.ควบคุมมลพิษ ชุดที่ 1 ลุยตรวจ 2 โรงงานหลอมโลหะปร
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.858, 0.046, 0.994, 0.147], 'main_face_x': [0.375, 0.548], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.672], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) นพ.รุ่งเรือง กิจผาติ เข้าหอเกียรติยศสมาคมเวชศาสตร์
+  ฝากระบบ X หาภาพแทน: นพ.รุ่งเรือง กิจผาติ เข้าหอเกียรติยศสมาคมเวชศาสตร์การจราจร ร
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 5 (สำรอง 0)
+ข่าวใหม่ 33 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ไทยโพสต์: ฉก.ควบคุมมลพิษ ชุดที่ 1 ลุยตรวจ 2 โรงงานหลอมโลหะปราจีนบุรี พบกากตะกรันสะสมกว่า 2,300 ลบ.ม. เก็บตัวอย่างตรวจสอบเข้ม ขยายผลการจัดการกากอุตสาหกรรม
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] ไทยโพสต์: “สุชาติ” สั่งเดินหน้าลุยไม่หยุด! ฉก.ควบคุมมลพิษ ชุดที่ 4 ลุยตรวจ 3 โรงงานปราจีนบุรี จี้แก้ข้อบกพร่อง ยกระดับมาตรการคุมมลพิษ
+[1] เดลินิวส์: “ปลัดยุติธรรม” โต้ “กันจอมพลัง” ปม QR Code DSI ลั่นสอบตามหลักฐาน ไม่เลือกปฏิบัติ
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text — มีตัวหนังสือซ้อนจากภาพต้นฉบับในพื้นหลังด้านหลังพาดหัวข่าว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[3] ข่าวสด: WHO เตือน “PM0.1” ฝุ่นพิษขนาดจิ๋วเล็กเท่าไวรัส ทะลุสู่กระแสเลือด
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 2 ชื่อ
+[2] มติชน: ฉก.ควบคุมมลพิษ ชุดที่ 1 ลุยตรวจ 2 โรงงานหลอมโลหะปราจีนบุรี พบกากตะกรันสะสมกว่า 2,300 ลบ.ม.
 Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
   (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
-  ข้าม: editorial recovery gate (stale)
-
-[4] เดลินิวส์: ‘อนุทิน’ ลงถึงบังเกอร์ให้กำลังใจทหารแนวหน้าชายแดนตราด
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[5] มติชน: ลุ้นฟื้นช้อปดีมีคืน ‘เอกนิติ’ เผยคลังเร่งออกแบบมาตรการ กระตุ้นซื้อสินค้าไทย
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+  ✓ โพสต์แล้ว id=533904023765526_1031139470064491
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~34 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Pundits (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 55/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 7/60 ข่าว (เกณฑ์ 6/10)
-  9/10 El aviso sobre el papel de Vinicius en el Real Madrid: "No puede ser c
-  8/10 Real Madrid Journalist Defends Vinicius Jr. After Mourinho's Decision
-  8/10 Is Jose Mourinho Right to Back Yan Diomande Over Vinicius Junior?
-  8/10 Jose Mourinho is making Vinicius Junior realise the obvious Yan Dioman
-  8/10 Kylian Mbappé, unhappy at being subbed by Mourinho in Riazor
+คัดข่าวตามความน่าสนใจ: ผ่าน 42/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Hierro: Mourinho will succeed in his mission with Vinicius, and Barcel
+  9/10 ‘He wants the players to understand that the collective comes first’: 
+  9/10 Kylian Mbappé, unhappy at being subbed by Mourinho in Riazor
+  8/10 Bernardo Silva compares Mourinho with Pep: «it's very different»
+  8/10 Bernardo Silva: Jose Mourinho move to Real Madrid was ‘impossible to t
+  ฝากระบบ X หาภาพแทน: Hierro: Mourinho will succeed in his mission with Vinicius, 
+  ฝากระบบ X หาภาพแทน: ‘He wants the players to understand that the collective come
+  ฝากระบบ X หาภาพแทน: Bernardo Silva compares Mourinho with Pep: «it's very differ
+  ฝากระบบ X หาภาพแทน: Bernardo Silva: Jose Mourinho move to Real Madrid was ‘impos
+  ฝากระบบ X หาภาพแทน: Bernardo Silva explains why he could not turn down Jose Mour
+  ฝากระบบ X หาภาพแทน: LaLiga: Real Madrid's Bernardo Silva compares Mourinho, Guar
+  ฝากระบบ X หาภาพแทน: Bernardo Silva opens up on Real Madrid transfer, Mourinho an
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.91], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) "Tener la oportunidad de estar con Mourinho no la 
+  ฝากระบบ X หาภาพแทน: "Tener la oportunidad de estar con Mourinho no la podía deja
+  ฝากระบบ X หาภาพแทน: Bernardo Silva talks Real Madrid move, Mourinho, Guardiola, 
+  ฝากระบบ X หาภาพแทน: Silva: “Working with Mourinho after 9 years with Guardiola i
+  ฝากระบบ X หาภาพแทน: Bernardo Silva: “Learning from Mourinho after spending nine 
+  ฝากระบบ X หาภาพแทน: Jose Mourinho's preferred Real Madrid starting XI is now abu
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Is Successfully Defying His Greatest Meme at R
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.99], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) Vinicius: “I’m going through a rough stretch now b
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.35-0.73)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.98], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 9}) Roberto Gómez señala al Bernabéu por lo que está v
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.63)
+  ฝากระบบ X หาภาพแทน: สื่อเผย!! มาดริด ต้องการเซ็นคว้า 'ฮาแลนด์' มากกว่า 'โอลิเซ่'
+  ฝากระบบ X หาภาพแทน: 'Mourinho's ghosts': fiery Catalan attack on Real Madrid coa
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.89], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 9}) Vinicius: "Tengo que pelearme con mis rivales y de
+  ฝากระบบ X หาภาพแทน: Vinicius: "Tengo que pelearme con mis rivales y decirle a la
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.11, 0.99], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 3}) Vinicius: "Paso por un momento difícil"
+  ฝากระบบ X หาภาพแทน: Vinicius: "Paso por un momento difícil"
+  ฝากระบบ X หาภาพแทน: Did Vinicius just throw shade at Mourinho? The Brazilian mak
+  ฝากระบบ X หาภาพแทน: Yan Diomande vs Vinicius Jr: Stats Justify Jose Mourinho’s S
+  ฝากระบบ X หาภาพแทน: มาดริดรวยสุดในโลก 3 ปีติด ทำสถิติใหม่ 1.22 พันล้านยูโร
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.67)
-  ฝากระบบ X หาภาพแทน: Real Madrid Journalist Defends Vinicius Jr. After Mourinho's
-  ฝากระบบ X หาภาพแทน: Is Jose Mourinho Right to Back Yan Diomande Over Vinicius Ju
-  ฝากระบบ X หาภาพแทน: Jose Mourinho is making Vinicius Junior realise the obvious 
-  ฝากระบบ X หาภาพแทน: Kylian Mbappé, unhappy at being subbed by Mourinho in Riazor
-ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
+  ฝากระบบ X หาภาพแทน: Transfer: Mourinho blocks Real Madrid defender from joining 
+  ฝากระบบ X หาภาพแทน: ไม่มี "แมนยู" ทีมเก่า ผุดชื่อ 4 ยักษ์ยุโรป จ้องพราก "การ์เรร
+  ฝากระบบ X หาภาพแทน: “ดอนนารุมมา" ส่อชิ่งแมนฯ ซิตี้ รอลุ้นชี้ชะตาคดีการเงิน อินเต
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.52-0.67)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.52, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.31, 0.75], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) Valverde ha encajado en el lateral derecho
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.75], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 9}) Valverde ha encajado en el lateral derecho
+  ฝากระบบ X หาภาพแทน: Valverde ha encajado en el lateral derecho
+  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 42 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 3 (สำรอง 1)
 
-[1] Marca: El aviso sobre el papel de Vinicius en el Real Madrid: "No puede ser considerado por Mourinho un futbolista de rotación"
+[1] Managing Madrid: Vinicius: “I’m going through a rough stretch now but things change”
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
+  ✓ โพสต์แล้ว id=498481313357999_122213983346769030
+
+[2] Marca: Roberto Gómez señala al Bernabéu por lo que está viviendo Vinicius: "Es una cosa que parece impresentable"
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
 [!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=12, gemini-3.5-flash-lite 429=1, gemini-3.5-flash-lite 503=3, gemini-flash-latest 200=1, gemini-flash-latest 503=1, gemini-flash-latest network=2, gemini-flash-lite-latest 200=10, gemini-flash-lite-latest 503=2
+
+[3] Marca: El aviso sobre el papel de Vinicius en el Real Madrid: "No puede ser considerado por Mourinho un futbolista de rotación"
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[4] Mundo Deportivo: El objetivo del Real Madrid en 2027: renovar a Mbappé
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=21, gemini-3.5-flash-lite 503=3, gemini-flash-latest 503=2, gemini-flash-latest network=2, gemini-flash-lite-latest 200=12, gemini-flash-lite-latest 503=2

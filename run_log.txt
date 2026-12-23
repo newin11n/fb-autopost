@@ -2,22 +2,50 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
+คัดข่าวตามความน่าสนใจ: ผ่าน 8/48 ข่าว (เกณฑ์ 6/10)
+  10/10 ด่วน ! DSI จับกุม ‘กันจอมพลัง’ แล้ว ฐาน ฉ้อโกงปชช.-ฟอกเงิน-พ.ร.บ.คอมพ์
+  9/10 เกาะกูดเป็นของไทย อนุทินกร้าว ยังไม่เปิดด่านกัมพูชา แม้กระทบแสนล้าน ใส
+  8/10 “ไอติม” จี้ กกต. ตอบ 4 คำถามคดีโกง สว. ชี้จุดเริ่มต้นนับถอยหลังระบอบสี
+  8/10 เดลินิวส์ 24 ธ.ค. กกต.ยื่นศาลฎีกาวันนี้ คดีฮั้วสว.ฉาว ไอติมเชื่อมีเกิน
+  8/10 หมดเวลาบูชาวีรบุรุษ! เปิดมรดกสองรัฐประหาร บิ๊กบัง–ลุงตู่–บิ๊กป๊อก กับข
+  ฝากระบบ X หาภาพแทน: ด่วน ! DSI จับกุม ‘กันจอมพลัง’ แล้ว ฐาน ฉ้อโกงปชช.-ฟอกเงิน-พ
+  ฝากระบบ X หาภาพแทน: เกาะกูดเป็นของไทย อนุทินกร้าว ยังไม่เปิดด่านกัมพูชา แม้กระทบ
+  ฝากระบบ X หาภาพแทน: “ไอติม” จี้ กกต. ตอบ 4 คำถามคดีโกง สว. ชี้จุดเริ่มต้นนับถอยห
+  ฝากระบบ X หาภาพแทน: เดลินิวส์ 24 ธ.ค. กกต.ยื่นศาลฎีกาวันนี้ คดีฮั้วสว.ฉาว ไอติมเ
+  ฝากระบบ X หาภาพแทน: หมดเวลาบูชาวีรบุรุษ! เปิดมรดกสองรัฐประหาร บิ๊กบัง–ลุงตู่–บิ๊
+  ฝากระบบ X หาภาพแทน: นายกฯ ชี้ ภาพร่วมเฟรม ‘เตีย บัญ’ ไม่ต้องชี้แจง เหตุมาในฐานะค
+  ฝากระบบ X หาภาพแทน: ศาลปกครองสูงสุดนัดอ่านคำสั่งคดี ‘ไตรรัตน์’ ละเมิดอำนาจศาล 29
+ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Mirror (403 Client Error: Forbidden for url: https://www.mirror.co.uk/sport/football/?service=rss)
+ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 2 unchanged sources skipped
-  AI score cache: 53/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 67)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 7/60 ข่าว (เกณฑ์ 6/10)
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Video: Mourinho makes '2027 promise' to fans with Vinicius and Valverd
+  9/10 Video: Mourinho makes "2027 promise" to fans with Vinicius and Valverd
+  9/10 Mourinho sends message to Madridistas
   9/10 Mourinho leads Real Madrid Christmas message to fans: 'Together we wil
   9/10 Mourinho: We will fight together for everything in… | Yalla Shoot
-  9/10 Bernardo Silva compares Mourinho with Pep: «it's very different»
-  9/10 Hierro: Mourinho will succeed in his mission with Vinicius, and Barcel
-  9/10 Bernardo Silva: Jose Mourinho move to Real Madrid was ‘impossible to t
-ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=1
+  ฝากระบบ X หาภาพแทน: Video: Mourinho makes '2027 promise' to fans with Vinicius a
+  ฝากระบบ X หาภาพแทน: Video: Mourinho makes "2027 promise" to fans with Vinicius a
+  ฝากระบบ X หาภาพแทน: Mourinho sends message to Madridistas
+  ฝากระบบ X หาภาพแทน: ‘Excuses or Results’ — Luis Enrique fires at Mourinho for at
+  ฝากระบบ X หาภาพแทน: Luis Enrique reveals why he would never manage Real Madrid d
+  ฝากระบบ X หาภาพแทน: Luis Enrique Says He Would Love to Face Jose Mourinho
+  ฝากระบบ X หาภาพแทน: "I would love to face his Real Madrid", Luis Enrique wants a
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.27-0.38)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.51)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.26, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.76], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 8}) Luis Enrique elogia al Barça de Flick pero 'se pid
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] Mundo Deportivo: El 'recado' de Luis Enrique a Mourinho por las críticas arbitrales
+  ข้าม: editorial recovery gate (off_scope)
+
+[2] Marca: Luis Enrique: "Tengo una conexión especial con Mourinho, me gusta quienes no tienen miedo a decir las cosas"
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ โพสต์แล้ว id=498481313357999_122214036056769030
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10

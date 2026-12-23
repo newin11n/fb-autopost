@@ -3,66 +3,57 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
-  9/10 สถานะเงินออมคนไทยน่าห่วง ทำไมบัญชีเงินฝากคนไทย 90% มีไม่ถึง 50,000 บาท
-  8/10 พริษฐ์ ลุยต่อ ยุทธการโรยเกลือ กว่า 10 เรื่อง ร้องป.ป.ช.-ศาล จ่อเอาผิด 
-  8/10 ส.ส.ต่อแถวแต่เช้า จับสลากเอาคิวถามกระทู้รมต. พริษฐ์ ชงแก้ข้อบังคับยื่น
-  8/10 พริษฐ์ จี้กกต. ส่งสำนวนฮั้วส.ว.ให้ศาลฎีกา เชื่อโยงเกิน 77 คน ลุยโรยเกล
-  8/10 สร้างทำไม? แฉจุดบริการน้ำดื่มใช้งานไม่ได้ l ตลาดข่าว - ข่าวเช้าเวิร์คพ
-  ฝากระบบ X หาภาพแทน: สถานะเงินออมคนไทยน่าห่วง ทำไมบัญชีเงินฝากคนไทย 90% มีไม่ถึง 
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.851, 0.36, 0.992, 0.957], 'main_face_x': [0.548, 0.756], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.985], 'face_bottom': 0.493, 'bottom_clear': False, 'score': 8}) ส.ส.ต่อแถวแต่เช้า จับสลากเอาคิวถามกระทู้รมต. พริษฐ
-  ฝากระบบ X หาภาพแทน: ส.ส.ต่อแถวแต่เช้า จับสลากเอาคิวถามกระทู้รมต. พริษฐ์ ชงแก้ข้อ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.957, 0.89], 'main_face_x': [0.354, 0.648], 'head_cut': False, 'collage': False, 'people_x': [0.354, 0.895], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 6}) พริษฐ์ จี้กกต. ส่งสำนวนฮั้วส.ว.ให้ศาลฎีกา เชื่อโยง
+ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
+คัดข่าวตามความน่าสนใจ: ผ่าน 28/60 ข่าว (เกณฑ์ 6/10)
+  9/10 POLITICS: นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนไทย-กัมพูชา จ.ตราด ดูหลักเ
+  9/10 "วีระ" บอก "อนุทิน" อย่ากลัวกระบวนการยุติธรรม คนไม่ผิดไม่ต้องกลัวติดคุ
+  9/10 "หมอวรงค์" เคยเตือน ไชยชนกแล้ว แต่ในเมื่อไม่ฟัง ก็ต้องโดนหมัดน็อก l NE
+  9/10 DSI ยืนยัน ‘มูลนิธิ กันจอมพลัง ช่วยสู้’ ใช้เงินบริจาคผิดวัตถุประสงค์ แ
+  9/10 "ฤทธิรงค์" สส.ภูมิใจไทย สวนเดือดปม "อภิสิทธิ์" สวมเสื้อติดโลโก้เว็บพนั
+  ฝากระบบ X หาภาพแทน: POLITICS: นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนไทย-กัมพูชา จ.ตร
+  ฝากระบบ X หาภาพแทน: "วีระ" บอก "อนุทิน" อย่ากลัวกระบวนการยุติธรรม คนไม่ผิดไม่ต้อ
+  ฝากระบบ X หาภาพแทน: "หมอวรงค์" เคยเตือน ไชยชนกแล้ว แต่ในเมื่อไม่ฟัง ก็ต้องโดนหมั
+  ฝากระบบ X หาภาพแทน: DSI ยืนยัน ‘มูลนิธิ กันจอมพลัง ช่วยสู้’ ใช้เงินบริจาคผิดวัตถ
+  ฝากระบบ X หาภาพแทน: "ฤทธิรงค์" สส.ภูมิใจไทย สวนเดือดปม "อภิสิทธิ์" สวมเสื้อติดโล
+  ฝากระบบ X หาภาพแทน: UPDATE :​ DSI ยืนยัน ‘มูลนิธิ กันจอมพลัง ช่วยสู้’ ใช้เงินบริ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 1.0], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 8}) ‘อังคณา’ ขอต่อล้อต่อเถียง ‘ปกรณ์’ อีกรอบ โต้หลักมา
+  ฝากระบบ X หาภาพแทน: ‘อังคณา’ ขอต่อล้อต่อเถียง ‘ปกรณ์’ อีกรอบ โต้หลักมาศาลด้วยมือ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.993, 0.163], 'main_face_x': [0.207, 0.419], 'head_cut': False, 'collage': True, 'people_x': [0.048, 0.985], 'face_bottom': 0.542, 'bottom_clear': True, 'score': 7}) นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนตราด ทร.จัดทหารถ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 4}) นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนตราด ทร.จัดทหารถ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.85], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนตราด ทร.จัดทหารถ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.016, 0.985, 0.088], 'main_face_x': [0.046, 0.449], 'head_cut': False, 'collage': True, 'people_x': [0.046, 0.954], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 1}) นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนตราด ทร.จัดทหารถ
+  ฝากระบบ X หาภาพแทน: นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนตราด ทร.จัดทหารถือโล่อารัก
+  ฝากระบบ X หาภาพแทน: "ศิริโชค" VS "หมอเอก" ปมเว็บพนันเจาะตลาดไทย | เที่ยงทันข่าว 
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.963, 0.144], 'main_face_x': [0.165, 0.264], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.97], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) ครอบครัวซาเล้ง บุกคลัง! เคาะหม้อขอเจรจา ค้านเพิ่มภ
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: สร้างทำไม? แฉจุดบริการน้ำดื่มใช้งานไม่ได้ l ตลาดข่าว - ข่าวเ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.98, 0.13], 'main_face_x': [0.16, 0.41], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.47], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) วันสุดท้าย รับฟังความเห็นแก้พ.ร.บ.บัตรทอง ‘หมอสุภั
-  ฝากระบบ X หาภาพแทน: วันสุดท้าย รับฟังความเห็นแก้พ.ร.บ.บัตรทอง ‘หมอสุภัทร’ ชี้มีน
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: วิธีย้ายสิทธิบัตรทอง ทำแล้วใช้ได้ทันที ไม่ต้องย้ายทะเบียนบ้า
-  ฝากระบบ X หาภาพแทน: ดราม่าเดือด! รองนายกฯ จ่อพบประธานศาลฎีกา รัฐบาลหวั่นอะไร? จี
-  ฝากระบบ X หาภาพแทน: News1. . ดราม่าเดือด! รองนายกฯ จ่อพบประธานศาลฎีกา รัฐบาลหวั่
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.18, 1.0], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 8}) งามไส้! ฟัน ‘บุญญาพร’ อดีต สส.รทสช. ทุจริตจัดสัมมน
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.18, 1.0], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 8}) งามไส้! ฟัน ‘บุญญาพร’ อดีต สส.รทสช. ทุจริตจัดสัมมน
-  ฝากระบบ X หาภาพแทน: งามไส้! ฟัน ‘บุญญาพร’ อดีต สส.รทสช. ทุจริตจัดสัมมนาเท็จ
-  ฝากระบบ X หาภาพแทน: “สีหศักดิ์” คุยทูตรัสเซีย เร่งติดตามคนไทย 36 ชีวิต ปมทหารรับ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.908, 0.053, 0.985, 0.183], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.435, 0.565], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ลุ้นผลประชุม กนง.วันนี้ คงดอกเบี้ย 1% จับตาทิศทางใ
-  ฝากระบบ X หาภาพแทน: ลุ้นผลประชุม กนง.วันนี้ คงดอกเบี้ย 1% จับตาทิศทางในปี 2570
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.076, 0.978, 0.981], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.248, 0.531], 'face_bottom': 0, 'bottom_clear': False, 'score': 5}) หนุนค่าปัจจัยการผลิตสูงสุด 15,000 บาท/ราย ส่งเสริม
-  ฝากระบบ X หาภาพแทน: หนุนค่าปัจจัยการผลิตสูงสุด 15,000 บาท/ราย ส่งเสริมการปลูกพืช
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 5 (สำรอง 0)
-
-[1] ข่าวสด: พริษฐ์ ลุยต่อ ยุทธการโรยเกลือ กว่า 10 เรื่อง ร้องป.ป.ช.-ศาล จ่อเอาผิด สุขสมรวย
-  ถอดชื่อไทยใหม่ 6 ชื่อ
-Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.044, 0.978, 0.169], 'main_face_x': [0.34, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.85], 'face_bottom': 0.44, 'bottom_clear': False, 'score': 8}) “ไม่มีใครบีบคอมาให้เป็น! ทำงานกันแค่นี้พอหรือยัง?”
+  ฝากระบบ X หาภาพแทน: “ไม่มีใครบีบคอมาให้เป็น! ทำงานกันแค่นี้พอหรือยัง?” ศุภัช ซัด
+  ฝากระบบ X หาภาพแทน: “ไม่มีใครบีบคอมาให้เป็น! ทำงานกันแค่นี้พอหรือยัง? ” ศุภัช ซั
+  ฝากระบบ X หาภาพแทน: "ธนเดช" บี้ "ปลัดกลาโหม" แจงปมคืนเก้าอี้ "พ.อ.หญิง" คดีทุจริ
+  ฝากระบบ X หาภาพแทน: ภท.สวนเดือดปม BK8 NEWS–FUN88 จี้ใช้มาตรฐานเดียวกัน ตั้งคำถาม
+  ฝากระบบ X หาภาพแทน: “นายกฯ อนุทิน” สวมชุดนักบินตรวจหลักเขตแดน 73 - เขื่อนดักตะกอ
+  ฝากระบบ X หาภาพแทน: "หมอธีระวัฒน์" เตือนระบบ สธ. กำลังล่มสลาย กางปัญหาเรื้อรัง |
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.16], 'main_face_x': [0.38, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.79], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) DSI พบเส้นเงิน บัญชีมูลนิธิ กันจอมพลัง ช่วยสู้ นำเ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) DSI พบเส้นเงิน บัญชีมูลนิธิ กันจอมพลัง ช่วยสู้ นำเ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.015, 0.99, 0.985], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) DSI พบเส้นเงิน บัญชีมูลนิธิ กันจอมพลัง ช่วยสู้ นำเ
 Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
 Gemini gemini-flash-lite-latest 429: cooldown; no repeated request during wait
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (AI ตรวจการ์ดไม่ได้ (เช่น โควตาหมด)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: DSI พบเส้นเงิน บัญชีมูลนิธิ กันจอมพลัง ช่วยสู้ นำเงินบริจาคไ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[2] มติชน: พริษฐ์ จี้กกต. ส่งสำนวนฮั้วส.ว.ให้ศาลฎีกา เชื่อโยงเกิน 77 คน ลุยโรยเกลือกว่า10เรื่อง จ่อเอาผิด สุขสมรวย
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[3] THE STANDARD: UN เตือน ‘เอลนีโญ’ แรงสุดเดือนมกราคม ลากยาวกระทบสภาพอากาศโลกอีกอย่างน้อย 3 เดือน
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[4] ไทยโพสต์: ‘วรศิษฎ์’ บี้ขยายผลหาตัวการใหญ่แก๊งค้ามนุษย์!
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[5] ไทยโพสต์: แรงงานชิ้นส่วนยานยนต์ร้อง กมธ. ‘สว.-สส.’ ปมปิดงาน
+[1] มติชน: ครอบครัวซาเล้ง บุกคลัง! เคาะหม้อขอเจรจา ค้านเพิ่มภาษีส่งออกเศษเหล็ก 50% ลั่น ‘จะเอาอะไรกิน ?’
 [!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 [!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=16, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 429=1
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=6, gemini-flash-lite-latest 429=1

@@ -2,107 +2,35 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 11/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 1/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘สุชาติ’ ส่ง ฉก.ควบคุมมลพิษ ตรวจ 2 โรงงานในปราจีนบุรี พร้อมกำชับเร่งแก
-  9/10 วิโรจน์ ชี้ ถ้างบไม่พอบัตรทอง ควรเก็บภาษีเพิ่ม ไม่ใช่ผลักภาระให้ผู้ป่ว
-  9/10 ตรวจจริงทุกพื้นที่! ฉก.คพ. ทีม 3 ใช้ข้อมูลโดรนตรวจโรงงานเป้าหมาย 4 แห่
-  8/10 DSI พบเส้นเงิน"มูลนิธิกัน"ใช้ผิดวัตถุประสงค์ จ่อเอาผิด"โก้"เอาเงินซื้อ
-  8/10 นโยบาย โซลาร์ภาคประชาชน … ใครได้ลดบิล ใครต้องแลกสิทธิ?
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: วิโรจน์ ชี้ ถ้างบไม่พอบัตรทอง ควรเก็บภาษีเพิ่ม ไม่ใช่ผลักภาร
-  ฝากระบบ X หาภาพแทน: DSI พบเส้นเงิน"มูลนิธิกัน"ใช้ผิดวัตถุประสงค์ จ่อเอาผิด"โก้"เ
-  ฝากระบบ X หาภาพแทน: นโยบาย โซลาร์ภาคประชาชน … ใครได้ลดบิล ใครต้องแลกสิทธิ?
-  ฝากระบบ X หาภาพแทน: เปิดแผนลวงแรงงานข้ามชาติ ติดกับดักค้ามนุษย์ค่ายกักกันกลางทะเ
-  ฝากระบบ X หาภาพแทน: "กัน จอมพลัง" เดินหน้าต่อสู้หวั่น DSI ตั้งธงคดีมูลนิธิต้องจบ
-  ฝากระบบ X หาภาพแทน: "สีหศักดิ์" รับหลักฐาน-เบาะแสคนไทยถูกหลอกเป็นทหารรับจ้างรัสเ
-  ฝากระบบ X หาภาพแทน: ถอดรหัส “นายกฯอนุทิน” หอมกลิ่นฟื้นสัมพันธ์กัมพูชา? | ข่าวข้น
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: สปีดโบ๊ตไม่จดทะเบียน จอดทิ้งหาดเมืองกระบี่ พร้อมคุมตัว 1 ราย
-  ฝากระบบ X หาภาพแทน: พบเรือต้องสงสัยขนเหยื่อค้ามนุษย์ ขณะ ตร. รวบ “บังรัญ” คาดเป็
-  ฝากระบบ X หาภาพแทน: ตร.เดินเกมบี้!คนใกล้ชิดคลี่คดี"น้องไอซ์" ผล DNA จ่อปิดคดี! |
-  ฝากระบบ X หาภาพแทน: กรมการปกครอง เปิดทำบัตร ปชช.-แจ้งเกิด-ตาย ช่วงปีใหม่ไม่หยุดร
-  ฝากระบบ X หาภาพแทน: “ปวีณา” พบ “สีหศักดิ์” เร่งช่วย 39 คนไทยในกองทัพรัสเซีย
-  ฝากระบบ X หาภาพแทน: ศิริโชค ขุดอีก! แฉ BK8 NEWS จากสนามแข่งสู่เว็บพนัน พบบริษัทไ
-  ฝากระบบ X หาภาพแทน: ‘เริงฤทธิ์’ ตัดพ้อ ตอนนี้เครียดมาก ไม่รู้จะรับมือกับสถานการณ
-  ฝากระบบ X หาภาพแทน: "ทนายนรเศรษฐ์" ฟาดกลับ เตือนความจำ "กัน จอมพลัง"
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: เขตพื้นที่ฯ เด้งเข้ากรุ ครูหนุ่มแชตสยิวน.ร.ประถม บ้านพักเด็ก
-  ฝากระบบ X หาภาพแทน: 129 ชาวเมียนมาเดินหน้าฟ้อง "เทสโก้" คดีบังคับใช้แรงงานในแม่ส
-  ฝากระบบ X หาภาพแทน: ไทยประกันชีวิต แจงดราม่า! ยันยังไม่ปฏิเสธเคลมยามะเร็ง คุ้มคร
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘เริงฤทธิ์’ บอร์ดประกันสังคม โพสต์เครียดมาก ไม่รู้จะรับมืออย
-  ฝากระบบ X หาภาพแทน: น้องไอซ์ต้องไม่ตายฟรี! ตำรวจลุยล่าฆาตกร เปิดข้อมูลใหม่จัดฉาก
-  ฝากระบบ X หาภาพแทน: "โฆษกรบ." แฉภาพ "อภิสิทธิ์" สวมเสื้อโลโก้ 88 "ศิริโชค" ซัดกล
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: มติกก.กองทุนสิทธิพลเมืองฯ เคาะดึงเงิน 3.5 แสน ให้ 5 ราย สู้ค
-  ฝากระบบ X หาภาพแทน: ศาลเตือนมิจฉาชีพรูปแบบใหม่ อ้างเป็นนิติกร-ใช้หมายศาลปลอม จ่อ
-  ฝากระบบ X หาภาพแทน: กมธ.ความมั่นคงฯ ลุยแม่สอด นัดถกเมียนมา 5 ม.ค. แก้ปัญหาชายแดน
-ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] ข่าวสด: ‘สุชาติ’ ส่ง ฉก.ควบคุมมลพิษ ตรวจ 2 โรงงานในปราจีนบุรี พร้อมกำชับเร่งแก้ไขภายใน 15 วัน
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] ไทยโพสต์: ตรวจจริงทุกพื้นที่! ฉก.คพ. ทีม 3 ใช้ข้อมูลโดรนตรวจโรงงานเป้าหมาย 4 แห่งในปราจีนบุรี พบข้อสังเกต เร่งติดตามแก้ไข ป้องกันความเสี่ยงสิ่งแวดล้อม”
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 50/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 28/60 ข่าว (เกณฑ์ 6/10)
   9/10 Bernardo Silva compares Mourinho with Pep: «it's very different»
   9/10 Bernardo Silva: Jose Mourinho move to Real Madrid was ‘impossible to t
   9/10 Bernardo Silva explains why he could not turn down Jose Mourinho and R
   9/10 LaLiga: Real Madrid's Bernardo Silva compares Mourinho, Guardiola
-  8/10 Luis Enrique on the Champions League final: I don't even want to see B
-  ฝากระบบ X หาภาพแทน: Bernardo Silva compares Mourinho with Pep: «it's very differ
-  ฝากระบบ X หาภาพแทน: Bernardo Silva: Jose Mourinho move to Real Madrid was ‘impos
-  ฝากระบบ X หาภาพแทน: Bernardo Silva explains why he could not turn down Jose Mour
-  ฝากระบบ X หาภาพแทน: LaLiga: Real Madrid's Bernardo Silva compares Mourinho, Guar
-  ฝากระบบ X หาภาพแทน: Luis Enrique on the Champions League final: I don't even wan
-  ฝากระบบ X หาภาพแทน: Luis Enrique responds to Mourinho's attacks and rules out Ba
+  8/10 Mourinho: "Madridistas, juntos vamos a luchar por todo en 2027"
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.48-0.59)
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.27-0.38)
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.51)
-  ฝากระบบ X หาภาพแทน: Luis Enrique open to facing Mourinho's Real Madrid in Champi
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.26, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.76], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 8}) Luis Enrique elogia al Barça de Flick pero 'se pid
-  ฝากระบบ X หาภาพแทน: สามปีติด!! เรอัล มาดริด รวยสุดในโลก ทำสถิติใหม่ 1.22 พันล้าน
-  ฝากระบบ X หาภาพแทน: มาดริดรวยสุดในโลก 3 ปีติด ทำสถิติใหม่ 1.22 พันล้านยูโร
-  ฝากระบบ X หาภาพแทน: ‘He wants the players to understand that the collective come
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Luis Enrique elogia al Barça de Flick pero 'se pide' al Madr
+  ฝากระบบ X หาภาพแทน: Hierro: Mourinho will succeed in his mission with Vinicius, 
+  ฝากระบบ X หาภาพแทน: ‘People got used to seeing him at a high level’: Ex-Real Mad
+  ฝากระบบ X หาภาพแทน: Real Madrid plans new Kylian Mbappé contract until 2032
   ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Eder Militao to Man Ut
-  ฝากระบบ X หาภาพแทน: Jose Mourinho blocks Real Madrid defender’s potential move t
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: Real Madrid respond to Man Utd enquiry to sign Eder Militao 
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: 'No' del Real Madrid al Manchester United por Militao
-  ฝากระบบ X หาภาพแทน: Manchester United’s January Transfer Plans Hit by Real Madri
-  ฝากระบบ X หาภาพแทน: Mourinho Blocks Militao’s January Move To Manchester United
-  ฝากระบบ X หาภาพแทน: Transfer: Mourinho blocks Real Madrid defender from joining 
-  ฝากระบบ X หาภาพแทน: Manchester United suffer transfer blow as Real Madrid block 
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: No days off! Rodrygo steps up recovery during Christmas brea
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.60-0.74)
+ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 3)
 
-[1] Mundo Deportivo: El 'recado' de Luis Enrique a Mourinho por las críticas arbitrales
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] Marca: Luis Enrique: "Tengo una conexión especial con Mourinho, me gusta quienes no tienen miedo a decir las cosas"
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-Gemini actual HTTP requests: gemini-3.5-flash-lite 503=2, gemini-flash-lite-latest 200=6, gemini-flash-lite-latest 503=2
+[1] Mundo Deportivo: Mourinho: "Madridistas, juntos vamos a luchar por todo en 2027"
+  ถอดชื่อไทยใหม่ 5 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✓ โพสต์แล้ว id=498481313357999_122214010850769030
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=2

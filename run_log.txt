@@ -3,62 +3,76 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 1/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 12
-  AI score cache: 7/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 6/10)
-  9/10 “วัส” ถอดรหัสคดีฟ้อง กกต.-บิ๊ก ภท. 19 คน จับตา 10 มี.ค. 70 ชี้ชะตาคดีเ
-  9/10 วัส ติงสมิตร ถอดรหัส คดีรวมสำนวนฟ้อง กกต.-บิ๊ก ภท. 19 คน เช็กฐานกฎหมาย
-  9/10 ปกรณ์เจอของจริง! อดีตผู้พิพากษาอาวุโสในศาลฎีกางัดรัฐธรรมนูญโต้ ย้ำรัฐบ
-  9/10 กรมควบคุมมลพิษ ชง 8 มาตรการแก้สารพิษลุ่มน้ำกก-รวก-สาย
-  9/10 มติ ครม.เคาะงบฯ71 วงเงิน 3.9 ล้านล้าน เปิดข้อสั่งการ ‘อนุทิน‘ เบรกโครง
-  ฝากระบบ X หาภาพแทน: “วัส” ถอดรหัสคดีฟ้อง กกต.-บิ๊ก ภท. 19 คน จับตา 10 มี.ค. 70 ช
-  ฝากระบบ X หาภาพแทน: วัส ติงสมิตร ถอดรหัส คดีรวมสำนวนฟ้อง กกต.-บิ๊ก ภท. 19 คน เช็
-  ฝากระบบ X หาภาพแทน: กรมควบคุมมลพิษ ชง 8 มาตรการแก้สารพิษลุ่มน้ำกก-รวก-สาย
-  ฝากระบบ X หาภาพแทน: ฉก.ควบคุมมลพิษตรวจ รง.ใน จ.ปราจีนบุรี พบกองยิปซัม 14,000 ตัน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.05, 0.988, 0.111], 'main_face_x': [0.573, 0.716], 'head_cut': False, 'collage': False, 'people_x': [0.435, 0.842], 'face_bottom': 0.247, 'bottom_clear': True, 'score': 8}) กมธ.การเงินวุฒิสภาสอบเดือดปมชอร์ตเซล จี้ ก.ล.ต.-ตล
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.04, 0.8, 0.16, 0.99], 'main_face_x': [0.57, 0.71], 'head_cut': False, 'collage': False, 'people_x': [0.43, 0.85], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 7}) กมธ.การเงินวุฒิสภาสอบเดือดปมชอร์ตเซล จี้ ก.ล.ต.-ตล
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ‘ไชยชนก’ อ่วม โดนรุมโรยเกลือหลังศึกซักฟอก ‘ไอซ์-วรงค์’ เล่นง
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.05, 0.15, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ราคาน้ำมันวันนี้ 23 ธันวาคม 2569 อัปเดตล่าสุด น้ำม
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.05, 0.985, 0.198], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.342, 0.384], 'face_bottom': 0, 'bottom_clear': False, 'score': 6}) บ่ายนี้! เอกชนลุ้นกพช.เคาะค่าไฟใหม่ คาดเหลือ 4.40 
-  ฝากระบบ X หาภาพแทน: บ่ายนี้! เอกชนลุ้นกพช.เคาะค่าไฟใหม่ คาดเหลือ 4.40 บาทจากเดิม
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันวันนี้ 23/12/69 ล่าสุดน้ำมัน "เบนซิน-ดีเซล-แก๊สโซฮ
-  ฝากระบบ X หาภาพแทน: กทม.ฝุ่น PM2.5 เกินเกณฑ์ สีส้ม 2 เขต "ปทุมวัน-หนองแขม"
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.895, 0.063, 0.985, 0.198], 'main_face_x': [0.413, 0.593], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.722], 'face_bottom': 0.446, 'bottom_clear': True, 'score': 8}) 3 แผลฉุดแต้ม ‘หนู’ ติดกับดัก
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.84, 0.06, 0.98, 0.13], 'main_face_x': [0.42, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.31, 0.88], 'face_bottom': 0.73, 'bottom_clear': False, 'score': 7}) ‘เตีย เซ็ยฮา’ รอรับ ‘เตีย บันห์’ กลับพนมเปญ หลังร่
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.505, 0.725], 'head_cut': False, 'collage': False, 'people_x': [0.045, 0.985], 'face_bottom': 0.894, 'bottom_clear': True, 'score': 9}) ‘เตีย เซ็ยฮา’ รอรับ ‘เตีย บันห์’ กลับพนมเปญ หลังร่
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.23, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) ‘เตีย เซ็ยฮา’ รอรับ ‘เตีย บันห์’ กลับพนมเปญ หลังร่
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ข่าวการเมือง (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%99%20OR%20%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A2%20OR%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%20OR%20%E0%B8%AA%E0%B8%AA.%20%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%20OR%20%E0%B8%8B%E0%B8%B1%E0%B8%94%20OR%20%E0%B8%AA%E0%B8%A7%E0%B8%99%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+คัดข่าวตามความน่าสนใจ: ผ่าน 23/60 ข่าว (เกณฑ์ 6/10)
+  10/10 2026 ปีแห่ง “กาก” ของไทย จากปรา(กฏการณ์)จีนบุรี สู่การตาสว่าง “ก่อนตาย
+  10/10 ด่วน!ขยะพิษจ่อเข้าไทยอีกแล้ว! อ.ปานเทพแฉ 114 ตู้ต้องสงสัยจากสหรัฐฯ ถึง
+  10/10 นายกฯ ผนึก 8 หน่วยงานปราบขยะอุตสาหกรรมเถื่อน ขยายผลถึงเครือข่ายทุนสีเท
+  9/10 DSI เปิดปฏิบัติการ ระยอง 10,000 ตัน
+  9/10 ค่าฝุ่นกทม.สูงเกินมาตรฐานบางพื้นที่ พบการระบายอากาศไม่ดี-อ่อน
+  ฝากระบบ X หาภาพแทน: 2026 ปีแห่ง “กาก” ของไทย จากปรา(กฏการณ์)จีนบุรี สู่การตาสว่า
+  ฝากระบบ X หาภาพแทน: ด่วน!ขยะพิษจ่อเข้าไทยอีกแล้ว! อ.ปานเทพแฉ 114 ตู้ต้องสงสัยจาก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.32, 0.05, 0.18, 0.13], 'main_face_x': [0.41, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.77], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 7}) นายกฯ ผนึก 8 หน่วยงานปราบขยะอุตสาหกรรมเถื่อน ขยายผ
+  ฝากระบบ X หาภาพแทน: นายกฯ ผนึก 8 หน่วยงานปราบขยะอุตสาหกรรมเถื่อน ขยายผลถึงเครือข
+  ฝากระบบ X หาภาพแทน: DSI เปิดปฏิบัติการ ระยอง 10,000 ตัน
+  ฝากระบบ X หาภาพแทน: ค่าฝุ่นกทม.สูงเกินมาตรฐานบางพื้นที่ พบการระบายอากาศไม่ดี-อ่อ
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.05, 0.05, 0.16, 0.15], 'main_face_x': [0.73, 0.99], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 8}) ยศชนัน ถกทูตลาว ผนึกเทคโนโลยีตรวจสารปนเปื้อนแม่น้ำ
+  ฝากระบบ X หาภาพแทน: ยศชนัน ถกทูตลาว ผนึกเทคโนโลยีตรวจสารปนเปื้อนแม่น้ำโขง เร่งหา
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.841, 0.37, 0.957, 0.975], 'main_face_x': [0.402, 0.559], 'head_cut': False, 'collage': False, 'people_x': [0.288, 0.738], 'face_bottom': 0.329, 'bottom_clear': True, 'score': 8}) ‘วรศิษฎ์’ รับลูกนายกฯ ล่าตัวการใหญ่ขบวนการลอบขนต่า
+  ฝากระบบ X หาภาพแทน: ‘วรศิษฎ์’ รับลูกนายกฯ ล่าตัวการใหญ่ขบวนการลอบขนต่างชาติ 254 
+  ฝากระบบ X หาภาพแทน: ก่อนปีใหม่คดี กัน จอมพลัง ชัดเจน
+  ฝากระบบ X หาภาพแทน: DSI เปิดยอดเงินหมุนเวียนมูลนิธิกัน แตะหลัก 490 ล้านบาท
+  ฝากระบบ X หาภาพแทน: จับตา! ผลคุยโต๊ะอาหาร ‘เตีย บันห์’ ร่วม ‘อนุทิน–อดุลย์’
+  ฝากระบบ X หาภาพแทน: แค้นใจถูกอายัดบัญชีส่วนตัว! กันประชดจะให้ผมยอมเลยมั้ย
+  ฝากระบบ X หาภาพแทน: "ทนายอนันต์ชัย" ลั่นหลังปีใหม่ลุยเช็กบิล "พระวัดดังปทุมฯ" แฉ
+  ฝากระบบ X หาภาพแทน: "ปฏิพล" ยกปมสำคัญ "อ.บวรศักดิ์" แฉ "ณัฐพล" เอื่อยเฉื่อยใช้เว
+  ฝากระบบ X หาภาพแทน: ดรามาภูเก็ตระอุ! ผู้ว่าฯ โชตินรินทร์ ฟ้อง สส.พรรคประชาชน-2 เ
+  ฝากระบบ X หาภาพแทน: จะเอาผมเข้าคุกเหรอ! "กัน จอมพลัง" บุกดีเอสไอ จี้ทบทวนอายัดบั
+  ฝากระบบ X หาภาพแทน: ปรับใหญ่ เม.ย.70 ‘รัฐบาล3สี’ - ‘เน’ เคลียร์ใจ ‘นัส’ เปิดประต
+  ฝากระบบ X หาภาพแทน: BTS วิ่งยาวปิดตี 2 คืนเคานต์ดาวน์ ต้อนรับปีใหม่ 2570 มีที่จอ
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 0.041, 0.985, 0.106], 'main_face_x': [0.51, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.06, 0.93], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 7}) “เตีย บันห์” กลับพนมเปญ หลังร่วมงานศพ “บิ๊กจิ๋ว” จ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.22, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) “เตีย บันห์” กลับพนมเปญ หลังร่วมงานศพ “บิ๊กจิ๋ว” จ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.05, 0.19, 0.15], 'main_face_x': [0.19, 0.57], 'head_cut': False, 'collage': True, 'people_x': [0.19, 0.79], 'face_bottom': 0.88, 'bottom_clear': True, 'score': 7}) เปิดชื่อที่ปรึกษาการบินไทย ที่จ้าง 2.1 ล้านบาท ประ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 4 (สำรอง 0)
 
-[1] มติชน: กมธ.การเงินวุฒิสภาสอบเดือดปมชอร์ตเซล จี้ ก.ล.ต.-ตลท.ยอมรับผิด ขีดเส้นแจง 13 ข้อใน 30 วัน
-Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-flash-lite-latest 429: cooldown; no repeated request during wait
-  (ถอดชื่อไทยไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
-  ข้าม: editorial recovery gate (gate unavailable)
+[1] THE STANDARD: ฉก.ควบคุมมลพิษ บุกตรวจโรงงานปราจีนบุรี พบยิปซัม 14,000 ตันกองกลางแจ้ง บ่อบำบัดน้ำเสียไร้แผ่นกันซึม เดินหน้าเอาผิดผู้ประกอบการ
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[2] ไทยโพสต์: ‘ศิริโชค’ ยกพรบ.การพนัน ฟาดรัฐบาลป้อง ‘BK8 NEWS’ ไม่เข้าใจโฆษณาผ่านแบรนด์ตัวแทน
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[3] THE STANDARD: เปิดชื่อที่ปรึกษาการบินไทย ที่จ้าง 2.1 ล้านบาท ประเมินผู้สมัคร CEO แต่คะแนนต่ำเกณฑ์ จับตา 25 ธ.ค. นี้ วัดใจบอร์ดใหญ่กับทาง 2 แพร่ง
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[4] ไทยโพสต์: ‘สุชาติ’ ขอบคุณทีมสัตวแพทย์กรมทะเล ช่วยเต่าตนุวัยเจริญพันธุ์จากเบ็ดประมง เร่งฟื้นฟูสุขภาพก่อนปล่อยคืนทะเล
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Mourinho (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 55/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
-  8/10 Is Jose Mourinho Right to Back Yan Diomande Over Vinicius Junior?
-  8/10 Kylian Mbappé, unhappy at being subbed by Mourinho in Riazor
-  8/10 Jose Mourinho Is Successfully Defying His Greatest Meme at Real Madrid
-  8/10 Yan Diomande vs Vinicius Jr: Stats Justify Jose Mourinho’s Selection a
-  8/10 Code cracked: Mourinho achieves what seemed impossible at Real Madrid!
-  ฝากระบบ X หาภาพแทน: Mourinho highlights Brahim Diaz’s lack of game time as Real 
+  AI score cache: 33/48 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 5/48 ข่าว (เกณฑ์ 6/10)
+  7/10 Will Real Madrid move quickly? Nico Paz overtakes Lautaro by €20 milli
+  7/10 Vinicius: "Tengo que pelearme con mis rivales y decirle a la afición q
+  7/10 "Tener la oportunidad de estar con Mourinho no la podía dejar pasar"
+  6/10 Kylian Mbappé closing in on Vinicius Junior in Real Madrid's all-time 
+  6/10 Vinicius: "Paso por un momento difícil"
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.89], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Vinicius: "Tengo que pelearme con mis rivales y de
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) "Tener la oportunidad de estar con Mourinho no la 
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.11, 0.95], 'face_bottom': 0.48, 'bottom_clear': True, 'score': 3}) Vinicius: "Paso por un momento difícil"
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 429=1
+ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=3, gemini-flash-lite-latest 503=1

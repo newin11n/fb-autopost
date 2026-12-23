@@ -6,18 +6,18 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+[!] ดึงข่าวไม่ได้: Mirror (403 Client Error: Forbidden for url: https://www.mirror.co.uk/sport/football/?service=rss)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 6 unchanged sources skipped
-  AI score cache: 12/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 10/60 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 2 unchanged sources skipped
+  AI score cache: 53/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 67)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 7/60 ข่าว (เกณฑ์ 6/10)
   9/10 Mourinho leads Real Madrid Christmas message to fans: 'Together we wil
   9/10 Mourinho: We will fight together for everything in… | Yalla Shoot
   9/10 Bernardo Silva compares Mourinho with Pep: «it's very different»
   9/10 Hierro: Mourinho will succeed in his mission with Vinicius, and Barcel
   9/10 Bernardo Silva: Jose Mourinho move to Real Madrid was ‘impossible to t
-  ฝากระบบ X หาภาพแทน: Mourinho: We will fight together for everything in… | Yalla 
-ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 Gemini actual HTTP requests: gemini-3.5-flash-lite 200=1

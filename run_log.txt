@@ -5,32 +5,28 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 50/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 28/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 54/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 6/10)
   9/10 Bernardo Silva compares Mourinho with Pep: «it's very different»
   9/10 Bernardo Silva: Jose Mourinho move to Real Madrid was ‘impossible to t
   9/10 Bernardo Silva explains why he could not turn down Jose Mourinho and R
   9/10 LaLiga: Real Madrid's Bernardo Silva compares Mourinho, Guardiola
-  8/10 Mourinho: "Madridistas, juntos vamos a luchar por todo en 2027"
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.48-0.59)
+  8/10 Luis Enrique on the Champions League final: I don't even want to see B
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.27-0.38)
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.51)
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.26, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.76], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 8}) Luis Enrique elogia al Barça de Flick pero 'se pid
-  ฝากระบบ X หาภาพแทน: Luis Enrique elogia al Barça de Flick pero 'se pide' al Madr
-  ฝากระบบ X หาภาพแทน: Hierro: Mourinho will succeed in his mission with Vinicius, 
-  ฝากระบบ X หาภาพแทน: ‘People got used to seeing him at a high level’: Ex-Real Mad
-  ฝากระบบ X หาภาพแทน: Real Madrid plans new Kylian Mbappé contract until 2032
-  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Eder Militao to Man Ut
-  ฝากระบบ X หาภาพแทน: No days off! Rodrygo steps up recovery during Christmas brea
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.60-0.74)
-ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 3)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.47-0.62)
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 3)
 
-[1] Mundo Deportivo: Mourinho: "Madridistas, juntos vamos a luchar por todo en 2027"
+[1] Mundo Deportivo: El 'recado' de Luis Enrique a Mourinho por las críticas arbitrales
   ถอดชื่อไทยใหม่ 5 ชื่อ
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✓ โพสต์แล้ว id=498481313357999_122214010850769030
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=2
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (gate unavailable)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=4, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 503=1

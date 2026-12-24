@@ -2,73 +2,77 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 7/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 8/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-คัดข่าวตามความน่าสนใจ: ผ่าน 32/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘กัน จอมพลัง’ อ่วม! ตำรวจขอศาลออกหมายจับเพิ่ม คดีเกี่ยวข้องกับเว็บพนัน
-  9/10 ตร.ไซเบอร์ ขอศาลออกหมายจับ “กัน จอมพลัง” เพิ่มคดีเว็บพนันออนไลน์ พร้อม
-  9/10 ศาลรัฐธรรมนูญเอกฉันท์ ชี้ขาด 3 ข้อ กม.ปลด “หมอสรณ” ไม่ขัดรัฐธรรมนูญ
-  9/10 สุชาติ เดินหน้ากวาดล้าง สั่ง ฉก.ควบคุมมลพิษ ชุด 2 บุกตรวจ 3 โรงงานปราจ
-  9/10 ‘ก้อง ห้วยไร่’ ฟาดแคปชั่นคม-แชร์ภาพคู่ ‘กัน จอมพลัง’ ลั่นความจริงจะพาไ
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘กัน จอมพลัง’ อ่วม! ตำรวจขอศาลออกหมายจับเพิ่ม คดีเกี่ยวข้องก
-  ฝากระบบ X หาภาพแทน: ตร.ไซเบอร์ ขอศาลออกหมายจับ “กัน จอมพลัง” เพิ่มคดีเว็บพนันออน
-  ฝากระบบ X หาภาพแทน: ศาลรัฐธรรมนูญเอกฉันท์ ชี้ขาด 3 ข้อ กม.ปลด “หมอสรณ” ไม่ขัดรัฐ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.88, 0.05, 0.98, 0.16], 'main_face_x': [0.09, 0.33], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.98], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ‘ก้อง ห้วยไร่’ ฟาดแคปชั่นคม-แชร์ภาพคู่ ‘กัน จอมพลั
+คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 6/10)
+  9/10 เป็นสิ่งสมควรแล้ว ที่ "กัน" จะโดน | สดไทยรัฐ
+  9/10 ตำรวจ CIB แถลง กัน คอนโทรล พิมพิมล ทำธุรกรรมตามคำสั่งและเงินบริจาค
+  9/10 ทนายเพชร เผยปมเว็บพนัน รู้พร้อมทุกคนวันนี้ รุดเข้าเยี่ยม กัน จอมพลัง ล
+  9/10 ด่วน! วิสามัญคนร้าย ยิงตำรวจพังงาดับ หลังหนีซุกขนำบนเขา
+  9/10 DSI ยัน กัน จอมพลัง เข้าข่ายฟอกเงิน โยงบัญชีม้า-ธุรกิจมืด ช่วยคนส่วนเด
+  ฝากระบบ X หาภาพแทน: เป็นสิ่งสมควรแล้ว ที่ "กัน" จะโดน | สดไทยรัฐ
+  ฝากระบบ X หาภาพแทน: ตำรวจ CIB แถลง กัน คอนโทรล พิมพิมล ทำธุรกรรมตามคำสั่งและเงิน
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.782, 0.016, 0.911, 0.082], 'main_face_x': [0.28, 0.78], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.865, 'bottom_clear': True, 'score': 8}) ทนายเพชร เผยปมเว็บพนัน รู้พร้อมทุกคนวันนี้ รุดเข้า
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.046, 0.985, 0.978], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ทนายเพชร เผยปมเว็บพนัน รู้พร้อมทุกคนวันนี้ รุดเข้า
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
   ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.41, 0.985, 0.505], 'main_face_x': [0.573, 0.803], 'head_cut': False, 'collage': False, 'people_x': [0.47, 0.999], 'face_bottom': 0.457, 'bottom_clear': True, 'score': 6}) ‘พรรคประชาชน’ ประกาศตัดขาด ‘อำนาจ ปานเผือก’ สก.บาง
-  ฝากระบบ X หาภาพแทน: ‘พรรคประชาชน’ ประกาศตัดขาด ‘อำนาจ ปานเผือก’ สก.บางแค พ้นสมาช
+  ฝากระบบ X หาภาพแทน: ด่วน! วิสามัญคนร้าย ยิงตำรวจพังงาดับ หลังหนีซุกขนำบนเขา
+  ฝากระบบ X หาภาพแทน: DSI ยัน กัน จอมพลัง เข้าข่ายฟอกเงิน โยงบัญชีม้า-ธุรกิจมืด ช่
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) พรุ่งนี้ 25 ธ.ค. 10 โมงเช้า เปิดวิ่งทางลัดเชื่อม M
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘กล้าธรรม’ ไม่หวั่นรอเก้อ เชื่อประตูร่วมรัฐบาลยังไม่ปิด ย้ำส
-  ฝากระบบ X หาภาพแทน: ชมสด! DSI แถลงหลังจับกุมตัว ‘กัน จอมพลัง’ พร้อมแจ้ง 3 ข้อหา 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.033, 0.985, 0.169], 'main_face_x': [0.378, 0.716], 'head_cut': False, 'collage': False, 'people_x': [0.297, 0.895], 'face_bottom': 0.817, 'bottom_clear': True, 'score': 8}) ‘พรรคประชาชน’ ร่อนแถลงการณ์ตัดขาด ‘อำนาจ ปานเผือก’
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.033, 0.985, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.853, 1.0], 'face_bottom': 0.385, 'bottom_clear': True, 'score': 4}) ‘พรรคประชาชน’ ร่อนแถลงการณ์ตัดขาด ‘อำนาจ ปานเผือก’
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [875, 40, 988, 133], 'main_face_x': [399, 578], 'head_cut': False, 'collage': False, 'people_x': [229, 746], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 7}) ‘พรรคประชาชน’ ร่อนแถลงการณ์ตัดขาด ‘อำนาจ ปานเผือก’
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 6}) ‘พรรคประชาชน’ ร่อนแถลงการณ์ตัดขาด ‘อำนาจ ปานเผือก’
-  ฝากระบบ X หาภาพแทน: ‘พรรคประชาชน’ ร่อนแถลงการณ์ตัดขาด ‘อำนาจ ปานเผือก’ สก.บางแค 
-  ฝากระบบ X หาภาพแทน: "ดร.มัลลิกา"เดือดแทน"กรรชัย" ซัด"กัน"มึJเลิกดราม่า "โจทก์เก่
-  ฝากระบบ X หาภาพแทน: ไร้เงา! "ร.อ.ธรรมนัส" ร่วมสัมมนา "กล้าธรรม" ท่ามกลางกระแสข่า
-  ฝากระบบ X หาภาพแทน: สนธิเตือนสติ DSI! เผือกร้อนในมือ ทำอะไรคิดให้ดี สังคมจ้องอยู
-  ฝากระบบ X หาภาพแทน: ศาลรัฐธรรมนูญมีมติเอกฉันท์ 7 ต่อ 0 ปมคำโต้แย้ง ‘หมอสรณ’ ชี้ก
-  ฝากระบบ X หาภาพแทน: ลำดับเหตุการณ์ ตร.-DSI จับ “กัน จอมพลัง”
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.046, 0.985, 0.106], 'main_face_x': [0.505, 0.751], 'head_cut': False, 'collage': True, 'people_x': [0.039, 0.927], 'face_bottom': 0.726, 'bottom_clear': False, 'score': 6}) อรรถกร เชื่อ ประตูร่วมรบ.ยังไม่ปิด ย้ำอนุทิน-ธรรมน
-  ฝากระบบ X หาภาพแทน: อรรถกร เชื่อ ประตูร่วมรบ.ยังไม่ปิด ย้ำอนุทิน-ธรรมนัส สัมพันธ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] ไทยโพสต์: สุชาติ เดินหน้ากวาดล้าง สั่ง ฉก.ควบคุมมลพิษ ชุด 2 บุกตรวจ 3 โรงงานปราจีนบุรี พบ 2 แห่งไร้ใบอนุญาต สั่งหยุดกิจการทันที
-  ถอดชื่อไทยใหม่ 2 ชื่อ
 Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: พรุ่งนี้ 25 ธ.ค. 10 โมงเช้า เปิดวิ่งทางลัดเชื่อม M6 ทะลุ M9 
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: โฆษก ตร. เผยนาทีพบตัว ‘นายบิน’ ยิงสู้ ตร. ก่อนถูกวิสามัญดับ 
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[2] เดลินิวส์: ‘ก้อง ห้วยไร่’ ฟาดแคปชั่นคม-แชร์ภาพคู่ ‘กัน จอมพลัง’ ลั่นความจริงจะพาไปสู่สถานที่ที่เหมาะสม
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
-  ข้าม: editorial recovery gate (off_scope)
+[1] ข่าวสด: ทนายเพชร เผยปมเว็บพนัน รู้พร้อมทุกคนวันนี้ รุดเข้าเยี่ยม กัน จอมพลัง ลั่นยินดีพิสูจน์ความจริง
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   Editorial reject cache: 2 unchanged sources skipped
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
-  "error": {
-    "code": 5)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10, gemini-3.5-flash-lite 503=6, gemini-flash-latest 503=2, gemini-flash-latest network=3, gemini-flash-lite-latest 200=7, gemini-flash-lite-latest 503=5
+คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Mourinho, Valverde and Vini Jr deliver a special Christmas message to 
+  9/10 Mourinho's Real Madrid Christmas message for 2027
+  9/10 Mourinho sets out Real Madrid’s 2027 challenge in Christmas message
+  9/10 Real Madrid - Pérez, Mourinho, Valverde et Vinicius Jr souhaitent de j
+  9/10 Video: Mourinho makes "2027 promise" to fans with Vinicius and Valverd
+  ฝากระบบ X หาภาพแทน: Mourinho, Valverde and Vini Jr deliver a special Christmas m
+  ฝากระบบ X หาภาพแทน: Mourinho's Real Madrid Christmas message for 2027
+  ฝากระบบ X หาภาพแทน: Mourinho sets out Real Madrid’s 2027 challenge in Christmas 
+  ฝากระบบ X หาภาพแทน: Video: Mourinho makes "2027 promise" to fans with Vinicius a
+  ฝากระบบ X หาภาพแทน: Video: Mourinho makes '2027 promise' to fans with Vinicius a
+  ฝากระบบ X หาภาพแทน: Mourinho sends message to Madridistas
+  ฝากระบบ X หาภาพแทน: Mourinho leads Real Madrid Christmas message to fans: 'Toget
+  ฝากระบบ X หาภาพแทน: Mourinho: We will fight together for everything in… | Yalla 
+  ฝากระบบ X หาภาพแทน: Luis Enrique has just given Jose Mourinho and Real Madrid en
+  ฝากระบบ X หาภาพแทน: PSG boss Luis Enrique hails 'role model' Jose Mourinho and a
+  ฝากระบบ X หาภาพแทน: Luis Enrique dismisses Barcelona return, takes swipe at Jose
+  ฝากระบบ X หาภาพแทน: ‘I’d love to face him’ – Luis Enrique welcomes Mourinho meet
+  ฝากระบบ X หาภาพแทน: ‘Excuses or Results’ — Luis Enrique fires at Mourinho for at
+  ฝากระบบ X หาภาพแทน: Luis Enrique launches surprise attack on Mourinho: ‘It’s bec
+  ฝากระบบ X หาภาพแทน: Luis Enrique reveals why he would never manage Real Madrid d
+  ฝากระบบ X หาภาพแทน: Luis Enrique Says He Would Love to Face Jose Mourinho
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.85], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 8}) Real Madrid reach decision on selling Militao to M
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.87], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 6}) Real Madrid reach decision on selling Militao to M
+  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Militao to Man Utd in 
+  ฝากระบบ X หาภาพแทน: Man Utd: Romano delivers shock Mourinho 'message' on signing
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.82], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Real Madrid reach decision on selling Eder Militao
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.82], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Real Madrid reach decision on selling Eder Militao
+  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Eder Militao to Man Ut
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3, gemini-3.5-flash-lite 503=1, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 503=1

@@ -2,83 +2,63 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 15/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
-  9/10 DSI เปิดเส้นเงิน ‘กัน จอมพลัง’ พบเงินบริจาคโยงเว็บพนัน-บัญชีม้า ต้องสง
-  9/10 ‘ทนายตั้ม’ โล่งใจหลัง ‘กัน จอมพลัง’ ถูกจับ ย้ำ ไม่ใช่การกลั่นแกล้งศาลไ
-  9/10 ตรวจ 3 โรงงาน ใช้ XRF คัดกรองวัสดุที่ อายัดไว้ พบสัญญาณโลหะหนัก 1 จุด
-  9/10 จับ กัน จอมพลัง ฉ้อโกงประชาชน-ฟอกเงิน [เจาะเกาะติด]
-  9/10 ชำแหละแผนประทุษกรรม"กันจอมพลัง"ตั้งมูลนิธิฟอกเงิน เส้นเงินสมุนชัดโอนวน
-  ฝากระบบ X หาภาพแทน: DSI เปิดเส้นเงิน ‘กัน จอมพลัง’ พบเงินบริจาคโยงเว็บพนัน-บัญชี
-  ฝากระบบ X หาภาพแทน: ‘ทนายตั้ม’ โล่งใจหลัง ‘กัน จอมพลัง’ ถูกจับ ย้ำ ไม่ใช่การกลั่
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: จับ กัน จอมพลัง ฉ้อโกงประชาชน-ฟอกเงิน [เจาะเกาะติด]
-  ฝากระบบ X หาภาพแทน: ชำแหละแผนประทุษกรรม"กันจอมพลัง"ตั้งมูลนิธิฟอกเงิน เส้นเงินสม
-  ฝากระบบ X หาภาพแทน: แกะรอยเส้นเงินมืด! แฉเส้นเงินเว็บพนันโยง “กัน-จิมมี่” หลายล้
-  ฝากระบบ X หาภาพแทน: 'ทนายเพชร' โร่เยี่ยม 'กัน จอมพลัง' คาห้องขัง DSI อึ้งเพิ่งรู
-  ฝากระบบ X หาภาพแทน: แฉเด็ด!! เบื้องหลัง ปอศ. ปราบพยศ "กันจอมพลัง+เครือข่าย" เส้น
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.643, 0.038, 0.893, 0.133], 'main_face_x': [0.05, 0.22], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.98], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) DSI-CIB-ตร.ไซเบอร์ แถลงคดี “กัน จอมพลัง” ชี้มูลนิธ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.54, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.99], 'face_bottom': 0.88, 'bottom_clear': True, 'score': 9}) DSI-CIB-ตร.ไซเบอร์ แถลงคดี “กัน จอมพลัง” ชี้มูลนิธ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: DSI คุมตัว ‘พิมพิมล -ปิยะพงษ์‘ ดำเนินคดี หลังถูกศาลอาญาออกหม
-  ฝากระบบ X หาภาพแทน: กรมศุลกากรเปิดสถิติ จับกุมขยะพิษ สูงสุดในรอบ 3 ปี #thestanda
-  ฝากระบบ X หาภาพแทน: 3 ทัพใหญ่เปิดผังมัด "กัน จอมพลัง" เบื้องหน้าช่วยคน-เบื้องหลั
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.05, 0.985, 0.165], 'main_face_x': [0.345, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.99], 'face_bottom': 0.69, 'bottom_clear': False, 'score': 6}) ทนายโรส ไขข้อสงสัย ใครโพสต์ในเพจ หลังกันจอมพลัง ถู
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.2], 'main_face_x': [0.26, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.88], 'face_bottom': 0.68, 'bottom_clear': True, 'score': 7}) “เสือ ดุสิต” โพสต์ไม่มีวันกลับเข้าไปอีก หลังมีข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.99, 0.16], 'main_face_x': [0.35, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.14, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) “เสือ ดุสิต” โพสต์ไม่มีวันกลับเข้าไปอีก หลังมีข่าว
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ‘กรณ์’ ทวงคำพูดนายกฯ บอกไม่ไว้หน้าใครหากเอี่ยวทุนเทา แต่เรื่
-  ฝากระบบ X หาภาพแทน: ชาวเน็ตไทยห่วงตกงานปี 70 ชี้เศรษฐกิจเปราะบาง ดันสุขภาพดีเป็น
-  ฝากระบบ X หาภาพแทน: "กำนันมะโน" นำม็อบบุกประตู 5 ทำเนียบ จี้นายกฯลดราคาน้ำมัน | 
-  ฝากระบบ X หาภาพแทน: ศาลรัฐธรรมนูญมีมติไม่รับคำร้องปมกล่าวหา "อนุทิน" วางแผนฮั้ว 
-  ฝากระบบ X หาภาพแทน: อัครวัฒน์ ลั่น คดีฮั้ว สว. ถึงศาล สุดมือ กกต. แล้ว ! | เข้มข
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.963, 0.116], 'main_face_x': [0.344, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.941, 'bottom_clear': False, 'score': 4}) ปภ.เตือน 27–30 ธ.ค. จังหวัดภาคเหนือ-อีสาน-กลาง รับ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.99, 0.095], 'main_face_x': [0.347, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.218, 0.99], 'face_bottom': 0.732, 'bottom_clear': False, 'score': 4}) ปภ.เตือน 27–30 ธ.ค. จังหวัดภาคเหนือ-อีสาน-กลาง รับ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.041, 0.985, 0.098], 'main_face_x': [0.732, 0.963], 'head_cut': False, 'collage': True, 'people_x': [0.463, 0.989], 'face_bottom': 0.812, 'bottom_clear': False, 'score': 2}) ปภ.เตือน 27–30 ธ.ค. จังหวัดภาคเหนือ-อีสาน-กลาง รับ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.95], 'main_face_x': [0.45, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.45, 0.65], 'face_bottom': 0.8, 'bottom_clear': False, 'score': 3}) ปภ.เตือน 27–30 ธ.ค. จังหวัดภาคเหนือ-อีสาน-กลาง รับ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ปภ.เตือน 27–30 ธ.ค. จังหวัดภาคเหนือ-อีสาน-กลาง รับมืออากาศหน
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 4 (สำรอง 0)
-
-[1] ข่าวสด: ตรวจ 3 โรงงาน ใช้ XRF คัดกรองวัสดุที่ อายัดไว้ พบสัญญาณโลหะหนัก 1 จุด
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] มติชน: DSI-CIB-ตร.ไซเบอร์ แถลงคดี “กัน จอมพลัง” ชี้มูลนิธิส่อฟอกเงิน 3 ช่องทาง ยอดพุ่งกว่า 490 ล้าน
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[3] มติชน: ทนายโรส ไขข้อสงสัย ใครโพสต์ในเพจ หลังกันจอมพลัง ถูกจนท.ควบคุมตัว ยันผู้ต้องหาเล่นมือถือไม่ได้
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[4] ข่าวสด: “เสือ ดุสิต” โพสต์ไม่มีวันกลับเข้าไปอีก หลังมีข่าวจะถอนประกัน กลับเข้าไปรอรับ “กัน จอมพลัง”
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 16/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 18/60 unchanged items
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
-  8/10 Arsenal could revive Vinicius Jr interest in January
+  AI score cache: 16/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 43/60 ข่าว (เกณฑ์ 6/10)
+  8/10 "Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champio
   8/10 How Mourinho convinced Yan Diomande to join Real Madrid
   8/10 Real Madrid: Yan Diomandé, José Mourinho made a 5 a.m. call
   8/10 Luis Enrique has just given Jose Mourinho and Real Madrid enough ammo 
   8/10 'I want you on my team': Inside Mourinho’s bold €125m bet on Yan Dioma
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=2, gemini-flash-lite-latest 200=8, gemini-flash-lite-latest 503=2
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.7, 0.86], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 3}) "Vinicius puede llevar al Arsenal al siguiente niv
+  ฝากระบบ X หาภาพแทน: วินิซิอุสหลุดสำรองต่อเนื่อง! สื่อตีข่าวเตรียมลาเรอัล มาดริด 
+  ฝากระบบ X หาภาพแทน: Vinicius Jr snubs Mourinho in awkward praise for Carlo Ancel
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.06, 0.33], 'head_cut': False, 'collage': True, 'people_x': [0.01, 1.0], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) Transfer news LIVE: Arsenal reignite Vinicius move
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.79], 'head_cut': False, 'collage': False, 'people_x': [0.42, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Transfer news LIVE: Arsenal reignite Vinicius move
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Transfer news LIVE: Arsenal reignite Vinicius move
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.68], 'face_bottom': 0.24, 'bottom_clear': True, 'score': 6}) Transfer news LIVE: Arsenal reignite Vinicius move
+  ใช้ภาพอื่นในข่าว (ภาพที่ 6) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.24-0.32)
+  ฝากระบบ X หาภาพแทน: Real Madrid set to open contract talks with Rodrygo – Romano
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.52)
+  ฝากระบบ X หาภาพแทน: Man Utd: Romano reveals Mourinho’s verdict on Real Madrid se
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.27, 0.72], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 6}) Arsenal could revive Vinicius Jr transfer in Janua
+  ฝากระบบ X หาภาพแทน: Arsenal could revive Vinicius Jr transfer in January and sig
+  ฝากระบบ X หาภาพแทน: Mourinho, Valverde and Vini Jr deliver a special Christmas m
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.49], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.88], 'face_bottom': 0.85, 'bottom_clear': True, 'score': 3}) El Arsenal estaría pensando en Vinicius ¡para ener
+  ฝากระบบ X หาภาพแทน: El Arsenal estaría pensando en Vinicius ¡para enero!
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.72)
+  ฝากระบบ X หาภาพแทน: Arsenal transfer news: Real Madrid forward Vinicius Jr could
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.49)
+ข่าวใหม่ 43 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 3)
+
+[1] Mirror: Transfer news LIVE: Arsenal reignite Vinicius move, Toney to Man Utd, Liverpool plot Camara bid
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (duplicate)
+
+[2] Mundo Deportivo: Así está la situación de Mastantuono con la Fiorentina y el Real Madrid
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (duplicate)
+
+[3] Managing Madrid: Arsenal considering move for Vinicius this winter -report
+  ข้าม: editorial recovery gate (duplicate)
+
+[4] Marca: Matteo Moretto: "La Fiorentina contactará con el Real Madrid para aclarar la situación de Mastantuono"
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
+  ข้าม: editorial recovery gate (duplicate)
+Gemini waiting: 88 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=20, gemini-3.5-flash-lite 503=3, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 503=1

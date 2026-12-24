@@ -2,84 +2,82 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 11/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 15/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
   Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 3/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 31/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 20/60 unchanged items
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest 503: {
+  "error": {
+    "code": 5)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 6/10)
   9/10 26 สว. ส่อต้องหยุดปฏิบัติหน้าที่ ทางที่ดีแนะนำเปิดโปงตัวการ โทษหนักจะไ
   9/10 ศิริโชค เชื่อ ระบอบน.หนู ใกล้ล่มสลาย ลูกไล่แตกคอ สละเรือ! | NEWSROOM H
-  9/10 #อนุทิน อ่วมรับปีใหม่ ปชป.ไล่ขยี้ปมเว็บพนันขึ้นป้าย MotoGP โยงทะเบียนบ
-  9/10 กกต.ขนสำนวนคดีฮั้วเลือก สว.ฟ้องศาล
   9/10 ศิริโชค แฉต่อ BK8 NEWS โยงเว็บพนัน เปิดชื่อบริษัทไทยจ้างอินฟลูฯโปรโมต 
-  ฝากระบบ X หาภาพแทน: 26 สว. ส่อต้องหยุดปฏิบัติหน้าที่ ทางที่ดีแนะนำเปิดโปงตัวการ 
-  ฝากระบบ X หาภาพแทน: ศิริโชค เชื่อ ระบอบน.หนู ใกล้ล่มสลาย ลูกไล่แตกคอ สละเรือ! | 
-  ฝากระบบ X หาภาพแทน: #อนุทิน อ่วมรับปีใหม่ ปชป.ไล่ขยี้ปมเว็บพนันขึ้นป้าย MotoGP โ
-  ฝากระบบ X หาภาพแทน: กกต.ขนสำนวนคดีฮั้วเลือก สว.ฟ้องศาล
+  9/10 “ศิริโชค” แฉภาค 2 BK8 NEWS โยงเว็บพนัน เปิดชื่อบริษัทไทยจ้างอินฟลูเอนเ
+  9/10 “อนุทิน” ลั่นไม่เปิดด่าน ดับกระแสโยนหินถามทาง | เนชั่นทันข่าวค่ำ | 24 
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.076, 0.993, 0.165], 'main_face_x': [0.108, 0.329], 'head_cut': False, 'collage': True, 'people_x': [0.108, 0.647], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 6}) ศิริโชค แฉต่อ BK8 NEWS โยงเว็บพนัน เปิดชื่อบริษัทไ
-  ฝากระบบ X หาภาพแทน: ศิริโชค แฉต่อ BK8 NEWS โยงเว็บพนัน เปิดชื่อบริษัทไทยจ้างอินฟ
-  ฝากระบบ X หาภาพแทน: “ศิริโชค” แฉภาค 2 BK8 NEWS โยงเว็บพนัน เปิดชื่อบริษัทไทยจ้าง
-  ฝากระบบ X หาภาพแทน: “อนุทิน” ลั่นไม่เปิดด่าน ดับกระแสโยนหินถามทาง | เนชั่นทันข่า
-  ฝากระบบ X หาภาพแทน: เงินบริจาคเอาไปช่วยบางส่วน เอี่ยวเว็บพนัน 'DSI-ตร.’แถลงจับกุ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.739, 0.35, 0.985, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) วัส ชี้หากศาลฎีกาพบฮั้วสว. เกิน 77 ราย อาจเป็นหมัด
-  ฝากระบบ X หาภาพแทน: วัส ชี้หากศาลฎีกาพบฮั้วสว. เกิน 77 ราย อาจเป็นหมัดเด็ดมัด กก
-  ฝากระบบ X หาภาพแทน: กกต.ถือฤกษ์ 9 โมง 9 นาที ส่งสำนวนคดีฮั้ว สว.กว่า 1แสนแผ่นให้
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.09, 0.12], 'main_face_x': [0.43, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.7], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) กทม. ขยายเวลาให้บริการรถไฟฟ้าถึง 02.00 น. รองรับปร
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.7], 'face_bottom': 0.36, 'bottom_clear': True, 'score': 9}) กทม. ขยายเวลาให้บริการรถไฟฟ้าถึง 02.00 น. รองรับปร
-  ฝากระบบ X หาภาพแทน: กทม. ขยายเวลาให้บริการรถไฟฟ้าถึง 02.00 น. รองรับประชาชนเดินท
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.08, 0.09], 'main_face_x': [0.28, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) “เพจ กันจอมพลัง ช่วยสู้” เคลื่อนไหว ต่อให้ถูกขังก็
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: เปิดข้อมูลเงิน 2 แสนล้านถึงรพ.แค่ 60% | ยุคลชนข่าว | 24 ธ.ค.
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.51, 0.985, 0.932], 'main_face_x': [0.53, 0.732], 'head_cut': False, 'collage': True, 'people_x': [0.024, 0.999], 'face_bottom': 0.495, 'bottom_clear': True, 'score': 6}) ชีวิตนี้ใช้คุ้มแล้ว! กัน จอมพลัง เคลื่อนไหวหลังถูก
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.25, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.93], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9}) ชีวิตนี้ใช้คุ้มแล้ว! กัน จอมพลัง เคลื่อนไหวหลังถูก
-  ฝากระบบ X หาภาพแทน: ชีวิตนี้ใช้คุ้มแล้ว! กัน จอมพลัง เคลื่อนไหวหลังถูกจับ รับอาจ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 31 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 5 (สำรอง 0)
-
-[1] ไทยโพสต์: ปราจีนบุรีโมเดล” ฉก.คพ. ทีมที่ 3 ตรวจ 3 โรงงาน ใช้ XRF คัดกรองวัสดุที่ สอจ. อายัดไว้ พบสัญญาณโลหะหนัก 1 จุด
-  ✓ โพสต์แล้ว id=533904023765526_1032314766613628
-
-[2] ไทยโพสต์: สุชาติ” ส่งทีมแนวหน้า! ฉก.ควบคุมมลพิษ ชุดที่ 4 ตรวจเข้มโรงงานกบินทร์บุรี กำชับแก้ไขจุดบกพร่องตามกฎหมาย
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AyYVSL-BIfHuHHJwrnHoAE)
-  ตั้งเวลาโพสต์ 21:31
-  ✓ โพสต์แล้ว id=533904023765526_1032316643280107
-
-[3] ไทยโพสต์: รมว.สุชาติ​ ส่งทีม​ ฉก.ควบคุมมลพิษ ชุดที่ 5 ลุยตรวจ 5 โรงงาน​ จ.ปราจีนบุรี​ ต่อเนื่อง​ คุมเข้มกากอุตสาหกรรม – สั่งปรับปรุงกองซากวัตถุ 1 แห่ง​ ภายใน 15 วัน
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ตั้งเวลาโพสต์ 21:42
-  ✓ โพสต์แล้ว id=1032317449946693
-
-[4] ไทยรัฐ: “เพจ กันจอมพลัง ช่วยสู้” เคลื่อนไหว ต่อให้ถูกขังก็ไม่เสียใจ ยอมรับยากที่จะได้ประกันตัว
-  ข้าม: editorial recovery gate (off_scope)
-
-[5] ไทยโพสต์: คนไทยอายุยืน แต่เสียสุขภาวะเกือบ 7 ปี เงินเกษียณที่เตรียมไว้จะได้ใช้แบบไหน?
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 21:53
-  ✓ โพสต์แล้ว id=1032317816613323
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: รองนายกฯ ชู ววน. พลิกเศรษฐกิจไทย – สกสว. ขานรับทิศทางลงทุนสร
+ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 14/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (HTTPSConnectionPool(host='madriduniversal.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='madriduniversal.com', port=443) at 0x7ff3641e2930>, 'Connection to madriduniversal.com timed out. (connect timeout=20)')))
+บนเพจวันนี้มีแล้ว 15/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~39 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 47/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 18/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Manchester United wanted Real Madrid player on six-month loan - José M
-  9/10 More trouble for Vinícius? Mourinho could favor Rodrygo over his compa
-  9/10 'I want you on my team': Inside Mourinho’s bold €125m bet on Yan Dioma
-  9/10 Luis Enrique dismisses Barcelona return, takes swipe at Jose Mourinho 
-  8/10 Mourinho, Valverde and Vini Jr deliver a special Christmas message to 
-  ฝากระบบ X หาภาพแทน: Manchester United wanted Real Madrid player on six-month loa
-  ฝากระบบ X หาภาพแทน: More trouble for Vinícius? Mourinho could favor Rodrygo over
-  ฝากระบบ X หาภาพแทน: 'I want you on my team': Inside Mourinho’s bold €125m bet on
-  ฝากระบบ X หาภาพแทน: Mourinho, Valverde and Vini Jr deliver a special Christmas m
-  ฝากระบบ X หาภาพแทน: Mourinho's Real Madrid Christmas message for 2027
-  ฝากระบบ X หาภาพแทน: Mourinho sets out Real Madrid’s 2027 challenge in Christmas 
-  ฝากระบบ X หาภาพแทน: Real Madrid - Pérez, Mourinho, Valverde et Vinicius Jr souha
-  ฝากระบบ X หาภาพแทน: Video: Mourinho makes "2027 promise" to fans with Vinicius a
-  ฝากระบบ X หาภาพแทน: Video: Mourinho makes '2027 promise' to fans with Vinicius a
-  ฝากระบบ X หาภาพแทน: Mourinho sends message to Madridistas
-ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=31, gemini-3.5-flash-lite 503=1, gemini-flash-latest 200=1, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=2
+  AI score cache: 36/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 6/10)
+  8/10 "Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champio
+  8/10 Arsenal weigh up NEW Vinicius Junior move in January – top source
+  8/10 Arsenal could revive Vinicius Jr interest in January
+  8/10 How Mourinho convinced Yan Diomande to join Real Madrid
+  8/10 Transfer news LIVE: Arsenal reignite Vinicius move, Toney to Man Utd, 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.87], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) "Vinicius puede llevar al Arsenal al siguiente niv
+  ฝากระบบ X หาภาพแทน: "Vinicius puede llevar al Arsenal al siguiente nivel, ganar 
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.30-0.53)
+  ฝากระบบ X หาภาพแทน: Arsenal could revive Vinicius Jr interest in January
+  ฝากระบบ X หาภาพแทน: How Mourinho convinced Yan Diomande to join Real Madrid
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.06, 0.33], 'head_cut': False, 'collage': True, 'people_x': [0.01, 1.0], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) Transfer news LIVE: Arsenal reignite Vinicius move
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Transfer news LIVE: Arsenal reignite Vinicius move
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.68], 'face_bottom': 0.24, 'bottom_clear': True, 'score': 6}) Transfer news LIVE: Arsenal reignite Vinicius move
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.24-0.32)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.38-0.51)
+  ฝากระบบ X หาภาพแทน: Real Madrid: Yan Diomandé, José Mourinho made a 5 a.m. call
+  ฝากระบบ X หาภาพแทน: Luis Enrique has just given Jose Mourinho and Real Madrid en
+  ฝากระบบ X หาภาพแทน: Mourinho sets individual targets for Real Madrid’s key playe
+  ฝากระบบ X หาภาพแทน: PSG boss Luis Enrique hails 'role model' Jose Mourinho and a
+  ฝากระบบ X หาภาพแทน: ‘I’d love to face him’ – Luis Enrique welcomes Mourinho meet
+  ฝากระบบ X หาภาพแทน: ‘Excuses or Results’ — Luis Enrique fires at Mourinho for at
+  ฝากระบบ X หาภาพแทน: Luis Enrique launches surprise attack on Mourinho: ‘It’s bec
+  ฝากระบบ X หาภาพแทน: From Mourinho's executioner to his pupil: inconsistent Vinic
+  ฝากระบบ X หาภาพแทน: ไม่ควร!! เอ็นดริค ส่อหมดอนาคตกับ มาดริด หลังพูดเรื่องย้ายทีม
+  ฝากระบบ X หาภาพแทน: ลิเวอร์พูล สู้มั้ย เรอัลมาดริด ตั้งค่าตัว เอ็นดริค แล้ว ขายข
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+
+[1] TEAMtalk: Arsenal weigh up NEW Vinicius Junior move in January – top source
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ✓ โพสต์แล้ว id=498481313357999_122214112046769030
+
+[2] Mirror: Transfer news LIVE: Arsenal reignite Vinicius move, Toney to Man Utd, Liverpool plot Camara bid
+  ถอดชื่อไทยใหม่ 7 ชื่อ
+Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-flash-latest 429: daily reset; no repeated request during wait
+  ข้าม: editorial recovery gate (duplicate)
+
+[3] Mirror: Arsenal ready to target Vinicius Jr again with Real Madrid open to January transfer
+  ข้าม: editorial recovery gate (duplicate)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=16, gemini-3.5-flash-lite 503=2, gemini-flash-latest 429=1, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=4, gemini-flash-lite-latest 503=1

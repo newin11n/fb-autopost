@@ -1,42 +1,30 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 41/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
-  9/10 El Real Madrid blinda a 'The Special One': "Hay Mourinho para rato"
+  AI score cache: 58/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
   9/10 Y Yan Diomande no falló a Mourinho
   9/10 José Mourinho and Real Madrid's 2027 trophy ambitions
   9/10 Mourinho's 7-man list has emerged! A 3-word bombshell comment for Arda
   9/10 Vinicius Jr snubs Mourinho in awkward praise for Carlo Ancelotti
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ตัดก่อนเขียน (ซ้ำ): "Vinicius puede llevar al Arsenal al siguiente nivel, ganar  → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Arsenal could revive Vinicius Jr transfer in January and sig → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): El Arsenal estaría pensando en Vinicius ¡para enero! → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Arsenal may reignite Vinicius Jr interest in January → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid reach decision on selling Militao to Man Utd in  → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
-  ตัดก่อนเขียน (ซ้ำ): Arsenal's newfound Vinicius Junior interest fixes a huge Rea → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Arsenal ready to target Vinicius Jr again with Real Madrid o → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Arsenal considering move for Vinicius this winter -report → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Matteo Moretto: "La Fiorentina contactará con el Real Madrid → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
-  คัดข่าวซ้ำออกก่อนเขียน 14 ข่าว
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.52)
-  ฝากระบบ X หาภาพแทน: José Mourinho and Real Madrid's 2027 trophy ambitions
+  9/10 José Mourinho introduces new demands for Kylian Mbappé and Vinícius Jú
+  ตัดก่อนเขียน (ซ้ำ): Así está la situación de Mastantuono con la Fiorentina y el  → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
+  คัดข่าวซ้ำออกก่อนเขียน 15 ข่าว
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.62)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.52)
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 2)
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Bernabéu Digital: El Real Madrid blinda a 'The Special One': "Hay Mourinho para rato"
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1207089978326431
-  ✓ โพสต์แล้ว id=498481313357999_122214135962769030
-
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-Gemini waiting: 31 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3, gemini-3.5-flash-lite 503=2, gemini-flash-lite-latest 200=4, gemini-flash-lite-latest 503=1
+[1] Bernabéu Digital: El Real Madrid compite con Xabi Alonso por la nueva joya de París
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=2209516303105005
+  ✓ โพสต์แล้ว id=498481313357999_122214140198769030
+Gemini waiting: 17 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=7

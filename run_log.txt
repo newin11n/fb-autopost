@@ -1,43 +1,42 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 4 unchanged sources skipped
-  AI score cache: 12/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 41/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
   9/10 El Real Madrid blinda a 'The Special One': "Hay Mourinho para rato"
+  9/10 Y Yan Diomande no falló a Mourinho
+  9/10 José Mourinho and Real Madrid's 2027 trophy ambitions
   9/10 Mourinho's 7-man list has emerged! A 3-word bombshell comment for Arda
   9/10 Vinicius Jr snubs Mourinho in awkward praise for Carlo Ancelotti
-  9/10 José Mourinho introduces new demands for Kylian Mbappé and Vinícius Jú
-  9/10 Mourinho sets individual targets for Real Madrid’s key players to rais
-  ตัดก่อนเขียน (ซ้ำ): Arsenal back in for Vinicius Jr - Friday's gossip → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Manchester United need Eder Militao more than Eder Militao n → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
-  ตัดก่อนเขียน (ซ้ำ): El madridismo elige a Valverde como el futbolista más destac → ⚪ รางวัลส่งท้ายปีของกัปตัน! เฟเดริโก้ บัลเบร์เด้ ค
-  ตัดก่อนเขียน (ซ้ำ): El madridismo recibe el mensaje de Navidad de Florentino Pér → ⚪️ ขอให้ปี 2027 เต็มไปด้วยสุขภาพ ความสุข และความสำ
-  ตัดก่อนเขียน (ซ้ำ): Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches S → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
-  ตัดก่อนเขียน (ซ้ำ): Di Marzio: la cesión de Mastantuono en la Fiorentina podría  → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
-  ตัดก่อนเขียน (ซ้ำ): Y Yan Diomande no falló a Mourinho → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
-  ตัดก่อนเขียน (ซ้ำ): Huijsen opta a un nuevo reconocimiento tras su buen rendimie → ⚪ ดีน เฮาเซ่น มีชื่อลุ้นนักเตะยอดเยี่ยม U23 ลาลีกา
-  ตัดก่อนเขียน (ซ้ำ): How Mourinho convinced Yan Diomande to join Real Madrid → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid: Yan Diomandé, José Mourinho made a 5 a.m. call → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
-  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดก่อนเขียน (ซ้ำ): "Vinicius puede llevar al Arsenal al siguiente nivel, ganar  → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal could revive Vinicius Jr transfer in January and sig → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): El Arsenal estaría pensando en Vinicius ¡para enero! → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal may reignite Vinicius Jr interest in January → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid reach decision on selling Militao to Man Utd in  → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
+  ตัดก่อนเขียน (ซ้ำ): Arsenal's newfound Vinicius Junior interest fixes a huge Rea → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal ready to target Vinicius Jr again with Real Madrid o → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal considering move for Vinicius this winter -report → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Matteo Moretto: "La Fiorentina contactará con el Real Madrid → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
+  คัดข่าวซ้ำออกก่อนเขียน 14 ข่าว
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.34-0.52)
-  ฝากระบบ X หาภาพแทน: Mourinho's 7-man list has emerged! A 3-word bombshell commen
-  ฝากระบบ X หาภาพแทน: José Mourinho introduces new demands for Kylian Mbappé and V
-  ฝากระบบ X หาภาพแทน: Mourinho sets individual targets for Real Madrid’s key playe
-  ฝากระบบ X หาภาพแทน: From Mourinho's executioner to his pupil: inconsistent Vinic
-ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: José Mourinho and Real Madrid's 2027 trophy ambitions
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.62)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.52)
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 2)
 
 [1] Bernabéu Digital: El Real Madrid blinda a 'The Special One': "Hay Mourinho para rato"
-  ถอดชื่อไทยใหม่ 1 ชื่อ
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text — พบตัวหนังสือจางๆ (Emirates) ซ้อนอยู่ด้านหลังพาดหัวข่าว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-Gemini waiting: 10 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=7, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=1
+  ✓ ลงสตอรี่แล้ว id=1207089978326431
+  ✓ โพสต์แล้ว id=498481313357999_122214135962769030
+
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+Gemini waiting: 31 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3, gemini-3.5-flash-lite 503=2, gemini-flash-lite-latest 200=4, gemini-flash-lite-latest 503=1

@@ -1,38 +1,100 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ดีเอสไอรวบ กัน จอมพลัง-พวก แจ้ง 3 ข้อหา คุมตัวเข้าเค้นสอบเครียด จ่อฝาก
+  9/10 เดลินิวส์ 25 ธ.ค. คุมสอบ ‘กันจอมพลัง’ ฟันอ่วม 3 ข้อหา โอด!รางวัลการช่ว
+  9/10 แกะรอยเส้นเงินมืด! แฉเส้นเงินเว็บพนันโยง “กัน-จิมมี่” หลายล้าน | 24 ธ.
+  9/10 [FULL EP.] ไทยรัฐนิวส์โชว์ | 24 ธ.ค. 69 | แถลง 3 หน่วยงานผนึกกำลังจับ 
+  9/10 จบกัน! เผยเส้นเงิน “พิมพิมล” โผล่ซื้อคริปโต 1 ล้าน “กรรชัย” ย้อนถาม “ก
+  ตัดก่อนเขียน (ซ้ำ): กกต.ยื่นฟ้อง 77 คน ลุ้นศาลถก 28 ธ.ค.-คำร้องคดีฮั้วสว. ’26วุฒ → กกต. ส่งสำนวนคดีฮั้ว สว. 77 รายถึงศาลแล้ว จับตา 28
+  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.963, 0.163], 'main_face_x': [0.371, 0.671], 'head_cut': False, 'collage': False, 'people_x': [0.021, 0.999], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 7}) ดีเอสไอรวบ กัน จอมพลัง-พวก แจ้ง 3 ข้อหา คุมตัวเข้า
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: เดลินิวส์ 25 ธ.ค. คุมสอบ ‘กันจอมพลัง’ ฟันอ่วม 3 ข้อหา โอด!รา
+  ฝากระบบ X หาภาพแทน: แกะรอยเส้นเงินมืด! แฉเส้นเงินเว็บพนันโยง “กัน-จิมมี่” หลายล้
+  ฝากระบบ X หาภาพแทน: [FULL EP.] ไทยรัฐนิวส์โชว์ | 24 ธ.ค. 69 | แถลง 3 หน่วยงานผนึ
+  ฝากระบบ X หาภาพแทน: จบกัน! เผยเส้นเงิน “พิมพิมล” โผล่ซื้อคริปโต 1 ล้าน “กรรชัย” 
+  ฝากระบบ X หาภาพแทน: ‘ภัยไซเบอร์’ถล่มแบงก์ทั่วโลก ธปท.สั่งด่วนยกระดับป้องกัน- จัด
+  ฝากระบบ X หาภาพแทน: “ศุภณัฐ” ซัดพรรคไม่มีผลประโยชน์ผูกมัดคน จี้ผู้แทนไร้ความซื่อ
+  ฝากระบบ X หาภาพแทน: นายกฯ ประชุมบอร์ด ป.ป.ส. ติดตามผลแก้ไขปัญหายาเสพติด ปี 2569 
+  ข้ามภาพ (ภาพไม่สวย/ไม่ชัด: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.67], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คลอด พ.ร.บ.ธรรมนูญศาลทหาร ฉบับที่ 9 ปลดล็อก ‘ผู้เส
+  ข้ามภาพ (ภาพไม่สวย/ไม่ชัด: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.34, 0.65], 'face_bottom': 0.42, 'bottom_clear': True, 'score': 8}) คลอด พ.ร.บ.ธรรมนูญศาลทหาร ฉบับที่ 9 ปลดล็อก ‘ผู้เส
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: คลอด พ.ร.บ.ธรรมนูญศาลทหาร ฉบับที่ 9 ปลดล็อก ‘ผู้เสียหาย’ ฟ้อ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.963, 0.169], 'main_face_x': [0.536, 0.655], 'head_cut': False, 'collage': True, 'people_x': [0.347, 0.999], 'face_bottom': 0.74, 'bottom_clear': False, 'score': 4}) ม.หอค้า เปิดผลสำรวจ สะพัด 1.17 แสนล้าน เคาต์ดาวน์ใ
+  ฝากระบบ X หาภาพแทน: ม.หอค้า เปิดผลสำรวจ สะพัด 1.17 แสนล้าน เคาต์ดาวน์ใช้จ่ายสูงส
+  ฝากระบบ X หาภาพแทน: กลต.ดันบจ.คุมเข้ม ‘ภัยไซเบอร์’ สั่งเปิดเผยความเสี่ยง ‘56-1 O
+  ฝากระบบ X หาภาพแทน: สั่ง “วัชรี วรรณศรี” หยุดปฏิบัติหน้าที่ ผอ.องการส่งเสริมกิจก
+  ฝากระบบ X หาภาพแทน: “อนุทิน”ฟื้นสัมพันธ์เขมร ความระแวงบังเกิดทันที!!
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] มติชน: ดีเอสไอรวบ กัน จอมพลัง-พวก แจ้ง 3 ข้อหา คุมตัวเข้าเค้นสอบเครียด จ่อฝากขัง-คัดค้านประกัน
+  (ถอดชื่อไทยไม่ได้: Expecting ':' delimiter: line 3 column 1 (char 13))
+  ✓ ลงสตอรี่แล้ว id=1512269814325012
+  ✓ โพสต์แล้ว id=533904023765526_1032713006573804
+
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 6
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 16/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 35/60 ข่าว (เกณฑ์ 6/10)
-  9/10 José Mourinho and Real Madrid's 2027 trophy ambitions
+  AI score cache: 40/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 6/10)
   9/10 José Mourinho sends defiant message to Real Madrid fans ahead of 2027
-  9/10 How Mourinho convinced Yan Diomande to join Real Madrid
   8/10 Mourinho's 7-man list has emerged! A 3-word bombshell comment for Arda
   8/10 Vinicius Jr snubs Mourinho in awkward praise for Carlo Ancelotti
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho sends defiant message to Real Madrid fans ahea → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): Manchester United need Eder Militao more than Eder Militao n → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
-  ตัดก่อนเขียน (ซ้ำ): Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches S → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
-  ตัดก่อนเขียน (ซ้ำ): Arsenal back in for Vinicius Jr - Friday's gossip → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid may have finally found the perfect Thibaut Court → ⚪ มาดริดจับตา คริสตอส มันดาส นายด่านลาซิโอวัย 25 ป
-  ตัดก่อนเขียน (ซ้ำ): Di Marzio: la cesión de Mastantuono en la Fiorentina podría  → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
-  ตัดก่อนเขียน (ซ้ำ): Arsenal ready to target Vinicius Jr again with Real Madrid o → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.55)
+  8/10 José Mourinho introduces new demands for Kylian Mbappé and Vinícius Jú
+  8/10 Mourinho sets individual targets for Real Madrid’s key players to rais
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid reach decision on selling Militao to Man Utd in  → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
+  ตัดก่อนเขียน (ซ้ำ): "Vinicius puede llevar al Arsenal al siguiente nivel, ganar  → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal could revive Vinicius Jr transfer in January and sig → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): El Arsenal estaría pensando en Vinicius ¡para enero! → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal may reignite Vinicius Jr interest in January → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  คัดข่าวซ้ำออกก่อนเขียน 11 ข่าว
+  ฝากระบบ X หาภาพแทน: Vinicius Jr snubs Mourinho in awkward praise for Carlo Ancel
+  ฝากระบบ X หาภาพแทน: Real Madrid set to open contract talks with Rodrygo – Romano
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.44-0.62)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.53)
   ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.56-0.78)
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 3)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.43-0.63)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.58)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.01, 0.14, 0.28], 'main_face_x': [0.23, 0.49], 'head_cut': False, 'collage': False, 'people_x': [0.5, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) Olise y Haaland, el doble golpe que prepara el Rea
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: Olise y Haaland, el doble golpe que prepara el Real Madrid: 
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.38-0.62)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.68)
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 3 (สำรอง 3)
 
-[1] Bernabéu Digital: El Real Madrid pagará más de un millón de euros por JJ Gabriel para evitar problemas con el United
-  ✓ ลงสตอรี่แล้ว id=1713513940172230
-  ✓ โพสต์แล้ว id=498481313357999_122214143516769030
+[1] Bernabéu Digital: Endrick intentará retomar su salida en el mercado invernal: Mourinho no cambia de planes
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (text_wrong — คำว่า 'ปิด ตาย' มีการเว้นวรรคผิดปกติ (ควรเป็น 'ปิดตาย')) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-Gemini waiting: 10 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10
+[2] Bernabéu Digital: La marcha de Vinicius al PSG es factible: Francia ya confirma interés
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1706083014435845
+  ✓ โพสต์แล้ว id=498481313357999_122214147986769030
+
+[3] Bernabéu Digital: Los tiempos serán claves en la operación del Real Madrid por Olise
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (stale)
+
+[4] Bernabéu Digital: El Real Madrid está totalmente tranquilo con el 'caso Nico Paz'
+  ตั้งเวลาโพสต์ 06:31
+  ✓ ลงสตอรี่แล้ว id=2303580200288572
+  ✓ โพสต์แล้ว id=122214148508769030
+
+[5] Bernabéu Digital: La alternativa a Vinicius si sale es el objetivo del PSG: Kenan Yildiz
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ข้าม: editorial recovery gate (duplicate)
+
+[6] Mundo Deportivo: "Olise fichará por el Real Madrid"
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 06:53
+  ✓ ลงสตอรี่แล้ว id=1351137650462159
+  ✓ โพสต์แล้ว id=122214148832769030
+Gemini waiting: 112 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=46

@@ -3,75 +3,61 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 6/10)
-  9/10 DSI ไม่ให้ประกัน “กัน จอมพลัง” พร้อมพวก 3 ราย ชี้คดีโทษสูง ให้ยื่นขอต่
-  9/10 ศาลฎีกา นัดฟังคำสั่งรับฟ้องคดี ‘ฮั้ว สว.’ 77 ราย หรือไม่ 28 ธ.ค.นี้
-  9/10 26 สว.ระทึก! ลุ้นศาลฎีกา รับฟ้องหรือไม่ คดีฮั้วสว. 28 ธ.ค.นี้ ต้องหยุด
-  9/10 DSI จ่อค้านประกันตัว ‘กัน จอมพลัง’ และพวก เหตุหมายจับศาลมีอัตราโทษสูง
-  9/10 จับตา กกต. ฟ้องคดีโกง สว. วันนี้! ‘พริษฐ์’ จี้ตอบ 4 คำถามสำคัญ
-  ฝากระบบ X หาภาพแทน: DSI ไม่ให้ประกัน “กัน จอมพลัง” พร้อมพวก 3 ราย ชี้คดีโทษสูง ใ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.89, 0.08, 0.96, 0.18], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลฎีกา นัดฟังคำสั่งรับฟ้องคดี ‘ฮั้ว สว.’ 77 ราย ห
-  ฝากระบบ X หาภาพแทน: ศาลฎีกา นัดฟังคำสั่งรับฟ้องคดี ‘ฮั้ว สว.’ 77 ราย หรือไม่ 28 
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: DSI จ่อค้านประกันตัว ‘กัน จอมพลัง’ และพวก เหตุหมายจับศาลมีอั
-  ฝากระบบ X หาภาพแทน: จับตา กกต. ฟ้องคดีโกง สว. วันนี้! ‘พริษฐ์’ จี้ตอบ 4 คำถามสำค
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.985, 0.412], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.419, 0.983], 'face_bottom': 0.358, 'bottom_clear': True, 'score': 6}) 26 ส.ว. ระทึก! ศาลฎีกา ถกรับฟ้องคดีฮั้ว 28 ธ.ค.นี้
-  ฝากระบบ X หาภาพแทน: 26 ส.ว. ระทึก! ศาลฎีกา ถกรับฟ้องคดีฮั้ว 28 ธ.ค.นี้ หลังกกต.ส
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) 28 ธ.ค.ระทึก! ศาลฎีกานัดฟังคำสั่งว่าคดีฮั้ว
-  ฝากระบบ X หาภาพแทน: 28 ธ.ค.ระทึก! ศาลฎีกานัดฟังคำสั่งว่าคดีฮั้ว
-  ฝากระบบ X หาภาพแทน: เปิดไทม์ไลน์คดี 'กัน จอมพลัง' จากโดนขุดปมเงินบริจาค จนถึง DS
-  ฝากระบบ X หาภาพแทน: POLITICS: ขนสำนวนคดีฮั้ว สว.กว่า 1 แสนแผ่น ขึ้นรถกระบะ 2 คัน
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.14, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 9}) เพจดังเกาะติดชายแดนไทย-กัมพูชา ข้องใจท่าที ‘อนุทิน
-  ฝากระบบ X หาภาพแทน: เพจดังเกาะติดชายแดนไทย-กัมพูชา ข้องใจท่าที ‘อนุทิน’ พูดอ้อมค
-  ฝากระบบ X หาภาพแทน: 'ภคมน' ซัดนายกฯตัดตอนคดีโกงสอบ 'ธีรุตม์' รับบาป อีก 3 บิ๊กเน
-  ฝากระบบ X หาภาพแทน: กันจอมพลังโชว์ถูกสวมกุญแจมือ! ตะโกนลั่น “รางวัลของการช่วยเหล
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ฝากระบบ X หาภาพแทน: ‘สนธิ’ เปรียบนายกฯ เปิดอุปมาแรง! พูดสวยหรูบนธรรมาสน์ แต่เบื้
-  ฝากระบบ X หาภาพแทน: ศาลสั่งจำคุกคนละ 2 ปี “อั๋ว-มายด์-บอล” คดี ม.112
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.052, 0.984, 0.138], 'main_face_x': [0.514, 0.999], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.511, 'bottom_clear': True, 'score': 6}) ไขข้อสงสัย “กุญแจมือบานพับสีดำ” ล็อกข้อมือกัน จอมพ
-  ฝากระบบ X หาภาพแทน: ไขข้อสงสัย “กุญแจมือบานพับสีดำ” ล็อกข้อมือกัน จอมพลัง ต่างจา
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.98], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 9}) นายกฯ ลั่นสถานการณ์ชายแดนภาคใต้ต้องไม่ประมาท!
-  ฝากระบบ X หาภาพแทน: นายกฯ ลั่นสถานการณ์ชายแดนภาคใต้ต้องไม่ประมาท!
-  ฝากระบบ X หาภาพแทน: หุ้นค้าปลีกจ่อรับอานิสงส์ ลุ้นรัฐฯ ออกมาตรการกระตุ้น ลดหย่อน
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.34, 0.896, 0.925], 'main_face_x': [0.203, 0.432], 'head_cut': False, 'collage': True, 'people_x': [0.165, 0.892], 'face_bottom': 0.324, 'bottom_clear': True, 'score': 7}) ทนายแก้ว คลายข้อสงสัย ทำไมตำรวจจับ กัน จอมพลัง ตอน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.39, 0.02, 0.6, 0.07], 'main_face_x': [0.39, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 6}) ทนายแก้ว คลายข้อสงสัย ทำไมตำรวจจับ กัน จอมพลัง ตอน
-  ฝากระบบ X หาภาพแทน: ทนายแก้ว คลายข้อสงสัย ทำไมตำรวจจับ กัน จอมพลัง ตอนกลางคืน มี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [[0.825, 0.046, 0.957, 0.169]], 'main_face_x': [0.413, 0.597], 'head_cut': False, 'collage': False, 'people_x': [0.328, 0.767], 'face_bottom': 0.364, 'bottom_clear': True, 'score': 8}) ศิโรจน์ เผยยังไม่ยุติ จนท.สภาเอี่ยวสัมมนาทิพย์ หลั
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.912, 0.103], 'main_face_x': [0.648, 0.852], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.994, 'bottom_clear': False, 'score': 6}) ศิโรจน์ เผยยังไม่ยุติ จนท.สภาเอี่ยวสัมมนาทิพย์ หลั
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.97, 0.08], 'main_face_x': [0.39, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.93], 'face_bottom': 0.61, 'bottom_clear': True, 'score': 6}) ศิโรจน์ เผยยังไม่ยุติ จนท.สภาเอี่ยวสัมมนาทิพย์ หลั
+คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ‘สุชาติ’ สั่งกรมควบคุมมลพิษประสานศุลกากร เร่งตรวจตู้สินค้าต้องสงสัย 11
+  9/10 เปิดแผนภาษีใหม่ คลังเล็งขึ้น VAT 10% ประชาชน-ธุรกิจรับมือ
+  9/10 BREAKING: ศาลรัฐธรรมนูญมติเอกฉันท์ 7 ต่อ 0 ชี้กฎหมาย กสทช. 3 มาตรา ไม่
+  9/10 เปิดเงื่อนไขใหม่ Solar ภาคประชาชน! รัฐช่วยจ่ายไม่เกิน 75,000 บาท/ราย ด
+  9/10 อนุทิน ยันแก้บัตรทอง ไม่มีร่วมจ่าย ฟุ้งคุมสธ. 4 ปี เงินสะสมเหลือเฟือ ส
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.046, 0.985, 0.988], 'main_face_x': [0.264, 0.493], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.99], 'face_bottom': 0.655, 'bottom_clear': False, 'score': 7}) ‘สุชาติ’ สั่งกรมควบคุมมลพิษประสานศุลกากร เร่งตรวจต
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: เปิดแผนภาษีใหม่ คลังเล็งขึ้น VAT 10% ประชาชน-ธุรกิจรับมือ
+  ฝากระบบ X หาภาพแทน: BREAKING: ศาลรัฐธรรมนูญมติเอกฉันท์ 7 ต่อ 0 ชี้กฎหมาย กสทช. 3
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.18, 0.14], 'main_face_x': [0.36, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.84], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 7}) เปิดเงื่อนไขใหม่ Solar ภาคประชาชน! รัฐช่วยจ่ายไม่เ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.91], 'face_bottom': 0.69, 'bottom_clear': False, 'score': 3}) เปิดเงื่อนไขใหม่ Solar ภาคประชาชน! รัฐช่วยจ่ายไม่เ
+  ฝากระบบ X หาภาพแทน: เปิดเงื่อนไขใหม่ Solar ภาคประชาชน! รัฐช่วยจ่ายไม่เกิน 75,000
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.99, 0.16], 'main_face_x': [0.35, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.05, 1.0], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) อนุทิน ยันแก้บัตรทอง ไม่มีร่วมจ่าย ฟุ้งคุมสธ. 4 ปี
+  ฝากระบบ X หาภาพแทน: อนุทิน ยันแก้บัตรทอง ไม่มีร่วมจ่าย ฟุ้งคุมสธ. 4 ปี เงินสะสมเ
+  ฝากระบบ X หาภาพแทน: ศาลรัฐธรรมนูญมติเอกฉันท์ 7 ต่อ 0 ชี้กฎหมาย กสทช. 3 มาตรา ไม่
+  ฝากระบบ X หาภาพแทน: เสียงต้าน 55% คว่ำร่างแก้ กม.บัตรทอง แฉปมจ่ายซ้ำซ้อน-2 มาตรฐ
+  ฝากระบบ X หาภาพแทน: จับตาศาล รธน.นัดลงมติวันนี้ชี้ขาดปม "หมอสรณ" โต้แย้งกฎหมาย ก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.89, 0.16], 'main_face_x': [0.34, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.14, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 9}) ‘อนุทิน’ ลั่นไม่เปิดด่านไทย-เขมร ดับกระแสโยนหินถาม
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.99, 0.16], 'main_face_x': [0.48, 0.83], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 6}) ‘อนุทิน’ ลั่นไม่เปิดด่านไทย-เขมร ดับกระแสโยนหินถาม
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.89, 0.05, 0.99, 0.14], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.94], 'face_bottom': 0.61, 'bottom_clear': True, 'score': 3}) ‘อนุทิน’ ลั่นไม่เปิดด่านไทย-เขมร ดับกระแสโยนหินถาม
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
   ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 4 (สำรอง 0)
-
-[1] ข่าวสด: 26 สว.ระทึก! ลุ้นศาลฎีกา รับฟ้องหรือไม่ คดีฮั้วสว. 28 ธ.ค.นี้ ต้องหยุดทำหน้าที่ทันที
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.422, 73, 0.578, 160], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลรัฐธรรมนูญมติเอกฉันท์ 7 ต่อ 0 ชี้กฎหมาย กสทช. 3
+  ฝากระบบ X หาภาพแทน: ศาลรัฐธรรมนูญมติเอกฉันท์ 7 ต่อ 0 ชี้กฎหมาย กสทช. 3 มาตรา ไม่
+  ฝากระบบ X หาภาพแทน: ระทึก 26 สว.! "ศาลฎีกา" นัดฟังคำสั่งรับฟ้องคดี "ฮั้ว สว." 77
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.89, 0.04, 0.97, 0.09], 'main_face_x': [0.33, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.93], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 9}) อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ย
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.043, 0.871, 0.082], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.993], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 4}) อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ย
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.97, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.95], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 6}) อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ย
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.875, 0.044, 0.99, 0.091], 'main_face_x': [0.37, 0.601], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.528, 'bottom_clear': False, 'score': 6}) อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ย
 Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
 Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.038, 0.985, 0.165], 'main_face_x': [0.372, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.222, 0.812], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 6}) อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ย
 Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
 Gemini gemini-flash-lite-latest 429: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ยวค้ามนุษย์
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] เดลินิวส์: ‘สุชาติ’ สั่งกรมควบคุมมลพิษประสานศุลกากร เร่งตรวจตู้สินค้าต้องสงสัย 114 ตู้จากสหรัฐฯ
 [!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
-[2] THE STANDARD: ตำรวจไซเบอร์เผยผลสืบสวนเบื้องต้น พบเส้นเงินเว็บพนัน USABET เชื่อมโยง ‘กัน จอมพลัง’ ลักษณะเครือข่ายเดียวกัน
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[3] THE STANDARD: จุลพันธ์ปัดกระแสข่าวปรับ ครม. ลั่นเป็นไปไม่ได้ที่หัวหน้าพรรคไม่รู้ มั่นใจผลงานรัฐมนตรีเพื่อไทย ติดตามการบ้านไม่ปล่อยฟรี
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[4] ข่าวสด: ศิโรจน์ เผยยังไม่ยุติ จนท.สภาเอี่ยวสัมมนาทิพย์ หลังป.ป.ช.ชี้มูล อดีตสส.บุญญาพร
+[2] ข่าวสด: ‘อนุทิน’ ลั่นไม่เปิดด่านไทย-เขมร ดับกระแสโยนหินถามทาง ชี้ต้องเคลียร์ปักปันเขตแดน-ฟื้นสัมพันธ์การทูตก่อน
 [!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~24 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 [!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=16, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 429=1
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=15, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 200=1, gemini-flash-lite-latest 429=1

@@ -1599,6 +1599,18 @@ def post_story(page_id, token, card):
                                   data={"photo_id": up["id"], "access_token": token}, timeout=60))
 
 
+def share_to_story(page, page_id, token, card):
+    """ลงสตอรี่หลังโพสต์สำเร็จ ถ้าพลาดไม่กระทบโพสต์หลัก"""
+    if not page.get("share_story", True):
+        return
+    try:
+        st = post_story(page_id, token, card)
+        print(f"  ✓ ลงสตอรี่แล้ว id={st.get('post_id') or st.get('id')}")
+    except Exception as e:
+        msg = str(e).replace(token, "***") if token else str(e)
+        print(f"  (ลงสตอรี่ไม่สำเร็จ: {msg[:150]})")
+
+
 def post_link(page_id, token, message, link):
     r = requests.post(f"{GRAPH}/{page_id}/feed",
                       data={"message": message, "link": link, "access_token": token}, timeout=60)
@@ -2110,12 +2122,7 @@ def main():
                     res = post_photo(page_id, token, message, card, when)
                     if when:
                         print(f"  ตั้งเวลาโพสต์ {datetime.fromtimestamp(when, BKK):%H:%M}")
-                    if page.get("share_story", True):
-                        try:
-                            st = post_story(page_id, token, card)
-                            print(f"  ✓ ลงสตอรี่แล้ว id={st.get('post_id') or st.get('id')}")
-                        except Exception as e:
-                            print(f"  (ลงสตอรี่ไม่สำเร็จ: {str(e)[:150]})")
+                    share_to_story(page, page_id, token, card)
                 else:
                     res = post_link(page_id, token, message, item["link"])
                 print(f"  ✓ โพสต์แล้ว id={res.get('post_id') or res.get('id')}")

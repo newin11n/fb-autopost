@@ -859,7 +859,7 @@ def main():
         return
 
     import yaml
-    from autopost import load_tokens, post_photo, OUTPUT_DIR
+    from autopost import load_tokens, post_photo, share_to_story, OUTPUT_DIR
 
     if "--squad" in args:   # สำหรับงานบนเครื่อง: รายชื่อนักเตะมาดริดของนัด + ชื่อไฟล์ภาพที่ต้องวาง
         eid = args[args.index("--squad") + 1] if len(args) > args.index("--squad") + 1 else (current_match() or [None])[0]
@@ -984,6 +984,8 @@ def main():
                 continue
         done.append(key)
         save_state(state)
+        if not dry:
+            share_to_story(page, PAGE_ID, token, card)
 
     if not test:
         save_state(state)

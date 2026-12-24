@@ -8,6 +8,7 @@ import quota_guard as q
 class Response:
     status_code=429
     headers={}
+    text=""
     def json(self):
         return {"error":{"details":[{"violations":[{"quotaId":"GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]}]}}
 
@@ -77,5 +78,53 @@ class CacheTests(unittest.TestCase):
     def test_expired(self):
         q.put("expired",1,ttl=-1)
         self.assertIsNone(q.get("expired"))
+
+class Reply:
+    def __init__(self,code,text="ok"): self.status_code=code;self.text=text;self.headers={}
+    def json(self): return {"candidates":[{"content":{"parts":[{"text":self.text}]}}]} if self.status_code==200 else {"error":{"details":[]}}
+
+class WaitTests(unittest.TestCase):
+    CFG={"gemini_model":"m1","gemini_fallback_models":["m2"]}
+    def setUp(self):
+        self.tmp=tempfile.TemporaryDirectory();self.now=[1e9];self.slept=[]
+        def sleep(s): self.slept.append(s);self.now[0]+=s
+        self.ps=[patch.object(q,"PATH",Path(self.tmp.name)/"c.json"),patch.object(q.time,"time",lambda:self.now[0]),
+                 patch.object(q.time,"sleep",sleep),patch.dict(os.environ,{"GEMINI_API_KEY":"test"})]
+        for p in self.ps: p.start()
+        q._data={};q._cooldowns={};q._busy.clear();q._last_call.clear();q._wait_left=0;q._wait_deadline=0;q._waited=0
+    def tearDown(self):
+        for p in reversed(self.ps): p.stop()
+        q._cooldowns={};q._busy.clear();q._last_call.clear();q._wait_left=0;q._waited=0;self.tmp.cleanup()
+    def ask(self,replies):
+        with patch.object(a.requests,"post",side_effect=replies) as h:
+            try: return a.ai_gemini("p",self.CFG,raw=True),h.call_count
+            except RuntimeError as e: return e,h.call_count
+    def test_busy_models_are_waited_out(self):
+        q.allow_waiting(420,840)
+        out,n=self.ask([Reply(503),Reply(503),Reply(200)])
+        self.assertEqual((out,n),("ok",3)); self.assertTrue(30<=sum(self.slept)<=40)
+    def test_no_waiting_by_default(self):
+        out,n=self.ask([Reply(503),Reply(503)])
+        self.assertIsInstance(out,RuntimeError);self.assertEqual((n,self.slept),(2,[]))
+    def test_daily_quota_is_not_waited_for(self):
+        q.allow_waiting(420,840)
+        out,n=self.ask([Response(),Response()])
+        self.assertIsInstance(out,RuntimeError);self.assertEqual((n,self.slept),(2,[]))
+    def test_total_wait_is_capped(self):
+        q.allow_waiting(420,840)
+        for _ in range(30): self.ask([Reply(503)]*50)
+        self.assertLessEqual(sum(self.slept),420)
+    def test_no_wait_after_deadline(self):
+        q.allow_waiting(420,840);self.now[0]+=841
+        out,n=self.ask([Reply(503),Reply(503)])
+        self.assertIsInstance(out,RuntimeError);self.assertEqual(self.slept,[])
+    def test_calls_are_spaced(self):
+        q.allow_waiting(420,840)
+        for _ in range(3): self.ask([Reply(200)])
+        self.assertAlmostEqual(sum(self.slept),2*q.MIN_GAP,places=3)
+    def test_timeout_rests_only_that_model(self):
+        q.allow_waiting(420,840)
+        self.assertEqual(self.ask([a.requests.Timeout(),Reply(200)]),("ok",2))
+        self.assertTrue(q.blocked("m1"));self.assertIsNone(q.blocked("m2"))
 
 if __name__=="__main__":unittest.main()

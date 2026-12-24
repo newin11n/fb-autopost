@@ -382,16 +382,27 @@ def gemini_request(model, **kwargs):
     status = qg.blocked(model)
     if status:
         raise requests.RequestException(f"Gemini {model} {status}: cooldown")
+    qg.pace(model)
     try:
         response = requests.post(
             f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
             headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()}, **kwargs)
-    except requests.RequestException:
+    except requests.RequestException as e:
         qg.record(model,"network")
+        qg.network_error(model, isinstance(e, requests.Timeout))
         raise
     qg.record(model,str(response.status_code))
     qg.block_model(model, response)
     return response
+
+
+def model_rounds(models, rounds=4):
+    """ลองทุกโมเดล ถ้าติดหมดเพราะคนใช้เยอะชั่วคราว ให้รอแล้วลองใหม่ ไม่ทิ้งข่าว
+    (โควตาทั้งวันหมด = ไม่รอ)"""
+    for n in range(rounds):
+        yield from models
+        if n == rounds - 1 or not qg.wait_ready(models):
+            return
 
 
 def vision_json(model, buf, prompt, cache_key, required):
@@ -444,7 +455,7 @@ def card_qc(card_bytes, page_cfg, headline=""):
  "note": "อธิบายสั้นๆ ถ้าเจอปัญหา"}}
 พาดหัวที่ควรเป็น (ช่องว่าง/การขึ้นบรรทัดต่างกันได้): """ + (headline or "(ไม่ระบุ — ข้ามการเทียบ text_wrong)")
     models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
-    for model in models:
+    for model in model_rounds(models):
         try:
             v = vision_json(model, buf, prompt, qg.key("card-v1", models, prompt, qg.hashlib.sha256(card_bytes).hexdigest()),
                 ["ghost_text", "other_logo", "face_covered", "head_cut", "foreign_text", "weak", "text_wrong", "text_overlap"])
@@ -497,7 +508,7 @@ def photo_looks_good(im, item, page_cfg):
     photo_key = qg.key("photo-v1", models, prompt, im.size, qg.hashlib.sha256(im.tobytes()).hexdigest())
     if qg.get(photo_key) is not None:
         PHOTO_AI_CALLS -= 1
-    for model in models:
+    for model in model_rounds(models):
         try:
             v = vision_json(model, buf, prompt, photo_key,
                 ["relevant", "photo", "text_overlay", "text_bottom", "watermark", "head_cut", "collage", "bottom_clear"])
@@ -823,7 +834,7 @@ def parse_json(text):
 def ai_gemini(prompt, cfg, raw=False):
     models = [cfg.get("gemini_model", "gemini-3.5-flash-lite")] + list(cfg.get("gemini_fallback_models") or [])
     last = ""
-    for model in models:  # ถ้าโมเดลแรกคนใช้เยอะ (503/429) หรือค้าง/ต่อไม่ได้ ลองโมเดลสำรอง
+    for model in model_rounds(models):  # ถ้าโมเดลแรกคนใช้เยอะ (503/429) หรือค้าง/ต่อไม่ได้ ลองโมเดลสำรอง
         try:
             r = gemini_request(model,
                 json={
@@ -1810,6 +1821,7 @@ def page_posts_today(page_id, token):
 
 def main():
     cfg = load_config()
+    qg.allow_waiting(420, run_for=14 * 60)   # รอโมเดลที่ติดชั่วคราวได้รวม 7 นาที และเลิกรอเมื่อรันเกิน 14 นาที (งานถูกตัดที่ 25)
     state = load_state()
     posted = set(state["posted"])
     today = datetime.now(BKK).strftime("%Y-%m-%d")

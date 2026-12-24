@@ -13,11 +13,61 @@ except (OSError,ValueError):
     _data = {}
 _cooldowns = {}
 _requests = Counter()
+_busy = Counter()          # consecutive 503s per model, to back off a little longer each time
+_last_call = {}
+
+# Waiting is off unless the caller turns it on: the hourly news job can afford to wait
+# out a short "model busy" spell, the 5-minute live-match job cannot.
+_wait_left = 0.0
+_wait_deadline = 0.0
+_waited = 0.0
+MAX_ONE_WAIT = 100         # never sit through a longer cooldown than this
+MIN_GAP = 4.2              # seconds between calls to one model (free tier is limited per minute)
 
 def record(model,status):
     _requests[(model,status)] += 1
 
+def allow_waiting(total, run_for):
+    """Allow up to `total` seconds of waiting, and none once `run_for` seconds have passed."""
+    global _wait_left, _wait_deadline
+    _wait_left = float(total)
+    _wait_deadline = time.time() + run_for
+
+def _sleep(seconds):
+    global _wait_left, _waited
+    seconds = max(0.0, seconds)
+    if seconds > _wait_left or time.time() + seconds > _wait_deadline:
+        return False
+    time.sleep(seconds)
+    _wait_left -= seconds
+    _waited += seconds
+    return True
+
+def wait_ready(models):
+    """Every model just failed. Wait for the first one that is only briefly busy.
+    False = nothing worth waiting for (daily quota gone, long cooldown, or no waiting time left)."""
+    now = time.time()
+    waits = []
+    for m in models:
+        if blocked(m) and not daily_blocked(m):
+            waits.append(_cooldowns[m][0] - now)
+    if not waits or min(waits) > MAX_ONE_WAIT:
+        return False
+    return _sleep(min(waits) + 0.5)
+
+def pace(model):
+    gap = _last_call.get(model, 0) + MIN_GAP - time.time()
+    if gap > 0:
+        _sleep(gap)
+    _last_call[model] = time.time()
+
+def network_error(model, timed_out):
+    # A timeout costs 40-90 s of the run, so do not try that model again for a while.
+    _cooldowns[model] = (time.time() + (300 if timed_out else 20), "network")
+
 def report():
+    if _waited:
+        print(f"Gemini waiting: {_waited:.0f} s")
     if _requests:
         print('Gemini actual HTTP requests:', ', '.join(f'{m} {st}={n}' for (m,st),n in sorted(_requests.items())))
 
@@ -56,13 +106,15 @@ def daily_reset(now=None):
 
 def block_model(model,response):
     status=response.status_code
+    if status==200: _busy[model]=0
     if status not in (429,503): return
     try:
         err=response.json().get("error",{})
         details=err.get("details",[])
     except (ValueError,AttributeError):
         details=[]
-    delay=90 if status==429 else 30
+    if status==503: _busy[model]+=1
+    delay=65 if status==429 else min(30*max(1,_busy[model]),90)
     try:
         delay=max(delay,float(response.headers.get("Retry-After",0)))
     except (ValueError,TypeError): pass
@@ -83,8 +135,11 @@ def block_model(model,response):
         put(key("daily-limit",model,hashlib.sha256(os.environ.get("GEMINI_API_KEY","").encode()).hexdigest()),status,max(1,until-time.time()))
     print(f"Gemini {model} {status}: {'daily reset' if daily else 'cooldown'}; no repeated request during wait")
 
+def daily_blocked(model):
+    return get(key("daily-limit",model,hashlib.sha256(os.environ.get("GEMINI_API_KEY","").encode()).hexdigest()))
+
 def blocked(model):
-    status=get(key("daily-limit",model,hashlib.sha256(os.environ.get("GEMINI_API_KEY","").encode()).hexdigest()))
+    status=daily_blocked(model)
     if status: return status
     until,status=_cooldowns.get(model,(0,0))
     return status if time.time()<until else None

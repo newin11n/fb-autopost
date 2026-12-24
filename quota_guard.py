@@ -30,8 +30,11 @@ def record(model,status):
 def allow_waiting(total, run_for):
     """Allow up to `total` seconds of waiting, and none once `run_for` seconds have passed."""
     global _wait_left, _wait_deadline
-    _wait_left = float(total)
+    _wait_left = max(0.0, float(total))
     _wait_deadline = time.time() + run_for
+
+def waited():
+    return _waited
 
 def _sleep(seconds):
     global _wait_left, _waited

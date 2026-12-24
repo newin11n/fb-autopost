@@ -127,4 +127,23 @@ class WaitTests(unittest.TestCase):
         self.assertEqual(self.ask([a.requests.Timeout(),Reply(200)]),("ok",2))
         self.assertTrue(q.blocked("m1"));self.assertIsNone(q.blocked("m2"))
 
+class KnownStoryTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp=tempfile.TemporaryDirectory()
+        self.p=patch.object(q,"PATH",Path(self.tmp.name)/"c.json");self.p.start();q._data={}
+        self.items=[{"id":x,"title":x,"summary":"s"} for x in "abc"];self.page={"id":"1","name":"t"}
+    def tearDown(self): self.p.stop();self.tmp.cleanup();q._data={}
+    def run_it(self,reply,heads=("h0","h1")):
+        with patch.object(a,"ai_gemini",**reply) as g:
+            return [i["id"] for i in a.drop_known_stories(self.items,self.page,{},list(heads))],g.call_count
+    def test_drops_only_cited_duplicates_and_remembers(self):
+        self.assertEqual(self.run_it({"return_value":'{"duplicates":[{"n":1,"p":0},{"n":2,"p":9},{"n":7,"p":0}]}'}),(["a","c"],1))
+        self.assertEqual(self.run_it({"return_value":'{"duplicates":[]}'}),(["a","c"],1))
+    def test_failure_or_no_posts_keeps_everything(self):
+        self.assertEqual(self.run_it({"side_effect":RuntimeError("503")})[0],["a","b","c"])
+        self.assertEqual(self.run_it({"return_value":"not json"})[0],["a","b","c"])
+        self.assertEqual(self.run_it({"return_value":"x"},heads=()),(["a","b","c"],0))
+    def test_page_order_alternates(self):
+        self.assertEqual([a.page_order(["t","w"],h) for h in (8,9)],[["t","w"],["w","t"]])
+
 if __name__=="__main__":unittest.main()

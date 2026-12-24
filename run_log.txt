@@ -2,77 +2,106 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 8/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 6/10)
-  9/10 เป็นสิ่งสมควรแล้ว ที่ "กัน" จะโดน | สดไทยรัฐ
-  9/10 ตำรวจ CIB แถลง กัน คอนโทรล พิมพิมล ทำธุรกรรมตามคำสั่งและเงินบริจาค
-  9/10 ทนายเพชร เผยปมเว็บพนัน รู้พร้อมทุกคนวันนี้ รุดเข้าเยี่ยม กัน จอมพลัง ล
-  9/10 ด่วน! วิสามัญคนร้าย ยิงตำรวจพังงาดับ หลังหนีซุกขนำบนเขา
-  9/10 DSI ยัน กัน จอมพลัง เข้าข่ายฟอกเงิน โยงบัญชีม้า-ธุรกิจมืด ช่วยคนส่วนเด
-  ฝากระบบ X หาภาพแทน: เป็นสิ่งสมควรแล้ว ที่ "กัน" จะโดน | สดไทยรัฐ
-  ฝากระบบ X หาภาพแทน: ตำรวจ CIB แถลง กัน คอนโทรล พิมพิมล ทำธุรกรรมตามคำสั่งและเงิน
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.782, 0.016, 0.911, 0.082], 'main_face_x': [0.28, 0.78], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.865, 'bottom_clear': True, 'score': 8}) ทนายเพชร เผยปมเว็บพนัน รู้พร้อมทุกคนวันนี้ รุดเข้า
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.046, 0.985, 0.978], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ทนายเพชร เผยปมเว็บพนัน รู้พร้อมทุกคนวันนี้ รุดเข้า
+คัดข่าวตามความน่าสนใจ: ผ่าน 32/60 ข่าว (เกณฑ์ 6/10)
+  10/10 DSI แฉเส้นเงินบริจาค “กัน จอมพลัง” พบพิรุธโยงเว็บพนัน เร่งขยายผลฟอกเงิ
+  10/10 ดีเอสไอ-ตำรวจ แถลงจับ ‘กัน จอมพลัง’ แฉใช้มูลนิธิร่วมฟอกเงิน โยงเว็บพนั
+  10/10 “ดีเอสไอ-บช.ก.-ไซเบอร์” แถลงรวบเครือข่าย “กัน จอมพลัง” เปิดมูลนิธิฯ-ใช
+  10/10 DSI-CIB-บช.สอท. ผ่าปฏิบัติการเปิดโปงเครือข่าย "มูลนิธิกันจอมพลัง ช่วยส
+  10/10 DSI เปิดเส้นเงินมูลนิธิกันจอมพลังช่วยสู้ ยอดเงินเข้ากว่า 490 ล้านบาท ต
+  ฝากระบบ X หาภาพแทน: DSI แฉเส้นเงินบริจาค “กัน จอมพลัง” พบพิรุธโยงเว็บพนัน เร่งขย
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.51, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.99], 'face_bottom': 0.96, 'bottom_clear': False, 'score': 6}) ดีเอสไอ-ตำรวจ แถลงจับ ‘กัน จอมพลัง’ แฉใช้มูลนิธิร่
+  ฝากระบบ X หาภาพแทน: ดีเอสไอ-ตำรวจ แถลงจับ ‘กัน จอมพลัง’ แฉใช้มูลนิธิร่วมฟอกเงิน 
+  ฝากระบบ X หาภาพแทน: “ดีเอสไอ-บช.ก.-ไซเบอร์” แถลงรวบเครือข่าย “กัน จอมพลัง” เปิดม
+  ฝากระบบ X หาภาพแทน: DSI-CIB-บช.สอท. ผ่าปฏิบัติการเปิดโปงเครือข่าย "มูลนิธิกันจอม
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.91], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 3}) DSI เปิดเส้นเงินมูลนิธิกันจอมพลังช่วยสู้ ยอดเงินเข
+  ฝากระบบ X หาภาพแทน: DSI เปิดเส้นเงินมูลนิธิกันจอมพลังช่วยสู้ ยอดเงินเข้ากว่า 490
+  ฝากระบบ X หาภาพแทน: UPDATE :​ DSI เปิดเส้นเงินมูลนิธิกันจอมพลังช่วยสู้ ยอดเงินเข
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [841, 33, 975, 166], 'main_face_x': [0.435, 0.601], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.584, 'bottom_clear': False, 'score': 6}) ทนายตั้มลั่น “นี่คือรางวัลของผม” กระชากหน้ากากคนดี
+  ฝากระบบ X หาภาพแทน: ทนายตั้มลั่น “นี่คือรางวัลของผม” กระชากหน้ากากคนดีจอมปลอม ขอ
+  ฝากระบบ X หาภาพแทน: DSI เปิดเส้นเงินมูลนิธิกันจอมพลังช่วยสู้ ยอดเงินเข้ากว่า 490
+  ฝากระบบ X หาภาพแทน: เปิดพฤติการณ์ 6 ผู้ต้องหาคดีเว็บพนันออนไลน์ "กัน จอมพลัง-จิม
+  ฝากระบบ X หาภาพแทน: แกะรอยเส้นเงิน ‘กัน จอมพลัง’ ปมคุมบัญชี ‘พิมพิมล’ พบเงินไหลเ
+  ฝากระบบ X หาภาพแทน: เปิดแผนประทุษกรรม "กันจอมพลัง" ชี้ชัดตั้งมูลนิธิบังหน้าฟอกเง
+  ฝากระบบ X หาภาพแทน: ดีเอสไอ เผยแผนประทุษกรรม “กัน จอมพลัง” ตั้งมูลนิธิไว้ฟอกเงิน
+  ฝากระบบ X หาภาพแทน: ดีเอสไอพบพิรุธเงินมูลนิธิกันจอมพลัง ช่วยสู้ ซื้อทรัพย์สินส่ว
+  ฝากระบบ X หาภาพแทน: DSI เคลียร์ดราม่าอายัดบัญชี ‘กัน จอมพลัง’ ถ้าปล่อยเงินไหลออก
+  ฝากระบบ X หาภาพแทน: “อนุทิน” เสียงแข็งหลังทัวร์ลง บอกเปิดด่านเป็นเรื่องสุดท้าย แ
+  ฝากระบบ X หาภาพแทน: กินไม่ลง! "ทนายโรส" สั่งอาหารร้านสะดวกซื้อเข้า DSI ให้ "กัน 
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.08, 0.46], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) ทิ้งหมัดเข้ามุม – ไม่ใช่แค่คะแนนนิยม
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.035, 0.957, 0.098], 'main_face_x': [0.395, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.073, 0.942], 'face_bottom': 0.62, 'bottom_clear': True, 'score': 7}) ทิ้งหมัดเข้ามุม – ไม่ใช่แค่คะแนนนิยม
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
   ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ด่วน! วิสามัญคนร้าย ยิงตำรวจพังงาดับ หลังหนีซุกขนำบนเขา
-  ฝากระบบ X หาภาพแทน: DSI ยัน กัน จอมพลัง เข้าข่ายฟอกเงิน โยงบัญชีม้า-ธุรกิจมืด ช่
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) พรุ่งนี้ 25 ธ.ค. 10 โมงเช้า เปิดวิ่งทางลัดเชื่อม M
+  ฝากระบบ X หาภาพแทน: "ทนายเพชร" รับเพิ่งรู้เรื่องเว็บพนัน ลั่นยินดีพิสูจน์ความจริ
+  ฝากระบบ X หาภาพแทน: "กรรชัย" อึ้ง! CIB เก่งมาก มีแอปฯ ลับสร้างเฉพาะบุคคล กดปุ๊บเ
+  ฝากระบบ X หาภาพแทน: ตัวซีเคร็ต! อดีตคนขับรถ "กัน" เล่าแต่ละเรื่องช็อกยิ่งกว่าช็อ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.18, 0.0, 0.36, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กกต. ยันรายละเอียด คำร้องต่อศาลฎีกาและดำเนินคดีอาญ
+  ฝากระบบ X หาภาพแทน: กกต. ยันรายละเอียด คำร้องต่อศาลฎีกาและดำเนินคดีอาญา ฮั้ว สว.
+  ฝากระบบ X หาภาพแทน: “ทนายเพชร” กำชับ “กัน” พูดความจริงทั้งหมด | ชงข่าวเขย่าจอ | 
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: พรุ่งนี้ 25 ธ.ค. 10 โมงเช้า เปิดวิ่งทางลัดเชื่อม M6 ทะลุ M9 
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: โฆษก ตร. เผยนาทีพบตัว ‘นายบิน’ ยิงสู้ ตร. ก่อนถูกวิสามัญดับ 
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.046, 0.974, 0.137], 'main_face_x': [0.401, 0.441], 'head_cut': False, 'collage': False, 'people_x': [0.017, 0.985], 'face_bottom': 0.402, 'bottom_clear': True, 'score': 6}) กทม. โอนรถไฟฟ้า สายสีเขียว–สายสีทองให้ รฟม. เดินหน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.372, 0.437], 'head_cut': False, 'collage': False, 'people_x': [0.071, 0.916], 'face_bottom': 0.589, 'bottom_clear': True, 'score': 7}) กทม. โอนรถไฟฟ้า สายสีเขียว–สายสีทองให้ รฟม. เดินหน
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.963, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) คลังเร่งพิจารณาข้อเสนอ ธอส. ออกสินเชื่อดอกเบี้ยต่ำ
+  ฝากระบบ X หาภาพแทน: คลังเร่งพิจารณาข้อเสนอ ธอส. ออกสินเชื่อดอกเบี้ยต่ำ ระบายบ้าน
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ข่าวสด: ทนายเพชร เผยปมเว็บพนัน รู้พร้อมทุกคนวันนี้ รุดเข้าเยี่ยม กัน จอมพลัง ลั่นยินดีพิสูจน์ความจริง
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+[1] ข่าวสด: ทิ้งหมัดเข้ามุม – ไม่ใช่แค่คะแนนนิยม
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนไมโครโฟนด้านล่าง) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[2] มติชน: กทม. โอนรถไฟฟ้า สายสีเขียว–สายสีทองให้ รฟม. เดินหน้าตั๋วร่วม 17-45 บาท
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ✓ โพสต์แล้ว id=533904023765526_1032208076624297
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 12/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~34 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 2 unchanged sources skipped
-คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 49/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Bellingham elige al mejor futbolista con el que ha jugado
+  9/10 Manchester United wanted Real Madrid player on six-month loan - José M
   9/10 Mourinho, Valverde and Vini Jr deliver a special Christmas message to 
-  9/10 Mourinho's Real Madrid Christmas message for 2027
-  9/10 Mourinho sets out Real Madrid’s 2027 challenge in Christmas message
-  9/10 Real Madrid - Pérez, Mourinho, Valverde et Vinicius Jr souhaitent de j
-  9/10 Video: Mourinho makes "2027 promise" to fans with Vinicius and Valverd
+  9/10 More trouble for Vinícius? Mourinho could favor Rodrygo over his compa
+  9/10 'I want you on my team': Inside Mourinho’s bold €125m bet on Yan Dioma
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.52-0.60)
+  ฝากระบบ X หาภาพแทน: Manchester United wanted Real Madrid player on six-month loa
   ฝากระบบ X หาภาพแทน: Mourinho, Valverde and Vini Jr deliver a special Christmas m
+  ฝากระบบ X หาภาพแทน: More trouble for Vinícius? Mourinho could favor Rodrygo over
+  ฝากระบบ X หาภาพแทน: 'I want you on my team': Inside Mourinho’s bold €125m bet on
   ฝากระบบ X หาภาพแทน: Mourinho's Real Madrid Christmas message for 2027
   ฝากระบบ X หาภาพแทน: Mourinho sets out Real Madrid’s 2027 challenge in Christmas 
+  ฝากระบบ X หาภาพแทน: Real Madrid - Pérez, Mourinho, Valverde et Vinicius Jr souha
   ฝากระบบ X หาภาพแทน: Video: Mourinho makes "2027 promise" to fans with Vinicius a
   ฝากระบบ X หาภาพแทน: Video: Mourinho makes '2027 promise' to fans with Vinicius a
   ฝากระบบ X หาภาพแทน: Mourinho sends message to Madridistas
+  ฝากระบบ X หาภาพแทน: Real Madrid : Vinicius préférait Ancelotti, son tacle pour M
   ฝากระบบ X หาภาพแทน: Mourinho leads Real Madrid Christmas message to fans: 'Toget
   ฝากระบบ X หาภาพแทน: Mourinho: We will fight together for everything in… | Yalla 
   ฝากระบบ X หาภาพแทน: Luis Enrique has just given Jose Mourinho and Real Madrid en
+  ฝากระบบ X หาภาพแทน: Mourinho sets individual targets for Real Madrid’s key playe
   ฝากระบบ X หาภาพแทน: PSG boss Luis Enrique hails 'role model' Jose Mourinho and a
-  ฝากระบบ X หาภาพแทน: Luis Enrique dismisses Barcelona return, takes swipe at Jose
   ฝากระบบ X หาภาพแทน: ‘I’d love to face him’ – Luis Enrique welcomes Mourinho meet
   ฝากระบบ X หาภาพแทน: ‘Excuses or Results’ — Luis Enrique fires at Mourinho for at
   ฝากระบบ X หาภาพแทน: Luis Enrique launches surprise attack on Mourinho: ‘It’s bec
   ฝากระบบ X หาภาพแทน: Luis Enrique reveals why he would never manage Real Madrid d
-  ฝากระบบ X หาภาพแทน: Luis Enrique Says He Would Love to Face Jose Mourinho
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.85], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 8}) Real Madrid reach decision on selling Militao to M
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.87], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 6}) Real Madrid reach decision on selling Militao to M
   ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Militao to Man Utd in 
   ฝากระบบ X หาภาพแทน: Man Utd: Romano delivers shock Mourinho 'message' on signing
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.82], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Real Madrid reach decision on selling Eder Militao
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.82], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Real Madrid reach decision on selling Eder Militao
-  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Eder Militao to Man Ut
-ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3, gemini-3.5-flash-lite 503=1, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 503=1
+ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Mundo Deportivo: Bellingham elige al mejor futbolista con el que ha jugado
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ โพสต์แล้ว id=498481313357999_122214094322769030
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=20, gemini-3.5-flash-lite 503=3, gemini-flash-latest 200=2, gemini-flash-latest network=4, gemini-flash-lite-latest 200=6, gemini-flash-lite-latest 503=3

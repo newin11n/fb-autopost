@@ -2,68 +2,76 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 3/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: ช่อง 3 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
-  9/10 UPDATE: DSI จับ 3 ผู้ต้องหา ‘พิมพิมล-ธานี-ธนบัตร’ โยงเส้นเงิน ‘กันจอมพ
-  9/10 คุกคนละ 2 ปี อั๋ว-มายด์-บอล ผิด ม.112 ปราศรัยหน้ารัฐสภาปี 63
-  9/10 ศาลพิพากษาจำคุก ‘อั๋ว-มายด์-บอล’ คดี ม.112 คนละ 2 ปี ไม่รอลงอาญา จากกา
-  9/10 ด่วน! ดีเอสไอ-ปอศ. บุกรวบตัว "กัน จอมพลัง" แจ้ง 3 ข้อหา ปมเงินบริจาคมู
-  9/10 ศาลสั่งจำคุก “มายด์–อั๋ว–บอล” ปราศรัยหน้ารัฐสภา ปี 63
-  ฝากระบบ X หาภาพแทน: UPDATE: DSI จับ 3 ผู้ต้องหา ‘พิมพิมล-ธานี-ธนบัตร’ โยงเส้นเงิ
-  ฝากระบบ X หาภาพแทน: คุกคนละ 2 ปี อั๋ว-มายด์-บอล ผิด ม.112 ปราศรัยหน้ารัฐสภาปี 63
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.34, 0.69, 0.54, 0.13], 'main_face_x': [0.05, 0.95], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': False, 'score': 8}) ศาลพิพากษาจำคุก ‘อั๋ว-มายด์-บอล’ คดี ม.112 คนละ 2 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.86], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) ศาลพิพากษาจำคุก ‘อั๋ว-มายด์-บอล’ คดี ม.112 คนละ 2 
-  ฝากระบบ X หาภาพแทน: ศาลพิพากษาจำคุก ‘อั๋ว-มายด์-บอล’ คดี ม.112 คนละ 2 ปี ไม่รอลง
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.435, 0.865, 0.565, 0.905], 'main_face_x': [0.28, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.79], 'face_bottom': 0.46, 'bottom_clear': True, 'score': 6}) ด่วน! ดีเอสไอ-ปอศ. บุกรวบตัว "กัน จอมพลัง" แจ้ง 3 
-  ฝากระบบ X หาภาพแทน: ด่วน! ดีเอสไอ-ปอศ. บุกรวบตัว "กัน จอมพลัง" แจ้ง 3 ข้อหา ปมเง
-  ฝากระบบ X หาภาพแทน: ศาลสั่งจำคุก “มายด์–อั๋ว–บอล” ปราศรัยหน้ารัฐสภา ปี 63
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.3, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 6}) ‘กัน จอมพลัง’ เจอ 3 ข้อหาหนัก ‘คอมพิวเตอร์-ฉ้อโกง-
-  ฝากระบบ X หาภาพแทน: ‘กัน จอมพลัง’ เจอ 3 ข้อหาหนัก ‘คอมพิวเตอร์-ฉ้อโกง-ฟอกเงิน’
-  ฝากระบบ X หาภาพแทน: จับครบ 4 ผู้ต้องหา "กัน-พิมพิมล-ธนบัตร-จิมมี่" ดีเอสไอแถลง 1
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.041, 0.985, 0.169], 'main_face_x': [0.505, 0.795], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 7}) ด่วน! ศาลอาญา พิพากษา อั๋ว-มายด์-บอล ผิดม.112 จำคุ
-  ฝากระบบ X หาภาพแทน: ด่วน! ศาลอาญา พิพากษา อั๋ว-มายด์-บอล ผิดม.112 จำคุกคนละ 2 ปี
-  ฝากระบบ X หาภาพแทน: DSI จับครบแล้ว 3 ลูกสมุน'กัน จอมพลัง' ฐานความผิด ฉ้อโกงประชา
-  ฝากระบบ X หาภาพแทน: "รมว.ยุติธรรม" แจง DSI เจอหลักฐานเส้นเงินเว็บพนัน ก่อนขอหมาย
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.957, 0.144], 'main_face_x': [0.007, 0.457], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.812, 'bottom_clear': True, 'score': 7}) ด่วน! ศาลอาญา สั่งจำคุก ‘มายด์-อั๋ว-บอล’ คดี ม.112
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.038, 0.916, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.021, 0.991], 'face_bottom': 0.991, 'bottom_clear': False, 'score': 4}) ด่วน! ศาลอาญา สั่งจำคุก ‘มายด์-อั๋ว-บอล’ คดี ม.112
+คัดข่าวตามความน่าสนใจ: ผ่าน 26/60 ข่าว (เกณฑ์ 6/10)
+  9/10 DSI ไม่ให้ประกัน “กัน จอมพลัง” พร้อมพวก 3 ราย ชี้คดีโทษสูง ให้ยื่นขอต่
+  9/10 ศาลฎีกา นัดฟังคำสั่งรับฟ้องคดี ‘ฮั้ว สว.’ 77 ราย หรือไม่ 28 ธ.ค.นี้
+  9/10 26 สว.ระทึก! ลุ้นศาลฎีกา รับฟ้องหรือไม่ คดีฮั้วสว. 28 ธ.ค.นี้ ต้องหยุด
+  9/10 DSI จ่อค้านประกันตัว ‘กัน จอมพลัง’ และพวก เหตุหมายจับศาลมีอัตราโทษสูง
+  9/10 จับตา กกต. ฟ้องคดีโกง สว. วันนี้! ‘พริษฐ์’ จี้ตอบ 4 คำถามสำคัญ
+  ฝากระบบ X หาภาพแทน: DSI ไม่ให้ประกัน “กัน จอมพลัง” พร้อมพวก 3 ราย ชี้คดีโทษสูง ใ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.89, 0.08, 0.96, 0.18], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลฎีกา นัดฟังคำสั่งรับฟ้องคดี ‘ฮั้ว สว.’ 77 ราย ห
+  ฝากระบบ X หาภาพแทน: ศาลฎีกา นัดฟังคำสั่งรับฟ้องคดี ‘ฮั้ว สว.’ 77 ราย หรือไม่ 28 
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ด่วน!รวบ “กัน จอมพลัง” กลางถนนคุมตัวสอบ DSI
-  ฝากระบบ X หาภาพแทน: DSI จับครบแล้ว 3 พิมพิมล-จิมมี่-ธนบัตร คุมตัวค้นพื้นที่เป้าห
-  ฝากระบบ X หาภาพแทน: DSI รวบครบ 3 ลูกสมุน “กัน จอมพลัง” ปมเงินบริจาคแจ้ง 3 ข้อหาห
-  ฝากระบบ X หาภาพแทน: "กัน จอมพลัง" ถูกจับ 3 ข้อหา "ฉ้อโกง-ฟอกเงิน"
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.053, 0.99, 0.138], 'main_face_x': [0.334, 0.669], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.932, 'bottom_clear': False, 'score': 6}) DSI จับ พิมพิมล ธนบัตร จิมมี่ ครบแล้ว จ่อแถลงผลจับ
-  ฝากระบบ X หาภาพแทน: DSI จับ พิมพิมล ธนบัตร จิมมี่ ครบแล้ว จ่อแถลงผลจับกุม เปิดวั
+  ฝากระบบ X หาภาพแทน: DSI จ่อค้านประกันตัว ‘กัน จอมพลัง’ และพวก เหตุหมายจับศาลมีอั
+  ฝากระบบ X หาภาพแทน: จับตา กกต. ฟ้องคดีโกง สว. วันนี้! ‘พริษฐ์’ จี้ตอบ 4 คำถามสำค
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.985, 0.412], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.419, 0.983], 'face_bottom': 0.358, 'bottom_clear': True, 'score': 6}) 26 ส.ว. ระทึก! ศาลฎีกา ถกรับฟ้องคดีฮั้ว 28 ธ.ค.นี้
+  ฝากระบบ X หาภาพแทน: 26 ส.ว. ระทึก! ศาลฎีกา ถกรับฟ้องคดีฮั้ว 28 ธ.ค.นี้ หลังกกต.ส
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) 28 ธ.ค.ระทึก! ศาลฎีกานัดฟังคำสั่งว่าคดีฮั้ว
+  ฝากระบบ X หาภาพแทน: 28 ธ.ค.ระทึก! ศาลฎีกานัดฟังคำสั่งว่าคดีฮั้ว
+  ฝากระบบ X หาภาพแทน: เปิดไทม์ไลน์คดี 'กัน จอมพลัง' จากโดนขุดปมเงินบริจาค จนถึง DS
+  ฝากระบบ X หาภาพแทน: POLITICS: ขนสำนวนคดีฮั้ว สว.กว่า 1 แสนแผ่น ขึ้นรถกระบะ 2 คัน
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.14, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 9}) เพจดังเกาะติดชายแดนไทย-กัมพูชา ข้องใจท่าที ‘อนุทิน
+  ฝากระบบ X หาภาพแทน: เพจดังเกาะติดชายแดนไทย-กัมพูชา ข้องใจท่าที ‘อนุทิน’ พูดอ้อมค
+  ฝากระบบ X หาภาพแทน: 'ภคมน' ซัดนายกฯตัดตอนคดีโกงสอบ 'ธีรุตม์' รับบาป อีก 3 บิ๊กเน
+  ฝากระบบ X หาภาพแทน: กันจอมพลังโชว์ถูกสวมกุญแจมือ! ตะโกนลั่น “รางวัลของการช่วยเหล
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ฝากระบบ X หาภาพแทน: ‘สนธิ’ เปรียบนายกฯ เปิดอุปมาแรง! พูดสวยหรูบนธรรมาสน์ แต่เบื้
+  ฝากระบบ X หาภาพแทน: ศาลสั่งจำคุกคนละ 2 ปี “อั๋ว-มายด์-บอล” คดี ม.112
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.052, 0.984, 0.138], 'main_face_x': [0.514, 0.999], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.511, 'bottom_clear': True, 'score': 6}) ไขข้อสงสัย “กุญแจมือบานพับสีดำ” ล็อกข้อมือกัน จอมพ
+  ฝากระบบ X หาภาพแทน: ไขข้อสงสัย “กุญแจมือบานพับสีดำ” ล็อกข้อมือกัน จอมพลัง ต่างจา
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.98], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 9}) นายกฯ ลั่นสถานการณ์ชายแดนภาคใต้ต้องไม่ประมาท!
+  ฝากระบบ X หาภาพแทน: นายกฯ ลั่นสถานการณ์ชายแดนภาคใต้ต้องไม่ประมาท!
+  ฝากระบบ X หาภาพแทน: หุ้นค้าปลีกจ่อรับอานิสงส์ ลุ้นรัฐฯ ออกมาตรการกระตุ้น ลดหย่อน
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.34, 0.896, 0.925], 'main_face_x': [0.203, 0.432], 'head_cut': False, 'collage': True, 'people_x': [0.165, 0.892], 'face_bottom': 0.324, 'bottom_clear': True, 'score': 7}) ทนายแก้ว คลายข้อสงสัย ทำไมตำรวจจับ กัน จอมพลัง ตอน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.39, 0.02, 0.6, 0.07], 'main_face_x': [0.39, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 6}) ทนายแก้ว คลายข้อสงสัย ทำไมตำรวจจับ กัน จอมพลัง ตอน
+  ฝากระบบ X หาภาพแทน: ทนายแก้ว คลายข้อสงสัย ทำไมตำรวจจับ กัน จอมพลัง ตอนกลางคืน มี
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [[0.825, 0.046, 0.957, 0.169]], 'main_face_x': [0.413, 0.597], 'head_cut': False, 'collage': False, 'people_x': [0.328, 0.767], 'face_bottom': 0.364, 'bottom_clear': True, 'score': 8}) ศิโรจน์ เผยยังไม่ยุติ จนท.สภาเอี่ยวสัมมนาทิพย์ หลั
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.912, 0.103], 'main_face_x': [0.648, 0.852], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.994, 'bottom_clear': False, 'score': 6}) ศิโรจน์ เผยยังไม่ยุติ จนท.สภาเอี่ยวสัมมนาทิพย์ หลั
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.97, 0.08], 'main_face_x': [0.39, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.93], 'face_bottom': 0.61, 'bottom_clear': True, 'score': 6}) ศิโรจน์ เผยยังไม่ยุติ จนท.สภาเอี่ยวสัมมนาทิพย์ หลั
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+
+[1] ข่าวสด: 26 สว.ระทึก! ลุ้นศาลฎีกา รับฟ้องหรือไม่ คดีฮั้วสว. 28 ธ.ค.นี้ ต้องหยุดทำหน้าที่ทันที
 Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
 Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.033, 0.961, 0.117], 'main_face_x': [0.439, 0.962], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.962], 'face_bottom': 0.828, 'bottom_clear': False, 'score': 6}) รุทธพล ยัน หลักฐานชัด มัด ‘กัน จอมพลัง’ จ่อออกอีก 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.027, 0.932, 0.106], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.283, 0.999], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 4}) รุทธพล ยัน หลักฐานชัด มัด ‘กัน จอมพลัง’ จ่อออกอีก 
 Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
 Gemini gemini-flash-lite-latest 429: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: รุทธพล ยัน หลักฐานชัด มัด ‘กัน จอมพลัง’ จ่อออกอีก 3 หมายจับ 
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] ไทยโพสต์: คุกคนละ 3 ปี! ‘อั๋ว-มายด์-บอล’ คดี ม.112 ม็อบ ‘ไปสภาไล่ขี้ข้าศักดินา’
 [!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
-[2] ข่าวสด: ด่วน! ศาลอาญา สั่งจำคุก ‘มายด์-อั๋ว-บอล’ คดี ม.112 คนละ 3 ปีไม่รอลงอาญา
+[2] THE STANDARD: ตำรวจไซเบอร์เผยผลสืบสวนเบื้องต้น พบเส้นเงินเว็บพนัน USABET เชื่อมโยง ‘กัน จอมพลัง’ ลักษณะเครือข่ายเดียวกัน
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[3] THE STANDARD: จุลพันธ์ปัดกระแสข่าวปรับ ครม. ลั่นเป็นไปไม่ได้ที่หัวหน้าพรรคไม่รู้ มั่นใจผลงานรัฐมนตรีเพื่อไทย ติดตามการบ้านไม่ปล่อยฟรี
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[4] ข่าวสด: ศิโรจน์ เผยยังไม่ยุติ จนท.สภาเอี่ยวสัมมนาทิพย์ หลังป.ป.ช.ชี้มูล อดีตสส.บุญญาพร
 [!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 [!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 200=2, gemini-flash-lite-latest 429=1
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=16, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 429=1

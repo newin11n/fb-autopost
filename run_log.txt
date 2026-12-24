@@ -3,63 +3,101 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
 
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 5/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 29/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘พัฒนา’ เปิดตัวเลข ‘บัตรทอง’ 2 แสนล. เข้า รพ.แค่ 60% หนุนเปิดเวทีถกแก้
-  9/10 ‘อนุทิน’ ชี้ ร่วมจ่าย‘บัตรทอง’ ทำไม่ได้ ยัน ไม่ตัด ไม่มี Co-payment
-  9/10 “กรณ์” ซัด รบ.ใช้ยุทธศาสตร์เบี่ยงประเด็นไม่ตอบคำถามฝ่ายค้าน ชี้ปชช.แยก
-  9/10 ‘ทนายเพชร’ ถึง DSI แล้ว หลัง ‘กัน’ โดนจับ ยันยินดีเข้าสู่กระบวนการยุติ
-  9/10 ฉะเชิงเทรา นำประชุมคณะกรมการจังหวัดกำชับทุกหน่วยงานเฝ้าระวังโรงงานกากอ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.15], 'main_face_x': [0.35, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.99], 'face_bottom': 0.85, 'bottom_clear': False, 'score': 6}) ‘พัฒนา’ เปิดตัวเลข ‘บัตรทอง’ 2 แสนล. เข้า รพ.แค่ 6
-  ฝากระบบ X หาภาพแทน: ‘พัฒนา’ เปิดตัวเลข ‘บัตรทอง’ 2 แสนล. เข้า รพ.แค่ 60% หนุนเปิ
-  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ ชี้ ร่วมจ่าย‘บัตรทอง’ ทำไม่ได้ ยัน ไม่ตัด ไม่มี Co-
-  ฝากระบบ X หาภาพแทน: “กรณ์” ซัด รบ.ใช้ยุทธศาสตร์เบี่ยงประเด็นไม่ตอบคำถามฝ่ายค้าน 
-  ฝากระบบ X หาภาพแทน: ‘ทนายเพชร’ ถึง DSI แล้ว หลัง ‘กัน’ โดนจับ ยันยินดีเข้าสู่กระ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.045, 0.99, 0.169], 'main_face_x': [0.435, 0.597], 'head_cut': False, 'collage': False, 'people_x': [0.111, 0.916], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 8}) ฉะเชิงเทรา นำประชุมคณะกรมการจังหวัดกำชับทุกหน่วยงา
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: สำนักข่าวไอเอ็นเอ็น : innnews. . เปิดไทม์ไลน์คดี มูลนิธิกันจ
-  ฝากระบบ X หาภาพแทน: เปิดไทม์ไลน์คดีมูลนิธิกันจอมพลัง จนถึงวันถูกจับกุม
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.28, 1.0], 'face_bottom': 0.36, 'bottom_clear': False, 'score': 8}) ‘กรณ์’ ซัดรัฐบาลเก่งแต่เบี่ยงเบนประเด็นเลยทำคะแนนน
-  ฝากระบบ X หาภาพแทน: ‘กรณ์’ ซัดรัฐบาลเก่งแต่เบี่ยงเบนประเด็นเลยทำคะแนนนิยมต่ำลง
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.722, 0.061, 0.963, 0.139], 'main_face_x': [0.378, 0.608], 'head_cut': False, 'collage': False, 'people_x': [0.316, 0.787], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 8}) กรณ์ ซัดรัฐบาลเบี่ยงประเด็น หนีฝ่ายค้าน ชี้ ปชป. เ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [841, 62, 983, 117], 'main_face_x': [404, 552], 'head_cut': False, 'collage': False, 'people_x': [288, 670], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ‘จุลพันธ์’ เปิดสิทธิแรงงานปี 70 เพิ่มพักร้อนเป็น 1
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.08, 0.97, 0.16], 'main_face_x': [0.35, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.97], 'face_bottom': 0.44, 'bottom_clear': False, 'score': 6}) ดีเอสไอ รวบ พิมพิมล-ธนบัตร คาอพาร์ตเมนต์ ยิ้มหลังเ
+คัดข่าวตามความน่าสนใจ: ผ่าน 28/60 ข่าว (เกณฑ์ 6/10)
+  9/10 อัยการสั่งไม่ฟ้อง ‘สุเมธ’ กลุ่มปราจีนเข้มแข็ง คดีถูกโรงงานขยะฟ้องหมิ่น
+  9/10 🔥LIVE คดีโกง สว. ถึงศาลฎีกา! 28 ธ.ค.ชี้ชะตา 26 สว. หยุดปฏิบัติหน้าที่ก
+  9/10 ‘ศุลกากร’ขันนอตสกัดขยะอิเล็กทรอนิกส์ อายัด71ตู้สินค้าต้องสงสัย/ผุดใบรั
+  9/10 "อนุทิน" ยันบัตรทอง 30 บาท ไม่ตัด-ไร้ Co-payment ชี้มีแต่เพิ่ม
+  9/10 กรณ์ ซัดรัฐบาล ไม่ใส่ใจ ใช้ยุทธศาสตร์เลี่ยงตอบคำถาม ฝ่ายค้าน ปม เว็บพน
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [519, 680], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.8], 'face_bottom': 0.638, 'bottom_clear': False, 'score': 7}) อัยการสั่งไม่ฟ้อง ‘สุเมธ’ กลุ่มปราจีนเข้มแข็ง คดีถ
+  ฝากระบบ X หาภาพแทน: อัยการสั่งไม่ฟ้อง ‘สุเมธ’ กลุ่มปราจีนเข้มแข็ง คดีถูกโรงงานขย
+  ฝากระบบ X หาภาพแทน: 🔥LIVE คดีโกง สว. ถึงศาลฎีกา! 28 ธ.ค.ชี้ชะตา 26 สว. หยุดปฏิบั
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.72], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ‘ศุลกากร’ขันนอตสกัดขยะอิเล็กทรอนิกส์ อายัด71ตู้สิน
+  ฝากระบบ X หาภาพแทน: ‘ศุลกากร’ขันนอตสกัดขยะอิเล็กทรอนิกส์ อายัด71ตู้สินค้าต้องสงส
+  ฝากระบบ X หาภาพแทน: "อนุทิน" ยันบัตรทอง 30 บาท ไม่ตัด-ไร้ Co-payment ชี้มีแต่เพิ
+  ฝากระบบ X หาภาพแทน: กรณ์ ซัดรัฐบาล ไม่ใส่ใจ ใช้ยุทธศาสตร์เลี่ยงตอบคำถาม ฝ่ายค้าน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.033, 0.985, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เปิดรายละเอียด สิทธิแรงงาน ปี 70 เพิ่มพักร้อนเป็น 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.784, 0.041, 0.963, 0.163], 'main_face_x': [0.413, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.155, 1.0], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 3}) เปิดรายละเอียด สิทธิแรงงาน ปี 70 เพิ่มพักร้อนเป็น 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 0.015, 0.957, 0.076], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.051, 0.959], 'face_bottom': 0.612, 'bottom_clear': True, 'score': 4}) เปิดรายละเอียด สิทธิแรงงาน ปี 70 เพิ่มพักร้อนเป็น 
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
   ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.41, 0.957, 0.94], 'main_face_x': [0.412, 0.785], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.796], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) อัยการสั่งไม่ฟ้อง โรงงานขยะฟ้องหมิ่น สุเมธ นักสิทธ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.14], 'face_bottom': 0, 'bottom_clear': False, 'score': 4}) คลัง เดินเครื่อง‘โซล่าร์ภาคประชาชน’ อัดฉีดสินเชื่อ
+  ฝากระบบ X หาภาพแทน: คลัง เดินเครื่อง‘โซล่าร์ภาคประชาชน’ อัดฉีดสินเชื่อดอกเบี้ยต่
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: 🔴 LIVE กางบทจบ! ศึก2ศาล ปม ‘ฮั้ว สว.’ | ห้องข่าวไทยโพสต์
+  ฝากระบบ X หาภาพแทน: สิ้นฤทธิ์! วิสามัญ ‘ไอ้บิน’ ผู้ต้องหายิงตำรวจพังงาเสียชีวิต 
+  ฝากระบบ X หาภาพแทน: ผบก.สอท.1 ยันเส้นทางเงิน 2 แอดมินเว็บพนัน “USABET” โยง “กัน 
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ราชกิจจาฯ เผยแพร่ ประกาศคลัง กำหนดเครื่องดื่ม ผลิตภัณฑ์เสริม
+  ฝากระบบ X หาภาพแทน: ‘ศรีสุวรรณ-ทนายณพจน์ศกร’ ร้อง กมธ.สอบนายกท้องถิ่นสิชล บุกรุก
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ‘สุชาติ’ สั่งคุมเข้มอุทยานฯ ตะรุเตา ตั้งจุดสกัดขบวนการค้ามนุ
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 29 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] เดลินิวส์: ฉะเชิงเทรา นำประชุมคณะกรมการจังหวัดกำชับทุกหน่วยงานเฝ้าระวังโรงงานกากอุตสาหกรรมผิดกฎหมาย
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
+[1] ข่าวสด: เปิดรายละเอียด สิทธิแรงงาน ปี 70 เพิ่มพักร้อนเป็น 10 วัน ดันค่าแรงผู้สูงวัย-นักศึกษา
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
-[2] มติชน: กรณ์ ซัดรัฐบาลเบี่ยงประเด็น หนีฝ่ายค้าน ชี้ ปชป. เมิน-ปชช. เอือมระอา คะแนนนิยมร่วง
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[3] มติชน: ‘จุลพันธ์’ เปิดสิทธิแรงงานปี 70 เพิ่มพักร้อนเป็น 10 วัน-ลาปวดประจำเดือน ดันค่าแรงผู้สูงวัย-นักศึกษา ยกระดับประกันสังคม
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[4] ข่าวสด: ดีเอสไอ รวบ พิมพิมล-ธนบัตร คาอพาร์ตเมนต์ ยิ้มหลังเจอสื่อถาม
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
+[2] มติชน: อัยการสั่งไม่ฟ้อง โรงงานขยะฟ้องหมิ่น สุเมธ นักสิทธิ โพสต์ขยะเหม็น ชี้เป็นข้อคิดเห็นตรงกับเอกสารราชการ
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 503: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+คัดข่าวตามความน่าสนใจ: ผ่าน 18/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Mourinho sets out Real Madrid’s 2027 challenge in Christmas message
+  9/10 Video: Mourinho makes "2027 promise" to fans with Vinicius and Valverd
+  9/10 Video: Mourinho makes '2027 promise' to fans with Vinicius and Valverd
+  9/10 Rogers joins Bellingham in receiving council's highest honour
+  9/10 Mourinho leads Real Madrid Christmas message to fans: 'Together we wil
+  ฝากระบบ X หาภาพแทน: Mourinho sets out Real Madrid’s 2027 challenge in Christmas 
+  ฝากระบบ X หาภาพแทน: Video: Mourinho makes "2027 promise" to fans with Vinicius a
+  ฝากระบบ X หาภาพแทน: Video: Mourinho makes '2027 promise' to fans with Vinicius a
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.2, 0.85, 0.23, 0.91], 'main_face_x': [0.42, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.56], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) Rogers joins Bellingham in receiving council's hig
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.42-0.53)
+  ฝากระบบ X หาภาพแทน: Mourinho leads Real Madrid Christmas message to fans: 'Toget
+  ฝากระบบ X หาภาพแทน: Mourinho: We will fight together for everything in… | Yalla 
+  ฝากระบบ X หาภาพแทน: Real Madrid - Pérez, Mourinho, Valverde et Vinicius Jr souha
+  ฝากระบบ X หาภาพแทน: Arsenal almost repeated Real Madrid's Paz mistake - then Art
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.60)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.27-0.51)
+  ฝากระบบ X หาภาพแทน: Jose Mourinho set to give opportunities to returning forward
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ฝากระบบ X หาภาพแทน: Mourinho has found his ideal Real Madrid XI, but one problem
+  ฝากระบบ X หาภาพแทน: Jose Mourinho's best Real Madrid starting XI has one glaring
+  ฝากระบบ X หาภาพแทน: UEFA Champions League: Ronaldo leads all-time scorers as Mba
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.82], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Real Madrid reach decision on selling Eder Militao
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.82], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 9}) Real Madrid reach decision on selling Eder Militao
+  ฝากระบบ X หาภาพแทน: Real Madrid reach decision on selling Eder Militao to Man Ut
+  ฝากระบบ X หาภาพแทน: When will Rodrygo return from injury? Real Madrid comeback d
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.26-0.51)
+ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 3 (สำรอง 1)
+
+[1] BBC Sport: Rogers joins Bellingham in receiving council's highest honour
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10, gemini-3.5-flash-lite 503=2, gemini-flash-lite-latest 200=1, gemini-flash-lite-latest 503=1
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ข้าม: editorial recovery gate (off_scope)
+
+[2] Mundo Deportivo: El mensaje de Navidad de Florentino Pérez
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
+  ✓ โพสต์แล้ว id=498481313357999_122214073892769030
+
+[3] Managing Madrid: Florentino Pérez: “May 2027 bring health, work, peace, solidarity and happiness to everyone”
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite เชื่อมต่อไม่ได้: Gemini gemini-3.5-flash-lite 503: cooldown)
+  ข้าม: editorial recovery gate (gate unavailable)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=16, gemini-3.5-flash-lite 503=2, gemini-flash-latest 503=2, gemini-flash-lite-latest 200=10, gemini-flash-lite-latest 503=1

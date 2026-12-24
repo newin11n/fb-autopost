@@ -2,62 +2,64 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 5/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘สุชาติ’ สั่งกรมควบคุมมลพิษประสานศุลกากร เร่งตรวจตู้สินค้าต้องสงสัย 11
-  9/10 เปิดแผนภาษีใหม่ คลังเล็งขึ้น VAT 10% ประชาชน-ธุรกิจรับมือ
-  9/10 BREAKING: ศาลรัฐธรรมนูญมติเอกฉันท์ 7 ต่อ 0 ชี้กฎหมาย กสทช. 3 มาตรา ไม่
-  9/10 เปิดเงื่อนไขใหม่ Solar ภาคประชาชน! รัฐช่วยจ่ายไม่เกิน 75,000 บาท/ราย ด
-  9/10 อนุทิน ยันแก้บัตรทอง ไม่มีร่วมจ่าย ฟุ้งคุมสธ. 4 ปี เงินสะสมเหลือเฟือ ส
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.046, 0.985, 0.988], 'main_face_x': [0.264, 0.493], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.99], 'face_bottom': 0.655, 'bottom_clear': False, 'score': 7}) ‘สุชาติ’ สั่งกรมควบคุมมลพิษประสานศุลกากร เร่งตรวจต
+คัดข่าวตามความน่าสนใจ: ผ่าน 29/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ‘พัฒนา’ เปิดตัวเลข ‘บัตรทอง’ 2 แสนล. เข้า รพ.แค่ 60% หนุนเปิดเวทีถกแก้
+  9/10 ‘อนุทิน’ ชี้ ร่วมจ่าย‘บัตรทอง’ ทำไม่ได้ ยัน ไม่ตัด ไม่มี Co-payment
+  9/10 “กรณ์” ซัด รบ.ใช้ยุทธศาสตร์เบี่ยงประเด็นไม่ตอบคำถามฝ่ายค้าน ชี้ปชช.แยก
+  9/10 ‘ทนายเพชร’ ถึง DSI แล้ว หลัง ‘กัน’ โดนจับ ยันยินดีเข้าสู่กระบวนการยุติ
+  9/10 ฉะเชิงเทรา นำประชุมคณะกรมการจังหวัดกำชับทุกหน่วยงานเฝ้าระวังโรงงานกากอ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.15], 'main_face_x': [0.35, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.99], 'face_bottom': 0.85, 'bottom_clear': False, 'score': 6}) ‘พัฒนา’ เปิดตัวเลข ‘บัตรทอง’ 2 แสนล. เข้า รพ.แค่ 6
+  ฝากระบบ X หาภาพแทน: ‘พัฒนา’ เปิดตัวเลข ‘บัตรทอง’ 2 แสนล. เข้า รพ.แค่ 60% หนุนเปิ
+  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ ชี้ ร่วมจ่าย‘บัตรทอง’ ทำไม่ได้ ยัน ไม่ตัด ไม่มี Co-
+  ฝากระบบ X หาภาพแทน: “กรณ์” ซัด รบ.ใช้ยุทธศาสตร์เบี่ยงประเด็นไม่ตอบคำถามฝ่ายค้าน 
+  ฝากระบบ X หาภาพแทน: ‘ทนายเพชร’ ถึง DSI แล้ว หลัง ‘กัน’ โดนจับ ยันยินดีเข้าสู่กระ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.045, 0.99, 0.169], 'main_face_x': [0.435, 0.597], 'head_cut': False, 'collage': False, 'people_x': [0.111, 0.916], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 8}) ฉะเชิงเทรา นำประชุมคณะกรมการจังหวัดกำชับทุกหน่วยงา
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: เปิดแผนภาษีใหม่ คลังเล็งขึ้น VAT 10% ประชาชน-ธุรกิจรับมือ
-  ฝากระบบ X หาภาพแทน: BREAKING: ศาลรัฐธรรมนูญมติเอกฉันท์ 7 ต่อ 0 ชี้กฎหมาย กสทช. 3
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.18, 0.14], 'main_face_x': [0.36, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.84], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 7}) เปิดเงื่อนไขใหม่ Solar ภาคประชาชน! รัฐช่วยจ่ายไม่เ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.91], 'face_bottom': 0.69, 'bottom_clear': False, 'score': 3}) เปิดเงื่อนไขใหม่ Solar ภาคประชาชน! รัฐช่วยจ่ายไม่เ
-  ฝากระบบ X หาภาพแทน: เปิดเงื่อนไขใหม่ Solar ภาคประชาชน! รัฐช่วยจ่ายไม่เกิน 75,000
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.99, 0.16], 'main_face_x': [0.35, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.05, 1.0], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) อนุทิน ยันแก้บัตรทอง ไม่มีร่วมจ่าย ฟุ้งคุมสธ. 4 ปี
-  ฝากระบบ X หาภาพแทน: อนุทิน ยันแก้บัตรทอง ไม่มีร่วมจ่าย ฟุ้งคุมสธ. 4 ปี เงินสะสมเ
-  ฝากระบบ X หาภาพแทน: ศาลรัฐธรรมนูญมติเอกฉันท์ 7 ต่อ 0 ชี้กฎหมาย กสทช. 3 มาตรา ไม่
-  ฝากระบบ X หาภาพแทน: เสียงต้าน 55% คว่ำร่างแก้ กม.บัตรทอง แฉปมจ่ายซ้ำซ้อน-2 มาตรฐ
-  ฝากระบบ X หาภาพแทน: จับตาศาล รธน.นัดลงมติวันนี้ชี้ขาดปม "หมอสรณ" โต้แย้งกฎหมาย ก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.89, 0.16], 'main_face_x': [0.34, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.14, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 9}) ‘อนุทิน’ ลั่นไม่เปิดด่านไทย-เขมร ดับกระแสโยนหินถาม
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.99, 0.16], 'main_face_x': [0.48, 0.83], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 6}) ‘อนุทิน’ ลั่นไม่เปิดด่านไทย-เขมร ดับกระแสโยนหินถาม
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.89, 0.05, 0.99, 0.14], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.94], 'face_bottom': 0.61, 'bottom_clear': True, 'score': 3}) ‘อนุทิน’ ลั่นไม่เปิดด่านไทย-เขมร ดับกระแสโยนหินถาม
+  ฝากระบบ X หาภาพแทน: สำนักข่าวไอเอ็นเอ็น : innnews. . เปิดไทม์ไลน์คดี มูลนิธิกันจ
+  ฝากระบบ X หาภาพแทน: เปิดไทม์ไลน์คดีมูลนิธิกันจอมพลัง จนถึงวันถูกจับกุม
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.28, 1.0], 'face_bottom': 0.36, 'bottom_clear': False, 'score': 8}) ‘กรณ์’ ซัดรัฐบาลเก่งแต่เบี่ยงเบนประเด็นเลยทำคะแนนน
+  ฝากระบบ X หาภาพแทน: ‘กรณ์’ ซัดรัฐบาลเก่งแต่เบี่ยงเบนประเด็นเลยทำคะแนนนิยมต่ำลง
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.722, 0.061, 0.963, 0.139], 'main_face_x': [0.378, 0.608], 'head_cut': False, 'collage': False, 'people_x': [0.316, 0.787], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 8}) กรณ์ ซัดรัฐบาลเบี่ยงประเด็น หนีฝ่ายค้าน ชี้ ปชป. เ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [841, 62, 983, 117], 'main_face_x': [404, 552], 'head_cut': False, 'collage': False, 'people_x': [288, 670], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ‘จุลพันธ์’ เปิดสิทธิแรงงานปี 70 เพิ่มพักร้อนเป็น 1
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.08, 0.97, 0.16], 'main_face_x': [0.35, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.97], 'face_bottom': 0.44, 'bottom_clear': False, 'score': 6}) ดีเอสไอ รวบ พิมพิมล-ธนบัตร คาอพาร์ตเมนต์ ยิ้มหลังเ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
   ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.422, 73, 0.578, 160], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลรัฐธรรมนูญมติเอกฉันท์ 7 ต่อ 0 ชี้กฎหมาย กสทช. 3
-  ฝากระบบ X หาภาพแทน: ศาลรัฐธรรมนูญมติเอกฉันท์ 7 ต่อ 0 ชี้กฎหมาย กสทช. 3 มาตรา ไม่
-  ฝากระบบ X หาภาพแทน: ระทึก 26 สว.! "ศาลฎีกา" นัดฟังคำสั่งรับฟ้องคดี "ฮั้ว สว." 77
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.89, 0.04, 0.97, 0.09], 'main_face_x': [0.33, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.93], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 9}) อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ย
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.043, 0.871, 0.082], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.993], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 4}) อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ย
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.97, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.95], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 6}) อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ย
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.875, 0.044, 0.99, 0.091], 'main_face_x': [0.37, 0.601], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.528, 'bottom_clear': False, 'score': 6}) อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ย
-Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.038, 0.985, 0.165], 'main_face_x': [0.372, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.222, 0.812], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 6}) อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ย
-Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-flash-lite-latest 429: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: อนุทิน เร่งผลักดัน โรฮิงญา ลุยขยายผล จนท.รัฐ เอี่ยวค้ามนุษย์
+  ฝากระบบ X หาภาพแทน: 🔴 LIVE กางบทจบ! ศึก2ศาล ปม ‘ฮั้ว สว.’ | ห้องข่าวไทยโพสต์
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ราชกิจจาฯ เผยแพร่ ประกาศคลัง กำหนดเครื่องดื่ม ผลิตภัณฑ์เสริม
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 29 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 4 (สำรอง 0)
 
-[1] เดลินิวส์: ‘สุชาติ’ สั่งกรมควบคุมมลพิษประสานศุลกากร เร่งตรวจตู้สินค้าต้องสงสัย 114 ตู้จากสหรัฐฯ
+[1] เดลินิวส์: ฉะเชิงเทรา นำประชุมคณะกรมการจังหวัดกำชับทุกหน่วยงานเฝ้าระวังโรงงานกากอุตสาหกรรมผิดกฎหมาย
 [!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
-[2] ข่าวสด: ‘อนุทิน’ ลั่นไม่เปิดด่านไทย-เขมร ดับกระแสโยนหินถามทาง ชี้ต้องเคลียร์ปักปันเขตแดน-ฟื้นสัมพันธ์การทูตก่อน
+[2] มติชน: กรณ์ ซัดรัฐบาลเบี่ยงประเด็น หนีฝ่ายค้าน ชี้ ปชป. เมิน-ปชช. เอือมระอา คะแนนนิยมร่วง
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[3] มติชน: ‘จุลพันธ์’ เปิดสิทธิแรงงานปี 70 เพิ่มพักร้อนเป็น 10 วัน-ลาปวดประจำเดือน ดันค่าแรงผู้สูงวัย-นักศึกษา ยกระดับประกันสังคม
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[4] ข่าวสด: ดีเอสไอ รวบ พิมพิมล-ธนบัตร คาอพาร์ตเมนต์ ยิ้มหลังเจอสื่อถาม
 [!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~24 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
 [!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=15, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 200=1, gemini-flash-lite-latest 429=1
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10, gemini-3.5-flash-lite 503=2, gemini-flash-lite-latest 200=1, gemini-flash-lite-latest 503=1

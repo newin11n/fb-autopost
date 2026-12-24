@@ -1,64 +1,66 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 16/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 43/60 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 4 unchanged sources skipped
+  AI score cache: 38/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 42/60 ข่าว (เกณฑ์ 6/10)
   8/10 "Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champio
-  8/10 How Mourinho convinced Yan Diomande to join Real Madrid
-  8/10 Real Madrid: Yan Diomandé, José Mourinho made a 5 a.m. call
   8/10 Luis Enrique has just given Jose Mourinho and Real Madrid enough ammo 
-  8/10 'I want you on my team': Inside Mourinho’s bold €125m bet on Yan Dioma
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.7, 0.86], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 3}) "Vinicius puede llevar al Arsenal al siguiente niv
-  ฝากระบบ X หาภาพแทน: วินิซิอุสหลุดสำรองต่อเนื่อง! สื่อตีข่าวเตรียมลาเรอัล มาดริด 
-  ฝากระบบ X หาภาพแทน: Vinicius Jr snubs Mourinho in awkward praise for Carlo Ancel
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.06, 0.33], 'head_cut': False, 'collage': True, 'people_x': [0.01, 1.0], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) Transfer news LIVE: Arsenal reignite Vinicius move
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.79], 'head_cut': False, 'collage': False, 'people_x': [0.42, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) Transfer news LIVE: Arsenal reignite Vinicius move
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) Transfer news LIVE: Arsenal reignite Vinicius move
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.68], 'face_bottom': 0.24, 'bottom_clear': True, 'score': 6}) Transfer news LIVE: Arsenal reignite Vinicius move
-  ใช้ภาพอื่นในข่าว (ภาพที่ 6) แทนภาพหลัก
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.24-0.32)
-  ฝากระบบ X หาภาพแทน: Real Madrid set to open contract talks with Rodrygo – Romano
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.52)
-  ฝากระบบ X หาภาพแทน: Man Utd: Romano reveals Mourinho’s verdict on Real Madrid se
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.27, 0.72], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 6}) Arsenal could revive Vinicius Jr transfer in Janua
-  ฝากระบบ X หาภาพแทน: Arsenal could revive Vinicius Jr transfer in January and sig
-  ฝากระบบ X หาภาพแทน: Mourinho, Valverde and Vini Jr deliver a special Christmas m
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.49], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.88], 'face_bottom': 0.85, 'bottom_clear': True, 'score': 3}) El Arsenal estaría pensando en Vinicius ¡para ener
-  ฝากระบบ X หาภาพแทน: El Arsenal estaría pensando en Vinicius ¡para enero!
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.72)
-  ฝากระบบ X หาภาพแทน: Arsenal transfer news: Real Madrid forward Vinicius Jr could
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.37-0.49)
-ข่าวใหม่ 43 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 3)
+  8/10 ‘I’d love to face him’ – Luis Enrique welcomes Mourinho meeting in Cha
+  8/10 Video: Mourinho makes "2027 promise" to fans with Vinicius and Valverd
+  8/10 ‘Excuses or Results’ — Luis Enrique fires at Mourinho for attack on Ba
+  ตัดก่อนเขียน (ซ้ำ): "Vinicius puede llevar al Arsenal al siguiente nivel, ganar  → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal ready to target Vinicius Jr again with Real Madrid o → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal could revive Vinicius Jr transfer in January and sig → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): El Arsenal estaría pensando en Vinicius ¡para enero! → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal transfer news: Real Madrid forward Vinicius Jr could → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal may reignite Vinicius Jr interest in January → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid reach decision on selling Militao to Man Utd in  → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
+  ตัดก่อนเขียน (ซ้ำ): Mourinho's Real Madrid Christmas message for 2027 → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): Mourinho sets out Real Madrid’s 2027 challenge in Christmas  → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid - Pérez, Mourinho, Valverde et Vinicius Jr souha → ⚪️ ขอให้ปี 2027 เต็มไปด้วยสุขภาพ ความสุข และความสำ
+  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
+  ฝากระบบ X หาภาพแทน: Video: Mourinho makes "2027 promise" to fans with Vinicius a
+  ฝากระบบ X หาภาพแทน: Video: Mourinho makes '2027 promise' to fans with Vinicius a
+  ฝากระบบ X หาภาพแทน: Man Utd: Romano delivers shock Mourinho 'message' on signing
+  ฝากระบบ X หาภาพแทน: Fiorentina not planning Mastantuono’s loan termination despi
+  ฝากระบบ X หาภาพแทน: Jose Mourinho set to give opportunities to returning forward
+  ฝากระบบ X หาภาพแทน: PSG boss Luis Enrique hails 'role model' Jose Mourinho and a
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Stands Firm as Endrick Pushes for Real Madrid 
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.95], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) And Yan Diomande did not let Mourinho down
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.51)
+  ฝากระบบ X หาภาพแทน: Mourinho has found his ideal Real Madrid XI, but one problem
+  ฝากระบบ X หาภาพแทน: How Mourinho convinced Yan Diomande to join Real Madrid
+  ฝากระบบ X หาภาพแทน: Real Madrid: Yan Diomandé, José Mourinho made a 5 a.m. call
+  ฝากระบบ X หาภาพแทน: Manchester United wanted Real Madrid player on six-month loa
+  ฝากระบบ X หาภาพแทน: More trouble for Vinícius? Mourinho could favor Rodrygo over
+  ฝากระบบ X หาภาพแทน: How Real Madrid look six months into José Mourinho's new rei
+  ฝากระบบ X หาภาพแทน: 'I want you on my team': Inside Mourinho’s bold €125m bet on
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.68)
+  ฝากระบบ X หาภาพแทน: ไม่ควร!! เอ็นดริค ส่อหมดอนาคตกับ มาดริด หลังพูดเรื่องย้ายทีม
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.301, 0.686], 'head_cut': False, 'collage': False, 'people_x': [0.076, 0.781], 'face_bottom': 0.658, 'bottom_clear': True, 'score': 9}) En Alemania ponen fecha al fichaje de Olise por el
+  ฝากระบบ X หาภาพแทน: En Alemania ponen fecha al fichaje de Olise por el Real Madr
+  หน้าคนหลักกว้างเกินกรอบแนวตั้ง → ลองภาพอื่น
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  หน้าคนหลักกว้างเกินกรอบแนวตั้ง → ลองภาพอื่น
+  ฝากระบบ X หาภาพแทน: LaLiga es el problema; la Champions, la solución
+  ฝากระบบ X หาภาพแทน: Luis Enrique dismisses Barcelona return, takes swipe at Jose
+  ฝากระบบ X หาภาพแทน: ลิเวอร์พูล สู้มั้ย เรอัลมาดริด ตั้งค่าตัว เอ็นดริค แล้ว ขายข
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.26-0.69)
+ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 2)
 
-[1] Mirror: Transfer news LIVE: Arsenal reignite Vinicius move, Toney to Man Utd, Liverpool plot Camara bid
+[1] Marca: And Yan Diomande did not let Mourinho down
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
+  ✓ โพสต์แล้ว id=498481313357999_122214126998769030
 
-[2] Mundo Deportivo: Así está la situación de Mastantuono con la Fiorentina y el Real Madrid
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-[3] Managing Madrid: Arsenal considering move for Vinicius this winter -report
-  ข้าม: editorial recovery gate (duplicate)
-
-[4] Marca: Matteo Moretto: "La Fiorentina contactará con el Real Madrid para aclarar la situación de Mastantuono"
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
-  ข้าม: editorial recovery gate (duplicate)
-Gemini waiting: 88 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=20, gemini-3.5-flash-lite 503=3, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 503=1
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+Gemini waiting: 47 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=12, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=1

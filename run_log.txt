@@ -2,50 +2,71 @@ token ใช้ได้: เต่าติดเทอร์โบ (5339040237
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
-คัดข่าวตามความน่าสนใจ: ผ่าน 8/48 ข่าว (เกณฑ์ 6/10)
-  10/10 ด่วน ! DSI จับกุม ‘กันจอมพลัง’ แล้ว ฐาน ฉ้อโกงปชช.-ฟอกเงิน-พ.ร.บ.คอมพ์
-  9/10 เกาะกูดเป็นของไทย อนุทินกร้าว ยังไม่เปิดด่านกัมพูชา แม้กระทบแสนล้าน ใส
-  8/10 “ไอติม” จี้ กกต. ตอบ 4 คำถามคดีโกง สว. ชี้จุดเริ่มต้นนับถอยหลังระบอบสี
-  8/10 เดลินิวส์ 24 ธ.ค. กกต.ยื่นศาลฎีกาวันนี้ คดีฮั้วสว.ฉาว ไอติมเชื่อมีเกิน
-  8/10 หมดเวลาบูชาวีรบุรุษ! เปิดมรดกสองรัฐประหาร บิ๊กบัง–ลุงตู่–บิ๊กป๊อก กับข
-  ฝากระบบ X หาภาพแทน: ด่วน ! DSI จับกุม ‘กันจอมพลัง’ แล้ว ฐาน ฉ้อโกงปชช.-ฟอกเงิน-พ
-  ฝากระบบ X หาภาพแทน: เกาะกูดเป็นของไทย อนุทินกร้าว ยังไม่เปิดด่านกัมพูชา แม้กระทบ
-  ฝากระบบ X หาภาพแทน: “ไอติม” จี้ กกต. ตอบ 4 คำถามคดีโกง สว. ชี้จุดเริ่มต้นนับถอยห
-  ฝากระบบ X หาภาพแทน: เดลินิวส์ 24 ธ.ค. กกต.ยื่นศาลฎีกาวันนี้ คดีฮั้วสว.ฉาว ไอติมเ
-  ฝากระบบ X หาภาพแทน: หมดเวลาบูชาวีรบุรุษ! เปิดมรดกสองรัฐประหาร บิ๊กบัง–ลุงตู่–บิ๊
-  ฝากระบบ X หาภาพแทน: นายกฯ ชี้ ภาพร่วมเฟรม ‘เตีย บัญ’ ไม่ต้องชี้แจง เหตุมาในฐานะค
-  ฝากระบบ X หาภาพแทน: ศาลปกครองสูงสุดนัดอ่านคำสั่งคดี ‘ไตรรัตน์’ ละเมิดอำนาจศาล 29
-ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+บนเพจวันนี้มีแล้ว 1/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 7
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 9/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ด่วน! ดีเอสไอ-ปอศ. จับ กัน จอมพลัง หมายจับศาล 3 ข้อหา ปมเงินบริจาคมูลน
+  9/10 แจ้ง 3 ข้อหาหนัก! "กัน จอมพลัง" ฉ้อโกง-ฟอกเงิน-พ.ร.บ.คอมฯ พบพิรุธเส้นเ
+  9/10 รวบ ”กัน จอมพลัง“ กลางดึก! แจ้งข้อหาหนัก คุมตัวเข้าดีเอสไอ
+  9/10 ด่วน! ดีเอสไอ-ปอศ. บุกรวบตัว “กัน จอมพลัง” เช้ามืด แจ้ง 3 ข้อหาหนัก
+  9/10 กพช.รื้อค่าไฟ ขานรับเอกชน-สั่งปรับใหม่ ลดผลกระทบ-เริ่มทันใช้ ม.ค. รับซ
+  ฝากระบบ X หาภาพแทน: ด่วน! ดีเอสไอ-ปอศ. จับ กัน จอมพลัง หมายจับศาล 3 ข้อหา ปมเงิน
+  ฝากระบบ X หาภาพแทน: แจ้ง 3 ข้อหาหนัก! "กัน จอมพลัง" ฉ้อโกง-ฟอกเงิน-พ.ร.บ.คอมฯ พบ
+  ฝากระบบ X หาภาพแทน: รวบ ”กัน จอมพลัง“ กลางดึก! แจ้งข้อหาหนัก คุมตัวเข้าดีเอสไอ
+  ฝากระบบ X หาภาพแทน: ด่วน! ดีเอสไอ-ปอศ. บุกรวบตัว “กัน จอมพลัง” เช้ามืด แจ้ง 3 ข้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.39, 0.73], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) กพช.รื้อค่าไฟ ขานรับเอกชน-สั่งปรับใหม่ ลดผลกระทบ-เ
+  ฝากระบบ X หาภาพแทน: กพช.รื้อค่าไฟ ขานรับเอกชน-สั่งปรับใหม่ ลดผลกระทบ-เริ่มทันใช้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.024, 0.984, 0.104], 'main_face_x': [0.373, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.812], 'face_bottom': 0.505, 'bottom_clear': False, 'score': 6}) ด่วน บุกจับ “กัน จอมพลัง” คดีคดีฉ้อโกงประชาชน, ฟอก
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.96], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 4}) ด่วน บุกจับ “กัน จอมพลัง” คดีคดีฉ้อโกงประชาชน, ฟอก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.026, 0.974, 0.165], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.315, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ด่วน บุกจับ “กัน จอมพลัง” คดีคดีฉ้อโกงประชาชน, ฟอก
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.024, 0.963, 0.978], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) ด่วน บุกจับ “กัน จอมพลัง” คดีคดีฉ้อโกงประชาชน, ฟอก
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 5) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: ด่วน! ดีเอสไอ-ปอศ. จับ ‘กัน จอมพลัง’ กลางดึก ตามหมายจับศาลอา
+  ฝากระบบ X หาภาพแทน: ด่วน ปอศ.-DSI จับ "กัน จอมพลัง" ข้อหาร่วมกันฉ้อโกงประชาชน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.923, 0.061, 0.978, 0.158], 'main_face_x': [0.427, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.063, 0.988], 'face_bottom': 0.231, 'bottom_clear': True, 'score': 8}) ด่วน ! DSI-CIB จับกุม ‘กันจอมพลัง’ แล้ว ฐาน ฉ้อโกง
+  ฝากระบบ X หาภาพแทน: ด่วน ! DSI-CIB จับกุม ‘กันจอมพลัง’ แล้ว ฐาน ฉ้อโกงปชช.-ฟอกเง
+  ฝากระบบ X หาภาพแทน: วิกฤตปราจีนฯ แฉพบสารหนู ในข้าว-ประปา จี้เร่งแก้ปัญหา
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.05, 0.98, 0.16], 'main_face_x': [0.51, 0.83], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.98], 'face_bottom': 0.53, 'bottom_clear': False, 'score': 6}) สปสช.เผือกร้อนรัฐบาลตัดสินใจ
+  ฝากระบบ X หาภาพแทน: สปสช.เผือกร้อนรัฐบาลตัดสินใจ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.98], 'face_bottom': 0.85, 'bottom_clear': True, 'score': 8}) บัตรทองร้อนฉ่า! เพิ่มเวลารับฟังความเห็นแก้กฎหมายอี
+  ฝากระบบ X หาภาพแทน: บัตรทองร้อนฉ่า! เพิ่มเวลารับฟังความเห็นแก้กฎหมายอีก 15 วัน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.74], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.89], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) จับตาวันนี้! ศาล รธน.ลงมติคดีสถานภาพประธาน กสทช.
+  ฝากระบบ X หาภาพแทน: จับตาวันนี้! ศาล รธน.ลงมติคดีสถานภาพประธาน กสทช.
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กกต.ยื่นฟ้องคดีฮั้วสว. 77 คน เอกสาร 1 แสนหน้า ไอติ
+  ฝากระบบ X หาภาพแทน: กกต.ยื่นฟ้องคดีฮั้วสว. 77 คน เอกสาร 1 แสนหน้า ไอติมลั่นปชน.โ
+  ฝากระบบ X หาภาพแทน: กกต.ขนสำนวนแสนแผ่น ฟ้องคดีฮั้วสว. ฟัน77รายต่อศาลฎีกา ปชน.ขย่
+  ฝากระบบ X หาภาพแทน: “ทนายนรเศรษฐ์” จี้ “กัน จอมพลัง” แจงเงินบริจาค 5 แสน เปิดไทม
+  ฝากระบบ X หาภาพแทน: ผ่ายุทธศาสตร์'กองทัพ' สู้'กัมพูชา' ยึด 'หลักเขต 73' ชี้ขาดเข
+  ฝากระบบ X หาภาพแทน: ‘นักวิจัย’ เตือนส่งออกไทยติดบ่วงกติกาสิ่งแวดล้อม ชี้ SME เปร
+ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] ข่าวสด: ด่วน บุกจับ “กัน จอมพลัง” คดีคดีฉ้อโกงประชาชน, ฟอกเงิน, พ.ร.บ.คอมพ์
+  ข้าม: editorial recovery gate (duplicate)
 
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~14 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 56/60 unchanged items
+Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 6/10)
   9/10 Video: Mourinho makes '2027 promise' to fans with Vinicius and Valverd
   9/10 Video: Mourinho makes "2027 promise" to fans with Vinicius and Valverd
   9/10 Mourinho sends message to Madridistas
   9/10 Mourinho leads Real Madrid Christmas message to fans: 'Together we wil
   9/10 Mourinho: We will fight together for everything in… | Yalla Shoot
-  ฝากระบบ X หาภาพแทน: Video: Mourinho makes '2027 promise' to fans with Vinicius a
-  ฝากระบบ X หาภาพแทน: Video: Mourinho makes "2027 promise" to fans with Vinicius a
-  ฝากระบบ X หาภาพแทน: Mourinho sends message to Madridistas
-  ฝากระบบ X หาภาพแทน: ‘Excuses or Results’ — Luis Enrique fires at Mourinho for at
-  ฝากระบบ X หาภาพแทน: Luis Enrique reveals why he would never manage Real Madrid d
-  ฝากระบบ X หาภาพแทน: Luis Enrique Says He Would Love to Face Jose Mourinho
-  ฝากระบบ X หาภาพแทน: "I would love to face his Real Madrid", Luis Enrique wants a
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.27-0.38)
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.28-0.51)
+  ฝากระบบ X หาภาพแทน: Luis Enrique on the Champions League final: I don't even wan
+  ฝากระบบ X หาภาพแทน: Luis Enrique responds to Mourinho's attacks and rules out Ba
+  ฝากระบบ X หาภาพแทน: Luis Enrique open to facing Mourinho's Real Madrid in Champi
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.26, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.76], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 8}) Luis Enrique elogia al Barça de Flick pero 'se pid
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] Mundo Deportivo: El 'recado' de Luis Enrique a Mourinho por las críticas arbitrales
-  ข้าม: editorial recovery gate (off_scope)
-
-[2] Marca: Luis Enrique: "Tengo una conexión especial con Mourinho, me gusta quienes no tienen miedo a decir las cosas"
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ โพสต์แล้ว id=498481313357999_122214036056769030
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10
+  ฝากระบบ X หาภาพแทน: Luis Enrique elogia al Barça de Flick pero 'se pide' al Madr
+ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=15, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 200=1

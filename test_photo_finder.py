@@ -29,6 +29,19 @@ class Finder(unittest.TestCase):
             got["n"]=p.count("ข่าว d"); return '{"scores":[]}'
         with patch.object(a,"ai_gemini",side_effect=ai),patch.object(a.qg,"get",return_value=None): a.rank_items(items,{"name":"x","interest_focus":"f","quality_recovery":True},{})
         self.assertEqual(got["n"],20)
+class CardCheck(unittest.TestCase):
+    def run_qc(self,**flag):
+        import io
+        from PIL import Image
+        b=io.BytesIO(); Image.new("RGB",(50,60)).save(b,"JPEG"); seen={}
+        keys=["ghost_text","other_logo","face_covered","head_cut","foreign_text","weak","text_wrong","text_overlap"]
+        def vj(m,buf,prompt,key,req): seen["p"]=prompt; return dict(dict.fromkeys(keys,False),**flag)
+        with patch.dict(a.os.environ,{"GEMINI_API_KEY":"x"}),patch.object(a,"vision_json",side_effect=vj): r=a.card_qc(b.getvalue(),{"card_style":"windista_x"},"h")
+        return r,seen["p"]
+    def test_shirt_sponsor_explained_but_ghost_text_still_blocks(self):
+        (ok,_),p=self.run_qc(); self.assertTrue(ok); self.assertIn("Emirates FLY BETTER",p)
+        (ok,why),_=self.run_qc(ghost_text=True); self.assertFalse(ok); self.assertIn("ghost_text",why)
+
 class Scope(unittest.TestCase):
     def test_youth_section_blocked(self):
         w=next(p for p in a.load_config()["pages"].values() if p.get("card_style")=="windista_x")

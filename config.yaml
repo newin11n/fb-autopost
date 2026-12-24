@@ -95,6 +95,12 @@ pages:
       - { name: มติชน, url: "https://www.matichon.co.th/local/crime/feed" }
       - { name: มติชน, url: "https://www.matichon.co.th/region/feed" }
       - { name: มติชน, url: "https://www.matichon.co.th/social/feed" }
+      # เพิ่ม 25 ธ.ค. 2569: ข่าวพร้อมภาพและเนื้อข่าว ลดการพึ่ง Google News
+      - { name: มติชน, url: "https://www.matichon.co.th/local/feed" }
+      - { name: ข่าวสด, url: "https://www.khaosod.co.th/breaking-news/feed" }
+      - { name: THE STANDARD, url: "https://thestandard.co/category/news/thailand/feed/" }
+      - { name: workpoint TODAY, url: "https://workpointtoday.com/feed/" }
+      - { name: BBC ไทย, url: "https://feeds.bbci.co.uk/thai/rss.xml" }
       # ลิงก์ตรง (มีภาพ) ของสำนักที่ปกติมาทาง Google News — ข่าว Google ใช้ภาพไม่ได้ (2026-12-11 รอบเช้าโพสต์ไม่ได้เลยเพราะเหตุนี้)
       - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/news.index.xml" }
       - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/hot.news.xml" }
@@ -152,6 +158,7 @@ pages:
     max_posts_per_run: 3
     catchup_max_per_run: 8    # ถ้าตามหลังเป้า เติมได้สูงสุดรอบละเท่านี้
     max_age_hours: 24
+    exclude_links: ["/cantera/", "/castilla/", "/femenino/", "/baloncesto/"]   # หมวดเยาวชน/ทีมหญิง/บาส ห้ามลง
     block_sources: ["Vietnam.vn", "Head Topics", "懂球帝", "球迷世界", "Yahoo", "MSN", "Newsnow"]
     hashtags: ["#RealMadrid", "#HalaMadrid", "#วินดิสต้า"]
     exclude_keywords: ["Castilla", "baloncesto", "basketball", "Femenino", "บาสเกตบอล", "En Español", "รายชื่อตัวจริง", "Youth League", "UEFA Youth", "ยูธลีก", "Juvenil", "เยาวชน", "Real Madrid C ", "Women", "ทีมหญิง", "ฟุตบอลหญิง", "Cadete", "Infantil", "Alevín"]
@@ -196,6 +203,9 @@ pages:
       - { name: Pundits, google: "\"Real Madrid\" (Henry OR Carragher OR Ferdinand OR Neville OR Rooney OR Keane OR Hargreaves OR Owen OR Richards OR Scholes OR Shearer OR Lineker)", lang: en, include: ["Madrid", "Mbapp", "Vinicius", "Bellingham"] }
       - { name: Mourinho, google: "Mourinho \"Real Madrid\"", lang: en, include: ["Mourinho"] }
       - { name: Leyendas, google: "\"Real Madrid\" (Guti OR Arbeloa OR Valdano OR \"Roberto Carlos\" OR Casillas OR Ramos OR Marcelo OR Kaka OR Ronaldo OR Zidane) elogia", include: ["Madrid"] }
+      # เพิ่ม 25 ธ.ค. 2569: ข่าวพร้อมภาพสะอาดไม่มีโลโก้
+      - { name: Bernabéu Digital, url: "https://www.bernabeudigital.com/rss" }
+      - { name: The Real Champs, url: "https://therealchamps.com/feed/" }
       - { name: Managing Madrid, url: "https://www.managingmadrid.com/rss/index.xml" }
       # ลิงก์ตรงมีภาพ (2026-12-11: ข่าวเด่นมาจาก Google ซึ่งใช้ภาพไม่ได้ วินดิสต้าเลยโพสต์ไม่ได้)
       - { name: Madrid Universal, url: "https://madriduniversal.com/feed/" }

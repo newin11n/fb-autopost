@@ -1,30 +1,38 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 16/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 35/60 ข่าว (เกณฑ์ 6/10)
+  9/10 José Mourinho and Real Madrid's 2027 trophy ambitions
+  9/10 José Mourinho sends defiant message to Real Madrid fans ahead of 2027
+  9/10 How Mourinho convinced Yan Diomande to join Real Madrid
+  8/10 Mourinho's 7-man list has emerged! A 3-word bombshell comment for Arda
+  8/10 Vinicius Jr snubs Mourinho in awkward praise for Carlo Ancelotti
+  ตัดก่อนเขียน (ซ้ำ): José Mourinho sends defiant message to Real Madrid fans ahea → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): Manchester United need Eder Militao more than Eder Militao n → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
+  ตัดก่อนเขียน (ซ้ำ): Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches S → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
+  ตัดก่อนเขียน (ซ้ำ): Arsenal back in for Vinicius Jr - Friday's gossip → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid may have finally found the perfect Thibaut Court → ⚪ มาดริดจับตา คริสตอส มันดาส นายด่านลาซิโอวัย 25 ป
+  ตัดก่อนเขียน (ซ้ำ): Di Marzio: la cesión de Mastantuono en la Fiorentina podría  → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
+  ตัดก่อนเขียน (ซ้ำ): Arsenal ready to target Vinicius Jr again with Real Madrid o → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.55)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.44-0.62)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.41-0.53)
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.56-0.78)
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 3)
+
+[1] Bernabéu Digital: El Real Madrid pagará más de un millón de euros por JJ Gabriel para evitar problemas con el United
+  ✓ ลงสตอรี่แล้ว id=1713513940172230
+  ✓ โพสต์แล้ว id=498481313357999_122214143516769030
+
 ========== เต่าติดเทอร์โบ ==========
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 58/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Y Yan Diomande no falló a Mourinho
-  9/10 José Mourinho and Real Madrid's 2027 trophy ambitions
-  9/10 Mourinho's 7-man list has emerged! A 3-word bombshell comment for Arda
-  9/10 Vinicius Jr snubs Mourinho in awkward praise for Carlo Ancelotti
-  9/10 José Mourinho introduces new demands for Kylian Mbappé and Vinícius Jú
-  ตัดก่อนเขียน (ซ้ำ): Así está la situación de Mastantuono con la Fiorentina y el  → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
-  คัดข่าวซ้ำออกก่อนเขียน 15 ข่าว
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.46-0.62)
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Bernabéu Digital: El Real Madrid compite con Xabi Alonso por la nueva joya de París
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=2209516303105005
-  ✓ โพสต์แล้ว id=498481313357999_122214140198769030
-Gemini waiting: 17 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=7
+Gemini waiting: 10 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10

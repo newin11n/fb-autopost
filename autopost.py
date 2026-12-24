@@ -24,6 +24,7 @@ import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 import quota_guard as qg
+import free_feeds as feeds
 import feedparser
 import requests
 import yaml
@@ -1068,6 +1069,12 @@ def write_post(item, cfg, page_cfg):
         print(f"[!] ไม่มี {key} — ใช้พาดหัวเดิมแทน")
         return fallback, False
     body = fetch_article_text(item)
+    if page_cfg.get("free_feeds"):
+        item["_official"] = feeds.dust_note(item)
+        if item["_official"]:
+            body += ("\n\nข้อมูลทางการล่าสุด (ใช้ประกอบได้เฉพาะเมื่อข่าวนี้พูดถึงฝุ่นในไทย ถ้าใช้ตัวเลขต้องบอกว่าเป็นข้อมูล "
+                     "Air4Thai กรมควบคุมมลพิษ พร้อมเวลาวัด ห้ามปัดหรือแก้ตัวเลข ถ้าต่างจากตัวเลขในข่าว ให้ยึดของข่าวเป็นหลักและแยกให้ชัดว่าวัดคนละเวลา):\n" + item["_official"])
+            print("  แนบค่าฝุ่นจริงจาก Air4Thai")
     prompt = build_prompt(item, body, page_cfg)
     for attempt in range(3):
         try:
@@ -1723,6 +1730,7 @@ def recovery_gate(item, post, page, cfg, heads):
         "date_bangkok": datetime.now(BKK).date().isoformat(),
         "source_title": item["title"],
         "source_text": source[:3900],
+        **({"official_air_quality_data": item["_official"]} if item.get("_official") else {}),
         "headline": post.get("headline", ""),
         "caption": post.get("caption", "")[:1700],
         "live_scheduled_and_same_run_headlines": list(dict.fromkeys(heads))[:260],
@@ -1970,6 +1978,12 @@ def main():
         unique = rank_items(unique, page, cfg, known)
         if page.get("quality_recovery"):
             unique = drop_known_stories(unique, page, cfg, PAGE_HEADS.get(page_id, []))
+        if page.get("free_feeds"):
+            unique = feeds.trending_first(unique, feeds.trends(), dup_of)
+            dust = feeds.dust_story() if datetime.now(BKK).hour >= 7 else None
+            if dust and not qg.get(qg.key("dust-story", page_id, today)):
+                note_need_photo("tao", dust)         # การ์ดต้องมีภาพจริง ให้ระบบ X หาให้
+                qg.put(qg.key("dust-story", page_id, today), True, ttl=20 * 3600)
         todo = []
         if page.get("prefer_photo", True):
             # เลือกข่าวที่มีภาพก่อน (เช็กไม่เกิน 25 ข่าวล่าสุด) ถ้าไม่พอค่อยใช้การ์ดตัวหนังสือ

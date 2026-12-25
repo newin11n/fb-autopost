@@ -1,64 +1,90 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
-  9/10 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑล จมฝุ่น 34 พื้นที่
-  9/10 กทม.จมฝุ่น PM2.5 คุณภาพอากาศเกณฑ์สีส้ม เริ่มมีผลกระทบต่อสุขภาพ 24 พื้น
-  8/10 ‘จตุพร’ สวน ‘ทักษิณ’ มีคนอีกเยอะทุกข์กว่า อ้างทำดีกลบความผิดไม่ได้
-  8/10 “สุชาติ” หนุนเยาวชนเรียนรู้ธรรมชาติจากพื้นที่จริง ปลูกจิตสำนึกรักษ์ทะเ
-  8/10 หมอเลี้ยบ ย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค เปิดเบื้องหลังฝ่าคำ
-  ตัดก่อนเขียน (ซ้ำ): ดีเอสไอ ค้านประกันตัว กัน จอมพลัง เหตุยุ่งเหยิงพยานหลักฐาน!  → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): ประธานกกต. ยันยื่นคำฟ้อง 77 คนคดีฮั้ว สว.แล้ว นัดฟังคำสั่ง 2 → กกต. ส่งสำนวนคดีฮั้ว สว. 77 รายถึงศาลแล้ว จับตา 28
-  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.033, 0.983, 0.198], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.605, 0.005, 0.992, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0.85, 'bottom_clear': True, 'score': 8}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.978, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [[830, 20, 930, 92]], 'main_face_x': None, 'head_cut': True, 'collage': True, 'people_x': [[0.34, 0.99]], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 3}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ฝากระบบ X หาภาพแทน: 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑล จมฝุ่น 3
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.812, 0.038, 0.984, 0.134], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.375, 0.641], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กทม.จมฝุ่น PM2.5 คุณภาพอากาศเกณฑ์สีส้ม เริ่มมีผลกร
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.03, 0.15, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กทม.จมฝุ่น PM2.5 คุณภาพอากาศเกณฑ์สีส้ม เริ่มมีผลกร
-  ฝากระบบ X หาภาพแทน: กทม.จมฝุ่น PM2.5 คุณภาพอากาศเกณฑ์สีส้ม เริ่มมีผลกระทบต่อสุขภ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.032, 0.985, 0.116], 'main_face_x': [0.697, 0.892], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.999], 'face_bottom': 0.88, 'bottom_clear': True, 'score': 8}) “สุชาติ” หนุนเยาวชนเรียนรู้ธรรมชาติจากพื้นที่จริง 
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.957, 0.116], 'main_face_x': [0.178, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.057, 0.73], 'face_bottom': 0.612, 'bottom_clear': False, 'score': 6}) หมอเลี้ยบ ย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.14, 0.74], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 6}) หมอเลี้ยบ ย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค
-  ฝากระบบ X หาภาพแทน: หมอเลี้ยบ ย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค เปิดเบื้อ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] ไทยโพสต์: ‘จตุพร’ สวน ‘ทักษิณ’ มีคนอีกเยอะทุกข์กว่า อ้างทำดีกลบความผิดไม่ได้
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (off_scope)
-
-[2] ข่าวสด: “สุชาติ” หนุนเยาวชนเรียนรู้ธรรมชาติจากพื้นที่จริง ปลูกจิตสำนึกรักษ์ทะเล
-  ข้าม: editorial recovery gate (duplicate)
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 11/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~19 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Pundits (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Mourinho (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Leyendas (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 40/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 6/10)
-  9/10 José Mourinho and Real Madrid's 2027 trophy ambitions
-  9/10 José Mourinho sends defiant message to Real Madrid fans ahead of 2027
-  8/10 "Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champio
-  8/10 ปืนใหญ่เอาจริง?! สื่อดังเผย อาร์เซน่อล จ่อรื้อแผนล่า "วินิซิอุส" ม.ค. 
-  8/10 How Mourinho convinced Yan Diomande to join Real Madrid
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho and Real Madrid's 2027 trophy ambitions → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho sends defiant message to Real Madrid fans ahea → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): ปืนใหญ่เอาจริง?! สื่อดังเผย อาร์เซน่อล จ่อรื้อแผนล่า "วินิซิ → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): How Mourinho convinced Yan Diomande to join Real Madrid → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid: Yan Diomandé, José Mourinho made a 5 a.m. call → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
-  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
+  AI score cache: 2/35 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 34 (char 33)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 0/35 ข่าว (เกณฑ์ 6/10)
+  4/10 La alternativa a Vinicius si sale es el objetivo del PSG: Kenan Yildiz
+  3/10 Los tiempos serán claves en la operación del Real Madrid por Olise
+  0/10 Arsenal's newfound Vinicius Junior interest fixes a huge Real Madrid h
+  0/10 Rodrygo's Real Madrid return comes with one brutally honest reality ch
+  0/10 La tarea pendiente que Endrick y Vinicius compartirán en Navidad
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 36 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=25
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: PPTV (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ช่อง 3 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: Sanook (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: Thai PBS (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: TNN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: เนชั่นทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: workpoint TODAY (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: กรุงเทพธุรกิจ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abangkokbiznews.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ช่องวัน31 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: แนวหน้า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ข่าวการเมือง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%99%20OR%20%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A2%20OR%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%20OR%20%E0%B8%AA%E0%B8%AA.%20%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%20OR%20%E0%B8%8B%E0%B8%B1%E0%B8%94%20OR%20%E0%B8%AA%E0%B8%A7%E0%B8%99%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ข่าวดราม่า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2%20OR%20%E0%B9%84%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%A5%20OR%20%E0%B9%81%E0%B8%89%20OR%20%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%87%20OR%20%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ข่าวคดีดัง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B8%E0%B8%A1%20OR%20%E0%B8%A8%E0%B8%B2%E0%B8%A5%20OR%20%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%AA%E0%B9%84%E0%B8%AD%20OR%20%E0%B8%9F%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%20OR%20%E0%B8%97%E0%B8%B8%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  Editorial reject cache: 2 unchanged sources skipped
+  AI score cache: 1/45 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 23/45 ข่าว (เกณฑ์ 6/10)
+  9/10 อธิบดี DSI เผยต้องรื้อดูสำนวนอั้งยี่-ฟอกเงินฮั้วสว. ใหม่ทั้งหมด หลังอั
+  9/10 วรศิษฎ์ ลั่น พร้อมพิสูจน์ความบริสุทธิ์ ไม่กังวลบิดาติด 1 ใน 77 คดีฮั้ว
+  9/10 ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน์ ชี้ หากไม่ซื่อสัตย
+  9/10 อธิบดีดีเอสไอ เผยสำนวนฮั้วสว. อั้งยี่-ฟอกเงิน ต้องรื้อดูใหม่ทั้งหมด เห
+  9/10 DSI ค้านประกันตัว ‘กัน จอมพลัง’ เหตุยุ่งเหยิงกับพยานหลักฐาน
+  ตัดก่อนเขียน (ซ้ำ): อธิบดีดีเอสไอ เผยสำนวนฮั้วสว. อั้งยี่-ฟอกเงิน ต้องรื้อดูใหม่ → ป.ป.ท. จับอดีตพนักงานเทศบาลในคดีเงินกองทุนชุมชน 11
+  ตัดก่อนเขียน (ซ้ำ): ป.ป.ท. จับแล้ว! อดีตพนักงานทต. โกงกองทุนชุมชน 111 กรรม 1.2 ล → ป.ป.ท. จับอดีตพนักงานเทศบาลในคดีเงินกองทุนชุมชน 11
+  ตัดก่อนเขียน (ซ้ำ): ศุภณัฐ ซัด ส.ก. ไม่ใช่สมบัติส่วนตัวหาผลประโยชน์ ย้ำ ปชน.ไม่เ → 🚆 เริ่มวันนี้ รฟท. เพิ่มรถไฟพิเศษ 40 เที่ยว รับการ
+  ตัดก่อนเขียน (ซ้ำ): รทสช. สั่ง ‘บุญญาพร’ อดีตสส. แจงภายใน 7 วันหลังถูกป.ป.ช.ชี้ม → 📦 สั่งลุยตรวจตู้สินค้า 114 ตู้ หวั่นขนขยะอิเล็กทรอ
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.841, 0.42, 0.985, 0.93], 'main_face_x': [0.285, 0.544], 'head_cut': False, 'collage': False, 'people_x': [0.285, 0.725], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) อธิบดี DSI เผยต้องรื้อดูสำนวนอั้งยี่-ฟอกเงินฮั้วสว
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.47, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) อธิบดี DSI เผยต้องรื้อดูสำนวนอั้งยี่-ฟอกเงินฮั้วสว
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) อธิบดี DSI เผยต้องรื้อดูสำนวนอั้งยี่-ฟอกเงินฮั้วสว
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 9 ข่าว
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.05, 0.985, 0.13], 'main_face_x': [0.39, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.19, 0.95], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) วรศิษฎ์ ลั่น พร้อมพิสูจน์ความบริสุทธิ์ ไม่กังวลบิด
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.98], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) วรศิษฎ์ ลั่น พร้อมพิสูจน์ความบริสุทธิ์ ไม่กังวลบิด
+  ฝากระบบ X หาภาพแทน: วรศิษฎ์ ลั่น พร้อมพิสูจน์ความบริสุทธิ์ ไม่กังวลบิดาติด 1 ใน 
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.044, 0.932, 0.104], 'main_face_x': [0.413, 0.627], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.771], 'face_bottom': 0.457, 'bottom_clear': True, 'score': 8}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.05, 0.985, 0.98], 'main_face_x': [0.37, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.77], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.1], 'main_face_x': [0.03, 0.35], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.35], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 3}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.89, 0.05, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.79, 0.83], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 3}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.98, 0.2], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 1}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.046, 0.911, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 2}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.015, 0.985, 0.088], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.05, 0.985, 0.98], 'main_face_x': [0.37, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.77], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.1], 'main_face_x': [0.03, 0.35], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.35], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 3}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.89, 0.05, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.79, 0.83], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 3}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.98, 0.2], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 1}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.046, 0.911, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 2}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.015, 0.985, 0.088], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน
+  ฝากระบบ X หาภาพแทน: ศุภณัฐ ฉะ สก.ไม่ใช่สมบัติส่วนตัว ให้ใครไปหาประโยชน์ ชี้ หากไ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] มติชน: อธิบดี DSI เผยต้องรื้อดูสำนวนอั้งยี่-ฟอกเงินฮั้วสว. ใหม่ทั้งหมด หลังอัยการตีกลับพร้อมข้อแนะนำ
+  ✓ ลงสตอรี่แล้ว id=1532806738725103
+  ✓ โพสต์แล้ว id=533904023765526_1032932003218571
+Gemini waiting: 34 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=21

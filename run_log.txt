@@ -1,91 +1,77 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 14/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 2/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 6/10)
-  9/10 แฉเส้นเงินเครือข่าย ‘กัน จอมพลัง’ โอนสด-บัญชีม้าทะลุ 70 ล้าน ชี้ 3 สเต
-  9/10 เปิดพฤติการณ์ ‘กัน จอมพลัง’ พร้อมพวก คดีฟอกเงิน-ฉ้อโกง ยอดหมุนเวียนกว่
-  9/10 ‘อภิสิทธิ์-เทพไท’ อ่านฉากทัศน์การเมืองปี 70
-  9/10 ฉก.ควบคุมมลพิษ ลุยตรวจดินชลบุรี ตามรอยกากอุตสาหกรรมฝังกลบ หลังขนย้ายออ
-  9/10 ฉก.ควบคุมมลพิษ ลุยต่อถึงขั้นตรวจดิน รอยกากอุตสาหกรรมฝังกลบ หลังขนย้ายอ
-  ตัดก่อนเขียน (ซ้ำ): เปิดพฤติการณ์ ‘กัน จอมพลัง’ พร้อมพวก คดีฟอกเงิน-ฉ้อโกง ยอดหม → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
-  กำลังมาแรง (การพนัน): ปชป.ยื่นฟ้องตรงศาลอาญาคดีทุจริต เอาผิด “อนุทิน-เนวิน” ปมเอื้
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: ปชป.ยื่นฟ้องตรงศาลอาญาคดีทุจริต เอาผิด “อนุทิน-เนวิน” ปมเอื้
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.052, 0.975, 0.165], 'main_face_x': [0.34, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.02, 1.0], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 6}) แฉเส้นเงินเครือข่าย ‘กัน จอมพลัง’ โอนสด-บัญชีม้าทะ
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 8 ข่าว
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.16, 0.15], 'main_face_x': [0.28, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.28, 1.0], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 8}) แฉเส้นเงินเครือข่าย ‘กัน จอมพลัง’ โอนสด-บัญชีม้าทะ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.16, 0.15], 'main_face_x': [0.28, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.28, 1.0], 'face_bottom': 0.76, 'bottom_clear': True, 'score': 8}) แฉเส้นเงินเครือข่าย ‘กัน จอมพลัง’ โอนสด-บัญชีม้าทะ
-  ฝากระบบ X หาภาพแทน: แฉเส้นเงินเครือข่าย ‘กัน จอมพลัง’ โอนสด-บัญชีม้าทะลุ 70 ล้าน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.04, 0.04, 0.16, 0.12], 'main_face_x': [0.08, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.08, 0.85], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 7}) ‘อภิสิทธิ์-เทพไท’ อ่านฉากทัศน์การเมืองปี 70
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.05, 0.2, 0.08], 'main_face_x': [0.38, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.72], 'face_bottom': 0.28, 'bottom_clear': False, 'score': 5}) ‘อภิสิทธิ์-เทพไท’ อ่านฉากทัศน์การเมืองปี 70
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.04, 0.2, 0.16], 'main_face_x': [0.38, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.77], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) ‘อภิสิทธิ์-เทพไท’ อ่านฉากทัศน์การเมืองปี 70
-  ฝากระบบ X หาภาพแทน: ‘อภิสิทธิ์-เทพไท’ อ่านฉากทัศน์การเมืองปี 70
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.05, 0.98, 0.25], 'main_face_x': [0.55, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ฉก.ควบคุมมลพิษ ลุยตรวจดินชลบุรี ตามรอยกากอุตสาหกรร
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.141, 0.281], 'head_cut': False, 'collage': False, 'people_x': [0.125, 0.884], 'face_bottom': 0.584, 'bottom_clear': False, 'score': 6}) ฉก.ควบคุมมลพิษ ลุยตรวจดินชลบุรี ตามรอยกากอุตสาหกรร
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.95, 0.15], 'main_face_x': [0.58, 0.82], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ฉก.ควบคุมมลพิษ ลุยต่อถึงขั้นตรวจดิน รอยกากอุตสาหกร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.16], 'main_face_x': [0.53, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ฉก.ควบคุมมลพิษ ลุยต่อถึงขั้นตรวจดิน รอยกากอุตสาหกร
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด
-  ฝากระบบ X หาภาพแทน: แฉแผน! "กัน จอมพลัง" ตั้งมูลนิธิฟอกเงิน | Thairath
-  ฝากระบบ X หาภาพแทน: เปิดนาที ตร.-DSI ไล่ล่า "กัน จอมพลัง" ซิ่งกลางดึก | Thairath
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.103, 0.985, 0.207], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ปราจีนบุรีโมเดล ฉก.คพ. ทีม 3 ตรวจ พบ2โรงงานวัสดุกอ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 3 (สำรอง 0)
-
-[1] ข่าวสด: ฉก.ควบคุมมลพิษ ลุยตรวจดินชลบุรี ตามรอยกากอุตสาหกรรมฝังกลบ หลังขนย้ายออกกว่า 3,678 ตัน
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=3012528239110274
-  ✓ โพสต์แล้ว id=533904023765526_1033255269852911
-
-[2] มติชน: ฉก.ควบคุมมลพิษ ลุยต่อถึงขั้นตรวจดิน รอยกากอุตสาหกรรมฝังกลบ หลังขนย้ายออกกว่า 3,678 ตัน
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AjqBi0r1hDQjkw_0fHvDl4)
-  ตั้งเวลาโพสต์ 18:30
-  ✓ ลงสตอรี่แล้ว id=1200467509607673
-  ✓ โพสต์แล้ว id=533904023765526_1033256973186074
-
-[3] มติชน: ปราจีนบุรีโมเดล ฉก.คพ. ทีม 3 ตรวจ พบ2โรงงานวัสดุกองล้นพื้นที่ จี้ปรับปรุงให้ถูกต้องตามกฎหมาย
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 13/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 14/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~33 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 48/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 40/60 ข่าว (เกณฑ์ 6/10)
-  9/10 English media is somehow underrating Jude Bellingham once again
-  9/10 "Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champio
-  9/10 Vinicius Jr to Arsenal is BACK ON! Gunners ready sensational January m
+  AI score cache: 9/60 unchanged items
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+คัดข่าวตามความน่าสนใจ: ผ่าน 36/60 ข่าว (เกณฑ์ 6/10)
   9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
   9/10 José Mourinho sends defiant message to Real Madrid fans ahead of 2027
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho and Real Madrid's 2027 trophy ambitions → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): Michael Olise will sign for Real Madrid – top German source → 🔥 รายงานระบุ โอลิเซ่ อาจย้ายซบ เรอัล มาดริด ในอนาค
-  คัดข่าวซ้ำออกก่อนเขียน 18 ข่าว
-  ฝากระบบ X หาภาพแทน: HISTORY: Mourinho Ends 2026 By Taking Pep's Record!
-  ฝากระบบ X หาภาพแทน: 'I won't let you down and I'm ready to die': Real Madrid sta
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.31-0.45)
-  ฝากระบบ X หาภาพแทน: Mourinho seeks a high-level midfielder from Serie A - Insand
-  ฝากระบบ X หาภาพแทน: เอ็มบัปเป้ ชวน โอลิเซ่ มาล่าความสำเร็จด้วยกันที่ มาดริด
-  ฝากระบบ X หาภาพแทน: Mbappe and Konate trying to convince Olise to join Real Madr
-ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Bernabéu Digital: Se acabó la paz: la relación entre el Real Madrid y el Barcelona está completamente rota
+  8/10 English media is somehow underrating Jude Bellingham once again
+  8/10 "Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champio
+  8/10 HISTORY: Mourinho Ends 2026 By Taking Pep's Record!
+  ตัดก่อนเขียน (ซ้ำ): José Mourinho sends defiant message to Real Madrid fans ahea → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): "Vinicius puede llevar al Arsenal al siguiente nivel, ganar  → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Bombazo: el Arsenal reactiva su plan y volverá a por Viniciu → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal's newfound Vinicius Junior interest fixes a huge Rea → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Arsenal back in for Vinicius Jr - Friday's gossip → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): อาร์เซน่อล มีลุ้น เรอัล มาดริด พร้อมปล่อย วินิซิอุส ตลาดมกรา → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Vinicius Jr to Arsenal is BACK ON! Gunners ready sensational → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): ปืนใหญ่เอาจริง?! สื่อดังเผย อาร์เซน่อล จ่อรื้อแผนล่า "วินิซิ → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
-  ✓ ลงสตอรี่แล้ว id=1454341423122891
-  ✓ โพสต์แล้ว id=498481313357999_122214208862769030
-Gemini waiting: 143 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=35, gemini-3.5-flash-lite 503=3, gemini-flash-latest network=1, gemini-flash-lite-latest 200=2
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.02, 0.15, 0.28], 'main_face_x': [0.23, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.46, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) Olise y Haaland, el doble golpe que prepara el Rea
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: Olise y Haaland, el doble golpe que prepara el Real Madrid: 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.31, 0.91], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) Mastantuono’s Fiorentina loan spell likely to cont
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.88], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) Mastantuono’s Fiorentina loan spell likely to cont
+  ฝากระบบ X หาภาพแทน: Mastantuono’s Fiorentina loan spell likely to continue–repor
+  ฝากระบบ X หาภาพแทน: Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches S
+  ฝากระบบ X หาภาพแทน: Franco Mastantuono's camp set for Fiorentina talks as Real M
+ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 3 (สำรอง 2)
+
+[1] The Real Champs: English media is somehow underrating Jude Bellingham once again
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1178721161368835
+  ✓ โพสต์แล้ว id=498481313357999_122214216890769030
+
+[2] Bernabéu Digital: Desvela L'Équipe que Mbappé y Konaté convencen a Olise de fichar por el Real Madrid
+  ข้าม: editorial recovery gate (duplicate)
+
+[3] The Real Champs: Real Madrid have the perfect Michael Olise-sized plan for 2027
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AUZinukMHtrqopthESSFk9)
+  ตั้งเวลาโพสต์ 19:31
+  ✓ ลงสตอรี่แล้ว id=1477741117296975
+  ✓ โพสต์แล้ว id=498481313357999_122214217970769030
+
+[4] Marca: Los guardaespaldas de Mourinho
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ตั้งเวลาโพสต์ 19:53
+  ✓ ลงสตอรี่แล้ว id=1497966182309351
+  ✓ โพสต์แล้ว id=122214218150769030
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 15/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 1/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Expecting value: line 23 column 28 (char 764)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 0/60 ข่าว (เกณฑ์ 6/10)
+  4/10 ฉลุย!บอร์ดการบินไทยเคาะ ‘วรางคณา ลือโรจน์วงศ์’นั่ง ดีดี.คนใหม่
+  0/10 ระบบคืนภาษีใหม่สะเทือนห้างญี่ปุ่น ยอดขายปลอดภาษีลดฮวบ
+  0/10 เสถียร ชี้ปีใหม่คึกคักไม่สุด เหตุคนระวังใช้จ่าย แนะรัฐเข้มปลอดภัย-หนุน
+  0/10 มงคลข่าวสด – สมเด็จพระสังฆราช พระชนมายุ 100 พรรษา
+  0/10 แม็กกี้ ศุทธสิทธิ์ เปิด 4 ข้อ เตือนพนง.3,000 ชีวิต อย่าลืมเช็กสิทธิ หล
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 88 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=26, gemini-3.5-flash-lite 503=2, gemini-flash-latest 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=3, gemini-flash-lite-latest 503=2

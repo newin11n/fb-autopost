@@ -1,29 +1,101 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/43 ข่าว (เกณฑ์ 6/10)
+  9/10 “อำนวย” ตั้งคำถามแยก 3 คดี “กัน จอมพลัง” ทำไม? แนะ DSI ผนึกตำรวจรวมสำน
+  9/10 ปชป.ยื่นฟ้องตรงศาลทุจริต ฟันหนู-เน-นก พ่วงรมต.ดังอีก3ราย โยงปมเอื้อเว็
+  9/10 กรมการจัดหางาน สั่งเร่งสอบดราม่า จินเจียหยู - เบสท์ ต่างชาติทำงานในไทย
+  9/10 เดลินิวส์ 26 ธ.ค. กัน-ลูกน้องวืดประกัน คอตกนอนคุก ทนายตั้มตามเย้ยส่งเข
+  9/10 อย่าท้าทายระบบ! ‘ทนายเดชา’ วิจารณ์ปม ‘เบส-จินเจียหยู’ จ่อลุยสอบกฎหมายต
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดก่อนเขียน (ซ้ำ): เดลินิวส์ 26 ธ.ค. กัน-ลูกน้องวืดประกัน คอตกนอนคุก ทนายตั้มตา → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): DSI คุมตัว ‘กัน จอมพลัง’ ฝากขังผัดแรก ค้านประกันตัว → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): คุม “กัน จอมพลัง” ฝากขังศาลผัดแรก DSI ค้านประกัน | ม่ะ จะเล่ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): พณ.ปลื้ม 11 เดือนทะลุ 10 ล้านล. ส่งออกพย.พุ่ง 29.7% ‘ไฮเทค-เ → 📈 พาณิชย์อวดส่งออกพฤศจิกายนพุ่งเกือบสามสิบเปอร์เซ็
+  ตัดก่อนเขียน (ซ้ำ): เตรียมหนาวสุดขั้ว! มวลอากาศเย็นจากจีนถึงคืนนี้ เตือน “อีสาน” → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
+  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
+  ฝากระบบ X หาภาพแทน: “อำนวย” ตั้งคำถามแยก 3 คดี “กัน จอมพลัง” ทำไม? แนะ DSI ผนึกต
+  ฝากระบบ X หาภาพแทน: ปชป.ยื่นฟ้องตรงศาลทุจริต ฟันหนู-เน-นก พ่วงรมต.ดังอีก3ราย โยง
+  ฝากระบบ X หาภาพแทน: กรมการจัดหางาน สั่งเร่งสอบดราม่า จินเจียหยู - เบสท์ ต่างชาติ
+  ฝากระบบ X หาภาพแทน: อย่าท้าทายระบบ! ‘ทนายเดชา’ วิจารณ์ปม ‘เบส-จินเจียหยู’ จ่อลุย
+  ฝากระบบ X หาภาพแทน: “รัชญา” ประกาศลาออกพรรคประชาชน ขอทำงาน ส.ก.อิสระ ย้ำไม่ทิ้งช
+  ฝากระบบ X หาภาพแทน: “ธนเดช” ซัด “รัชญา” งูเห่า! จี้ลาออก ส.ก.ลาดพร้าว ลั่นอุดมกา
+  ฝากระบบ X หาภาพแทน: ชาวเน็ตฟังแล้วตกใจ! เอกภพ เผยในโหนกระแส กัน จอมพลัง เคยสั่งห
+  ฝากระบบ X หาภาพแทน: ฟอกเงิน หลังพบพิรุธปมเส้นเงิน 46 ล้าน “จินเจียหยู” ตั้งโต๊ะแ
+  ฝากระบบ X หาภาพแทน: แฉ “กัน จอมพลัง” อหังการ์ ต้องเป็นที่ 1 สกัด “นัทปง” ขึ้นฮอฯ
+  ฝากระบบ X หาภาพแทน: “ทวี” โต้ “ปกรณ์” รัฐบาลต้องบริหารด้วยมือสะอาด ไม่ใช่ปิดกั้น
+ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 2 unchanged sources skipped
-  AI score cache: 47/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 1 unchanged sources skipped
+คัดข่าวตามความน่าสนใจ: ผ่าน 43/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Acercamiento total con Bellingham: su renovación con el Real Madrid, p
   9/10 Mourinho: “We will fight together to achieve everything in 2027”
   9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
-  8/10 Confirman que el vestuario del Real Madrid está convencido de que este
-  8/10 Jose Mourinho is completely right to keep Alvaro Carreras from Roma
-  8/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
-  ตัดก่อนเขียน (ซ้ำ): 'A historic comeback is coming': Real Madrid supporters resp → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): 'I won't let you down and I'm ready to die': Real Madrid sta → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
-  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
+  9/10 Real Madrid close on mind-blowing, multi-year Jude Bellingham contract
+  9/10 'A historic comeback is coming': Real Madrid supporters respond to Jos
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดก่อนเขียน (ซ้ำ): Mourinho: “We will fight together to achieve everything in 2 → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): José Mourinho Says Real Madrid Will "Fight For Everything" I → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): Bombazo: el Arsenal reactiva su plan y volverá a por Viniciu → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Insisten en el interés del Real Madrid por Christos Mandas:  → ⚪ มาดริดจับตา คริสตอส มันดาส นายด่านลาซิโอวัย 25 ป
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid open door to Vinicius Junior loan as Arsenal mon → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): 'A win-win-win for everyone involved': Fans react to Arsenal → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): เอ็มบัปเป้ ชวน โอลิเซ่ มาล่าความสำเร็จด้วยกันที่ มาดริด → ⚪️ เรอัล มาดริด วางแผนงานสำคัญในปี 2027 เตรียมเดิน
+  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
+  ฝากระบบ X หาภาพแทน: Real Madrid close on mind-blowing, multi-year Jude Bellingha
   ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.71], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 6}) Real Madrid close on mind-blowing, multi-year Jude
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 8}) Real Madrid close on mind-blowing, multi-year Jude
-ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: The 'secret' of Real Madrid's defensive consistency under Jo
+  ฝากระบบ X หาภาพแทน: Jose Mourinho is completely right to keep Alvaro Carreras fr
+  ฝากระบบ X หาภาพแทน: Real Madrid: 65% in AS poll back Mourinho over referees
+  ฝากระบบ X หาภาพแทน: José Mourinho sends blunt message to Vinícius Júnior amid Ar
+  ฝากระบบ X หาภาพแทน: Real Madrid’s defensive depth allows Mourinho to shuffle his
+  ฝากระบบ X หาภาพแทน: Mourinho's stamp: 14 defensive line-ups to protect Real Madr
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.95], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 9}) El fichaje de Olise por el Real Madrid es inevitab
+  ฝากระบบ X หาภาพแทน: El fichaje de Olise por el Real Madrid es inevitable y podrí
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: Sky Sports: el Madrid escucharía ofertas por Vinicius en ene
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.02, 0.15, 0.28], 'main_face_x': [0.23, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.46, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) Olise y Haaland, el doble golpe que prepara el Rea
+  ฝากระบบ X หาภาพแทน: Olise y Haaland, el doble golpe que prepara el Real Madrid: 
+  ฝากระบบ X หาภาพแทน: Endrick to AC Milan: Mourinho wants him at Real Madrid
+  ฝากระบบ X หาภาพแทน: Marc Cucurella: Mourinho Call Helped Seal Real Madrid Move
+  ฝากระบบ X หาภาพแทน: Real Madrid’s €125m gamble starts to pay off under Jose Mour
+  ฝากระบบ X หาภาพแทน: อาร์เซน่อล มีลุ้น เรอัล มาดริด พร้อมปล่อย วินิซิอุส ตลาดมกรา
+  ฝากระบบ X หาภาพแทน: Vinicius Jr to Arsenal is BACK ON! Gunners ready sensational
+ข่าวใหม่ 34 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 3 (สำรอง 3)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-Gemini waiting: 2 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3
+[1] Bernabéu Digital: Acercamiento total con Bellingham: su renovación con el Real Madrid, prácticamente cerrada
+  ✓ ลงสตอรี่แล้ว id=1475418127651097
+  ✓ โพสต์แล้ว id=498481313357999_122214270404769030
+
+[2] The Real Champs: Vinicius Junior's latest comments prove nobody gets him like Carlo Ancelotti
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 06:31
+  ✓ ลงสตอรี่แล้ว id=1823039479594603
+  ✓ โพสต์แล้ว id=122214270608769030
+
+[3] Bernabéu Digital: Una cesión con opción de compra podría ser la vía "factible" que busca Vinicius
+  ข้าม: editorial recovery gate (duplicate)
+
+[4] Bernabéu Digital: Rodrygo aparca su renovación con el Real Madrid: tiene otra prioridad
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (duplicate)
+
+[5] Bernabéu Digital: Desvela L'Équipe que Mbappé y Konaté convencen a Olise de fichar por el Real Madrid
+  ข้าม: editorial recovery gate (duplicate)
+
+[6] Bernabéu Digital: Ven a Gianluca Prestianni jugando en el Real Madrid en un futuro cercano
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ข้าม: editorial recovery gate (off_scope)
+Gemini waiting: 78 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=23, gemini-3.5-flash-lite 503=3, gemini-flash-latest network=1, gemini-flash-lite-latest 200=8, gemini-flash-lite-latest 503=1

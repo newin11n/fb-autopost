@@ -1,56 +1,83 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 14/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Editorial reject cache: 1 unchanged sources skipped
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 53 column 7 (char 2081)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 17/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+บนเพจวันนี้มีแล้ว 18/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 51/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 36/60 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 2 unchanged sources skipped
+  AI score cache: 46/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 38/60 ข่าว (เกณฑ์ 6/10)
+  9/10 José Mourinho sends blunt message to Vinícius Júnior amid Arsenal's re
   9/10 Report: Jose Mourinho’s message to Real Madrid ahead of January transf
+  9/10 Barca ex-player Pedro recalls Guardiola’s explosive 2011 Champions Lea
   9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
   9/10 José Mourinho sends defiant message to Real Madrid fans ahead of 2027
-  8/10 Vinicius Junior's latest comments prove nobody gets him like Carlo Anc
-  8/10 Christmas crystal ball: Will Man United beat the drop? Can anybody cha
-  ตัดก่อนเขียน (ซ้ำ): Vinicius Junior's latest comments prove nobody gets him like → ⚪️ วินิซิอุส จูเนียร์ เปิดใจผ่านบทสัมภาษณ์ยาวกับ A
-  ตัดก่อนเขียน (ซ้ำ): Mastantuono’s Fiorentina loan spell likely to continue–repor → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s defensive depth allows Mourinho to shuffle his → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Mourinho's stamp: 14 defensive line-ups to protect Real Madr → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho's secret to strengthening Real Madrid's defens → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho's Real Madrid fully fortified with '10 bodygua → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches S → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
-  ตัดก่อนเขียน (ซ้ำ): Vinicius Jr snubs Mourinho in awkward praise for Carlo Ancel → ⚪️ วินิซิอุส จูเนียร์ เปิดใจผ่านบทสัมภาษณ์ยาวกับ A
-  คัดข่าวซ้ำออกก่อนเขียน 17 ข่าว
-  ฝากระบบ X หาภาพแทน: Report: Jose Mourinho’s message to Real Madrid ahead of Janu
-  ฝากระบบ X หาภาพแทน: Real Madrid close on mind-blowing, multi-year Jude Bellingha
-  ฝากระบบ X หาภาพแทน: 'A historic comeback is coming': Real Madrid supporters resp
-  ฝากระบบ X หาภาพแทน: Ballon d'Or 2027 Power Rankings: Lamine Yamal, Raphina, Kyli
+  ตัดก่อนเขียน (ซ้ำ): 'A historic comeback is coming': Real Madrid supporters resp → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): The secret to Real Madrid’s defensive solidity under Jose Mo → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
+  ตัดก่อนเขียน (ซ้ำ): Sky Sports: el Madrid escucharía ofertas por Vinicius en ene → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): 'I won't let you down and I'm ready to die': Real Madrid sta → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
+  ตัดก่อนเขียน (ซ้ำ): José Mourinho and Real Madrid's 2027 trophy ambitions → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  คัดข่าวซ้ำออกก่อนเขียน 21 ข่าว
+  ฝากระบบ X หาภาพแทน: José Mourinho sends blunt message to Vinícius Júnior amid Ar
+  ฝากระบบ X หาภาพแทน: Barca ex-player Pedro recalls Guardiola’s explosive 2011 Cha
+  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
+  ฝากระบบ X หาภาพแทน: Jose Mourinho is completely right to keep Alvaro Carreras fr
+  ฝากระบบ X หาภาพแทน: Real Madrid: 65% in AS poll back Mourinho over referees
+  ฝากระบบ X หาภาพแทน: วินิซิอุสหลุดสำรองต่อเนื่อง! สื่อตีข่าวเตรียมลาเรอัล มาดริด 
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.02, 0.15, 0.28], 'main_face_x': [0.23, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.46, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) Olise y Haaland, el doble golpe que prepara el Rea
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Real Madrid’s €125m gamble starts to pay off under Jose Mour
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 15 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
-[1] Daily Mail: Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of European football with Real Madrid? Our experts have their say
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 15/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+คัดข่าวตามความน่าสนใจ: ผ่าน 30/60 ข่าว (เกณฑ์ 6/10)
+  9/10 "กัน จอมพลัง" ถึงเรือนจำ "ทนายตั้ม" รอส่งตะโกนลั่น "ไม่ต้องห่วงข้างนอก
+  9/10 เปิดเหตุผล ศาลอาญาไม่ให้ประกัน “กัน จอมพลัง” พร้อมพวก ชี้พฤติการณ์เป็น
+  9/10 เปิดเหตุผลศาลไม่ให้ประกันตัว ‘กัน จอมพลัง’
+  9/10 หนาวรับลมแรงส่งท้ายปี! 26-29 ธ.ค. ไทยตอนบนอุณหภูมิลดฮวบ อีสานลงหนักสุด
+  9/10 ศาลอาญาไม่ให้ประกัน ‘กัน จอมพลัง’ พร้อมพวกรวม 3 ราย ชี้พฤติการณ์แห่งคด
+  ตัดก่อนเขียน (ซ้ำ): เปิดเหตุผล ศาลอาญาไม่ให้ประกัน “กัน จอมพลัง” พร้อมพวก ชี้พฤต → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): เปิดเหตุผลศาลไม่ให้ประกันตัว ‘กัน จอมพลัง’ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): ศาลอาญาไม่ให้ประกัน ‘กัน จอมพลัง’ พร้อมพวกรวม 3 ราย ชี้พฤติก → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): เปิดเหตุผล ศาลไม่ให้ประกัน “กัน จอมพลัง” ชี้พฤติการณ์ร้ายแรง → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): ไม่ให้ประกัน "กัน จอมพลัง" คดีฟอกเงินบริจาค → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.02, 0.09, 0.15], 'main_face_x': [0.6, 0.88], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.98], 'face_bottom': 0.28, 'bottom_clear': False, 'score': 4}) "กัน จอมพลัง" ถึงเรือนจำ "ทนายตั้ม" รอส่งตะโกนลั่น
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.605, 0.887], 'head_cut': False, 'collage': True, 'people_x': [0.169, 1.0], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 6}) "กัน จอมพลัง" ถึงเรือนจำ "ทนายตั้ม" รอส่งตะโกนลั่น
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (off_scope)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.901, 0.015, 0.99, 0.088], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) หนาวรับลมแรงส่งท้ายปี! 26-29 ธ.ค. ไทยตอนบนอุณหภูมิ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.016, 0.984, 0.063], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) หนาวรับลมแรงส่งท้ายปี! 26-29 ธ.ค. ไทยตอนบนอุณหภูมิ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
+  ฝากระบบ X หาภาพแทน: หนาวรับลมแรงส่งท้ายปี! 26-29 ธ.ค. ไทยตอนบนอุณหภูมิลดฮวบ อีสา
+  ฝากระบบ X หาภาพแทน: "กัน"ฝาก"ทนายโรส" บนรถเข้าเรือนจำ เมิน "ทนายตั้ม" ตะโกนรันวง
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.963, 0.144], 'main_face_x': [0.575, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.134, 0.852], 'face_bottom': 0.315, 'bottom_clear': True, 'score': 7}) วุ่นต่อเนื่อง! สก.ลาดพร้าว พรรคประชาชน ทิ้งทุ่น ขอ
+  ฝากระบบ X หาภาพแทน: วุ่นต่อเนื่อง! สก.ลาดพร้าว พรรคประชาชน ทิ้งทุ่น ขอเป็นสก.อิส
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.87, 0.37, 0.98], 'main_face_x': [0.53, 0.64], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 4}) "ถ้าจะหยุดเลือดตอนนี้ ต้องโปะเงินปีละหมื่นล้าน" งบ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.65], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.99], 'face_bottom': 0.82, 'bottom_clear': True, 'score': 6}) "ถ้าจะหยุดเลือดตอนนี้ ต้องโปะเงินปีละหมื่นล้าน" งบ
+  ฝากระบบ X หาภาพแทน: "ถ้าจะหยุดเลือดตอนนี้ ต้องโปะเงินปีละหมื่นล้าน" งบ 'บัตรทอง'
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.038, 0.985, 0.169], 'main_face_x': [0.439, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.039, 0.986], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.015, 0.985, 0.104], 'main_face_x': [0.375, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.177, 0.803], 'face_bottom': 0.518, 'bottom_clear': True, 'score': 7}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.015, 0.993, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.044, 0.963, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.16], 'main_face_x': [0.58, 0.85], 'head_cut': False, 'collage': True, 'people_x': [0.17, 0.93], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 6}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
+  ฝากระบบ X หาภาพแทน: ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับอยากช่วยปร
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[2] Marca: Hazard: “En mi mejor momento no tenía nada que envidiar a Cristiano Ronaldo”
-  ✓ ลงสตอรี่แล้ว id=29426995353618324
-  ✓ โพสต์แล้ว id=498481313357999_122214223832769030
-Gemini waiting: 42 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11, gemini-3.5-flash-lite 503=3, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=3, gemini-flash-lite-latest 503=1
+[1] ไทยรัฐ: "กัน จอมพลัง" ถึงเรือนจำ "ทนายตั้ม" รอส่งตะโกนลั่น "ไม่ต้องห่วงข้างนอก"
+  ข้าม: editorial recovery gate (duplicate)
+
+[2] ไทยโพสต์: “ปราจีนบุรีโมเดล” ฉก.คพ. ทีม 3 ตรวจ 2 โรงงาน พบวัสดุกองล้นพื้นที่ แนะเร่งปรับปรุงให้ถูกต้องตามกฎหมาย
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=2158627654858291
+  ✓ โพสต์แล้ว id=533904023765526_1033417143170057
+Gemini waiting: 37 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=24, gemini-3.5-flash-lite 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=4, gemini-flash-lite-latest 503=1

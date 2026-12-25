@@ -1,121 +1,127 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 7/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ดีเอสไอคุมตัว ‘กัน จอมพลัง’ กับพวกฝากขังศาลอาญา ค้านประกัน
-  9/10 ปชป. ฟ้องตรงศาลอาญาคดีทุจริตฯ เอาผิด 7 ราย ปมเอื้อโฆษณาเว็บพนันใน Moto
-  9/10 ‘กัน จอมพลัง’ ยิ้มก่อนถูกนำตัวฝากขัง ขอบคุณแฟนคลับที่ยังอยู่ด้วยกัน
-  9/10 พาณิชย์ อวดส่งออก พ.ย. 69 พุ่ง 29.7% โต 29 เดือนติด ไทยกินเรียบเกินดุล
-  9/10 เปิดแล้ว! ทางพิเศษพระราม 3–ดาวคะนอง เชื่อม M82 ใช้ฟรีเริ่มวันนี้ รับเด
-  ตัดก่อนเขียน (ซ้ำ): ดีเอสไอคุมตัว ‘กัน จอมพลัง’ กับพวกฝากขังศาลอาญา ค้านประกัน → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): ‘กัน จอมพลัง’ ยิ้มก่อนถูกนำตัวฝากขัง ขอบคุณแฟนคลับที่ยังอยู่ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): DSI คุม 'กัน จอมพลัง' พร้อมพวก ฝากขังศาล เจ้าตัวลั่น 'นี่คือ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): ดีเอสไอ ฝากขัง กัน จอมพลัง กับพวก ย้ำนี่คือรางวัลคนทำดี → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-  กำลังมาแรง (ศาลอาญา): สรุปคดีฉาว “กัน จอมพลัง” นักบุญทุนชาวบ้าน หรือผู้สร้างอิทธิพ
-  กำลังมาแรง (ศาล): ด่วน! ศาลอุทธรณ์ ยกคำร้องขอประกันตัว “อั๋ว-มายด์-บอล” ในคดี 
-  กำลังมาแรง (ศาล): ศาลอุทธรณ์ยกคำร้องประกันตัว ‘อั๋ว-มายด์-บอล’ หลังศาลอาญาพิพา
-  กำลังมาแรง (พระราชนิเวศน์มฤคทายวัน): ประกาศปิด ‘พระราชนิเวศน์มฤคทายวัน’ ไม่มีกำหนด เหตุหมู่พระที่
-  กำลังมาแรง (ศาล): ศาลอุทธรณ์ยกคำร้อง ขอประกันตัว อั๋ว-มายด์-บอล คดี ม.112 ปราศ
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: สรุปคดีฉาว “กัน จอมพลัง” นักบุญทุนชาวบ้าน หรือผู้สร้างอิทธิพ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.041, 0.963, 0.117], 'main_face_x': [0.584, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.016, 0.978], 'face_bottom': 0.445, 'bottom_clear': True, 'score': 7}) พาณิชย์ อวดส่งออก พ.ย. 69 พุ่ง 29.7% โต 29 เดือนติ
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.95, 0.05, 0.99, 0.09], 'main_face_x': [0.13, 0.28], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.88], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) พาณิชย์ อวดส่งออก พ.ย. 69 พุ่ง 29.7% โต 29 เดือนติ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.2, 0.38], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.93], 'face_bottom': 0.84, 'bottom_clear': True, 'score': 8}) พาณิชย์ อวดส่งออก พ.ย. 69 พุ่ง 29.7% โต 29 เดือนติ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 5) แทนภาพหลัก
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.057, 0.984, 0.147], 'main_face_x': [0.094, 0.463], 'head_cut': False, 'collage': True, 'people_x': [0.094, 0.932], 'face_bottom': 0.442, 'bottom_clear': True, 'score': 7}) อนุงบประกันสังคมฯ งง รถตู้ 6 คัน รับรองผู้บริหาร-แ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.045, 0.985, 0.144], 'main_face_x': [0.41, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) ปชป. ฟ้องตรงศาลอาญาคดีทุจริตฯ ฟัน อนุทิน-รมต.-เนวิ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.95], 'face_bottom': 0.88, 'bottom_clear': True, 'score': 8}) ปชป. ฟ้องตรงศาลอาญาคดีทุจริตฯ ฟัน อนุทิน-รมต.-เนวิ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 5 (สำรอง 0)
-
-[1] ไทยโพสต์: ปชป. ฟ้องตรงศาลอาญาคดีทุจริตฯ เอาผิด 7 ราย ปมเอื้อโฆษณาเว็บพนันใน MotoGP
-  ถอดชื่อไทยใหม่ 10 ชื่อ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text — มีตัวหนังสือภาษาไทยจางๆ จากฉากหลัง (แบคดรอปของห้องแถลงข่าว) ซ้อนอยู่หลังพาดหัวข่าว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[2] มติชน: พาณิชย์ อวดส่งออก พ.ย. 69 พุ่ง 29.7% โต 29 เดือนติด ไทยกินเรียบเกินดุลทั้งสหรัฐ-จีน
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1195773266275790
-  ✓ โพสต์แล้ว id=533904023765526_1033158413195930
-
-[3] ข่าวสด: เปิดแล้ว! ทางพิเศษพระราม 3–ดาวคะนอง เชื่อม M82 ใช้ฟรีเริ่มวันนี้ รับเดินทางปีใหม่
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AmJYjvzLcLHHI_2Vst67f_)
-  ตั้งเวลาโพสต์ 16:31
-  ✓ ลงสตอรี่แล้ว id=1053801350401175
-  ✓ โพสต์แล้ว id=533904023765526_1033159193195852
-
-[4] มติชน: อนุงบประกันสังคมฯ งง รถตู้ 6 คัน รับรองผู้บริหาร-แขกต่างประเทศ ตั้งคำถามคุ้มค่าเงินผู้ประกันตนหรือไม่
-  ถอดชื่อไทยใหม่ 7 ชื่อ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ตั้งเวลาโพสต์ 16:42
-  ✓ ลงสตอรี่แล้ว id=1190572923460883
-  ✓ โพสต์แล้ว id=1033160563195715
-
-[5] มติชน: ปชป. ฟ้องตรงศาลอาญาคดีทุจริตฯ ฟัน อนุทิน-รมต.-เนวิน เอื้อเว็บพนัน BK8 ผ่าน MotoGP
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 6 ชื่อ
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าว/ไมค์ TOP NEWS ในภาพ) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 12/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-คัดข่าวตามความน่าสนใจ: ผ่าน 41/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 53/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 37/60 ข่าว (เกณฑ์ 6/10)
   9/10 English media is somehow underrating Jude Bellingham once again
   9/10 "Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champio
   9/10 Vinicius Jr to Arsenal is BACK ON! Gunners ready sensational January m
   9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
   9/10 José Mourinho sends defiant message to Real Madrid fans ahead of 2027
-  ตัดก่อนเขียน (ซ้ำ): English media is somehow underrating Jude Bellingham once ag → ⚪ สองแข้งราชันติดท็อป 10 ของโลก!
-  ตัดก่อนเขียน (ซ้ำ): "Vinicius puede llevar al Arsenal al siguiente nivel, ganar  → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Vinicius Jr to Arsenal is BACK ON! Gunners ready sensational → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho sends defiant message to Real Madrid fans ahea → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): Bombazo: el Arsenal reactiva su plan y volverá a por Viniciu → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Arsenal's newfound Vinicius Junior interest fixes a huge Rea → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Arsenal could revive Vinicius Jr transfer in January and sig → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Arsenal considering move for Vinicius this winter -report → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Arsenal may reignite Vinicius Jr interest in January → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): อาร์เซน่อล มีลุ้น เรอัล มาดริด พร้อมปล่อย วินิซิอุส ตลาดมกรา → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): ปืนใหญ่เอาจริง?! สื่อดังเผย อาร์เซน่อล จ่อรื้อแผนล่า "วินิซิ → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  คัดข่าวซ้ำออกก่อนเขียน 11 ข่าว
-  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.85, 0.24, 0.91], 'main_face_x': [0.66, 0.86], 'head_cut': False, 'collage': False, 'people_x': [0.53, 0.99], 'face_bottom': 0.48, 'bottom_clear': True, 'score': 7}) Arsenal back in for Vinicius Jr - Friday's gossip
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.5, 1.0], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 2}) Arsenal back in for Vinicius Jr - Friday's gossip
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.19, 0.82], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 6}) Arsenal back in for Vinicius Jr - Friday's gossip
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.5, 0.95], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 3}) Arsenal back in for Vinicius Jr - Friday's gossip
+  ตัดก่อนเขียน (ซ้ำ): Arsenal back in for Vinicius Jr - Friday's gossip → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid have the perfect Michael Olise-sized plan for 20 → 🔥 รายงานระบุ โอลิเซ่ อาจย้ายซบ เรอัล มาดริด ในอนาค
+  ตัดก่อนเขียน (ซ้ำ): Olise y Haaland, el doble golpe que prepara el Real Madrid:  → 🔥 รายงานระบุ โอลิเซ่ อาจย้ายซบ เรอัล มาดริด ในอนาค
+  ตัดก่อนเขียน (ซ้ำ): Los tiempos serán claves en la operación del Real Madrid por → 🔥 รายงานระบุ โอลิเซ่ อาจย้ายซบ เรอัล มาดริด ในอนาค
+  ตัดก่อนเขียน (ซ้ำ): In Germany, they set a date for Olise's signing by Real Madr → 🔥 รายงานระบุ โอลิเซ่ อาจย้ายซบ เรอัล มาดริด ในอนาค
+  ตัดก่อนเขียน (ซ้ำ): Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches S → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
+  ตัดก่อนเขียน (ซ้ำ): Rodrygo's Real Madrid return comes with one brutally honest  → ⚪ โรดรีโก้ ไม่พักช่วงคริสต์มาส เร่งคืนความฟิต ลุ้น
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid may have finally found the perfect Thibaut Court → ⚪ มาดริดจับตา คริสตอส มันดาส นายด่านลาซิโอวัย 25 ป
+  คัดข่าวซ้ำออกก่อนเขียน 17 ข่าว
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.49], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.88], 'face_bottom': 0.86, 'bottom_clear': True, 'score': 6}) El Arsenal estaría pensando en Vinicius ¡para ener
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.04, 0.24], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Arsenal back in for Vinicius Jr - Friday's gossip
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.05, 0.22], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.98], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) El Arsenal estaría pensando en Vinicius ¡para ener
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.38, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.85], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 8}) El Arsenal estaría pensando en Vinicius ¡para ener
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.82], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) El Arsenal estaría pensando en Vinicius ¡para ener
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.79], 'head_cut': False, 'collage': False, 'people_x': [0.43, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) El Arsenal estaría pensando en Vinicius ¡para ener
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.89, 'bottom_clear': False, 'score': 4}) El Arsenal estaría pensando en Vinicius ¡para ener
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [360, 530], 'head_cut': False, 'collage': False, 'people_x': [238, 803], 'face_bottom': 439, 'bottom_clear': True, 'score': 9}) El Arsenal estaría pensando en Vinicius ¡para ener
+  ฝากระบบ X หาภาพแทน: El Arsenal estaría pensando en Vinicius ¡para enero!
+  ฝากระบบ X หาภาพแทน: Real Madrid’s €125m gamble starts to pay off under Jose Mour
+  ฝากระบบ X หาภาพแทน: Endrick refuses to give in to Mourinho as near-impossible Mi
+  ฝากระบบ X หาภาพแทน: วินิซิอุสหลุดสำรองต่อเนื่อง! สื่อตีข่าวเตรียมลาเรอัล มาดริด 
+  ฝากระบบ X หาภาพแทน: Vinicius Jr snubs Mourinho in awkward praise for Carlo Ancel
+  ฝากระบบ X หาภาพแทน: Mbappe targets Cristiano Ronaldo's incredible Real Madrid sc
+  ฝากระบบ X หาภาพแทน: Real Madrid’s defensive depth allows Mourinho to shuffle his
+  ฝากระบบ X หาภาพแทน: Mourinho's stamp: 14 defensive line-ups to protect Real Madr
+  ฝากระบบ X หาภาพแทน: Mbappe leads Mourinho’s Real Madrid attack while Vinicius sl
+  ฝากระบบ X หาภาพแทน: Jose Mourinho's secret to strengthening Real Madrid's defens
+  ฝากระบบ X หาภาพแทน: Jose Mourinho's Real Madrid fully fortified with '10 bodygua
+  ฝากระบบ X หาภาพแทน: Real Madrid's attacking hierarchy under Mourinho: Why Vinici
+  ฝากระบบ X หาภาพแทน: José Mourinho and Real Madrid's 2027 trophy ambitions
+  ฝากระบบ X หาภาพแทน: Mourinho's 7-man list has emerged! A 3-word bombshell commen
+  ฝากระบบ X หาภาพแทน: José Mourinho introduces new demands for Kylian Mbappé and V
+  ฝากระบบ X หาภาพแทน: Mourinho sets individual targets for Real Madrid’s key playe
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.45-0.58)
+  ฝากระบบ X หาภาพแทน: No Arda Guler, two summer signings in: Jose Mourinho's most 
+  ฝากระบบ X หาภาพแทน: Kylian Mbappe dominates, Raphinha misses out on top-5: 10 fo
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Bernabéu Digital: El Real Madrid lo tiene claro: buscar un relevo a Courtois no es una prioridad ahora
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1810106270077840
+  ✓ โพสต์แล้ว id=498481313357999_122214203480769030
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 10/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ฉก.ควบคุมมลพิษ ลุยต่อถึงขั้นตรวจดิน รอยกากอุตสาหกรรมฝังกลบ หลังขนย้ายอ
+  9/10 พบเส้นเงินเว็บพนัน USABET กว่าร้อยเส้น โอนเข้าบัญชี “กัน จอมพลัง” เกือ
+  9/10 ตำรวจไซเบอร์เผยขยายผลเส้นเงิน USABET พบธุรกรรมฝากเงินสดเข้าบัญชี ‘กัน 
+  9/10 ปชป. ฟ้องตรง! ศาลอาญาคดีทุจริตฯ ฟัน "อนุทิน-เนวิน" และ รมต.รวม 7 ราย เ
+  9/10 จับตา 28 ธ.ค. ศาลฎีกาชี้ชะตารับฟ้องคดีทุจริต สว. 77 รายหรือไม่
+  ตัดก่อนเขียน (ซ้ำ): จับตา 28 ธ.ค. ศาลฎีกาชี้ชะตารับฟ้องคดีทุจริต สว. 77 รายหรือไ → กกต. ส่งสำนวนคดีฮั้ว สว. 77 รายถึงศาลแล้ว จับตา 28
+  ตัดก่อนเขียน (ซ้ำ): คมนาคมสั่งหยุดก่อสร้างถนนทั่วไทย 26 ธ.ค.-4 ม.ค. เปิด M6 วิ่ง → 🚗 สายอีสานเตรียมเฮ! 25 ธันวาคมนี้ เปิดทดลองใช้มอเต
+  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
+  กำลังมาแรง (ศาลอาญา): พบเส้นเงินเว็บพนัน USABET กว่าร้อยเส้น โอนเข้าบัญชี “กัน จอม
+  กำลังมาแรง (ศาลอาญา): ตำรวจไซเบอร์เผยขยายผลเส้นเงิน USABET พบธุรกรรมฝากเงินสดเข้าบ
+  กำลังมาแรง (การพนัน): ปชป. ฟ้องตรง! ศาลอาญาคดีทุจริตฯ ฟัน "อนุทิน-เนวิน" และ รมต.ร
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.034, 0.076, 0.161, 0.127], 'main_face_x': [0.285, 0.605], 'head_cut': False, 'collage': False, 'people_x': [0.218, 1.0], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) ตำรวจไซเบอร์เผยขยายผลเส้นเงิน USABET พบธุรกรรมฝากเ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: ตำรวจไซเบอร์เผยขยายผลเส้นเงิน USABET พบธุรกรรมฝากเงินสดเข้าบ
+  ฝากระบบ X หาภาพแทน: ปชป. ฟ้องตรง! ศาลอาญาคดีทุจริตฯ ฟัน "อนุทิน-เนวิน" และ รมต.ร
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.95, 0.15], 'main_face_x': [0.58, 0.82], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ฉก.ควบคุมมลพิษ ลุยต่อถึงขั้นตรวจดิน รอยกากอุตสาหกร
+  ฝากระบบ X หาภาพแทน: ฉก.ควบคุมมลพิษ ลุยต่อถึงขั้นตรวจดิน รอยกากอุตสาหกรรมฝังกลบ ห
+  ฝากระบบ X หาภาพแทน: “ประกันสังคม”แจง ยอดเงิน “ชราภาพ” ในแอป SSO+ ลดลง ไม่สูญหาย
+  ฝากระบบ X หาภาพแทน: ชาวสระบุรีท้า 'นายกฯ-ครม.' นอนดมขยะพิษ 3 วัน จี้ถามใครอนุมัต
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.39, 0.02, 0.59, 0.16], 'main_face_x': [0.41, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.31, 0.7], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) สังคมไทยกำลังถูกฝึกให้ชินกับการ ‘ถูกปล้นข้อมูลทุกว
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.44, 0.77], 'head_cut': False, 'collage': False, 'people_x': [0.43, 1.0], 'face_bottom': 0.64, 'bottom_clear': True, 'score': 6}) Arsenal back in for Vinicius Jr - Friday's gossip
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.044, 0.957, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) อนุชุดที่ 26 กกต.สอบเชิงลึกพบ 8 เส้นเงินชัดเจนพันค
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.871, 0.038, 0.985, 0.098], 'main_face_x': [0.222, 0.463], 'head_cut': False, 'collage': False, 'people_x': [0.024, 0.988], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) อนุชุดที่ 26 กกต.สอบเชิงลึกพบ 8 เส้นเงินชัดเจนพันค
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.11, 0.34], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 3}) อนุชุดที่ 26 กกต.สอบเชิงลึกพบ 8 เส้นเงินชัดเจนพันค
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.345, 0.485], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 3}) Arsenal back in for Vinicius Jr - Friday's gossip
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.56], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.68], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 8}) Arsenal back in for Vinicius Jr - Friday's gossip
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.23, 0.33], 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.85], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 9}) Arsenal back in for Vinicius Jr - Friday's gossip
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.3, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.58], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) Arsenal back in for Vinicius Jr - Friday's gossip
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.04, 0.09, 0.16], 'main_face_x': [0.17, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.99], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 8}) เช็กพยากรณ์อากาศส่งท้ายปี 2569 อุตุฯ เตือนรับมือ 2
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+
+[1] ไทยรัฐ: พบเส้นเงินเว็บพนัน USABET กว่าร้อยเส้น โอนเข้าบัญชี “กัน จอมพลัง” เกือบ 100 ล้านบาท
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1470172715225594
+  ✓ โพสต์แล้ว id=533904023765526_1033212399857198
+
+[2] THE STANDARD: สังคมไทยกำลังถูกฝึกให้ชินกับการ ‘ถูกปล้นข้อมูลทุกวัน’ แฉรูปแบบภัยไซเบอร์ที่กำลังไล่ถล่มเรียกค่าไถ่กลุ่มธุรกิจโรงแรม-โจมตีภาคการเงินของไทย แต่ยังไร้เจ้าภาพมาดูแล
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ตั้งเวลาโพสต์ 17:35
+  ✓ ลงสตอรี่แล้ว id=29614862211506860
+  ✓ โพสต์แล้ว id=1033212929857145
+
+[3] ข่าวสด: อนุชุดที่ 26 กกต.สอบเชิงลึกพบ 8 เส้นเงินชัดเจนพันคดีฮั้วสว. ตัดเส้นเงินไม่เกี่ยวทิ้ง
+  ตั้งเวลาโพสต์ 17:50
+  ✓ ลงสตอรี่แล้ว id=3029165310776622
+  ✓ โพสต์แล้ว id=1033213493190422
+
+[4] ไทยรัฐ: เช็กพยากรณ์อากาศส่งท้ายปี 2569 อุตุฯ เตือนรับมือ 26-29 ธ.ค. นี้ ลมหนาวจัดเต็ม
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.53], 'head_cut': False, 'collage': True, 'people_x': [0.13, 0.8], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) Arsenal back in for Vinicius Jr - Friday's gossip
-  ฝากระบบ X หาภาพแทน: Arsenal back in for Vinicius Jr - Friday's gossip
-  ตรวจภาพครบงบรอบนี้ 10 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 242 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=24, gemini-3.5-flash-lite 503=11, gemini-flash-latest 200=2, gemini-flash-latest 503=1, gemini-flash-latest network=2, gemini-flash-lite-latest 200=24, gemini-flash-lite-latest 503=4
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ตั้งเวลาโพสต์ 18:04
+  ✓ ลงสตอรี่แล้ว id=1646762740044275
+  ✓ โพสต์แล้ว id=1033214353190336
+Gemini waiting: 144 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=36, gemini-3.5-flash-lite 503=4, gemini-flash-latest 200=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=13, gemini-flash-lite-latest 503=3

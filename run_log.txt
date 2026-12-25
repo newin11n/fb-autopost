@@ -1,61 +1,37 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 32/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Mourinho: “We will fight together to achieve everything in 2027”
-  9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
-  9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
-  8/10 Is there a hidden hand? Major poll gives Mourinho fresh backing in Rea
-  8/10 Real Madrid: 65% in AS poll back Mourinho over referees
-  ตัดก่อนเขียน (ซ้ำ): Mourinho: “We will fight together to achieve everything in 2 → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho Says Real Madrid Will "Fight For Everything" I → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s defensive depth allows Mourinho to shuffle his → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Mourinho's stamp: 14 defensive line-ups to protect Real Madr → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho's secret to strengthening Real Madrid's defens → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho's Real Madrid fully fortified with '10 bodygua → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Insisten en el interés del Real Madrid por Christos Mandas:  → ⚪ มาดริดจับตา คริสตอส มันดาส นายด่านลาซิโอวัย 25 ป
-  ตัดก่อนเขียน (ซ้ำ): Sky Sports: el Madrid escucharía ofertas por Vinicius en ene → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Bombazo: el Arsenal reactiva su plan y volverá a por Viniciu → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Arsenal's newfound Vinicius Junior interest fixes a huge Rea → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Arsenal back in for Vinicius Jr - Friday's gossip → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid open door to Vinicius Junior loan as Arsenal mon → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): 'A win-win-win for everyone involved': Fans react to Arsenal → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): อาร์เซน่อล มีลุ้น เรอัล มาดริด พร้อมปล่อย วินิซิอุส ตลาดมกรา → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Vinicius Jr to Arsenal is BACK ON! Gunners ready sensational → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): ปืนใหญ่เอาจริง?! สื่อดังเผย อาร์เซน่อล จ่อรื้อแผนล่า "วินิซิ → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  คัดข่าวซ้ำออกก่อนเขียน 17 ข่าว
-  ฝากระบบ X หาภาพแทน: José Mourinho delivers response to Endrick’s public plea to 
-  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.95], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 9}) El fichaje de Olise por el Real Madrid es inevitab
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ใช้ภาพจากข่าวเดียวกันของ The Real Champs
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 6}) Real Madrid close on mind-blowing, multi-year Jude
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 8}) Real Madrid close on mind-blowing, multi-year Jude
-  ฝากระบบ X หาภาพแทน: Real Madrid close on mind-blowing, multi-year Jude Bellingha
-  ฝากระบบ X หาภาพแทน: Mbappe leads Mourinho’s Real Madrid attack while Vinicius sl
-  ฝากระบบ X หาภาพแทน: Real Madrid's attacking hierarchy under Mourinho: Why Vinici
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 1)
-
-[1] Bernabéu Digital: El fichaje de Olise por el Real Madrid es inevitable y podría batir el récord de Neymar
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] Bernabéu Digital: El Real Madrid tiene objetivo para el mediocentro: Manu Koné
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=3494931504041381
-  ✓ โพสต์แล้ว id=498481313357999_122214249722769030
-
 ========== เต่าติดเทอร์โบ ==========
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-Gemini waiting: 82 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=9, gemini-3.5-flash-lite 503=3, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=8, gemini-flash-lite-latest 503=1
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: Pundits (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Mourinho (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Leyendas (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 22/24 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 6/24 ข่าว (เกณฑ์ 6/10)
+  8/10 Jose Mourinho is completely right to keep Alvaro Carreras from Roma
+  6/10 Insisten en el interés del Real Madrid por Christos Mandas: la Lazio p
+  6/10 Sky Sports: el Madrid escucharía ofertas por Vinicius en enero, inclui
+  6/10 Real Madrid close on mind-blowing, multi-year Jude Bellingham contract
+  6/10 Bombazo: el Arsenal reactiva su plan y volverá a por Vinicius en enero
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 6}) Real Madrid close on mind-blowing, multi-year Jude
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 8}) Real Madrid close on mind-blowing, multi-year Jude
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+ข่าวใหม่ 2 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] The Real Champs: Jose Mourinho is completely right to keep Alvaro Carreras from Roma
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1752317590238473
+  ✓ โพสต์แล้ว id=498481313357999_122214254714769030
+Gemini waiting: 20 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=9, gemini-flash-latest network=1

@@ -1,37 +1,40 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Pundits (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Mourinho (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Leyendas (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 22/24 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 6/24 ข่าว (เกณฑ์ 6/10)
-  8/10 Jose Mourinho is completely right to keep Alvaro Carreras from Roma
-  6/10 Insisten en el interés del Real Madrid por Christos Mandas: la Lazio p
-  6/10 Sky Sports: el Madrid escucharía ofertas por Vinicius en enero, inclui
-  6/10 Real Madrid close on mind-blowing, multi-year Jude Bellingham contract
-  6/10 Bombazo: el Arsenal reactiva su plan y volverá a por Vinicius en enero
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  AI score cache: 50/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 31/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Mourinho: “We will fight together to achieve everything in 2027”
+  9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
+  9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
+  8/10 Mourinho sends clear message to Real Madrid board ahead of January tra
+  8/10 Is there a hidden hand? Major poll gives Mourinho fresh backing in Rea
+  ตัดก่อนเขียน (ซ้ำ): 'A historic comeback is coming': Real Madrid supporters resp → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): 'I won't let you down and I'm ready to die': Real Madrid sta → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
+  ตัดก่อนเขียน (ซ้ำ): Vinicius Jr to Arsenal is BACK ON! Gunners ready sensational → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
+  ฝากระบบ X หาภาพแทน: Mourinho sends clear message to Real Madrid board ahead of J
+  ฝากระบบ X หาภาพแทน: Is there a hidden hand? Major poll gives Mourinho fresh back
+  ฝากระบบ X หาภาพแทน: HISTORY: Mourinho Surpasses Pep's Record!
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ฝากระบบ X หาภาพแทน: Real Madrid Plan to Keep Mastantuono at Fiorentina, Rejectin
+  ฝากระบบ X หาภาพแทน: Real Madrid a year on: calm under Mourinho, eight points bac
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 6}) Real Madrid close on mind-blowing, multi-year Jude
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 8}) Real Madrid close on mind-blowing, multi-year Jude
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-ข่าวใหม่ 2 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: เอ็มบัปเป้ ชวน โอลิเซ่ มาล่าความสำเร็จด้วยกันที่ มาดริด
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] The Real Champs: Jose Mourinho is completely right to keep Alvaro Carreras from Roma
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1752317590238473
-  ✓ โพสต์แล้ว id=498481313357999_122214254714769030
-Gemini waiting: 20 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=9, gemini-flash-latest network=1
+[1] Bernabéu Digital: Una cesión con opción de compra podría ser la vía "factible" que busca Vinicius
+[!] AI ผิดพลาด (Extra data: line 7 column 17 (char 1126))
+  ข้าม: editorial recovery gate (duplicate)
+
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+Gemini waiting: 8 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=4, gemini-3.5-flash-lite 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=4

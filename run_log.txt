@@ -1,77 +1,35 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 5/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Editorial reject cache: 1 unchanged sources skipped
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
-  8/10 ‘โฆษกรัฐบาล’ แฉ ‘สปสช.’ ดึงเวลาจ่ายเงินรพ.แต่บริการของ NGO ได้เงินแบบไ
-  8/10 อธิบดี DSI เผยต้องทบทวนสำนวนคดีอั้งยี่-ฟอกเงินฮั้ว สว. ใหม่ทั้งหมด หลั
-  8/10 DSI ยัน ยึดโทรศัพท์ กันจอมพลัง แล้ว จ่อสอบทางนิติวิทยาศาสตร์ ย้ำคนโพสต
-  8/10 ครบรอบ 10 ปี มสส. ชงกฎหมายใหม่ ให้อำนาจ จนท.สั่งห้ามเข้าใกล้เหยื่อความ
-  8/10 ส่งออกพ.ย.โตพุ่ง 29.7% ทุบสถิติ 65 เดือน จับตาปีหน้าอาจมีแผ่ว
-  ตัดก่อนเขียน (ซ้ำ): อธิบดี DSI เผยต้องทบทวนสำนวนคดีอั้งยี่-ฟอกเงินฮั้ว สว. ใหม่ท → ⚖️ อธิบดีดีเอสไอ เผยสำนวนอั้งยี่-ฟอกเงิน สว. ดีเอส
-  ตัดก่อนเขียน (ซ้ำ): ผบก.ทล. ควงอธิบดี ทล. ตรวจความพร้อม M6 เปิดวิ่งฟรีตลอดสาย 25 → 🚗 สายอีสานเตรียมเฮ! 25 ธันวาคมนี้ เปิดทดลองใช้มอเต
-  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 8}) ‘โฆษกรัฐบาล’ แฉ ‘สปสช.’ ดึงเวลาจ่ายเงินรพ.แต่บริกา
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ฝากระบบ X หาภาพแทน: ‘โฆษกรัฐบาล’ แฉ ‘สปสช.’ ดึงเวลาจ่ายเงินรพ.แต่บริการของ NGO ไ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.044, 0.985, 0.104], 'main_face_x': [0.413, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.288, 'bottom_clear': True, 'score': 6}) DSI ยัน ยึดโทรศัพท์ กันจอมพลัง แล้ว จ่อสอบทางนิติว
-  ฝากระบบ X หาภาพแทน: DSI ยัน ยึดโทรศัพท์ กันจอมพลัง แล้ว จ่อสอบทางนิติวิทยาศาสตร์
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.057, 0.985, 0.144], 'main_face_x': [0.207, 0.395], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.444, 'bottom_clear': False, 'score': 4}) ครบรอบ 10 ปี มสส. ชงกฎหมายใหม่ ให้อำนาจ จนท.สั่งห้
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.74], 'head_cut': False, 'collage': False, 'people_x': [0.35, 0.93], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 6}) ครบรอบ 10 ปี มสส. ชงกฎหมายใหม่ ให้อำนาจ จนท.สั่งห้
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 9}) ครบรอบ 10 ปี มสส. ชงกฎหมายใหม่ ให้อำนาจ จนท.สั่งห้
-  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.05, 0.992, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ประกันสังคม โต้ซื้อวัคซีนกันมะเร็งปากมดลูก 806 บาท
-  ฝากระบบ X หาภาพแทน: ประกันสังคม โต้ซื้อวัคซีนกันมะเร็งปากมดลูก 806 บาทต่อโดส ชี้
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[833, 44, 915, 142]], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 7}) ผอ.รพ.เลย ชี้ ‘บัตรทอง’ ต้องอยู่ต่อ แต่กฎหมาย 20 ป
-  ฝากระบบ X หาภาพแทน: ผอ.รพ.เลย ชี้ ‘บัตรทอง’ ต้องอยู่ต่อ แต่กฎหมาย 20 ปีต้องรื้อ 
-Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-3.5-flash-lite 429: daily reset; no repeated request during wait
-Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-flash-lite-latest 429: daily reset; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: อังคณา จี้มทภ.4 เร่งขยายผลค้ามนุษย์ จับตารบ.อนุทิน เต็มใจปรา
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: 🔴LIVE ครบมุมข่าว กับ..นิธินาฏ ราชนิยม | อวสาน !? ‘กัน จอมพลั
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: วรศิษฎ์ ไม่กังวล พ่อมีชื่อ 1 ใน 77 ถูกกล่าวหาคดีฮั้วสว. พร้อ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] มติชน: ครบรอบ 10 ปี มสส. ชงกฎหมายใหม่ ให้อำนาจ จนท.สั่งห้ามเข้าใกล้เหยื่อความรุนแรง แม้ไม่ร้องทุกข์
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] ข่าวสด: ส่งออกพ.ย.โตพุ่ง 29.7% ทุบสถิติ 65 เดือน จับตาปีหน้าอาจมีแผ่ว
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 11/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~23 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 18/60 unchanged items
 [!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 5/60 ข่าว (เกณฑ์ 6/10)
-  9/10 José Mourinho and Real Madrid's 2027 trophy ambitions
-  9/10 José Mourinho sends defiant message to Real Madrid fans ahead of 2027
-  8/10 ปืนใหญ่เอาจริง?! สื่อดังเผย อาร์เซน่อล จ่อรื้อแผนล่า "วินิซิอุส" ม.ค. 
-  8/10 How Mourinho convinced Yan Diomande to join Real Madrid
-  8/10 Real Madrid: Yan Diomandé, José Mourinho made a 5 a.m. call
-  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 28 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=9, gemini-3.5-flash-lite 429=1, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=3, gemini-flash-lite-latest 429=1, gemini-flash-lite-latest 503=1
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 5/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 9/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 4/60 ข่าว (เกณฑ์ 6/10)
+  8/10 อธิบดี DSI เผยต้องทบทวนสำนวนคดีอั้งยี่-ฟอกเงินฮั้ว สว. ใหม่ทั้งหมด หลั
+  8/10 DSI ยัน ยึดโทรศัพท์ กันจอมพลัง แล้ว จ่อสอบทางนิติวิทยาศาสตร์ ย้ำคนโพสต
+  7/10 ผบก.ทล. ควงอธิบดี ทล. ตรวจความพร้อม M6 เปิดวิ่งฟรีตลอดสาย 25 ธ.ค. รับป
+  6/10 น้ำทะเลหนุนสูง ท่วมถนนสุขุมวิท สมุทรปราการ รถติดหนักทั้งขาเข้า-ออก เตื
+  5/10 กทม. กางแผนรับปีใหม่ 2570 คุมเข้มความปลอดภัยงานเคานต์ดาวน์ 180 แห่งทั่
+  (คัดข่าวซ้ำก่อนเขียนไม่ได้ ไปตรวจก่อนโพสต์แทน: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
+  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.044, 0.985, 0.104], 'main_face_x': [0.413, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.288, 'bottom_clear': True, 'score': 6}) DSI ยัน ยึดโทรศัพท์ กันจอมพลัง แล้ว จ่อสอบทางนิติว
+  (หาข่าวเดียวกันจากสำนักอื่นไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+ข่าวใหม่ 2 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)

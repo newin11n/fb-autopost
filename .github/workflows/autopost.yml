@@ -28,6 +28,11 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Verify full-photo renderer and no-crop tests
+        run: |
+          google-chrome --version
+          python -m unittest test_windista_editorial test_windista_pipeline
+
       - run: python -c "from PIL import features; print('Thai shaping (raqm):', features.check('raqm'))"
 
       - name: Post news

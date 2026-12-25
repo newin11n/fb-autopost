@@ -1,0 +1,155 @@
+"""Windista editorial cards: original photo always contained, never cropped.
+Shared by the GitHub pipeline and the local manual renderer. Chromium shapes Thai
+with the bundled fonts. Portrait photos get a side caption; landscape gets a
+full-width edge-to-edge photo with seamless gradient overlay. No other-page branding.
+"""
+import html, io, math, os, re, shutil, subprocess, tempfile
+from pathlib import Path
+from PIL import Image
+
+BASE = Path(__file__).resolve().parent
+LOGO = BASE / "logos" / "498481313357999.png"
+W, H = 1080, 1350
+COLORS = {"focus": "#FF5959", "gold": "#FFD940"}
+
+def photo_geometry(width, height, face=None):
+    """Full original image scaled proportionally, edge-aligned; never crop.
+    Portraits use the available side space, wider originals use an edge-to-edge
+    flowing bottom fade, never a framed inset. Text is kept outside face bounds.
+    """
+    if width <= 0 or height <= 0:
+        raise ValueError("invalid photo")
+    ratio=width/height
+    if ratio <= 1.05:
+        max_width=min(W,H*ratio)
+        try:
+            fa,fb=map(float,face or ())
+            if not 0 <= fa < fb <= 1: raise ValueError()
+            max_width=min(max_width,610/max(1-fa,.01))
+        except (ValueError,TypeError):
+            max_width=min(max_width,610)
+        pw=max_width;ph=pw/ratio
+        return "side",(W-pw,0,pw,ph)
+    # Wide photo spans the canvas edge to edge. No margins, no shadow frame.
+    # The caption lives at bottom and is blended into the real photograph.
+    pw=W;ph=pw/ratio
+    try:
+        fa,fb=map(float,face or ())
+        if .43<=fa<fb<=1 and ph>=475:
+            return "overlay_side",(0,0,pw,ph)
+    except (ValueError,TypeError): pass
+    return "wide",(0,0,pw,ph)
+
+
+def canvas_size(width,height,face=None):
+    mode,(_,_,_,ph)=photo_geometry(width,height,face)
+    if mode=="side": return W,min(H,max(900,round(ph+65)))
+    if mode=="overlay_side": return W,round(ph)
+    return W,min(H,max(740,round(ph)+120))
+
+
+def _rich(text, highlights=()):
+    """Safe HTML with optional explicit manual breaks and protected Thai names."""
+    text = str(text or "").strip()
+    spans = [m.group(1) for m in re.finditer(r"\[([^\]]+)\]", text)]
+    text = re.sub(r"\[([^\]]+)\]", r"\1", text)
+    if isinstance(highlights, str):
+        highlights = [highlights]
+    words = {str(x).strip() for x in list(highlights or [])+spans if str(x).strip()}
+    pat = re.compile("("+"|".join(re.escape(w) for w in sorted(words, key=len, reverse=True))+")") if words else None
+    rendered = "<br>".join("".join("<em>"+html.escape(x)+"</em>" if x in words else html.escape(x) for x in (pat.split(line) if pat else [line])) for line in text.split("|"))
+    for token in ("ลาลีกา","เรอัล มาดริด","แอตเลติโก มาดริด","เรอัล เบติส","ยูฟ่า แชมเปียนส์ลีก","นักเตะยอดเยี่ยม","ยอดเยี่ยม","แข้ง U23","เดือนธันวาคม","U23","โชเซ่ มูรินโญ่","เอ็มบัปเป้","เบลลิงแฮม","The Guardian","ดาวเตะ","อาร์ด้า กูแลร์","มาสตันตูโอโน่","ซีอี ยูโรปา"):
+        rendered=rendered.replace(token, '<span class="nowrap">'+token+'</span>')
+    rendered=re.sub(r"(อันดับ\s+\d+)",r'<span class="nowrap">\1</span>',rendered)
+    return rendered
+
+
+def editorial_html(photo_path, width, height, headline, label="", highlight=None, speaker="", quote=False, logo_path=LOGO, face=None):
+    mode, box = photo_geometry(width, height, face)
+    x,y,pw,ph=box
+    _, canvas_h=canvas_size(width,height,face)
+    photo_uri=Path(photo_path).resolve().as_uri()
+    logo_uri=Path(logo_path).resolve().as_uri()
+    font_uri=(BASE/"fonts"/"NotoSansThai-SemiBold.ttf").as_uri()
+    med_uri=(BASE/"fonts"/"NotoSansThai-Medium.ttf").as_uri()
+    quote_font=(BASE/"fonts"/"Kanit-Bold.ttf").as_uri()
+    head = _rich(headline, highlight)
+    who = html.escape(str(speaker or "").strip())
+    is_quote = bool(quote or who or str(label).upper()=="QUOTE")
+    label = str(label or "").strip().upper()
+    if mode=="side":
+        panel=(42,134,405,canvas_h-178); logo=(42,35,164,73); text_size=48 if not is_quote else 46
+    elif mode=="overlay_side":
+        panel=(30,98,410,canvas_h-110); logo=(30,22,136,58); text_size=38 if not is_quote else 35
+    else:
+        top=max(350,round(y+ph-130)); panel=(44,top,992,canvas_h-top-16); logo=(38,25,164,73)
+        text_size=50 if not is_quote else 45
+    # The original photo touches the edge. Soft gradients are composited on
+    # the photograph, rather than surrounding it with a rectangular frame.
+    if mode!="wide":
+        seam=max(0,x)
+        fade_end=min(460,max(seam+45,447))
+        veil=f"linear-gradient(90deg,#0e1320 0px,#0e1320 {max(0,seam-2):.1f}px,#0e1320e6 {max(seam,375):.1f}px,#0e132055 {fade_end-17:.1f}px,transparent {fade_end:.1f}px)"
+        if ph<canvas_h-1:
+            veil=f"linear-gradient(180deg,transparent {max(0,ph-96):.1f}px,#0e1320 {ph:.1f}px),"+veil
+    else:
+        veil=f"linear-gradient(180deg,transparent {max(0,ph-150):.1f}px,#0e1320cc {max(0,ph-65):.1f}px,#0e1320 {ph:.1f}px)"
+    px,py,panel_w,panel_h=panel; lx,ly,lw,lh=logo
+    # Direct quote uses decorative quotation marks only when a speaker or QUOTE
+    # metadata is present, never fabricates speech for a factual headline.
+    mark='<div class="quote">“</div>' if is_quote else (f'<div class="tag">{html.escape(label or "REPORT")}</div>')
+    attr=f'<div class="speaker"><span></span>{who}</div>' if who else ""
+    tail='<div class="echo">”</div>' if is_quote and mode!="wide" else ""
+    return f"""<!doctype html><html lang="th"><meta charset="utf-8"><style>
+@font-face{{font-family:Thai;src:url('{font_uri}')}}@font-face{{font-family:ThaiMed;src:url('{med_uri}')}}@font-face{{font-family:Kanit;src:url('{quote_font}')}}
+*{{box-sizing:border-box}} html,body{{margin:0;width:1080px;height:{canvas_h}px;overflow:hidden}}body{{background:#0a0d17;font-family:Thai, sans-serif;color:#fff}}
+.canvas{{position:relative;width:1080px;height:{canvas_h}px;overflow:hidden;background:radial-gradient(ellipse at 10% 100%,#481c28 0%,transparent 42%),#0e1320}}
+.mesh{{position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0px 62px,#ffffff08 64px 65px,transparent 67px 113px);opacity:.55}}
+.photo{{position:absolute;left:{x:.3f}px;top:{y:.3f}px;width:{pw:.3f}px;height:{ph:.3f}px;object-fit:contain;object-position:center;display:block;filter:none}}
+.veil{{position:absolute;inset:0;pointer-events:none;background:{veil}}}
+.logo{{position:absolute;left:{lx}px;top:{ly}px;width:{lw}px;height:{lh}px;object-fit:contain;z-index:4;filter:drop-shadow(0px 4px 10px #000a)}}
+.ornament{{position:absolute;left:{30 if mode!='wide' else 30}px;top:{160 if mode!='wide' else py+15}px;width:3px;height:{max(20,panel_h-30)}px;background:linear-gradient(180deg,#ff5959,transparent 42%,#ffd940 88%,transparent);opacity:.85}}
+.panel{{position:absolute;left:{px}px;top:{py}px;width:{panel_w}px;height:{panel_h}px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;z-index:2}}
+.copy{{width:100%;padding:{'0 4px 0 13px' if mode!='wide' else '0 15px'};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:{24 if mode=="side" else 9}px;position:relative}}
+.quote{{font-family:Kanit;font-size:{72 if mode=="overlay_side" else (132 if mode=="side" else 52)}px;line-height:.68;color:#FFD940;height:{45 if mode=="overlay_side" else (82 if mode=="side" else 32)}px;align-self:center;text-shadow:0 6px 14px #0006}}
+.tag{{color:#FFD940;font-family:Kanit;font-size:{23 if mode=="overlay_side" else (32 if mode=="side" else 29)}px;letter-spacing:3px;border-bottom:4px solid #FF5959;padding:0 0 7px}}
+h1{{width:100%;margin:0;line-height:1.34;font-size:{text_size}px;letter-spacing:-.45px;font-weight:600;overflow-wrap:break-word;word-break:normal;text-wrap:balance;text-shadow:0 4px 14px #0008}}
+.nowrap{{white-space:nowrap}} h1 em{{color:#FF5959;font-style:normal;text-shadow:0 2px 9px #000a}} .speaker{{font-family:ThaiMed;font-size:{28 if mode=="overlay_side" else (40 if mode=="side" else 29)}px;line-height:1.3;display:flex;align-items:center;gap:13px;color:#fff;max-width:100%;white-space:normal}}
+.speaker span{{height:37px;width:4px;min-width:4px;background:#FFD940;display:inline-block}}
+.echo{{position:absolute;font-family:Kanit;font-size:286px;line-height:1;left:260px;bottom:6px;color:#ff595926;pointer-events:none}}
+</style><div class="canvas"><div class="mesh"></div><img class="photo" src="{photo_uri}"><div class="veil"></div><div class="ornament"></div><img class="logo" src="{logo_uri}"><div class="panel"><div class="copy">{mark}<h1 id="head">{head}</h1>{attr}</div></div>{tail}</div>
+<script>
+document.fonts.ready.then(()=>{{
+ const panel=document.querySelector('.panel'), copy=document.querySelector('.copy'), h=document.querySelector('h1');
+ let fs=parseFloat(getComputedStyle(h).fontSize);
+ while((copy.scrollHeight>panel.clientHeight-4 || h.scrollWidth>h.clientWidth+1)&&fs>33){{fs--;h.style.fontSize=fs+'px';}}
+ if(copy.scrollHeight>panel.clientHeight-4||h.scrollWidth>h.clientWidth+1){{document.documentElement.dataset.fit='fail';document.body.style.border='8px solid #f00';}}
+ else document.documentElement.dataset.fit='ok';
+}});
+</script></html>"""
+
+def chrome_path():
+    for v in (os.environ.get("CHROME_BIN"), shutil.which("google-chrome"), shutil.which("chromium"), shutil.which("chromium-browser"), "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"):
+        if v and os.path.isfile(v):
+            return v
+    raise RuntimeError("Chromium not available; no fallback that crops the photo")
+
+def render(photo, headline, label="", highlight=None, speaker="", quote=False, face=None):
+    """Render exact CSS layout in isolated Chromium. No GUI / existing profile."""
+    with tempfile.TemporaryDirectory(prefix="windista-editorial-") as tmp:
+        p=Path(tmp)
+        src=p/"source.png"
+        photo.save(src)
+        page=p/"card.html"; page.write_text(editorial_html(src, *photo.size, headline, label, highlight, speaker, quote, face=face),encoding="utf-8")
+        shot=p/"card.png"
+        cw,ch=canvas_size(*photo.size,face)
+        base=[chrome_path(),"--headless=new","--no-sandbox","--disable-dev-shm-usage","--disable-gpu","--hide-scrollbars","--no-first-run","--allow-file-access-from-files",f"--user-data-dir={p/'profile'}","--virtual-time-budget=3500",f"--window-size={cw},{ch}","--force-device-scale-factor=1"]
+        verify=subprocess.run(base+["--dump-dom",page.as_uri()],capture_output=True,text=True,timeout=45)
+        if verify.returncode or 'data-fit="ok"' not in verify.stdout:
+            raise RuntimeError("Windista text fit check failed; shorten the headline or try another photo")
+        result=subprocess.run(base+["--force-device-scale-factor=2",f"--screenshot={shot}",page.as_uri()],capture_output=True,timeout=45)
+        if result.returncode or not shot.is_file():
+            raise RuntimeError("Windista card screenshot failed")
+        im=Image.open(shot).convert("RGB")
+        im=im.resize((2048,round(ch*2048/cw)),Image.LANCZOS)
+        buf=io.BytesIO();im.save(buf,"JPEG",quality=95,subsampling=0,optimize=True);return buf.getvalue()

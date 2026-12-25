@@ -24,6 +24,7 @@ import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 import quota_guard as qg
+import windista_editorial as editorial
 import free_feeds as feeds
 import feedparser
 import requests
@@ -267,12 +268,18 @@ def download_image(u, referer):
         return None
 
 
+def full_photo(page_cfg):
+    # Windista must never use a crop, even if stale config asks for portrait.
+    return (page_cfg or {}).get("card_style") == "windista_x"
+
+
 def get_photo(item, min_width=800, page_cfg=None):
     """เลือกภาพข่าว (PIL): ภาพหลัก (og:image/RSS) ก่อน ถ้าไม่ผ่าน (เล็ก เบลอ พาดหัวจะบังหน้า ฯลฯ)
     ลองภาพอื่นในเนื้อข่าวอีกไม่เกิน 3 ภาพ ไม่มีภาพที่เหมาะ คืน None"""
-    if "_photo" in item:
+    if "_photo" in item and (not full_photo(page_cfg) or item.get("_photo_uncropped")):
         return item["_photo"]
     item["_photo"] = None
+    item["_photo_uncropped"] = full_photo(page_cfg)
     if item.get("google"):
         return None
     fetch_article(item)
@@ -310,13 +317,13 @@ def get_photo(item, min_width=800, page_cfg=None):
         if not 0.5 <= r <= 2.4:
             continue
         if photo_looks_good(im, item, page_cfg or {}):
-            if item.get("_crop"):       # ตัดแถบที่มีลายน้ำ/โลโก้สำนักอื่นออก
+            if item.get("_crop") and not full_photo(page_cfg):       # legacy only
                 l, t, r, b = item["_crop"]
                 im = im.crop((round(l * im.width), round(t * im.height), round(r * im.width), round(b * im.height)))
                 print("  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ")
             if n:
                 print(f"  ใช้ภาพอื่นในข่าว (ภาพที่ {n + 1}) แทนภาพหลัก")
-            if (page_cfg or {}).get("photo_crop") == "portrait":
+            if (page_cfg or {}).get("photo_crop") == "portrait" and not full_photo(page_cfg):
                 im = portrait_crop(im, item)
                 if im is None:          # ตัดแนวตั้งแล้วหน้าคนหลุดกรอบ → ลองภาพถัดไป
                     continue
@@ -325,7 +332,7 @@ def get_photo(item, min_width=800, page_cfg=None):
     return item["_photo"]
 
 
-PHOTO_FIELDS = ("_photo", "_wm", "_crop", "_face", "_subj", "_face_bottom")
+PHOTO_FIELDS = ("_photo", "_photo_uncropped", "_wm", "_crop", "_face", "_subj", "_face_bottom")
 
 
 def same_story_map(items, pool, cfg):
@@ -587,7 +594,7 @@ def photo_looks_good(im, item, page_cfg):
             fbot = float(v.get("face_bottom") or 0)
             if fbot > 1:
                 fbot = 0.9
-            if wm and page_cfg.get("photo_watermark") == "never":
+            if wm and page_cfg.get("photo_watermark") == "never" and not full_photo(page_cfg):
                 crop = None
                 try:
                     x0, y0, x1, y1 = (float(x) for x in v.get("watermark_box") or [])
@@ -1478,11 +1485,14 @@ def fit_in_box(headline, font_path, max_w, max_lines, start, stop, line_k, max_h
     return f, lines, size
 
 
-def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None, speaker="", said_to="", face_bottom=0):
+def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None, speaker="", said_to="", face_bottom=0, face_box=None):
     """การ์ดข่าวบนภาพ แต่ละเพจคนละสไตล์ (card_style ใน config)
     thai_news: แบบเพจข่าวไทย — พาดหัวบนแถบดำทึบ คำสำคัญสีเหลือง แถบเหลืองข้าง ป้าย "ด่วน" สีแดง
     football:  แบบเพจบอลต่างประเทศ — เงาดำเข้มล่างภาพ พาดหัวขาวมีเงา คำสำคัญสีทอง แถบ BREAKING แดงเต็มความกว้าง"""
     headline = strip_emoji(headline)
+    if full_photo(page):
+        # Contain original photograph, no exact_45, fit_photo or fallback crop.
+        return editorial.render(photo, headline, label=label, highlight=highlight, speaker=speaker, face=face_box)
     head_font = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")       # พาดหัว: ตัวไม่หนา แต่เส้นชัด อ่านง่าย
     tag_font = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")           # ป้ายสั้นๆ (ด่วน / BREAKING)
     img = fit_photo(photo)
@@ -1710,7 +1720,9 @@ def render_card(post, item, cfg, page):
         credit = item["source"] + (f" (ภาพ: {item['_photo_source']})" if item.get("_photo_source") else "")
         return make_photo_card(post["headline"], credit, photo, cfg, page, post.get("label", ""),
                                post.get("highlight"), post.get("speaker", ""), post.get("said_to", ""),
-                               item.get("_face_bottom") or 0)
+                               item.get("_face_bottom") or 0, item.get("_face"))
+    if full_photo(page):
+        raise RuntimeError("Windista requires a verified uncropped photo")
     return make_card(post["headline"], item["source"], cfg, page)
 
 

@@ -143,7 +143,7 @@ pages:
     match_per_run: 3          # วันหลังแข่ง โพสต์อย่างน้อยรอบละ 3
     proofread: true             # ตรวจคำผิด/สำนวนแปลอีกรอบก่อนโพสต์
     headline_max: 60             # พาดหัวแบบคำพูดเจ็บๆ ได้ถึง 4 บรรทัด
-    photo_crop: portrait        # ภาพแนวนอน → ตัดเป็น 4:5 ให้คนอยู่กลาง
+    photo_crop: none            # วินดิสต้า: ใช้ภาพต้นฉบับเต็ม ห้ามครอปทุกรูป
     labels: true              # ป้าย BREAKING / OFFICIAL บนการ์ดข่าวด่วน/ประกาศทางการ (AI เป็นคนเลือก)
     prefer_photo: true
     allow_text_cards: false   # โพสต์เฉพาะข่าวที่มีรูป

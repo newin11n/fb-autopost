@@ -1,74 +1,95 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 18/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 52/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 27/60 ข่าว (เกณฑ์ 6/10)
+  9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
+  9/10 Is there a hidden hand? Major poll gives Mourinho fresh backing in Rea
+  9/10 Marc Cucurella: Mourinho Call Helped Seal Real Madrid Move
+  9/10 José Mourinho sends blunt message to Vinícius Júnior amid Arsenal's re
+  9/10 Barca ex-player Pedro recalls Guardiola’s explosive 2011 Champions Lea
+  ตัดก่อนเขียน (ซ้ำ): Marc Cucurella: Mourinho Call Helped Seal Real Madrid Move → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
+  ตัดก่อนเขียน (ซ้ำ): El Real Madrid se planta: no romperá la cesión de Mastantuon → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid: 65% in AS poll back Mourinho over referees → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid star Jude Bellingham reveals the best player he  → ⚪️ เบลลิงแฮม เลือกแล้ว นักเตะเก่งที่สุดที่เขาเคยร่
+  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
+  ฝากระบบ X หาภาพแทน: Is there a hidden hand? Major poll gives Mourinho fresh back
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 15 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] Daily Mail: Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of European football with Real Madrid? Our experts have their say
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (off_scope)
+
+[2] Daily Mail: Footballers and their WAGs celebrate Christmas: Boxing Day bonanza of games doesn't stop some jet-setting, Muslim Mohamed Salah poses with family by a tree again - and which Real Madrid player was in disguise as the Grinch at Ally Pally darts?!
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (off_scope)
+
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 16/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 32/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 6/10)
+[!] ดึงข่าวไม่ได้: workpoint TODAY (502 Server Error: Bad Gateway for url: https://www.workpointtoday.com/feed/)
+[!] ดึงข่าวไม่ได้: ช่อง 3 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: Sanook (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: กรุงเทพธุรกิจ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Abangkokbiznews.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  AI score cache: 19/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
   9/10 ปชน.กรุงเทพ จี้ ส.ก.ลาดพร้าว ลาออกคืนอำนาจตัดสินใจให้ปชช. ซัดขอเป็นอิส
   9/10 ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกพรรคประชาชน ขอลุยงานต่อไม่สังกัดพรรคการเ
   9/10 ’ทนายตั้ม‘ รอส่ง ‘กัน จอมพลัง’ เข้าคุก ลั่นไม่ต้องห่วงข้างนอกเดี๋ยวพี่
   9/10 เปิดเหตุผลศาลไม่ให้ประกันตัว ‘กัน จอมพลัง’
-  9/10 หนาวรับลมแรงส่งท้ายปี! 26-29 ธ.ค. ไทยตอนบนอุณหภูมิลดฮวบ อีสานลงหนักสุด
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ตัดก่อนเขียน (ซ้ำ): หนาวรับลมแรงส่งท้ายปี! 26-29 ธ.ค. ไทยตอนบนอุณหภูมิลดฮวบ อีสา → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  ตัดก่อนเขียน (ซ้ำ): ศาลไม่ให้ประกันตัว "กัน จอมพลัง" กับพวกรวม 3 คน คุมตัวเข้าเร → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
+  9/10 ศาลอาญาไม่ให้ประกัน ‘กัน จอมพลัง’ พร้อมพวกรวม 3 ราย ชี้พฤติการณ์แห่งคด
+  ตัดก่อนเขียน (ซ้ำ): ’ทนายตั้ม‘ รอส่ง ‘กัน จอมพลัง’ เข้าคุก ลั่นไม่ต้องห่วงข้างนอ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): เปิดเหตุผลศาลไม่ให้ประกันตัว ‘กัน จอมพลัง’ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): ศาลอาญาไม่ให้ประกัน ‘กัน จอมพลัง’ พร้อมพวกรวม 3 ราย ชี้พฤติก → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): เปิดเหตุผล ศาลไม่ให้ประกัน “กัน จอมพลัง” ชี้พฤติการณ์ร้ายแรง → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): ศาลไม่ให้ประกัน ‘กัน จอมพลัง’ พร้อมพวกรวม 3 ราย ส่งตัวเข้าเร → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): "กัน จอมพลัง" นอนคุกคืนแรก! แฉเส้นเงินเว็บพนันโยงทั้งขบวนการ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): กลาโหม แจง เบรกกมธ.ทหารดูงานกองทัพ ย้ำภารกิจด้านความมั่นคงละ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): กลาโหมแจงปมไม่อนุญาต กมธ.การทหาร ดูงานกองบิน 1-ทภ.2 ชี้จุดยุ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): "กลาโหม" แจงปมเบรก กมธ.ทหารดูงานกองทัพ ย้ำภารกิจด้านความมั่น → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): "กลาโหม" แจงปมเบรก กมธ.ทหารดูงานกองทัพ ชี้ภารกิจละเอียดอ่อน → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  คัดข่าวซ้ำออกก่อนเขียน 11 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.99, 0.165], 'main_face_x': [0.505, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.375, 0.771], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) ปชน.กรุงเทพ จี้ ส.ก.ลาดพร้าว ลาออกคืนอำนาจตัดสินใจ
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ปชน.กรุงเทพ จี้ ส.ก.ลาดพร้าว ลาออกคืนอำนาจตัดสินใจ
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: ปชน.กรุงเทพ จี้ ส.ก.ลาดพร้าว ลาออกคืนอำนาจตัดสินใจให้ปชช. ซั
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.015, 0.985, 0.091], 'main_face_x': [0.404, 0.645], 'head_cut': False, 'collage': False, 'people_x': [0.252, 0.803], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 9}) ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกพรรคประชาชน ขอลุยงาน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.906, 0.163], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 2}) ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกพรรคประชาชน ขอลุยงาน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.985, 0.165], 'main_face_x': [0.589, 0.923], 'head_cut': False, 'collage': True, 'people_x': [0.177, 0.923], 'face_bottom': 0.714, 'bottom_clear': True, 'score': 3}) ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกพรรคประชาชน ขอลุยงาน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.99, 0.104], 'main_face_x': [0.043, 0.347], 'head_cut': False, 'collage': True, 'people_x': [0.043, 0.347], 'face_bottom': 0.613, 'bottom_clear': True, 'score': 3}) ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกพรรคประชาชน ขอลุยงาน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.041, 0.976, 0.985], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.783, 0.822], 'face_bottom': 0.814, 'bottom_clear': True, 'score': 3}) ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกพรรคประชาชน ขอลุยงาน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.978, 0.145], 'main_face_x': [0.58, 0.85], 'head_cut': False, 'collage': True, 'people_x': [0.522, 0.925], 'face_bottom': 0.285, 'bottom_clear': True, 'score': 3}) ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกพรรคประชาชน ขอลุยงาน
-  ฝากระบบ X หาภาพแทน: ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกพรรคประชาชน ขอลุยงานต่อไม่สังก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.868, 0.053, 0.965, 0.163], 'main_face_x': [0.377, 0.551], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.992], 'face_bottom': 0.518, 'bottom_clear': True, 'score': 6}) ’ทนายตั้ม‘ รอส่ง ‘กัน จอมพลัง’ เข้าคุก ลั่นไม่ต้อง
-Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.85], 'face_bottom': 0.98, 'bottom_clear': True, 'score': 6}) ’ทนายตั้ม‘ รอส่ง ‘กัน จอมพลัง’ เข้าคุก ลั่นไม่ต้อง
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.48, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 8}) ’ทนายตั้ม‘ รอส่ง ‘กัน จอมพลัง’ เข้าคุก ลั่นไม่ต้อง
-  ฝากระบบ X หาภาพแทน: ’ทนายตั้ม‘ รอส่ง ‘กัน จอมพลัง’ เข้าคุก ลั่นไม่ต้องห่วงข้างนอ
-  ฝากระบบ X หาภาพแทน: ชี้ กกต. กลืนไม่เข้าคายไม่ออก ฮั้วสว. ปมพยานกลับคำให้การ | เ
-  ฝากระบบ X หาภาพแทน: ปชป.ฟ้องศาลอาญา "อนุทิน-เนวิน" โยงจัดแข่งกีฬา เอื้อเว็บพนัน 
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.963, 0.144], 'main_face_x': [0.575, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.134, 0.852], 'face_bottom': 0.315, 'bottom_clear': True, 'score': 7}) วุ่นต่อเนื่อง! สก.ลาดพร้าว พรรคประชาชน ทิ้งทุ่น ขอ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.2], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกพรรคประชาชน ขอลุยงาน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.963, 0.117], 'main_face_x': [0.372, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.283, 0.686], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกพรรคประชาชน ขอลุยงาน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.857, 0.015, 0.985, 0.104], 'main_face_x': [0.4, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.218, 0.757], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกพรรคประชาชน ขอลุยงาน
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.87, 0.37, 0.98], 'main_face_x': [0.53, 0.64], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 4}) "ถ้าจะหยุดเลือดตอนนี้ ต้องโปะเงินปีละหมื่นล้าน" งบ
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.65], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.99], 'face_bottom': 0.82, 'bottom_clear': True, 'score': 6}) "ถ้าจะหยุดเลือดตอนนี้ ต้องโปะเงินปีละหมื่นล้าน" งบ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.038, 0.985, 0.169], 'main_face_x': [0.439, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.039, 0.986], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.155, 0.985, 0.301], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.065, 0.54], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.87, 0.02, 0.98, 0.1], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.91], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 4}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 0.033, 0.992, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.518, 0.963], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.044, 0.963, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.16], 'main_face_x': [0.58, 0.85], 'head_cut': False, 'collage': True, 'people_x': [0.17, 0.93], 'face_bottom': 0.72, 'bottom_clear': True, 'score': 6}) ยาย ‘แบงค์ เลสเตอร์’ สงสาร ‘กัน จอมพลัง’ จับใจ รับ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.817, 0.052, 0.985, 0.207], 'main_face_x': [0.38, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.69], 'face_bottom': 0.36, 'bottom_clear': True, 'score': 8}) พรรคประชาชน จี้ ‘รัชญา’ ลาออกจาก สก.ลาดพร้าว คืนอำ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) พรรคประชาชน จี้ ‘รัชญา’ ลาออกจาก สก.ลาดพร้าว คืนอำ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.916, 0.218], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) พรรคประชาชน จี้ ‘รัชญา’ ลาออกจาก สก.ลาดพร้าว คืนอำ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [[0.825, 0.046, 0.999, 0.203]], 'main_face_x': [0.584, 0.923], 'head_cut': False, 'collage': True, 'people_x': [0.177, 0.923], 'face_bottom': 0.709, 'bottom_clear': True, 'score': 6}) พรรคประชาชน จี้ ‘รัชญา’ ลาออกจาก สก.ลาดพร้าว คืนอำ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.781, 0.038, 0.99, 0.165], 'main_face_x': [0.045, 0.347], 'head_cut': False, 'collage': True, 'people_x': [0.045, 0.347], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 3}) พรรคประชาชน จี้ ‘รัชญา’ ลาออกจาก สก.ลาดพร้าว คืนอำ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.913, 0.057, 0.985, 0.982], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.806, 0.834], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) พรรคประชาชน จี้ ‘รัชญา’ ลาออกจาก สก.ลาดพร้าว คืนอำ
+  ฝากระบบ X หาภาพแทน: พรรคประชาชน จี้ ‘รัชญา’ ลาออกจาก สก.ลาดพร้าว คืนอำนาจตัดสินใ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.963, 0.144], 'main_face_x': [0.575, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.134, 0.852], 'face_bottom': 0.315, 'bottom_clear': True, 'score': 7}) วุ่นต่อเนื่อง! สก.ลาดพร้าว พรรคประชาชน ทิ้งทุ่น ขอ
+  ฝากระบบ X หาภาพแทน: เปิดอีกคดีฟ้อง กกต. ปมสอบฮั้ว สว. ล่าช้า ยื่นฟ้องตั้งแต่ปี 2
+  ฝากระบบ X หาภาพแทน: "วรศิษฎ์" ไม่กังวล บิดามีชื่อในคดี ฮั้ว สว. | เข้มข่าวค่ำ Sp
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.992, 0.138], 'main_face_x': [0.309, 0.432], 'head_cut': False, 'collage': False, 'people_x': [0.012, 0.995], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) ทส.เร่งขับเคลื่อน เครือข่ายภาคเหนือล่าง สร้างภูมิค
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.076, 0.985, 0.183], 'main_face_x': [0.435, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.3, 'bottom_clear': True, 'score': 9}) ณพลเดช ชื่นชมประธานศาลอุทธรณ์ ยึดหลักนิติธรรมเปิดท
+  ฝากระบบ X หาภาพแทน: ณพลเดช ชื่นชมประธานศาลอุทธรณ์ ยึดหลักนิติธรรมเปิดทางประชาชนต
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 18/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~39 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 11/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 6/10)
-  9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
-  9/10 José Mourinho sends blunt message to Vinícius Júnior amid Arsenal's re
-  9/10 Barca ex-player Pedro recalls Guardiola’s explosive 2011 Champions Lea
-  9/10 'A historic comeback is coming': Real Madrid supporters respond to Jos
-  9/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho Says Real Madrid Will "Fight For Everything" I → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho sends defiant message to Real Madrid fans ahea → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): 'A win-win-win for everyone involved': Fans react to Arsenal → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s defensive depth allows Mourinho to shuffle his → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Mourinho's stamp: 14 defensive line-ups to protect Real Madr → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho's secret to strengthening Real Madrid's defens → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho's Real Madrid fully fortified with '10 bodygua → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  คัดข่าวซ้ำออกก่อนเขียน 12 ข่าว
-ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 15 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 31 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=4, gemini-3.5-flash-lite 429=1, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=15
+[1] มติชน: ทส.เร่งขับเคลื่อน เครือข่ายภาคเหนือล่าง สร้างภูมิคุ้มกันรับมือวิกฤตสภาพภูมิอากาศ
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ข้าม: editorial recovery gate (stale)
+Gemini waiting: 89 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=21, gemini-3.5-flash-lite 503=3, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=9, gemini-flash-lite-latest 503=1

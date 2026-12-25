@@ -1,18 +1,60 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 6/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 12/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 13/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 6/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: workpoint TODAY (406 Client Error: Not Acceptable for url: https://www.workpointtoday.com/feed/)
+[!] ดึงข่าวไม่ได้: workpoint TODAY (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ช่องวัน31 (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
+  9/10 คุม กัน จอมพลัง ฝากขัง ขอบคุณเอฟซี สู้มาด้วยกัน พร้อมเจอทนายตั้ม หากไป
+  9/10 ปชป.ฟ้องศาลอาญาทุจริตเอาผิด"นายกฯ-เนวิน-รมต."เอื้อเว็บพนัน
+  9/10 เปิดภาพนาทีคุมตัว กัน จอมพลัง ฝากขังศาล ยินดีเจอทนายตั้มที่เรือนจำ
+  9/10 คุมตัว "กัน จอมพลัง" ออกจากดีเอสไอ ไปฝากขังศาลอาญา ค้านปล่อยชั่วคราว |
+  9/10 “ประชาธิปัตย์” ยื่นฟ้องตรงศาลปราบโกงเอาผิด ใช้งบรัฐจัด MotoGP เอื้อเว็
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดก่อนเขียน (ซ้ำ): คุม กัน จอมพลัง ฝากขัง ขอบคุณเอฟซี สู้มาด้วยกัน พร้อมเจอทนาย → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): ปชป.ฟ้องศาลอาญาทุจริตเอาผิด"นายกฯ-เนวิน-รมต."เอื้อเว็บพนัน → 🚨 ป.ป.ช.ฟันเอกฉันท์ 6:0 "บิ๊กโจ๊ก" ปกปิดทรัพย์สิน
+  ตัดก่อนเขียน (ซ้ำ): เปิดภาพนาทีคุมตัว กัน จอมพลัง ฝากขังศาล ยินดีเจอทนายตั้มที่เ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): คุมตัว "กัน จอมพลัง" ออกจากดีเอสไอ ไปฝากขังศาลอาญา ค้านปล่อย → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): “ประชาธิปัตย์” ยื่นฟ้องตรงศาลปราบโกงเอาผิด ใช้งบรัฐจัด MotoG → 🚨 ป.ป.ช.ฟันเอกฉันท์ 6:0 "บิ๊กโจ๊ก" ปกปิดทรัพย์สิน
+  ตัดก่อนเขียน (ซ้ำ): ปชป.ยื่นฟ้องตรงศาลอาญาคดีทุจริตฯ ฟันก๊วน “นายกฯ-รมต.-เนวิน”  → 🚨 ป.ป.ช.ฟันเอกฉันท์ 6:0 "บิ๊กโจ๊ก" ปกปิดทรัพย์สิน
+  ตัดก่อนเขียน (ซ้ำ): อย.เตือนซ้ำ! อย่าหลงเชื่อ CDS รักษาได้สารพัดโรค ชี้เสี่ยงอัน → 🚨 ฉก.ควบคุมมลพิษ บุกตรวจโรงงานกบินทร์บุรี กำชับแก้
+  ตัดก่อนเขียน (ซ้ำ): อธิบดี DSI สั่งรื้อคดีฮั้ว สว. ใหม่ หลังอัยการส่งกลับ 8 ราย → ⚖️ อธิบดีดีเอสไอ เผยสำนวนอั้งยี่-ฟอกเงิน สว. ดีเอส
+  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ฝากระบบ X หาภาพแทน: รมว.แรงงาน สั่งประกันสังคม-ไอที เร่งสอบปมยอดเงินชราภาพ SSO P
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.985, 0.143], 'main_face_x': [0.585, 0.754], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.938], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 7}) ที่ปรึกษา กมธ.ทหาร ยกเคส กัน จอมพลัง เป็นบทเรียนกอ
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.58, 0.7], 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.93], 'face_bottom': 0.69, 'bottom_clear': False, 'score': 7}) ที่ปรึกษา กมธ.ทหาร ยกเคส กัน จอมพลัง เป็นบทเรียนกอ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: ที่ปรึกษา กมธ.ทหาร ยกเคส กัน จอมพลัง เป็นบทเรียนกองทัพ เกาะก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.995, 0.165], 'main_face_x': None, 'head_cut': True, 'collage': True, 'people_x': [0.0, 0.53], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.019, 0.957, 0.088], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.158, 0.534], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.155, 0.99, 0.228], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.063, 0.937], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 4}) อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.033, 0.963, 0.11], 'main_face_x': [0.046, 0.347], 'head_cut': False, 'collage': True, 'people_x': [0.046, 0.347], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 4}) อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.046, 0.978, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.803, 0.825], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.011, 0.985, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 2}) อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.35, 0.985, 0.95], 'main_face_x': [0.39, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.99], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.35, 0.985, 0.95], 'main_face_x': [0.39, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.99], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี
+  ฝากระบบ X หาภาพแทน: อย. ย้ำ อย่าหลงเชื่อสาร CDS รักษาเบาหวาน-มะเร็ง ชี้ไร้งานวิจ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.05, 0.16, 0.14], 'main_face_x': [0.58, 0.78], 'head_cut': False, 'collage': False, 'people_x': [0.38, 1.0], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 7}) แกะรอยเครือข่าย USABET จากเงินพนัน 34.06 ล้านบาท ส
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.024, 0.99, 0.104], 'main_face_x': [0.662, 0.866], 'head_cut': False, 'collage': False, 'people_x': [0.467, 0.981], 'face_bottom': 0.315, 'bottom_clear': True, 'score': 7}) แกะรอยเครือข่าย USABET จากเงินพนัน 34.06 ล้านบาท ส
+  ฝากระบบ X หาภาพแทน: แกะรอยเครือข่าย USABET จากเงินพนัน 34.06 ล้านบาท สู่การตรวจส
+  ฝากระบบ X หาภาพแทน: ตำนานถนน 7 ชั่วโคตรไม่จบ! สส.ปชน.ยื่น รมว.คมนาคม สางปัญหาพระ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 33, 0.985, 139], 'main_face_x': [0.43, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.68], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) พณ.ดึงศุลกากร คุมเข้มนำเข้าน้ำมันปาล์ม ลุ้นงบกลาง 
+  ฝากระบบ X หาภาพแทน: พณ.ดึงศุลกากร คุมเข้มนำเข้าน้ำมันปาล์ม ลุ้นงบกลาง 900 ล้านพย
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 21 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3, gemini-3.5-flash-lite 503=1, gemini-3.5-flash-lite network=1, gemini-flash-latest 200=1, gemini-flash-lite-latest 200=12, gemini-flash-lite-latest 503=1

@@ -1,42 +1,29 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 10/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 2 unchanged sources skipped
+  AI score cache: 47/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
   9/10 Mourinho: “We will fight together to achieve everything in 2027”
   9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
   8/10 Confirman que el vestuario del Real Madrid está convencido de que este
-  8/10 Mourinho sends clear message to Real Madrid board ahead of January tra
-  8/10 Is there a hidden hand? Major poll gives Mourinho fresh backing in Rea
-  ตัดก่อนเขียน (ซ้ำ): Mourinho: “We will fight together to achieve everything in 2 → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho Says Real Madrid Will "Fight For Everything" I → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho is completely right to keep Alvaro Carreras fr → ⚪️ มูรินโญ่ คิดถูกแล้วที่ไม่ปล่อย การ์เรรัส ให้ โร
-  ตัดก่อนเขียน (ซ้ำ): Sky Sports: el Madrid escucharía ofertas por Vinicius en ene → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Bombazo: el Arsenal reactiva su plan y volverá a por Viniciu → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid open door to Vinicius Junior loan as Arsenal mon → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): อาร์เซน่อล มีลุ้น เรอัล มาดริด พร้อมปล่อย วินิซิอุส ตลาดมกรา → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): ปืนใหญ่เอาจริง?! สื่อดังเผย อาร์เซน่อล จ่อรื้อแผนล่า "วินิซิ → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): 'A win-win-win for everyone involved': Fans react to Arsenal → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  คัดข่าวซ้ำออกก่อนเขียน 12 ข่าว
+  8/10 Jose Mourinho is completely right to keep Alvaro Carreras from Roma
+  8/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
+  ตัดก่อนเขียน (ซ้ำ): 'A historic comeback is coming': Real Madrid supporters resp → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): 'I won't let you down and I'm ready to die': Real Madrid sta → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
+  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
   ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.71], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: Confirman que el vestuario del Real Madrid está convencido d
-  ฝากระบบ X หาภาพแทน: Mourinho still holds faith in Vinicius
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 6}) Real Madrid close on mind-blowing, multi-year Jude
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 8}) Real Madrid close on mind-blowing, multi-year Jude
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
-[1] Daily Mail: Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of European football with Real Madrid? Our experts have their say
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (off_scope)
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
 Gemini waiting: 2 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=7, gemini-flash-latest 200=1
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3

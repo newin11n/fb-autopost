@@ -1,60 +1,84 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 11
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 14/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
+  9/10 เปิด 4 เหตุผล! ทำไม ‘เลือก สว.’ ควรประกาศเป็นโมฆะ
+  9/10 จีน-ไทยผนึกเทคโนโลยีอัจฉริยะ ยกระดับท่าเรือ-เกษตร-แก้ฝุ่นพีเอ็ม2.5
+  9/10 '4 เอกชน' บริจาค ภท. 22 ล้าน รับเหมาฯ 3 แห่งคู่สัญญารัฐ 2.3 พันล้าน
+  9/10 เกมชิงเหลี่ยม “ภูมิใจไทย-เพื่อไทย” ปัดตกร่างบัตรทอง-อัดงบปี 70 ปิดจ็อบ
+  9/10 วิกฤต "สารหนู-โลหะหนัก" ปี 2569 แม่น้ำหลายสายพบสารปนเปื้อน
+  ตัดก่อนเขียน (ซ้ำ): 28 ธ.ค.ชี้ชะตา 'ขั้วน้ำเงิน' โกง สว. ลุ้น 26 สว. หยุดปฏิบัติ → กกต. ส่งสำนวนคดีฮั้ว สว. 77 รายถึงศาลแล้ว จับตา 28
+  ตัดก่อนเขียน (ซ้ำ): เริ่มวันนี้! เปิดวิ่งฟรี M6 บางปะอิน-โคราช ครบ 9 ด่าน พร้อมท → 🚗 สายอีสานเตรียมเฮ! 25 ธันวาคมนี้ เปิดทดลองใช้มอเต
+  ตัดก่อนเขียน (ซ้ำ): ดีเดย์! เปิด M6 บางปะอิน–นครราชสีมา ตลอดสาย 196 กม. ครบ 9 ด่ → 🚗 สายอีสานเตรียมเฮ! 25 ธันวาคมนี้ เปิดทดลองใช้มอเต
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.864, 0.312, 1.0], 'main_face_x': [0.384, 0.619], 'head_cut': False, 'collage': False, 'people_x': [0.221, 0.803], 'face_bottom': 0.635, 'bottom_clear': True, 'score': 6}) เปิด 4 เหตุผล! ทำไม ‘เลือก สว.’ ควรประกาศเป็นโมฆะ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: เปิด 4 เหตุผล! ทำไม ‘เลือก สว.’ ควรประกาศเป็นโมฆะ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.05, 0.988, 0.981], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.267, 0.598], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) จีน-ไทยผนึกเทคโนโลยีอัจฉริยะ ยกระดับท่าเรือ-เกษตร-
+  ฝากระบบ X หาภาพแทน: จีน-ไทยผนึกเทคโนโลยีอัจฉริยะ ยกระดับท่าเรือ-เกษตร-แก้ฝุ่นพีเ
+  ฝากระบบ X หาภาพแทน: '4 เอกชน' บริจาค ภท. 22 ล้าน รับเหมาฯ 3 แห่งคู่สัญญารัฐ 2.3 
+  ฝากระบบ X หาภาพแทน: เกมชิงเหลี่ยม “ภูมิใจไทย-เพื่อไทย” ปัดตกร่างบัตรทอง-อัดงบปี 
+  ฝากระบบ X หาภาพแทน: วิกฤต "สารหนู-โลหะหนัก" ปี 2569 แม่น้ำหลายสายพบสารปนเปื้อน
+  ฝากระบบ X หาภาพแทน: กทม.ฝุ่น PM2.5 เกินเกณฑ์ 23 เขต มากสุด "ปทุมวัน-ป้อมปราบศัตร
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.053, 0.985, 0.169], 'main_face_x': [0.697, 0.892], 'head_cut': False, 'collage': True, 'people_x': [0.347, 0.999], 'face_bottom': 0.285, 'bottom_clear': True, 'score': 6}) ชาวบ้านชายแดนไทย-กัมพูชา ห่วง ‘กัน จอมพลัง’ วอนขอใ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.74], 'head_cut': False, 'collage': True, 'people_x': [0.33, 0.89], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) มติศาลรธน. 7:0 กับบทเรียนการ ‘ปะผุ’ กฎหมาย กสทช. เ
+  ฝากระบบ X หาภาพแทน: มติศาลรธน. 7:0 กับบทเรียนการ ‘ปะผุ’ กฎหมาย กสทช. เมื่อรอยต่อ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.72], 'face_bottom': 0.79, 'bottom_clear': True, 'score': 9}) ‘หมอวรงค์’ เคลื่อนไหวแล้ว หลังถูกจี้ถาม ‘นิทาน 2 ห
+  ฝากระบบ X หาภาพแทน: ‘หมอวรงค์’ เคลื่อนไหวแล้ว หลังถูกจี้ถาม ‘นิทาน 2 ห้อง’
+  ฝากระบบ X หาภาพแทน: ‘หมอยง’ ย้อนยุคโควิด รัฐบาลเติมเงิน ‘บัตรทอง’ ทุก รพ. ถึงอยู
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.6, 0.93], 'face_bottom': 0.82, 'bottom_clear': True, 'score': 8}) ‘พิชาย’ เหน็บ ‘ประธานกกต.’ เจอของใหญ่เข้ากลับบอกว่
+  ฝากระบบ X หาภาพแทน: ราคาน้ำมันวันนี้ 25/12/69 ล่าสุดน้ำมัน "เบนซิน-ดีเซล-แก๊สโซฮ
+  ฝากระบบ X หาภาพแทน: ‘ทนายโรส’ เผย ‘กัน จอมพลัง’ กินข้าว DSI ไม่ลง พร้อมแจงปมโพสต
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิด
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิด
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิด
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิด
+Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิด
+  ฝากระบบ X หาภาพแทน: มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิดทางผู้เสีย
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] เดลินิวส์: ‘นักวิชาการ’ชี้ปม’อภิสิทธิ์’ สวมเสื้อบอลส่อ’บานปลาย’ ระวังถูกยื่นสอบ’จริยธรรม’
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1494923405487784
+  ✓ โพสต์แล้ว id=533904023765526_1032787526566352
+
+[2] เดลินิวส์: ชาวบ้านชายแดนไทย-กัมพูชา ห่วง ‘กัน จอมพลัง’ วอนขอให้สอบตรงไปตรงมา
+  ข้าม: editorial recovery gate (duplicate)
+
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 9/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 4
+บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 5
+[!] ดึงข่าวไม่ได้: Mourinho (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   Editorial reject cache: 2 unchanged sources skipped
-  AI score cache: 35/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 66)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
-  9/10 José Mourinho sends defiant message to Real Madrid fans ahead of 2027
-  8/10 Mourinho's 7-man list has emerged! A 3-word bombshell comment for Arda
-  8/10 Vinicius Jr snubs Mourinho in awkward praise for Carlo Ancelotti
-  8/10 José Mourinho introduces new demands for Kylian Mbappé and Vinícius Jú
-  8/10 Mourinho sets individual targets for Real Madrid’s key players to rais
-  คัดข่าวซ้ำออกก่อนเขียน 11 ข่าว
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.44-0.62)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.01, 0.14, 0.28], 'main_face_x': [0.23, 0.49], 'head_cut': False, 'collage': False, 'people_x': [0.5, 0.99], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) Olise y Haaland, el doble golpe que prepara el Rea
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.301, 0.686], 'head_cut': False, 'collage': False, 'people_x': [0.076, 0.781], 'face_bottom': 0.658, 'bottom_clear': True, 'score': 9}) En Alemania ponen fecha al fichaje de Olise por el
-  ฝากระบบ X หาภาพแทน: วินิซิอุสหลุดสำรองต่อเนื่อง! สื่อตีข่าวเตรียมลาเรอัล มาดริด 
-ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+คัดข่าวตามความน่าสนใจ: ผ่าน 6/52 ข่าว (เกณฑ์ 6/10)
+  8/10 "Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champio
+  8/10 Luis Enrique has just given Jose Mourinho and Real Madrid enough ammo 
+  8/10 Mourinho, Valverde and Vini Jr deliver a special Christmas message to 
+  6/10 Real Madrid reach decision on selling Militao to Man Utd in the Januar
+  6/10 Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches Sale Decisi
+  ตัดก่อนเขียน (ซ้ำ): "Vinicius puede llevar al Arsenal al siguiente nivel, ganar  → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid reach decision on selling Militao to Man Utd in  → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
+  ตัดก่อนเขียน (ซ้ำ): Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches S → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
+  ตัดก่อนเขียน (ซ้ำ): Man Utd: Romano reveals Mourinho's verdict on Real Madrid se → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.40-0.58)
+  ฝากระบบ X หาภาพแทน: Mourinho, Valverde and Vini Jr deliver a special Christmas m
+ข่าวใหม่ 2 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Bernabéu Digital: Endrick intentará retomar su salida en el mercado invernal: Mourinho no cambia de planes
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1920621732270366
-  ✓ โพสต์แล้ว id=498481313357999_122214154166769030
-
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 1/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 7
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 24/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘ทนายโรส’ เผย ‘กัน จอมพลัง’ กินข้าว DSI ไม่ลง พร้อมแจงปมโพสต์เพจโผล่หล
-  9/10 ตาสว่างกันทั้งประเทศ! นาทีดีเอสไอ-ตร. ล็อกตัว "กัน จอมพลัง" | 25 ธ.ค. 
-  9/10 DSIรวบ‘กัน จอมพลัง’ แจ้ง3ข้อหา กับพวกอีก3โกงมูลนิธิ คุมตัวสอบปากคำเครี
-  9/10 เดลินิวส์ 25 ธ.ค. คุมสอบ ‘กันจอมพลัง’ ฟันอ่วม 3 ข้อหา โอด!รางวัลการช่ว
-  9/10 แกะรอยเส้นเงินมืด! แฉเส้นเงินเว็บพนันโยง “กัน-จิมมี่” หลายล้าน | 24 ธ.
-  ตัดก่อนเขียน (ซ้ำ): ‘ทนายโรส’ เผย ‘กัน จอมพลัง’ กินข้าว DSI ไม่ลง พร้อมแจงปมโพสต → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): ตาสว่างกันทั้งประเทศ! นาทีดีเอสไอ-ตร. ล็อกตัว "กัน จอมพลัง"  → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): DSIรวบ‘กัน จอมพลัง’ แจ้ง3ข้อหา กับพวกอีก3โกงมูลนิธิ คุมตัวสอ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): เดลินิวส์ 25 ธ.ค. คุมสอบ ‘กันจอมพลัง’ ฟันอ่วม 3 ข้อหา โอด!รา → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.6, 0.93], 'face_bottom': 0.82, 'bottom_clear': True, 'score': 8}) ‘พิชาย’ เหน็บ ‘ประธานกกต.’ เจอของใหญ่เข้ากลับบอกว่
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: ‘พิชาย’ เหน็บ ‘ประธานกกต.’ เจอของใหญ่เข้ากลับบอกว่าตัวเล็ก แ
-  ฝากระบบ X หาภาพแทน: เปิดประวัติ “พงษธร อินอำนวย” มือสอบสวน DSI ที่โซเชียลยกเป็น 
-  ฝากระบบ X หาภาพแทน: ‘กัน จอมพลัง’ โดนอีก! ศาลอนุมัติหมายจับ 7 ผู้ต้องหาคดีเว็บพน
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.963, 0.169], 'main_face_x': [0.536, 0.655], 'head_cut': False, 'collage': True, 'people_x': [0.347, 0.999], 'face_bottom': 0.74, 'bottom_clear': False, 'score': 4}) ม.หอค้า เปิดผลสำรวจ สะพัด 1.17 แสนล้าน เคาต์ดาวน์ใ
-  ฝากระบบ X หาภาพแทน: “วัส” ชี้มติศาล รธน. 7:0 ไม่จบปม กสทช. จี้สังคายนากฎหมาย เลิ
-  ข้ามภาพ (ภาพไม่สวย/ไม่ชัด: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.67], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คลอด พ.ร.บ.ธรรมนูญศาลทหาร ฉบับที่ 9 ปลดล็อก ‘ผู้เส
-  ข้ามภาพ (ภาพไม่สวย/ไม่ชัด: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.34, 0.65], 'face_bottom': 0.42, 'bottom_clear': True, 'score': 8}) คลอด พ.ร.บ.ธรรมนูญศาลทหาร ฉบับที่ 9 ปลดล็อก ‘ผู้เส
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 29 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=8, gemini-3.5-flash-lite 503=2, gemini-flash-lite-latest 200=3
+[1] The Real Champs: Luis Enrique has just given Jose Mourinho and Real Madrid enough ammo to win the Champions League
+  ✓ ลงสตอรี่แล้ว id=1543436190965943
+  ✓ โพสต์แล้ว id=498481313357999_122214159062769030
+Gemini waiting: 119 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=27, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 200=3

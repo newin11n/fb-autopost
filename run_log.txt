@@ -1,61 +1,64 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
+  9/10 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑล จมฝุ่น 34 พื้นที่
+  9/10 กทม.จมฝุ่น PM2.5 คุณภาพอากาศเกณฑ์สีส้ม เริ่มมีผลกระทบต่อสุขภาพ 24 พื้น
+  8/10 ‘จตุพร’ สวน ‘ทักษิณ’ มีคนอีกเยอะทุกข์กว่า อ้างทำดีกลบความผิดไม่ได้
+  8/10 “สุชาติ” หนุนเยาวชนเรียนรู้ธรรมชาติจากพื้นที่จริง ปลูกจิตสำนึกรักษ์ทะเ
+  8/10 หมอเลี้ยบ ย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค เปิดเบื้องหลังฝ่าคำ
+  ตัดก่อนเขียน (ซ้ำ): ดีเอสไอ ค้านประกันตัว กัน จอมพลัง เหตุยุ่งเหยิงพยานหลักฐาน!  → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): ประธานกกต. ยันยื่นคำฟ้อง 77 คนคดีฮั้ว สว.แล้ว นัดฟังคำสั่ง 2 → กกต. ส่งสำนวนคดีฮั้ว สว. 77 รายถึงศาลแล้ว จับตา 28
+  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.033, 0.983, 0.198], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.605, 0.005, 0.992, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0.85, 'bottom_clear': True, 'score': 8}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.978, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [[830, 20, 930, 92]], 'main_face_x': None, 'head_cut': True, 'collage': True, 'people_x': [[0.34, 0.99]], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 3}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
+  ฝากระบบ X หาภาพแทน: 11 จว. ฝุ่นพิษฟุ้งเกินมาตรฐาน ส่วนเมืองกรุง-ปริมณฑล จมฝุ่น 3
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.812, 0.038, 0.984, 0.134], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.375, 0.641], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กทม.จมฝุ่น PM2.5 คุณภาพอากาศเกณฑ์สีส้ม เริ่มมีผลกร
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.03, 0.15, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กทม.จมฝุ่น PM2.5 คุณภาพอากาศเกณฑ์สีส้ม เริ่มมีผลกร
+  ฝากระบบ X หาภาพแทน: กทม.จมฝุ่น PM2.5 คุณภาพอากาศเกณฑ์สีส้ม เริ่มมีผลกระทบต่อสุขภ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.032, 0.985, 0.116], 'main_face_x': [0.697, 0.892], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.999], 'face_bottom': 0.88, 'bottom_clear': True, 'score': 8}) “สุชาติ” หนุนเยาวชนเรียนรู้ธรรมชาติจากพื้นที่จริง 
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.957, 0.116], 'main_face_x': [0.178, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.057, 0.73], 'face_bottom': 0.612, 'bottom_clear': False, 'score': 6}) หมอเลี้ยบ ย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.14, 0.74], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 6}) หมอเลี้ยบ ย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค
+  ฝากระบบ X หาภาพแทน: หมอเลี้ยบ ย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค เปิดเบื้อ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] ไทยโพสต์: ‘จตุพร’ สวน ‘ทักษิณ’ มีคนอีกเยอะทุกข์กว่า อ้างทำดีกลบความผิดไม่ได้
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (off_scope)
+
+[2] ข่าวสด: “สุชาติ” หนุนเยาวชนเรียนรู้ธรรมชาติจากพื้นที่จริง ปลูกจิตสำนึกรักษ์ทะเล
+  ข้าม: editorial recovery gate (duplicate)
+
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 11/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 6
+ควรมีถึงตอนนี้ ~19 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   AI score cache: 40/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 3/60 ข่าว (เกณฑ์ 6/10)
+คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 6/10)
+  9/10 José Mourinho and Real Madrid's 2027 trophy ambitions
+  9/10 José Mourinho sends defiant message to Real Madrid fans ahead of 2027
   8/10 "Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champio
-  6/10 Real Madrid reach decision on selling Militao to Man Utd in the Januar
-  6/10 Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches Sale Decisi
-  5/10 วินิซิอุสหลุดสำรองต่อเนื่อง! สื่อตีข่าวเตรียมลาเรอัล มาดริด ยอมรับฟอร์
-  4/10 English media is somehow underrating Jude Bellingham once again
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+  8/10 ปืนใหญ่เอาจริง?! สื่อดังเผย อาร์เซน่อล จ่อรื้อแผนล่า "วินิซิอุส" ม.ค. 
+  8/10 How Mourinho convinced Yan Diomande to join Real Madrid
+  ตัดก่อนเขียน (ซ้ำ): José Mourinho and Real Madrid's 2027 trophy ambitions → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): José Mourinho sends defiant message to Real Madrid fans ahea → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): ปืนใหญ่เอาจริง?! สื่อดังเผย อาร์เซน่อล จ่อรื้อแผนล่า "วินิซิ → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): How Mourinho convinced Yan Diomande to join Real Madrid → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid: Yan Diomandé, José Mourinho made a 5 a.m. call → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
+  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 3/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 14/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 6/10)
-  9/10 หมอเลี้ยบย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค ฝ่าเสียงค้าน-คำเตือน
-  9/10 ‘หมอเลี้ยบ’ ย้อน 27 ปี จุดกำเนิด 30 บาทฯจากห้องประชุม 6 คน ฝ่าเสียงค้า
-  9/10 ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการระบายอากาศไม่ดี-อ่อน
-  9/10 เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 พื้นที่ เกินค่ามาตรฐ
-  9/10 เปิด 4 เหตุผล! ทำไม ‘เลือก สว.’ ควรประกาศเป็นโมฆะ
-  ตัดก่อนเขียน (ซ้ำ): ฟอกเงินเป็นขบวนการ ดีเอสไอมัด กัน จอมพลัง ร่วมปอศ.-ไซเบอร์จั → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): เปิดแถลงการณ์ บุกจับกุม ‘กัน จอมพลัง กับพวก’ กรณี ‘มูลนิธิกั → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): พี่เด ลั่น! ความฝันของผม จับตาขั้นตอนต่อไป ยื่นศาลปิดมูลนิธิ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): เปิดนาทีจับกุม “กันจอมพลัง” ไลฟ์ครั้งสุดท้ายลั่น “มันจะเอาผม → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.07, 0.16, 0.13], 'main_face_x': [0.37, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.7], 'face_bottom': 0.82, 'bottom_clear': False, 'score': 8}) หมอเลี้ยบย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค 
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 6 ข่าว
-  ฝากระบบ X หาภาพแทน: หมอเลี้ยบย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค ฝ่าเสียงค้
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.15, 0.13], 'main_face_x': [0.38, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.69], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 9}) ‘หมอเลี้ยบ’ ย้อน 27 ปี จุดกำเนิด 30 บาทฯจากห้องประ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.15, 0.13], 'main_face_x': [0.38, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.69], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 9}) ‘หมอเลี้ยบ’ ย้อน 27 ปี จุดกำเนิด 30 บาทฯจากห้องประ
-  ฝากระบบ X หาภาพแทน: ‘หมอเลี้ยบ’ ย้อน 27 ปี จุดกำเนิด 30 บาทฯจากห้องประชุม 6 คน ฝ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.917, 0.63, 0.992, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.033, 0.041, 0.165, 0.082], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.034, 0.041, 0.171, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.605, 0.007, 0.985, 0.088], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการ
-  ฝากระบบ X หาภาพแทน: ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการระบายอากาศ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.609, 0.007, 0.989, 0.957], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.56, 0.98, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.033, 0.033, 0.165, 0.077], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 
-  ฝากระบบ X หาภาพแทน: เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 พื้นที่ เก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 39 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=13, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=3, gemini-flash-lite-latest 503=1
+Gemini waiting: 36 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=25

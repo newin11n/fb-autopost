@@ -1,84 +1,61 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 11
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 14/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
-  9/10 เปิด 4 เหตุผล! ทำไม ‘เลือก สว.’ ควรประกาศเป็นโมฆะ
-  9/10 จีน-ไทยผนึกเทคโนโลยีอัจฉริยะ ยกระดับท่าเรือ-เกษตร-แก้ฝุ่นพีเอ็ม2.5
-  9/10 '4 เอกชน' บริจาค ภท. 22 ล้าน รับเหมาฯ 3 แห่งคู่สัญญารัฐ 2.3 พันล้าน
-  9/10 เกมชิงเหลี่ยม “ภูมิใจไทย-เพื่อไทย” ปัดตกร่างบัตรทอง-อัดงบปี 70 ปิดจ็อบ
-  9/10 วิกฤต "สารหนู-โลหะหนัก" ปี 2569 แม่น้ำหลายสายพบสารปนเปื้อน
-  ตัดก่อนเขียน (ซ้ำ): 28 ธ.ค.ชี้ชะตา 'ขั้วน้ำเงิน' โกง สว. ลุ้น 26 สว. หยุดปฏิบัติ → กกต. ส่งสำนวนคดีฮั้ว สว. 77 รายถึงศาลแล้ว จับตา 28
-  ตัดก่อนเขียน (ซ้ำ): เริ่มวันนี้! เปิดวิ่งฟรี M6 บางปะอิน-โคราช ครบ 9 ด่าน พร้อมท → 🚗 สายอีสานเตรียมเฮ! 25 ธันวาคมนี้ เปิดทดลองใช้มอเต
-  ตัดก่อนเขียน (ซ้ำ): ดีเดย์! เปิด M6 บางปะอิน–นครราชสีมา ตลอดสาย 196 กม. ครบ 9 ด่ → 🚗 สายอีสานเตรียมเฮ! 25 ธันวาคมนี้ เปิดทดลองใช้มอเต
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.864, 0.312, 1.0], 'main_face_x': [0.384, 0.619], 'head_cut': False, 'collage': False, 'people_x': [0.221, 0.803], 'face_bottom': 0.635, 'bottom_clear': True, 'score': 6}) เปิด 4 เหตุผล! ทำไม ‘เลือก สว.’ ควรประกาศเป็นโมฆะ
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: เปิด 4 เหตุผล! ทำไม ‘เลือก สว.’ ควรประกาศเป็นโมฆะ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.05, 0.988, 0.981], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.267, 0.598], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) จีน-ไทยผนึกเทคโนโลยีอัจฉริยะ ยกระดับท่าเรือ-เกษตร-
-  ฝากระบบ X หาภาพแทน: จีน-ไทยผนึกเทคโนโลยีอัจฉริยะ ยกระดับท่าเรือ-เกษตร-แก้ฝุ่นพีเ
-  ฝากระบบ X หาภาพแทน: '4 เอกชน' บริจาค ภท. 22 ล้าน รับเหมาฯ 3 แห่งคู่สัญญารัฐ 2.3 
-  ฝากระบบ X หาภาพแทน: เกมชิงเหลี่ยม “ภูมิใจไทย-เพื่อไทย” ปัดตกร่างบัตรทอง-อัดงบปี 
-  ฝากระบบ X หาภาพแทน: วิกฤต "สารหนู-โลหะหนัก" ปี 2569 แม่น้ำหลายสายพบสารปนเปื้อน
-  ฝากระบบ X หาภาพแทน: กทม.ฝุ่น PM2.5 เกินเกณฑ์ 23 เขต มากสุด "ปทุมวัน-ป้อมปราบศัตร
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.053, 0.985, 0.169], 'main_face_x': [0.697, 0.892], 'head_cut': False, 'collage': True, 'people_x': [0.347, 0.999], 'face_bottom': 0.285, 'bottom_clear': True, 'score': 6}) ชาวบ้านชายแดนไทย-กัมพูชา ห่วง ‘กัน จอมพลัง’ วอนขอใ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.74], 'head_cut': False, 'collage': True, 'people_x': [0.33, 0.89], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) มติศาลรธน. 7:0 กับบทเรียนการ ‘ปะผุ’ กฎหมาย กสทช. เ
-  ฝากระบบ X หาภาพแทน: มติศาลรธน. 7:0 กับบทเรียนการ ‘ปะผุ’ กฎหมาย กสทช. เมื่อรอยต่อ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.72], 'face_bottom': 0.79, 'bottom_clear': True, 'score': 9}) ‘หมอวรงค์’ เคลื่อนไหวแล้ว หลังถูกจี้ถาม ‘นิทาน 2 ห
-  ฝากระบบ X หาภาพแทน: ‘หมอวรงค์’ เคลื่อนไหวแล้ว หลังถูกจี้ถาม ‘นิทาน 2 ห้อง’
-  ฝากระบบ X หาภาพแทน: ‘หมอยง’ ย้อนยุคโควิด รัฐบาลเติมเงิน ‘บัตรทอง’ ทุก รพ. ถึงอยู
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.6, 0.93], 'face_bottom': 0.82, 'bottom_clear': True, 'score': 8}) ‘พิชาย’ เหน็บ ‘ประธานกกต.’ เจอของใหญ่เข้ากลับบอกว่
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันวันนี้ 25/12/69 ล่าสุดน้ำมัน "เบนซิน-ดีเซล-แก๊สโซฮ
-  ฝากระบบ X หาภาพแทน: ‘ทนายโรส’ เผย ‘กัน จอมพลัง’ กินข้าว DSI ไม่ลง พร้อมแจงปมโพสต
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิด
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิด
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิด
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิด
-Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิด
-  ฝากระบบ X หาภาพแทน: มีผลแล้ว พ.ร.บ.ธรรมนูญศาลทหาร ฉบับ 9 พ.ศ.2569 เปิดทางผู้เสีย
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] เดลินิวส์: ‘นักวิชาการ’ชี้ปม’อภิสิทธิ์’ สวมเสื้อบอลส่อ’บานปลาย’ ระวังถูกยื่นสอบ’จริยธรรม’
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1494923405487784
-  ✓ โพสต์แล้ว id=533904023765526_1032787526566352
-
-[2] เดลินิวส์: ชาวบ้านชายแดนไทย-กัมพูชา ห่วง ‘กัน จอมพลัง’ วอนขอให้สอบตรงไปตรงมา
-  ข้าม: editorial recovery gate (duplicate)
-
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 5
-[!] ดึงข่าวไม่ได้: Mourinho (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+บนเพจวันนี้มีแล้ว 11/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 6
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 2 unchanged sources skipped
-คัดข่าวตามความน่าสนใจ: ผ่าน 6/52 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 40/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 3/60 ข่าว (เกณฑ์ 6/10)
   8/10 "Vinicius puede llevar al Arsenal al siguiente nivel, ganar la Champio
-  8/10 Luis Enrique has just given Jose Mourinho and Real Madrid enough ammo 
-  8/10 Mourinho, Valverde and Vini Jr deliver a special Christmas message to 
   6/10 Real Madrid reach decision on selling Militao to Man Utd in the Januar
   6/10 Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches Sale Decisi
-  ตัดก่อนเขียน (ซ้ำ): "Vinicius puede llevar al Arsenal al siguiente nivel, ganar  → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid reach decision on selling Militao to Man Utd in  → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
-  ตัดก่อนเขียน (ซ้ำ): Man Utd Eye Real Madrid's Militao As Jose Mourinho Reaches S → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
-  ตัดก่อนเขียน (ซ้ำ): Man Utd: Romano reveals Mourinho's verdict on Real Madrid se → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-  ตัดเป็นภาพแนวตั้ง 4:5 (หน้าคนหลักอยู่ช่วง 0.40-0.58)
-  ฝากระบบ X หาภาพแทน: Mourinho, Valverde and Vini Jr deliver a special Christmas m
-ข่าวใหม่ 2 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  5/10 วินิซิอุสหลุดสำรองต่อเนื่อง! สื่อตีข่าวเตรียมลาเรอัล มาดริด ยอมรับฟอร์
+  4/10 English media is somehow underrating Jude Bellingham once again
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
-[1] The Real Champs: Luis Enrique has just given Jose Mourinho and Real Madrid enough ammo to win the Champions League
-  ✓ ลงสตอรี่แล้ว id=1543436190965943
-  ✓ โพสต์แล้ว id=498481313357999_122214159062769030
-Gemini waiting: 119 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=27, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 200=3
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 3/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 14/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 6/10)
+  9/10 หมอเลี้ยบย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค ฝ่าเสียงค้าน-คำเตือน
+  9/10 ‘หมอเลี้ยบ’ ย้อน 27 ปี จุดกำเนิด 30 บาทฯจากห้องประชุม 6 คน ฝ่าเสียงค้า
+  9/10 ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการระบายอากาศไม่ดี-อ่อน
+  9/10 เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 พื้นที่ เกินค่ามาตรฐ
+  9/10 เปิด 4 เหตุผล! ทำไม ‘เลือก สว.’ ควรประกาศเป็นโมฆะ
+  ตัดก่อนเขียน (ซ้ำ): ฟอกเงินเป็นขบวนการ ดีเอสไอมัด กัน จอมพลัง ร่วมปอศ.-ไซเบอร์จั → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): เปิดแถลงการณ์ บุกจับกุม ‘กัน จอมพลัง กับพวก’ กรณี ‘มูลนิธิกั → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): พี่เด ลั่น! ความฝันของผม จับตาขั้นตอนต่อไป ยื่นศาลปิดมูลนิธิ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): เปิดนาทีจับกุม “กันจอมพลัง” ไลฟ์ครั้งสุดท้ายลั่น “มันจะเอาผม → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.07, 0.16, 0.13], 'main_face_x': [0.37, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.7], 'face_bottom': 0.82, 'bottom_clear': False, 'score': 8}) หมอเลี้ยบย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค 
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 6 ข่าว
+  ฝากระบบ X หาภาพแทน: หมอเลี้ยบย้อน 27 ปี จุดเริ่มต้น 30 บาทรักษาทุกโรค ฝ่าเสียงค้
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.15, 0.13], 'main_face_x': [0.38, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.69], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 9}) ‘หมอเลี้ยบ’ ย้อน 27 ปี จุดกำเนิด 30 บาทฯจากห้องประ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.15, 0.13], 'main_face_x': [0.38, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.69], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 9}) ‘หมอเลี้ยบ’ ย้อน 27 ปี จุดกำเนิด 30 บาทฯจากห้องประ
+  ฝากระบบ X หาภาพแทน: ‘หมอเลี้ยบ’ ย้อน 27 ปี จุดกำเนิด 30 บาทฯจากห้องประชุม 6 คน ฝ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.917, 0.63, 0.992, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.033, 0.041, 0.165, 0.082], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.034, 0.041, 0.171, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.605, 0.007, 0.985, 0.088], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการ
+  ฝากระบบ X หาภาพแทน: ค่าฝุ่นกทม.เช้านี้ยังสูงเกินมาตรฐาน24พื้นที่ พบการระบายอากาศ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.609, 0.007, 0.989, 0.957], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.56, 0.98, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.033, 0.033, 0.165, 0.077], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 
+  ฝากระบบ X หาภาพแทน: เช็กเลย! 11 จังหวัด คลุกฝุ่น PM2.5 ‘กทม.’ อ่วม 34 พื้นที่ เก
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 39 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=13, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=3, gemini-flash-lite-latest 503=1

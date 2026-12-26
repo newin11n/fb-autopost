@@ -1,88 +1,75 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 53/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 31/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Real Madrid close on mind-blowing, multi-year Jude Bellingham contract
-  9/10 Mourinho: “We will fight together to achieve everything in 2027”
-  9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
-  8/10 Jose Mourinho sends message to Real Madrid ahead of January transfer w
-  8/10 'A historic comeback is coming': Real Madrid supporters respond to Jos
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho is completely right to keep Alvaro Carreras fr → ⚪️ มูรินโญ่ คิดถูกแล้วที่ไม่ปล่อย การ์เรรัส ให้ โร
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s defensive depth allows Mourinho to shuffle his → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Mourinho's stamp: 14 defensive line-ups to protect Real Madr → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Sky Sports: el Madrid escucharía ofertas por Vinicius en ene → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): อาร์เซน่อล มีลุ้น เรอัล มาดริด พร้อมปล่อย วินิซิอุส ตลาดมกรา → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Vinicius Jr to Arsenal is BACK ON! Gunners ready sensational → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  คัดข่าวซ้ำออกก่อนเขียน 13 ข่าว
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.71], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: Confirman que el vestuario del Real Madrid está convencido d
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.95], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 9}) El fichaje de Olise por el Real Madrid es inevitab
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.02, 0.14, 0.3], 'main_face_x': [0.24, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.98], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) Olise y Haaland, el doble golpe que prepara el Rea
-  ฝากระบบ X หาภาพแทน: Mourinho still holds faith in Vinicius
-ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] Bernabéu Digital: Una cesión con opción de compra podría ser la vía "factible" que busca Vinicius
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=2631963193898871
-  ✓ โพสต์แล้ว id=498481313357999_122214284600769030
-
-[2] Bernabéu Digital: Rodrygo aparca su renovación con el Real Madrid: tiene otra prioridad
-  ตั้งเวลาโพสต์ 09:29
-  ✓ ลงสตอรี่แล้ว id=1509657504429094
-  ✓ โพสต์แล้ว id=122214284792769030
-
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: workpoint TODAY (502 Server Error: Bad Gateway for url: https://www.workpointtoday.com/feed)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
-  AI score cache: 11/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
+บนเพจวันนี้มีแล้ว 7/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 16/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 6/10)
   9/10 ขยะพิษบนแผ่นดินไทย จากน้ำสีรุ้งสู่ความมั่นคงทางอาหารของประเทศ
-  9/10 เดือดจัด! ‘สส.ปชน.’ ตามบี้ ‘รัชญา’ ลาออก ปลุกใครเจอ ‘สก.-สามี’ ที่ไหน 
   9/10 กทม.คุณภาพอากาศดีขึ้น PM2.5 แนวโน้มลดลง เปิด 12 พื้นที่ ค่าฝุ่นสูงสุด
-  9/10 ปชน.เดือด! จี้ ‘รัชญา’ คืนเก้าอี้ สก.ลาดพร้าว ถามเป็นอิสระหรือเตรียมย้
-  9/10 ปชป.ลุยฟ้องตรงเอาผิดอนุทิน เนวินไชยชนก-ปมโมโตจีพีส่อเอื้อเว็บพนัน จ่อค
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ตัดก่อนเขียน (ซ้ำ): พณ.ปลื้ม 11 เดือนทะลุ 10 ล้านล. ส่งออกพย.พุ่ง 29.7% ‘ไฮเทค-เ → 📈 พาณิชย์อวดส่งออกพฤศจิกายนพุ่งเกือบสามสิบเปอร์เซ็
-  ตัดก่อนเขียน (ซ้ำ): อุตุฯ ฉบับ 5 ไทยตอนบนหนาวลงอีก อุณหภูมิลด 3-8 องศา อ่าวไทยคล → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  ตัดก่อนเขียน (ซ้ำ): กรมอุตุฯ ประกาศฉบับที่ 5 เตือน อุณหภูมิลดฮวบ 8 องศา หนาวสะท้ → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  ตัดก่อนเขียน (ซ้ำ): สภาพอากาศวันนี้ กรมอุตุฯ เตือน อากาศเย็นถึงหนาว อุณหภูมิลดฮว → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  ตัดก่อนเขียน (ซ้ำ): พยากรณ์อากาศวันนี้ 26 ธ.ค.69 ลมหนาวมาแล้ว! ไทยตอนบนเย็นข้ามป → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
-  กำลังมาแรง (คดีกันจอมพลัง): อดีตผู้พิพากษาศาลฎีกา เปิด 4 ทางสู้คดี ‘กัน จอมพลัง’ หลังวืด
+  9/10 ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกปชน.ขอเป็น ส.ก.อิสระ| ทันข่าวสุดสัปดาห์ 
+  8/10 🔴LIVE เหลียวหลัง 2569 สงครามชิงอำนาจ 2570 ระเบิดกรรม!! | อิสรภาพแห่งคว
+  8/10 สภาพอากาศวันนี้ กรมอุตุฯ เผย กทม. อุณหภูมิลด 2-4 องศา อีสานลดฮวบ 3-5 อ
+  ตัดก่อนเขียน (ซ้ำ): นายกฯ ย้ำเปิดด่านชายแดนไทย–กัมพูชา ต้องรับฟังประชาชนเป็นหลัก → 📉 นายกฯ รับผลกระทบปิดด่านไทย–กัมพูชา การค้าชายแดนท
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.851, 0.054, 0.985, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ขยะพิษบนแผ่นดินไทย จากน้ำสีรุ้งสู่ความมั่นคงทางอาห
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: ขยะพิษบนแผ่นดินไทย จากน้ำสีรุ้งสู่ความมั่นคงทางอาหารของประเท
-  ฝากระบบ X หาภาพแทน: เดือดจัด! ‘สส.ปชน.’ ตามบี้ ‘รัชญา’ ลาออก ปลุกใครเจอ ‘สก.-สาม
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 82, 987, 114], 'main_face_x': [0.35, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.51], 'face_bottom': 0.53, 'bottom_clear': False, 'score': 6}) กทม.คุณภาพอากาศดีขึ้น PM2.5 แนวโน้มลดลง เปิด 12 พื
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.03, 0.16, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กทม.คุณภาพอากาศดีขึ้น PM2.5 แนวโน้มลดลง เปิด 12 พื
-  ฝากระบบ X หาภาพแทน: กทม.คุณภาพอากาศดีขึ้น PM2.5 แนวโน้มลดลง เปิด 12 พื้นที่ ค่าฝ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.75], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ปชน.เดือด! จี้ ‘รัชญา’ คืนเก้าอี้ สก.ลาดพร้าว ถามเ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.957, 0.144], 'main_face_x': [0.334, 0.556], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.963], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) ปชป.ลุยฟ้องตรงเอาผิดอนุทิน เนวินไชยชนก-ปมโมโตจีพีส
-  ฝากระบบ X หาภาพแทน: “ธนเดช-เพจพรรคประชาชน กรุงเทพ” โพสต์เดือด จี้ “รัชญา” ลาออกจ
-  ฝากระบบ X หาภาพแทน: เช้านี้ค่าฝุ่นกทม.สูงเกินมาตรฐานบางพื้นที่ เฝ้าระวังการสะสมช
-  ฝากระบบ X หาภาพแทน: ผ่า 2 คดีฮั้วสว. จากปมทุจริตสู่ข้อกล่าวหา กกต.ยื้อเวลา
-  ฝากระบบ X หาภาพแทน: ออกแล้วเช็กด่วน! ผลลงทะเบียนใช้สิทธิ์รถไฟฟ้า 17-45 บาท ที่แอ
-  ฝากระบบ X หาภาพแทน: สส.ธนเดช พรรคส้ม ขอเลื่อนเคลียร์ปม พ.อ.หญิง กลาโหมยันไม่เอื้
-  ฝากระบบ X หาภาพแทน: ‘ปลอดประสพ’ ดักคอเขมร อย่าลากเส้นผ่านเกาะกูด ลั่นตาต่อตา ฟัน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.04, 0.11, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.6], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) ตำรวจเตือนปีใหม่ 2570 ห้ามสิบล้อวิ่ง 30 ธ.ค. - 4 ม
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: สั่งฟ้อง อัจฉริยะ-ภรรยา ฟอกเงินบริจาค
-  ฝากระบบ X หาภาพแทน: สุขสำรวย เปิดปมทุจริตกองทุน SML
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ไทยรัฐ: ตำรวจเตือนปีใหม่ 2570 ห้ามสิบล้อวิ่ง 30 ธ.ค. - 4 ม.ค. ขี่หวาดเสียว อาจถูกสั่งริบรถ
+  ฝากระบบ X หาภาพแทน: ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกปชน.ขอเป็น ส.ก.อิสระ| ทันข่าวส
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1235602135792423
-  ✓ โพสต์แล้ว id=533904023765526_1033910979787340
-Gemini waiting: 90 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=16, gemini-3.5-flash-lite 503=2, gemini-flash-lite-latest 200=8
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.87, 0.02, 0.97, 0.16], 'main_face_x': [0.11, 0.96], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.99], 'face_bottom': 0.53, 'bottom_clear': False, 'score': 6}) 🔴LIVE เหลียวหลัง 2569 สงครามชิงอำนาจ 2570 ระเบิดกร
+  ฝากระบบ X หาภาพแทน: 🔴LIVE เหลียวหลัง 2569 สงครามชิงอำนาจ 2570 ระเบิดกรรม!! | อิส
+  ฝากระบบ X หาภาพแทน: งามไส้! เอกราชบุรีแฉผู้ว่าฯ พูดไม่เหมือนเดิม ต่อหน้ามวลชนลั่
+  ฝากระบบ X หาภาพแทน: "ซานตาตั้ม"แจกของขวัญ"กัน จอมพลัง" ลั่น 2 คดี ได้ประกันก็เทพ
+  ฝากระบบ X หาภาพแทน: ฝุ่น กทม. ลดลงแต่ยังพุ่ง หนองแขมสูงสุด 43.6 มคก.| ทันข่าวสุด
+  ฝากระบบ X หาภาพแทน: สื่อกัมพูชา ตีข่าวไทยเสียตลาดกัมพูชา 2.6 หมื่นล้าน | ทันข่าว
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.99, 0.147], 'main_face_x': [0.169, 0.347], 'head_cut': False, 'collage': True, 'people_x': [0.076, 0.485], 'face_bottom': 0.443, 'bottom_clear': False, 'score': 6}) ส.อ.ท. หนุนรบ. คุมภาษีส่งออกเศษโลหะ 50% เชื่อมโรงห
+ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] เดลินิวส์: นายกฯเตรียมร่วมประชุมโขง–ล้านช้าง ผลักดันแก้ปัญหาสิ่งแวดล้อมข้ามพรมแดน
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=1864423454881869
+  ✓ โพสต์แล้ว id=533904023765526_1033953283116443
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~19 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 5/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Altintop explains what makes Real Madrid different from Bayern Munich
+  9/10 From Eto'o to Ronaldo: 10 major players who left Real Madrid in Januar
+  9/10 'A win-win-win for everyone involved': Fans react to Arsenal reignitin
+  8/10 Jose Mourinho sends message to Real Madrid ahead of January transfer w
+  8/10 No defender, one new signing in: Real Madrid's five most robust player
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดก่อนเขียน (ซ้ำ): 'A win-win-win for everyone involved': Fans react to Arsenal → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid close on mind-blowing, multi-year Jude Bellingha → ⚪️ การต่อสัญญาใหม่ของ เบลลิงแฮม กับ เรอัล มาดริด ใ
+  ตัดก่อนเขียน (ซ้ำ): The 'secret' of Real Madrid's defensive consistency under Jo → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid open door to Vinicius Junior loan as Arsenal mon → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
+  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
+  ฝากระบบ X หาภาพแทน: From Eto'o to Ronaldo: 10 major players who left Real Madrid
+  ฝากระบบ X หาภาพแทน: No defender, one new signing in: Real Madrid's five most rob
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.71], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: Endrick to AC Milan: Mourinho wants him at Real Madrid
+  ฝากระบบ X หาภาพแทน: Gran Canaria 80 - 82 เรอัล มาดริด: ข้อมูลการแข่งเช่นคะแนนสดจ
+  ฝากระบบ X หาภาพแทน: HISTORY: Mourinho Surpasses Pep's Record!
+  ฝากระบบ X หาภาพแทน: Real Madrid’s €125m gamble starts to pay off under Jose Mour
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ฝากระบบ X หาภาพแทน: Marc Cucurella: Mourinho Call Helped Seal Real Madrid Move
+  ฝากระบบ X หาภาพแทน: Real Madrid: 65% in AS poll back Mourinho over referees
+ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Daily Mail: Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of European football with Real Madrid? Our experts have their say
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (off_scope)
+Gemini waiting: 102 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=16, gemini-3.5-flash-lite 503=3, gemini-flash-lite-latest 200=2, gemini-flash-lite-latest 503=3

@@ -1225,12 +1225,15 @@
 "498481313357999|01mamf8bqz0g",
 "498481313357999|https://www.bernabeudigital.com/?action=read&idnotizia=350014",
 "498481313357999|01mamj8k4wpc",
-"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6466023"
+"533904023765526|https://www.dailynews.co.th/?post_type=news&p=6466023",
+"498481313357999|https://www.bernabeudigital.com/?action=read&idnotizia=350012",
+"498481313357999|https://www.bernabeudigital.com/?action=read&idnotizia=350011",
+"533904023765526|https://www.thairath.co.th/news/crime/2980428"
 ],
 "daily": {
 "2026-12-26": {
-"498481313357999": 4,
-"533904023765526": 1
+"498481313357999": 6,
+"533904023765526": 2
 }
 },
 "stories": {

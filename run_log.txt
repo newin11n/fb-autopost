@@ -1,77 +1,88 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 26/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ปชน.เดือด! จี้ ‘รัชญา’ คืนเก้าอี้ สก.ลาดพร้าว ถามเป็นอิสระหรือเตรียมย้
-  9/10 กมธ.ที่ดินฯลงพื้นที่ราชบุรี จี้ปม”แวกซ์ กาเบ็จ”เตรียมสำรวจกากอุตสาหกรร
-  9/10 ปชป.ลุยฟ้องตรงเอาผิดอนุทิน เนวินไชยชนก-ปมโมโตจีพีส่อเอื้อเว็บพนัน จ่อค
-  9/10 ชาวเน็ตฟังแล้วตกใจ! เอกภพ เผยในโหนกระแส กัน จอมพลัง เคยสั่งห้าม นัทปง 
-  8/10 อดีตผู้พิพากษาศาลฎีกา เปิด 4 ทางสู้คดี ‘กัน จอมพลัง’ หลังวืดประกัน
-  ตัดก่อนเขียน (ซ้ำ): สภาพอากาศวันนี้ กรมอุตุฯ เผย กทม. อุณหภูมิลด 2-4 องศา อีสานล → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  ตัดก่อนเขียน (ซ้ำ): หนาวส่งท้ายปี! อุตุฯ เตือน 26-29 ธ.ค. ยอดดอยหนาวจัด 2 องศาเซ → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
-  กำลังมาแรง (ศาล): อดีตผู้พิพากษาศาลฎีกา เปิด 4 ทางสู้คดี ‘กัน จอมพลัง’ หลังวืด
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.75], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ปชน.เดือด! จี้ ‘รัชญา’ คืนเก้าอี้ สก.ลาดพร้าว ถามเ
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: ปชน.เดือด! จี้ ‘รัชญา’ คืนเก้าอี้ สก.ลาดพร้าว ถามเป็นอิสระหร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.046, 0.985, 0.187], 'main_face_x': [0.485, 0.705], 'head_cut': False, 'collage': False, 'people_x': [0.312, 0.999], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 8}) กมธ.ที่ดินฯลงพื้นที่ราชบุรี จี้ปม”แวกซ์ กาเบ็จ”เตร
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.66, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) กมธ.ที่ดินฯลงพื้นที่ราชบุรี จี้ปม”แวกซ์ กาเบ็จ”เตร
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.957, 0.144], 'main_face_x': [0.334, 0.556], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.963], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) ปชป.ลุยฟ้องตรงเอาผิดอนุทิน เนวินไชยชนก-ปมโมโตจีพีส
-  ฝากระบบ X หาภาพแทน: อดีตผู้พิพากษาศาลฎีกา เปิด 4 ทางสู้คดี ‘กัน จอมพลัง’ หลังวืด
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 0.64, 0.98, 1.0], 'main_face_x': [0.47, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.86], 'face_bottom': 0.3, 'bottom_clear': True, 'score': 8}) ข่าวดีรับปีใหม่ เกษตรฯ เตรียมโอนเงินเยียวยาน้ำท่วม
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: 'วัส ติงสมิตร' ผ่าคดี 'กัน จอมพลัง' เปิดเหตุผล 'ฝากขัง-วืดปร
-  ฝากระบบ X หาภาพแทน: อัปเดต ราคาน้ำมันวันนี้ 26 ธ.ค.69 ปตท. บางจาก ทุกชนิด ดีเซล 
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันวันนี้ 26/12/69 ล่าสุดน้ำมัน "เบนซิน-ดีเซล-แก๊สโซฮ
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] เดลินิวส์: กมธ.ที่ดินฯลงพื้นที่ราชบุรี จี้ปม”แวกซ์ กาเบ็จ”เตรียมสำรวจกากอุตสาหกรรมใต้ดินต้นปี 70 เร่งฟื้นฟู-เยียวยาชาวบ้าน
-  ✓ ลงสตอรี่แล้ว id=1202477205648624
-  ✓ โพสต์แล้ว id=533904023765526_1033867829791655
-
-[2] เดลินิวส์: ข่าวดีรับปีใหม่ เกษตรฯ เตรียมโอนเงินเยียวยาน้ำท่วม “ชันโรง”28 ธ.ค.นี้พร้อมเร่งติดตามงบพืชอีกกว่า 13 ล้านบาท
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (off_scope)
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 5 unchanged sources skipped
-  AI score cache: 3/57 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 31/57 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 53/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 31/60 ข่าว (เกณฑ์ 6/10)
   9/10 Real Madrid close on mind-blowing, multi-year Jude Bellingham contract
   9/10 Mourinho: “We will fight together to achieve everything in 2027”
   9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
-  9/10 Jose Mourinho's secret to strengthening Real Madrid's defense
   8/10 Jose Mourinho sends message to Real Madrid ahead of January transfer w
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid close on mind-blowing, multi-year Jude Bellingha → ⚪️ การต่อสัญญาใหม่ของ เบลลิงแฮม กับ เรอัล มาดริด ใ
-  ตัดก่อนเขียน (ซ้ำ): Mourinho: “We will fight together to achieve everything in 2 → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho Says Real Madrid Will "Fight For Everything" I → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): Insisten en el interés del Real Madrid por Christos Mandas:  → ⚪ มาดริดจับตา คริสตอส มันดาส นายด่านลาซิโอวัย 25 ป
-  ตัดก่อนเขียน (ซ้ำ): Bombazo: el Arsenal reactiva su plan y volverá a por Viniciu → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid open door to Vinicius Junior loan as Arsenal mon → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): 'A win-win-win for everyone involved': Fans react to Arsenal → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
-  ฝากระบบ X หาภาพแทน: 'A historic comeback is coming': Real Madrid supporters resp
-  ฝากระบบ X หาภาพแทน: 'I won't let you down and I'm ready to die': Real Madrid sta
+  8/10 'A historic comeback is coming': Real Madrid supporters respond to Jos
+  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho is completely right to keep Alvaro Carreras fr → ⚪️ มูรินโญ่ คิดถูกแล้วที่ไม่ปล่อย การ์เรรัส ให้ โร
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s defensive depth allows Mourinho to shuffle his → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
+  ตัดก่อนเขียน (ซ้ำ): Mourinho's stamp: 14 defensive line-ups to protect Real Madr → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
+  ตัดก่อนเขียน (ซ้ำ): Sky Sports: el Madrid escucharía ofertas por Vinicius en ene → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): อาร์เซน่อล มีลุ้น เรอัล มาดริด พร้อมปล่อย วินิซิอุส ตลาดมกรา → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Vinicius Jr to Arsenal is BACK ON! Gunners ready sensational → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  คัดข่าวซ้ำออกก่อนเขียน 13 ข่าว
   ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.71], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: Confirman que el vestuario del Real Madrid está convencido d
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.95], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 9}) El fichaje de Olise por el Real Madrid es inevitab
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.02, 0.14, 0.3], 'main_face_x': [0.24, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.98], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) Olise y Haaland, el doble golpe que prepara el Rea
-  ฝากระบบ X หาภาพแทน: Mourinho sends clear message to Real Madrid board ahead of J
-  ฝากระบบ X หาภาพแทน: เอ็มบัปเป้ ชวน โอลิเซ่ มาล่าความสำเร็จด้วยกันที่ มาดริด
-  ฝากระบบ X หาภาพแทน: Is there a hidden hand? Major poll gives Mourinho fresh back
-  ฝากระบบ X หาภาพแทน: Mbappe leads Mourinho’s Real Madrid attack while Vinicius sl
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 32 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=21
+  ฝากระบบ X หาภาพแทน: Mourinho still holds faith in Vinicius
+ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] Bernabéu Digital: Una cesión con opción de compra podría ser la vía "factible" que busca Vinicius
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=2631963193898871
+  ✓ โพสต์แล้ว id=498481313357999_122214284600769030
+
+[2] Bernabéu Digital: Rodrygo aparca su renovación con el Real Madrid: tiene otra prioridad
+  ตั้งเวลาโพสต์ 09:29
+  ✓ ลงสตอรี่แล้ว id=1509657504429094
+  ✓ โพสต์แล้ว id=122214284792769030
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: workpoint TODAY (502 Server Error: Bad Gateway for url: https://www.workpointtoday.com/feed)
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
+  AI score cache: 11/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ขยะพิษบนแผ่นดินไทย จากน้ำสีรุ้งสู่ความมั่นคงทางอาหารของประเทศ
+  9/10 เดือดจัด! ‘สส.ปชน.’ ตามบี้ ‘รัชญา’ ลาออก ปลุกใครเจอ ‘สก.-สามี’ ที่ไหน 
+  9/10 กทม.คุณภาพอากาศดีขึ้น PM2.5 แนวโน้มลดลง เปิด 12 พื้นที่ ค่าฝุ่นสูงสุด
+  9/10 ปชน.เดือด! จี้ ‘รัชญา’ คืนเก้าอี้ สก.ลาดพร้าว ถามเป็นอิสระหรือเตรียมย้
+  9/10 ปชป.ลุยฟ้องตรงเอาผิดอนุทิน เนวินไชยชนก-ปมโมโตจีพีส่อเอื้อเว็บพนัน จ่อค
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดก่อนเขียน (ซ้ำ): พณ.ปลื้ม 11 เดือนทะลุ 10 ล้านล. ส่งออกพย.พุ่ง 29.7% ‘ไฮเทค-เ → 📈 พาณิชย์อวดส่งออกพฤศจิกายนพุ่งเกือบสามสิบเปอร์เซ็
+  ตัดก่อนเขียน (ซ้ำ): อุตุฯ ฉบับ 5 ไทยตอนบนหนาวลงอีก อุณหภูมิลด 3-8 องศา อ่าวไทยคล → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
+  ตัดก่อนเขียน (ซ้ำ): กรมอุตุฯ ประกาศฉบับที่ 5 เตือน อุณหภูมิลดฮวบ 8 องศา หนาวสะท้ → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
+  ตัดก่อนเขียน (ซ้ำ): สภาพอากาศวันนี้ กรมอุตุฯ เตือน อากาศเย็นถึงหนาว อุณหภูมิลดฮว → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
+  ตัดก่อนเขียน (ซ้ำ): พยากรณ์อากาศวันนี้ 26 ธ.ค.69 ลมหนาวมาแล้ว! ไทยตอนบนเย็นข้ามป → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
+  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
+  กำลังมาแรง (คดีกันจอมพลัง): อดีตผู้พิพากษาศาลฎีกา เปิด 4 ทางสู้คดี ‘กัน จอมพลัง’ หลังวืด
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.851, 0.054, 0.985, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ขยะพิษบนแผ่นดินไทย จากน้ำสีรุ้งสู่ความมั่นคงทางอาห
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: ขยะพิษบนแผ่นดินไทย จากน้ำสีรุ้งสู่ความมั่นคงทางอาหารของประเท
+  ฝากระบบ X หาภาพแทน: เดือดจัด! ‘สส.ปชน.’ ตามบี้ ‘รัชญา’ ลาออก ปลุกใครเจอ ‘สก.-สาม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 82, 987, 114], 'main_face_x': [0.35, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.51], 'face_bottom': 0.53, 'bottom_clear': False, 'score': 6}) กทม.คุณภาพอากาศดีขึ้น PM2.5 แนวโน้มลดลง เปิด 12 พื
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.03, 0.16, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กทม.คุณภาพอากาศดีขึ้น PM2.5 แนวโน้มลดลง เปิด 12 พื
+  ฝากระบบ X หาภาพแทน: กทม.คุณภาพอากาศดีขึ้น PM2.5 แนวโน้มลดลง เปิด 12 พื้นที่ ค่าฝ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.75], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ปชน.เดือด! จี้ ‘รัชญา’ คืนเก้าอี้ สก.ลาดพร้าว ถามเ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.957, 0.144], 'main_face_x': [0.334, 0.556], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.963], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) ปชป.ลุยฟ้องตรงเอาผิดอนุทิน เนวินไชยชนก-ปมโมโตจีพีส
+  ฝากระบบ X หาภาพแทน: “ธนเดช-เพจพรรคประชาชน กรุงเทพ” โพสต์เดือด จี้ “รัชญา” ลาออกจ
+  ฝากระบบ X หาภาพแทน: เช้านี้ค่าฝุ่นกทม.สูงเกินมาตรฐานบางพื้นที่ เฝ้าระวังการสะสมช
+  ฝากระบบ X หาภาพแทน: ผ่า 2 คดีฮั้วสว. จากปมทุจริตสู่ข้อกล่าวหา กกต.ยื้อเวลา
+  ฝากระบบ X หาภาพแทน: ออกแล้วเช็กด่วน! ผลลงทะเบียนใช้สิทธิ์รถไฟฟ้า 17-45 บาท ที่แอ
+  ฝากระบบ X หาภาพแทน: สส.ธนเดช พรรคส้ม ขอเลื่อนเคลียร์ปม พ.อ.หญิง กลาโหมยันไม่เอื้
+  ฝากระบบ X หาภาพแทน: ‘ปลอดประสพ’ ดักคอเขมร อย่าลากเส้นผ่านเกาะกูด ลั่นตาต่อตา ฟัน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.04, 0.11, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.6], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) ตำรวจเตือนปีใหม่ 2570 ห้ามสิบล้อวิ่ง 30 ธ.ค. - 4 ม
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: สั่งฟ้อง อัจฉริยะ-ภรรยา ฟอกเงินบริจาค
+  ฝากระบบ X หาภาพแทน: สุขสำรวย เปิดปมทุจริตกองทุน SML
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] ไทยรัฐ: ตำรวจเตือนปีใหม่ 2570 ห้ามสิบล้อวิ่ง 30 ธ.ค. - 4 ม.ค. ขี่หวาดเสียว อาจถูกสั่งริบรถ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=1235602135792423
+  ✓ โพสต์แล้ว id=533904023765526_1033910979787340
+Gemini waiting: 90 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=16, gemini-3.5-flash-lite 503=2, gemini-flash-lite-latest 200=8

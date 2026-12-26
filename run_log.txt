@@ -1,45 +1,77 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ขยะพิษจากปราจีนถึงเพชรบุรี
+  9/10 ด่วน! สนธิแฉ DSI พบโพยส่วยโรงงานปราจีนฯ แค่แห่งเดียว จ่ายตำรวจระดับนาย
+  9/10 ชี้คนไทยอยากได้ของขวัญจากรัฐบาลขอให้คุมราคาสินค้า-ลดค่าไฟ/น้ำมัน มากที
+  8/10 นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทวิภาคี ‘จีน-เมียนมา’ 
+  8/10 อนุทิน แจงผ่านจอ สยบข่าวเปิดด่านไทย-กัมพูชา ถกฮุนมาเนตแก้ขัดแย้ง
+  ตัดก่อนเขียน (ซ้ำ): ศาลออกหมายจับ กัน จอมพลัง คดีเว็บพนัน จิมมี่-วงศธร โดนด้วย พ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
+  ฝากระบบ X หาภาพแทน: ขยะพิษจากปราจีนถึงเพชรบุรี
+  ฝากระบบ X หาภาพแทน: ด่วน! สนธิแฉ DSI พบโพยส่วยโรงงานปราจีนฯ แค่แห่งเดียว จ่ายตำร
+  ฝากระบบ X หาภาพแทน: ชี้คนไทยอยากได้ของขวัญจากรัฐบาลขอให้คุมราคาสินค้า-ลดค่าไฟ/น้
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.957, 0.104], 'main_face_x': [0.435, 0.758], 'head_cut': False, 'collage': False, 'people_x': [0.392, 0.796], 'face_bottom': 0.654, 'bottom_clear': False, 'score': 7}) นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทว
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.993, 0.165], 'main_face_x': [0.344, 0.927], 'head_cut': False, 'collage': False, 'people_x': [0.344, 0.927], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 8}) นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทว
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทวิภาคี ‘จีน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.855, 0.046, 0.963, 0.144], 'main_face_x': [0.518, 0.679], 'head_cut': False, 'collage': False, 'people_x': [0.392, 0.796], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 7}) อนุทิน แจงผ่านจอ สยบข่าวเปิดด่านไทย-กัมพูชา ถกฮุนม
+  ฝากระบบ X หาภาพแทน: อนุทิน แจงผ่านจอ สยบข่าวเปิดด่านไทย-กัมพูชา ถกฮุนมาเนตแก้ขัด
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.95], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 6}) ‘เรวดี‘ สงสัยปม ‘ส.กรีฑาฯ‘ ติดเงิน ‘โค้ชจี’ เป็นเก
+  ฝากระบบ X หาภาพแทน: ‘เรวดี‘ สงสัยปม ‘ส.กรีฑาฯ‘ ติดเงิน ‘โค้ชจี’ เป็นเกมการเมืองก
+  ฝากระบบ X หาภาพแทน: เดลินิวส์ 27 ธ.ค. แต่ง 5 ปีไร้น้ำยา-หาคู่ใหม่ สว.ไอเดียพิลึก
+  ฝากระบบ X หาภาพแทน: ศาลสั่งจำคุกคนละ 2 ปี “อั๋ว-มายด์-บอล” คดี ม.112 | The Bette
+  ฝากระบบ X หาภาพแทน: รวบครบแก๊ง! DSI และ ปอศ. ล็อกตัว ‘พิมพิมล-สามี-จิมมี่’ ยกทีม
+  ฝากระบบ X หาภาพแทน: ก้อง ห้วยไร่ โพสต์สั้นๆแต่เจ็บจี๊ด หลัง กัน จอมพลัง โดนจับกุ
+  ฝากระบบ X หาภาพแทน: กรมราชทัณฑ์แจงรับตัว "กัน จอมพลัง" เข้าเรือนจำ ยันไร้อภิสิทธ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.995, 0.14], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.73, 0.77], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 7}) M6-เอเชียแน่น บขส.เสริมรถอีก 1,200 คัน รับประชาชนก
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] มติชน: M6-เอเชียแน่น บขส.เสริมรถอีก 1,200 คัน รับประชาชนกลับภูมิลำเนา-เที่ยวปีใหม่
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=1685146389653237
+  ✓ โพสต์แล้ว id=533904023765526_1034808816364223
+
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 2 unchanged sources skipped
-  AI score cache: 22/60 unchanged items
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 30/60 unchanged items
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
-คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 6/10)
+คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 6/10)
   8/10 El Madrid se asegura a una de sus grandes estrellas: ya tiene decidida
+  8/10 Jude Bellingham is set to extend at Real Madrid until 2033 with a Ball
+  7/10 Confirman que el vestuario del Real Madrid está convencido de que este
   7/10 Mourinho demands six key changes from Real Madrid players for second h
   7/10 Mourinho lays down six commandments for Real Madrid ahead of 2027
-  7/10 Jose Mourinho’s six directions to the Real Madrid team ahead of 2027
-  7/10 Mourinho’s six commandments are changing Real Madrid
-  ตัดก่อนเขียน (ซ้ำ): El Madrid se asegura a una de sus grandes estrellas: ya tien → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
-  ตัดก่อนเขียน (ซ้ำ): Sky Sports: el Madrid escucharía ofertas por Vinicius en ene → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Vinícius and four other stars: Who could Mourinho sell at Re → ⚪️ มูรินโญ่ ไฟเขียวปล่อย วินิซิอุส และ เอ็นดริก พร
-  ตัดก่อนเขียน (ซ้ำ): Mourinho Open to Releasing Up to Five Players from Real Madr → ⚪️ มูรินโญ่ ไฟเขียวปล่อย วินิซิอุส และ เอ็นดริก พร
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-  ฝากระบบ X หาภาพแทน: Mourinho demands six key changes from Real Madrid players fo
-  ฝากระบบ X หาภาพแทน: Mourinho lays down six commandments for Real Madrid ahead of
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 1)
+  ตัดก่อนเขียน (ซ้ำ): Jude Bellingham is set to extend at Real Madrid until 2033 w → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+  ฝากระบบ X หาภาพแทน: Jose Mourinho’s six directions to the Real Madrid team ahead
+ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Bernabéu Digital: El Real Madrid podría plantearse la venta de estos dos brasileños según su rendimiento
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] Bernabéu Digital: Confirman que el vestuario del Real Madrid está convencido de que este año es de Champions
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+[1] Bernabéu Digital: Confirman que el vestuario del Real Madrid está convencido de que este año es de Champions
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
   ถอดชื่อไทยใหม่ 1 ชื่อ
 [!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ถอดชื่อไทยใหม่ 1 ชื่อ
 [!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
   ถอดชื่อไทยใหม่ 1 ชื่อ
 [!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-Gemini waiting: 20 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=9, gemini-3.5-flash-lite 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=4, gemini-flash-lite-latest 503=1
+Gemini waiting: 74 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=4, gemini-flash-latest 503=3, gemini-flash-lite-latest 200=16, gemini-flash-lite-latest 503=2

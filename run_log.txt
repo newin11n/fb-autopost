@@ -1,70 +1,56 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 58/59 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 25/59 ข่าว (เกณฑ์ 6/10)
-  9/10 Altintop explains what makes Real Madrid different from Bayern Munich
-  9/10 From Eto'o to Ronaldo: 10 major players who left Real Madrid in Januar
-  9/10 'A win-win-win for everyone involved': Fans react to Arsenal reignitin
-  9/10 ‘48 press conferences in six months’: Even Mourinho is tired of talkin
-  8/10 Jose Mourinho sends message to Real Madrid ahead of January transfer w
-  ตัดก่อนเขียน (ซ้ำ): 'A historic comeback is coming': Real Madrid supporters resp → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): Marc Cucurella: Mourinho Call Helped Seal Real Madrid Move → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
-  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
-  ฝากระบบ X หาภาพแทน: Altintop explains what makes Real Madrid different from Baye
-  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
-  ฝากระบบ X หาภาพแทน: Jose Mourinho sends message to Real Madrid ahead of January 
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.71], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 8/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 3/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 35/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 7/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 4/60 ข่าว (เกณฑ์ 6/10)
   9/10 โตโต้ แฉเบื้องลึก ส.ก. ลาออก เตือน อาแปะ-อากง ล่อซื้องูเห่า ระวังต้องจ
-  9/10 ‘สก.รัชญา’ แจงลาออกพรรคส้ม ยันขอทำงานในฐานะ สก.อิสระ ไร้สังกัดพรรคการเ
   9/10 เตือนภัยฝุ่น PM2.5 พนักงานนั่งรถเมล์ทุกวัน ไอหนัก อาเจียนเป็นก้อนเลือด
-  9/10 นายกฯ ดันปมสารพิษข้ามแดน ขึ้นโต๊ะแม่โขง-ล้านช้าง ย้ำ จีน ไม่หนุน ถลุงแ
-  9/10 โตโต้ แฉเบื้องลึกสก.ลาออก ชี้เป้าหมายคือปธ.สภา เตือน อาแปะ-อากง ล่อซื้
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ ดันปมสารพิษข้ามแดน ขึ้นโต๊ะแม่โขง-ล้านช้าง ย้ำ จีน ไม่ → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
-  ตัดก่อนเขียน (ซ้ำ): อนุทิน ดันปม สารพิษข้ามแดน ขึ้นโต๊ะแม่โขง–ล้านช้าง ย้ำ ผู้นำ → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ ยกปม ‘สารพิษข้ามแดน’ ขึ้นโต๊ะหารือแม่โขง-ล้านช้าง → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+  8/10 แท็งก์ความคิด : ชลบุรีโมเดล
+  6/10 คปภ. เผยเบี้ยประกันปี 69 ทะลุ 1 ล้านล้านบาท โต 4.55-6.55% เปิดทางเลือก
+  5/10 หนาวส่งท้ายปี อุณหภูมิลดฮวบ 8 องศา ยอดดอยแตะ 2 องศา
+  (คัดข่าวซ้ำก่อนเขียนไม่ได้ ไปตรวจก่อนโพสต์แทน: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.862, 0.038, 0.985, 0.119], 'main_face_x': [0.375, 0.584], 'head_cut': False, 'collage': False, 'people_x': [0.134, 0.773], 'face_bottom': 0.478, 'bottom_clear': True, 'score': 8}) โตโต้ แฉเบื้องลึก ส.ก. ลาออก เตือน อาแปะ-อากง ล่อซ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.016, 0.985, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) โตโต้ แฉเบื้องลึก ส.ก. ลาออก เตือน อาแปะ-อากง ล่อซ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.912, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) โตโต้ แฉเบื้องลึก ส.ก. ลาออก เตือน อาแปะ-อากง ล่อซ
-Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-3.5-flash-lite 429: daily reset; no repeated request during wait
-Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-flash-lite-latest 429: daily reset; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   (หาข่าวเดียวกันจากสำนักอื่นไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
-  ฝากระบบ X หาภาพแทน: โตโต้ แฉเบื้องลึก ส.ก. ลาออก เตือน อาแปะ-อากง ล่อซื้องูเห่า 
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ‘สก.รัชญา’ แจงลาออกพรรคส้ม ยันขอทำงานในฐานะ สก.อิสระ ไร้สังก
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: เตือนภัยฝุ่น PM2.5 พนักงานนั่งรถเมล์ทุกวัน ไอหนัก อาเจียนเป็
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: โตโต้ แฉเบื้องลึกสก.ลาออก ชี้เป้าหมายคือปธ.สภา เตือน อาแปะ-อ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: แท็งก์ความคิด : ชลบุรีโมเดล
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
   ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” นอนคุกคืนแรก เครียดเล็กน้อย สภาพจิตใจปกติ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 9 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=8, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 429=1
+ข่าวใหม่ 4 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 49/57 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 20/57 ข่าว (เกณฑ์ 6/10)
+  9/10 Altintop explains what makes Real Madrid different from Bayern Munich
+  9/10 ‘48 press conferences in six months’: Even Mourinho is tired of talkin
+  8/10 เอ็มบัปเป้ ชวน โอลิเซ่ มาล่าความสำเร็จด้วยกันที่ มาดริด
+  8/10 อาร์เซน่อล มีลุ้น เรอัล มาดริด พร้อมปล่อย วินิซิอุส ตลาดมกราคม
+  7/10 Confirman que el vestuario del Real Madrid está convencido de que este
+  (คัดข่าวซ้ำก่อนเขียนไม่ได้ ไปตรวจก่อนโพสต์แทน: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  ฝากระบบ X หาภาพแทน: อาร์เซน่อล มีลุ้น เรอัล มาดริด พร้อมปล่อย วินิซิอุส ตลาดมกรา
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.71], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
+  (หาข่าวเดียวกันจากสำนักอื่นไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
+  ฝากระบบ X หาภาพแทน: Jose Mourinho is completely right to keep Alvaro Carreras fr
+  ฝากระบบ X หาภาพแทน: 'I won't let you down and I'm ready to die': Real Madrid sta
+  ฝากระบบ X หาภาพแทน: Vinicius Jr to Arsenal is BACK ON! Gunners ready sensational
+  ฝากระบบ X หาภาพแทน: Is there a hidden hand? Major poll gives Mourinho fresh back
+  ฝากระบบ X หาภาพแทน: Mbappe leads Mourinho’s Real Madrid attack while Vinicius sl
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)

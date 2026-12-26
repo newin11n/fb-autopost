@@ -1,69 +1,79 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 11/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 2/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
-  9/10 เปิดเมนูอาหาร 3 มื้อ กัน จอมพลัง กินข้าวสวยแกงจืดไก่ใส่ผัก-ก๋วยเตี๋ยวเ
-  9/10 ผู้ชายปรุงจืด เปิดเมนูมื้อแรก ‘กัน จอมพลัง’ ในคุก จัดข้าวสวย + แกงจืดไ
-  9/10 เปิดมื้อแรก “กัน จอมพลัง” ในคุก ข้าวสวยแกงจืดไก่ใส่ผัก
-  8/10 ธ.ก.ส. อุ้มน้ำท่วมช่วยลูกค้าเกษตรกร อัดสินเชื่อเยียวยา 5 แสน ดอกเบี้ย 
-  8/10 ศิริโชค เปิดปม ส่วยบูรณาการ ตั้งข้อสงสัยเว็บพนันใหญ่ใช้รัฐกำจัดคู่แข่ง
-  ตัดก่อนเขียน (ซ้ำ): เปิดเมนูอาหาร 3 มื้อ กัน จอมพลัง กินข้าวสวยแกงจืดไก่ใส่ผัก-ก → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): ผู้ชายปรุงจืด เปิดเมนูมื้อแรก ‘กัน จอมพลัง’ ในคุก จัดข้าวสวย → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): เปิดมื้อแรก “กัน จอมพลัง” ในคุก ข้าวสวยแกงจืดไก่ใส่ผัก → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ ร่วมประชุมผู้นำ MLC เมืองกุ้ยหลิน 27–29 ธ.ค.นี้ ชูบทบา → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
-  ตัดก่อนเขียน (ซ้ำ): ‘สุชาติ’ เดินหน้าอนุรักษ์แหล่งหญ้าทะเล กรมทะเลเผยผลสำรวจ 3 จ → 🗳️ สอบเชิงลึกพบ 8 เส้นเงินชัดเจนพันคดีฮั้ว สว. ตัด
-  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.044, 0.985, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ธ.ก.ส. อุ้มน้ำท่วมช่วยลูกค้าเกษตรกร อัดสินเชื่อเยี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.53, 0.985, 0.89], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ธ.ก.ส. อุ้มน้ำท่วมช่วยลูกค้าเกษตรกร อัดสินเชื่อเยี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.796, 0.013, 0.975, 0.973], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ธ.ก.ส. อุ้มน้ำท่วมช่วยลูกค้าเกษตรกร อัดสินเชื่อเยี
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 4 ข่าว
-  ฝากระบบ X หาภาพแทน: ธ.ก.ส. อุ้มน้ำท่วมช่วยลูกค้าเกษตรกร อัดสินเชื่อเยียวยา 5 แสน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.51, 0.985, 0.134], 'main_face_x': [0.31, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.31, 0.99], 'face_bottom': 0.725, 'bottom_clear': False, 'score': 8}) ศิริโชค เปิดปม ส่วยบูรณาการ ตั้งข้อสงสัยเว็บพนันให
-  ฝากระบบ X หาภาพแทน: ศิริโชค เปิดปม ส่วยบูรณาการ ตั้งข้อสงสัยเว็บพนันใหญ่ใช้รัฐกำ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.03, 0.97, 0.15], 'main_face_x': [0.41, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.72], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.887, 0.033, 0.985, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.941, 0.035, 0.985, 0.089], 'main_face_x': [0.428, 0.533], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.76], 'face_bottom': 0.998, 'bottom_clear': False, 'score': 8}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.041, 0.985, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.932, 0.183], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 2}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.051, 0.932, 0.165], 'main_face_x': [0.589, 0.871], 'head_cut': False, 'collage': True, 'people_x': [0.052, 0.999], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 3}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.05, 0.98, 0.13], 'main_face_x': [0.39, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.68], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.05, 0.98, 0.13], 'main_face_x': [0.39, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.68], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
-  ฝากระบบ X หาภาพแทน: พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24 ชม. ดูแลเ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ไทยโพสต์: ดร.ตฤณห์ โต้เดือดปมภาษีคนโสด แนะจัดสอบวัดความรู้ ‘สว.’ เปิดเผยต่อสาธารณะ
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1718625656636842
-  ✓ โพสต์แล้ว id=533904023765526_1034194333092338
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 47/55 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-คัดข่าวตามความน่าสนใจ: ผ่าน 9/55 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 52/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 41)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 6/10)
   9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
   8/10 La advertencia de Merson sobre Vinicius: su llegada al Arsenal cambiar
   8/10 Mourinho: “We will fight together to achieve everything in 2027”
   8/10 Real Madrid close on mind-blowing, multi-year Jude Bellingham contract
   8/10 'A historic comeback is coming': Real Madrid supporters respond to Jos
-  ตัดก่อนเขียน (ซ้ำ): La advertencia de Merson sobre Vinicius: su llegada al Arsen → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid close on mind-blowing, multi-year Jude Bellingha → ⚪️ การต่อสัญญาใหม่ของ เบลลิงแฮม กับ เรอัล มาดริด ใ
-  ตัดก่อนเขียน (ซ้ำ): 'A historic comeback is coming': Real Madrid supporters resp → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
+  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
   ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.72], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
 ข่าวใหม่ 2 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 49 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=20, gemini-3.5-flash-lite 503=1, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=4
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 12/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 15/60 unchanged items
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
+  9/10 เชียงราย เร่งตรวจน้ำโรงเรียน–ชุมชน พบ 7 สถานศึกษามีสารหนูและโลหะหนักปน
+  9/10 คนผ่อนบ้านควรรู้! ถ้าดอกเบี้ยขึ้น กระทบแค่ไหน เช็กดอกเบี้ยธนาคารล่าสุด
+  9/10 ทัวร์ลงสนั่น! สว.ผุดแนวคิดใหม่ แต่งงาน 5 ปีไม่มีลูก ไปมีครอบครัวใหม่ได
+  8/10 ตราสารหนี้ไทยปี 2570: เมื่อ Fed ยังเดินหน้าขึ้นดอกเบี้ย แต่ไทยยังนิ่ง
+  8/10 ‘พัฒนา’ ส่งของขวัญปีใหม่คนไทย ตรวจสุขภาพฟรี 7 กลุ่มวัย ตั้งหมอประจำตัว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.99, 0.14], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.435, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) เชียงราย เร่งตรวจน้ำโรงเรียน–ชุมชน พบ 7 สถานศึกษาม
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 0.046, 0.985, 0.988], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คนผ่อนบ้านควรรู้! ถ้าดอกเบี้ยขึ้น กระทบแค่ไหน เช็ก
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 5 ข่าว
+  ฝากระบบ X หาภาพแทน: คนผ่อนบ้านควรรู้! ถ้าดอกเบี้ยขึ้น กระทบแค่ไหน เช็กดอกเบี้ยธน
+  ฝากระบบ X หาภาพแทน: ทัวร์ลงสนั่น! สว.ผุดแนวคิดใหม่ แต่งงาน 5 ปีไม่มีลูก ไปมีครอบ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.03, 0.19, 0.15], 'main_face_x': [0.83, 0.96], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.96], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 6}) ตราสารหนี้ไทยปี 2570: เมื่อ Fed ยังเดินหน้าขึ้นดอก
+  ฝากระบบ X หาภาพแทน: ตราสารหนี้ไทยปี 2570: เมื่อ Fed ยังเดินหน้าขึ้นดอกเบี้ย แต่ไ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 33, 0.985, 132], 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.98], 'face_bottom': 0.65, 'bottom_clear': False, 'score': 4}) ‘พัฒนา’ ส่งของขวัญปีใหม่คนไทย ตรวจสุขภาพฟรี 7 กลุ่
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.15], 'main_face_x': [0.35, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.88], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.49], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.86, 'bottom_clear': False, 'score': 6}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.85], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 9}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [913, 30, 981, 98], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.932, 0.038, 0.985, 0.082], 'main_face_x': [0.41, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.77], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 3}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.886, 0.046, 0.985, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.041, 0.95, 0.169], 'main_face_x': [0.573, 0.923], 'head_cut': False, 'collage': True, 'people_x': [0.076, 0.999], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 3}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.991, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
+  ฝากระบบ X หาภาพแทน: คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e-Policy 1 
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] มติชน: เชียงราย เร่งตรวจน้ำโรงเรียน–ชุมชน พบ 7 สถานศึกษามีสารหนูและโลหะหนักปนเปื้อน เร่งช่วยเหลือ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=2058252738200852
+  ✓ โพสต์แล้ว id=533904023765526_1034241219754316
+
+[2] มติชน: ‘พัฒนา’ ส่งของขวัญปีใหม่คนไทย ตรวจสุขภาพฟรี 7 กลุ่มวัย ตั้งหมอประจำตัว 8 คน
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 17:32
+  ✓ ลงสตอรี่แล้ว id=2207076486554138
+  ✓ โพสต์แล้ว id=1034242133087558
+Gemini waiting: 128 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=18, gemini-3.5-flash-lite 503=5, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=12, gemini-flash-lite-latest 503=4

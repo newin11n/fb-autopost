@@ -1,79 +1,69 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 11/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 2/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
+  9/10 เปิดเมนูอาหาร 3 มื้อ กัน จอมพลัง กินข้าวสวยแกงจืดไก่ใส่ผัก-ก๋วยเตี๋ยวเ
+  9/10 ผู้ชายปรุงจืด เปิดเมนูมื้อแรก ‘กัน จอมพลัง’ ในคุก จัดข้าวสวย + แกงจืดไ
+  9/10 เปิดมื้อแรก “กัน จอมพลัง” ในคุก ข้าวสวยแกงจืดไก่ใส่ผัก
+  8/10 ธ.ก.ส. อุ้มน้ำท่วมช่วยลูกค้าเกษตรกร อัดสินเชื่อเยียวยา 5 แสน ดอกเบี้ย 
+  8/10 ศิริโชค เปิดปม ส่วยบูรณาการ ตั้งข้อสงสัยเว็บพนันใหญ่ใช้รัฐกำจัดคู่แข่ง
+  ตัดก่อนเขียน (ซ้ำ): เปิดเมนูอาหาร 3 มื้อ กัน จอมพลัง กินข้าวสวยแกงจืดไก่ใส่ผัก-ก → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): ผู้ชายปรุงจืด เปิดเมนูมื้อแรก ‘กัน จอมพลัง’ ในคุก จัดข้าวสวย → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): เปิดมื้อแรก “กัน จอมพลัง” ในคุก ข้าวสวยแกงจืดไก่ใส่ผัก → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): นายกฯ ร่วมประชุมผู้นำ MLC เมืองกุ้ยหลิน 27–29 ธ.ค.นี้ ชูบทบา → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
+  ตัดก่อนเขียน (ซ้ำ): ‘สุชาติ’ เดินหน้าอนุรักษ์แหล่งหญ้าทะเล กรมทะเลเผยผลสำรวจ 3 จ → 🗳️ สอบเชิงลึกพบ 8 เส้นเงินชัดเจนพันคดีฮั้ว สว. ตัด
+  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.044, 0.985, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ธ.ก.ส. อุ้มน้ำท่วมช่วยลูกค้าเกษตรกร อัดสินเชื่อเยี
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.53, 0.985, 0.89], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ธ.ก.ส. อุ้มน้ำท่วมช่วยลูกค้าเกษตรกร อัดสินเชื่อเยี
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.796, 0.013, 0.975, 0.973], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ธ.ก.ส. อุ้มน้ำท่วมช่วยลูกค้าเกษตรกร อัดสินเชื่อเยี
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 4 ข่าว
+  ฝากระบบ X หาภาพแทน: ธ.ก.ส. อุ้มน้ำท่วมช่วยลูกค้าเกษตรกร อัดสินเชื่อเยียวยา 5 แสน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.51, 0.985, 0.134], 'main_face_x': [0.31, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.31, 0.99], 'face_bottom': 0.725, 'bottom_clear': False, 'score': 8}) ศิริโชค เปิดปม ส่วยบูรณาการ ตั้งข้อสงสัยเว็บพนันให
+  ฝากระบบ X หาภาพแทน: ศิริโชค เปิดปม ส่วยบูรณาการ ตั้งข้อสงสัยเว็บพนันใหญ่ใช้รัฐกำ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.03, 0.97, 0.15], 'main_face_x': [0.41, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.72], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.887, 0.033, 0.985, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.941, 0.035, 0.985, 0.089], 'main_face_x': [0.428, 0.533], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.76], 'face_bottom': 0.998, 'bottom_clear': False, 'score': 8}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.041, 0.985, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.932, 0.183], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 2}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.051, 0.932, 0.165], 'main_face_x': [0.589, 0.871], 'head_cut': False, 'collage': True, 'people_x': [0.052, 0.999], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 3}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.05, 0.98, 0.13], 'main_face_x': [0.39, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.68], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.05, 0.98, 0.13], 'main_face_x': [0.39, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.68], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24
+  ฝากระบบ X หาภาพแทน: พัฒนา ออก 10 ข้อสั่งการ เตรียมพร้อมด้านการแพทย์ 24 ชม. ดูแลเ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] ไทยโพสต์: ดร.ตฤณห์ โต้เดือดปมภาษีคนโสด แนะจัดสอบวัดความรู้ ‘สว.’ เปิดเผยต่อสาธารณะ
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=1718625656636842
+  ✓ โพสต์แล้ว id=533904023765526_1034194333092338
+
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 8/58 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 47/55 unchanged items
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+คัดข่าวตามความน่าสนใจ: ผ่าน 9/55 ข่าว (เกณฑ์ 6/10)
+  9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
+  8/10 La advertencia de Merson sobre Vinicius: su llegada al Arsenal cambiar
   8/10 Mourinho: “We will fight together to achieve everything in 2027”
-  8/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
   8/10 Real Madrid close on mind-blowing, multi-year Jude Bellingham contract
   8/10 'A historic comeback is coming': Real Madrid supporters respond to Jos
-  8/10 Rodrygo showcases admirable dedication in gruelling training before Re
-  ตัดก่อนเขียน (ซ้ำ): Mourinho: “We will fight together to achieve everything in 2 → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho Says Real Madrid Will "Fight For Everything" I → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): Rodrygo showcases admirable dedication in gruelling training → ⚪ โรดรีโก้ ไม่พักช่วงคริสต์มาส เร่งคืนความฟิต ลุ้น
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho is completely right to keep Alvaro Carreras fr → ⚪️ มูรินโญ่ คิดถูกแล้วที่ไม่ปล่อย การ์เรรัส ให้ โร
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-  ฝากระบบ X หาภาพแทน: Real Madrid close on mind-blowing, multi-year Jude Bellingha
-  ฝากระบบ X หาภาพแทน: 'A historic comeback is coming': Real Madrid supporters resp
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.71], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
+  ตัดก่อนเขียน (ซ้ำ): La advertencia de Merson sobre Vinicius: su llegada al Arsen → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid close on mind-blowing, multi-year Jude Bellingha → ⚪️ การต่อสัญญาใหม่ของ เบลลิงแฮม กับ เรอัล มาดริด ใ
+  ตัดก่อนเขียน (ซ้ำ): 'A historic comeback is coming': Real Madrid supporters resp → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.72], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: Confirman que el vestuario del Real Madrid está convencido d
-  ฝากระบบ X หาภาพแทน: Real Madrid a year on: calm under Mourinho, eight points bac
-ข่าวใหม่ 4 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
-  8/10 SCB EIC ชี้เอสเอ็มอีไทย 1 ใน 3 ขาดทุน-1 ใน 8 เข้าข่าย ‘บริษัทผีดิบ’ ชง
-  8/10 คปภ. เผยปี 69 ธุรกิจประกันภัยคึก เบี้ยประกันทะลุ 1 ล้านล้านบาท เร่งแก้
-  8/10 Beyond Housing Bank พลิกเกม ธอส. ‘มหัทธนะ’ปรับบทบาทจากธนาคารรัฐสู่เพื่
-  8/10 ด่วน คลังขีดเส้นผู้มีสิทธิบัตรสวัสดิการแห่งรัฐ 3 แสนราย รีบยืนยันตัวตน
-  8/10 ‘อำนาจ’ โต้ปม พ้นสมาชิก ปชน. ยัน ลาออกเองตั้งแต่ 21 ก.ย. ลั่น ‘ไม่เนรค
-  ตัดก่อนเขียน (ซ้ำ): คลังเตือนผู้ถือบัตรคนจนกว่า 3 แสนราย เร่งยืนยันตัวตนผ่านกรุง → ยอดหญ้าติดลบ เหมยขาบโผล่กิ่วแม่ปาน
-  ตัดก่อนเขียน (ซ้ำ): สมุทรปราการอ่วม! น้ำทะเลหนุนสูง 1.70 เมตร ท่วมย่านเศรษฐกิจ-ช → น้ำทะเลหนุนท่วมถนนสุขุมวิทช่วงคลองด่าน สูงสุดราว 5
-  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.99, 0.169], 'main_face_x': [0.347, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.208, 0.552], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 8}) SCB EIC ชี้เอสเอ็มอีไทย 1 ใน 3 ขาดทุน-1 ใน 8 เข้าข
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.963, 0.985], 'main_face_x': [0.354, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.197, 0.551], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 8}) SCB EIC ชี้เอสเอ็มอีไทย 1 ใน 3 ขาดทุน-1 ใน 8 เข้าข
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ฝากระบบ X หาภาพแทน: SCB EIC ชี้เอสเอ็มอีไทย 1 ใน 3 ขาดทุน-1 ใน 8 เข้าข่าย ‘บริษั
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.902, 0.082, 0.99, 0.203], 'main_face_x': [0.323, 0.448], 'head_cut': False, 'collage': False, 'people_x': [0.183, 0.865], 'face_bottom': 0.323, 'bottom_clear': True, 'score': 8}) คปภ. เผยปี 69 ธุรกิจประกันภัยคึก เบี้ยประกันทะลุ 1
-  ฝากระบบ X หาภาพแทน: คปภ. เผยปี 69 ธุรกิจประกันภัยคึก เบี้ยประกันทะลุ 1 ล้านล้านบ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 114, 988, 192], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0, 0.443], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ด่วน คลังขีดเส้นผู้มีสิทธิบัตรสวัสดิการแห่งรัฐ 3 แ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.99, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.677], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 8}) ด่วน คลังขีดเส้นผู้มีสิทธิบัตรสวัสดิการแห่งรัฐ 3 แ
-  ฝากระบบ X หาภาพแทน: ด่วน คลังขีดเส้นผู้มีสิทธิบัตรสวัสดิการแห่งรัฐ 3 แสนราย รีบย
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.73, 0.985, 0.111], 'main_face_x': [0.669, 0.86], 'head_cut': False, 'collage': True, 'people_x': [0.15, 0.86], 'face_bottom': 0.446, 'bottom_clear': False, 'score': 6}) ‘อำนาจ’ โต้ปม พ้นสมาชิก ปชน. ยัน ลาออกเองตั้งแต่ 2
-  ฝากระบบ X หาภาพแทน: ‘อำนาจ’ โต้ปม พ้นสมาชิก ปชน. ยัน ลาออกเองตั้งแต่ 21 ก.ย. ลั่
-  ฝากระบบ X หาภาพแทน: หมอม็อด สะท้อนดรามาประกันสุขภาพ เปิด 3 ปมปัญหาเรื่องเคลม'ที่
-  ฝากระบบ X หาภาพแทน: "หมอเอก" ซัดหนัก "ชมรมแพทย์ (อ้าง) ชนบท" บิดเบือนคำ "นายกฯอน
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ (27 ธ.ค. 69) อัปเดตราคาน้ำมันล่าสุดปั๊มให
-  ฝากระบบ X หาภาพแทน: สส.ปชน.เคารพศาล คาใจไม่ให้ประกันคดี 112 หวังสักวันยืดหลังตรง
-  ฝากระบบ X หาภาพแทน: อัยการสั่งฟ้อง "อัจฉริยะ" ข้อหาหนัก ฉ้อโกงปชช.-ฟอกเงิน-พ.ร.บ
-  ฝากระบบ X หาภาพแทน: กรมการจัดหางาน สั่งเร่งสอบดราม่า จินเจียหยู - เบสท์ ต่างชาติ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.05, 0.98, 0.16], 'main_face_x': [0.65, 0.87], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.99], 'face_bottom': 0.72, 'bottom_clear': False, 'score': 6}) ปี69 ศรัทธาสะเทือน! เจาะคดีใหญ่ มูลนิธิองค์กรทำดี-
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.85, 'bottom_clear': False, 'score': 6}) ปี69 ศรัทธาสะเทือน! เจาะคดีใหญ่ มูลนิธิองค์กรทำดี-
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.738, 0.046, 0.994, 0.165], 'main_face_x': [0.383, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.995], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 7}) ปี69 ศรัทธาสะเทือน! เจาะคดีใหญ่ มูลนิธิองค์กรทำดี-
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.963, 0.165], 'main_face_x': [0.575, 0.985], 'head_cut': False, 'collage': True, 'people_x': [0.038, 0.999], 'face_bottom': 0.548, 'bottom_clear': True, 'score': 6}) ปี69 ศรัทธาสะเทือน! เจาะคดีใหญ่ มูลนิธิองค์กรทำดี-
-  ใช้ภาพอื่นในข่าว (ภาพที่ 6) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] ไทยโพสต์: Beyond Housing Bank พลิกเกม ธอส. ‘มหัทธนะ’ปรับบทบาทจากธนาคารรัฐสู่เพื่อนคู่คิดเรื่องบ้านของคนไทย
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 5 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ✓ ลงสตอรี่แล้ว id=1732008281977037
-  ✓ โพสต์แล้ว id=533904023765526_1034150003096771
-
-[2] มติชน: ปี69 ศรัทธาสะเทือน! เจาะคดีใหญ่ มูลนิธิองค์กรทำดี-กัน จอมพลัง-เงินวัด สู่ โกงสอบท้องถิ่น
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-Gemini waiting: 71 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=24, gemini-3.5-flash-lite 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=3, gemini-flash-lite-latest 503=1
+ข่าวใหม่ 2 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 49 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=20, gemini-3.5-flash-lite 503=1, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=4

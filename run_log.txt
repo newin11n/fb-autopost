@@ -1,86 +1,100 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 22/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: PPTV (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่อง 3 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Sanook (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Thai PBS (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: TNN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เนชั่นทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: workpoint TODAY (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: กรุงเทพธุรกิจ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abangkokbiznews.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่องวัน31 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: แนวหน้า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวการเมือง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%99%20OR%20%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A2%20OR%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%20OR%20%E0%B8%AA%E0%B8%AA.%20%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%20OR%20%E0%B8%8B%E0%B8%B1%E0%B8%94%20OR%20%E0%B8%AA%E0%B8%A7%E0%B8%99%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวดราม่า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2%20OR%20%E0%B9%84%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%A5%20OR%20%E0%B9%81%E0%B8%89%20OR%20%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%87%20OR%20%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวคดีดัง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B8%E0%B8%A1%20OR%20%E0%B8%A8%E0%B8%B2%E0%B8%A5%20OR%20%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%AA%E0%B9%84%E0%B8%AD%20OR%20%E0%B8%9F%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%20OR%20%E0%B8%97%E0%B8%B8%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 30/45 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 8/45 ข่าว (เกณฑ์ 6/10)
-  10/10 สารหนูประปาชุมชนเชียงรายพุ่งเกินมาตรฐาน 25 เท่า แหล่งน้ำในโรงเรียนพบปน
-  9/10 ‘ศุภจี’ สั่งทบทวนเก็บค่าธรรมเนียมท่องเที่ยว 450 บาท ทางบก-ทางน้ำ หลังเ
-  9/10 ธนเดช ประกาศตัดขาด รัชญา-ณภัค จี้ลาออก ส.ก. ย้ำสายเลือดไม่อาจอยู่เหนือ
-  8/10 ทอ. แจ้งความ สส. โพสต์เฟซบุ๊กปมลักลอบขโมยน้ำมันกองบิน 1 ยันเคารพการตรว
-  8/10 ทอ. ลุยแจ้งความเอาผิด สส. โพสต์ปมขโมยน้ำมันกองบิน 1 พร้อมยื่นสอบจริยธร
-  ตัดก่อนเขียน (ซ้ำ): ธนเดช ประกาศตัดขาด รัชญา-ณภัค จี้ลาออก ส.ก. ย้ำสายเลือดไม่อา → ⚡️ รอยร้าวตระกูลเพ็งสุขเดือด ธนเดช ประกาศตัดขาด รั
-  ตัดก่อนเขียน (ซ้ำ): ทอ. แจ้งความ สส. โพสต์เฟซบุ๊กปมลักลอบขโมยน้ำมันกองบิน 1 ยันเ → 🐊 สุชาติ ชมกลิ่น รัฐมนตรีว่าการกระทรวงทรัพยากรธรรม
-  ตัดก่อนเขียน (ซ้ำ): ทอ. ลุยแจ้งความเอาผิด สส. โพสต์ปมขโมยน้ำมันกองบิน 1 พร้อมยื่ → 🐊 สุชาติ ชมกลิ่น รัฐมนตรีว่าการกระทรวงทรัพยากรธรรม
-  ตัดก่อนเขียน (ซ้ำ): สธ.มอบของขวัญปีใหม่ จัดหมอประจำตัวหนุนดูแลสุขภาพเชิงรุก → 🎁 กระทรวงสาธารณสุขลุยแจกของขวัญปีใหม่ให้ประชาชน เป
-  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.28, 0.16], 'main_face_x': [0.75, 0.95], 'head_cut': False, 'collage': True, 'people_x': [0.35, 0.95], 'face_bottom': 0.92, 'bottom_clear': True, 'score': 6}) ‘ศุภจี’ สั่งทบทวนเก็บค่าธรรมเนียมท่องเที่ยว 450 บา
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.24, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.99], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 2}) ‘ศุภจี’ สั่งทบทวนเก็บค่าธรรมเนียมท่องเที่ยว 450 บา
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.98, 0.09], 'main_face_x': [0.34, 0.51], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.985, 0.165], 'main_face_x': [0.18, 0.34], 'head_cut': False, 'collage': True, 'people_x': [0.07, 0.99], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 3}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.16], 'main_face_x': [0.58, 0.92], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.98], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 3}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.99, 0.19], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.65, 0.82], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.957, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.92, 0.03, 0.97, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.73], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 2}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
-  ฝากระบบ X หาภาพแทน: สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 ข้าง ไร้สิ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.04, 0.09, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ถนนสายเอเชีย-พหลโยธิน ค่ำนี้รถหนาแน่น แต่ยังเคลื่อ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ถนนสายเอเชีย-พหลโยธิน ค่ำนี้รถหนาแน่น แต่ยังเคลื่อ
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-ข่าวใหม่ 3 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ไทยรัฐ: ถนนสายเอเชีย-พหลโยธิน ค่ำนี้รถหนาแน่น แต่ยังเคลื่อนตัวได้ดี คาดคนเดินทางตลอดคืน
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 17/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~39 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Pundits (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Mourinho (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Leyendas (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Mirror (403 Client Error: Forbidden for url: https://www.mirror.co.uk/sport/football/?service=rss)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 2 unchanged sources skipped
-  AI score cache: 21/30 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 4/30 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 26/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
   9/10 El Madrid se asegura a una de sus grandes estrellas: ya tiene decidida
   9/10 Este ex del Real Madrid lo tiene claro: "Con Messi no, pero con Cristi
-  6/10 Vinicius Junior to Arsenal BACK ON as Real Madrid set terms for Gunner
-  6/10 El Madrid espera la decisión de Nico Paz: la Premier League también en
-  5/10 El brasileño no baja el ritmo en Navidad: quiere volver a ser decisivo
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 34 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=14, gemini-3.5-flash-lite 503=2, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=3, gemini-flash-lite-latest 503=2
+  8/10 Vinícius and four other stars: Who could Mourinho sell at Real Madrid?
+  8/10 Mourinho Open to Releasing Up to Five Players from Real Madrid by 2027
+  7/10 Christmas crystal ball: Will Man United beat the drop? Can anybody cha
+  ตัดก่อนเขียน (ซ้ำ): Mourinho Open to Releasing Up to Five Players from Real Madr → ⚪️ มูรินโญ่ ไฟเขียวปล่อย วินิซิอุส และ เอ็นดริก พร
+  ตัดก่อนเขียน (ซ้ำ): Will Vinícius leave Real Madrid in January? What we know abo → ⚪️ วินิซิอุส ย้ายซบ ปารีส แซงต์ แชร์กแมง เป็นไปได้
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid ‘willing to offer seven-figure’ fee to Man Utd t → ⚪️ เรอัล มาดริด ยอมจ่ายเงินมากกว่า 1 ล้านยูโรเพื่อ
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid January Transfer DealSheet: Are the Spanish gian → ⚪️ เรอัล มาดริด ยังคงใจเย็น กับสถานการณ์ของ นิโก้ 
+  ตัดก่อนเขียน (ซ้ำ): Fiorentina and Real Madrid to hold fresh talks over Mastantu → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
+  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
+  ฝากระบบ X หาภาพแทน: Vinícius and four other stars: Who could Mourinho sell at Re
+  ฝากระบบ X หาภาพแทน: Jose Mourinho’s six directions to the Real Madrid team ahead
+  ฝากระบบ X หาภาพแทน: Raul Asencio tells Endrick to listen if Mourinho wants him t
+  ฝากระบบ X หาภาพแทน: LaLiga: Three Real Madrid players unhappy with Mourinho
+  ฝากระบบ X หาภาพแทน: Mourinho’s six commandments are changing Real Madrid
+  ฝากระบบ X หาภาพแทน: 'Denzel, prove it to me!' - Dumfries breaks silence on Real 
+  ฝากระบบ X หาภาพแทน: Sami Khedira has become one of Mourinho's most important men
+  ฝากระบบ X หาภาพแทน: Better than Barcelona: six rules that reveal Mourinho's defe
+  ฝากระบบ X หาภาพแทน: The six principles Mourinho is drilling into Real Madrid
+  ฝากระบบ X หาภาพแทน: Denzel Dumfries speaks out on lack of playing time at Real M
+  ฝากระบบ X หาภาพแทน: Mourinho's previous conversation with Nico Paz could influen
+  ฝากระบบ X หาภาพแทน: Mourinho's ten defining moments
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] Daily Mail: Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of European football with Real Madrid? Our experts have their say
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ข้าม: editorial recovery gate (off_scope)
+
+[2] Mundo Deportivo: El Real Madrid felicita la Navidad y mira hacia un 2027 ambicioso: "Nuestro escudo nos obliga a luchar hasta el final"
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ข้าม: editorial recovery gate (stale)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 22/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: Thai PBS (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 31/60 unchanged items
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+คัดข่าวตามความน่าสนใจ: ผ่าน 17/60 ข่าว (เกณฑ์ 6/10)
+  10/10 สารหนูประปาชุมชนเชียงรายพุ่งเกินมาตรฐาน 25 เท่า แหล่งน้ำในโรงเรียนพบปน
+  9/10 ‘สส.อานันท์’ พรรคประชาชน ร่อนจดหมายเปิดผนึกถึง ‘วราวุธ’ ขอทบทวน EIA เห
+  9/10 ‘ศุภจี’ สั่งทบทวนเก็บค่าธรรมเนียมท่องเที่ยว 450 บาท ทางบก-ทางน้ำ หลังเ
+  9/10 ธนเดช ประกาศตัดขาด รัชญา-ณภัค จี้ลาออก ส.ก. ย้ำสายเลือดไม่อาจอยู่เหนือ
+  9/10 รวบตึงชะตาบาป 2 นักบุญ "บุ๋ม ปนัดดา" ยักยอก "กัน จอมพลัง" ฟอกเงิน จุดจ
+  ตัดก่อนเขียน (ซ้ำ): DSI เร่งตามล่า"จิมมี่"-"วงศธร"นอนเรือนจำ ศาลไม่ให้ประกันตัว  → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): คืนแรก "กัน จอมพลัง" กินได้ นอนหลับ เครียดเล็กน้อย | เข้มข่า → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): "อภิสิทธิ์" ประกาศปักธงอีสาน เดินหน้าขยายฐานประชาธิปัตย์ | เ → 🏛️ อภิสิทธิ์ เวชชาชีวะ นำทัพพรรคประชาธิปัตย์ บุกอี
+  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.098, 0.985, 0.19], 'main_face_x': [0.41, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.765], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) ‘สส.อานันท์’ พรรคประชาชน ร่อนจดหมายเปิดผนึกถึง ‘วร
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: ‘สส.อานันท์’ พรรคประชาชน ร่อนจดหมายเปิดผนึกถึง ‘วราวุธ’ ขอทบ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.28, 0.16], 'main_face_x': [0.75, 0.95], 'head_cut': False, 'collage': True, 'people_x': [0.35, 0.95], 'face_bottom': 0.92, 'bottom_clear': True, 'score': 6}) ‘ศุภจี’ สั่งทบทวนเก็บค่าธรรมเนียมท่องเที่ยว 450 บา
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.24, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.99], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 2}) ‘ศุภจี’ สั่งทบทวนเก็บค่าธรรมเนียมท่องเที่ยว 450 บา
+  ฝากระบบ X หาภาพแทน: รวบตึงชะตาบาป 2 นักบุญ "บุ๋ม ปนัดดา" ยักยอก "กัน จอมพลัง" ฟอ
+  ฝากระบบ X หาภาพแทน: การเมืองไทย 2570 ปีแห่งบททดสอบอำนาจรัฐบาลอนุทิน
+  ฝากระบบ X หาภาพแทน: คนโสดอยู่ไม่ไหว! ดรามาร้อน "สว.เดชา" ชงเก็บภาษี อ.ตฤณห์สวนนิ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [[0.473, 741, 0.627, 967]], 'main_face_x': [0.375, 0.609], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.493, 'bottom_clear': True, 'score': 8}) ‘โฆษกกองทัพอากาศ’แจ้งความเอาผิด สส. โพสต์ปมขโมยน้ำ
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.98, 0.09], 'main_face_x': [0.34, 0.51], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 6}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.16], 'main_face_x': [0.58, 0.92], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.98], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 3}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.985, 0.165], 'main_face_x': [0.18, 0.34], 'head_cut': False, 'collage': True, 'people_x': [0.07, 0.99], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 3}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.99, 0.19], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.65, 0.82], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.957, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.92, 0.03, 0.97, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.73], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 2}) สุดเวทนา เด็กหญิงไทใหญ่ วัย 15 ตากำลังจะบอดทั้ง 2 
+  ฝากระบบ X หาภาพแทน: “สงครามอิหร่าน” วิกฤตพลังงาน 2026 ที่คนไทยต้องร่วมจ่ายด้วย ?
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.05, 0.985, 0.15], 'main_face_x': [0.28, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.95], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ปิดทองหลังพระ ชู ‘ขามสมบูรณ์โมเดล’ ต้นแบบแก้แล้งทั
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.63, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) ปิดทองหลังพระ ชู ‘ขามสมบูรณ์โมเดล’ ต้นแบบแก้แล้งทั
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.23, 0.32], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.99], 'face_bottom': 0.77, 'bottom_clear': True, 'score': 8}) ปิดทองหลังพระ ชู ‘ขามสมบูรณ์โมเดล’ ต้นแบบแก้แล้งทั
+  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] เดลินิวส์: ‘โฆษกกองทัพอากาศ’แจ้งความเอาผิด สส. โพสต์ปมขโมยน้ำมันกองบิน 1 พร้อมยื่นสอบจริยธรรม
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=2005918710593686
+  ✓ โพสต์แล้ว id=533904023765526_1034544406390664
+
+[2] มติชน: ปิดทองหลังพระ ชู ‘ขามสมบูรณ์โมเดล’ ต้นแบบแก้แล้งทั่วไทย หนุนทุกตำบลกักเก็บฝนปีละ 7 แสนล้านลบ.ม.
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตั้งเวลาโพสต์ 23:33
+  ✓ ลงสตอรี่แล้ว id=4724237451179440
+  ✓ โพสต์แล้ว id=1034545199723918
+Gemini waiting: 62 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=24, gemini-3.5-flash-lite 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=7

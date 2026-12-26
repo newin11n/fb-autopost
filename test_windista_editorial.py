@@ -28,6 +28,26 @@ class EditorialTests(unittest.TestCase):
         self.assertIn("<br>",r)
         self.assertIn('class="nowrap">ลาลีกา',r)
         self.assertNotIn("<img>",r)
+    def test_thai_words_do_not_split(self):
+        r=_rich("กามาวิงก้า ไม่ได้มีไว้ขาย ราชันชุดขาว และ มูรินโญ่ ยังคงเชื่อมั่นในตัวเขาแบบเต็มร้อย")
+        self.assertIn('class="nowrap">และ มูรินโญ่</span>',r)
+        self.assertIn('class="nowrap">ยังคงเชื่อมั่นในตัวเขาแบบเต็มร้อย</span>',r)
+        r=_rich("ฆาโคโบ รามอน สนใจย้ายไป พรีเมียร์ลีก แต่ เรอัล มาดริด มีไพ่ตายสำคัญ",
+                ["ฆาโคโบ รามอน","พรีเมียร์ลีก"])
+        self.assertIn('class="nowrap"><em>พรีเมียร์ลีก</em></span>',r)
+        self.assertIn('class="nowrap"><em>ฆาโคโบ รามอน</em></span>',r)
+        self.assertIn('class="nowrap">แต่ เรอัล มาดริด</span>',r)
+        self.assertNotIn("<br>",_rich("พรีเมียร์ลีก มูริน|โญ่"))
+    def test_highlight_inside_word_still_indivisible(self):
+        r=_rich("พรีเมียร์ลีก",["ลีก"])
+        self.assertEqual(r,'<span class="nowrap">พรีเมียร์<em>ลีก</em></span>')
+    def test_actual_long_headlines_render(self):
+        from PIL import Image
+        from windista_editorial import render
+        h1="กามาวิงก้า ไม่ได้มีไว้ขาย ราชันชุดขาว และ มูรินโญ่ ยังคงเชื่อมั่นในตัวเขาแบบเต็มร้อย"
+        h2="ฆาโคโบ รามอน สนใจย้ายไป พรีเมียร์ลีก แต่ เรอัล มาดริด มีไพ่ตายสำคัญ"
+        for h in (h1,h2):
+            self.assertGreater(len(render(Image.new("RGB",(1500,1028)),h)),10000)
     def test_only_attributed_quote(self):
         head=editorial_html('/tmp/test.jpg',900,1500,'ข่าวทดสอบ','REPORT')
         quote=editorial_html('/tmp/test.jpg',900,1500,'คำทดสอบ','QUOTE',speaker='ผู้พูด')

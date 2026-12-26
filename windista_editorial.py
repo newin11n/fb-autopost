@@ -49,19 +49,56 @@ def canvas_size(width,height,face=None):
 
 
 def _rich(text, highlights=()):
-    """Safe HTML with optional explicit manual breaks and protected Thai names."""
+    """Thai headlines wrap only at explicit word/phrase boundaries.
+
+    Each whitespace-delimited phrase is an indivisible inline block. Known
+    multiword names and titles are grouped before wrapping, including when
+    the highlight boundary falls inside a phrase. Never let Chromium's Thai
+    dictionary split a proper name or a compound (e.g. มูรินโญ่, พรีเมียร์ลีก).
+    """
+    import yaml
     text = str(text or "").strip()
     spans = [m.group(1) for m in re.finditer(r"\[([^\]]+)\]", text)]
     text = re.sub(r"\[([^\]]+)\]", r"\1", text)
     if isinstance(highlights, str):
         highlights = [highlights]
-    words = {str(x).strip() for x in list(highlights or [])+spans if str(x).strip()}
-    pat = re.compile("("+"|".join(re.escape(w) for w in sorted(words, key=len, reverse=True))+")") if words else None
-    rendered = "<br>".join("".join("<em>"+html.escape(x)+"</em>" if x in words else html.escape(x) for x in (pat.split(line) if pat else [line])) for line in text.split("|"))
-    for token in ("ลาลีกา","เรอัล มาดริด","แอตเลติโก มาดริด","เรอัล เบติส","ยูฟ่า แชมเปียนส์ลีก","นักเตะยอดเยี่ยม","ยอดเยี่ยม","แข้ง U23","เดือนธันวาคม","U23","โชเซ่ มูรินโญ่","เอ็มบัปเป้","เบลลิงแฮม","The Guardian","ดาวเตะ","อาร์ด้า กูแลร์","มาสตันตูโอโน่","ซีอี ยูโรปา"):
-        rendered=rendered.replace(token, '<span class="nowrap">'+token+'</span>')
-    rendered=re.sub(r"(อันดับ\s+\d+)",r'<span class="nowrap">\1</span>',rendered)
-    return rendered
+    words = {str(x).strip() for x in list(highlights or []) + spans if str(x).strip()}
+    names = yaml.safe_load((BASE / "thai_names.yaml").read_text(encoding="utf-8")).get("names", {})
+    protected = {v for v in names.values() if isinstance(v, str)}
+    protected.update(words)
+    protected.update(("ราชันชุดขาว", "พรีเมียร์ลีก", "มูรินโญ่", "กามาวิงก้า",
+                      "ลาลีกา", "ยูฟ่า แชมเปียนส์ลีก", "อันดับ", "The Guardian"))
+    # If a supplied explicit line break is inside a known name, repair it.
+    for name in sorted(protected, key=len, reverse=True):
+        for i in range(1, len(name)):
+            if "|" in text:
+                text = text.replace(name[:i]+"|"+name[i:], name)
+                if name[i:i+1] == " ":
+                    text = text.replace(name[:i]+"|"+name[i+1:], name)
+    pattern = re.compile("(" + "|".join(re.escape(w) for w in sorted(words, key=len, reverse=True)) + ")") if words else None
+    phrases = sorted((p for p in protected if " " in p), key=len, reverse=True)
+    phrase_pattern = re.compile("|".join(re.escape(p) for p in phrases) + r"|[^\s]+")
+    glue = {"และ", "กับ", "ของ", "ที่", "จะ", "ไม่", "ให้", "เพื่อ", "ยัง", "ต้อง", "แต่", "ใน", "จาก", "โดย"}
+    def line_markup(line):
+        units = phrase_pattern.findall(line.strip())
+        merged = []
+        pending = ""
+        for unit in units:
+            pending = (pending + " " + unit).strip()
+            if unit not in glue:
+                merged.append(pending)
+                pending = ""
+        if pending:
+            if merged:
+                merged[-1] += " " + pending
+            else:
+                merged.append(pending)
+        def marked(unit):
+            body = "".join("<em>" + html.escape(x) + "</em>" if x in words else html.escape(x)
+                           for x in (pattern.split(unit) if pattern else [unit]))
+            return '<span class="nowrap">' + body + '</span>'
+        return " ".join(marked(unit) for unit in merged)
+    return "<br>".join(line_markup(line) for line in text.split("|"))
 
 
 def editorial_html(photo_path, width, height, headline, label="", highlight=None, speaker="", quote=False, logo_path=LOGO, face=None):
@@ -113,18 +150,23 @@ def editorial_html(photo_path, width, height, headline, label="", highlight=None
 .copy{{width:100%;padding:{'0 4px 0 13px' if mode!='wide' else '0 15px'};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:{24 if mode=="side" else 9}px;position:relative}}
 .quote{{font-family:Kanit;font-size:{72 if mode=="overlay_side" else (132 if mode=="side" else 52)}px;line-height:.68;color:#FFD940;height:{45 if mode=="overlay_side" else (82 if mode=="side" else 32)}px;align-self:center;text-shadow:0 6px 14px #0006}}
 .tag{{color:#FFD940;font-family:Kanit;font-size:{23 if mode=="overlay_side" else (32 if mode=="side" else 29)}px;letter-spacing:3px;border-bottom:4px solid #FF5959;padding:0 0 7px}}
-h1{{width:100%;margin:0;line-height:1.34;font-size:{text_size}px;letter-spacing:-.45px;font-weight:600;overflow-wrap:break-word;word-break:normal;text-wrap:balance;text-shadow:0 4px 14px #0008}}
-.nowrap{{white-space:nowrap}} h1 em{{color:#FF5959;font-style:normal;text-shadow:0 2px 9px #000a}} .speaker{{font-family:ThaiMed;font-size:{28 if mode=="overlay_side" else (40 if mode=="side" else 29)}px;line-height:1.3;display:flex;align-items:center;gap:13px;color:#fff;max-width:100%;white-space:normal}}
+h1{{width:100%;margin:0;line-height:1.34;font-size:{text_size}px;letter-spacing:-.45px;font-weight:600;overflow-wrap:normal;word-break:normal;text-wrap:balance;text-shadow:0 4px 14px #0008}}
+.nowrap{{display:inline-block;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}} h1 em{{color:#FF5959;font-style:normal;text-shadow:0 2px 9px #000a}} .speaker{{font-family:ThaiMed;font-size:{28 if mode=="overlay_side" else (40 if mode=="side" else 29)}px;line-height:1.3;display:flex;align-items:center;gap:13px;color:#fff;max-width:100%;white-space:normal}}
 .speaker span{{height:37px;width:4px;min-width:4px;background:#FFD940;display:inline-block}}
 .echo{{position:absolute;font-family:Kanit;font-size:286px;line-height:1;left:260px;bottom:6px;color:#ff595926;pointer-events:none}}
 </style><div class="canvas"><div class="mesh"></div><img class="photo" src="{photo_uri}"><div class="veil"></div><div class="ornament"></div><img class="logo" src="{logo_uri}"><div class="panel"><div class="copy">{mark}<h1 id="head">{head}</h1>{attr}</div></div>{tail}</div>
 <script>
 document.fonts.ready.then(()=>{{
  const panel=document.querySelector('.panel'), copy=document.querySelector('.copy'), h=document.querySelector('h1');
+ const units=[...h.querySelectorAll('.nowrap')];
+ const bad=()=> copy.scrollHeight>panel.clientHeight-4 || h.scrollWidth>h.clientWidth+1 || units.some(u=>u.getBoundingClientRect().width>h.clientWidth+1);
  let fs=parseFloat(getComputedStyle(h).fontSize);
- while((copy.scrollHeight>panel.clientHeight-4 || h.scrollWidth>h.clientWidth+1)&&fs>33){{fs--;h.style.fontSize=fs+'px';}}
- if(copy.scrollHeight>panel.clientHeight-4||h.scrollWidth>h.clientWidth+1){{document.documentElement.dataset.fit='fail';document.body.style.border='8px solid #f00';}}
- else document.documentElement.dataset.fit='ok';
+ while(bad()&&fs>33){{fs--;h.style.fontSize=fs+'px';}}
+ if(bad()){{document.documentElement.dataset.fit='fail';document.body.style.border='8px solid #f00';}}
+ else {{
+  document.documentElement.dataset.fit='ok';
+  document.documentElement.dataset.lines=JSON.stringify(units.map(u=>[u.textContent,Math.round(u.getBoundingClientRect().top)]));
+ }}
 }});
 </script></html>"""
 

@@ -1,122 +1,104 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 15/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 22/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
-  9/10 'ร่วมจ่าย-ตัดไล่เบี้ย-ปรับโครงสร้างบอร์ด-เพิ่มอำนาจ รมต.' 4 ประเด็นต้อ
-  9/10 กมธ.ที่ดินฯ ลุยราชบุรี เดินหน้าล้างพิษน้ำใต้ดิน-แก้ปมที่ดินทับซ้อน
-  9/10 News1. . สนธิปลุกฟ้อง 157! ปมขยะพิษปราจีนฯ ลั่นระดมเงินสู้ค่าทนาย 26/1
-  8/10 อช.แก่งกระจาน สำรวจแม่น้ำเพชรบุรี พบจระเข้น้ำจืดกลาง ‘สุชาติ’ สั่งติดก
-  8/10 สุชาติ ปลื้ม! อุทยานฯแก่งกระจาน​ พบจระเข้น้ำจืด กำชับติดกล้องเก็บข้อมู
-  ตัดก่อนเขียน (ซ้ำ): 'ร่วมจ่าย-ตัดไล่เบี้ย-ปรับโครงสร้างบอร์ด-เพิ่มอำนาจ รมต.' 4  → 📌 ขยายเวลาแล้ว! รับฟังความเห็นร่างกฎหมายบัตรทองถึง
-  ตัดก่อนเขียน (ซ้ำ): อุตุฯ เปิดอุณหภูมิรายภาค ลมหนาวพีค 27-29 ธ.ค. กรุงเทพฯต่ำสุด → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: News1. . สนธิปลุกฟ้อง 157! ปมขยะพิษปราจีนฯ ลั่นระดมเงินสู้ค่
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 0.73, 0.985, 0.147], 'main_face_x': [0.155, 0.354], 'head_cut': False, 'collage': True, 'people_x': [0.005, 0.995], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 6}) อช.แก่งกระจาน สำรวจแม่น้ำเพชรบุรี พบจระเข้น้ำจืดกล
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.03, 0.19, 0.15], 'main_face_x': [0.83, 0.96], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.96], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 6}) ตราสารหนี้ไทยปี 2570: เมื่อ Fed ยังเดินหน้าขึ้นดอก
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 4 ข่าว
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.998, 0.147], 'main_face_x': [0.375, 0.487], 'head_cut': False, 'collage': False, 'people_x': [0.252, 0.854], 'face_bottom': 0.283, 'bottom_clear': True, 'score': 7}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.15], 'main_face_x': [0.35, 0.5], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.88], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.49], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.86, 'bottom_clear': False, 'score': 6}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.85], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 9}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.914, 0.033, 0.985, 0.098], 'main_face_x': [0.063, 0.301], 'head_cut': False, 'collage': True, 'people_x': [0.063, 0.985], 'face_bottom': 0.981, 'bottom_clear': True, 'score': 6}) คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.73, 0.985, 0.111], 'main_face_x': [0.511, 0.671], 'head_cut': False, 'collage': False, 'people_x': [0.37, 0.718], 'face_bottom': 0.329, 'bottom_clear': True, 'score': 8}) อภิสิทธิ์ ลุยอุบลฯ ปักหมุดอีสาน ดันคนรุ่นใหม่ร่วมข
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.076, 0.963, 0.144], 'main_face_x': [0.378, 0.575], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.612, 'bottom_clear': True, 'score': 7}) ‘วัส ติงสมิตร’ ผ่าคดี ‘กัน จอมพลัง’ ชี้ 4 ทางออกหล
-  ฝากระบบ X หาภาพแทน: ‘วัส ติงสมิตร’ ผ่าคดี ‘กัน จอมพลัง’ ชี้ 4 ทางออกหลังวืดประกั
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.963, 0.134], 'main_face_x': [0.076, 0.144], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.548, 'bottom_clear': False, 'score': 6}) กทม. จ่อชงร่างแก้ไข ‘ข้อบัญญัติฯหมา-แมว’ เปิดประชา
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 5 (สำรอง 2)
-
-[1] ไทยโพสต์: กมธ.ที่ดินฯ ลุยราชบุรี เดินหน้าล้างพิษน้ำใต้ดิน-แก้ปมที่ดินทับซ้อน
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] มติชน: อช.แก่งกระจาน สำรวจแม่น้ำเพชรบุรี พบจระเข้น้ำจืดกลาง ‘สุชาติ’ สั่งติดกล้องเก็บข้อมูล-วางแผนอนุรักษ์
-  ข้าม: editorial recovery gate (off_scope)
-
-[3] ข่าวสด: สุชาติ ปลื้ม! อุทยานฯแก่งกระจาน​ พบจระเข้น้ำจืด กำชับติดกล้องเก็บข้อมูลวางแผนอนุรักษ์
-  ข้าม: editorial recovery gate (duplicate)
-
-[4] มติชน: คปภ. โชว์เบี้ยประกันปี 69 ทะลุ 1 ล้านล้าน ดีเดย์ e-Policy 1 ม.ค. 70 – ผุดทางเลือกโอนสิทธิฯ ช่วยเจ้าหนี้ กปว.
-  ✓ ลงสตอรี่แล้ว id=2603359713509915
-  ✓ โพสต์แล้ว id=533904023765526_1034289456416159
-
-[5] เดลินิวส์: ‘อภิสิทธิ์’ ลุยอุบลฯ จัด ‘โฮมใจไทยอีสาน’ ปั้น ‘ยุวประชาธิปัตย์’
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AQaNTohH7SwB1W3kfYgQzZ)
-  ตั้งเวลาโพสต์ 18:30
-  ✓ ลงสตอรี่แล้ว id=1048687127592212
-  ✓ โพสต์แล้ว id=533904023765526_1034290063082765
-
-[6] มติชน: อภิสิทธิ์ ลุยอุบลฯ ปักหมุดอีสาน ดันคนรุ่นใหม่ร่วมขับเคลื่อนพรรค ต่อยอด BlueHouse
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
-[7] มติชน: กทม. จ่อชงร่างแก้ไข ‘ข้อบัญญัติฯหมา-แมว’ เปิดประชาพิจารณ์ รอบ 2 ต้นปีหน้า
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ตั้งเวลาโพสต์ 18:41
-  ✓ ลงสตอรี่แล้ว id=1150325957898520
-  ✓ โพสต์แล้ว id=1034290833082688
-
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 9/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 12/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~33 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 33/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 43/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 34/60 ข่าว (เกณฑ์ 6/10)
   9/10 Mourinho: “We will fight together to achieve everything in 2027”
   9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
-  9/10 Jose Mourinho is completely right to keep Alvaro Carreras from Roma
-  9/10 José Mourinho sends blunt message to Vinícius Júnior amid Arsenal's re
   8/10 Vinicius no descansa ni en Navidad: entrenamiento intenso para recuper
-  ตัดก่อนเขียน (ซ้ำ): Mourinho: “We will fight together to achieve everything in 2 → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): José Mourinho Says Real Madrid Will "Fight For Everything" I → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho is completely right to keep Alvaro Carreras fr → ⚪️ มูรินโญ่ คิดถูกแล้วที่ไม่ปล่อย การ์เรรัส ให้ โร
-  ตัดก่อนเขียน (ซ้ำ): El movimiento de Mourinho que cambió la decisión de Diomandé → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid join Chelsea in race for Roma midfielder Manu Ko → ⚪️ ราชันชุดขาว เล็ง มานู โกเน่ เข้ามาเสริมแกร่งแดน
-  ตัดก่อนเขียน (ซ้ำ): Insisten en el interés del Real Madrid por Christos Mandas:  → ⚪ มาดริดจับตา คริสตอส มันดาส นายด่านลาซิโอวัย 25 ป
-  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
-  ฝากระบบ X หาภาพแทน: José Mourinho sends blunt message to Vinícius Júnior amid Ar
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 6}) Real Madrid close on mind-blowing, multi-year Jude
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.72], 'face_bottom': 0.51, 'bottom_clear': True, 'score': 8}) Real Madrid close on mind-blowing, multi-year Jude
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ใช้ภาพจากข่าวเดียวกันของ Bernabéu Digital
-  ฝากระบบ X หาภาพแทน: Mourinho sends clear message to Real Madrid board ahead of J
-  ฝากระบบ X หาภาพแทน: Real Madrid: 65% in AS poll back Mourinho over referees
+  8/10 Este ex del Real Madrid lo tiene claro: "Con Messi no, pero con Cristi
+  8/10 Mourinho sends clear message to Real Madrid board ahead of January tra
+  ตัดก่อนเขียน (ซ้ำ): Este ex del Real Madrid lo tiene claro: "Con Messi no, pero  → 🔥 ใน ช่วง ที่ ผม ดี ที่สุด ผม ไม่ ได้ มี อะไร ด้อย
+  ตัดก่อนเขียน (ซ้ำ): Se habla mucho de Olise y el Real Madrid y aparece junto a C → 🔥 รายงานระบุ โอลิเซ่ อาจย้ายซบ เรอัล มาดริด ในอนาค
+  ตัดก่อนเขียน (ซ้ำ): El Madrid espera la decisión de Nico Paz: la Premier League  → ⚪️ เรอัล มาดริด กำลังรอการตัดสินใจของ นิโก้ ปาซ โด
+  ตัดก่อนเขียน (ซ้ำ): Vinicius Junior to Arsenal BACK ON as Real Madrid set terms  → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Fiorentina and Real Madrid to hold fresh talks over Mastantu → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid Plan to Keep Mastantuono at Fiorentina, Rejectin → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
+  คัดข่าวซ้ำออกก่อนเขียน 11 ข่าว
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.49, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.84], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 9}) El Real Madrid sigue a Upamecano: pelearía con Kon
-  ฝากระบบ X หาภาพแทน: El Real Madrid sigue a Upamecano: pelearía con Konaté por un
-ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 3 (สำรอง 3)
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.65], 'head_cut': False, 'collage': True, 'people_x': [0.22, 0.91], 'face_bottom': 0.49, 'bottom_clear': False, 'score': 3}) El momento de Vinicius despierta el interés de Eur
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.17, 0.052, 0.785, 0.175], 'main_face_x': [0.38, 0.638], 'head_cut': False, 'collage': True, 'people_x': [0.082, 0.942], 'face_bottom': 0.865, 'bottom_clear': False, 'score': 4}) El momento de Vinicius despierta el interés de Eur
+  ฝากระบบ X หาภาพแทน: El momento de Vinicius despierta el interés de Europa y Diom
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold reaches ‘final decision’ on leaving R
+  ฝากระบบ X หาภาพแทน: Mourinho's previous conversation with Nico Paz could influen
+  ฝากระบบ X หาภาพแทน: LaLiga: Alexander-Arnold takes decision on leaving Real Madr
+  ฝากระบบ X หาภาพแทน: Eduardo Camavinga and Michael Olise spend Christmas together
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.72], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.7], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9}) El Real Madrid se planta: no romperá la cesión de 
+  ฝากระบบ X หาภาพแทน: El Real Madrid se planta: no romperá la cesión de Mastantuon
+  ฝากระบบ X หาภาพแทน: โรม่า ยังไม่ปล่อย โคเน่ ช่วงมกรา แม้มีข่าว เชลซี-มาดริด อยาก
+  ฝากระบบ X หาภาพแทน: Mourinho delivers another blow to Endrick's January transfer
+  ฝากระบบ X หาภาพแทน: Real Madrid January Transfer DealSheet: Are the Spanish gian
+  ฝากระบบ X หาภาพแทน: The 'secret' of Real Madrid's defensive consistency under Jo
+  ฝากระบบ X หาภาพแทน: Mourinho still holds faith in Vinicius
+  ฝากระบบ X หาภาพแทน: Real Madrid concerned as Mastantuono's Fiorentina loan takes
+  ฝากระบบ X หาภาพแทน: 'I don’t like feeling lonely': Real Madrid star Vinicius Jun
+ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 3 (สำรอง 2)
 
 [1] Mundo Deportivo: Vinicius no descansa ni en Navidad: entrenamiento intenso para recuperar su mejor versión
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text — พบเงาตัวอักษรและโครงร่างของคนจางๆ ซ้อนอยู่ด้านหลังพาดหัวข่าว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=1872620807411810
+  ✓ โพสต์แล้ว id=498481313357999_122214331202769030
 
-[2] TEAMtalk: Real Madrid close on mind-blowing, multi-year Jude Bellingham contract with Ballon d’Or clause attached – Exclusive
-  ✓ ลงสตอรี่แล้ว id=1730547398776887
-  ✓ โพสต์แล้ว id=498481313357999_122214326366769030
-
-[3] Bernabéu Digital: Nico Paz mantiene al Madrid pendiente, Mourinho mueve ficha por Diomandé y Upamecano aparece en escena
+[2] Bernabéu Digital: El Lille se interesó por Asencio, pero su último contratiempo complica su salida del Madrid
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 18:36
-  ✓ ลงสตอรี่แล้ว id=1827160828336798
-  ✓ โพสต์แล้ว id=122214326870769030
+  ตั้งเวลาโพสต์ 19:29
+  ✓ ลงสตอรี่แล้ว id=1716470600087827
+  ✓ โพสต์แล้ว id=122214331394769030
 
-[4] Bernabéu Digital: El Madrid no se plantea renunciar a Camavinga: Mourinho sigue confiando en él
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 18:58
-  ✓ ลงสตอรี่แล้ว id=1184368484453427
-  ✓ โพสต์แล้ว id=122214327116769030
-Gemini waiting: 143 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=74, gemini-flash-latest network=2
+[3] Bernabéu Digital: Trent aprovecha las vacaciones para convencer a Mourinho y recuperar su sitio en el Real Madrid
+  ตั้งเวลาโพสต์ 19:51
+  ✓ ลงสตอรี่แล้ว id=1182540327729758
+  ✓ โพสต์แล้ว id=122214331928769030
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 18/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  Editorial reject cache: 4 unchanged sources skipped
+  AI score cache: 19/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
+  9/10 บทบรรณาธิการ – พายุการเมืองปี 70
+  9/10 'ร่วมจ่าย-ตัดไล่เบี้ย-ปรับโครงสร้างบอร์ด-เพิ่มอำนาจ รมต.' 4 ประเด็นต้อ
+  9/10 ดีเอสไอ-ตร. ล่า ‘จิมมี่’ ยังไม่ยืนยันหนีออกนอกปท. มั่นใจได้ตัวดำเนินคด
+  9/10 บอสณวัฒน์ มาสั้นๆแต่เจ็บจี๊ด โพสต์คำคมถึง กัน จอมพลัง หลังเข้าเรือนจำว
+  9/10 ยันไม่ผิดจริงๆ "ทนายโรส" เชื่อ "กัน จอมพลัง" ขอเคียงข้างต่อไป DSI ลั่น
+  ตัดก่อนเขียน (ซ้ำ): ดีเอสไอ-ตร. ล่า ‘จิมมี่’ ยังไม่ยืนยันหนีออกนอกปท. มั่นใจได้ต → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): บอสณวัฒน์ มาสั้นๆแต่เจ็บจี๊ด โพสต์คำคมถึง กัน จอมพลัง หลังเข → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): ยันไม่ผิดจริงๆ "ทนายโรส" เชื่อ "กัน จอมพลัง" ขอเคียงข้างต่อไ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  ตัดก่อนเขียน (ซ้ำ): ‘วัส ติงสมิตร’ ผ่าคดี ‘กัน จอมพลัง’ ชี้ 4 ทางออกหลังวืดประกั → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
+  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 6}) บทบรรณาธิการ – พายุการเมืองปี 70
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.03, 0.98, 0.16], 'main_face_x': [0.69, 0.79], 'head_cut': False, 'collage': False, 'people_x': [0.68, 0.81], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 3}) บทบรรณาธิการ – พายุการเมืองปี 70
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.925, 0.031, 0.985, 0.076], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) บทบรรณาธิการ – พายุการเมืองปี 70
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.024, 0.985, 0.089], 'main_face_x': [0.435, 0.542], 'head_cut': False, 'collage': False, 'people_x': [0.134, 0.852], 'face_bottom': 0.285, 'bottom_clear': True, 'score': 4}) บทบรรณาธิการ – พายุการเมืองปี 70
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.024, 0.978, 0.976], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) บทบรรณาธิการ – พายุการเมืองปี 70
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.932, 0.046, 0.99, 0.093], 'main_face_x': [0.413, 0.551], 'head_cut': False, 'collage': False, 'people_x': [0.149, 0.763], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 3}) บทบรรณาธิการ – พายุการเมืองปี 70
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
+  ฝากระบบ X หาภาพแทน: บทบรรณาธิการ – พายุการเมืองปี 70
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.913, 0.05, 0.985, 0.198], 'main_face_x': [0.435, 0.579], 'head_cut': False, 'collage': False, 'people_x': [0.264, 0.875], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) ‘ภาวุธ’ ชี้โปรฯ มือถือ 66 บาทมีไว้โชว์ ชำแหละปมค่า
+  ฝากระบบ X หาภาพแทน: ‘ภาวุธ’ ชี้โปรฯ มือถือ 66 บาทมีไว้โชว์ ชำแหละปมค่ายมือถือกีด
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.046, 0.985, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.071, 0.995], 'face_bottom': 0.902, 'bottom_clear': True, 'score': 7}) เวียดนามไม่ต่อเวลาลดแวตปีหน้า แต่เล็งขยายมาตรการตร
+  ฝากระบบ X หาภาพแทน: เวียดนามไม่ต่อเวลาลดแวตปีหน้า แต่เล็งขยายมาตรการตรึงภาษีน้ำม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.435, 772, 0.565, 796], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) เตือนคนเดินทางไกล นั่งรถ-นั่งเครื่องบินนานๆ ถึงจุด
+  ฝากระบบ X หาภาพแทน: เตือนคนเดินทางไกล นั่งรถ-นั่งเครื่องบินนานๆ ถึงจุดหมายอาจเสี
+  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ (27 ธ.ค. 69) ดีเซล เบนซิน แก๊สโซฮอล์ อัปเ
+  ฝากระบบ X หาภาพแทน: รอขึ้นรถโดยสาร "หมอชิต 2" กลับบ้าน-ท่องเที่ยวปีใหม่
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.449, 0.912, 0.547, 0.933], 'main_face_x': [0.378, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 8}) เปิด 10 ทักษะแห่งอนาคต ที่ตลาดแรงงาน "ต้องการมากขึ
+  ฝากระบบ X หาภาพแทน: เปิด 10 ทักษะแห่งอนาคต ที่ตลาดแรงงาน "ต้องการมากขึ้น" ในปี 2
+  ฝากระบบ X หาภาพแทน: จีน เมียนมา ไทย กวาดล้างสแกมเมอร์ในเมียวดี รวบ 478 คน | เข้ม
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 0.033, 0.993, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ครั้งแรก! รฟท. นำรถไฟจากญี่ปุ่น KIHA 183 วิ่งบริกา
+ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] ไทยโพสต์: “รมว.สุชาติ” ปลื้ม! อุทยานฯแก่งกระจาน​ บูรณาการร่วมภาคีอนุรักษ์พบจระเข้น้ำจืด กำชับติดกล้องเก็บข้อมูลพร้อมวางแผนอนุรักษ์เพื่อความหลากหลายผืนป่ามรดกโลก
+  ✓ ลงสตอรี่แล้ว id=1398255872277162
+  ✓ โพสต์แล้ว id=533904023765526_1034339746411130
+Gemini waiting: 72 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=40, gemini-flash-latest 503=1, gemini-flash-latest network=1

@@ -1,33 +1,33 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 37/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 14/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
+  8/10 Sky Sports: el Madrid escucharía ofertas por Vinicius en enero, inclui
   8/10 El Madrid se asegura a una de sus grandes estrellas: ya tiene decidida
   8/10 El brasileño no baja el ritmo en Navidad: quiere volver a ser decisivo
-  8/10 El Madrid espera la decisión de Nico Paz: la Premier League también en
-  8/10 Confirman que el vestuario del Real Madrid está convencido de que este
-  8/10 "He's the number one": Real Madrid star sends clear message to Endrick
-  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.72], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.65], 'head_cut': False, 'collage': True, 'people_x': [0.22, 0.91], 'face_bottom': 0.49, 'bottom_clear': False, 'score': 3}) El momento de Vinicius despierta el interés de Eur
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.17, 0.052, 0.785, 0.175], 'main_face_x': [0.38, 0.638], 'head_cut': False, 'collage': True, 'people_x': [0.082, 0.942], 'face_bottom': 0.865, 'bottom_clear': False, 'score': 4}) El momento de Vinicius despierta el interés de Eur
-  ใช้ภาพจากข่าวเดียวกันของ Mundo Deportivo
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.49, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.84], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 9}) El Real Madrid sigue a Upamecano: pelearía con Kon
-ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  8/10 Vinicius alert to offers to leave Real Madrid this winter -report
+  8/10 Vinicius Junior to Arsenal BACK ON as Real Madrid set terms for Gunner
+  ตัดก่อนเขียน (ซ้ำ): Sky Sports: el Madrid escucharía ofertas por Vinicius en ene → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
+  ตัดก่อนเขียน (ซ้ำ): El Madrid se asegura a una de sus grandes estrellas: ya tien → ⚪️ การต่อสัญญาใหม่ของ เบลลิงแฮม กับ เรอัล มาดริด ใ
+  ตัดก่อนเขียน (ซ้ำ): Vinicius Junior to Arsenal BACK ON as Real Madrid set terms  → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 1)
 
-[1] Bernabéu Digital: El momento de Vinicius despierta el interés de Europa y Diomande responde a la confianza de Mourinho
-  ข้าม: editorial recovery gate (no usable original source text)
-Gemini waiting: 3 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=5, gemini-flash-latest network=1
+[1] Managing Madrid: Vinicius alert to offers to leave Real Madrid this winter -report
+  ข้าม: editorial recovery gate (duplicate)
+
+[2] Mundo Deportivo: El Real Madrid felicita la Navidad y mira hacia un 2027 ambicioso: "Nuestro escudo nos obliga a luchar hasta el final"
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (off_scope)
+
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+Gemini waiting: 10 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=1, gemini-flash-latest 200=2, gemini-flash-lite-latest 200=1

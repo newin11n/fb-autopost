@@ -1,69 +1,77 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 4 unchanged sources skipped
-  AI score cache: 54/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 42/60 ข่าว (เกณฑ์ 6/10)
-  10/10 Mourinho hails 'special' Mbappé after Real star leaves Arsenal in tatt
-  9/10 Mourinho: “We will fight together to achieve everything in 2027”
-  9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
-  9/10 Real Madrid close on mind-blowing, multi-year Jude Bellingham contract
-  9/10 'A historic comeback is coming': Real Madrid supporters respond to Jos
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid close on mind-blowing, multi-year Jude Bellingha → ⚪️ การต่อสัญญาใหม่ของ เบลลิงแฮม กับ เรอัล มาดริด ใ
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho's secret to strengthening Real Madrid's defens → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): The 'secret' of Real Madrid's defensive consistency under Jo → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho is completely right to keep Alvaro Carreras fr → ⚪️ มูรินโญ่ คิดถูกแล้วที่ไม่ปล่อย การ์เรรัส ให้ โร
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s defensive depth allows Mourinho to shuffle his → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Mourinho's stamp: 14 defensive line-ups to protect Real Madr → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): ปืนใหญ่เอาจริง?! สื่อดังเผย อาร์เซน่อล จ่อรื้อแผนล่า "วินิซิ → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Sky Sports: el Madrid escucharía ofertas por Vinicius en ene → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): อาร์เซน่อล มีลุ้น เรอัล มาดริด พร้อมปล่อย วินิซิอุส ตลาดมกรา → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Vinicius Jr to Arsenal is BACK ON! Gunners ready sensational → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): El Real Madrid se planta: no romperá la cesión de Mastantuon → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
-  ตัดก่อนเขียน (ซ้ำ): Di Marzio: la cesión de Mastantuono en la Fiorentina podría  → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
-  ตัดก่อนเขียน (ซ้ำ): Mastantuono’s Fiorentina loan spell likely to continue–repor → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
-  คัดข่าวซ้ำออกก่อนเขียน 22 ข่าว
-  ฝากระบบ X หาภาพแทน: Mourinho hails 'special' Mbappé after Real star leaves Arsen
-  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.71], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: Jose Mourinho sends message to Real Madrid ahead of January 
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.95], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 9}) El fichaje de Olise por el Real Madrid es inevitab
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.02, 0.15, 0.28], 'main_face_x': [0.23, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.46, 1.0], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) Olise y Haaland, el doble golpe que prepara el Rea
-  ฝากระบบ X หาภาพแทน: Altintop explains what makes Real Madrid different from Baye
-ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Daily Mail: Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of European football with Real Madrid? Our experts have their say
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-flash-latest 429: daily reset; no repeated request during wait
-  ข้าม: editorial recovery gate (off_scope)
-
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~9 โพสต์ → รอบนี้โพสต์ 9
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 18/60 unchanged items
+  AI score cache: 26/60 unchanged items
 คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ปชน.เดือด! จี้ ‘รัชญา’ คืนเก้าอี้ สก.ลาดพร้าว ถามเป็นอิสระหรือเตรียมย้
+  9/10 กมธ.ที่ดินฯลงพื้นที่ราชบุรี จี้ปม”แวกซ์ กาเบ็จ”เตรียมสำรวจกากอุตสาหกรร
   9/10 ปชป.ลุยฟ้องตรงเอาผิดอนุทิน เนวินไชยชนก-ปมโมโตจีพีส่อเอื้อเว็บพนัน จ่อค
   9/10 ชาวเน็ตฟังแล้วตกใจ! เอกภพ เผยในโหนกระแส กัน จอมพลัง เคยสั่งห้าม นัทปง 
-  9/10 ดีเอสไอเค้นสอบหนัก ‘กัน’เครียด ตะโกนลั่นตัดพ้อชีวิต นี่คือรางวัลช่วยเห
-  9/10 “อำนวย” ตั้งคำถามแยก 3 คดี “กัน จอมพลัง” ทำไม? แนะ DSI ผนึกตำรวจรวมสำน
-  9/10 ปชป.ยื่นฟ้องตรงศาลทุจริต ฟันหนู-เน-นก พ่วงรมต.ดังอีก3ราย โยงปมเอื้อเว็
-  ตัดก่อนเขียน (ซ้ำ): ดีเอสไอเค้นสอบหนัก ‘กัน’เครียด ตะโกนลั่นตัดพ้อชีวิต นี่คือรา → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): ดีเอสไอ นำ กัน-พิมพิมล-ธนบัตร ฝากขังศาล → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): คุม “กัน จอมพลัง” ฝากขังศาลผัดแรก DSI ค้านประกัน | ม่ะ จะเล่ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
+  8/10 อดีตผู้พิพากษาศาลฎีกา เปิด 4 ทางสู้คดี ‘กัน จอมพลัง’ หลังวืดประกัน
+  ตัดก่อนเขียน (ซ้ำ): สภาพอากาศวันนี้ กรมอุตุฯ เผย กทม. อุณหภูมิลด 2-4 องศา อีสานล → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
+  ตัดก่อนเขียน (ซ้ำ): หนาวส่งท้ายปี! อุตุฯ เตือน 26-29 ธ.ค. ยอดดอยหนาวจัด 2 องศาเซ → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+  กำลังมาแรง (ศาล): อดีตผู้พิพากษาศาลฎีกา เปิด 4 ทางสู้คดี ‘กัน จอมพลัง’ หลังวืด
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.957, 0.144], 'main_face_x': [0.334, 0.556], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.963], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) ปชป.ลุยฟ้องตรงเอาผิดอนุทิน เนวินไชยชนก-ปมโมโตจีพีส
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.75], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ปชน.เดือด! จี้ ‘รัชญา’ คืนเก้าอี้ สก.ลาดพร้าว ถามเ
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: ปชป.ลุยฟ้องตรงเอาผิดอนุทิน เนวินไชยชนก-ปมโมโตจีพีส่อเอื้อเว็
-  ฝากระบบ X หาภาพแทน: ชาวเน็ตฟังแล้วตกใจ! เอกภพ เผยในโหนกระแส กัน จอมพลัง เคยสั่งห
-  ฝากระบบ X หาภาพแทน: ‘นักวิชาการ’ ชี้เศรษฐกิจไทยยังไม่ถึงเป้าโต 3% จับตา 4 ความเส
-ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 17 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11, gemini-flash-latest 429=1
+  ฝากระบบ X หาภาพแทน: ปชน.เดือด! จี้ ‘รัชญา’ คืนเก้าอี้ สก.ลาดพร้าว ถามเป็นอิสระหร
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.046, 0.985, 0.187], 'main_face_x': [0.485, 0.705], 'head_cut': False, 'collage': False, 'people_x': [0.312, 0.999], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 8}) กมธ.ที่ดินฯลงพื้นที่ราชบุรี จี้ปม”แวกซ์ กาเบ็จ”เตร
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.66, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) กมธ.ที่ดินฯลงพื้นที่ราชบุรี จี้ปม”แวกซ์ กาเบ็จ”เตร
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.957, 0.144], 'main_face_x': [0.334, 0.556], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.963], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) ปชป.ลุยฟ้องตรงเอาผิดอนุทิน เนวินไชยชนก-ปมโมโตจีพีส
+  ฝากระบบ X หาภาพแทน: อดีตผู้พิพากษาศาลฎีกา เปิด 4 ทางสู้คดี ‘กัน จอมพลัง’ หลังวืด
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 0.64, 0.98, 1.0], 'main_face_x': [0.47, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.86], 'face_bottom': 0.3, 'bottom_clear': True, 'score': 8}) ข่าวดีรับปีใหม่ เกษตรฯ เตรียมโอนเงินเยียวยาน้ำท่วม
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: 'วัส ติงสมิตร' ผ่าคดี 'กัน จอมพลัง' เปิดเหตุผล 'ฝากขัง-วืดปร
+  ฝากระบบ X หาภาพแทน: อัปเดต ราคาน้ำมันวันนี้ 26 ธ.ค.69 ปตท. บางจาก ทุกชนิด ดีเซล 
+  ฝากระบบ X หาภาพแทน: ราคาน้ำมันวันนี้ 26/12/69 ล่าสุดน้ำมัน "เบนซิน-ดีเซล-แก๊สโซฮ
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] เดลินิวส์: กมธ.ที่ดินฯลงพื้นที่ราชบุรี จี้ปม”แวกซ์ กาเบ็จ”เตรียมสำรวจกากอุตสาหกรรมใต้ดินต้นปี 70 เร่งฟื้นฟู-เยียวยาชาวบ้าน
+  ✓ ลงสตอรี่แล้ว id=1202477205648624
+  ✓ โพสต์แล้ว id=533904023765526_1033867829791655
+
+[2] เดลินิวส์: ข่าวดีรับปีใหม่ เกษตรฯ เตรียมโอนเงินเยียวยาน้ำท่วม “ชันโรง”28 ธ.ค.นี้พร้อมเร่งติดตามงบพืชอีกกว่า 13 ล้านบาท
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (off_scope)
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Editorial reject cache: 5 unchanged sources skipped
+  AI score cache: 3/57 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 31/57 ข่าว (เกณฑ์ 6/10)
+  9/10 Real Madrid close on mind-blowing, multi-year Jude Bellingham contract
+  9/10 Mourinho: “We will fight together to achieve everything in 2027”
+  9/10 José Mourinho Says Real Madrid Will "Fight For Everything" In 2027
+  9/10 Jose Mourinho's secret to strengthening Real Madrid's defense
+  8/10 Jose Mourinho sends message to Real Madrid ahead of January transfer w
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid close on mind-blowing, multi-year Jude Bellingha → ⚪️ การต่อสัญญาใหม่ของ เบลลิงแฮม กับ เรอัล มาดริด ใ
+  ตัดก่อนเขียน (ซ้ำ): Mourinho: “We will fight together to achieve everything in 2 → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): José Mourinho Says Real Madrid Will "Fight For Everything" I → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): Insisten en el interés del Real Madrid por Christos Mandas:  → ⚪ มาดริดจับตา คริสตอส มันดาส นายด่านลาซิโอวัย 25 ป
+  ตัดก่อนเขียน (ซ้ำ): Bombazo: el Arsenal reactiva su plan y volverá a por Viniciu → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid open door to Vinicius Junior loan as Arsenal mon → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): 'A win-win-win for everyone involved': Fans react to Arsenal → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
+  ฝากระบบ X หาภาพแทน: 'A historic comeback is coming': Real Madrid supporters resp
+  ฝากระบบ X หาภาพแทน: 'I won't let you down and I'm ready to die': Real Madrid sta
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.71], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.95], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 9}) El fichaje de Olise por el Real Madrid es inevitab
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.02, 0.14, 0.3], 'main_face_x': [0.24, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.98], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) Olise y Haaland, el doble golpe que prepara el Rea
+  ฝากระบบ X หาภาพแทน: Mourinho sends clear message to Real Madrid board ahead of J
+  ฝากระบบ X หาภาพแทน: เอ็มบัปเป้ ชวน โอลิเซ่ มาล่าความสำเร็จด้วยกันที่ มาดริด
+  ฝากระบบ X หาภาพแทน: Is there a hidden hand? Major poll gives Mourinho fresh back
+  ฝากระบบ X หาภาพแทน: Mbappe leads Mourinho’s Real Madrid attack while Vinicius sl
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 32 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=21

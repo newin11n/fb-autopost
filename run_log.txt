@@ -1,75 +1,70 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 7/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 16/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ขยะพิษบนแผ่นดินไทย จากน้ำสีรุ้งสู่ความมั่นคงทางอาหารของประเทศ
-  9/10 กทม.คุณภาพอากาศดีขึ้น PM2.5 แนวโน้มลดลง เปิด 12 พื้นที่ ค่าฝุ่นสูงสุด
-  9/10 ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกปชน.ขอเป็น ส.ก.อิสระ| ทันข่าวสุดสัปดาห์ 
-  8/10 🔴LIVE เหลียวหลัง 2569 สงครามชิงอำนาจ 2570 ระเบิดกรรม!! | อิสรภาพแห่งคว
-  8/10 สภาพอากาศวันนี้ กรมอุตุฯ เผย กทม. อุณหภูมิลด 2-4 องศา อีสานลดฮวบ 3-5 อ
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ ย้ำเปิดด่านชายแดนไทย–กัมพูชา ต้องรับฟังประชาชนเป็นหลัก → 📉 นายกฯ รับผลกระทบปิดด่านไทย–กัมพูชา การค้าชายแดนท
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.851, 0.054, 0.985, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ขยะพิษบนแผ่นดินไทย จากน้ำสีรุ้งสู่ความมั่นคงทางอาห
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 82, 987, 114], 'main_face_x': [0.35, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.51], 'face_bottom': 0.53, 'bottom_clear': False, 'score': 6}) กทม.คุณภาพอากาศดีขึ้น PM2.5 แนวโน้มลดลง เปิด 12 พื
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.03, 0.16, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กทม.คุณภาพอากาศดีขึ้น PM2.5 แนวโน้มลดลง เปิด 12 พื
-  ฝากระบบ X หาภาพแทน: ส.ก.ลาดพร้าว ประกาศลาออกสมาชิกปชน.ขอเป็น ส.ก.อิสระ| ทันข่าวส
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.87, 0.02, 0.97, 0.16], 'main_face_x': [0.11, 0.96], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.99], 'face_bottom': 0.53, 'bottom_clear': False, 'score': 6}) 🔴LIVE เหลียวหลัง 2569 สงครามชิงอำนาจ 2570 ระเบิดกร
-  ฝากระบบ X หาภาพแทน: 🔴LIVE เหลียวหลัง 2569 สงครามชิงอำนาจ 2570 ระเบิดกรรม!! | อิส
-  ฝากระบบ X หาภาพแทน: งามไส้! เอกราชบุรีแฉผู้ว่าฯ พูดไม่เหมือนเดิม ต่อหน้ามวลชนลั่
-  ฝากระบบ X หาภาพแทน: "ซานตาตั้ม"แจกของขวัญ"กัน จอมพลัง" ลั่น 2 คดี ได้ประกันก็เทพ
-  ฝากระบบ X หาภาพแทน: ฝุ่น กทม. ลดลงแต่ยังพุ่ง หนองแขมสูงสุด 43.6 มคก.| ทันข่าวสุด
-  ฝากระบบ X หาภาพแทน: สื่อกัมพูชา ตีข่าวไทยเสียตลาดกัมพูชา 2.6 หมื่นล้าน | ทันข่าว
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.99, 0.147], 'main_face_x': [0.169, 0.347], 'head_cut': False, 'collage': True, 'people_x': [0.076, 0.485], 'face_bottom': 0.443, 'bottom_clear': False, 'score': 6}) ส.อ.ท. หนุนรบ. คุมภาษีส่งออกเศษโลหะ 50% เชื่อมโรงห
-ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] เดลินิวส์: นายกฯเตรียมร่วมประชุมโขง–ล้านช้าง ผลักดันแก้ปัญหาสิ่งแวดล้อมข้ามพรมแดน
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1864423454881869
-  ✓ โพสต์แล้ว id=533904023765526_1033953283116443
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 7/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~19 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 5/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 58/59 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 25/59 ข่าว (เกณฑ์ 6/10)
   9/10 Altintop explains what makes Real Madrid different from Bayern Munich
   9/10 From Eto'o to Ronaldo: 10 major players who left Real Madrid in Januar
   9/10 'A win-win-win for everyone involved': Fans react to Arsenal reignitin
+  9/10 ‘48 press conferences in six months’: Even Mourinho is tired of talkin
   8/10 Jose Mourinho sends message to Real Madrid ahead of January transfer w
-  8/10 No defender, one new signing in: Real Madrid's five most robust player
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ตัดก่อนเขียน (ซ้ำ): 'A win-win-win for everyone involved': Fans react to Arsenal → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid close on mind-blowing, multi-year Jude Bellingha → ⚪️ การต่อสัญญาใหม่ของ เบลลิงแฮม กับ เรอัล มาดริด ใ
-  ตัดก่อนเขียน (ซ้ำ): The 'secret' of Real Madrid's defensive consistency under Jo → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid open door to Vinicius Junior loan as Arsenal mon → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
-  ฝากระบบ X หาภาพแทน: From Eto'o to Ronaldo: 10 major players who left Real Madrid
-  ฝากระบบ X หาภาพแทน: No defender, one new signing in: Real Madrid's five most rob
+  ตัดก่อนเขียน (ซ้ำ): 'A historic comeback is coming': Real Madrid supporters resp → ⚪️ มูรินโญ่ ส่งสาส์นปีใหม่ถึงแฟนบอล ราชันชุดขาว ลั
+  ตัดก่อนเขียน (ซ้ำ): Marc Cucurella: Mourinho Call Helped Seal Real Madrid Move → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
+  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
+  ฝากระบบ X หาภาพแทน: Altintop explains what makes Real Madrid different from Baye
+  ฝากระบบ X หาภาพแทน: ‘48 press conferences in six months’: Even Mourinho is tired
+  ฝากระบบ X หาภาพแทน: Jose Mourinho sends message to Real Madrid ahead of January 
   ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.71], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: Endrick to AC Milan: Mourinho wants him at Real Madrid
-  ฝากระบบ X หาภาพแทน: Gran Canaria 80 - 82 เรอัล มาดริด: ข้อมูลการแข่งเช่นคะแนนสดจ
-  ฝากระบบ X หาภาพแทน: HISTORY: Mourinho Surpasses Pep's Record!
-  ฝากระบบ X หาภาพแทน: Real Madrid’s €125m gamble starts to pay off under Jose Mour
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ฝากระบบ X หาภาพแทน: Marc Cucurella: Mourinho Call Helped Seal Real Madrid Move
-  ฝากระบบ X หาภาพแทน: Real Madrid: 65% in AS poll back Mourinho over referees
-ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
-[1] Daily Mail: Christmas crystal ball: Will Man United beat the drop? Can anybody challenge Arsenal? And will Jose Mourinho return to the pinnacle of European football with Real Madrid? Our experts have their say
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (off_scope)
-Gemini waiting: 102 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=16, gemini-3.5-flash-lite 503=3, gemini-flash-lite-latest 200=2, gemini-flash-lite-latest 503=3
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 8/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 3/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 35/60 ข่าว (เกณฑ์ 6/10)
+  9/10 โตโต้ แฉเบื้องลึก ส.ก. ลาออก เตือน อาแปะ-อากง ล่อซื้องูเห่า ระวังต้องจ
+  9/10 ‘สก.รัชญา’ แจงลาออกพรรคส้ม ยันขอทำงานในฐานะ สก.อิสระ ไร้สังกัดพรรคการเ
+  9/10 เตือนภัยฝุ่น PM2.5 พนักงานนั่งรถเมล์ทุกวัน ไอหนัก อาเจียนเป็นก้อนเลือด
+  9/10 นายกฯ ดันปมสารพิษข้ามแดน ขึ้นโต๊ะแม่โขง-ล้านช้าง ย้ำ จีน ไม่หนุน ถลุงแ
+  9/10 โตโต้ แฉเบื้องลึกสก.ลาออก ชี้เป้าหมายคือปธ.สภา เตือน อาแปะ-อากง ล่อซื้
+  ตัดก่อนเขียน (ซ้ำ): นายกฯ ดันปมสารพิษข้ามแดน ขึ้นโต๊ะแม่โขง-ล้านช้าง ย้ำ จีน ไม่ → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
+  ตัดก่อนเขียน (ซ้ำ): อนุทิน ดันปม สารพิษข้ามแดน ขึ้นโต๊ะแม่โขง–ล้านช้าง ย้ำ ผู้นำ → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
+  ตัดก่อนเขียน (ซ้ำ): นายกฯ ยกปม ‘สารพิษข้ามแดน’ ขึ้นโต๊ะหารือแม่โขง-ล้านช้าง → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.862, 0.038, 0.985, 0.119], 'main_face_x': [0.375, 0.584], 'head_cut': False, 'collage': False, 'people_x': [0.134, 0.773], 'face_bottom': 0.478, 'bottom_clear': True, 'score': 8}) โตโต้ แฉเบื้องลึก ส.ก. ลาออก เตือน อาแปะ-อากง ล่อซ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.016, 0.985, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) โตโต้ แฉเบื้องลึก ส.ก. ลาออก เตือน อาแปะ-อากง ล่อซ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.912, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) โตโต้ แฉเบื้องลึก ส.ก. ลาออก เตือน อาแปะ-อากง ล่อซ
+Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-3.5-flash-lite 429: daily reset; no repeated request during wait
+Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-flash-lite-latest 429: daily reset; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  (หาข่าวเดียวกันจากสำนักอื่นไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
+  ฝากระบบ X หาภาพแทน: โตโต้ แฉเบื้องลึก ส.ก. ลาออก เตือน อาแปะ-อากง ล่อซื้องูเห่า 
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ‘สก.รัชญา’ แจงลาออกพรรคส้ม ยันขอทำงานในฐานะ สก.อิสระ ไร้สังก
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: เตือนภัยฝุ่น PM2.5 พนักงานนั่งรถเมล์ทุกวัน ไอหนัก อาเจียนเป็
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: โตโต้ แฉเบื้องลึกสก.ลาออก ชี้เป้าหมายคือปธ.สภา เตือน อาแปะ-อ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: “กัน จอมพลัง” นอนคุกคืนแรก เครียดเล็กน้อย สภาพจิตใจปกติ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 9 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=8, gemini-3.5-flash-lite 429=1, gemini-flash-lite-latest 429=1

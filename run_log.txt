@@ -1,48 +1,44 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 30/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-คัดข่าวตามความน่าสนใจ: ผ่าน 29/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 43/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 30/60 ข่าว (เกณฑ์ 6/10)
   8/10 El Madrid se asegura a una de sus grandes estrellas: ya tiene decidida
+  8/10 El brasileño no baja el ritmo en Navidad: quiere volver a ser decisivo
   8/10 El Madrid espera la decisión de Nico Paz: la Premier League también en
   8/10 Confirman que el vestuario del Real Madrid está convencido de que este
   8/10 Este ex del Real Madrid lo tiene claro: "Con Messi no, pero con Cristi
-  8/10 Vinícius and four other stars: Who could Mourinho sell at Real Madrid?
-  ตัดก่อนเขียน (ซ้ำ): El Madrid se asegura a una de sus grandes estrellas: ya tien → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
-  ตัดก่อนเขียน (ซ้ำ): El Madrid espera la decisión de Nico Paz: la Premier League  → ⚪️ เรอัล มาดริด กำลังรอการตัดสินใจของ นิโก้ ปาซ โด
-  ตัดก่อนเขียน (ซ้ำ): Este ex del Real Madrid lo tiene claro: "Con Messi no, pero  → 🔥 ใน ช่วง ที่ ผม ดี ที่สุด ผม ไม่ ได้ มี อะไร ด้อย
-  ตัดก่อนเขียน (ซ้ำ): Vinicius alert to offers to leave Real Madrid this winter -r → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
-  ตัดก่อนเขียน (ซ้ำ): Vinicius Junior to Arsenal BACK ON as Real Madrid set terms  → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  ตัดก่อนเขียน (ซ้ำ): El movimiento de Mourinho que cambió la decisión de Diomandé → 🔥 "ผมต้องการคุณในทีมของผม ผมจะไม่ทำให้คุณผิดหวัง" 
-  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
+  ตัดก่อนเขียน (ซ้ำ): El brasileño no baja el ritmo en Navidad: quiere volver a se → ⚪️ วินิซิอุส ไม่ยอมพักแม้แต่ในช่วงวันหยุดคริสต์มาส
+  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
   ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.35], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.72], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 9}) Confirman que el vestuario del Real Madrid está co
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ฝากระบบ X หาภาพแทน: JJ Gabriel set to join Real Madrid - but UEFA rules will pre
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: "He's the number one": Real Madrid star sends clear message 
+  ฝากระบบ X หาภาพแทน: Bernardo Silva Says Working Under Mourinho Is a Fresh and Re
+  ฝากระบบ X หาภาพแทน: Asencio talks Mourinho, Vinicius, Endrick, injury, La Liga t
+  ฝากระบบ X หาภาพแทน: Raul Asencio backs Endrick to stay at Real Madrid and urges 
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.65], 'head_cut': False, 'collage': True, 'people_x': [0.22, 0.91], 'face_bottom': 0.49, 'bottom_clear': False, 'score': 3}) El momento de Vinicius despierta el interés de Eur
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.17, 0.052, 0.785, 0.175], 'main_face_x': [0.38, 0.638], 'head_cut': False, 'collage': True, 'people_x': [0.082, 0.942], 'face_bottom': 0.865, 'bottom_clear': False, 'score': 4}) El momento de Vinicius despierta el interés de Eur
-  ใช้ภาพจากข่าวเดียวกันของ Mundo Deportivo
-  ฝากระบบ X หาภาพแทน: 'He's completely lost his head': Vinicius Jr blasted by Real
-  ฝากระบบ X หาภาพแทน: Real Madrid divided over Paz return as player sets decisive 
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold reaches ‘final decision’ on leaving R
+  ฝากระบบ X หาภาพแทน: El momento de Vinicius despierta el interés de Europa y Diom
+  ฝากระบบ X หาภาพแทน: 'Denzel, prove it to me!' - Dumfries breaks silence on Real 
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.49, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.84], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 9}) El Real Madrid sigue a Upamecano: pelearía con Kon
-  ฝากระบบ X หาภาพแทน: El Real Madrid sigue a Upamecano: pelearía con Konaté por un
-  ฝากระบบ X หาภาพแทน: Asencio sends a decisive message to Real Madrid star: "Liste
-  ฝากระบบ X หาภาพแทน: Mourinho delivers another blow to Endrick's January transfer
 ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[1] Bernabéu Digital: El momento de Vinicius despierta el interés de Europa y Diomande responde a la confianza de Mourinho
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (no usable original source text)
-Gemini waiting: 5 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=2, gemini-3.5-flash-lite 503=1, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=5
+[1] Marca: Lula: "Veremos si Vinicius es un crack de verdad"
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 7 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=2115358652635647
+  ✓ โพสต์แล้ว id=498481313357999_122214362648769030
+
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+Gemini waiting: 2 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=7, gemini-3.5-flash-lite 503=2, gemini-flash-latest 200=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=1, gemini-flash-lite-latest 503=1

@@ -1,77 +1,67 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 13/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ขยะพิษจากปราจีนถึงเพชรบุรี
-  9/10 ด่วน! สนธิแฉ DSI พบโพยส่วยโรงงานปราจีนฯ แค่แห่งเดียว จ่ายตำรวจระดับนาย
-  9/10 ชี้คนไทยอยากได้ของขวัญจากรัฐบาลขอให้คุมราคาสินค้า-ลดค่าไฟ/น้ำมัน มากที
-  8/10 นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทวิภาคี ‘จีน-เมียนมา’ 
-  8/10 อนุทิน แจงผ่านจอ สยบข่าวเปิดด่านไทย-กัมพูชา ถกฮุนมาเนตแก้ขัดแย้ง
-  ตัดก่อนเขียน (ซ้ำ): ศาลออกหมายจับ กัน จอมพลัง คดีเว็บพนัน จิมมี่-วงศธร โดนด้วย พ → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
-  ฝากระบบ X หาภาพแทน: ขยะพิษจากปราจีนถึงเพชรบุรี
-  ฝากระบบ X หาภาพแทน: ด่วน! สนธิแฉ DSI พบโพยส่วยโรงงานปราจีนฯ แค่แห่งเดียว จ่ายตำร
-  ฝากระบบ X หาภาพแทน: ชี้คนไทยอยากได้ของขวัญจากรัฐบาลขอให้คุมราคาสินค้า-ลดค่าไฟ/น้
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.957, 0.104], 'main_face_x': [0.435, 0.758], 'head_cut': False, 'collage': False, 'people_x': [0.392, 0.796], 'face_bottom': 0.654, 'bottom_clear': False, 'score': 7}) นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทว
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.993, 0.165], 'main_face_x': [0.344, 0.927], 'head_cut': False, 'collage': False, 'people_x': [0.344, 0.927], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 8}) นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทว
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทวิภาคี ‘จีน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.855, 0.046, 0.963, 0.144], 'main_face_x': [0.518, 0.679], 'head_cut': False, 'collage': False, 'people_x': [0.392, 0.796], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 7}) อนุทิน แจงผ่านจอ สยบข่าวเปิดด่านไทย-กัมพูชา ถกฮุนม
-  ฝากระบบ X หาภาพแทน: อนุทิน แจงผ่านจอ สยบข่าวเปิดด่านไทย-กัมพูชา ถกฮุนมาเนตแก้ขัด
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.95], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 6}) ‘เรวดี‘ สงสัยปม ‘ส.กรีฑาฯ‘ ติดเงิน ‘โค้ชจี’ เป็นเก
-  ฝากระบบ X หาภาพแทน: ‘เรวดี‘ สงสัยปม ‘ส.กรีฑาฯ‘ ติดเงิน ‘โค้ชจี’ เป็นเกมการเมืองก
-  ฝากระบบ X หาภาพแทน: เดลินิวส์ 27 ธ.ค. แต่ง 5 ปีไร้น้ำยา-หาคู่ใหม่ สว.ไอเดียพิลึก
-  ฝากระบบ X หาภาพแทน: ศาลสั่งจำคุกคนละ 2 ปี “อั๋ว-มายด์-บอล” คดี ม.112 | The Bette
-  ฝากระบบ X หาภาพแทน: รวบครบแก๊ง! DSI และ ปอศ. ล็อกตัว ‘พิมพิมล-สามี-จิมมี่’ ยกทีม
-  ฝากระบบ X หาภาพแทน: ก้อง ห้วยไร่ โพสต์สั้นๆแต่เจ็บจี๊ด หลัง กัน จอมพลัง โดนจับกุ
-  ฝากระบบ X หาภาพแทน: กรมราชทัณฑ์แจงรับตัว "กัน จอมพลัง" เข้าเรือนจำ ยันไร้อภิสิทธ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.995, 0.14], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.73, 0.77], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 7}) M6-เอเชียแน่น บขส.เสริมรถอีก 1,200 คัน รับประชาชนก
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] มติชน: M6-เอเชียแน่น บขส.เสริมรถอีก 1,200 คัน รับประชาชนกลับภูมิลำเนา-เที่ยวปีใหม่
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1685146389653237
-  ✓ โพสต์แล้ว id=533904023765526_1034808816364223
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 30/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-คัดข่าวตามความน่าสนใจ: ผ่าน 8/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 59/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Jose Mourinho's six 'commandments' for Real Madrid players before 2027
   8/10 El Madrid se asegura a una de sus grandes estrellas: ya tiene decidida
   8/10 Jude Bellingham is set to extend at Real Madrid until 2033 with a Ball
   7/10 Confirman que el vestuario del Real Madrid está convencido de que este
   7/10 Mourinho demands six key changes from Real Madrid players for second h
-  7/10 Mourinho lays down six commandments for Real Madrid ahead of 2027
-  ตัดก่อนเขียน (ซ้ำ): Jude Bellingham is set to extend at Real Madrid until 2033 w → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
   คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
-  ฝากระบบ X หาภาพแทน: Jose Mourinho’s six directions to the Real Madrid team ahead
-ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Jose Mourinho's six 'commandments' for Real Madrid players b
+ข่าวใหม่ 6 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
 [1] Bernabéu Digital: Confirman que el vestuario del Real Madrid está convencido de que este año es de Champions
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
   ถอดชื่อไทยใหม่ 1 ชื่อ
 [!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ถอดชื่อไทยใหม่ 2 ชื่อ
 [!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
   ถอดชื่อไทยใหม่ 1 ชื่อ
 [!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-Gemini waiting: 74 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=4, gemini-flash-latest 503=3, gemini-flash-lite-latest 200=16, gemini-flash-lite-latest 503=2
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 1/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~9 โพสต์ → รอบนี้โพสต์ 8
+  AI score cache: 32/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ราคาน้ำมันวันนี้ 27 ธันวาคม 2569 อัปเดตล่าสุด น้ำมัน "เบนซิน-ดีเซล" ลิ
+  9/10 ส่องคดีร้อนพลิกเกมการเมือง
+  9/10 ศาลฎีกานัดชี้รับคดีฮั้ว 77 ราย 28 ธ.ค.69 ลุ้น 26 สว.หยุดปฏิบัติหน้าที่
+  9/10 ขยะพิษจากปราจีนถึงเพชรบุรี
+  9/10 "สาธิต" นำทีมปชป. ยื่นฟ้อง "นายกฯ-เนวิน" | THE ROOM 44 CHANNEL
+  ตัดก่อนเขียน (ซ้ำ): ศาลฎีกานัดชี้รับคดีฮั้ว 77 ราย 28 ธ.ค.69 ลุ้น 26 สว.หยุดปฏิบ → กกต. ส่งสำนวนคดีฮั้ว สว. 77 รายถึงศาลแล้ว จับตา 28
+  ตัดก่อนเขียน (ซ้ำ): กรมอุตุฯ ออกประกาศ ฉ.7 อากาศหนาวเย็นบริเวณตอนบน ‘อ่าวไทย’ คล → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
+  ตัดก่อนเขียน (ซ้ำ): เตือนฉบับที่ 7 อากาศหนาวเย็นถึง 29 ธ.ค. ยอดดอยต่ำสุด 2 องศาฯ → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.05, 0.09, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ราคาน้ำมันวันนี้ 27 ธันวาคม 2569 อัปเดตล่าสุด น้ำม
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.07, 0.98, 0.2], 'main_face_x': [0.18, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.96], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) ส่องคดีร้อนพลิกเกมการเมือง
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: ส่องคดีร้อนพลิกเกมการเมือง
+  ฝากระบบ X หาภาพแทน: "สาธิต" นำทีมปชป. ยื่นฟ้อง "นายกฯ-เนวิน" | THE ROOM 44 CHANN
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.913, 0.057, 0.975, 0.168], 'main_face_x': [0.413, 0.509], 'head_cut': False, 'collage': False, 'people_x': [0.301, 0.935], 'face_bottom': 0.334, 'bottom_clear': True, 'score': 7}) ลงพื้นที่ไม่ทิ้งใครไว้ข้างหลัง! รองเลขาธิการกพฐ. ล
+  ฝากระบบ X หาภาพแทน: ลงพื้นที่ไม่ทิ้งใครไว้ข้างหลัง! รองเลขาธิการกพฐ. ลุยรร.ผาขวา
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.95], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 6}) ‘นิด้าโพล’ สะท้อนปี’69 คนไทยเหนื่อยหน่ายกับ ‘ปัญหา
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.93, 0.28, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.91], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ‘นิด้าโพล’ สะท้อนปี’69 คนไทยเหนื่อยหน่ายกับ ‘ปัญหา
+  ฝากระบบ X หาภาพแทน: ‘นิด้าโพล’ สะท้อนปี’69 คนไทยเหนื่อยหน่ายกับ ‘ปัญหาศก.’ มากสุ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.957, 0.104], 'main_face_x': [0.435, 0.758], 'head_cut': False, 'collage': False, 'people_x': [0.392, 0.796], 'face_bottom': 0.654, 'bottom_clear': False, 'score': 7}) นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทว
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.993, 0.165], 'main_face_x': [0.344, 0.927], 'head_cut': False, 'collage': False, 'people_x': [0.344, 0.927], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 8}) นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทว
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.855, 0.046, 0.963, 0.144], 'main_face_x': [0.518, 0.679], 'head_cut': False, 'collage': False, 'people_x': [0.392, 0.796], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 7}) อนุทิน แจงผ่านจอ สยบข่าวเปิดด่านไทย-กัมพูชา ถกฮุนม
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.95], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 6}) ‘เรวดี‘ สงสัยปม ‘ส.กรีฑาฯ‘ ติดเงิน ‘โค้ชจี’ เป็นเก
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] ไทยรัฐ: ราคาน้ำมันวันนี้ 27 ธันวาคม 2569 อัปเดตล่าสุด น้ำมัน "เบนซิน-ดีเซล" ลิตรละกี่บาท
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=42003823625871492
+  ✓ โพสต์แล้ว id=533904023765526_1034843566360748
+Gemini waiting: 20 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=19, gemini-3.5-flash-lite 503=1, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=2

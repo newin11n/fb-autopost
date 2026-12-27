@@ -1,45 +1,51 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Editorial reject cache: 5 unchanged sources skipped
+  AI score cache: 45/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 41/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Eden Hazard is completely wrong about Cristiano Ronaldo
+  8/10 Asencio, con muletas, protagonista de la ceremonia de inauguración de 
+  8/10 No early spotlight: Mourinho maps out a different path for Real Madrid
+  8/10 Diomande Impresses Mourinho as His Former Mentor Predicts Greatness
+  8/10 Real Madrid’s Yan Diomande has no limits, says man who discovered him:
+  ตัดก่อนเขียน (ซ้ำ): Eden Hazard is completely wrong about Cristiano Ronaldo → 🔥 ใน ช่วง ที่ ผม ดี ที่สุด ผม ไม่ ได้ มี อะไร ด้อย
+  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
+  ฝากระบบ X หาภาพแทน: No early spotlight: Mourinho maps out a different path for R
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [387, 505], 'head_cut': False, 'collage': False, 'people_x': [38, 742], 'face_bottom': 286, 'bottom_clear': True, 'score': 9}) Endrick aprieta para dejar el Real Madrid en enero
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [290, 606], 'head_cut': False, 'collage': False, 'people_x': [128, 852], 'face_bottom': 718, 'bottom_clear': True, 'score': 9}) Haaland ya ha elegido equipo si el Manchester City
+  ฝากระบบ X หาภาพแทน: Haaland ya ha elegido equipo si el Manchester City desciende
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.99], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) El Madrid y Vinicius, renovación con consecuencias
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.422, 0.487], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.941, 'bottom_clear': True, 'score': 8}) El Madrid y Vinicius, renovación con consecuencias
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.48, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.73], 'face_bottom': 0.39, 'bottom_clear': True, 'score': 9}) El reto de los jugadores del Real Madrid: "¿Estáis
+  ฝากระบบ X หาภาพแทน: El reto de los jugadores del Real Madrid: "¿Estáis locos o q
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.33, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.59], 'face_bottom': 0.69, 'bottom_clear': True, 'score': 9}) Endrick hará todo lo posible por jugar en el Milan
+  ฝากระบบ X หาภาพแทน: Endrick hará todo lo posible por jugar en el Milan
+ข่าวใหม่ 34 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 3)
+
+[1] Bernabéu Digital: Vinicius estaria abierto a escuchar ofertas para salir del Real Madrid
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (duplicate)
+
+[2] talkSPORT: New theory on why Dominik Szoboszlai wants out of Liverpool amid Real Madrid transfer link
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (off_scope)
+
+[3] Bernabéu Digital: JJ Gabriel solo podrá firmar tres años con el Real Madrid
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=1673622907582846
+  ✓ โพสต์แล้ว id=498481313357999_122214544418769030
+
 ========== เต่าติดเทอร์โบ ==========
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 3 unchanged sources skipped
-  AI score cache: 16/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 41/60 ข่าว (เกณฑ์ 6/10)
-  8/10 Camavinga resurge y Dumfries pierde peso: el efecto Mourinho en el Mad
-  8/10 El Madrid sigue el plan de Mourinho: cambios en el vestuario y movimie
-  8/10 Mourinho ya ha elegido a su lateral izquierdo para el Madrid
-  8/10 Asencio, con muletas, protagonista de la ceremonia de inauguración de 
-  8/10 Diomande Impresses Mourinho as His Former Mentor Predicts Greatness
-  ตัดก่อนเขียน (ซ้ำ): Asencio, con muletas, protagonista de la ceremonia de inaugu → ⚪️ ลีลล์ อยากได้ ราอูล อาเซนซิโอ แต่ เรอัล มาดริด 
-  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.19, 0.81], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) Mourinho ya ha elegido a su lateral izquierdo para
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: Mourinho ya ha elegido a su lateral izquierdo para el Madrid
-  ฝากระบบ X หาภาพแทน: Diomande Impresses Mourinho as His Former Mentor Predicts Gr
-  ฝากระบบ X หาภาพแทน: Real Madrid’s Yan Diomande has no limits, says man who disco
-  ฝากระบบ X หาภาพแทน: Romero reveals how Florentino Perez gave Mourinho special tr
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold's January stance revealed as Real Mad
-  ฝากระบบ X หาภาพแทน: Mourinho brings Real Madrid back to a scene not se… | Yalla 
-  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [387, 505], 'head_cut': False, 'collage': False, 'people_x': [38, 742], 'face_bottom': 286, 'bottom_clear': True, 'score': 9}) Endrick aprieta para dejar el Real Madrid en enero
-ข่าวใหม่ 36 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 3)
-
-[1] Bernabéu Digital: Camavinga resurge y Dumfries pierde peso: el efecto Mourinho en el Madrid
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] Bernabéu Digital: El Madrid sigue el plan de Mourinho: cambios en el vestuario y movimientos clave en el mercado
-  ข้าม: editorial recovery gate (duplicate)
-
-[3] Bernabéu Digital: El Real Madrid se fija en un jugador del Liverpool para reforzar el centro del campo en 2027
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1042901198239016
-  ✓ โพสต์แล้ว id=498481313357999_122214538664769030
-Gemini waiting: 26 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=17, gemini-flash-latest 503=1
+Gemini waiting: 98 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=17, gemini-3.5-flash-lite 503=3, gemini-flash-latest network=1, gemini-flash-lite-latest 200=4

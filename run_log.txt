@@ -1,32 +1,18 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 10/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 8/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-คัดข่าวตามความน่าสนใจ: ผ่าน 3/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ทอ. ลุยเอาผิดพรบ.คอมพ์-คุ้มครองความลับ พร้อมยื่นสอบจริยธรรม ส.ส.แฉขบวน
-  8/10 ‘เพ็งสุข’ บ้านใหญ่สีส้ม? จาก 3 คน 2 เก้าอี้ ถึงวันตัดญาติ
-  8/10 ลมหนาวกลับแล้ว กรมอุตุฯ เตือน อุณหภูมิฮวบ 3 องศา ส่วนภาคใต้ฝนยังชุก ฝุ
-  2/10 Rolls-Royce เผยโฉมรถยนต์คัสตอมพิเศษรุ่น Cullinan Dreamland
-  2/10 “เขาลืมกันไปแล้วว่ามันคือหนังเด็ก” ผู้กำกับ Avengers: Doomsday โต้กลับ
-  (คัดข่าวซ้ำก่อนเขียนไม่ได้ ไปตรวจก่อนโพสต์แทน: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
-  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 1.0], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 7}) ‘เพ็งสุข’ บ้านใหญ่สีส้ม? จาก 3 คน 2 เก้าอี้ ถึงวัน
-  (หาข่าวเดียวกันจากสำนักอื่นไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.73, 0.985, 0.982], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.468, 0.835], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) ลมหนาวกลับแล้ว กรมอุตุฯ เตือน อุณหภูมิฮวบ 3 องศา ส
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.06], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.98], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) ลมหนาวกลับแล้ว กรมอุตุฯ เตือน อุณหภูมิฮวบ 3 องศา ส
-ข่าวใหม่ 2 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~18 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
 [!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 10/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 0 (สำรอง 0)

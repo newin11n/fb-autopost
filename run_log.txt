@@ -1,34 +1,51 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 50/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 44/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 22/60 ข่าว (เกณฑ์ 6/10)
   9/10 Real Madrid close in on Jude Bellingham contract renewal
-  8/10 "It breaks my heart": José Mourinho faces fresh Vinícius Júnior dilemm
-  8/10 หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซูเปอร์สตาร์
-  7/10 TEAMtalk: Contactos de intermediarios con el Arsenal por Vinicius
-  7/10 Asencio se sincera tras su recaída
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
-  ฝากระบบ X หาภาพแทน: Trent and Dumfries rule out January exits from Real Madrid
-  ฝากระบบ X หาภาพแทน: ไม่ไปไหน!! เทรนท์ เมินย้ายทีมมกราคมนี้ ขอสู้ต่อกับ เรอัล มาด
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.78], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 3}) Zubimendi pierde protagonismo en el Arsenal y el R
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  8/10 Asencio defiende a Vinicius: "No tiene nada que demostrar y volverá a 
+  7/10 Endrick drops January transfer hint amid Arsenal interest in Real Madr
+  7/10 El vestuario del Real Madrid respira con Mourinho tras una etapa compl
+  7/10 Endrick aprieta para dejar el Real Madrid en enero
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid close in on Jude Bellingham contract renewal → ⚪️ การต่อสัญญาใหม่ของ เบลลิงแฮม กับ เรอัล มาดริด ใ
+  ตัดก่อนเขียน (ซ้ำ): El vestuario del Real Madrid respira con Mourinho tras una e → ⚪️ สถานการณ์ในลีกตอนนี้แย่กว่าปีที่แล้ว แต่ห้องแต่
+  ตัดก่อนเขียน (ซ้ำ): TEAMtalk: Contactos de intermediarios con el Arsenal por Vin → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
+  ตัดก่อนเขียน (ซ้ำ): Asencio se sincera tras su recaída → ⚪️ ลีลล์ อยากได้ ราอูล อาเซนซิโอ แต่ เรอัล มาดริด 
+  ตัดก่อนเขียน (ซ้ำ): El Chelsea de Xabi Alonso buscan a un jugador del Real Madri → ⚪️ ฆาโคโบ รามอน สนใจย้ายไป พรีเมียร์ลีก แต่ เรอัล 
+  ตัดก่อนเขียน (ซ้ำ): How Mourinho has changed Real Madrid's atmosphere despite a  → ⚪️ สถานการณ์ในลีกตอนนี้แย่กว่าปีที่แล้ว แต่ห้องแต่
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid face a bigger Barcelona gap but enjoy greater dr → ⚪️ สถานการณ์ในลีกตอนนี้แย่กว่าปีที่แล้ว แต่ห้องแต่
+  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [387, 505], 'head_cut': False, 'collage': False, 'people_x': [38, 742], 'face_bottom': 286, 'bottom_clear': True, 'score': 9}) Endrick aprieta para dejar el Real Madrid en enero
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: Zubimendi pierde protagonismo en el Arsenal y el Real Madrid
+  ฝากระบบ X หาภาพแทน: Endrick aprieta para dejar el Real Madrid en enero
+  ฝากระบบ X หาภาพแทน: Real Madrid’s nightmare 2026 ends with José Mourinho facing 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.46, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.78], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 3}) Zubimendi pierde protagonismo en el Arsenal y el R
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.99], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) El Madrid y Vinicius, renovación con consecuencias
   ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.422, 0.487], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.941, 'bottom_clear': True, 'score': 8}) El Madrid y Vinicius, renovación con consecuencias
-  ฝากระบบ X หาภาพแทน: Real Madrid identify major obstacle in race for Haaland as B
-  ฝากระบบ X หาภาพแทน: Real Madrid news: Jose Mourinho to make 'green light' decisi
-  ฝากระบบ X หาภาพแทน: José Mourinho's demands for Kylian Mbappé, Jude Bellingham a
-ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 0 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=1
+ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 2)
+
+[1] Bernabéu Digital: Asencio defiende a Vinicius: "No tiene nada que demostrar y volverá a su mejor versión"
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (duplicate)
+
+[2] talkSPORT: Endrick drops January transfer hint amid Arsenal interest in Real Madrid star
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (duplicate)
+
+[3] Bernabéu Digital: Mourinho le da al Real Madrid lo que necesita: autoridad y respeto
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (duplicate)
+
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+Gemini waiting: 28 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=15, gemini-3.5-flash-lite 429=1, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=3

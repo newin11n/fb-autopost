@@ -1,103 +1,135 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 9/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~33 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 2 unchanged sources skipped
-  AI score cache: 30/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 43/60 ข่าว (เกณฑ์ 6/10)
-  9/10 José Mourinho's demands for Kylian Mbappé, Jude Bellingham and Viníciu
-  9/10 หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซูเปอร์สตาร์
-  9/10 สำนักข่าวไอเอ็นเอ็น : innnews. . หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป
-  9/10 Jude Bellingham is set to extend at Real Madrid until 2033 with a Ball
-  8/10 Mbappé, candidato al premio a mejor jugador de 2026 en los Globe Socce
-  ตัดก่อนเขียน (ซ้ำ): หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซู → ⚪️ มูรินโญ่ ไฟเขียวปล่อย วินิซิอุส และ เอ็นดริก พร
-  ตัดก่อนเขียน (ซ้ำ): สำนักข่าวไอเอ็นเอ็น : innnews. . หมดยุคแตะต้องไม่ได้ "มูรินโ → ⚪️ มูรินโญ่ ไฟเขียวปล่อย วินิซิอุส และ เอ็นดริก พร
-  ตัดก่อนเขียน (ซ้ำ): Jude Bellingham is set to extend at Real Madrid until 2033 w → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid ‘willing to offer seven-figure’ fee to Man Utd t → ⚪️ เรอัล มาดริด ยอมจ่ายเงินมากกว่า 1 ล้านยูโรเพื่อ
-  คัดข่าวซ้ำออกก่อนเขียน 11 ข่าว
-  ฝากระบบ X หาภาพแทน: José Mourinho's demands for Kylian Mbappé, Jude Bellingham a
-ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 3 (สำรอง 3)
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 22/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
+  AI score cache: 20/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 23/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ‘ทักษิณ’ มั่นใจรัฐแก้ปมบัตรทองได้ ปัดข่าวลือเปลี่ยนเป็น ‘ระบอบสีน้ำเงิ
+  9/10 ‘ทักษิณ’ เขี่ย ‘บัตรทองสีน้ำเงิน’
+  9/10 นายกฯ ถก “มิน ออง ไลง์” แก้มลพิษข้ามแดน ปราบสแกมเมอร์-ยาเสพติด เมียนมา
+  9/10 วิจารณ์สนั่น หลัง สว.เสนอแก้ปัญหาวิกฤตประชากรไทยด้วยการขึ้นภาษีคนโสด
+  9/10 ‘นายกฯ’ หารือผู้นำเมียนมา เร่งแก้ปัญหาสารพิษปนเปื้อนแม่น้ำกก–สาย ด้าน 
+  ตัดก่อนเขียน (ซ้ำ): นายกฯ ถก “มิน ออง ไลง์” แก้มลพิษข้ามแดน ปราบสแกมเมอร์-ยาเสพต → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  ตัดก่อนเขียน (ซ้ำ): 26 ส.ว.ระทึก ศาลฎีกาถก 28 ธ.ค.นี้ รับฟ้องคดีฮั้ว ส.ว. 77 ราย → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  ตัดก่อนเขียน (ซ้ำ): “อนุทิน” ถก เมียนมา แก้ปัญหามลพิษทางน้ำข้ามพรมแดน “อ.เชน” ส่ → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  ตัดก่อนเขียน (ซ้ำ): "ทักษิณ" ร่วมเป็นเจ้าภาพสวดพระอภิธรรม "พล.อ.ชวลิต" ชี้ไม่น่า → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  ตัดก่อนเขียน (ซ้ำ): เตือนอากาศหนาวเย็น ฉบับ 8 ภาคเหนือ อีสาน กลาง ใต้ตอนบน อุณหภ → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
+  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.09, 0.12], 'main_face_x': [0.18, 0.51], 'head_cut': False, 'collage': True, 'people_x': [0.18, 0.94], 'face_bottom': 0.47, 'bottom_clear': True, 'score': 8}) วิจารณ์สนั่น หลัง สว.เสนอแก้ปัญหาวิกฤตประชากรไทยด้
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.04, 0.06, 0.11, 0.19], 'main_face_x': [0.41, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.73], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 7}) ประวัติ “สว.เดชา นุตาลัย” ผู้เสนอสภาฯ เก็บ “ภาษีคน
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: ‘พลพีร์’ รอหลักฐาน ดีเอสไอ ส่งศาลเพิกถอน ‘มูลนิธิกัน จอมพลัง
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.042, 0.985, 0.144], 'main_face_x': [0.345, 0.457], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.811, 'bottom_clear': False, 'score': 6}) อนุทิน แจงบินไประนองเมื่อเช้าจริง ไม่ใช่ภาพเก่า ก่
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.49], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) อนุทิน แจงบินไประนองเมื่อเช้าจริง ไม่ใช่ภาพเก่า ก่
+  (หาข่าวเดียวกันจากสำนักอื่นไม่ได้: Expecting ',' delimiter: line 1 column 297 (char 296))
+  ฝากระบบ X หาภาพแทน: อนุทิน แจงบินไประนองเมื่อเช้าจริง ไม่ใช่ภาพเก่า ก่อนกลับมาขึ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.13, 0.18], 'main_face_x': [0.64, 0.74], 'head_cut': False, 'collage': False, 'people_x': [0.37, 0.77], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ระดมกำลังตำรวจ ดูแลประชาชนช่วงปีใหม่ เปิดช่องทางพิ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.51, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 7}) สวน ‘มทภ.4’ ค้ามนุษย์แตกหน่อจากปี 58 เตือนฉุดเทียร
+  ฝากระบบ X หาภาพแทน: สวน ‘มทภ.4’ ค้ามนุษย์แตกหน่อจากปี 58 เตือนฉุดเทียร์ 3
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 16 | รอบนี้จะโพสต์ 5 (สำรอง 1)
 
-[1] Mundo Deportivo: Mbappé, candidato al premio a mejor jugador de 2026 en los Globe Soccer
-  ✓ ลงสตอรี่แล้ว id=1349441977316240
-  ✓ โพสต์แล้ว id=498481313357999_122214502778769030
+[1] เดลินิวส์: ‘ทักษิณ’ มั่นใจรัฐแก้ปมบัตรทองได้ ปัดข่าวลือเปลี่ยนเป็น ‘ระบอบสีน้ำเงิน’ ยันไม่น่าเป็นไปได้
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (stale)
 
-[2] Bernabéu Digital: El Chelsea de Xabi Alonso buscan a un jugador del Real Madrid: El Madrid se niega a dejarlo salir
+[2] ไทยโพสต์: ‘ทักษิณ’ เขี่ย ‘บัตรทองสีน้ำเงิน’
+  ✓ ลงสตอรี่แล้ว id=40993722816940494
+  ✓ โพสต์แล้ว id=533904023765526_1035399222971849
+
+[3] ไทยรัฐ: วิจารณ์สนั่น หลัง สว.เสนอแก้ปัญหาวิกฤตประชากรไทยด้วยการขึ้นภาษีคนโสด
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
   ข้าม: editorial recovery gate (duplicate)
 
-[3] Bernabéu Digital: El método Mourinho tiene seis claves: así ha cambiado al Madrid
+[4] เดลินิวส์: ‘นายกฯ’ หารือผู้นำเมียนมา เร่งแก้ปัญหาสารพิษปนเปื้อนแม่น้ำกก–สาย ด้าน ทส.เผยแม่สายสารหนูเกินเกณฑ์ทุกจุดตรวจวัด
   ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"A9hO6wUhsA1TY69PSugk--)
-  ตั้งเวลาโพสต์ 19:29
-  ✓ ลงสตอรี่แล้ว id=2460896724714898
-  ✓ โพสต์แล้ว id=498481313357999_122214503450769030
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AwylYaLwkUBo9QXAypjoa5)
+  ตั้งเวลาโพสต์ 20:31
+  ✓ ลงสตอรี่แล้ว id=2355940801866913
+  ✓ โพสต์แล้ว id=533904023765526_1035400672971704
 
-[4] Bernabéu Digital: El Real Madrid podría plantearse la venta de estos dos brasileños según su rendimiento
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ตั้งเวลาโพสต์ 19:51
-  ✓ ลงสตอรี่แล้ว id=1126283587108171
-  ✓ โพสต์แล้ว id=122214503942769030
+[5] ไทยรัฐ: ประวัติ “สว.เดชา นุตาลัย” ผู้เสนอสภาฯ เก็บ “ภาษีคนโสด” แก้ปัญหาคนไม่ยอมมีลูก
+  ข้าม: editorial recovery gate (duplicate)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 20/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 18/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
-  10/10 สนธิแฉวงจรส่วยขยะพิษ! ตั้งแต่อุตสาหกรรมจังหวัด ตำรวจ ท้องถิ่น ยันผู้ว่
-  9/10 อนุทินหารือผู้นำเมียนมา ตอบรับศึกษาผลกระทบจากเหมืองร่วมกับไทย ผนึกกำลั
-  9/10 26 ส.ว.ระทึก ศาลฎีกาถก 28 ธ.ค.นี้ รับฟ้องคดีฮั้ว ส.ว. 77 ราย หรือไม่ ล
-  9/10 คืบหน้า! เมียนมารับศึกษาผลกระทบเหมืองร่วมไทย
-  9/10 นายกฯ เร่งแก้มลพิษข้ามแดน เมียนมารับศึกษาผลกระทบจากเหมืองร่วมกับไทย ร่
-  ตัดก่อนเขียน (ซ้ำ): อนุทินหารือผู้นำเมียนมา ตอบรับศึกษาผลกระทบจากเหมืองร่วมกับไท → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): คืบหน้า! เมียนมารับศึกษาผลกระทบเหมืองร่วมไทย → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ เร่งแก้มลพิษข้ามแดน เมียนมารับศึกษาผลกระทบจากเหมืองร่ว → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): “นายกฯ อนุทิน” หารือผู้นำเมียนมา เร่งแก้ปัญหาสารพิษปนเปื้อนแ → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): อนุทิน หารือ มิน ออง ไลง์ เร่งแก้สารพิษในแม่น้ำ เมียนมารับศึ → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): ‘อนุทิน’ ถก ‘ปธน.เมียนมา’ แก้สารพิษแม่น้ำ ‘ยศชนัน’ ชง ผลการศ → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ หารือ ปธน.เมียนมา เร่งแก้ปัญหามลพิษข้ามแดน-ความมั่นคงช → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ หารือประธานาธิบดีเมียนมา เร่งแก้มลพิษข้ามแดน รับศึกษาผ → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  คัดข่าวซ้ำออกก่อนเขียน 12 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: สนธิแฉวงจรส่วยขยะพิษ! ตั้งแต่อุตสาหกรรมจังหวัด ตำรวจ ท้องถิ่
+[6] ไทยรัฐ: ระดมกำลังตำรวจ ดูแลประชาชนช่วงปีใหม่ เปิดช่องทางพิเศษ 2 จุด ระบายรถหนาแน่น
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 0.05, 0.963, 0.155], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) 26 ส.ว.ระทึก ศาลฎีกาถก 28 ธ.ค.นี้ รับฟ้องคดีฮั้ว ส
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 4 ข่าว
-  ฝากระบบ X หาภาพแทน: 26 ส.ว.ระทึก ศาลฎีกาถก 28 ธ.ค.นี้ รับฟ้องคดีฮั้ว ส.ว. 77 ราย
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 8}) ‘โรม’ จับอาการ ‘ทั่นผู้นำ’ บอกหน้าชื่นอกตรม ระบอบส
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพจากข่าวเดียวกันของ THE STANDARD
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) เดินเครื่อง! ศาลฎีกาฯนัดอ่านคำสั่งรับคำร้องคดีฮั้ว
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.07, 0.16, 0.12], 'main_face_x': [0.35, 0.47], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.79], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 3}) เดินเครื่อง! ศาลฎีกาฯนัดอ่านคำสั่งรับคำร้องคดีฮั้ว
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.03, 0.11, 0.08], 'main_face_x': [0.35, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.8], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) เดินเครื่อง! ศาลฎีกาฯนัดอ่านคำสั่งรับคำร้องคดีฮั้ว
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ใช้ภาพจากข่าวเดียวกันของ THE STANDARD
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 79, 981, 990], 'main_face_x': [0.463, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.992], 'face_bottom': 0.536, 'bottom_clear': True, 'score': 9}) เปิดโปรไฟล์ ‘เดชา นุตาลัย’ สว.ผู้ชงเก็บภาษีคนโสด แ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.049, 0.978, 0.14], 'main_face_x': [0.45, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.29, 0.69], 'face_bottom': 0.27, 'bottom_clear': True, 'score': 7}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 5}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
+  ตั้งเวลาโพสต์ 20:42
+  ✓ ลงสตอรี่แล้ว id=1946106833059932
+  ✓ โพสต์แล้ว id=1035403286304776
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 12/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 20/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 32/60 ข่าว (เกณฑ์ 6/10)
+  9/10 José Mourinho's demands for Kylian Mbappé, Jude Bellingham and Viníciu
+  9/10 หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซูเปอร์สตาร์
+  8/10 Rodrygo no se toma un respiro: trabaja sin descanso para preparar su r
+  8/10 Confirman que el vestuario del Real Madrid está convencido de que este
+  8/10 Trent Alexander-Arnold's January stance revealed as Real Madrid rival 
+  ตัดก่อนเขียน (ซ้ำ): Rodrygo no se toma un respiro: trabaja sin descanso para pre → ⚪️ โรดรีโก้ เบรกเรื่องสัญญาใหม่ เรอัล มาดริด ขอโฟก
+  ตัดก่อนเขียน (ซ้ำ): Transfer Rumors: Man Utd Brace for Rashford Bid; Vinicius Jr → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
+  ตัดก่อนเขียน (ซ้ำ): Desvelan el plan del Real Madrid con JJ Gabriel: a las órden → ⚪️ แผนเด็ด เรอัล มาดริด กับ เจเจ กาเบรียล แนวรุกดา
+  ตัดก่อนเขียน (ซ้ำ): Sky Sports: el Madrid escucharía ofertas por Vinicius en ene → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
+  ตัดก่อนเขียน (ซ้ำ): Alexander-Arnold not considering Real Madrid departure this  → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  ตัดก่อนเขียน (ซ้ำ): Fabrizio Romano just confirmed Trent Alexander-Arnold's Real → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.038, 0.985, 0.169], 'main_face_x': [0.798, 0.99], 'head_cut': False, 'collage': False, 'people_x': [0.068, 0.99], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 7}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.9], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 4}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.97], 'face_bottom': 0.72, 'bottom_clear': False, 'score': 3}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.033, 0.984, 0.119], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.133, 0.395], 'face_bottom': 0, 'bottom_clear': True, 'score': 2}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.891, 0.038, 0.98, 0.984], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.021, 0.884], 'face_bottom': 0.902, 'bottom_clear': True, 'score': 4}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.957, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold's January stance revealed as Real Mad
+  ฝากระบบ X หาภาพแทน: When will Man Utd’s JJ Gabriel move to Real Madrid? How much
+  ฝากระบบ X หาภาพแทน: Forward Endrick Wants Move to AC Milan Despite Mourinho's Op
+  ฝากระบบ X หาภาพแทน: Spanish lifeline for Real Madrid star as Mourinho holds the 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.95], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) El Madrid ya tiene otro objetivo en el radar para 
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: El Madrid ya tiene otro objetivo en el radar para 2027
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.67, 0.91], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.98], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 9}) Transfer rumors, news: Real Madrid want Haaland, O
+  ฝากระบบ X หาภาพแทน: Transfer rumors, news: Real Madrid want Haaland, Olise if Vi
+  ฝากระบบ X หาภาพแทน: Real Madrid under Mourinho: 21 wins but still trailing Barce
+  ฝากระบบ X หาภาพแทน: Despite failing to keep pace with Barcelona, Mourinho tames 
+  ฝากระบบ X หาภาพแทน: Real Madrid set to make Manchester United wonderkid JJ Gabri
+  ฝากระบบ X หาภาพแทน: Could Haaland leave Man City for Real Madrid in 2027?
+  ฝากระบบ X หาภาพแทน: New challenge awaits Mourinho's golden signing in 2027
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.51, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.32, 0.78], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Arsenal warned Vinicius Jr transfer risks ‘upsetti
+  ฝากระบบ X หาภาพแทน: Arsenal warned Vinicius Jr transfer risks ‘upsetting the bal
+  ฝากระบบ X หาภาพแทน: Asencio: “Endrick? If Mourinho wants you to stay, I’d listen
+  ฝากระบบ X หาภาพแทน: Will he win Mourinho's trust? Injury stalls Real Madrid star
+  ฝากระบบ X หาภาพแทน: Transfer rumor: José Gayà from Valencia CF to Real Madrid
+ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 3 (สำรอง 1)
 
-[1] ไทยโพสต์: ‘โรม’ จับอาการ ‘ทั่นผู้นำ’ บอกหน้าชื่นอกตรม ระบอบสีน้ำเงินไม่เป็นดั่งใจ
+[1] Bernabéu Digital: Confirman que el vestuario del Real Madrid está convencido de que este año es de Champions
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
   ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1980049232961894
-  ✓ โพสต์แล้ว id=533904023765526_1035347696310335
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
 
-[2] ไทยโพสต์: เดินเครื่อง! ศาลฎีกาฯนัดอ่านคำสั่งรับคำร้องคดีฮั้วสว.- สั่ง 25 สว.หยุดปฏิบัติหน้าที่
-  ตั้งเวลาโพสต์ 19:35
-  ✓ ลงสตอรี่แล้ว id=1236784445452539
-  ✓ โพสต์แล้ว id=1035348386310266
-Gemini waiting: 79 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=33, gemini-3.5-flash-lite 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=14
+[2] Bernabéu Digital: Rodrygo sabe que tendrá seis meses para ganarse su continuidad en el Real Madrid
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (duplicate)
+
+[3] Bernabéu Digital: Asencio explica por qué Endrick debe escuchar a Mourinho antes de marcharse
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✗ โพสต์ไม่สำเร็จ: Windista text fit check failed; shorten the headline or try another photo
+
+[4] The Real Champs: Rodrygo's Real Madrid return could be a problem for Vinicius Junior
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1977961406907484
+  ✓ โพสต์แล้ว id=498481313357999_122214510524769030
+Gemini waiting: 193 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=48, gemini-3.5-flash-lite 503=7, gemini-flash-latest 503=2, gemini-flash-latest network=2, gemini-flash-lite-latest 200=15, gemini-flash-lite-latest 503=2

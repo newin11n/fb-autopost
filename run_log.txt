@@ -1,32 +1,41 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
+บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 3 unchanged sources skipped
-  AI score cache: 41/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 40/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Eden Hazard is completely wrong about Cristiano Ronaldo
+  Editorial reject cache: 2 unchanged sources skipped
+  AI score cache: 18/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
   8/10 Cuatro madridistas optan a los Globe Soccer Awards de Dubái
-  8/10 Vinicius y Militão no paran en vacaciones: entrenan juntos en Brasil p
   8/10 El vestuario del Real Madrid respira con Mourinho tras una etapa compl
   8/10 Asencio defiende a Vinicius: "No tiene nada que demostrar y volverá a 
-  ตัดก่อนเขียน (ซ้ำ): Cuatro madridistas optan a los Globe Soccer Awards de Dubái → ⚪️ เรอัล มาดริด ขนทัพเข้าชิงรางวัลใหญ่ระดับโลกเพีย
-  ตัดก่อนเขียน (ซ้ำ): El vestuario del Real Madrid respira con Mourinho tras una e → ⚪️ สถานการณ์ในลีกตอนนี้แย่กว่าปีที่แล้ว แต่ห้องแต่
-  ตัดก่อนเขียน (ซ้ำ): How Mourinho has changed Real Madrid's atmosphere despite a  → ⚪️ สถานการณ์ในลีกตอนนี้แย่กว่าปีที่แล้ว แต่ห้องแต่
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid face a bigger Barcelona gap but enjoy greater dr → ⚪️ สถานการณ์ในลีกตอนนี้แย่กว่าปีที่แล้ว แต่ห้องแต่
-  ตัดก่อนเขียน (ซ้ำ): TEAMtalk: Contactos de intermediarios con el Arsenal por Vin → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
+  8/10 Mourinho le da al Real Madrid lo que necesita: autoridad y respeto
+  8/10 Asencio se sincera tras su recaída
+  ตัดก่อนเขียน (ซ้ำ): Asencio se sincera tras su recaída → ⚪️ ลีลล์ อยากได้ ราอูล อาเซนซิโอ แต่ เรอัล มาดริด 
   คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
-ข่าวใหม่ 34 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 1 (สำรอง 3)
+  ฝากระบบ X หาภาพแทน: Florentino Perez sets Real Madrid priorities for 2027
+  ข้ามภาพ (หัวขาด/ไม่เห็นหน้าคนหลัก: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [387, 505], 'head_cut': False, 'collage': False, 'people_x': [38, 742], 'face_bottom': 286, 'bottom_clear': True, 'score': 9}) Endrick aprieta para dejar el Real Madrid en enero
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: Real Madrid alarmed by three possible transfer moves, Barcel
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 1 (สำรอง 2)
 
-[1] Bernabéu Digital: Vinicius y Militão no paran en vacaciones: entrenan juntos en Brasil para volver a tope
-  ✓ ลงสตอรี่แล้ว id=2027697191969011
-  ✓ โพสต์แล้ว id=498481313357999_122214548972769030
-Gemini waiting: 6 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=7, gemini-flash-latest 200=1
+[1] Bernabéu Digital: Asencio defiende a Vinicius: "No tiene nada que demostrar y volverá a su mejor versión"
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-flash-latest 429: daily reset; no repeated request during wait
+  ข้าม: editorial recovery gate (duplicate)
+
+[2] Bernabéu Digital: Mourinho le da al Real Madrid lo que necesita: autoridad y respeto
+  ข้าม: editorial recovery gate (duplicate)
+
+[3] talkSPORT: Endrick drops January transfer hint amid Arsenal interest in Real Madrid star
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ข้าม: editorial recovery gate (stale)
+
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+Gemini waiting: 33 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=14, gemini-flash-latest 429=1

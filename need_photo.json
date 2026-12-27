@@ -1,16 +1,6 @@
 [
  {
   "page": "tao",
-  "story": "CBMiVkFVX3lxTE1nLW1meTY5Q3dEYjBDUW9GamhXeDRzSEtmVk5GazJmQ1FHSklCeTNIQmlaQUtLMEJnb0tuYWNpSjhMSnJjQUc3ck1FblQyY0ZBN3lNNmZ3",
-  "score": 9,
-  "title": "รวบตึงชะตาบาป 2 นักบุญ \"บุ๋ม ปนัดดา\" ยักยอก \"กัน จอมพลัง\" ฟอกเงิน จุดจบ คือ \"คุก\"",
-  "source": "www.topnews.co.th",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nLW1meTY5Q3dEYjBDUW9GamhXeDRzSEtmVk5GazJmQ1FHSklCeTNIQmlaQUtLMEJnb0tuYWNpSjhMSnJjQUc3ck1FblQyY0ZBN3lNNmZ3?oc=5",
-  "others": [],
-  "ts": "2026-12-26 23:21"
- },
- {
-  "page": "tao",
   "story": "CBMiXEFVX3lxTE95Y1Fxdzg4WkZrb005M1hldjVNUXB4YmtTUjU0R0EzWlFGNmVMTENFclpNVmJPbEJfTXlsS0ZkdG5TQjBqYkZiQUEwZlpBOGhsZUNzNTlnTXF6ZTFz",
   "score": 9,
   "title": "การเมืองไทย 2570 ปีแห่งบททดสอบอำนาจรัฐบาลอนุทิน",
@@ -398,5 +388,15 @@
   "link": "https://www.matichon.co.th/local/quality-life/news_6028193",
   "others": [],
   "ts": "2026-12-27 08:19"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.thaipost.net/?p=1136241",
+  "score": 8,
+  "title": "หนาวเย็นต่อเนื่อง ‘เหนือ-กลาง-อีสาน’ อุณหภูมิลดลง 1-3 องศาฯ ‘กทม.’ ต่ำสุด 19 องศาฯ",
+  "source": "ไทยโพสต์",
+  "link": "https://www.thaipost.net/hi-light/1136241/",
+  "others": [],
+  "ts": "2026-12-27 09:19"
  }
 ]

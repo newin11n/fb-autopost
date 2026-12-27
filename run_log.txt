@@ -1,109 +1,96 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 15/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 17/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
-  10/10 ชาวบ้านผวา! ผงะกองขยะพิษฉุนแสบจมูก 7 ตัน โผล่ทิ้งชายป่าอุทยานแห่งชาติท
-  9/10 โรมชี้ อนุทิน ‘หน้าชื่น อกตรม’ สถานการณ์ระบอบสีน้ำเงินไม่เป็นไปตามที่ต
-  9/10 นายกฯ ถึงกุ้ยหลิน เครื่องร้อนคุยผู้นำเมียนมาแก้มลพิษข้ามแดน
-  9/10 โรม ชี้ อนุทิน หน้าชื่นอกตรม ระบอบสีน้ำเงินไม่แกร่งเหมือนเดิม จับตาปีใ
-  9/10 ‘สกลธี’ ย้ำแก้พ.ร.บ.บัตรทอง ไม่ลดสิทธิประชาชน จี้รื้อโครงสร้างหวั่นระบ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ ถึงกุ้ยหลิน เครื่องร้อนคุยผู้นำเมียนมาแก้มลพิษข้ามแดน → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): คนแห่ขึ้นรถไฟกลับบ้านปีใหม่ 9.1 หมื่นคน สายใต้ครองแชมป์เดินท → 🚆 เริ่มวันนี้ รฟท. เพิ่มรถไฟพิเศษ 40 เที่ยว รับการ
-  ตัดก่อนเขียน (ซ้ำ): รฟท. เผยยอดผู้โดยสาร นั่งรถไฟกลับบ้านปีใหม่ กว่า 9.1 หมื่นคน → 🚆 เริ่มวันนี้ รฟท. เพิ่มรถไฟพิเศษ 40 เที่ยว รับการ
-  ตัดก่อนเขียน (ซ้ำ): รฟท.เผย 26 ธ.ค. คนแห่ขึ้นรถไฟ 9.1 หมื่นคน สายใต้ครองแชมป์เที → 🚆 เริ่มวันนี้ รฟท. เพิ่มรถไฟพิเศษ 40 เที่ยว รับการ
-  ตัดก่อนเขียน (ซ้ำ): คนแห่กลับอีสาน มอเตอร์เวย์ M6 รับรถ 5.3 หมื่นคัน แซงถนนมิตรภ → 🚨 มอเตอร์เวย์ M6 ขาออกแซงถนนมิตรภาพครั้งแรก แบ่งเบ
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.73, 0.978, 0.939], 'main_face_x': [0.288, 0.36], 'head_cut': False, 'collage': False, 'people_x': [0.103, 0.785], 'face_bottom': 0.178, 'bottom_clear': True, 'score': 6}) ชาวบ้านผวา! ผงะกองขยะพิษฉุนแสบจมูก 7 ตัน โผล่ทิ้งช
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.05, 0.99, 0.18], 'main_face_x': [0.35, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.66], 'face_bottom': 0.69, 'bottom_clear': False, 'score': 6}) โรม ชี้ อนุทิน หน้าชื่นอกตรม ระบอบสีน้ำเงินไม่แกร่
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
-  ใช้ภาพจากข่าวเดียวกันของ THE STANDARD
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.046, 0.963, 0.183], 'main_face_x': [0.422, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.106, 0.85], 'face_bottom': 0.435, 'bottom_clear': True, 'score': 8}) ‘สกลธี’ ย้ำแก้พ.ร.บ.บัตรทอง ไม่ลดสิทธิประชาชน จี้ร
-  ฝากระบบ X หาภาพแทน: ‘สกลธี’ ย้ำแก้พ.ร.บ.บัตรทอง ไม่ลดสิทธิประชาชน จี้รื้อโครงสร้
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[0.825, 0.05, 0.99, 0.18]], 'main_face_x': [0.13, 0.42], 'head_cut': False, 'collage': True, 'people_x': [0.13, 0.49], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ศิริโชค เปิดปมบุหรี่หาย 28.51 ล้านมวน เขตปลอดอากรส
-  ฝากระบบ X หาภาพแทน: ศิริโชค เปิดปมบุหรี่หาย 28.51 ล้านมวน เขตปลอดอากรสะเดา พบทิช
-  ฝากระบบ X หาภาพแทน: “ยศชนัน” เตรียมถกจีน-เมียนมา-ลาว แก้สารพิษข้ามแดน พร้อมเจรจา
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 8}) รวย ‘ไปไหน’ แล้วโว้ย ไม่ยี่หระ ‘อุดร-โคราช’ สู้ทั้
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [803, 55, 984, 95], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) โคราชรถเริ่มแน่น ประชาชนทยอยกลับภูมิลำเนา ตร.ทางหล
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.72, 0.988, 0.119], 'main_face_x': [0.472, 0.601], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.999], 'face_bottom': 0.334, 'bottom_clear': True, 'score': 7}) ‘ธนกร’ มั่นใจภาคธุรกิจยังหนุน ‘อนุทิน’ นั่งนายกฯ ช
-  ฝากระบบ X หาภาพแทน: ‘ธนกร’ มั่นใจภาคธุรกิจยังหนุน ‘อนุทิน’ นั่งนายกฯ ชี้ผลโพลไม่
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 5 (สำรอง 0)
-
-[1] เดลินิวส์: ชาวบ้านผวา! ผงะกองขยะพิษฉุนแสบจมูก 7 ตัน โผล่ทิ้งชายป่าอุทยานแห่งชาติทับลาน
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1504254005154946
-  ✓ โพสต์แล้ว id=533904023765526_1035210432990728
-
-[2] THE STANDARD: โรมชี้ อนุทิน ‘หน้าชื่น อกตรม’ สถานการณ์ระบอบสีน้ำเงินไม่เป็นไปตามที่ต้องการ เชื่อประชาชนมีช่องทางสู้กลับการทุจริต
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest network: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[3] มติชน: โรม ชี้ อนุทิน หน้าชื่นอกตรม ระบอบสีน้ำเงินไม่แกร่งเหมือนเดิม จับตาปีใหม่เจออะไรอีก
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest network: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[4] ไทยโพสต์: รวย ‘ไปไหน’ แล้วโว้ย ไม่ยี่หระ ‘อุดร-โคราช’ สู้ทั้งชีวิตขวาง ‘ทุนจีน’ โกยโปแตชย่ำยีคนไทย
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest network: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[5] มติชน: โคราชรถเริ่มแน่น ประชาชนทยอยกลับภูมิลำเนา ตร.ทางหลวงเปิดช่องทางพิเศษ ถนนมิตรภาพ 9 กม.
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest network: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 32/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 6/10)
+  AI score cache: 52/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
+  8/10 Asencio explica por qué Endrick debe escuchar a Mourinho antes de marc
   8/10 Desvelan el plan del Real Madrid con JJ Gabriel: a las órdenes de José
   8/10 Jude Bellingham is set to extend at Real Madrid until 2033 with a Ball
-  6/10 El método Mourinho tiene seis claves: así ha cambiado al Madrid
-  6/10 El Madrid acierta con Militão: Javi Buil explica por qué su situación 
-  6/10 หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซูเปอร์สตาร์
-  ตัดก่อนเขียน (ซ้ำ): Jude Bellingham is set to extend at Real Madrid until 2033 w → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
-  ตัดก่อนเขียน (ซ้ำ): หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซู → ⚪️ มูรินโญ่ ไฟเขียวปล่อย วินิซิอุส และ เอ็นดริก พร
-  ตัดก่อนเขียน (ซ้ำ): สำนักข่าวไอเอ็นเอ็น : innnews. . หมดยุคแตะต้องไม่ได้ "มูรินโ → ⚪️ มูรินโญ่ ไฟเขียวปล่อย วินิซิอุส และ เอ็นดริก พร
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.35, 0.6], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) Desvelan el plan del Real Madrid con JJ Gabriel: a
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: ไม่ไปไหน!! เทรนท์ เมินย้ายทีมมกราคมนี้ ขอสู้ต่อกับ เรอัล มาด
-  ฝากระบบ X หาภาพแทน: Asencio defends Vinícius, backing Real Madrid teammate to bo
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold is set to reject a Premier League ret
-  ฝากระบบ X หาภาพแทน: เทรนท์เมินย้ายทีมมกราคม ขอสู้ต่อกับราชันชุดขาว
-  ฝากระบบ X หาภาพแทน: Jose Mourinho’s First Six Months Back at Real Madrid: The Sp
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+  7/10 Mourinho ya ha elegido a su lateral izquierdo para el Madrid
+  7/10 Aviso de Dumfries a Mourinho: "Juego menos en el Real Madrid de lo que
+  ตัดก่อนเขียน (ซ้ำ): Desvelan el plan del Real Madrid con JJ Gabriel: a las órden → ⚪️ แผนเด็ด เรอัล มาดริด กับ เจเจ กาเบรียล แนวรุกดา
+  ตัดก่อนเขียน (ซ้ำ): Will he win Mourinho's trust? Injury stalls Real Madrid star → ⚪️ ลีลล์ อยากได้ ราอูล อาเซนซิโอ แต่ เรอัล มาดริด 
+  ตัดก่อนเขียน (ซ้ำ): ไม่ไปไหน!! เทรนท์ เมินย้ายทีมมกราคมนี้ ขอสู้ต่อกับ เรอัล มาด → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  ตัดก่อนเขียน (ซ้ำ): Trent Alexander-Arnold is set to reject a Premier League ret → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  ตัดก่อนเขียน (ซ้ำ): เทรนท์เมินย้ายทีมมกราคม ขอสู้ต่อกับราชันชุดขาว → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.19, 0.81], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) Mourinho ya ha elegido a su lateral izquierdo para
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: Mourinho ya ha elegido a su lateral izquierdo para el Madrid
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.73, 0.82], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.9], 'face_bottom': 0.24, 'bottom_clear': True, 'score': 6}) Aviso de Dumfries a Mourinho: "Juego menos en el R
+  ใช้ภาพจากข่าวเดียวกันของ Managing Madrid
+  ฝากระบบ X หาภาพแทน: Against Mourinho's wishes, Real Madrid press ahead with thei
+  ฝากระบบ X หาภาพแทน: Raul Asencio sends message to Real Madrid fans over eight-po
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 3 (สำรอง 1)
 
-[1] Bernabéu Digital: El método Mourinho tiene seis claves: así ha cambiado al Madrid
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (foreign_text — พาดหัวเป็นภาษาต่างประเทศ (ภาษาสเปน)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-[2] Bernabéu Digital: El Madrid acierta con Militão: Javi Buil explica por qué su situación es positiva
-  ถอดชื่อไทยใหม่ 2 ชื่อ
+[1] Bernabéu Digital: Asencio explica por qué Endrick debe escuchar a Mourinho antes de marcharse
   ✗ โพสต์ไม่สำเร็จ: Windista text fit check failed; shorten the headline or try another photo
-Gemini waiting: 227 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=22, gemini-3.5-flash-lite 503=6, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=11, gemini-flash-lite-latest 503=4
+
+[2] Mundo Deportivo: Aviso de Dumfries a Mourinho: "Juego menos en el Real Madrid de lo que me gustaría"
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (text_wrong — คำว่า 'ส่งสสาร' ผิด ควรจะเป็น 'ส่งสาร') — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[3] Bernabéu Digital: El método Mourinho tiene seis claves: así ha cambiado al Madrid
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (foreign_text — พบเครื่องหมายวงเล็บเหลี่ยม [...] ในพาดหัว ซึ่งเข้าเงื่อนไข foreign_text) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[4] Bernabéu Digital: El Madrid acierta con Militão: Javi Buil explica por qué su situación es positiva
+  ✓ ลงสตอรี่แล้ว id=4358727660927319
+  ✓ โพสต์แล้ว id=498481313357999_122214490892769030
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 16/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 2/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
+  9/10 “สุชาติ” เปิด 8 ของขวัญปีใหม่ 2570 จาก ทส. “สร้างสุขคนไทย จากใจ ทส.” เ
+  9/10 เป๋าตัง แจ้งสิทธิแล้ว รถไฟฟ้า 17-45 บาท เริ่มใช้ 1 ม.ค.70 เผยยอดลงทะเบ
+  9/10 สุชาติ เปิด 8 ของขวัญปีใหม่ 2570 จาก ทส. ‘สร้างสุขคนไทย จากใจ ทส.’ เที
+  9/10 ทลายนอมินี ‘มังกรทอง วู’ รวบผัวเมียจีน-คนไทย ทำธุรกิจออนไลน์ ยอดขายพุ่
+  9/10 “รังสิมันต์” เย้ยรัฐบาลอนุทิน ขยันผลิตผลงานทุจริต จนไม่รู้ปีใหม่จะเจออ
+  ตัดก่อนเขียน (ซ้ำ): ทลายนอมินี ‘มังกรทอง วู’ รวบผัวเมียจีน-คนไทย ทำธุรกิจออนไลน์ → 🚨 ทลายนอมินี มังกรทอง วู มุกดาหาร รวบผัวเมียจีน-คน
+  ตัดก่อนเขียน (ซ้ำ): หยุดยาวปีใหม่ 2570 แห่ขึ้น M6 เกือบแสนคัน พบรถ EV เสีย-แบตหม → 🚨 มอเตอร์เวย์ M6 ขาออกแซงถนนมิตรภาพครั้งแรก แบ่งเบ
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.932, 0.144], 'main_face_x': [0.165, 0.245], 'head_cut': False, 'collage': False, 'people_x': [0.063, 0.732], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 7}) เป๋าตัง แจ้งสิทธิแล้ว รถไฟฟ้า 17-45 บาท เริ่มใช้ 1
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) เป๋าตัง แจ้งสิทธิแล้ว รถไฟฟ้า 17-45 บาท เริ่มใช้ 1
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
+  ฝากระบบ X หาภาพแทน: เป๋าตัง แจ้งสิทธิแล้ว รถไฟฟ้า 17-45 บาท เริ่มใช้ 1 ม.ค.70 เผ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.16, 0.41], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.51], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 6}) สุชาติ เปิด 8 ของขวัญปีใหม่ 2570 จาก ทส. ‘สร้างสุข
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.855, 0.05, 0.99, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) สุชาติ เปิด 8 ของขวัญปีใหม่ 2570 จาก ทส. ‘สร้างสุข
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.78, 0.02, 0.98, 0.16], 'main_face_x': [0.37, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.78], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) สุชาติ เปิด 8 ของขวัญปีใหม่ 2570 จาก ทส. ‘สร้างสุข
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.957, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.187, 0.985], 'face_bottom': 0.956, 'bottom_clear': False, 'score': 2}) สุชาติ เปิด 8 ของขวัญปีใหม่ 2570 จาก ทส. ‘สร้างสุข
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.035, 0.978, 0.096], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.169, 0.732], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 3}) สุชาติ เปิด 8 ของขวัญปีใหม่ 2570 จาก ทส. ‘สร้างสุข
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์
+  ฝากระบบ X หาภาพแทน: “รังสิมันต์” เย้ยรัฐบาลอนุทิน ขยันผลิตผลงานทุจริต จนไม่รู้ปี
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 6}) ปีใหม่คึกคัก! เดินทาง “รถไฟ-รถไฟฟ้า” วันแรกทะลุ 1.
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.985, 0.147], 'main_face_x': [0.165, 0.415], 'head_cut': False, 'collage': True, 'people_x': [0.016, 0.957], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) “ชนินทร์” ตั้งปมคำวินิจฉัยประธานศาลอุทธรณ์ เปิดทาง
+  ฝากระบบ X หาภาพแทน: “ชนินทร์” ตั้งปมคำวินิจฉัยประธานศาลอุทธรณ์ เปิดทาง ปชช.ฟ้องอ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+
+[1] ไทยโพสต์: “สุชาติ” เปิด 8 ของขวัญปีใหม่ 2570 จาก ทส. “สร้างสุขคนไทย จากใจ ทส.” เที่ยวธรรมชาติฟรี พักรถทั่วไทย แจกกล้าไม้ ลดฝุ่น PM2.5 เติมความสุขรับปีใหม่
+  ✓ ลงสตอรี่แล้ว id=1125866463816841
+  ✓ โพสต์แล้ว id=533904023765526_1035253496319755
+
+[2] ข่าวสด: สุชาติ เปิด 8 ของขวัญปีใหม่ 2570 จาก ทส. ‘สร้างสุขคนไทย จากใจ ทส.’ เที่ยวธรรมชาติฟรี พักรถทั่วไทย
+  ตั้งเวลาโพสต์ 17:34
+  ✓ ลงสตอรี่แล้ว id=2421731638585733
+  ✓ โพสต์แล้ว id=1035253809653057
+
+[3] เดลินิวส์: ปีใหม่คึกคัก! เดินทาง “รถไฟ-รถไฟฟ้า” วันแรกทะลุ 1.2 ล้านคน สูงกว่าที่คาด 4%
+  ตั้งเวลาโพสต์ 17:56
+  ✓ ลงสตอรี่แล้ว id=1200904059138140
+  ✓ โพสต์แล้ว id=1035254382986333
+Gemini waiting: 86 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=51, gemini-flash-latest network=1

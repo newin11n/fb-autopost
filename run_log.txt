@@ -1,67 +1,77 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 59/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 9/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Jose Mourinho's six 'commandments' for Real Madrid players before 2027
-  8/10 El Madrid se asegura a una de sus grandes estrellas: ya tiene decidida
-  8/10 Jude Bellingham is set to extend at Real Madrid until 2033 with a Ball
-  7/10 Confirman que el vestuario del Real Madrid está convencido de que este
-  7/10 Mourinho demands six key changes from Real Madrid players for second h
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
-  ฝากระบบ X หาภาพแทน: Jose Mourinho's six 'commandments' for Real Madrid players b
-ข่าวใหม่ 6 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Bernabéu Digital: Confirman que el vestuario del Real Madrid está convencido de que este año es de Champions
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 1/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~9 โพสต์ → รอบนี้โพสต์ 8
-  AI score cache: 32/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 14/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ราคาน้ำมันวันนี้ 27 ธันวาคม 2569 อัปเดตล่าสุด น้ำมัน "เบนซิน-ดีเซล" ลิ
-  9/10 ส่องคดีร้อนพลิกเกมการเมือง
-  9/10 ศาลฎีกานัดชี้รับคดีฮั้ว 77 ราย 28 ธ.ค.69 ลุ้น 26 สว.หยุดปฏิบัติหน้าที่
-  9/10 ขยะพิษจากปราจีนถึงเพชรบุรี
-  9/10 "สาธิต" นำทีมปชป. ยื่นฟ้อง "นายกฯ-เนวิน" | THE ROOM 44 CHANNEL
-  ตัดก่อนเขียน (ซ้ำ): ศาลฎีกานัดชี้รับคดีฮั้ว 77 ราย 28 ธ.ค.69 ลุ้น 26 สว.หยุดปฏิบ → กกต. ส่งสำนวนคดีฮั้ว สว. 77 รายถึงศาลแล้ว จับตา 28
-  ตัดก่อนเขียน (ซ้ำ): กรมอุตุฯ ออกประกาศ ฉ.7 อากาศหนาวเย็นบริเวณตอนบน ‘อ่าวไทย’ คล → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  ตัดก่อนเขียน (ซ้ำ): เตือนฉบับที่ 7 อากาศหนาวเย็นถึง 29 ธ.ค. ยอดดอยต่ำสุด 2 องศาฯ → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 9
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 5/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 23/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ทอ. ลุยเอาผิดพรบ.คอมพ์-คุ้มครองความลับ พร้อมยื่นสอบจริยธรรม ส.ส.แฉขบวน
+  9/10 เร่งฟื้นฟู! รองเลขาธิการกพฐ.ลงพื้นที่รร.บ้านแม่จัน เหตุเพลิงไหม้ติดตาม
+  9/10 นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทวิภาคี ‘จีน-เมียนมา’ 
+  9/10 ทอ. แจ้งความ สส.พรรคส้ม ผิด พ.ร.บ.คอมฯ - ความลับราชการ
+  9/10 ด่วน! สนธิแฉ DSI พบโพยส่วยโรงงานปราจีนฯ แค่แห่งเดียว จ่ายตำรวจระดับนาย
+  ตัดก่อนเขียน (ซ้ำ): ทอ. ลุยเอาผิดพรบ.คอมพ์-คุ้มครองความลับ พร้อมยื่นสอบจริยธรรม  → ✈️ กองทัพอากาศเดินหน้าเอาผิด สส. หลังโพสต์ข้อความก
+  ตัดก่อนเขียน (ซ้ำ): ทอ. แจ้งความ สส.พรรคส้ม ผิด พ.ร.บ.คอมฯ - ความลับราชการ → ✈️ กองทัพอากาศเดินหน้าเอาผิด สส. หลังโพสต์ข้อความก
+  ตัดก่อนเขียน (ซ้ำ): เอาแล้ว! กองทัพอากาศ เดินหน้าฟ้องอาญา-ยื่นสอบจริยธรรม สส. ปม → ✈️ กองทัพอากาศเดินหน้าเอาผิด สส. หลังโพสต์ข้อความก
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.05, 0.09, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ราคาน้ำมันวันนี้ 27 ธันวาคม 2569 อัปเดตล่าสุด น้ำม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.9, 0.05, 0.99, 0.2], 'main_face_x': [0.47, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': False, 'score': 6}) เร่งฟื้นฟู! รองเลขาธิการกพฐ.ลงพื้นที่รร.บ้านแม่จัน
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.07, 0.98, 0.2], 'main_face_x': [0.18, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.96], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) ส่องคดีร้อนพลิกเกมการเมือง
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: ส่องคดีร้อนพลิกเกมการเมือง
-  ฝากระบบ X หาภาพแทน: "สาธิต" นำทีมปชป. ยื่นฟ้อง "นายกฯ-เนวิน" | THE ROOM 44 CHANN
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.913, 0.057, 0.975, 0.168], 'main_face_x': [0.413, 0.509], 'head_cut': False, 'collage': False, 'people_x': [0.301, 0.935], 'face_bottom': 0.334, 'bottom_clear': True, 'score': 7}) ลงพื้นที่ไม่ทิ้งใครไว้ข้างหลัง! รองเลขาธิการกพฐ. ล
-  ฝากระบบ X หาภาพแทน: ลงพื้นที่ไม่ทิ้งใครไว้ข้างหลัง! รองเลขาธิการกพฐ. ลุยรร.ผาขวา
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.95], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 6}) ‘นิด้าโพล’ สะท้อนปี’69 คนไทยเหนื่อยหน่ายกับ ‘ปัญหา
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.93, 0.28, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.91], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ‘นิด้าโพล’ สะท้อนปี’69 คนไทยเหนื่อยหน่ายกับ ‘ปัญหา
-  ฝากระบบ X หาภาพแทน: ‘นิด้าโพล’ สะท้อนปี’69 คนไทยเหนื่อยหน่ายกับ ‘ปัญหาศก.’ มากสุ
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.957, 0.104], 'main_face_x': [0.435, 0.758], 'head_cut': False, 'collage': False, 'people_x': [0.392, 0.796], 'face_bottom': 0.654, 'bottom_clear': False, 'score': 7}) นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทว
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.993, 0.165], 'main_face_x': [0.344, 0.927], 'head_cut': False, 'collage': False, 'people_x': [0.344, 0.927], 'face_bottom': 0.74, 'bottom_clear': True, 'score': 8}) นายกฯ ถกโขง-ล้านช้าง ชูแก้มลพิษข้ามพรมแดน ลุ้นผลทว
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.855, 0.046, 0.963, 0.144], 'main_face_x': [0.518, 0.679], 'head_cut': False, 'collage': False, 'people_x': [0.392, 0.796], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 7}) อนุทิน แจงผ่านจอ สยบข่าวเปิดด่านไทย-กัมพูชา ถกฮุนม
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.95], 'face_bottom': 0.22, 'bottom_clear': True, 'score': 6}) ‘เรวดี‘ สงสัยปม ‘ส.กรีฑาฯ‘ ติดเงิน ‘โค้ชจี’ เป็นเก
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 1.0], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 7}) ‘เพ็งสุข’ บ้านใหญ่สีส้ม? จาก 3 คน 2 เก้าอี้ ถึงวัน
+  ฝากระบบ X หาภาพแทน: ‘เพ็งสุข’ บ้านใหญ่สีส้ม? จาก 3 คน 2 เก้าอี้ ถึงวันตัดญาติ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.046, 0.985, 0.183], 'main_face_x': [0.222, 0.377], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.916], 'face_bottom': 0.287, 'bottom_clear': True, 'score': 6}) สว.ออกไอเดียแก้ปัญหาเด็กเกิดน้อย ใครอายุเกิน 25 ปี
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.89, 0.05, 0.98, 0.96], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.99], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) โพลชี้คนไทยปี 2569 เหนื่อยหน่ายกับปัญหา “เศรษฐกิจ”
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.95, 0.95, 0.99, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.04, 0.96], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) โพลชี้คนไทยปี 2569 เหนื่อยหน่ายกับปัญหา “เศรษฐกิจ”
+  ฝากระบบ X หาภาพแทน: โพลชี้คนไทยปี 2569 เหนื่อยหน่ายกับปัญหา “เศรษฐกิจ” สูงสุด รอ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.73, 0.985, 0.982], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.468, 0.835], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) ลมหนาวกลับแล้ว กรมอุตุฯ เตือน อุณหภูมิฮวบ 3 องศา ส
+Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.06], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.02, 0.98], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) ลมหนาวกลับแล้ว กรมอุตุฯ เตือน อุณหภูมิฮวบ 3 องศา ส
+  ฝากระบบ X หาภาพแทน: ลมหนาวกลับแล้ว กรมอุตุฯ เตือน อุณหภูมิฮวบ 3 องศา ส่วนภาคใต้ฝ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 5 (สำรอง 0)
 
-[1] ไทยรัฐ: ราคาน้ำมันวันนี้ 27 ธันวาคม 2569 อัปเดตล่าสุด น้ำมัน "เบนซิน-ดีเซล" ลิตรละกี่บาท
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+[1] เดลินิวส์: เร่งฟื้นฟู! รองเลขาธิการกพฐ.ลงพื้นที่รร.บ้านแม่จัน เหตุเพลิงไหม้ติดตามช่วยเหลือเต็มกำลัง มุ่งคืนพื้นที่ปลอดภัย
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1902273307452452
+  ✓ โพสต์แล้ว id=533904023765526_1034878543023917
+
+[2] เดลินิวส์: รัฐบาล คุมเข้มเมาแล้วขับรับปีใหม่ 70 สั่งตรวจแอลกอฮอล์ทั่วประเทศ 29 ธ.ค.69-4 ม.ค.70 รู้ผลภายใน 24 ชม.
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AtfHiaer6pN2rfXbe_wcDO)
+  ตั้งเวลาโพสต์ 08:30
+  ✓ ลงสตอรี่แล้ว id=2630255987466981
+  ✓ โพสต์แล้ว id=533904023765526_1034879186357186
+
+[3] ไทยโพสต์: สวนดุสิตโพล ชี้ดัชนีการเมืองไทย ธ.ค.69 ยังลดลง ‘ยศชนัน-ไอซ์’ นักการเมืองบทบาทโดดเด่น
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=42003823625871492
-  ✓ โพสต์แล้ว id=533904023765526_1034843566360748
-Gemini waiting: 20 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=19, gemini-3.5-flash-lite 503=1, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=2
+Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-flash-lite-latest 429: daily reset; no repeated request during wait
+Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-3.5-flash-lite 429: daily reset; no repeated request during wait
+  ข้าม: editorial recovery gate (gate unavailable)
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 1/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest network: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 1/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Jose Mourinho's six 'commandments' for Real Madrid players before 2027
+  0/10 How good was Sergio Ramos from set pieces?
+  0/10 'We need to have the ambition to do it': Mikel Arteta issues plea to A
+  0/10 Cucurella acaba con el baile
+  0/10 Vinculan la venta de Vinicius con el fichaje de Haaland por el Real Ma
+  (คัดข่าวซ้ำก่อนเขียนไม่ได้ ไปตรวจก่อนโพสต์แทน: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest network: )
+ข่าวใหม่ 1 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 70 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=24, gemini-3.5-flash-lite 429=2, gemini-3.5-flash-lite 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=3, gemini-flash-lite-latest 429=1

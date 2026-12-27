@@ -534,13 +534,35 @@ def card_qc(card_bytes, page_cfg, headline=""):
 PHOTO_AI_CALLS = 0   # นับจำนวนครั้งที่ให้ AI ตรวจภาพ (คุมโควตา Gemini ฟรีให้พอทั้งวัน)
 
 
+def match_photo_focus(item, page_cfg):
+    """Match coverage should depict both teams, or the page's focal club."""
+    title = (item.get("title") or "").lower()
+    match_context = re.search(r"\b(?:vs\.?|versus|match|fixture|derby|partido|derbi|empate|draw|defeat|victory|won|win|defeated)\b|\d+\s*[-–:]\s*\d+|ก่อนเกม|หลังเกม|ผลการแข่งขัน|ชนะ|เสมอ|แพ้|พบ", title)
+    if not match_context:
+        return ""
+    if page_cfg.get("card_style") == "windista_x":
+        return "เรอัล มาดริด"
+    if page_cfg.get("card_style") == "thai_news":
+        aliases = (
+            ("ลิเวอร์พูล", r"liverpool|ลิเวอร์พูล|หงส์แดง|หงส์"),
+            ("แมนเชสเตอร์ ยูไนเต็ด", r"manchester united|man utd|แมนเชสเตอร์ ยูไนเต็ด|แมนยู|ปีศาจแดง"),
+            ("อาร์เซนอล", r"arsenal|อาร์เซนอล|ปืนใหญ่"),
+            ("เรอัล มาดริด", r"real madrid|เรอัล มาดริด|ราชันชุดขาว"),
+            ("บาร์เซโลนา", r"barcelona|บาร์เซโลนา|บาร์ซ่า|เจ้าบุญทุ่ม"),
+            ("แมนเชสเตอร์ ซิตี้", r"manchester city|man city|แมนเชสเตอร์ ซิตี้|แมนซิตี้|เรือใบสีฟ้า"),
+        )
+        return ", ".join(team for team, pattern in aliases if re.search(pattern, title))
+    return ""
+
+
 def photo_looks_good(im, item, page_cfg):
     """ให้ AI ดูภาพก่อนใช้: ต้องเป็นภาพถ่ายจริง คมชัด สวย ไม่มีตัวหนังสือ/กราฟิก/ลายน้ำของสำนักอื่นทับ
     ถ้า AI ใช้ไม่ได้ ให้ผ่าน (ไม่ให้ระบบหยุดโพสต์)"""
     global _CFG, PHOTO_AI_CALLS
     PHOTO_AI_CALLS += 1
+    match_focus = match_photo_focus(item, page_cfg)
     if not os.environ.get("GEMINI_API_KEY"):
-        return True
+        return not bool(match_focus)  # do not pass unchecked match photos
     _CFG = _CFG or load_config()
     item.pop("_subj", None)
     small = im.copy()
@@ -566,6 +588,12 @@ def photo_looks_good(im, item, page_cfg):
  "bottom_clear": true ถ้าช่วง 40% ล่างของภาพ (ที่จะวางพาดหัวทับ) ไม่มีใบหน้าคน และไม่ใช่จุดสำคัญของภาพ
    (เช่น ท่าทางยิงประตู ฉลองประตู มือที่กำลังชี้/ชูถ้วย สีหน้า) — ถ้ามีแค่ลำตัว ขา พื้นสนาม ฉากหลัง โต๊ะ ถือว่า true,
  "score": 1-10 ความสวยและคมชัดของภาพ และความเหมาะกับการเป็นภาพข่าวที่มีพาดหัว (เบลอ แตก มืด ภาพเล็กต่อกันหลายรูป ซูมไกลจนเห็นคนเล็กนิดเดียว = ต่ำ)}"""
+    if match_focus:
+        prompt += ("\nกฎภาพข่าวคู่ฟุตบอล: ถ้าเป็นข่าวการแข่งขันจริงของ " + match_focus +
+                   " เลือกภาพเหตุการณ์เกมเดียวกันที่เห็นนักเตะทั้งสองทีมก่อน หรือภาพนักเตะทีมที่เพจเน้น (" + match_focus +
+                   ") ชัดเจนเป็นหลัก. หากเห็นเฉพาะนักเตะคู่แข่งที่ไม่ได้เป็นทีมเป้าหมาย ให้ไม่ผ่าน. "
+                   "ถ้าระบุทีม/เหตุการณ์ไม่ได้ให้ไม่ผ่าน อย่าเดาจากสีเสื้ออย่างเดียว. ถ้าเป็นข่าวบุคคลที่ไม่ใช่ผล/การแข่งขัน ให้ตรวจความเกี่ยวข้องตามปกติ. "
+                   'เพิ่มฟิลด์ boolean ใน JSON: "match_team_focus_ok" (true = ผ่านกฎนี้, false = ไม่ผ่าน).')
     models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
     photo_key = qg.key("photo-v1", models, prompt, im.size, qg.hashlib.sha256(im.tobytes()).hexdigest())
     if qg.get(photo_key) is not None:
@@ -573,7 +601,8 @@ def photo_looks_good(im, item, page_cfg):
     for model in model_rounds(models):
         try:
             v = vision_json(model, buf, prompt, photo_key,
-                ["relevant", "photo", "text_overlay", "text_bottom", "watermark", "head_cut", "collage", "bottom_clear"])
+                ["relevant", "photo", "text_overlay", "text_bottom", "watermark", "head_cut", "collage", "bottom_clear"]
+                + (["match_team_focus_ok"] if match_focus else []))
             wm = bool(v.get("watermark", False))
             item["_wm"] = wm
             try:
@@ -638,6 +667,9 @@ def photo_looks_good(im, item, page_cfg):
                   and not v.get("text_overlay", False) and int(v.get("score") or 10) >= 6
                   and (v.get("bottom_clear", True) or fbot <= 0.55) and fbot <= face_lim)
             if wm and page_cfg.get("photo_watermark") == "never":
+                ok = False
+            if match_focus and v.get("match_team_focus_ok") is not True:
+                print("  ข้ามภาพคู่ฟุตบอล: ไม่เห็นทีมเป้าหมายหรือยืนยันภาพไม่ได้")
                 ok = False
             if not ok:
                 why = ("ภาพไม่ตรงกับข่าว" if not v.get("relevant", True)

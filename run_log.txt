@@ -1,135 +1,86 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 13/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Editorial reject cache: 2 unchanged sources skipped
+  AI score cache: 31/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 29/60 ข่าว (เกณฑ์ 6/10)
+  9/10 หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซูเปอร์สตาร์
+  9/10 Mourinho demands six key changes from Real Madrid players for second h
+  9/10 Jude Bellingham is set to extend at Real Madrid until 2033 with a Ball
+  8/10 Rodrygo no se toma un respiro: trabaja sin descanso para preparar su r
+  8/10 José Mourinho's demands for Kylian Mbappé, Jude Bellingham and Viníciu
+  ตัดก่อนเขียน (ซ้ำ): Mourinho demands six key changes from Real Madrid players fo → ⚪️ มูรินโญ่ เผย 6 กฎเหล็กเปลี่ยน เรอัล มาดริด แกร่
+  ตัดก่อนเขียน (ซ้ำ): Jude Bellingham is set to extend at Real Madrid until 2033 w → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
+  ตัดก่อนเขียน (ซ้ำ): ไม่ไปไหน!! เทรนท์ เมินย้ายทีมมกราคมนี้ ขอสู้ต่อกับ เรอัล มาด → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  ตัดก่อนเขียน (ซ้ำ): Trent Alexander-Arnold is set to reject a Premier League ret → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid under Mourinho: 21 wins but still trailing Barce → ⚪️ สถานการณ์ในลีกตอนนี้แย่กว่าปีที่แล้ว แต่ห้องแต่
+  ตัดก่อนเขียน (ซ้ำ): Despite failing to keep pace with Barcelona, Mourinho tames  → ⚪️ สถานการณ์ในลีกตอนนี้แย่กว่าปีที่แล้ว แต่ห้องแต่
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid set to make Manchester United wonderkid JJ Gabri → ⚪️ เรอัล มาดริด ยอมจ่ายเงินมากกว่า 1 ล้านยูโรเพื่อ
+  ตัดก่อนเขียน (ซ้ำ): Could Haaland leave Man City for Real Madrid in 2027? → 🔥 ฟลอเรนติโน่ วางแผนสะเทือนวงการ ขาย วินิซิอุส เพื
+  ตัดก่อนเขียน (ซ้ำ): Arsenal warned Vinicius Jr transfer risks ‘upsetting the bal → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
+  ตัดก่อนเขียน (ซ้ำ): Will he win Mourinho's trust? Injury stalls Real Madrid star → ⚪️ ลีลล์ อยากได้ ราอูล อาเซนซิโอ แต่ เรอัล มาดริด 
+  คัดข่าวซ้ำออกก่อนเขียน 14 ข่าว
+  ฝากระบบ X หาภาพแทน: หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซู
+  ฝากระบบ X หาภาพแทน: Asencio: Mourinho's request to stay cannot be igno… | Yalla 
+  ฝากระบบ X หาภาพแทน: Real Madrid injury roundup: Rodrygo's long-awaited return, H
+  ฝากระบบ X หาภาพแทน: Asensio says Endrick should stay at Real Madrid if Mourinho 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.95], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) El Madrid ya tiene otro objetivo en el radar para 
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] Bernabéu Digital: Asencio explica por qué Endrick debe escuchar a Mourinho antes de marcharse
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1131232706599175
+  ✓ โพสต์แล้ว id=498481313357999_122214514946769030
+
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 22/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
-  AI score cache: 20/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 23/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘ทักษิณ’ มั่นใจรัฐแก้ปมบัตรทองได้ ปัดข่าวลือเปลี่ยนเป็น ‘ระบอบสีน้ำเงิ
-  9/10 ‘ทักษิณ’ เขี่ย ‘บัตรทองสีน้ำเงิน’
-  9/10 นายกฯ ถก “มิน ออง ไลง์” แก้มลพิษข้ามแดน ปราบสแกมเมอร์-ยาเสพติด เมียนมา
-  9/10 วิจารณ์สนั่น หลัง สว.เสนอแก้ปัญหาวิกฤตประชากรไทยด้วยการขึ้นภาษีคนโสด
-  9/10 ‘นายกฯ’ หารือผู้นำเมียนมา เร่งแก้ปัญหาสารพิษปนเปื้อนแม่น้ำกก–สาย ด้าน 
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ ถก “มิน ออง ไลง์” แก้มลพิษข้ามแดน ปราบสแกมเมอร์-ยาเสพต → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): 26 ส.ว.ระทึก ศาลฎีกาถก 28 ธ.ค.นี้ รับฟ้องคดีฮั้ว ส.ว. 77 ราย → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): “อนุทิน” ถก เมียนมา แก้ปัญหามลพิษทางน้ำข้ามพรมแดน “อ.เชน” ส่ → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): "ทักษิณ" ร่วมเป็นเจ้าภาพสวดพระอภิธรรม "พล.อ.ชวลิต" ชี้ไม่น่า → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): เตือนอากาศหนาวเย็น ฉบับ 8 ภาคเหนือ อีสาน กลาง ใต้ตอนบน อุณหภ → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.09, 0.12], 'main_face_x': [0.18, 0.51], 'head_cut': False, 'collage': True, 'people_x': [0.18, 0.94], 'face_bottom': 0.47, 'bottom_clear': True, 'score': 8}) วิจารณ์สนั่น หลัง สว.เสนอแก้ปัญหาวิกฤตประชากรไทยด้
+บนเพจวันนี้มีแล้ว 25/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ข่าวคดีดัง (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B8%E0%B8%A1%20OR%20%E0%B8%A8%E0%B8%B2%E0%B8%A5%20OR%20%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%AA%E0%B9%84%E0%B8%AD%20OR%20%E0%B8%9F%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%20OR%20%E0%B8%97%E0%B8%B8%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 31/60 unchanged items
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.04, 0.06, 0.11, 0.19], 'main_face_x': [0.41, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.73], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 7}) ประวัติ “สว.เดชา นุตาลัย” ผู้เสนอสภาฯ เก็บ “ภาษีคน
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ‘พลพีร์’ รอหลักฐาน ดีเอสไอ ส่งศาลเพิกถอน ‘มูลนิธิกัน จอมพลัง
+คัดข่าวตามความน่าสนใจ: ผ่าน 19/60 ข่าว (เกณฑ์ 6/10)
+  9/10 โรม เอาด้วย มอบฉายาปี 69 ‘รัฐบาลลักชาติ’ จัดหนัก อนุทิน-ไชยชนก-รุทธพล
+  9/10 ‘โรม’ เอาบ้างตั้งฉายารัฐบาล ‘ลักชาติ’
+  9/10 นายกฯ ถก “มิน ออง ไลง์” แก้มลพิษข้ามแดน ปราบสแกมเมอร์-ยาเสพติด เมียนมา
+  9/10 อนุทินหารือผู้นำเมียนมา ตอบรับศึกษาผลกระทบจากเหมืองร่วมกับไทย ผนึกกำลั
+  9/10 26 ส.ว.ระทึก ศาลฎีกาถก 28 ธ.ค.นี้ รับฟ้องคดีฮั้ว ส.ว. 77 ราย หรือไม่ ล
+  ตัดก่อนเขียน (ซ้ำ): โรม เอาด้วย มอบฉายาปี 69 ‘รัฐบาลลักชาติ’ จัดหนัก อนุทิน-ไชยช → รังสิมันต์ โรม วิเคราะห์สถานการณ์การเมือง ชี้ อนุท
+  ตัดก่อนเขียน (ซ้ำ): ‘โรม’ เอาบ้างตั้งฉายารัฐบาล ‘ลักชาติ’ → รังสิมันต์ โรม วิเคราะห์สถานการณ์การเมือง ชี้ อนุท
+  ตัดก่อนเขียน (ซ้ำ): "อนุทิน" หารือทวิภาคี "ปธน.เมียนมา" เร่งแก้มลพิษข้ามแดน → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  ตัดก่อนเขียน (ซ้ำ): 'ทักษิณ' มั่นใจ รัฐบาล แก้ปมบัตรทองได้ ปัดข่าว 'บัตรทองระบอบ → 🏥 ทักษิณ ชินวัตร มั่นใจ รัฐบาลอนุทิน แก้ปม บัตรทอง
+  ตัดก่อนเขียน (ซ้ำ): “โรม” ตั้งฉายารัฐบาล “ลักชาติ” จัดหนัก 3 รัฐมนตรี “อนุทิน-ไช → รังสิมันต์ โรม วิเคราะห์สถานการณ์การเมือง ชี้ อนุท
+  ตัดก่อนเขียน (ซ้ำ): “ทักษิณ” ในฐานะผู้ริเริ่ม เชื่อรัฐบาลหาทางแก้ปัญหาบัตรทองได้ → 🏥 ทักษิณ ชินวัตร มั่นใจ รัฐบาลอนุทิน แก้ปม บัตรทอง
+  ตัดก่อนเขียน (ซ้ำ): ตร.ทางหลวง-ตร.จราจร ดูแลการเดินทาง เปิดช่องทางพิเศษ 2 จุด ระ → 🚨 ตำรวจระดมกำลังดูแลประชาชนเดินทางกลับช่วงปีใหม่ 2
+  คัดข่าวซ้ำออกก่อนเขียน 13 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.042, 0.985, 0.144], 'main_face_x': [0.345, 0.457], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.811, 'bottom_clear': False, 'score': 6}) อนุทิน แจงบินไประนองเมื่อเช้าจริง ไม่ใช่ภาพเก่า ก่
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.49], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) อนุทิน แจงบินไประนองเมื่อเช้าจริง ไม่ใช่ภาพเก่า ก่
-  (หาข่าวเดียวกันจากสำนักอื่นไม่ได้: Expecting ',' delimiter: line 1 column 297 (char 296))
-  ฝากระบบ X หาภาพแทน: อนุทิน แจงบินไประนองเมื่อเช้าจริง ไม่ใช่ภาพเก่า ก่อนกลับมาขึ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.13, 0.18], 'main_face_x': [0.64, 0.74], 'head_cut': False, 'collage': False, 'people_x': [0.37, 0.77], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ระดมกำลังตำรวจ ดูแลประชาชนช่วงปีใหม่ เปิดช่องทางพิ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.51, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 7}) สวน ‘มทภ.4’ ค้ามนุษย์แตกหน่อจากปี 58 เตือนฉุดเทียร
-  ฝากระบบ X หาภาพแทน: สวน ‘มทภ.4’ ค้ามนุษย์แตกหน่อจากปี 58 เตือนฉุดเทียร์ 3
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 16 | รอบนี้จะโพสต์ 5 (สำรอง 1)
+  ฝากระบบ X หาภาพแทน: ใต้อ่วมส่งท้ายปี! น้ำทะเลหนุนท่วม เตือนคลื่นลมแรงเรือเล็กงดอ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 51, 984, 135], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.12, 0.84], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 6}) สุราษฎร์น้ำทะเลหนุนสูงในรอบ 50 ปี จนท.-อาสาสมัครกู
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 0.015, 0.99, 0.147], 'main_face_x': [0.07, 0.539], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.539], 'face_bottom': 0.461, 'bottom_clear': False, 'score': 6}) สโมสรนิสิตจุฬาฯ แถลงกังวลปมจำคุก 3 นักกิจกรรม จี้ร
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) สโมสรนิสิตจุฬาฯ แถลงกังวลปมจำคุก 3 นักกิจกรรม จี้ร
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สโมสรนิสิตจุฬาฯ แถลงกังวลปมจำคุก 3 นักกิจกรรม จี้ร
+ข่าวใหม่ 6 ข่าว | วันนี้โพสต์แล้ว 19 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] เดลินิวส์: ‘ทักษิณ’ มั่นใจรัฐแก้ปมบัตรทองได้ ปัดข่าวลือเปลี่ยนเป็น ‘ระบอบสีน้ำเงิน’ ยันไม่น่าเป็นไปได้
+[1] มติชน: สุราษฎร์น้ำทะเลหนุนสูงในรอบ 50 ปี จนท.-อาสาสมัครกู้ภัย อพยพผู้ป่วยติดเตียง ย้ายสิ่งของหนีน้ำ
   ถอดชื่อไทยใหม่ 2 ชื่อ
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=1162827886539205
+  ✓ โพสต์แล้ว id=533904023765526_1035455372966234
+
+[2] ไทยโพสต์: ‘ทักษิณ-แพทองธาร’ นั่งใกล้ ‘ชวน’ ไร้การทักทาย
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 11 ชื่อ
   ข้าม: editorial recovery gate (stale)
-
-[2] ไทยโพสต์: ‘ทักษิณ’ เขี่ย ‘บัตรทองสีน้ำเงิน’
-  ✓ ลงสตอรี่แล้ว id=40993722816940494
-  ✓ โพสต์แล้ว id=533904023765526_1035399222971849
-
-[3] ไทยรัฐ: วิจารณ์สนั่น หลัง สว.เสนอแก้ปัญหาวิกฤตประชากรไทยด้วยการขึ้นภาษีคนโสด
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-[4] เดลินิวส์: ‘นายกฯ’ หารือผู้นำเมียนมา เร่งแก้ปัญหาสารพิษปนเปื้อนแม่น้ำกก–สาย ด้าน ทส.เผยแม่สายสารหนูเกินเกณฑ์ทุกจุดตรวจวัด
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AwylYaLwkUBo9QXAypjoa5)
-  ตั้งเวลาโพสต์ 20:31
-  ✓ ลงสตอรี่แล้ว id=2355940801866913
-  ✓ โพสต์แล้ว id=533904023765526_1035400672971704
-
-[5] ไทยรัฐ: ประวัติ “สว.เดชา นุตาลัย” ผู้เสนอสภาฯ เก็บ “ภาษีคนโสด” แก้ปัญหาคนไม่ยอมมีลูก
-  ข้าม: editorial recovery gate (duplicate)
-
-[6] ไทยรัฐ: ระดมกำลังตำรวจ ดูแลประชาชนช่วงปีใหม่ เปิดช่องทางพิเศษ 2 จุด ระบายรถหนาแน่น
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ตั้งเวลาโพสต์ 20:42
-  ✓ ลงสตอรี่แล้ว id=1946106833059932
-  ✓ โพสต์แล้ว id=1035403286304776
-
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 12/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 20/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 32/60 ข่าว (เกณฑ์ 6/10)
-  9/10 José Mourinho's demands for Kylian Mbappé, Jude Bellingham and Viníciu
-  9/10 หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซูเปอร์สตาร์
-  8/10 Rodrygo no se toma un respiro: trabaja sin descanso para preparar su r
-  8/10 Confirman que el vestuario del Real Madrid está convencido de que este
-  8/10 Trent Alexander-Arnold's January stance revealed as Real Madrid rival 
-  ตัดก่อนเขียน (ซ้ำ): Rodrygo no se toma un respiro: trabaja sin descanso para pre → ⚪️ โรดรีโก้ เบรกเรื่องสัญญาใหม่ เรอัล มาดริด ขอโฟก
-  ตัดก่อนเขียน (ซ้ำ): Transfer Rumors: Man Utd Brace for Rashford Bid; Vinicius Jr → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
-  ตัดก่อนเขียน (ซ้ำ): Desvelan el plan del Real Madrid con JJ Gabriel: a las órden → ⚪️ แผนเด็ด เรอัล มาดริด กับ เจเจ กาเบรียล แนวรุกดา
-  ตัดก่อนเขียน (ซ้ำ): Sky Sports: el Madrid escucharía ofertas por Vinicius en ene → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
-  ตัดก่อนเขียน (ซ้ำ): Alexander-Arnold not considering Real Madrid departure this  → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
-  ตัดก่อนเขียน (ซ้ำ): Fabrizio Romano just confirmed Trent Alexander-Arnold's Real → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold's January stance revealed as Real Mad
-  ฝากระบบ X หาภาพแทน: When will Man Utd’s JJ Gabriel move to Real Madrid? How much
-  ฝากระบบ X หาภาพแทน: Forward Endrick Wants Move to AC Milan Despite Mourinho's Op
-  ฝากระบบ X หาภาพแทน: Spanish lifeline for Real Madrid star as Mourinho holds the 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.95], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) El Madrid ya tiene otro objetivo en el radar para 
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: El Madrid ya tiene otro objetivo en el radar para 2027
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.67, 0.91], 'head_cut': False, 'collage': False, 'people_x': [0.07, 0.98], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 9}) Transfer rumors, news: Real Madrid want Haaland, O
-  ฝากระบบ X หาภาพแทน: Transfer rumors, news: Real Madrid want Haaland, Olise if Vi
-  ฝากระบบ X หาภาพแทน: Real Madrid under Mourinho: 21 wins but still trailing Barce
-  ฝากระบบ X หาภาพแทน: Despite failing to keep pace with Barcelona, Mourinho tames 
-  ฝากระบบ X หาภาพแทน: Real Madrid set to make Manchester United wonderkid JJ Gabri
-  ฝากระบบ X หาภาพแทน: Could Haaland leave Man City for Real Madrid in 2027?
-  ฝากระบบ X หาภาพแทน: New challenge awaits Mourinho's golden signing in 2027
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.51, 0.73], 'head_cut': False, 'collage': True, 'people_x': [0.32, 0.78], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) Arsenal warned Vinicius Jr transfer risks ‘upsetti
-  ฝากระบบ X หาภาพแทน: Arsenal warned Vinicius Jr transfer risks ‘upsetting the bal
-  ฝากระบบ X หาภาพแทน: Asencio: “Endrick? If Mourinho wants you to stay, I’d listen
-  ฝากระบบ X หาภาพแทน: Will he win Mourinho's trust? Injury stalls Real Madrid star
-  ฝากระบบ X หาภาพแทน: Transfer rumor: José Gayà from Valencia CF to Real Madrid
-ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 3 (สำรอง 1)
-
-[1] Bernabéu Digital: Confirman que el vestuario del Real Madrid está convencido de que este año es de Champions
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] Bernabéu Digital: Rodrygo sabe que tendrá seis meses para ganarse su continuidad en el Real Madrid
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
-[3] Bernabéu Digital: Asencio explica por qué Endrick debe escuchar a Mourinho antes de marcharse
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✗ โพสต์ไม่สำเร็จ: Windista text fit check failed; shorten the headline or try another photo
-
-[4] The Real Champs: Rodrygo's Real Madrid return could be a problem for Vinicius Junior
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1977961406907484
-  ✓ โพสต์แล้ว id=498481313357999_122214510524769030
-Gemini waiting: 193 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=48, gemini-3.5-flash-lite 503=7, gemini-flash-latest 503=2, gemini-flash-latest network=2, gemini-flash-lite-latest 200=15, gemini-flash-lite-latest 503=2
+Gemini waiting: 54 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=16, gemini-3.5-flash-lite 503=2, gemini-flash-latest 200=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=9

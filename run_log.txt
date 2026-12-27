@@ -1,102 +1,103 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 9/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~33 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Editorial reject cache: 2 unchanged sources skipped
+  AI score cache: 30/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 43/60 ข่าว (เกณฑ์ 6/10)
+  9/10 José Mourinho's demands for Kylian Mbappé, Jude Bellingham and Viníciu
+  9/10 หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซูเปอร์สตาร์
+  9/10 สำนักข่าวไอเอ็นเอ็น : innnews. . หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป
+  9/10 Jude Bellingham is set to extend at Real Madrid until 2033 with a Ball
+  8/10 Mbappé, candidato al premio a mejor jugador de 2026 en los Globe Socce
+  ตัดก่อนเขียน (ซ้ำ): หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซู → ⚪️ มูรินโญ่ ไฟเขียวปล่อย วินิซิอุส และ เอ็นดริก พร
+  ตัดก่อนเขียน (ซ้ำ): สำนักข่าวไอเอ็นเอ็น : innnews. . หมดยุคแตะต้องไม่ได้ "มูรินโ → ⚪️ มูรินโญ่ ไฟเขียวปล่อย วินิซิอุส และ เอ็นดริก พร
+  ตัดก่อนเขียน (ซ้ำ): Jude Bellingham is set to extend at Real Madrid until 2033 w → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid ‘willing to offer seven-figure’ fee to Man Utd t → ⚪️ เรอัล มาดริด ยอมจ่ายเงินมากกว่า 1 ล้านยูโรเพื่อ
+  คัดข่าวซ้ำออกก่อนเขียน 11 ข่าว
+  ฝากระบบ X หาภาพแทน: José Mourinho's demands for Kylian Mbappé, Jude Bellingham a
+ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 3 (สำรอง 3)
+
+[1] Mundo Deportivo: Mbappé, candidato al premio a mejor jugador de 2026 en los Globe Soccer
+  ✓ ลงสตอรี่แล้ว id=1349441977316240
+  ✓ โพสต์แล้ว id=498481313357999_122214502778769030
+
+[2] Bernabéu Digital: El Chelsea de Xabi Alonso buscan a un jugador del Real Madrid: El Madrid se niega a dejarlo salir
+  ข้าม: editorial recovery gate (duplicate)
+
+[3] Bernabéu Digital: El método Mourinho tiene seis claves: así ha cambiado al Madrid
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"A9hO6wUhsA1TY69PSugk--)
+  ตั้งเวลาโพสต์ 19:29
+  ✓ ลงสตอรี่แล้ว id=2460896724714898
+  ✓ โพสต์แล้ว id=498481313357999_122214503450769030
+
+[4] Bernabéu Digital: El Real Madrid podría plantearse la venta de estos dos brasileños según su rendimiento
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ตั้งเวลาโพสต์ 19:51
+  ✓ ลงสตอรี่แล้ว id=1126283587108171
+  ✓ โพสต์แล้ว id=122214503942769030
+
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 19/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 20/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 24/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 21/60 ข่าว (เกณฑ์ 6/10)
-  9/10 ‘โรม’ จับอาการ ‘ทั่นผู้นำ’ บอกหน้าชื่นอกตรม ระบอบสีน้ำเงินไม่เป็นดั่งใ
-  9/10 เปิดโปรไฟล์ ‘เดชา นุตาลัย’ สว.จุดปมร้อนเขย่าสังคม
-  9/10 ประปาชุมชนเชียงราย พบสารหนูสูงเกินมาตรฐาน 25 เท่า นักวิชาการแนะหยุดใช้
-  9/10 เดินเครื่อง! ศาลฎีกาฯนัดอ่านคำสั่งรับคำร้องคดีฮั้วสว.- สั่ง 25 สว.หยุด
-  9/10 ประชาชนลงทะเบียนรับสิทธิ “รถไฟฟ้า 17-45 บาทต่อเที่ยว” แล้วกว่า 6 แสนคน
-  ตัดก่อนเขียน (ซ้ำ): ประชาชนลงทะเบียนรับสิทธิ “รถไฟฟ้า 17-45 บาทต่อเที่ยว” แล้วกว → 🚆 โอนให้ รฟม. ดูแลเบ็ดเสร็จ กทม. เซ็นโอนรถไฟฟ้าสาย
-  ตัดก่อนเขียน (ซ้ำ): เป๋าตัง แจ้งสิทธิแล้ว รถไฟฟ้า 17-45 บาท เริ่มใช้ 1 ม.ค.70 เผ → 🚆 โอนให้ รฟม. ดูแลเบ็ดเสร็จ กทม. เซ็นโอนรถไฟฟ้าสาย
-  ตัดก่อนเขียน (ซ้ำ): ทลายบริษัทค้าขายนอมินีชาวจีน คนไทยถือหุ้นบังหน้า รายได้ 100  → 🚨 ทลายนอมินี มังกรทอง วู มุกดาหาร รวบผัวเมียจีน-คน
-  ตัดก่อนเขียน (ซ้ำ): ปชช.ทยอยกลับบ้านรับปีใหม่ ตร.เปิดช่องทางพิเศษ 2 จุด ใช้โดรนส → 🚨 รัฐบาล สั่งคุมเข้มเมาแล้วขับรับปีใหม่ 70 ตรวจเลื
-  ตัดก่อนเขียน (ซ้ำ): ตร.ทางหลวงเปิดช่องทางพิเศษ 2 จุดถนนมิตรภาพ ดูแลการเดินทางประ → 🚨 รัฐบาล สั่งคุมเข้มเมาแล้วขับรับปีใหม่ 70 ตรวจเลื
-  ตัดก่อนเขียน (ซ้ำ): กรมอุตุนิยมวิทยา เตือนวันพรุ่งนี้ หนาวสะท้าน ทั่วไทยอุณหภูมิ → 🥶 กรมอุตุนิยมวิทยา ออกมาเตือนสภาพอากาศช่วงส่งท้ายป
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
+  AI score cache: 18/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 25/60 ข่าว (เกณฑ์ 6/10)
+  10/10 สนธิแฉวงจรส่วยขยะพิษ! ตั้งแต่อุตสาหกรรมจังหวัด ตำรวจ ท้องถิ่น ยันผู้ว่
+  9/10 อนุทินหารือผู้นำเมียนมา ตอบรับศึกษาผลกระทบจากเหมืองร่วมกับไทย ผนึกกำลั
+  9/10 26 ส.ว.ระทึก ศาลฎีกาถก 28 ธ.ค.นี้ รับฟ้องคดีฮั้ว ส.ว. 77 ราย หรือไม่ ล
+  9/10 คืบหน้า! เมียนมารับศึกษาผลกระทบเหมืองร่วมไทย
+  9/10 นายกฯ เร่งแก้มลพิษข้ามแดน เมียนมารับศึกษาผลกระทบจากเหมืองร่วมกับไทย ร่
+  ตัดก่อนเขียน (ซ้ำ): อนุทินหารือผู้นำเมียนมา ตอบรับศึกษาผลกระทบจากเหมืองร่วมกับไท → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  ตัดก่อนเขียน (ซ้ำ): คืบหน้า! เมียนมารับศึกษาผลกระทบเหมืองร่วมไทย → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  ตัดก่อนเขียน (ซ้ำ): นายกฯ เร่งแก้มลพิษข้ามแดน เมียนมารับศึกษาผลกระทบจากเหมืองร่ว → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  ตัดก่อนเขียน (ซ้ำ): “นายกฯ อนุทิน” หารือผู้นำเมียนมา เร่งแก้ปัญหาสารพิษปนเปื้อนแ → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  ตัดก่อนเขียน (ซ้ำ): อนุทิน หารือ มิน ออง ไลง์ เร่งแก้สารพิษในแม่น้ำ เมียนมารับศึ → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  ตัดก่อนเขียน (ซ้ำ): ‘อนุทิน’ ถก ‘ปธน.เมียนมา’ แก้สารพิษแม่น้ำ ‘ยศชนัน’ ชง ผลการศ → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  ตัดก่อนเขียน (ซ้ำ): นายกฯ หารือ ปธน.เมียนมา เร่งแก้ปัญหามลพิษข้ามแดน-ความมั่นคงช → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  ตัดก่อนเขียน (ซ้ำ): นายกฯ หารือประธานาธิบดีเมียนมา เร่งแก้มลพิษข้ามแดน รับศึกษาผ → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  คัดข่าวซ้ำออกก่อนเขียน 12 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ฝากระบบ X หาภาพแทน: สนธิแฉวงจรส่วยขยะพิษ! ตั้งแต่อุตสาหกรรมจังหวัด ตำรวจ ท้องถิ่
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 0.05, 0.963, 0.155], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) 26 ส.ว.ระทึก ศาลฎีกาถก 28 ธ.ค.นี้ รับฟ้องคดีฮั้ว ส
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 4 ข่าว
+  ฝากระบบ X หาภาพแทน: 26 ส.ว.ระทึก ศาลฎีกาถก 28 ธ.ค.นี้ รับฟ้องคดีฮั้ว ส.ว. 77 ราย
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 8}) ‘โรม’ จับอาการ ‘ทั่นผู้นำ’ บอกหน้าชื่นอกตรม ระบอบส
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
   ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
   ใช้ภาพจากข่าวเดียวกันของ THE STANDARD
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 53, 980, 99], 'main_face_x': [0.463, 0.694], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.536, 'bottom_clear': True, 'score': 6}) เปิดโปรไฟล์ ‘เดชา นุตาลัย’ สว.จุดปมร้อนเขย่าสังคม
-  ฝากระบบ X หาภาพแทน: เปิดโปรไฟล์ ‘เดชา นุตาลัย’ สว.จุดปมร้อนเขย่าสังคม
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.73, 0.985, 0.134], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.842], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) ประปาชุมชนเชียงราย พบสารหนูสูงเกินมาตรฐาน 25 เท่า 
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) เดินเครื่อง! ศาลฎีกาฯนัดอ่านคำสั่งรับคำร้องคดีฮั้ว
-  ฝากระบบ X หาภาพแทน: เดินเครื่อง! ศาลฎีกาฯนัดอ่านคำสั่งรับคำร้องคดีฮั้วสว.- สั่ง 
-  ฝากระบบ X หาภาพแทน: "ยศชนัน" แซง "อนุทิน" โดดเด่นฝ่ายรัฐบาล | เข้มข่าวค่ำ | 27 ธ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.07, 0.16, 0.12], 'main_face_x': [0.35, 0.47], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.79], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 3}) เดินเครื่อง! ศาลฎีกาฯนัดอ่านคำสั่งรับคำร้องคดีฮั้ว
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.03, 0.11, 0.08], 'main_face_x': [0.35, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.8], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) เดินเครื่อง! ศาลฎีกาฯนัดอ่านคำสั่งรับคำร้องคดีฮั้ว
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ THE STANDARD
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 79, 981, 990], 'main_face_x': [0.463, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.992], 'face_bottom': 0.536, 'bottom_clear': True, 'score': 9}) เปิดโปรไฟล์ ‘เดชา นุตาลัย’ สว.ผู้ชงเก็บภาษีคนโสด แ
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.049, 0.978, 0.14], 'main_face_x': [0.45, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.29, 0.69], 'face_bottom': 0.27, 'bottom_clear': True, 'score': 7}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
-  ฝากระบบ X หาภาพแทน: สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่องจ่ายเพิ่ม
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.89, 0.1, 0.99, 0.18], 'main_face_x': [0.35, 0.46], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': False, 'score': 6}) ชาวลพบุรี 3 ตำบล 3 อำเภอ กว่า 300 คน รวมพลังค้านโร
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 6}) ชาวลพบุรี 3 ตำบล 3 อำเภอ กว่า 300 คน รวมพลังค้านโร
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 6}) ชาวลพบุรี 3 ตำบล 3 อำเภอ กว่า 300 คน รวมพลังค้านโร
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.37], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 6}) ชาวลพบุรี 3 ตำบล 3 อำเภอ กว่า 300 คน รวมพลังค้านโร
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 7}) ชาวลพบุรี 3 ตำบล 3 อำเภอ กว่า 300 คน รวมพลังค้านโร
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.37], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 6}) ชาวลพบุรี 3 ตำบล 3 อำเภอ กว่า 300 คน รวมพลังค้านโร
-  ฝากระบบ X หาภาพแทน: ชาวลพบุรี 3 ตำบล 3 อำเภอ กว่า 300 คน รวมพลังค้านโรงไฟฟ้าชีวม
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.94, 'bottom_clear': True, 'score': 5}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.038, 0.985, 0.169], 'main_face_x': [0.798, 0.99], 'head_cut': False, 'collage': False, 'people_x': [0.068, 0.99], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 7}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.9], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 4}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.97], 'face_bottom': 0.72, 'bottom_clear': False, 'score': 3}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.033, 0.984, 0.119], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.133, 0.395], 'face_bottom': 0, 'bottom_clear': True, 'score': 2}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.891, 0.038, 0.98, 0.984], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.021, 0.884], 'face_bottom': 0.902, 'bottom_clear': True, 'score': 4}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.957, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สกลธี เปิด 6 ปมแก้กม.บัตรทอง ยันไม่ลดสิทธิ เปิดช่อ
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 14 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
 [1] ไทยโพสต์: ‘โรม’ จับอาการ ‘ทั่นผู้นำ’ บอกหน้าชื่นอกตรม ระบอบสีน้ำเงินไม่เป็นดั่งใจ
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (stale)
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1980049232961894
+  ✓ โพสต์แล้ว id=533904023765526_1035347696310335
 
-[2] มติชน: ประปาชุมชนเชียงราย พบสารหนูสูงเกินมาตรฐาน 25 เท่า นักวิชาการแนะหยุดใช้ชั่วคราว ประสานท้องถิ่นแก้ไข
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=2554521101701848
-  ✓ โพสต์แล้ว id=533904023765526_1035296499648788
-
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 28/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 34/60 ข่าว (เกณฑ์ 6/10)
-  8/10 El Madrid sigue el plan de Mourinho: cambios en el vestuario y movimie
-  8/10 El mensaje de Asencio que refleja la conexión del vestuario con Mourin
-  8/10 Mou: más lejos del Barça, pero con un vestuario en paz
-  8/10 Asencio explica por qué Endrick debe escuchar a Mourinho antes de marc
-  8/10 Rodrygo no se toma un respiro: trabaja sin descanso para preparar su r
-  ตัดก่อนเขียน (ซ้ำ): Rodrygo no se toma un respiro: trabaja sin descanso para pre → ⚪️ โรดรีโก้ เบรกเรื่องสัญญาใหม่ เรอัล มาดริด ขอโฟก
-  ตัดก่อนเขียน (ซ้ำ): Sky Sports: el Madrid escucharía ofertas por Vinicius en ene → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
-  ตัดก่อนเขียน (ซ้ำ): El Real Madrid y Vinicius, atentos al mercado → ⚪️ อาร์เซนอล กลับมาตกเป็นข่าวเตรียมวางแผนยื่นข้อเส
-  คัดข่าวซ้ำออกก่อนเขียน 11 ข่าว
-ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 3 (สำรอง 3)
-
-[1] Bernabéu Digital: El Madrid sigue el plan de Mourinho: cambios en el vestuario y movimientos clave en el mercado
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] Bernabéu Digital: El mensaje de Asencio que refleja la conexión del vestuario con Mourinho
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=2378754002978768
-  ✓ โพสต์แล้ว id=498481313357999_122214497426769030
-
-[3] Marca: Mou: más lejos del Barça, pero con un vestuario en paz
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"AkGt4J8xseVAgDyeSQ_Lpl)
-  ตั้งเวลาโพสต์ 18:33
-  ✓ ลงสตอรี่แล้ว id=3819004284943439
-  ✓ โพสต์แล้ว id=498481313357999_122214497894769030
-
-[4] Bernabéu Digital: Asencio explica por qué Endrick debe escuchar a Mourinho antes de marcharse
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-[5] Bernabéu Digital: Vinculan la venta de Vinicius con el fichaje de Haaland por el Real Madrid
-  ตั้งเวลาโพสต์ 18:55
-  ✓ ลงสตอรี่แล้ว id=1171092445515420
-  ✓ โพสต์แล้ว id=122214498344769030
-Gemini waiting: 119 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=48, gemini-3.5-flash-lite 429=1, gemini-flash-latest 200=1, gemini-flash-latest 503=4, gemini-flash-lite-latest 200=1
+[2] ไทยโพสต์: เดินเครื่อง! ศาลฎีกาฯนัดอ่านคำสั่งรับคำร้องคดีฮั้วสว.- สั่ง 25 สว.หยุดปฏิบัติหน้าที่
+  ตั้งเวลาโพสต์ 19:35
+  ✓ ลงสตอรี่แล้ว id=1236784445452539
+  ✓ โพสต์แล้ว id=1035348386310266
+Gemini waiting: 79 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=33, gemini-3.5-flash-lite 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=14

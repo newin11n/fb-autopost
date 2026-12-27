@@ -1,72 +1,68 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 14/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 9/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 16/60 ข่าว (เกณฑ์ 6/10)
+  9/10 Real Madrid close in on Jude Bellingham contract renewal
+  8/10 "It breaks my heart": José Mourinho faces fresh Vinícius Júnior dilemm
+  8/10 หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซูเปอร์สตาร์
+  7/10 TEAMtalk: Contactos de intermediarios con el Arsenal por Vinicius
+  7/10 Asencio se sincera tras su recaída
+  ตัดก่อนเขียน (ซ้ำ): Arsenal warned Vinicius Jr transfer risks ‘upsetting the bal → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
+  ตัดก่อนเขียน (ซ้ำ): Rodrygo no se toma un respiro: trabaja sin descanso para pre → ⚪️ โรดรีโก้ เบรกเรื่องสัญญาใหม่ เรอัล มาดริด ขอโฟก
+  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.99], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 8}) El Madrid y Vinicius, renovación con consecuencias
+  ข้ามภาพ (คนในภาพเล็กเกินไป: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.422, 0.487], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.941, 'bottom_clear': True, 'score': 8}) El Madrid y Vinicius, renovación con consecuencias
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: El Madrid y Vinicius, renovación con consecuencias
+  ฝากระบบ X หาภาพแทน: Real Madrid hesitate over €200m move for Michael Olise
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 26/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: workpoint TODAY (HTTPSConnectionPool(host='www.workpointtoday.com', port=443): Read timed out. (read timeout=20))
-  Editorial reject cache: 2 unchanged sources skipped
-  AI score cache: 26/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 20/60 ข่าว (เกณฑ์ 6/10)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 37/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 18/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ค่าครองชีพแพง คนหมดแรงฉลอง? สำรวจชี้ ‘มิลเลนเนียล กับ Gen Z’ เลือก ‘จำ
   9/10 โรม เอาด้วย มอบฉายาปี 69 ‘รัฐบาลลักชาติ’ จัดหนัก อนุทิน-ไชยชนก-รุทธพล
   9/10 ‘โรม’ เอาบ้างตั้งฉายารัฐบาล ‘ลักชาติ’
   9/10 นายกฯ ถก “มิน ออง ไลง์” แก้มลพิษข้ามแดน ปราบสแกมเมอร์-ยาเสพติด เมียนมา
   9/10 อนุทินหารือผู้นำเมียนมา ตอบรับศึกษาผลกระทบจากเหมืองร่วมกับไทย ผนึกกำลั
-  9/10 คืบหน้า! เมียนมารับศึกษาผลกระทบเหมืองร่วมไทย
-  ตัดก่อนเขียน (ซ้ำ): อนุทินหารือผู้นำเมียนมา ตอบรับศึกษาผลกระทบจากเหมืองร่วมกับไท → 🚨 ไทยจี้ผู้นำเมียนมาเร่งแก้พิษแม่น้ำกกแม่สาย หลังผ
-  ตัดก่อนเขียน (ซ้ำ): คืบหน้า! เมียนมารับศึกษาผลกระทบเหมืองร่วมไทย → 🚨 ไทยจี้ผู้นำเมียนมาเร่งแก้พิษแม่น้ำกกแม่สาย หลังผ
-  ตัดก่อนเขียน (ซ้ำ): “นายกฯ อนุทิน” หารือผู้นำเมียนมา เร่งแก้ปัญหาสารพิษปนเปื้อนแ → 🚨 ไทยจี้ผู้นำเมียนมาเร่งแก้พิษแม่น้ำกกแม่สาย หลังผ
-  ตัดก่อนเขียน (ซ้ำ): อนุทิน หารือ มิน ออง ไลง์ เร่งแก้สารพิษในแม่น้ำ เมียนมารับศึ → 🚨 ไทยจี้ผู้นำเมียนมาเร่งแก้พิษแม่น้ำกกแม่สาย หลังผ
-  ตัดก่อนเขียน (ซ้ำ): ‘กัน จอมพลัง’ โดนอีก! ศาลอนุมัติหมายจับ 7 ผู้ต้องหาคดีเว็บพน → 🚨 ดีเอสไอรวบตัว นายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือ 
-  ตัดก่อนเขียน (ซ้ำ): มุกดาหาร ตม. 4 กวาดนอมินีทุนจีนเงินหมุนเวียนกว่า 100 ล้านบาท → 🚨 ทลายนอมินี มังกรทอง วู มุกดาหาร รวบผัวเมียจีน-คน
-  คัดข่าวซ้ำออกก่อนเขียน 11 ข่าว
+  ตัดก่อนเขียน (ซ้ำ): 2 แนวทางศาลฎีกาฯ “รับ-ไม่รับ” คำฟ้องคดีฮั้ว สว. 77 คน จับตา  → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  ตัดก่อนเขียน (ซ้ำ): ‘ทักษิณ’ มั่นใจรัฐแก้ปมบัตรทองได้ ปัดข่าวลือเปลี่ยนเป็น ‘ระบ → 🏥 ทักษิณ ชินวัตร มั่นใจ รัฐบาลอนุทิน แก้ปม บัตรทอง
+  ตัดก่อนเขียน (ซ้ำ): 26 ส.ว.ระทึก ศาลฎีกาถก 28 ธ.ค.นี้ รับฟ้องคดีฮั้ว ส.ว. 77 ราย → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.21, 1.0], 'face_bottom': 0.71, 'bottom_clear': True, 'score': 9}) ค่าครองชีพแพง คนหมดแรงฉลอง? สำรวจชี้ ‘มิลเลนเนียล 
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: ค่าครองชีพแพง คนหมดแรงฉลอง? สำรวจชี้ ‘มิลเลนเนียล กับ Gen Z’
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.99, 0.165], 'main_face_x': [0.28, 0.51], 'head_cut': False, 'collage': False, 'people_x': [0.21, 0.85], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) นายกฯ ถก “มิน ออง ไลง์” แก้มลพิษข้ามแดน ปราบสแกมเม
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: 28 ธ.ค. วันชี้ชะตา "ฮั้ว สว. 77 ราย" จับตานายกฯถกทวิภาคิ | ข
+  ฝากระบบ X หาภาพแทน: ดรามา สว.เสนอเก็บภาษีคนโสด "อ.ตฤณห์"ฟาดท้าสอบวัดความรู้ สอบต
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.042, 0.985, 0.144], 'main_face_x': [0.345, 0.457], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.811, 'bottom_clear': False, 'score': 6}) อนุทิน แจงบินไประนองเมื่อเช้าจริง ไม่ใช่ภาพเก่า ก่
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.49], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) อนุทิน แจงบินไประนองเมื่อเช้าจริง ไม่ใช่ภาพเก่า ก่
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.51, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 7}) สวน ‘มทภ.4’ ค้ามนุษย์แตกหน่อจากปี 58 เตือนฉุดเทียร
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.48, 0.74, 0.187, 1.171], 'main_face_x': [0.87, 0.94], 'head_cut': False, 'collage': False, 'people_x': [0.14, 1.0], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) คนไทยเกือบ 75% วางแผนใช้จ่ายเงินไม่เกิน 10,000 บาท
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.64], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.78], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) คนไทยเกือบ 75% วางแผนใช้จ่ายเงินไม่เกิน 10,000 บาท
-  ฝากระบบ X หาภาพแทน: คนไทยเกือบ 75% วางแผนใช้จ่ายเงินไม่เกิน 10,000 บาทต่อคนต่อทร
-  ฝากระบบ X หาภาพแทน: ดรามา สว.เสนอเก็บภาษีคนโสด "อ.ตฤณห์"ฟาดท้าสอบวัดความรู้ สอบต
-  ฝากระบบ X หาภาพแทน: 'โรม' แจมด้วย! ร่วมตั้งฉายา ปี 69 'รัฐบาลลักชาติ' อนุทิน-ไชย
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 0.015, 0.99, 0.147], 'main_face_x': [0.07, 0.539], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.539], 'face_bottom': 0.461, 'bottom_clear': False, 'score': 6}) สโมสรนิสิตจุฬาฯ แถลงกังวลปมจำคุก 3 นักกิจกรรม จี้ร
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) สโมสรนิสิตจุฬาฯ แถลงกังวลปมจำคุก 3 นักกิจกรรม จี้ร
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สโมสรนิสิตจุฬาฯ แถลงกังวลปมจำคุก 3 นักกิจกรรม จี้ร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.73, 0.978, 0.963], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) เปิดแผนคุมเข้ม กทม.รับมือ ‘เคาต์ดาวน์ปีใหม่’ คัดกร
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 20 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 14/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~39 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 50/60 unchanged items
-คัดข่าวตามความน่าสนใจ: ผ่าน 29/60 ข่าว (เกณฑ์ 6/10)
-  9/10 Mourinho le da al Real Madrid lo que necesita: autoridad y respeto
-  9/10 Real Madrid close in on Jude Bellingham contract renewal
-  9/10 หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซูเปอร์สตาร์
-  8/10 Rodrygo no se toma un respiro: trabaja sin descanso para preparar su r
-  8/10 "It breaks my heart": José Mourinho faces fresh Vinícius Júnior dilemm
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid close in on Jude Bellingham contract renewal → ⚪️ การต่อสัญญาใหม่ของ เบลลิงแฮม กับ เรอัล มาดริด ใ
-  ตัดก่อนเขียน (ซ้ำ): TEAMtalk: Contactos de intermediarios con el Arsenal por Vin → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
-  ตัดก่อนเขียน (ซ้ำ): Asencio se sincera tras su recaída → ⚪️ ลีลล์ อยากได้ ราอูล อาเซนซิโอ แต่ เรอัล มาดริด 
-  ตัดก่อนเขียน (ซ้ำ): El Chelsea de Xabi Alonso buscan a un jugador del Real Madri → ⚪️ ฆาโคโบ รามอน สนใจย้ายไป พรีเมียร์ลีก แต่ เรอัล 
-  ตัดก่อนเขียน (ซ้ำ): Asencio: “Endrick? If Mourinho wants you to stay, I’d listen → ⚪️ ราอูล อาเซนซิโอ ออกโรงพูดถึงมหากาพย์ข่าวของ เอ็
-  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
-  ฝากระบบ X หาภาพแทน: "It breaks my heart": José Mourinho faces fresh Vinícius Jún
-  ฝากระบบ X หาภาพแทน: Asencio defends Vinícius, backing Real Madrid teammate to bo
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.95], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) El Madrid ya tiene otro objetivo en el radar para 
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: Real Madrid news: Jose Mourinho to make 'green light' decisi
-  ฝากระบบ X หาภาพแทน: Antonio Nusa or Vinicius Junior transfer? Mikel Arteta told 
-  ฝากระบบ X หาภาพแทน: Raul Asencio sends message to Real Madrid fans over eight-po
-  ฝากระบบ X หาภาพแทน: Against Mourinho's wishes, Real Madrid press ahead with thei
-ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] Bernabéu Digital: Mourinho le da al Real Madrid lo que necesita: autoridad y respeto
+[1] ข่าวสด: นายกฯ ถก “มิน ออง ไลง์” แก้มลพิษข้ามแดน ปราบสแกมเมอร์-ยาเสพติด เมียนมารับปากร่วมมือไทย
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 1 ชื่อ
   ข้าม: editorial recovery gate (duplicate)
-Gemini waiting: 7 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=13, gemini-flash-latest network=1
+Gemini waiting: 28 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11, gemini-3.5-flash-lite 503=1, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 503=1

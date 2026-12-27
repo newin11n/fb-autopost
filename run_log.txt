@@ -1,128 +1,109 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 15/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 17/60 unchanged items
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+คัดข่าวตามความน่าสนใจ: ผ่าน 24/60 ข่าว (เกณฑ์ 6/10)
+  10/10 ชาวบ้านผวา! ผงะกองขยะพิษฉุนแสบจมูก 7 ตัน โผล่ทิ้งชายป่าอุทยานแห่งชาติท
+  9/10 โรมชี้ อนุทิน ‘หน้าชื่น อกตรม’ สถานการณ์ระบอบสีน้ำเงินไม่เป็นไปตามที่ต
+  9/10 นายกฯ ถึงกุ้ยหลิน เครื่องร้อนคุยผู้นำเมียนมาแก้มลพิษข้ามแดน
+  9/10 โรม ชี้ อนุทิน หน้าชื่นอกตรม ระบอบสีน้ำเงินไม่แกร่งเหมือนเดิม จับตาปีใ
+  9/10 ‘สกลธี’ ย้ำแก้พ.ร.บ.บัตรทอง ไม่ลดสิทธิประชาชน จี้รื้อโครงสร้างหวั่นระบ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดก่อนเขียน (ซ้ำ): นายกฯ ถึงกุ้ยหลิน เครื่องร้อนคุยผู้นำเมียนมาแก้มลพิษข้ามแดน → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  ตัดก่อนเขียน (ซ้ำ): คนแห่ขึ้นรถไฟกลับบ้านปีใหม่ 9.1 หมื่นคน สายใต้ครองแชมป์เดินท → 🚆 เริ่มวันนี้ รฟท. เพิ่มรถไฟพิเศษ 40 เที่ยว รับการ
+  ตัดก่อนเขียน (ซ้ำ): รฟท. เผยยอดผู้โดยสาร นั่งรถไฟกลับบ้านปีใหม่ กว่า 9.1 หมื่นคน → 🚆 เริ่มวันนี้ รฟท. เพิ่มรถไฟพิเศษ 40 เที่ยว รับการ
+  ตัดก่อนเขียน (ซ้ำ): รฟท.เผย 26 ธ.ค. คนแห่ขึ้นรถไฟ 9.1 หมื่นคน สายใต้ครองแชมป์เที → 🚆 เริ่มวันนี้ รฟท. เพิ่มรถไฟพิเศษ 40 เที่ยว รับการ
+  ตัดก่อนเขียน (ซ้ำ): คนแห่กลับอีสาน มอเตอร์เวย์ M6 รับรถ 5.3 หมื่นคัน แซงถนนมิตรภ → 🚨 มอเตอร์เวย์ M6 ขาออกแซงถนนมิตรภาพครั้งแรก แบ่งเบ
+  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.73, 0.978, 0.939], 'main_face_x': [0.288, 0.36], 'head_cut': False, 'collage': False, 'people_x': [0.103, 0.785], 'face_bottom': 0.178, 'bottom_clear': True, 'score': 6}) ชาวบ้านผวา! ผงะกองขยะพิษฉุนแสบจมูก 7 ตัน โผล่ทิ้งช
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.05, 0.99, 0.18], 'main_face_x': [0.35, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.66], 'face_bottom': 0.69, 'bottom_clear': False, 'score': 6}) โรม ชี้ อนุทิน หน้าชื่นอกตรม ระบอบสีน้ำเงินไม่แกร่
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
+  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ
+  ใช้ภาพจากข่าวเดียวกันของ THE STANDARD
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.046, 0.963, 0.183], 'main_face_x': [0.422, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.106, 0.85], 'face_bottom': 0.435, 'bottom_clear': True, 'score': 8}) ‘สกลธี’ ย้ำแก้พ.ร.บ.บัตรทอง ไม่ลดสิทธิประชาชน จี้ร
+  ฝากระบบ X หาภาพแทน: ‘สกลธี’ ย้ำแก้พ.ร.บ.บัตรทอง ไม่ลดสิทธิประชาชน จี้รื้อโครงสร้
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[0.825, 0.05, 0.99, 0.18]], 'main_face_x': [0.13, 0.42], 'head_cut': False, 'collage': True, 'people_x': [0.13, 0.49], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ศิริโชค เปิดปมบุหรี่หาย 28.51 ล้านมวน เขตปลอดอากรส
+  ฝากระบบ X หาภาพแทน: ศิริโชค เปิดปมบุหรี่หาย 28.51 ล้านมวน เขตปลอดอากรสะเดา พบทิช
+  ฝากระบบ X หาภาพแทน: “ยศชนัน” เตรียมถกจีน-เมียนมา-ลาว แก้สารพิษข้ามแดน พร้อมเจรจา
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 8}) รวย ‘ไปไหน’ แล้วโว้ย ไม่ยี่หระ ‘อุดร-โคราช’ สู้ทั้
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [803, 55, 984, 95], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) โคราชรถเริ่มแน่น ประชาชนทยอยกลับภูมิลำเนา ตร.ทางหล
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.72, 0.988, 0.119], 'main_face_x': [0.472, 0.601], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.999], 'face_bottom': 0.334, 'bottom_clear': True, 'score': 7}) ‘ธนกร’ มั่นใจภาคธุรกิจยังหนุน ‘อนุทิน’ นั่งนายกฯ ช
+  ฝากระบบ X หาภาพแทน: ‘ธนกร’ มั่นใจภาคธุรกิจยังหนุน ‘อนุทิน’ นั่งนายกฯ ชี้ผลโพลไม่
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 5 (สำรอง 0)
+
+[1] เดลินิวส์: ชาวบ้านผวา! ผงะกองขยะพิษฉุนแสบจมูก 7 ตัน โผล่ทิ้งชายป่าอุทยานแห่งชาติทับลาน
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=1504254005154946
+  ✓ โพสต์แล้ว id=533904023765526_1035210432990728
+
+[2] THE STANDARD: โรมชี้ อนุทิน ‘หน้าชื่น อกตรม’ สถานการณ์ระบอบสีน้ำเงินไม่เป็นไปตามที่ต้องการ เชื่อประชาชนมีช่องทางสู้กลับการทุจริต
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest network: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[3] มติชน: โรม ชี้ อนุทิน หน้าชื่นอกตรม ระบอบสีน้ำเงินไม่แกร่งเหมือนเดิม จับตาปีใหม่เจออะไรอีก
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest network: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[4] ไทยโพสต์: รวย ‘ไปไหน’ แล้วโว้ย ไม่ยี่หระ ‘อุดร-โคราช’ สู้ทั้งชีวิตขวาง ‘ทุนจีน’ โกยโปแตชย่ำยีคนไทย
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest network: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
+[5] มติชน: โคราชรถเริ่มแน่น ประชาชนทยอยกลับภูมิลำเนา ตร.ทางหลวงเปิดช่องทางพิเศษ ถนนมิตรภาพ 9 กม.
+[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest network: cooldown)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Pundits (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Mourinho (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Leyendas (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
-[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-คัดข่าวตามความน่าสนใจ: ผ่าน 7/40 ข่าว (เกณฑ์ 6/10)
-  8/10 Rodrygo no se toma un respiro: trabaja sin descanso para preparar su r
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 32/60 unchanged items
+คัดข่าวตามความน่าสนใจ: ผ่าน 12/60 ข่าว (เกณฑ์ 6/10)
   8/10 Desvelan el plan del Real Madrid con JJ Gabriel: a las órdenes de José
-  8/10 Mourinho tiene todo en mente: así será el plan del Real Madrid con JJ 
-  8/10 El Madrid se asegura a una de sus grandes estrellas: ya tiene decidida
-  8/10 Real Madrid ‘willing to offer seven-figure’ fee to Man Utd to complete
-  ตัดก่อนเขียน (ซ้ำ): El Madrid se asegura a una de sus grandes estrellas: ya tien → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid ‘willing to offer seven-figure’ fee to Man Utd t → ⚪️ เรอัล มาดริด ยอมจ่ายเงินมากกว่า 1 ล้านยูโรเพื่อ
-  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
+  8/10 Jude Bellingham is set to extend at Real Madrid until 2033 with a Ball
+  6/10 El método Mourinho tiene seis claves: así ha cambiado al Madrid
+  6/10 El Madrid acierta con Militão: Javi Buil explica por qué su situación 
+  6/10 หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซูเปอร์สตาร์
+  ตัดก่อนเขียน (ซ้ำ): Jude Bellingham is set to extend at Real Madrid until 2033 w → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
+  ตัดก่อนเขียน (ซ้ำ): หมดยุคแตะต้องไม่ได้ "มูรินโญ" ยอมดรอป "วินิซิอุส" เตือนสติซู → ⚪️ มูรินโญ่ ไฟเขียวปล่อย วินิซิอุส และ เอ็นดริก พร
+  ตัดก่อนเขียน (ซ้ำ): สำนักข่าวไอเอ็นเอ็น : innnews. . หมดยุคแตะต้องไม่ได้ "มูรินโ → ⚪️ มูรินโญ่ ไฟเขียวปล่อย วินิซิอุส และ เอ็นดริก พร
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.21, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.35, 0.6], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) Desvelan el plan del Real Madrid con JJ Gabriel: a
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: Desvelan el plan del Real Madrid con JJ Gabriel: a las órden
-ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 3 (สำรอง 1)
+  ฝากระบบ X หาภาพแทน: ไม่ไปไหน!! เทรนท์ เมินย้ายทีมมกราคมนี้ ขอสู้ต่อกับ เรอัล มาด
+  ฝากระบบ X หาภาพแทน: Asencio defends Vinícius, backing Real Madrid teammate to bo
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold is set to reject a Premier League ret
+  ฝากระบบ X หาภาพแทน: เทรนท์เมินย้ายทีมมกราคม ขอสู้ต่อกับราชันชุดขาว
+  ฝากระบบ X หาภาพแทน: Jose Mourinho’s First Six Months Back at Real Madrid: The Sp
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] Bernabéu Digital: Rodrygo no se toma un respiro: trabaja sin descanso para preparar su regreso
-  ข้าม: editorial recovery gate (duplicate)
+[1] Bernabéu Digital: El método Mourinho tiene seis claves: así ha cambiado al Madrid
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (foreign_text — พาดหัวเป็นภาษาต่างประเทศ (ภาษาสเปน)) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[2] Bernabéu Digital: Mourinho tiene todo en mente: así será el plan del Real Madrid con JJ Gabriel
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1545312530750015
-  ✓ โพสต์แล้ว id=498481313357999_122214426140769030
-
-[3] Mundo Deportivo: El Real Madrid felicita la Navidad y mira hacia un 2027 ambicioso: "Nuestro escudo nos obliga a luchar hasta el final"
+[2] Bernabéu Digital: El Madrid acierta con Militão: Javi Buil explica por qué su situación es positiva
   ถอดชื่อไทยใหม่ 2 ชื่อ
-[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (off_scope)
-
-[4] Bernabéu Digital: El Madrid acierta con Militão: Javi Buil explica por qué su situación es positiva
-  ถอดชื่อไทยใหม่ 1 ชื่อ
   ✗ โพสต์ไม่สำเร็จ: Windista text fit check failed; shorten the headline or try another photo
-
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 10/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: PPTV (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่อง 3 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Sanook (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: Thai PBS (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: TNN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: เนชั่นทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: workpoint TODAY (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: กรุงเทพธุรกิจ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abangkokbiznews.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ช่องวัน31 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: แนวหน้า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวการเมือง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%99%20OR%20%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A2%20OR%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%20OR%20%E0%B8%AA%E0%B8%AA.%20%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%20OR%20%E0%B8%8B%E0%B8%B1%E0%B8%94%20OR%20%E0%B8%AA%E0%B8%A7%E0%B8%99%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวดราม่า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2%20OR%20%E0%B9%84%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%A5%20OR%20%E0%B9%81%E0%B8%89%20OR%20%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%87%20OR%20%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-[!] ดึงข่าวไม่ได้: ข่าวคดีดัง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B8%E0%B8%A1%20OR%20%E0%B8%A8%E0%B8%B2%E0%B8%A5%20OR%20%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%AA%E0%B9%84%E0%B8%AD%20OR%20%E0%B8%9F%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%20OR%20%E0%B8%97%E0%B8%B8%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-คัดข่าวตามความน่าสนใจ: ผ่าน 17/45 ข่าว (เกณฑ์ 6/10)
-  9/10 นายกฯ ถึงกุ้ยหลิน เตรียมประชุมผู้นำ MLC ครั้งที่ 5 พร้อมถกผู้นำเมียนมา
-  9/10 ขสช.ห่วงกองทุน สสส.ถูกรุมทึ้ง ร่อนหนังสือถึงบอร์ด ทบทวนจัดสรรงบผ่านผู้
-  9/10 อนุทิน ถึงกุ้ยหลิน ประชุมผู้นำ MLC พร้อมหารือทวิภาคีผู้นำเมียนมา แก้มล
-  9/10 นายกฯ ถึงกุ้ยหลิน เตรียมประชุมผู้นำ MLC ครั้งที่ 5 พร้อมหารือผู้นำเมีย
-  9/10 ขบวนการสร้างสุขภาพ จี้ สสส. ทบทวนงบ 510 ล้าน เบรก 800 ล้านให้ สธ. หวั่
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ ถึงกุ้ยหลิน เตรียมประชุมผู้นำ MLC ครั้งที่ 5 พร้อมถกผู → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): อนุทิน ถึงกุ้ยหลิน ประชุมผู้นำ MLC พร้อมหารือทวิภาคีผู้นำเมี → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ ถึงกุ้ยหลิน เตรียมประชุมผู้นำ MLC ครั้งที่ 5 พร้อมหารื → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ ถึงกุ้ยหลิน เตรียมประชุมผู้นำ MLC ครั้งที่ 5 พร้อมถกผู → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
-  ตัดก่อนเขียน (ซ้ำ): อนุทิน ถึงกุ้ยหลิน ประชุมผู้นำ MLC พร้อมหารือทวิภาคีผู้นำเมี → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ ถึงกุ้ยหลิน เตรียมประชุมผู้นำ MLC ครั้งที่ 5 พร้อมหารื → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
-  กำลังมาแรง (เดชานุตาลัยประวัติ): ‘เรืองไกร’ ร้อง ป.ป.ช. ตรวจสอบ สว.เดชา ยื่นบัญชีทรัพย์สินและ
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.046, 0.975, 0.165], 'main_face_x': [0.418, 0.612], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.95], 'face_bottom': 0.495, 'bottom_clear': True, 'score': 8}) ขสช.ห่วงกองทุน สสส.ถูกรุมทึ้ง ร่อนหนังสือถึงบอร์ด 
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.985, 0.116], 'main_face_x': [0.05, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.85], 'face_bottom': 0.493, 'bottom_clear': False, 'score': 6}) ขบวนการสร้างสุขภาพ จี้ สสส. ทบทวนงบ 510 ล้าน เบรก 
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.052, 0.985, 0.169], 'main_face_x': [0.34, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.87], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 6}) ทลายนอมินี “มังกรทอง วู” มุกดาหาร รวบผัวเมียจีน-คน
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.56, 0.76], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 9}) ทลายนอมินี “มังกรทอง วู” มุกดาหาร รวบผัวเมียจีน-คน
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.4], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) รัฐบาลเผย ปริมาณจราจรบน M6 ขาออกแซงถนนมิตรภาพเป็นค
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.993, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.65, 'bottom_clear': False, 'score': 5}) รฟท. เผยยอดผู้โดยสาร นั่งรถไฟกลับบ้านปีใหม่ กว่า 9
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.384, 0.468], 'head_cut': False, 'collage': False, 'people_x': [0.038, 1.0], 'face_bottom': 0.584, 'bottom_clear': False, 'score': 7}) รฟท. เผยยอดผู้โดยสาร นั่งรถไฟกลับบ้านปีใหม่ กว่า 9
-  ฝากระบบ X หาภาพแทน: รฟท. เผยยอดผู้โดยสาร นั่งรถไฟกลับบ้านปีใหม่ กว่า 9.1 หมื่นคน
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 5 (สำรอง 0)
-
-[1] เดลินิวส์: ขสช.ห่วงกองทุน สสส.ถูกรุมทึ้ง ร่อนหนังสือถึงบอร์ด ทบทวนจัดสรรงบผ่านผู้ว่าฯ-สธ. กว่า 1.3 พันล้าน
-  ✓ ลงสตอรี่แล้ว id=1186772547215265
-  ✓ โพสต์แล้ว id=533904023765526_1035172566327848
-
-[2] มติชน: ขบวนการสร้างสุขภาพ จี้ สสส. ทบทวนงบ 510 ล้าน เบรก 800 ล้านให้ สธ. หวั่นเงินกองทุนถูกแทรกแซงการเมือง
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {"error":{"message":"(#100) The specified scheduled publish time was invalid.","type":"OAuthException","code":100,"fbtrace_id":"Aouqy1B0OoMyaiAL7xwatB)
-  ตั้งเวลาโพสต์ 15:38
-  ✓ ลงสตอรี่แล้ว id=1520314749998997
-  ✓ โพสต์แล้ว id=533904023765526_1035174626327642
-
-[3] เดลินิวส์: ‘เรืองไกร’ ร้อง ป.ป.ช. ตรวจสอบ สว.เดชา ยื่นบัญชีทรัพย์สินและแจ้งการเสียภาษี ถูกต้องหรือไม่
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-[!] AI ผิดพลาด (AI ใส่ตัวอักษรภาษาอื่นปนมา (อาหรับ/จีน/รัสเซีย…) — เขียนใหม่)
-  ตั้งเวลาโพสต์ 15:49
-  ✓ ลงสตอรี่แล้ว id=1789215899454232
-  ✓ โพสต์แล้ว id=1035175489660889
-
-[4] เดลินิวส์: ทลายนอมินี “มังกรทอง วู” มุกดาหาร รวบผัวเมียจีน-คนไทย ยอดขายออนไลน์พุ่ง 131 ล้าน
-  ตั้งเวลาโพสต์ 16:00
-  ✓ ลงสตอรี่แล้ว id=1380797740757111
-  ✓ โพสต์แล้ว id=1035175769660861
-
-[5] ไทยรัฐ: รัฐบาลเผย ปริมาณจราจรบน M6 ขาออกแซงถนนมิตรภาพเป็นครั้งแรก ช่วยแบ่งเบาการจราจรได้ถึง 54%
-  ตั้งเวลาโพสต์ 16:11
-  ✓ ลงสตอรี่แล้ว id=1702688207919432
-  ✓ โพสต์แล้ว id=1035176026327502
-Gemini waiting: 85 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=64, gemini-flash-latest 200=1, gemini-flash-latest network=2
+Gemini waiting: 227 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=22, gemini-3.5-flash-lite 503=6, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=11, gemini-flash-lite-latest 503=4

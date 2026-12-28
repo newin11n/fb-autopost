@@ -105,7 +105,7 @@ class EditorialTests(unittest.TestCase):
 
     def test_analysis_rejects_missing_qc_and_unrelated_opaque_image(self):
         from windista_editorial import analysis_scene
-        import tempfile
+        import tempfile,hashlib
         from PIL import Image,ImageDraw
         from pathlib import Path
         with tempfile.TemporaryDirectory() as tmp:
@@ -113,7 +113,8 @@ class EditorialTests(unittest.TestCase):
             for i,color in enumerate(("red","green","blue")):
                 p=Path(tmp)/f"{i}.png"
                 im=Image.new("RGBA",(180,340)); ImageDraw.Draw(im).ellipse((20,10,160,340),fill=color);im.save(p)
-                items.append({"path":str(p),"name":f"player-{i}","source":"https://example.test/verified","cutout_qa":True,"pose_qa":True})
+                items.append({"path":str(p),"name":f"player-{i}","source":"https://example.test/verified","cutout_qa":True,"pose_qa":True,"cutout_review":dict.fromkeys(("native_100","edges_200","source_compared","hair_arms_kit_intact","no_halo","no_holes_or_fragments","light_and_dark_backgrounds"),True)})
+                items[-1]["cutout_review"].update({"notes":"synthetic fixture only","sha256":hashlib.sha256(p.read_bytes()).hexdigest()})
             out=analysis_scene(items)
             self.assertEqual(out.width,1080)
             self.assertGreaterEqual(out.height,610)
@@ -126,6 +127,12 @@ class EditorialTests(unittest.TestCase):
             items[0]["cutout_qa"]=False
             with self.assertRaises(ValueError):analysis_scene(items)
             items[0]["cutout_qa"]=True
+            removed=items[0].pop("cutout_review")
+            with self.assertRaises(ValueError):analysis_scene(items)
+            items[0]["cutout_review"]=removed
+            items[0]["cutout_review"]["edges_200"]=False
+            with self.assertRaises(ValueError):analysis_scene(items)
+            items[0]["cutout_review"]["edges_200"]=True
             Image.new("RGB",(180,340),"red").save(items[0]["path"])
             with self.assertRaises(ValueError):analysis_scene(items)
 if __name__=='__main__': unittest.main()

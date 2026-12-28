@@ -3,7 +3,7 @@ Shared by the GitHub pipeline and the local manual renderer. Chromium shapes Tha
 with bundled fonts. All news and analysis cards use a fixed 4:5 mobile layout
 and a true translucent frosted-glass headline. Original photos are contained.
 """
-import html, io, math, os, re, shutil, subprocess, tempfile
+import html, io, math, os, re, shutil, subprocess, tempfile, hashlib
 from pathlib import Path
 from PIL import Image
 
@@ -99,6 +99,15 @@ def analysis_scene(subjects, background=None):
             raise ValueError("Every subject needs identity, source and passed cutout QA")
         if not s.get("pose_qa"):
             raise ValueError("Verify expressive current-season pose or confirm no better genuine action pose is available")
+        # A small thumbnail or a bare cutout_qa boolean is not sufficient.
+        # The exact final matte must have been compared against its unedited
+        # source at native pixels and magnified edges on light/dark backgrounds.
+        review=s.get("cutout_review") or {}
+        required=("native_100", "edges_200", "source_compared", "hair_arms_kit_intact", "no_halo", "no_holes_or_fragments", "light_and_dark_backgrounds")
+        if not all(review.get(k) is True for k in required) or not str(review.get("notes", "")).strip():
+            raise ValueError("QC HOLD: unverified cutout edges; review original at 100/200% or use a genuine natural portrait")
+        if hashlib.sha256(Path(s["path"]).read_bytes()).hexdigest()!=review.get("sha256"):
+            raise ValueError("QC HOLD: cutout changed after edge review")
         with Image.open(s["path"]) as source:
             if "A" not in source.getbands(): raise ValueError("Subject must be transparent")
             im=source.convert("RGBA")

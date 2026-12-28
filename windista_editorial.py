@@ -15,25 +15,24 @@ HEADLINE_TARGET = 94
 HEADLINE_MIN = 84
 HEADLINE_MAX_LINES = 3
 
-def photo_layout_priority(width, height):
-    """Score genuine full-photo composition, before spending vision quota.
+# A 4:5 source must visibly occupy >=94% of BOTH canvas dimensions.
+# Containment preserves every original pixel; any slight margin is background only.
+MIN_FRAME_COVERAGE = .94
 
-    Portraits/squares are preferred, modest landscapes may be naturally
-    top-aligned, narrow horizontal bands are held rather than stretched/cropped.
-    """
+def photo_layout_priority(width, height):
+    """Accept only genuine near-4:5 portraits or a verified 4:5 composed scene."""
     if width <= 0 or height <= 0:
         return 0
-    ratio = width / height
-    if .55 <= ratio <= 1.05:
-        return 3
-    if .50 <= ratio <= 1.55:
-        return 2
-    return 0
+    scale = min(W / width, H / height)
+    return 3 if min(width * scale / W, height * scale / H) >= MIN_FRAME_COVERAGE else 0
+
+def require_full_frame(width, height):
+    if not photo_layout_priority(width, height):
+        raise RuntimeError("QC HOLD: actual photo does not fill >=94% of both 4:5 dimensions; find a genuine portrait or verified full scene, never crop")
 
 def panel_top(width, height):
-    """Keep the full genuine image high and avoid an empty blurred band."""
-    _, (_, y, _, ph) = photo_geometry(width, height)
-    return int(max(720, min(842, y + ph + 20)))
+    """Headline always overlays the full scene rather than sitting below a strip."""
+    return 842
 
 def photo_geometry(width, height, face=None):
     """Fixed 4:5 artwork; retain every original pixel without stretch or crop."""
@@ -41,7 +40,7 @@ def photo_geometry(width, height, face=None):
         raise ValueError("invalid photo")
     scale = min(W/width, H/height)
     pw, ph = width*scale, height*scale
-    return "wide", ((W-pw)/2, 0, pw, ph)
+    return "wide", ((W-pw)/2, (H-ph)/2, pw, ph)
 
 def canvas_size(width,height,face=None):
     photo_geometry(width,height,face)
@@ -253,6 +252,7 @@ def _rich(text, highlights=()):
 
 
 def editorial_html(photo_path, width, height, headline, label="", highlight=None, speaker="", quote=False, logo_path=LOGO, face=None):
+    require_full_frame(width,height)
     _, (x,y,pw,ph)=photo_geometry(width,height,face)
     photo_uri=Path(photo_path).resolve().as_uri()
     logo_uri=Path(logo_path).resolve().as_uri()
@@ -269,7 +269,7 @@ def editorial_html(photo_path, width, height, headline, label="", highlight=None
 @font-face{{font-family:Kanit;src:url('{font_uri}')}}@font-face{{font-family:ThaiMed;src:url('{med_uri}')}}
 *{{box-sizing:border-box}} html,body{{margin:0;width:1080px;height:1350px;overflow:hidden}}body{{font-family:Kanit,sans-serif;color:#fff;background:#10182b}}
 .canvas{{position:relative;width:1080px;height:1350px;overflow:hidden;background:#10182b}}
-.extension{{position:absolute;inset:0;background-image:url('{photo_uri}');background-size:cover;background-position:center;filter:blur(42px) brightness(.58);transform:scale(1.12)}}
+.extension{{position:absolute;inset:0;background-image:url('{photo_uri}');background-size:cover;background-position:center;filter:blur(20px) brightness(.85);transform:scale(1.02)}}
 .photo{{position:absolute;left:{x:.3f}px;top:{y:.3f}px;width:{pw:.3f}px;height:{ph:.3f}px;object-fit:contain;display:block;filter:none}}
 .veil{{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 54%,rgba(10,19,35,.12) 67%,rgba(12,18,32,.52) 100%);}}
 .logo{{position:absolute;left:38px;top:30px;width:180px;height:80px;object-fit:contain;z-index:4;filter:drop-shadow(0 4px 8px #0008)}}
@@ -308,8 +308,7 @@ def chrome_path():
 
 def render(photo, headline, label="", highlight=None, speaker="", quote=False, face=None):
     """Render exact CSS layout in isolated Chromium. No GUI / existing profile."""
-    if not photo_layout_priority(*photo.size):
-        raise RuntimeError("Windista photo is too narrow for a natural full-frame 4:5 card; seek a genuine portrait or verified composed scene")
+    require_full_frame(*photo.size)
     with tempfile.TemporaryDirectory(prefix="windista-editorial-") as tmp:
         p=Path(tmp)
         src=p/"source.png"

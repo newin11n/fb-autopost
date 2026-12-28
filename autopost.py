@@ -353,7 +353,7 @@ def get_photo(item, min_width=800, page_cfg=None):
         if not 0.5 <= r <= 2.4:
             continue
         if full_photo(page_cfg) and not editorial.photo_layout_priority(*im.size):
-            print("  ข้ามภาพแนวนอนแคบ: หาภาพเต็มเฟรมจริงแทน")
+            print("  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป")
             continue
         if valid_candidates >= (page_cfg or {}).get("_photo_source_limit",999):
             break
@@ -544,18 +544,20 @@ def vision_json(model, buf, prompt, cache_key, required):
 
 def card_qc(card_bytes, page_cfg, headline=""):
     """ตรวจการ์ดที่ทำเสร็จแล้วก่อนโพสต์ (ผู้ใช้สั่ง 2026-12-10: ตรวจก่อนโพสต์ ไม่ใช่โพสต์แล้วตามลบ)
-    คืน (ผ่าน?, เหตุผล) — ถ้า AI ใช้ไม่ได้ ให้ผ่าน (ไม่ให้ระบบหยุดโพสต์)"""
+    คืน (ผ่าน?, เหตุผล) — missing or unreadable QC always holds publication"""
     global _CFG
     if not os.environ.get("GEMINI_API_KEY"):
-        return True, ""
+        return False, "QC ไม่พร้อม: ไม่มีบริการตรวจภาพ"
     _CFG = _CFG or load_config()
     try:
         im = Image.open(io.BytesIO(card_bytes)).convert("RGB")
+        if preserve_photo(page_cfg) and im.size != (1080,1350):
+            return False, "QC HOLD: การ์ดต้องมีขนาด 1080x1350"
         im.thumbnail((1000, 1000))
         buf = io.BytesIO()
         im.save(buf, "JPEG", quality=85)
     except Exception:
-        return True, ""
+        return False, "QC HOLD: อ่านภาพการ์ดไม่ได้"
     own = "WINDISTA / วินดิสต้า" if page_cfg.get("card_style") == "windista_x" else "เต่าติดเทอร์โบ และบรรทัด \"ภาพ/ที่มา: ...\""
     prompt = f"""นี่คือการ์ดข่าวที่เพจเราทำเสร็จแล้ว กำลังจะโพสต์ลง Facebook ช่วยตรวจหาข้อผิดพลาด
 ของของเพจเราเอง (ไม่นับเป็นข้อผิด): โลโก้ {own}, ป้ายสีเหลือง/แดง, พาดหัวตัวใหญ่สีขาว/เหลือง/แดงของเรา, เครื่องหมายคำพูดสีเหลือง, ชื่อคนพูด
@@ -575,7 +577,9 @@ def card_qc(card_bytes, page_cfg, headline=""):
     if full_photo(page_cfg):
         prompt += ("\nเกณฑ์ weak ของ Windista รวมถึงภาพจริงที่เหลือเพียงแถบแนวนอนเล็ก ๆ กลางพื้นเบลอ, "
                    "ตัวคนเล็กเกิน, หรือพาดหัวเล็กไม่เด่นแบบปกคลิป; ตรวจหัว หน้าคน และท่าทางไม่โดนตัด "
-                   "ภาพรวมบุคคลที่ตัดต่อจากภาพจริงต้องมีขอบเนียนและฉากหลังมีมิติ.")
+                   "ภาพรวมบุคคลที่ตัดต่อจากภาพจริงต้องมีขอบเนียนและฉากหลังมีมิติ. "
+                   "ให้ weak=true ถ้าภาพจริงสิ้นสุดเป็นเส้นตรงเหนือกรอบข้อความ หรือแบ่งเป็นภาพครึ่งบนกับพื้นเบลอครึ่งล่าง ไม่ใช่ภาพเต็มแนวตั้งซ้อนกรอบข้อความ. "
+                   "ตรวจว่าข้อความคำพูดมีชื่อผู้พูดไม่สับสนกับคนในภาพ.")
     models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
     for model in model_rounds(models):
         try:
@@ -620,11 +624,13 @@ def rendered_face_safe(im, page_cfg, fbot, bottom_clear):
     if not preserve_photo(page_cfg):
         return (bottom_clear or fbot<=.55) and fbot<=.62
     if full_photo(page_cfg):
+        if not editorial.photo_layout_priority(*im.size):
+            return False
         _,(_,y,_,h)=editorial.photo_geometry(*im.size)
         text_top=editorial.panel_top(*im.size)
     else:
-        scale=min(1080/im.width,980/im.height);h=im.height*scale
-        y=max(0,(940-h)/2)
+        scale=min(1080/im.width,1350/im.height);h=im.height*scale
+        y=max(0,(1350-h)/2)
         # Thai_news reserves up to 30% of 1350 plus the credit, but leave a margin.
         text_top=845
     return y+h*fbot<=text_top-25 and (bottom_clear or y+h*fbot<=text_top-120)
@@ -635,7 +641,7 @@ def photo_looks_good(im, item, page_cfg):
     global _CFG, PHOTO_AI_CALLS
     match_focus = match_photo_focus(item, page_cfg)
     if not os.environ.get("GEMINI_API_KEY"):
-        return not bool(match_focus) and not full_photo(page_cfg)  # never pass unchecked Windista or match photos
+        return not bool(match_focus) and not preserve_photo(page_cfg)  # never pass unchecked page or match photos
     _CFG = _CFG or load_config()
     item.pop("_subj", None)
     small = im.copy()
@@ -1612,10 +1618,10 @@ def portrait_canvas(photo):
     # remains contained at its original aspect ratio, including both edges.
     bg = cover(src, W, H, 0.5).filter(ImageFilter.GaussianBlur(34))
     bg = Image.blend(bg, Image.new("RGB", (W, H), (10, 10, 12)), 0.50)
-    scale = min(W/src.width, 980/src.height)
+    scale = min(W/src.width, H/src.height)
     ph = src.resize((max(1,round(src.width*scale)),max(1,round(src.height*scale))),Image.LANCZOS)
     x = (W-ph.width)//2
-    y = max(0,(940-ph.height)//2)
+    y = max(0,(H-ph.height)//2)
     bg.paste(ph,(x,y))
     return bg.convert("RGBA")
 

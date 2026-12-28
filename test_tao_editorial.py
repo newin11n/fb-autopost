@@ -116,11 +116,13 @@ class FreshNewsRecoveryTests(unittest.TestCase):
         self.assertEqual(one["_extra"],[two])
     def test_actual_portrait_safe_face_not_rejected(self):
         from PIL import Image
-        # 0.78 of a wide source was rejected by old 0.62 threshold, but the
-        # actual 4:5 layout puts it above the headline.
-        im=Image.new("RGB",(1600,900))
-        self.assertTrue(a.rendered_face_safe(im,{"card_style":"windista_x"},.78,True))
-        self.assertTrue(a.rendered_face_safe(im,{"card_style":"thai_news"},.78,True))
+        # Actual portrait with an unobstructed face passes; a wide source
+        # cannot be selected for Windista even if the face itself fits.
+        im=Image.new("RGB",(1080,1350))
+        self.assertTrue(a.rendered_face_safe(im,{"card_style":"windista_x"},.45,True))
+        self.assertTrue(a.rendered_face_safe(im,{"card_style":"thai_news"},.45,True))
+        self.assertFalse(a.rendered_face_safe(Image.new("RGB",(1600,900)),{"card_style":"windista_x"},.4,True))
+        self.assertFalse(a.rendered_face_safe(im,{"card_style":"windista_x"},.78,True))
         self.assertFalse(a.rendered_face_safe(Image.new("RGB",(900,1600)),{"card_style":"thai_news"},.98,True))
     def test_review_budget_is_enforced_before_uncached_vision_call(self):
         import os

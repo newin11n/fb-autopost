@@ -13,7 +13,7 @@ class EditorialTests(unittest.TestCase):
                 self.assertEqual(mode,"wide")
                 self.assertAlmostEqual(x,(W-w)/2)
     def test_edge_to_edge_no_frame(self):
-        for width,height,face in [(1500,1702,(.44,.70)),(1920,1080,(.3,.7)),(900,1500,(.5,.8))]:
+        for width,height,face in [(1400,1830,(.44,.70)),(1080,1350,(.3,.7)),(1100,1350,(.5,.8))]:
             mode,(x,y,w,h)=photo_geometry(width,height,face)
             self.assertGreaterEqual(y,0)
             self.assertLessEqual(x+w,W+.001)
@@ -48,10 +48,14 @@ class EditorialTests(unittest.TestCase):
         from windista_editorial import photo_layout_priority, panel_top
         self.assertEqual(photo_geometry(1080,1350)[1],(0,0,1080,1350))
         self.assertEqual(photo_layout_priority(1080,1350),3)
-        self.assertEqual(photo_layout_priority(1200,820),2)
+        self.assertEqual(photo_layout_priority(1200,820),0)
+        self.assertEqual(photo_layout_priority(1080,720),0)
+        self.assertEqual(photo_layout_priority(1400,1830),3)
+        self.assertEqual(photo_layout_priority(1000,1000),0)
         self.assertEqual(photo_layout_priority(1920,1080),0)
         self.assertEqual(panel_top(1080,1350),842)
-        self.assertLess(panel_top(1200,820),842)
+        self.assertEqual(panel_top(1400,1830),842)
+        with self.assertRaises(RuntimeError):editorial_html("/tmp/test.jpg",1200,820,"ข่าวทดสอบ")
 
     def test_new_quote_layout_with_3_semantic_lines(self):
         from PIL import Image
@@ -70,8 +74,8 @@ class EditorialTests(unittest.TestCase):
             render(Image.new("RGB",(1920,1080)),"ข่าวสั้นทดสอบ")
 
     def test_only_attributed_quote(self):
-        head=editorial_html('/tmp/test.jpg',900,1500,'ข่าวทดสอบ','REPORT')
-        quote=editorial_html('/tmp/test.jpg',900,1500,'คำทดสอบ','QUOTE',speaker='ผู้พูด')
+        head=editorial_html('/tmp/test.jpg',1080,1350,'ข่าวทดสอบ','REPORT')
+        quote=editorial_html('/tmp/test.jpg',1080,1350,'คำทดสอบ','QUOTE',speaker='ผู้พูด')
         self.assertNotIn('<div class="quote">“</div>',head)
         self.assertIn('<div class="quote">“</div>',quote)
         self.assertIn('object-fit:contain',head)

@@ -33,7 +33,7 @@ class CardCheck(unittest.TestCase):
     def run_qc(self,**flag):
         import io
         from PIL import Image
-        b=io.BytesIO(); Image.new("RGB",(50,60)).save(b,"JPEG"); seen={}
+        b=io.BytesIO(); Image.new("RGB",(1080,1350)).save(b,"JPEG"); seen={}
         keys=["ghost_text","other_logo","face_covered","head_cut","foreign_text","weak","text_wrong","text_overlap"]
         def vj(m,buf,prompt,key,req): seen["p"]=prompt; return dict(dict.fromkeys(keys,False),**flag)
         with patch.dict(a.os.environ,{"GEMINI_API_KEY":"x"}),patch.object(a,"vision_json",side_effect=vj): r=a.card_qc(b.getvalue(),{"card_style":"windista_x"},"h")

@@ -1,7 +1,7 @@
 """Windista editorial cards: original photo always contained, never cropped.
 Shared by the GitHub pipeline and the local manual renderer. Chromium shapes Thai
-with the bundled fonts. Portrait photos get a side caption; landscape gets a
-full-width edge-to-edge photo with seamless gradient overlay. No other-page branding.
+with bundled fonts. All original photos use one full-width scene and a
+bottom gradient. Analysis composes transparent real subjects in one scene.
 """
 import html, io, math, os, re, shutil, subprocess, tempfile
 from pathlib import Path
@@ -9,44 +9,78 @@ from PIL import Image
 
 BASE = Path(__file__).resolve().parent
 LOGO = BASE / "logos" / "498481313357999.png"
-W, H = 1080, 1350
+W, H = 1080, 2240
 COLORS = {"focus": "#FF5959", "gold": "#FFD940"}
 
 def photo_geometry(width, height, face=None):
-    """Full original image scaled proportionally, edge-aligned; never crop.
-    Portraits use the available side space, wider originals use an edge-to-edge
-    flowing bottom fade, never a framed inset. Text is kept outside face bounds.
+    """Single-scene full original, proportional, centered, no lateral text panel.
+
+    The canvas grows with the original aspect ratio. Very tall originals are
+    contained with a soft edge extension instead of cropping the photograph.
     """
     if width <= 0 or height <= 0:
         raise ValueError("invalid photo")
-    ratio=width/height
-    if ratio <= 1.05:
-        max_width=min(W,H*ratio)
-        try:
-            fa,fb=map(float,face or ())
-            if not 0 <= fa < fb <= 1: raise ValueError()
-            max_width=min(max_width,610/max(1-fa,.01))
-        except (ValueError,TypeError):
-            max_width=min(max_width,610)
-        pw=max_width;ph=pw/ratio
-        return "side",(W-pw,0,pw,ph)
-    # Wide photo spans the canvas edge to edge. No margins, no shadow frame.
-    # The caption lives at bottom and is blended into the real photograph.
-    pw=W;ph=pw/ratio
-    try:
-        fa,fb=map(float,face or ())
-        if .43<=fa<fb<=1 and ph>=475:
-            return "overlay_side",(0,0,pw,ph)
-    except (ValueError,TypeError): pass
-    return "wide",(0,0,pw,ph)
-
+    scale = min(W/width, (H-180)/height)
+    pw,ph = width*scale,height*scale
+    return "wide",((W-pw)/2,0,pw,ph)
 
 def canvas_size(width,height,face=None):
-    mode,(_,_,_,ph)=photo_geometry(width,height,face)
-    if mode=="side": return W,min(H,max(900,round(ph+65)))
-    if mode=="overlay_side": return W,round(ph)
-    return W,min(H,max(740,round(ph)+120))
+    _,(_,_,_,ph)=photo_geometry(width,height,face)
+    return W,min(H,max(740,round(ph)+180))
 
+def analysis_scene(subjects):
+    """Compose verified real transparent player assets into one editorial scene.
+
+    Each item has path/name/source; alpha assets must already have passed
+    visual cutout QA. The scene is a graphic, not a claim of a shared event.
+    No content-aware cropping, no real-photo regeneration, no split panels.
+    """
+    from PIL import ImageDraw, ImageFilter
+    if not 2 <= len(subjects) <= 5:
+        raise ValueError("Analysis requires 2–5 relevant people with verified transparent photos")
+    if len({s.get("name","").casefold().strip() for s in subjects})!=len(subjects):
+        raise ValueError("Repeated analysis subject")
+    ims=[]
+    for s in subjects:
+        if not s.get("name") or not s.get("source") or not s.get("cutout_qa"):
+            raise ValueError("Every subject needs identity, source and passed cutout QA")
+        with Image.open(s["path"]) as source:
+            if "A" not in source.getbands(): raise ValueError("Subject must be transparent")
+            im=source.convert("RGBA")
+        alpha=im.getchannel("A")
+        if alpha.getextrema()[0]>8 or alpha.getextrema()[1]<220:
+            raise ValueError("Opaque or invalid subject cutout")
+        bbox=alpha.getbbox()
+        if not bbox: raise ValueError("Empty subject cutout")
+        ims.append(im.crop(bbox)) # remove empty transparent padding only; preserve all opaque pixels
+    w=1080; n=len(ims)
+    # Main subject goes in the middle (index n//2), with a wider share.
+    weights=[1.0]*n; weights[n//2]=1.40
+    slots=[]; x=0
+    for wt in weights:
+        sw=w*wt/sum(weights); slots.append((x,sw)); x+=sw
+    scaled=[]
+    for im,(_,sw) in zip(ims,slots):
+        scale=min(sw*1.12/im.width,850/im.height)
+        scaled.append(im.resize((round(im.width*scale),round(im.height*scale)),Image.LANCZOS))
+    h=max(610,max(im.height for im in scaled)+100)
+    bg=Image.new("RGB",(w,h))
+    px=bg.load()
+    for y in range(h):
+        for x in range(w):
+            glow=max(0,1-((x-w/2)**2/650**2+(y-h*.35)**2/(h*.9)**2)**.5)
+            px[x,y]=(int(9+35*glow),int(12+46*glow),int(22+71*glow))
+    scene=bg.convert("RGBA")
+    # Back-to-front, main subject last, with side subjects symmetrically aligned.
+    order=sorted(range(n),key=lambda i: -abs(i-n//2))
+    for i in order:
+        im=scaled[i]; x0,sw=slots[i]
+        x=round(x0+sw/2-im.width/2); y=h-im.height-25
+        x=max(0,min(w-im.width,x))
+        shadow=Image.new("RGBA",im.size,(0,0,0,100)); shadow.putalpha(im.getchannel("A").point(lambda a:a//3))
+        scene.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(10)),(x,y))
+        scene.alpha_composite(im,(x,y))
+    return scene.convert("RGB")
 
 def _rich(text, highlights=()):
     """Thai headlines wrap only at explicit word/phrase boundaries.
@@ -119,8 +153,8 @@ def editorial_html(photo_path, width, height, headline, label="", highlight=None
     elif mode=="overlay_side":
         panel=(30,98,410,canvas_h-110); logo=(30,22,136,58); text_size=38 if not is_quote else 35
     else:
-        top=max(350,round(y+ph-130)); panel=(44,top,992,canvas_h-top-16); logo=(38,25,164,73)
-        text_size=50 if not is_quote else 45
+        top=max(300,round(y+ph-145)); panel=(44,top,992,canvas_h-top-16); logo=(38,25,164,73)
+        text_size=62 if not is_quote else 52
     # The original photo touches the edge. Soft gradients are composited on
     # the photograph, rather than surrounding it with a rectangular frame.
     if mode!="wide":
@@ -141,7 +175,8 @@ def editorial_html(photo_path, width, height, headline, label="", highlight=None
 @font-face{{font-family:Thai;src:url('{font_uri}')}}@font-face{{font-family:ThaiMed;src:url('{med_uri}')}}@font-face{{font-family:Kanit;src:url('{quote_font}')}}
 *{{box-sizing:border-box}} html,body{{margin:0;width:1080px;height:{canvas_h}px;overflow:hidden}}body{{background:#0a0d17;font-family:Thai, sans-serif;color:#fff}}
 .canvas{{position:relative;width:1080px;height:{canvas_h}px;overflow:hidden;background:radial-gradient(ellipse at 10% 100%,#481c28 0%,transparent 42%),#0e1320}}
-.mesh{{position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0px 62px,#ffffff08 64px 65px,transparent 67px 113px);opacity:.55}}
+.mesh{{position:absolute;inset:0;background:#0e1320}}
+.extension{{position:absolute;inset:0;background-image:url('{photo_uri}');background-size:cover;background-position:center top;filter:blur(34px) brightness(.48);transform:scale(1.06);opacity:{1 if pw<W-.5 else 0}}}
 .photo{{position:absolute;left:{x:.3f}px;top:{y:.3f}px;width:{pw:.3f}px;height:{ph:.3f}px;object-fit:contain;object-position:center;display:block;filter:none}}
 .veil{{position:absolute;inset:0;pointer-events:none;background:{veil}}}
 .logo{{position:absolute;left:{lx}px;top:{ly}px;width:{lw}px;height:{lh}px;object-fit:contain;z-index:4;filter:drop-shadow(0px 4px 10px #000a)}}
@@ -151,17 +186,17 @@ def editorial_html(photo_path, width, height, headline, label="", highlight=None
 .quote{{font-family:Kanit;font-size:{72 if mode=="overlay_side" else (132 if mode=="side" else 52)}px;line-height:.68;color:#FFD940;height:{45 if mode=="overlay_side" else (82 if mode=="side" else 32)}px;align-self:center;text-shadow:0 6px 14px #0006}}
 .tag{{color:#FFD940;font-family:Kanit;font-size:{23 if mode=="overlay_side" else (32 if mode=="side" else 29)}px;letter-spacing:3px;border-bottom:4px solid #FF5959;padding:0 0 7px}}
 h1{{width:100%;margin:0;line-height:1.34;font-size:{text_size}px;letter-spacing:-.45px;font-weight:600;overflow-wrap:normal;word-break:normal;text-wrap:balance;text-shadow:0 4px 14px #0008}}
-.nowrap{{display:inline-block;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}} h1 em{{color:#FF5959;font-style:normal;text-shadow:0 2px 9px #000a}} .speaker{{font-family:ThaiMed;font-size:{28 if mode=="overlay_side" else (40 if mode=="side" else 29)}px;line-height:1.3;display:flex;align-items:center;gap:13px;color:#fff;max-width:100%;white-space:normal}}
+.nowrap{{display:inline-block;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}} h1 em{{color:#FFD940;font-style:normal;text-shadow:0 2px 9px #000a}} .speaker{{font-family:ThaiMed;font-size:{28 if mode=="overlay_side" else (40 if mode=="side" else 29)}px;line-height:1.3;display:flex;align-items:center;gap:13px;color:#fff;max-width:100%;white-space:normal}}
 .speaker span{{height:37px;width:4px;min-width:4px;background:#FFD940;display:inline-block}}
 .echo{{position:absolute;font-family:Kanit;font-size:286px;line-height:1;left:260px;bottom:6px;color:#ff595926;pointer-events:none}}
-</style><div class="canvas"><div class="mesh"></div><img class="photo" src="{photo_uri}"><div class="veil"></div><div class="ornament"></div><img class="logo" src="{logo_uri}"><div class="panel"><div class="copy">{mark}<h1 id="head">{head}</h1>{attr}</div></div>{tail}</div>
+</style><div class="canvas"><div class="mesh"></div><div class="extension"></div><img class="photo" src="{photo_uri}"><div class="veil"></div><div class="ornament"></div><img class="logo" src="{logo_uri}"><div class="panel"><div class="copy">{mark}<h1 id="head">{head}</h1>{attr}</div></div>{tail}</div>
 <script>
 document.fonts.ready.then(()=>{{
  const panel=document.querySelector('.panel'), copy=document.querySelector('.copy'), h=document.querySelector('h1');
  const units=[...h.querySelectorAll('.nowrap')];
  const bad=()=> copy.scrollHeight>panel.clientHeight-4 || h.scrollWidth>h.clientWidth+1 || units.some(u=>u.getBoundingClientRect().width>h.clientWidth+1);
  let fs=parseFloat(getComputedStyle(h).fontSize);
- while(bad()&&fs>33){{fs--;h.style.fontSize=fs+'px';}}
+ while(bad()&&fs>36){{fs--;h.style.fontSize=fs+'px';}}
  if(bad()){{document.documentElement.dataset.fit='fail';document.body.style.border='8px solid #f00';}}
  else {{
   document.documentElement.dataset.fit='ok';

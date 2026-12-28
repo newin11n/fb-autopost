@@ -589,6 +589,8 @@ def photo_looks_good(im, item, page_cfg):
  "bottom_clear": true ถ้าช่วง 40% ล่างของภาพ (ที่จะวางพาดหัวทับ) ไม่มีใบหน้าคน และไม่ใช่จุดสำคัญของภาพ
    (เช่น ท่าทางยิงประตู ฉลองประตู มือที่กำลังชี้/ชูถ้วย สีหน้า) — ถ้ามีแค่ลำตัว ขา พื้นสนาม ฉากหลัง โต๊ะ ถือว่า true,
  "score": 1-10 ความสวยและคมชัดของภาพ และความเหมาะกับการเป็นภาพข่าวที่มีพาดหัว (เบลอ แตก มืด ภาพเล็กต่อกันหลายรูป ซูมไกลจนเห็นคนเล็กนิดเดียว = ต่ำ)}"""
+    if full_photo(page_cfg):
+        prompt += "\nกรณีข่าวเอ่ยถึงหรือเปรียบเทียบหลายบุคคลหลัก ภาพต้องเห็นบุคคลหลักที่กล่าวถึงอย่างชัดเจน หรือภาพเหตุการณ์ร่วมกันจริง ไม่ใช้ภาพเซลฟี่ของคนที่ไม่ตอบประเด็น ไม่เห็นบุคคลหลักให้ relevant=false"
     if match_focus:
         prompt += ("\nกฎภาพข่าวคู่ฟุตบอล: ถ้าเป็นข่าวการแข่งขันจริงของ " + match_focus +
                    " เลือกภาพเหตุการณ์เกมเดียวกันที่เห็นนักเตะทั้งสองทีมก่อน หรือภาพนักเตะทีมที่เพจเน้น (" + match_focus +
@@ -1762,6 +1764,19 @@ def schedule_slots(n, spread_min=55, first_min=11):
 
 
 def render_card(post, item, cfg, page):
+    if full_photo(page):
+        people=post.get("people") or item.get("people") or []
+        subjects=post.get("subjects") or item.get("subjects") or []
+        if subjects:
+            if people and {s["name"] for s in subjects}!={str(x) for x in people}:
+                raise RuntimeError("Windista analysis must include all named primary subjects")
+            photo=editorial.analysis_scene(subjects)
+            return editorial.render(photo,post["headline"],label=post.get("label") or "ANALYSIS",
+                                    highlight=post.get("highlight"),speaker=post.get("speaker",""))
+        if str(post.get("label","")).upper()=="ANALYSIS" and len(people)!=1:
+            raise RuntimeError("Multi-person analysis requires a verified transparent subject scene")
+        if len(people)>1 and not item.get("group_photo_qa"):
+            raise RuntimeError("Multi-person news requires real group photo QA or verified subject scene")
     photo = None if item.get("google") else get_photo(item, page_cfg=page)
     if photo is not None:
         credit = item["source"] + (f" (ภาพ: {item['_photo_source']})" if item.get("_photo_source") else "")

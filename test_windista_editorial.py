@@ -10,8 +10,8 @@ class EditorialTests(unittest.TestCase):
                 self.assertLessEqual(x+w,W+.001)
                 self.assertLessEqual(y+h,H+.001)
                 self.assertAlmostEqual(w/h,wh[0]/wh[1],places=6)
-                if mode=="side" and face:
-                    self.assertGreaterEqual(x+w*face[0], 470)
+                self.assertEqual(mode,"wide")
+                self.assertAlmostEqual(x,(W-w)/2)
     def test_edge_to_edge_no_frame(self):
         for width,height,face in [(1500,1702,(.44,.70)),(1920,1080,(.3,.7)),(900,1500,(.5,.8))]:
             mode,(x,y,w,h)=photo_geometry(width,height,face)
@@ -20,6 +20,8 @@ class EditorialTests(unittest.TestCase):
             self.assertAlmostEqual(w/h,width/height)
             markup=editorial_html("/tmp/test.jpg",width,height,"หัวข่าว",face=face)
             self.assertNotIn("box-shadow:0 2px 50px",markup)
+            self.assertIn("object-fit:contain",markup)
+            self.assertEqual(mode,"wide")
             self.assertIn("class=\"veil\"",markup)
     def test_markup_escape_and_line(self):
         r=_rich("<img>[มาดริด]|ลาลีกา","มาดริด")
@@ -54,4 +56,26 @@ class EditorialTests(unittest.TestCase):
         self.assertNotIn('<div class="quote">“</div>',head)
         self.assertIn('<div class="quote">“</div>',quote)
         self.assertIn('object-fit:contain',head)
+    def test_analysis_rejects_missing_qc_and_unrelated_opaque_image(self):
+        from windista_editorial import analysis_scene
+        import tempfile
+        from PIL import Image,ImageDraw
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as tmp:
+            items=[]
+            for i,color in enumerate(("red","green","blue")):
+                p=Path(tmp)/f"{i}.png"
+                im=Image.new("RGBA",(180,340)); ImageDraw.Draw(im).ellipse((20,10,160,340),fill=color);im.save(p)
+                items.append({"path":str(p),"name":f"player-{i}","source":"https://example.test/verified","cutout_qa":True})
+            out=analysis_scene(items)
+            self.assertEqual(out.width,1080)
+            self.assertGreaterEqual(out.height,610)
+            self.assertLessEqual(out.height,950)
+            self.assertEqual(out.mode,"RGB")
+            with self.assertRaises(ValueError):analysis_scene(items[:1])
+            items[0]["cutout_qa"]=False
+            with self.assertRaises(ValueError):analysis_scene(items)
+            items[0]["cutout_qa"]=True
+            Image.new("RGB",(180,340),"red").save(items[0]["path"])
+            with self.assertRaises(ValueError):analysis_scene(items)
 if __name__=='__main__': unittest.main()

@@ -28,6 +28,17 @@ class PipelineTests(unittest.TestCase):
         with patch.object(ap,'get_photo',return_value=None):
             with self.assertRaises(RuntimeError):
                 ap.render_card({'headline':'ข่าวทดสอบ'},{'source':'test'},{},{'card_style':'windista_x'})
+    def test_analysis_requires_named_cutouts(self):
+        page={'card_style':'windista_x'}
+        post={'headline':'ถ้าโอลิเซ่มา ใครต้องหลีกทาง?', 'label':'ANALYSIS','people':['Olise','Rodrygo']}
+        with patch.object(ap,'get_photo',side_effect=AssertionError("must not fall back to unrelated photo")):
+            with self.assertRaises(RuntimeError): ap.render_card(post,{'source':'test'}, {}, page)
+            post['subjects']=[{'name':'Olise'},{'name':'Rodrygo'}]
+            im=Image.new('RGB',(1080,610))
+            with patch.object(ap.editorial,'analysis_scene',return_value=im), patch.object(ap.editorial,'render',return_value=b'ANALYSIS') as r:
+                self.assertEqual(ap.render_card(post,{'source':'test'}, {}, page),b'ANALYSIS')
+                self.assertEqual(r.call_args.kwargs['label'],'ANALYSIS')
+                self.assertIs(r.call_args.args[0],im)
     def test_real_render_preserves_both_edges(self):
         from PIL import ImageDraw
         im=Image.new('RGB',(1200,674),(35,35,35))
@@ -36,7 +47,7 @@ class PipelineTests(unittest.TestCase):
         d.rectangle((1095,150,1199,360),fill=(20,220,40))
         item={'source':'test','_photo':im,'_photo_uncropped':True}
         out=Image.open(io.BytesIO(ap.render_card({'headline':'ข่าวทดสอบ'},item,{}, {'card_style':'windista_x'})))
-        self.assertEqual(out.size,(2048,1403))
+        self.assertEqual(out.size,(2048,1492))
         left=out.getpixel((50,400)); right=out.getpixel((1998,400))
         self.assertGreater(left[0],180)
         self.assertGreater(right[1],180)

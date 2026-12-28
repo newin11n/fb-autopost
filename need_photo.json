@@ -1,146 +1,6 @@
 [
  {
   "page": "tao",
-  "story": "https://www.dailynews.co.th/?post_type=news&p=6471870",
-  "score": 7,
-  "title": "ถ้อยแถลงร่วมไทย-กัมพูชา 1 ปี มุ่งลดตึงเครียดฟื้นสัมพันธ์ แนะอียูดูข้อเท็จจริงปมผู้พลัดถิ่น",
-  "source": "เดลินิวส์",
-  "link": "https://www.dailynews.co.th/news/6471870/",
-  "others": [],
-  "ts": "2026-12-28 19:26"
- },
- {
-  "page": "tao",
-  "story": "https://thestandard.co/?p=1293798",
-  "score": 7,
-  "title": "อนุทิน ถกสามฝ่าย ไทย-จีน-กัมพูชา ลุยแก้ปมปัญหาชายแดน",
-  "source": "THE STANDARD",
-  "link": "https://thestandard.co/anutin-china-cambodia-border-talks/",
-  "others": [],
-  "ts": "2026-12-28 19:26"
- },
- {
-  "page": "windista",
-  "story": "https://www.bernabeudigital.com/?action=read&idnotizia=350070",
-  "score": 9,
-  "title": "Otro giro en el 'caso Vinicius': \"Ni el club ni el futbolista plantean una salida ahora\"",
-  "source": "Bernabéu Digital",
-  "link": "https://www.bernabeudigital.com/portada/giro-caso-vinicius-ni-club-futbolista-plantean-salida-ahora-350070",
-  "others": [],
-  "ts": "2026-12-28 21:19"
- },
- {
-  "page": "windista",
-  "story": "https://www.bernabeudigital.com/?action=read&idnotizia=350077",
-  "score": 8,
-  "title": "Mbappé apunta alto en 2027: su primer Balón de Oro y su primera Champions con el Real Madrid",
-  "source": "Bernabéu Digital",
-  "link": "https://www.bernabeudigital.com/noticias/mbappe-apunta-alto-2027-balon-oro-champions-real-madrid-350077",
-  "others": [],
-  "ts": "2026-12-28 21:19"
- },
- {
-  "page": "windista",
-  "story": "https://www.marca.com/combates-ufc/2026/12/28/ruediger-gueler-reencuentran-khabib-nurmagomedov.html",
-  "score": 8,
-  "title": "Rüdiger y Güler se reencuentran con Khabib Nurmagomedov",
-  "source": "Marca",
-  "link": "https://www.marca.com/combates-ufc/2026/12/28/ruediger-gueler-reencuentran-khabib-nurmagomedov.html",
-  "others": [],
-  "ts": "2026-12-28 21:19"
- },
- {
-  "page": "windista",
-  "story": "https://www.marca.com/futbol/2026/12/28/nico-paz-gila-jacobo-ramon-miguel-gutierrez-onces-ideales-serie-bundesliga.html",
-  "score": 8,
-  "title": "Nico Paz, Gila, Jacobo Ramón y Miguel Gutiérrez, en los 'Onces Ideales' de Serie A y Bundesliga",
-  "source": "Marca",
-  "link": "https://www.marca.com/futbol/2026/12/28/nico-paz-gila-jacobo-ramon-miguel-gutierrez-onces-ideales-serie-bundesliga.html",
-  "others": [],
-  "ts": "2026-12-28 21:19"
- },
- {
-  "page": "windista",
-  "story": "https://www.marca.com/futbol/liga-portuguesa/2026/12/28/renascimento-oscar-aranda-da-rabia-marcar-hat-trick-oporto-ganar.html",
-  "score": 8,
-  "title": "El 'renascimento' de Óscar Aranda: \"Da rabia marcar un 'hat-trick' al Oporto y no ganar\"",
-  "source": "Marca",
-  "link": "https://www.marca.com/futbol/liga-portuguesa/2026/12/28/renascimento-oscar-aranda-da-rabia-marcar-hat-trick-oporto-ganar.html",
-  "others": [],
-  "ts": "2026-12-28 21:19"
- },
- {
-  "page": "windista",
-  "story": "Post 4790754 at talkSPORT",
-  "score": 8,
-  "title": "Endrick drops January transfer hint amid Arsenal interest in Real Madrid star",
-  "source": "talkSPORT",
-  "link": "https://talksport.com/football/4790754/endrick-transfer-real-madrid-arsenal-ac-milan/",
-  "others": [],
-  "ts": "2026-12-28 21:19"
- },
- {
-  "page": "tao",
-  "story": "https://www.thaipost.net/?p=1137131",
-  "score": 9,
-  "title": "สอน. จับมือ มข. เปิดนวัตกรรมจำลองขับรถตัดอ้อย ลดต้นทุน ลดฝุ่น PM2.5",
-  "source": "ไทยโพสต์",
-  "link": "https://www.thaipost.net/general-news/1137131/",
-  "others": [],
-  "ts": "2026-12-28 21:21"
- },
- {
-  "page": "tao",
-  "story": "https://www.dailynews.co.th/?post_type=news&p=6472518",
-  "score": 9,
-  "title": "ศาลปค.สูงสุดเลื่อนอ่านคดี ‘ไตรรัตน์’ ละเมิดอำนาจศาลเป็น 5ม.ค.70",
-  "source": "เดลินิวส์",
-  "link": "https://www.dailynews.co.th/news/6472518/",
-  "others": [],
-  "ts": "2026-12-28 21:21"
- },
- {
-  "page": "tao",
-  "story": "https://www.matichon.co.th/?p=6030193",
-  "score": 9,
-  "title": "สตง.ภาค13 แฉผลตรวจ 4 จังหวัด พบ ร.ร.-อบต.-เทศบาล เก็บและใช้เงินผิดระเบียบอื้อ",
-  "source": "มติชน",
-  "link": "https://www.matichon.co.th/region/news_6030193",
-  "others": [],
-  "ts": "2026-12-28 21:21"
- },
- {
-  "page": "tao",
-  "story": "https://www.thereporters.co/?p=196506",
-  "score": 9,
-  "title": "ทส. ร่วมวงประชุมผู้นำกรอบความร่วมมือแม่โขง–ล้านช้าง ครั้งที่ 5 แก้ปัญหามลพิษข้ามแดน",
-  "source": "The Reporters",
-  "link": "https://www.thereporters.co/asean/2812261758/",
-  "others": [],
-  "ts": "2026-12-28 21:22"
- },
- {
-  "page": "tao",
-  "story": "https://www.khaosod.co.th/?p=10516105",
-  "score": 9,
-  "title": "สุริยะ สั่งยืดหนี้เกษตรกรถึงปี 70-ลุยขยายระบบน้ำกว่า 5 แสนไร่",
-  "source": "ข่าวสด",
-  "link": "https://www.khaosod.co.th/economics/news_10516105",
-  "others": [],
-  "ts": "2026-12-28 21:22"
- },
- {
-  "page": "tao",
-  "story": "CBMiYEFVX3lxTE1vX3Y5TWU5bHczVXBCUWw5a1lqeWU5SmJIVEJJSTNJRHdjUXVmU1ZLU1JwR3JwV1Y5NlBUaFhyTHJkTUFnZnYtZjdGcWVZelM1MTM0NXNOaVZpM1ZLVEExUQ",
-  "score": 9,
-  "title": "“สอน. ผนึก มข. เปิดนวัตกรรมจำลองขับรถตัดอ้อยอัจฉริยะ ยกระดับเกษตรสีเขียว ลด CO2 และ PM 2.5 อย่างยั่งยืน",
-  "source": "ผู้จัดการออนไลน์",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vX3Y5TWU5bHczVXBCUWw5a1lqeWU5SmJIVEJJSTNJRHdjUXVmU1ZLU1JwR3JwV1Y5NlBUaFhyTHJkTUFnZnYtZjdGcWVZelM1MTM0NXNOaVZpM1ZLVEExUQ?oc=5",
-  "others": [],
-  "ts": "2026-12-28 22:19"
- },
- {
-  "page": "tao",
   "story": "CBMibEFVX3lxTE8tendwX0tmZThmWHVhVzA0bWswaEJBWW1aZ3FDUGwtdXpwalRSbVZuLXgxNkdTUl9iZUtYTGNFZVpvZ1gxSEF4eFFxMlJpVUVLX2VPRS1kSUZHUWU0eFg5NF9Vd0F0SHVLQU5RTQ",
   "score": 9,
   "title": "ศาลสระแก้ว สั่งคุ้มครองชั่วคราว! ห้าม “โปรเฟสฯ” รับกากอุตสาหกรรมอันตราย ฝังบ่อ L8",
@@ -398,5 +258,145 @@
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTTVuOFp1TmJPOWhkTlRIeFNjOEdHeHdBUkxjWURzVjNidlNhb0tzSUs1ZGpqZ29BQmxGTXN5R1ZlQVpZVXY2Um10S1ZMU0FMd3hhalp5dUhIanMtZEFkenpUaGJXV2p5TU1mUlR2akczRjh3WnVFZEctTGZWN0V1SWRqQ1BITHBOdy1FYkJxd2hfa1lCM2tHc01EMnZVU1NaekhFcjFsa2JxWUJicmQwbGt1TTlzRlB2RkpnRVpn?oc=5",
   "others": [],
   "ts": "2026-12-29 00:20"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.marca.com/futbol/real-madrid/2026/12/28/cristiano-mi-mujer-me-dice-me-retire-gol-1-000-aun-forma.html",
+  "score": 9,
+  "title": "Cristiano: \"Mi mujer me dice que me retire tras el gol 1.000, pero no lo sé, aún estoy en forma\"",
+  "source": "Marca",
+  "link": "https://www.marca.com/futbol/real-madrid/2026/12/28/cristiano-mi-mujer-me-dice-me-retire-gol-1-000-aun-forma.html",
+  "others": [],
+  "ts": "2026-12-29 01:18"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.bernabeudigital.com/?action=read&idnotizia=350086",
+  "score": 8,
+  "title": "El Real Madrid cierra la puerta a la salida de Militão",
+  "source": "Bernabéu Digital",
+  "link": "https://www.bernabeudigital.com/mercado/real-madrid-cierra-puerta-salida-militao-350086",
+  "others": [],
+  "ts": "2026-12-29 01:18"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.football365.com/?p=938885",
+  "score": 8,
+  "title": "Mourinho reaches decision on selling Vinicius to Arsenal as £100m price tag set for third left wing option",
+  "source": "Football365",
+  "link": "https://www.football365.com/news/mourinho-decision-selling-vinicius-arsenal-100m-price-tag-set-for-third-left-wing-option",
+  "others": [],
+  "ts": "2026-12-29 01:18"
+ },
+ {
+  "page": "windista",
+  "story": "01mayrc20316",
+  "score": 8,
+  "title": "Real Madrid fans will love the dig Cristiano Ronaldo has just taken at Man United",
+  "source": "The Real Champs",
+  "link": "https://therealchamps.com/real-madrid-fans-will-love-the-dig-cristiano-ronaldo-has-just-taken-at-man-united?utm_source=RSS",
+  "others": [],
+  "ts": "2026-12-29 01:18"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.mundodeportivo.com/futbol/real-madrid/20261228/1004267619/cristiano-me-explico-significa-real-madrid-presion.html",
+  "score": 8,
+  "title": "\"Cristiano me explicó lo que significa el Real Madrid, la presión\"",
+  "source": "Mundo Deportivo",
+  "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261228/1004267619/cristiano-me-explico-significa-real-madrid-presion.html",
+  "others": [],
+  "ts": "2026-12-29 01:18"
+ },
+ {
+  "page": "windista",
+  "story": "CBMi8AFBVV95cUxQVkVlQ2trMUVNNTJoZF9MaTh5YkNZRWFSUFp5RVJqV2ZNRWVBOGFjU2pqbl90WEhSNlItRUJjVzNibHp4UEJYemgyb21sVzNPVldaRWwxVU5xU09zN0xPVGg0TXJ0NlduTXlnM05Ka2Q0SHl1eEJBMXJERllYb045SnhOallJaTl5TjFkR3VockhkR3pnWC04THJuQndPSzVpbElqaEpBSE9zRjF5cHBQLWU3WldZNlRvWDljZFVkVGMxQkdxa2J1WlduWFJqWVhhc1ptM212TTBxTzJmRW5Zc2JiNWFwMFJ1LUJGWEx3Z0Q",
+  "score": 8,
+  "title": "Real Madrid: Rodrygo faces Mourinho dilemma as injury return nears",
+  "source": "Sports Mole",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVkVlQ2trMUVNNTJoZF9MaTh5YkNZRWFSUFp5RVJqV2ZNRWVBOGFjU2pqbl90WEhSNlItRUJjVzNibHp4UEJYemgyb21sVzNPVldaRWwxVU5xU09zN0xPVGg0TXJ0NlduTXlnM05Ka2Q0SHl1eEJBMXJERllYb045SnhOallJaTl5TjFkR3VockhkR3pnWC04THJuQndPSzVpbElqaEpBSE9zRjF5cHBQLWU3WldZNlRvWDljZFVkVGMxQkdxa2J1WlduWFJqWVhhc1ptM212TTBxTzJmRW5Zc2JiNWFwMFJ1LUJGWEx3Z0Q?oc=5",
+  "others": [],
+  "ts": "2026-12-29 01:19"
+ },
+ {
+  "page": "windista",
+  "story": "CBMipwFBVV95cUxNQ3FfejN5NWdJVGdqcXMtYV9tSnhpN1g3M3JYbVNSTTdOeXlURGxPMjJ5aHZpZ0NibkFHaEpFUkFneEppT19Lc1pEUXBPV3JwcGkyZjQ0SFV5VlVhSUtxcmdRRWtRQ0g0Mi16MXZMX2ROS3ExV1pnVDZqWDB6eXRNVElPYVI1WlRjNDBhOTlxMEsxeWNJUzlqd1dtMExnNkpBTDB3cG54cw",
+  "score": 8,
+  "title": "Jose Mourinho reaches decision on selling Vinicius Junior to Arsenal in January",
+  "source": "TEAMtalk",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ3FfejN5NWdJVGdqcXMtYV9tSnhpN1g3M3JYbVNSTTdOeXlURGxPMjJ5aHZpZ0NibkFHaEpFUkFneEppT19Lc1pEUXBPV3JwcGkyZjQ0SFV5VlVhSUtxcmdRRWtRQ0g0Mi16MXZMX2ROS3ExV1pnVDZqWDB6eXRNVElPYVI1WlRjNDBhOTlxMEsxeWNJUzlqd1dtMExnNkpBTDB3cG54cw?oc=5",
+  "others": [],
+  "ts": "2026-12-29 01:19"
+ },
+ {
+  "page": "windista",
+  "story": "01mayvvmy9hf",
+  "score": 7,
+  "title": "Federico Valverde just beat natural right-backs at their own game",
+  "source": "The Real Champs",
+  "link": "https://therealchamps.com/federico-valverde-just-beat-natural-right-backs-at-their-own-game-01mayvvmy9hf?utm_source=RSS",
+  "others": [],
+  "ts": "2026-12-29 01:19"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.marca.com/futbol/2026/12/28/futbol-espanol-psg-acaparan-globe-soccer-awards-dubai-fuente-lamine-luis-enrique-mbappe-alexia.html",
+  "score": 7,
+  "title": "El fútbol español (y el PSG) acaparan los Globe Soccer Awards de Dubái: De la Fuente, Lamine, Luis Enrique, Mbappé, Alexia...",
+  "source": "Marca",
+  "link": "https://www.marca.com/futbol/2026/12/28/futbol-espanol-psg-acaparan-globe-soccer-awards-dubai-fuente-lamine-luis-enrique-mbappe-alexia.html",
+  "others": [],
+  "ts": "2026-12-29 01:19"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.bernabeudigital.com/?action=read&idnotizia=350085",
+  "score": 7,
+  "title": "El peso de la renovación, otro factor clave en el rendimiento de Vinicius",
+  "source": "Bernabéu Digital",
+  "link": "https://www.bernabeudigital.com/noticias/peso-renovacion-factor-clave-rendimiento-vinicius-350085",
+  "others": [],
+  "ts": "2026-12-29 01:19"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.marca.com/futbol/liga-italiana/2026/12/28/napoles-pendiente-mastantuono.html",
+  "score": 7,
+  "title": "El Nápoles, pendiente de Mastantuono",
+  "source": "Marca",
+  "link": "https://www.marca.com/futbol/liga-italiana/2026/12/28/napoles-pendiente-mastantuono.html",
+  "others": [],
+  "ts": "2026-12-29 01:19"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.bernabeudigital.com/?action=read&idnotizia=350077",
+  "score": 7,
+  "title": "Mbappé apunta alto en 2027: su primer Balón de Oro y su primera Champions con el Real Madrid",
+  "source": "Bernabéu Digital",
+  "link": "https://www.bernabeudigital.com/noticias/mbappe-apunta-alto-2027-balon-oro-champions-real-madrid-350077",
+  "others": [],
+  "ts": "2026-12-29 01:19"
+ },
+ {
+  "page": "windista",
+  "story": "CBMivAFBVV95cUxPMVdrSHdjOFVhWWFvZUdCNVliejVGZ1BSdzlVV2pVa0dfeEJIQ3ZxZFZjYTYySDZUMm00ZTRzb2x3Nmc1UG9uX2JsUERzQ1JTQXg2SnFwVmwzaEdvcUp3UUd0RzJDaXVoR1ZIXzdPZVV3akNYQ1Z1QnJNUW9MLWNhX3NuT2VJVWpPekZWMGpsaTRtbGJ4NVZxWmNUX0lZZVhwLVI3ZU1iVWJVYlRXbnk4blFrR3Y4bGJWREFZVtIB0AFBVV95cUxNLU1GdjFlNkZsS0VVQW5ManMtR1p4M1FRbnQ0dS1VWmZtb0ZkN3NoQ2sxemtRak9DZExOMWc4S3VZZWRRczdLSnhxV3NrcS0ycS15bzBmRG1nVTQ1cVFoSkZlclZiRGtSRXRtc3F2NUlMM1JZT2hmZVoxTVFUbGF3d0l0Q3NibDBSMndZQTNlQjhiMzZsX3M0TngxUDZFLTU2SUwtbFR0eW9Hc0doRk1NeUFYSGd2WS1SQ0JzTW9pRl9RSlNlQ0tiNFJjZ3c0TFA2",
+  "score": 7,
+  "title": "Real Madrid have no plans to recall Franco Mastantuono as Fiorentina loan turns sour",
+  "source": "AS English",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVdrSHdjOFVhWWFvZUdCNVliejVGZ1BSdzlVV2pVa0dfeEJIQ3ZxZFZjYTYySDZUMm00ZTRzb2x3Nmc1UG9uX2JsUERzQ1JTQXg2SnFwVmwzaEdvcUp3UUd0RzJDaXVoR1ZIXzdPZVV3akNYQ1Z1QnJNUW9MLWNhX3NuT2VJVWpPekZWMGpsaTRtbGJ4NVZxWmNUX0lZZVhwLVI3ZU1iVWJVYlRXbnk4blFrR3Y4bGJWREFZVtIB0AFBVV95cUxNLU1GdjFlNkZsS0VVQW5ManMtR1p4M1FRbnQ0dS1VWmZtb0ZkN3NoQ2sxemtRak9DZExOMWc4S3VZZWRRczdLSnhxV3NrcS0ycS15bzBmRG1nVTQ1cVFoSkZlclZiRGtSRXRtc3F2NUlMM1JZT2hmZVoxTVFUbGF3d0l0Q3NibDBSMndZQTNlQjhiMzZsX3M0TngxUDZFLTU2SUwtbFR0eW9Hc0doRk1NeUFYSGd2WS1SQ0JzTW9pRl9RSlNlQ0tiNFJjZ3c0TFA2?oc=5",
+  "others": [],
+  "ts": "2026-12-29 01:19"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.mundodeportivo.com/futbol/real-madrid/20261228/1004267635/europa-anuncia-no-habra-entradas-aficionados-real-madrid-le-lanza-pulla-club-blanco.html",
+  "score": 6,
+  "title": "El Europa anuncia que no habrá entradas para los aficionados del Real Madrid y le lanza una pulla al club blanco",
+  "source": "Mundo Deportivo",
+  "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261228/1004267635/europa-anuncia-no-habra-entradas-aficionados-real-madrid-le-lanza-pulla-club-blanco.html",
+  "others": [],
+  "ts": "2026-12-29 01:19"
  }
 ]

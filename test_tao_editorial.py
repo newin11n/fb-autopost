@@ -88,3 +88,43 @@ class TaoPortraitTests(unittest.TestCase):
         page={"card_style":"thai_news","photo_crop":"portrait"}
         with patch.object(a,"fetch_article"),patch.object(a,"download_image",return_value=src),patch.object(a,"photo_looks_good",return_value=True),patch.object(a,"portrait_crop",side_effect=AssertionError("crop called")):
             self.assertIs(a.get_photo(item,page_cfg=page),src)
+
+class FreshNewsRecoveryTests(unittest.TestCase):
+    def test_new_court_outcome_not_duplicate_of_hearing(self):
+        old="ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื่อแจ้งคำสั่งคดีฮั้ว สว."
+        new="ศาลฎีกาฯ รับคำร้อง คดีฮั้ว สว. 77 ราย ส่งผล 25 สว.หยุดปฏิบัติหน้าที่"
+        preview="จับตา ศาลฎีกาฯ จะรับคำร้องคดีฮั้ว สว. หรือไม่"
+        self.assertTrue(a.material_stage_change(new,old))
+        self.assertFalse(a.material_stage_change(preview,old))
+        self.assertFalse(a.material_stage_change(new,new))
+        denied="ศาลฎีกาฯ ไม่รับคำร้องคดีฮั้ว สว."
+        self.assertEqual(a.legal_milestone(denied),"senate-election:dismissed")
+        self.assertTrue(a.material_stage_change(denied,old))
+        self.assertFalse(a.same_rank_group({"title":new},{"title":denied},"case","case"))
+        rows=[{"id":"result","title":new,"summary":"confirmed result"}]
+        with patch.object(a.qg,"get",return_value=None),patch.object(a.qg,"put") as put,patch.object(a,"ai_gemini",return_value='{"duplicates":[{"n":0,"p":0}]}'):
+            self.assertEqual(a.drop_known_stories(rows,{"id":"t"},{},[old]),rows)
+            put.assert_not_called()
+            self.assertEqual(a.drop_known_stories(rows,{"id":"t"},{},[new]),[])
+    def test_ranked_same_event_sources_preserved_and_different_stage_not_merged(self):
+        old={"id":"old","title":"ศาลฎีกานัดชี้รับคำร้อง 77 ราย คดีฮั้ว สว. ลุ้นหยุดปฏิบัติหน้าที่"}
+        one={"id":"1","title":"ด่วน ศาลฎีกาฯ รับคำร้องคดีฮั้ว สว. 77 คน 25 สว.หยุดปฏิบัติหน้าที่"}
+        two={"id":"2","title":"ศาลฎีกาฯ รับคำร้อง คดีฮั้ว สว. ส่งผล 25 สว.หยุดปฏิบัติหน้าที่ทันที"}
+        other={"id":"3","title":"ปตท. ลดราคาน้ำมัน 1 บาทต่อ ลิตร"}
+        out=a.group_ranked_sources([(10,0,one),(9,1,two),(8,2,old),(7,3,other)],{},7)
+        self.assertEqual([x[2]["id"] for x in out],["1","old","3"])
+        self.assertEqual(one["_extra"],[two])
+    def test_actual_portrait_safe_face_not_rejected(self):
+        from PIL import Image
+        # 0.78 of a wide source was rejected by old 0.62 threshold, but the
+        # actual 4:5 layout puts it above the headline.
+        im=Image.new("RGB",(1600,900))
+        self.assertTrue(a.rendered_face_safe(im,{"card_style":"windista_x"},.78,True))
+        self.assertTrue(a.rendered_face_safe(im,{"card_style":"thai_news"},.78,True))
+        self.assertFalse(a.rendered_face_safe(Image.new("RGB",(900,1600)),{"card_style":"thai_news"},.98,True))
+    def test_review_budget_is_enforced_before_uncached_vision_call(self):
+        import os
+        from PIL import Image
+        page={"card_style":"thai_news","_photo_review_limit":4,"_photo_story_limit":2}
+        with patch.dict(os.environ,{"GEMINI_API_KEY":"test"}),patch.object(a,"PHOTO_AI_CALLS",2),patch.object(a.qg,"get",return_value=None),patch.object(a,"vision_json",side_effect=AssertionError("vision called beyond story limit")):
+            self.assertFalse(a.photo_looks_good(Image.new("RGB",(900,900)),{"title":"ข่าวทั่วไป"},page))

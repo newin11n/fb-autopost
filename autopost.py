@@ -315,12 +315,16 @@ def get_photo(item, min_width=800, page_cfg=None):
                 n += 1
                 yield im
 
+    valid_candidates=0
     for n, im in enumerate(candidates()):
         if im.width < min_width or im.height < 450:
             continue
         r = im.width / im.height
         if not 0.5 <= r <= 2.4:
             continue
+        if valid_candidates >= (page_cfg or {}).get("_photo_source_limit",999):
+            break
+        valid_candidates+=1
         if photo_looks_good(im, item, page_cfg or {}):
             if item.get("_crop") and not preserve_photo(page_cfg):       # legacy only
                 l, t, r, b = item["_crop"]
@@ -433,7 +437,8 @@ def note_need_photo(page_key, item):
         data = json.load(open(NEED_PHOTO, encoding="utf-8"))
     except Exception:
         data = []
-    key = item.get("_story") or item["id"]
+    milestone=legal_milestone(item["title"])
+    key = (milestone+":"+datetime.now(BKK).date().isoformat()) if milestone else (item.get("_story") or item["id"])
     if any(d.get("story") == key and d.get("page") == page_key for d in data):
         return
     data.append({"page": page_key, "story": key, "score": item.get("_score", 0),
@@ -560,11 +565,24 @@ def match_photo_focus(item, page_cfg):
     return ""
 
 
+def rendered_face_safe(im, page_cfg, fbot, bottom_clear):
+    """Project the original face location onto the actual 4:5 layout."""
+    if not preserve_photo(page_cfg):
+        return (bottom_clear or fbot<=.55) and fbot<=.62
+    if full_photo(page_cfg):
+        _,(_,y,_,h)=editorial.photo_geometry(*im.size)
+        text_top=968
+    else:
+        scale=min(1080/im.width,980/im.height);h=im.height*scale
+        y=max(0,(940-h)/2)
+        # Thai_news reserves up to 30% of 1350 plus the credit, but leave a margin.
+        text_top=845
+    return y+h*fbot<=text_top-25 and (bottom_clear or y+h*fbot<=text_top-120)
+
 def photo_looks_good(im, item, page_cfg):
     """ให้ AI ดูภาพก่อนใช้: ต้องเป็นภาพถ่ายจริง คมชัด สวย ไม่มีตัวหนังสือ/กราฟิก/ลายน้ำของสำนักอื่นทับ
     ถ้า AI ใช้ไม่ได้ ให้ผ่าน (ไม่ให้ระบบหยุดโพสต์)"""
     global _CFG, PHOTO_AI_CALLS
-    PHOTO_AI_CALLS += 1
     match_focus = match_photo_focus(item, page_cfg)
     if not os.environ.get("GEMINI_API_KEY"):
         return not bool(match_focus)  # do not pass unchecked match photos
@@ -603,8 +621,12 @@ def photo_looks_good(im, item, page_cfg):
                    'เพิ่มฟิลด์ boolean ใน JSON: "match_team_focus_ok" (true = ผ่านกฎนี้, false = ไม่ผ่าน).')
     models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
     photo_key = qg.key("photo-v1", models, prompt, im.size, qg.hashlib.sha256(im.tobytes()).hexdigest())
-    if qg.get(photo_key) is not None:
-        PHOTO_AI_CALLS -= 1
+    if qg.get(photo_key) is None:
+        page_limit=page_cfg.get("_photo_review_limit")
+        story_limit=page_cfg.get("_photo_story_limit")
+        if (page_limit is not None and PHOTO_AI_CALLS>=page_limit) or (story_limit is not None and PHOTO_AI_CALLS>=story_limit):
+            return False
+        PHOTO_AI_CALLS+=1
     for model in model_rounds(models):
         try:
             v = vision_json(model, buf, prompt, photo_key,
@@ -667,12 +689,12 @@ def photo_looks_good(im, item, page_cfg):
                     wm = False
                     item["_wm"] = False
             item["_face_bottom"] = fbot
-            face_lim = 0.62
+            face_safe=rendered_face_safe(im,page_cfg,fbot,v.get("bottom_clear",True))
             ok = (v.get("relevant", True) and v.get("photo", True) and not v.get("text_bottom", False)
                   and not (strict and (v.get("collage") or v.get("head_cut") or "_face" not in item
                                        or (item["_face"][1] - item["_face"][0]) < 0.07))   # คนเล็กเกินไปในภาพ
                   and not v.get("text_overlay", False) and int(v.get("score") or 10) >= 6
-                  and (v.get("bottom_clear", True) or fbot <= 0.55) and fbot <= face_lim)
+                  and face_safe)
             if wm and page_cfg.get("photo_watermark") == "never":
                 ok = False
             if match_focus and v.get("match_team_focus_ok") is not True:
@@ -683,7 +705,7 @@ def photo_looks_good(im, item, page_cfg):
                        else "ภาพต่อกัน/แบ่งครึ่ง" if v.get("collage")
                        else "หัวขาด/ไม่เห็นหน้าคนหลัก" if strict and (v.get("head_cut") or "_face" not in item)
                        else "คนในภาพเล็กเกินไป" if strict and (item["_face"][1] - item["_face"][0]) < 0.07 else "มีลายน้ำ/โลโก้ตัดออกไม่ได้" if wm and page_cfg.get("photo_watermark") == "never"
-                       else "พาดหัวจะบังหน้า/ท่าทางคน" if (not v.get("bottom_clear", True) and fbot > 0.55) or fbot > face_lim
+                       else "พาดหัวจะบังหน้า/ท่าทางคน" if not face_safe
                        else "มีตัวหนังสือทับ" if v.get("text_overlay") or v.get("text_bottom") else "ภาพไม่สวย/ไม่ชัด")
                 print(f"  ข้ามภาพ ({why}: {v}) {item.get('title', '')[:50]}")
             return ok
@@ -1039,11 +1061,14 @@ def rank_items(items, page_cfg, cfg, stories=None):
         policy = qg.key(policy, "tao-social-focus-v1")
     score_keys = {n: qg.key(policy, i.get("id"), i.get("title"), i.get("summary"), i.get("ts")) for n, i in enumerate(cand)}
     scores = {}
+    keys = {}
     if recovery:
         for n, sk in score_keys.items():
             score = qg.get(sk)
             if type(score) is int and 0 <= score <= 10:
                 scores[n] = score
+            elif isinstance(score, dict) and type(score.get("score")) is int and 0<=score["score"]<=10:
+                scores[n]=score["score"];keys[n]=str(score.get("key") or "")
     pending = [(n,i) for n,i in enumerate(cand) if n not in scores]
     lines = "\n".join(f"{j}. {i['title']}" + (f" | สรุป: {i.get('summary','')[:240]}" if social_focus else "") for j, (_,i) in enumerate(pending))
     if recovery and scores:
@@ -1071,7 +1096,6 @@ def rank_items(items, page_cfg, cfg, stories=None):
 
 พาดหัว:
 {lines}"""
-    keys = {}
     if pending:
         try:
             for attempt in range(4):
@@ -1091,7 +1115,7 @@ def rank_items(items, page_cfg, cfg, stories=None):
                     continue  # missing/malformed scores cannot pass
                 scores[n], keys[n] = fresh[j]
                 if recovery:
-                    qg.put(score_keys[n], scores[n], ttl=7200)
+                    qg.put(score_keys[n], {"score":scores[n],"key":keys[n]}, ttl=7200)
         except Exception as e:
             print(f"[!] ให้คะแนนข่าวไม่ได้ ({str(e)[:120]}) — ไม่ใช้ข่าวที่ยังไม่ได้คัด")
             if not scores:
@@ -1099,6 +1123,14 @@ def rank_items(items, page_cfg, cfg, stories=None):
     floor = page_cfg.get("min_interest", 6)
     recovery = page_cfg.get("quality_recovery")
     ranked = sorted(((scores.get(n, 0), n, i) for n, i in enumerate(cand)), key=lambda x: (tao_editorial.publish_key(x[0],x[2]) if social_focus else -x[0], x[1]))
+    if recovery:
+        ranked=group_ranked_sources(ranked,keys,floor)
+        for sc,n,i in ranked:
+            i["_score"]=sc
+            if i.get("_extra"):
+                print(f"  Group same event: {i['title'][:60]} + {len(i['_extra'])} alternate sources")
+        print(f"  Ranked {len(ranked)} distinct eligible events from {len(cand)} candidates")
+        return [i for sc,n,i in ranked]
     # รวมข่าวเรื่องเดียวกัน: ข่าวคะแนนสูงสุดเป็นตัวหลัก ที่เหลือแนบเป็นข้อมูลเสริม (ไม่โพสต์แยก)
     groups, out = {}, []
     for sc, n, i in ranked:
@@ -1738,13 +1770,23 @@ def post_photo(page_id, token, message, card, when=None):
     name, ctype = ("card.jpg", "image/jpeg") if card[:2] == b"\xff\xd8" else ("card.png", "image/png")
     data = {"caption": message, "published": "true", "access_token": token}
     if when:
-        data.update(published="false", scheduled_publish_time=str(int(when)))
+        when=max(int(when),int(time.time())+12*60)
+        if datetime.fromtimestamp(when,BKK).date()!=datetime.now(BKK).date():
+            raise RuntimeError("Schedule slot expired for today; no next-day carryover")
+        data.update(published="false", scheduled_publish_time=str(when))
     r = requests.post(f"{GRAPH}/{page_id}/photos", data=data,
                       files={"source": (name, card, ctype)}, timeout=120)
-    if when and r.status_code >= 400:
-        print(f"  (ตั้งเวลาโพสต์ไม่ได้ — โพสต์ทันทีแทน: {r.text[:150]})")
-        return post_photo(page_id, token, message, card)
-    return fb_check(r)
+    if when and r.status_code>=400:
+        error=r.json().get("error",{})
+        if error.get("code")==100 and "scheduled publish time" in error.get("message","").lower():
+            retry_when=int(time.time())+15*60
+            if datetime.fromtimestamp(retry_when,BKK).date()!=datetime.now(BKK).date():
+                return fb_check(r)
+            data["scheduled_publish_time"]=str(retry_when)
+            r=requests.post(f"{GRAPH}/{page_id}/photos",data=data,files={"source":(name,card,ctype)},timeout=120)
+    result=fb_check(r)
+    if when:result["_actual_scheduled_time"]=int(data["scheduled_publish_time"])
+    return result
 
 
 def schedule_slots(n, spread_min=55, first_min=11):
@@ -1833,6 +1875,60 @@ def _grams(s, k=3):
     return {s[i:i + k] for i in range(max(0, len(s) - k + 1))}
 
 
+def legal_milestone(text):
+    t=re.sub(r"[^\w\u0e00-\u0e7f]", "", (text or "").casefold())
+    if not re.search(r"ฮั้วสว|ฮั้วเลือก(?:ตั้ง)?สว|คดีโกง(?:เลือก(?:ตั้ง)?)?สว|(?:คดี)?ทุจริต(?:การ)?เลือก(?:ตั้ง)?สว|(?:คดี)?ทุจริต(?:การ)?เลือกสมาชิกวุฒิสภา|ฮั้วสมาชิกวุฒิสภา",t):
+        return ""
+    # Anticipation, condition and speculation are not a court outcome.
+    if re.search(r"นัด(?:ฟัง|ชี้|อ่าน|เปิดห้อง|พิจารณา)|จับตา|ลุ้น|ระทึก|ชี้ชะตา|คาดว่า|หากศาล|หรือไม่|เสี่ยง|จะรับ(?:คำร้อง|ฟ้อง)",t):
+        return "senate-election:hearing-announced"
+    if re.search(r"ศาล(?:ฎีกา)?.{0,24}(?:ไม่รับคำร้อง|ไม่รับคำฟ้อง|ไม่รับฟ้อง|ยกคำร้อง)",t):
+        return "senate-election:dismissed"
+    if re.search(r"ศาล(?:ฎีกา)?.{0,30}(?:รับคำร้อง|รับคำฟ้อง|รับฟ้อง|มีมติรับ)|(?:ศาล)?สั่ง.{0,30}หยุดปฏิบัติหน้าที่|หยุดปฏิบัติหน้าที่.{0,30}ศาล.{0,30}รับ(?:คำร้อง|ฟ้อง)",t):
+        return "senate-election:accepted"
+    return ""
+
+def material_stage_change(new_title, old_headline):
+    return (legal_milestone(new_title) in ("senate-election:accepted","senate-election:dismissed") and
+            legal_milestone(old_headline)=="senate-election:hearing-announced")
+
+def same_rank_group(lead, candidate, lead_key, candidate_key):
+    # Explicit matching phase or strong lexical corroboration plus the AI's
+    # common event key. Never merge a later milestone with an earlier preview.
+    l,c=legal_milestone(lead["title"]),legal_milestone(candidate["title"])
+    if l and c:
+        return l==c
+    # Keep forecasts and actual outcomes separate even for other court cases.
+    preview=r"นัด|ลุ้น|คาด|หาก|จะรับ|หรือไม่|จับตา|could|may|expected|reportedly|previews"
+    if bool(re.search(preview,lead["title"],re.I))!=bool(re.search(preview,candidate["title"],re.I)):
+        return False
+    # Distinct numerical facts may be material; leave to editorial review.
+    if set(re.findall(r"\d+",lead["title"]))!=set(re.findall(r"\d+",candidate["title"])):
+        return False
+    a,b=_grams(lead["title"]),_grams(candidate["title"])
+    if min(len(a),len(b))<12:
+        return False
+    short,long=len(a&b)/min(len(a),len(b)),len(a&b)/max(len(a),len(b))
+    if lead_key and lead_key==candidate_key:
+        return short>=.60 and long>=.40
+    # Old cached scores have no model group. Merge only almost identical titles.
+    return short>=.87 and long>=.74
+
+def group_ranked_sources(ranked, keys, floor):
+    """Retain alternative sources in one verified-event candidate, not in multiple vision loops."""
+    groups=[]
+    for sc,n,i in ranked:
+        i.pop("_extra",None);i["_story"]=""
+        if sc<floor:
+            continue
+        k=keys.get(n,"")
+        peer=next((g for g in groups if same_rank_group(g[2],i,keys.get(g[1],""),k)),None)
+        if peer is not None:
+            peer[2].setdefault("_extra",[]).append(i)
+        else:
+            groups.append((sc,n,i))
+    return groups
+
 def dup_of(texts, heads, thr=DUP_THRESHOLD):
     """พาดหัวใหม่ซ้ำกับโพสต์ที่มีบนเพจแล้วไหม (เทียบตัวอักษร 3 ตัวติดกันที่ตรงกัน) คืนพาดหัวเดิมที่ซ้ำ หรือ None"""
     for t in texts:
@@ -1855,7 +1951,7 @@ def exact_duplicate(texts, heads):
 
 
 def rejection_key(item, page):
-    return qg.key("editorial-reject-v1", page.get("id", page["name"]), page.get("recovery_editorial"),
+    return qg.key("editorial-reject-v2", page.get("id", page["name"]), page.get("recovery_editorial"),
                   page.get("interest_focus"), item.get("id"), item.get("title"), item.get("summary"), item.get("ts"))
 
 
@@ -1879,7 +1975,7 @@ def recovery_gate(item, post, page, cfg, heads):
         **({"official_air_quality_data": item["_official"]} if item.get("_official") else {}),
         "headline": post.get("headline", ""),
         "caption": post.get("caption", "")[:1700],
-        "live_scheduled_and_same_run_headlines": list(dict.fromkeys(heads))[:260],
+        "live_scheduled_and_same_run_headlines": [h for h in dict.fromkeys(heads) if not material_stage_change(item["title"],h)][:260],
     }
     prompt = (
         "You are the final editor of the Thai Facebook page " + page["name"] + ". "
@@ -1893,7 +1989,7 @@ def recovery_gate(item, post, page, cfg, heads):
         "headlines, even when worded differently or from another source. Do not reject a materially new update "
         "merely because it involves the same player, team or case. Reject unsupported dates, numbers, identities "
         "or speculation presented as fact. When uncertain use unsupported. "
-        "A goal announcement during a match is never a duplicate of a transfer report about that player. "
+         "Accepting or dismissing a court petition is a new event distinct from a previously announced hearing. A prior conditional prediction is not a confirmed outcome. A goal announcement during a match is never a duplicate of a transfer report about that player. "
         "Judge the main news event, not an incidental player, club or anecdote. "
         "Windista: the main news must directly concern the men's Real Madrid first team, "
         "not another club's player with a passing Madrid reference or routine former-player anecdotes. "
@@ -1980,8 +2076,12 @@ def drop_known_stories(items, page, cfg, heads, limit=30):
     if not items or not heads:
         return items
     def dup_key(i):
-        return qg.key("known-story-v1", page.get("id"), i.get("id"), i.get("title"), i.get("summary"))
-    dropped = {n for n, i in enumerate(items) if qg.get(dup_key(i))}
+        return qg.key("known-story-v2", page.get("id"), i.get("id"), i.get("title"), i.get("summary"))
+    dropped = set()
+    for n,i in enumerate(items):
+        cached=qg.get(dup_key(i))
+        if isinstance(cached,dict) and cached.get("headline") in heads and not material_stage_change(i["title"],cached["headline"]):
+            dropped.add(n)
     ask = [n for n in range(len(items)) if n not in dropped][:limit]
     if ask:
         payload = {"already_posted": [{"p": k, "headline": h[:200]} for k, h in enumerate(heads)],
@@ -2000,8 +2100,11 @@ def drop_known_stories(items, page, cfg, heads, limit=30):
             for d in data:
                 n, k = d["n"], d["p"]
                 if type(n) is int and type(k) is int and n in ask and 0 <= k < len(heads):
+                    if material_stage_change(items[n]["title"],heads[k]):
+                        print("  New verified-stage lead retained for fact checking:",items[n]["title"][:70])
+                        continue
                     dropped.add(n)
-                    qg.put(dup_key(items[n]), True, ttl=7200)
+                    qg.put(dup_key(items[n]), {"headline":heads[k]}, ttl=7200)
                     print(f"  ตัดก่อนเขียน (ซ้ำ): {items[n]['title'][:60]} → {heads[k][:50]}")
         except Exception as e:
             print(f"  (คัดข่าวซ้ำก่อนเขียนไม่ได้ ไปตรวจก่อนโพสต์แทน: {str(e)[:80]})")
@@ -2148,6 +2251,7 @@ def main():
             # โควตา Gemini ฟรี (ผู้ใช้เลือก 2026-12-11): ตรวจภาพด้วย AI ไม่เกินรอบละ photo_ai_budget ครั้งต่อเพจ
             # เดิมรอบเดียวใช้ 100+ ครั้ง โควตาหมดตั้งแต่บ่าย แล้วเพจเงียบหลายชั่วโมง
             ai_start, ai_budget = PHOTO_AI_CALLS, page.get("photo_ai_budget", 10)
+            page["_photo_review_limit"]=ai_start+ai_budget
             if sort_wm:   # ดูเผื่อเพิ่ม เพื่อหาภาพแบบที่ต้องการ แต่ไม่เกินรอบละ ~4 เท่าของโควตา
                 limit = min(limit, quota * 6 + 8)
             for i in unique:
@@ -2157,6 +2261,8 @@ def main():
                 if PHOTO_AI_CALLS - ai_start >= ai_budget:
                     print(f"  ตรวจภาพครบงบรอบนี้ {ai_budget} ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า")
                     break
+                page["_photo_story_limit"]=min(ai_start+ai_budget,PHOTO_AI_CALLS+3)
+                page["_photo_source_limit"]=1 if i.get("_extra") else 2
                 if i["google"]:
                     alt = next((e for e in i.get("_extra") or [] if not e.get("google")), None)
                     if alt is None:
@@ -2186,7 +2292,7 @@ def main():
                         todo.append(alt)
                         break
                 else:
-                    if PHOTO_AI_CALLS - ai_start < ai_budget:
+                    if PHOTO_AI_CALLS < page["_photo_story_limit"]:
                         if peers is None:
                             peers = same_story_map(unique, fetched, cfg)
                         if borrow_photo(i, peers.get(i["id"], []), page):
@@ -2269,7 +2375,7 @@ def main():
                     when = slots[done_n] if cfg.get("spread_posts", True) and done_n < len(slots) else None
                     res = post_photo(page_id, token, message, card, when)
                     if when:
-                        print(f"  ตั้งเวลาโพสต์ {datetime.fromtimestamp(when, BKK):%H:%M}")
+                        print(f"  ตั้งเวลาโพสต์ {datetime.fromtimestamp(res.get('_actual_scheduled_time',when), BKK):%H:%M}")
                     share_to_story(page, page_id, token, card)
                 else:
                     res = post_link(page_id, token, message, item["link"])

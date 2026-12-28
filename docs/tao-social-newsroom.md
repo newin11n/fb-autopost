@@ -15,3 +15,6 @@
 
 ## Feedback loop
 - Monitor daily post reach, non-follower reach, and reactions/shares when Meta permits; compare against comparable recent baseline and by content desk. Do not equate posted count with reach. If metrics unavailable, log the limitation, never estimate other pages’ reach from public news coverage. Keep user informed of material evidence or a genuine blocker only.
+
+## 28 Dec 15:30 — Recovery from low post count
+Actual court outcome (acceptance of Senate election petition and suspension of 25 senators) is a new milestone, not a duplicate of the earlier hearing announcement. Source fact checking and actual published/scheduled duplicate checks remain mandatory. Rank same-event sources together; use alternatives for clean genuine photos, and cap each source/group and page's uncached image reviews. Face position must be projected onto the actual 4:5 design so old overlay rules do not reject valid photos. Keep the final fact and card QC; no filler, stale updates, repeated topics or watermark removal. Recompute scheduled timestamp at submission; do not fallback to immediate posting on arbitrary API failures.

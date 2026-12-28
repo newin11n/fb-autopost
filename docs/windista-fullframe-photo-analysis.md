@@ -13,3 +13,6 @@ Before composing, require story_season (YYYY/YY), and every subject has season a
 
 ## 28 Dec 14:36 — Approved permanent visual standard
 Use this 4:5 design on all Windista news and analysis. A beautiful genuine photo stays untouched and proportionally contained; transparent cutouts are optional when the genuine single image tells the story, otherwise use verified real photos and seamless masks. Keep the frosted panel and strong headline typography consistent. Preserve every face, important gesture, and source watermark; never imply the composite depicts an actual joint event. Reject headlines that do not fit without splitting a name or compound. This supersedes opaque black footers and adaptive aspect ratios.
+
+## 28 Dec 14:55 — Both Facebook pages use 4:5
+Tao and Windista news cards use a 1080×1350 (4:5) portrait canvas. Preserve each brand's existing headline treatment, logos and source-credit requirements. Contain original photographs instead of cropping to fill the new shape. Matchday cards already in 4:5 retain their dedicated score/lineup presentation. No change to video aspect ratios.

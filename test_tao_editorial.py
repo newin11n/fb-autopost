@@ -65,3 +65,26 @@ class TaoPipeline(unittest.TestCase):
         self.assertNotIn("สำหรับเต่า:",a.build_prompt(x,"เนื้อหา",{"name":"Windista"}))
 
 if __name__=="__main__":unittest.main()
+
+class TaoPortraitTests(unittest.TestCase):
+    def test_tao_real_photo_and_text_dimensions(self):
+        from PIL import Image,ImageDraw
+        import io
+        page={"id":"533904023765526","name":"เต่าติดเทอร์โบ","card_style":"thai_news","photo_credit":True,"labels":True}
+        for wh in [(1600,900),(900,1600),(1200,1200)]:
+            src=Image.new("RGB",wh,(45,45,45))
+            d=ImageDraw.Draw(src)
+            d.rectangle((0,wh[1]//4,wh[0]//10,wh[1]//2),fill=(240,10,20))
+            d.rectangle((wh[0]*9//10,0,wh[0]-1,wh[1]),fill=(10,240,30))
+            with patch.object(a,"fit_photo",side_effect=AssertionError("crop path called")):
+                out=Image.open(io.BytesIO(a.make_photo_card("ข่าวทดสอบ ภาพเต็มไม่ครอป","ทดสอบ",src,{},page)))
+            self.assertEqual(out.size,(1080,1350))
+        self.assertEqual(a.portrait_canvas(src).size,(1080,1350))
+        self.assertEqual(Image.open(io.BytesIO(a.make_card("ข่าวทดสอบ","ทดสอบ",{},page))).size,(1080,1350))
+    def test_tao_photo_does_not_crop_to_fit(self):
+        from PIL import Image
+        src=Image.new("RGB",(1600,900))
+        item={"link":"https://example.test/news","media":"https://example.test/photo.jpg","_crop":(.2,0,.8,1)}
+        page={"card_style":"thai_news","photo_crop":"portrait"}
+        with patch.object(a,"fetch_article"),patch.object(a,"download_image",return_value=src),patch.object(a,"photo_looks_good",return_value=True),patch.object(a,"portrait_crop",side_effect=AssertionError("crop called")):
+            self.assertIs(a.get_photo(item,page_cfg=page),src)

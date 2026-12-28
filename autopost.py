@@ -274,13 +274,17 @@ def full_photo(page_cfg):
     return (page_cfg or {}).get("card_style") == "windista_x"
 
 
+def preserve_photo(page_cfg):
+    return full_photo(page_cfg) or (page_cfg or {}).get("card_style") == "thai_news"
+
+
 def get_photo(item, min_width=800, page_cfg=None):
     """เลือกภาพข่าว (PIL): ภาพหลัก (og:image/RSS) ก่อน ถ้าไม่ผ่าน (เล็ก เบลอ พาดหัวจะบังหน้า ฯลฯ)
     ลองภาพอื่นในเนื้อข่าวอีกไม่เกิน 3 ภาพ ไม่มีภาพที่เหมาะ คืน None"""
-    if "_photo" in item and (not full_photo(page_cfg) or item.get("_photo_uncropped")):
+    if "_photo" in item and (not preserve_photo(page_cfg) or item.get("_photo_uncropped")):
         return item["_photo"]
     item["_photo"] = None
-    item["_photo_uncropped"] = full_photo(page_cfg)
+    item["_photo_uncropped"] = preserve_photo(page_cfg)
     if item.get("google"):
         return None
     fetch_article(item)
@@ -318,13 +322,13 @@ def get_photo(item, min_width=800, page_cfg=None):
         if not 0.5 <= r <= 2.4:
             continue
         if photo_looks_good(im, item, page_cfg or {}):
-            if item.get("_crop") and not full_photo(page_cfg):       # legacy only
+            if item.get("_crop") and not preserve_photo(page_cfg):       # legacy only
                 l, t, r, b = item["_crop"]
                 im = im.crop((round(l * im.width), round(t * im.height), round(r * im.width), round(b * im.height)))
                 print("  ตัดลายน้ำ/โลโก้สำนักอื่นออกจากภาพ")
             if n:
                 print(f"  ใช้ภาพอื่นในข่าว (ภาพที่ {n + 1}) แทนภาพหลัก")
-            if (page_cfg or {}).get("photo_crop") == "portrait" and not full_photo(page_cfg):
+            if (page_cfg or {}).get("photo_crop") == "portrait" and not preserve_photo(page_cfg):
                 im = portrait_crop(im, item)
                 if im is None:          # ตัดแนวตั้งแล้วหน้าคนหลุดกรอบ → ลองภาพถัดไป
                     continue
@@ -626,7 +630,7 @@ def photo_looks_good(im, item, page_cfg):
             fbot = float(v.get("face_bottom") or 0)
             if fbot > 1:
                 fbot = 0.9
-            if wm and page_cfg.get("photo_watermark") == "never" and not full_photo(page_cfg):
+            if wm and page_cfg.get("photo_watermark") == "never" and not preserve_photo(page_cfg):
                 crop = None
                 try:
                     x0, y0, x1, y1 = (float(x) for x in v.get("watermark_box") or [])
@@ -1346,7 +1350,7 @@ def make_card(headline, source, cfg, page):
     headline = re.sub(r"[\U00010000-\U0010FFFF\u2600-\u27BF\uFE0F\u200D]", "", headline).strip()
     c = dict(cfg.get("card", {}))
     c.update(page.get("card") or {})
-    W = H = 1080
+    W, H = 1080, 1350
     top, bot = hex_rgb(c.get("bg_top", "#0F172A")), hex_rgb(c.get("bg_bottom", "#1E3A8A"))
     accent, fg = hex_rgb(c.get("accent", "#FACC15")), hex_rgb(c.get("text", "#FFFFFF"))
 
@@ -1489,25 +1493,19 @@ def exact_45(im):
 
 
 def portrait_canvas(photo):
-    """ภาพแนวนอน → การ์ดแนวตั้ง 4:5: ภาพจริงเต็มความกว้างชิดบน พื้นหลังเป็นภาพเดิมเบลอมืด
-    พื้นที่ด้านล่างภาพไว้ใส่พาดหัว (พาดหัวไม่ทับคนในภาพเลย)"""
-    W = max(photo.width, 1080)               # ไม่ย่อภาพ ขยายแค่ภาพที่เล็กกว่า 1080
-    H = round(W * 1.25)
-    ph = photo.convert("RGB").resize((W, round(W * photo.height / photo.width)), Image.LANCZOS)
-    bg = photo.convert("RGB").resize((round(H * photo.width / photo.height), H), Image.LANCZOS)
-    x = (bg.width - W) // 2
-    bg = bg.crop((x, 0, x + W, H)).filter(ImageFilter.GaussianBlur(40))
-    bg = Image.blend(bg, Image.new("RGB", (W, H), (0, 0, 0)), 0.55)
-    y = round(W * 0.06)                     # เว้นที่ให้โลโก้เพจด้านบน
-    bg.paste(ph, (0, y))
-    canvas = bg.convert("RGBA")
-    shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    sd = ImageDraw.Draw(shade)
-    edge = y + ph.height
-    for i in range(round(W * 0.08)):         # ขอบล่างภาพไล่เข้ากับพื้นหลัง ไม่เป็นเส้นตัด
-        sd.line([(0, edge - i), (W, edge - i)], fill=(0, 0, 0, int(120 * (1 - i / (W * 0.08)))))
-    return Image.alpha_composite(canvas, shade)
-
+    """4:5 news card. Keep the original photograph intact over a blurred extension."""
+    W, H = 1080, 1350
+    src = photo.convert("RGB")
+    # Only the decorative blurred background is cover-filled; the real photo
+    # remains contained at its original aspect ratio, including both edges.
+    bg = cover(src, W, H, 0.5).filter(ImageFilter.GaussianBlur(34))
+    bg = Image.blend(bg, Image.new("RGB", (W, H), (10, 10, 12)), 0.50)
+    scale = min(W/src.width, 980/src.height)
+    ph = src.resize((max(1,round(src.width*scale)),max(1,round(src.height*scale))),Image.LANCZOS)
+    x = (W-ph.width)//2
+    y = max(0,(940-ph.height)//2)
+    bg.paste(ph,(x,y))
+    return bg.convert("RGBA")
 
 def fit_photo(photo):
     """ใช้ภาพตามสัดส่วนเดิม (ไม่ยืด ไม่ขยายเกินจริง ไม่เติมพื้นดำ) ตัดเฉพาะภาพที่ยาว/แบนเกินที่ Facebook แสดงได้"""
@@ -1544,7 +1542,7 @@ def make_photo_card(headline, source, photo, cfg, page, label="", highlight=None
         return editorial.render(photo, headline, label=label, highlight=highlight, speaker=speaker, face=face_box)
     head_font = os.path.join(BASE, "fonts", "Kanit-Regular.ttf")       # พาดหัว: ตัวไม่หนา แต่เส้นชัด อ่านง่าย
     tag_font = os.path.join(BASE, "fonts", "Kanit-Bold.ttf")           # ป้ายสั้นๆ (ด่วน / BREAKING)
-    img = fit_photo(photo)
+    img = portrait_canvas(photo) if page.get("card_style") == "thai_news" else fit_photo(photo)
     if page.get("card_style") == "windista_x":
         img = exact_45(img)            # วินดิสต้า: ภาพเต็มกรอบแนวตั้ง 1080x1350 ทุกใบ
     W, H = img.size

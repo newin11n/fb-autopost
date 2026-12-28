@@ -1,115 +1,66 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 12/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~33 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 2 unchanged sources skipped
-  AI score cache: 51/60 unchanged items
-  Ranked 20 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): El Real Madrid celebra en Dubai una cena de gala benéfica → ตำนานผนึกแข้งราชัน ร่วมกาลาการกุศลที่ดูไบ 🤍
-  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
-  ข้ามภาพแนวนอนแคบ: หาภาพเต็มเฟรมจริงแทน
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 4 ข่าว
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพแนวนอนแคบ: หาภาพเต็มเฟรมจริงแทน
-  ใช้ภาพจากข่าวเดียวกันของ Managing Madrid
-  ข้ามภาพแนวนอนแคบ: หาภาพเต็มเฟรมจริงแทน
-  ข้ามภาพแนวนอนแคบ: หาภาพเต็มเฟรมจริงแทน
-  ใช้ภาพจากข่าวเดียวกันของ Managing Madrid
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพแนวนอนแคบ: หาภาพเต็มเฟรมจริงแทน
-  ข้ามภาพแนวนอนแคบ: หาภาพเต็มเฟรมจริงแทน
-  ฝากระบบ X หาภาพแทน: Thiago Pitarch joins Racing on loan until June after Mourinh
-  ข้ามภาพแนวนอนแคบ: หาภาพเต็มเฟรมจริงแทน
-  ฝากระบบ X หาภาพแทน: Dos de los tres jugadores que más valor de mercando han perd
-  ข้ามภาพแนวนอนแคบ: หาภาพเต็มเฟรมจริงแทน
-  ฝากระบบ X หาภาพแทน: Rodrygo comeback threatens places across Mourinho’s Real Mad
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold told to 'want' Liverpool return to es
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 3 (สำรอง 1)
-
-[1] Bernabéu Digital: Courtois no piensa en la retirada: "Me quedan tres o cuatro años más"
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] Managing Madrid: Courtois: “I have three or four years left in football”
-  ✓ ลงสตอรี่แล้ว id=1891774478626900
-  ✓ โพสต์แล้ว id=498481313357999_122214637352769030
-
-[3] Bernabéu Digital: Cortegana lo confirma: Pitarch, cedido al Racing hasta final de temporada
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✗ โพสต์ไม่สำเร็จ: Windista text fit check failed; shorten the headline or try another photo
-
-[4] Marca: Thibaut Courtois: "Espero seguir en el fútbol 4 ó 5 años más"
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 12/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 24/60 unchanged items
-  Group same event: ‘ทวี’ จี้ กกต.แจง 2 ปมคดีฮั้ว สว. หลังศาลฎีกาฯ สั่ง 25 สว.หย + 11 alternate sources
-  Group same event: นายกฯ ถกผู้นำจีน ดันความร่วมมือ 5 ด้าน ส่งรายงาน 33 เหมืองแร + 1 alternate sources
-  Ranked 32 distinct eligible events from 60 candidates
+  AI score cache: 47/60 unchanged items
+  Group same event: ศาลฎีกา รับคำร้องคดีฮั้ว สว. สั่ง 25 สว. หยุดปฏิบัติหน้าที่จ + 18 alternate sources
+  Ranked 28 distinct eligible events from 60 candidates
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  New verified-stage lead retained for fact checking: ‘ทวี’ จี้ กกต.แจง 2 ปมคดีฮั้ว สว. หลังศาลฎีกาฯ สั่ง 25 สว.หยุดปฏิบัติห
-  ตัดก่อนเขียน (ซ้ำ): "ทวี" จี้ กกต. แจงปมไม่ฟันอดีตที่ปรึกษานายอนุทิน หลังศาลสั่ง → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): โฆษกรัฐบาล เผย 5 ผลลัพธ์เวทีกุ้ยหลิน ‘นายกฯ’ เร่งแก้ฝุ่นข้าม → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
-  ตัดก่อนเขียน (ซ้ำ): เท้ง น้อมรับฉายา ยันไม่ได้ แรงแค่เงา ลั่น เดินหน้าโรยเกลือ ฟ → สื่อสภาตั้งฉายา สีน้ำเงินมาแรงจนได้บลูทูธ
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ ถกผู้นำจีน ดันความร่วมมือ 5 ด้าน ส่งรายงาน 33 เหมืองแร → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): เช็กชื่อ 25 ส.ว. ต้องหยุดปฏิบัติหน้าที่ จนกว่าจะมีคำพิพากษา  → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): อนุทิน หารือ หลี่ เฉียง ส่งรายงาน 33 เหมือง เร่งแก้มลพิษข้าม → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  ตัดก่อนเขียน (ซ้ำ): พลังงานสรุปผลงานปี 69 ลั่นเดินหน้าต่อ ‘ถึงพริกถึงขิง’ ปี 70  → ⚡️ กระทรวงพลังงานเปิดแผนงานปี 2570 เดินหน้าปรับโคร
-  ตัดก่อนเขียน (ซ้ำ): ส่องผลงาน”เอกนัฏ”ปี 69 ลดราคา-รื้อโครงสร้าง”น้ำมัน-ค่าไฟ” ย้ → ⚡️ กระทรวงพลังงานเปิดแผนงานปี 2570 เดินหน้าปรับโคร
-  ตัดก่อนเขียน (ซ้ำ): บุญจันทร์ รับคำสั่งพักงาน เตรียมหลักฐานสู้คดี ยันไม่เกี่ยวคด → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): ทวี จี้ กกต.แจงกรณีอดีตที่ปรึกษาอนุทิน ข้องใจไม่ดำเนินคดีม.7 → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): กลุ่ม ปตท. ส่งความสุขต่อเนื่อง มอบส่วนลดน้ำมัน-ชุดดูแลสุขภาพ → ปตท. ลดน้ำมันลิตรละบาท รับปีใหม่ 5 วัน
-  ตัดก่อนเขียน (ซ้ำ): บางจาก ประกาศไม่ปรับขึ้น ราคาน้ำมัน 5 วัน 30 ธ.ค.2569 – 3 ม. → ปตท. ลดน้ำมันลิตรละบาท รับปีใหม่ 5 วัน
-  ตัดก่อนเขียน (ซ้ำ): บางจากฯตรึงราคาน้ำมัน5วันรับเทศกาลปีใหม่ 2570 → ปตท. ลดน้ำมันลิตรละบาท รับปีใหม่ 5 วัน
-  ตัดก่อนเขียน (ซ้ำ): โฆษกรัฐบาลเผยผลสำเร็จแก้มลพิษข้ามพรมแดน-ปราบสแกมเมอร์ บนเวที → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
-  ตัดก่อนเขียน (ซ้ำ): ไทยชูวิสัยทัศน์ ‘ทศวรรษทองแห่งการลงมือทำ’ เวทีผู้นำแม่โขง-ล้ → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
+  New verified-stage lead retained for fact checking: ศาลฎีกา รับคำร้องคดีฮั้ว สว. สั่ง 25 สว. หยุดปฏิบัติหน้าที่จนกว่าศาลจะ
+  ตัดก่อนเขียน (ซ้ำ): มดลูกไม่ใช่ทรัพยากรของชาติ! "สส.ปชน." ซัด "สว.เดชา" ปมเสนอเก → ภาษีคนโสดเดือด รองนายกฯ ย้ำแค่ข้อเสนอ
+  ตัดก่อนเขียน (ซ้ำ): เปิด 25 รายชื่อ สว. ถูกสั่งหยุดปฏิบัติหน้าที่ → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
   คัดข่าวซ้ำออกก่อนเขียน 20 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ใช้ข่าวเดียวกันจาก เดลินิวส์ แทนลิงก์ Google (มีภาพ)
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.88, 0.07, 0.98, 0.19], 'main_face_x': [0.41, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.77], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 9}) ‘ทวี’ จี้ กกต.แจง 2 ปมคดีฮั้ว สว. หลังศาลฎีกาฯ สั่
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [444, 896, 553, 918], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0.5, 'bottom_clear': True, 'score': 8}) เปิดรายชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.985, 0.083], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': True, 'score': 6}) เปิดชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎีกา
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.015, 0.912, 0.354, 0.963], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลฎีการับฟ้อง "คดีโกงเลือก สว." สั่ง 25 สว. หยุดป
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.038, 0.963, 0.088], 'main_face_x': [0.364, 0.584], 'head_cut': False, 'collage': False, 'people_x': [0.168, 0.725], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 8}) ‘ทวี’ จี้ กกต.แจง 2 ปมคดีฮั้ว สว. หลังศาลฎีกาฯ สั่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.038, 0.963, 0.088], 'main_face_x': [0.364, 0.584], 'head_cut': False, 'collage': False, 'people_x': [0.168, 0.725], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 8}) ‘ทวี’ จี้ กกต.แจง 2 ปมคดีฮั้ว สว. หลังศาลฎีกาฯ สั่
-  ฝากระบบ X หาภาพแทน: บางจากประกาศตรึงราคาน้ำมัน 5 วัน รับปีใหม่ 2570 เช็กวันที่เร
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.706, 90, 0.916, 150], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลฎีกา รับคำร้องคดีฮั้ว สว. สั่ง 25 สว. หยุดปฏิบั
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.07, 0.16, 0.13], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลฎีการับคำร้องคดีฮั้ว สว. สั่ง 25 สว. หยุดปฏิบัต
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.784, 0.057, 0.963, 0.144], 'main_face_x': [0.54, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.245, 0.85], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 6}) ‘ทวี’ จี้ กกต.แจง 2 ปมคดีฮั้ว สว. หลังศาลฎีกาฯ สั่
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.784, 0.057, 0.963, 0.144], 'main_face_x': [0.54, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.245, 0.85], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 6}) ‘ทวี’ จี้ กกต.แจง 2 ปมคดีฮั้ว สว. หลังศาลฎีกาฯ สั่
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.046, 0.974, 0.163], 'main_face_x': [0.252, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.152, 0.998], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 6}) คุมตัว “เจ๊แหม่ม” สอบปากคำคดีเว็บพนัน USABET เจ้าต
-  ฝากระบบ X หาภาพแทน: คุมตัว “เจ๊แหม่ม” สอบปากคำคดีเว็บพนัน USABET เจ้าตัวยืนยัน ไ
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.99, 0.165], 'main_face_x': [0.134, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.134, 0.916], 'face_bottom': 0.493, 'bottom_clear': True, 'score': 8}) เพชร หอบหลักฐานแฉ ปม 2 ล้าน ไม่ใช่เงินวิ่งเต้น เชื
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.871, 0.038, 0.985, 0.119], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สปส.เตือน ม.39 ระวังสิ้นสภาพไม่รู้ตัว! ขาดส่งเงินส
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.01, 0.23, 0.05], 'main_face_x': [0.46, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) สปส.เตือน ม.39 ระวังสิ้นสภาพไม่รู้ตัว! ขาดส่งเงินส
-  ฝากระบบ X หาภาพแทน: สปส.เตือน ม.39 ระวังสิ้นสภาพไม่รู้ตัว! ขาดส่งเงินสมทบ 3 เดือ
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.985, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ปภ. เกาะติดไฟป่า-ฝุ่น PM2.5 พบจุดความร้อน37จว. เร่
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.83, 0.02, 0.97, 0.14], 'main_face_x': [0.56, 0.78], 'head_cut': False, 'collage': True, 'people_x': [0.5, 0.94], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 6}) สะพัด จิมมี่ คนสนิท กัน จอมพลัง เผ่นแล้ว พบพิกัดสุ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.024, 0.963, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สะพัด จิมมี่ คนสนิท กัน จอมพลัง เผ่นแล้ว พบพิกัดสุ
-  ฝากระบบ X หาภาพแทน: สะพัด จิมมี่ คนสนิท กัน จอมพลัง เผ่นแล้ว พบพิกัดสุดท้าย โผล่
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.15], 'main_face_x': [0.05, 0.33], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.95], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) ลือสะพัด จิมมี่ คนสนิท กัน จอมพลัง หนีข้ามแดน พิกั
-  ฝากระบบ X หาภาพแทน: ลือสะพัด จิมมี่ คนสนิท กัน จอมพลัง หนีข้ามแดน พิกัดล่าสุด โผ
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.088, 0.98, 0.165], 'main_face_x': [0.518, 0.758], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.771], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 6}) หนุ่มขอนแก่นช้ำเอารถกระบะมาทำสี ถูกเจ้าของอู่-ลูกน
-  ฝากระบบ X หาภาพแทน: หนุ่มขอนแก่นช้ำเอารถกระบะมาทำสี ถูกเจ้าของอู่-ลูกน้องชำแหละเ
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.05, 0.09, 0.15, 0.15], 'main_face_x': [0.38, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.82], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) ตร. ออกหมายจับ 14 ราย คดีค้ามนุษย์เกาะเตาถ่าน พบข้
-  ฝากระบบ X หาภาพแทน: ตร. ออกหมายจับ 14 ราย คดีค้ามนุษย์เกาะเตาถ่าน พบข้าราชการเอี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.05, 0.98, 0.16], 'main_face_x': [0.39, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.69], 'face_bottom': 0.45, 'bottom_clear': False, 'score': 6}) ถ้อยแถลงร่วมไทย-กัมพูชา 1 ปี มุ่งลดตึงเครียดฟื้นสั
-  ฝากระบบ X หาภาพแทน: ถ้อยแถลงร่วมไทย-กัมพูชา 1 ปี มุ่งลดตึงเครียดฟื้นสัมพันธ์ แนะ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.05, 0.16, 0.14], 'main_face_x': [0.66, 0.85], 'head_cut': False, 'collage': False, 'people_x': [0.11, 0.93], 'face_bottom': 0.26, 'bottom_clear': True, 'score': 9}) อนุทิน ถกสามฝ่าย ไทย-จีน-กัมพูชา ลุยแก้ปมปัญหาชายแ
-  ฝากระบบ X หาภาพแทน: อนุทิน ถกสามฝ่าย ไทย-จีน-กัมพูชา ลุยแก้ปมปัญหาชายแดน
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.033, 0.963, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ตร. ออกหมายจับ 14 ราย คดีค้ามนุษย์เกาะเตาถ่าน พบข้
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด
+ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
 [1] มติชน: เพชร หอบหลักฐานแฉ ปม 2 ล้าน ไม่ใช่เงินวิ่งเต้น เชื่อ กัน จอมพลัง รู้แผนล่วงหน้า
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนหัวไมโครโฟน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-Gemini waiting: 109 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=32, gemini-3.5-flash-lite 503=4, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=8, gemini-flash-lite-latest 503=2
+Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-flash-latest 429: daily reset; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าว/ไมโครโฟนของสำนักข่าวอื่นในภาพ) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+
+[2] THE STANDARD: ตร. ออกหมายจับ 14 ราย คดีค้ามนุษย์เกาะเตาถ่าน พบข้าราชการเอี่ยว พร้อมขอ ‘หมายแดง’ หากผู้ต้องหาหนีออกนอกประเทศ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=1912538013493304
+  ✓ โพสต์แล้ว id=533904023765526_1036480256197079
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 13/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Editorial reject cache: 3 unchanged sources skipped
+  AI score cache: 43/60 unchanged items
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 43 (char 42)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+  Ranked 10 distinct eligible events from 60 candidates
+  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
+ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 174 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10, gemini-3.5-flash-lite 503=5, gemini-flash-latest 429=1, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=7, gemini-flash-lite-latest 503=1

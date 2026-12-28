@@ -1770,6 +1770,8 @@ def render_card(post, item, cfg, page):
         if subjects:
             if people and {s["name"] for s in subjects}!={str(x) for x in people}:
                 raise RuntimeError("Windista analysis must include all named primary subjects")
+            editorial.validate_subject_season(subjects,post.get("story_season") or item.get("story_season"),
+                                              historical=bool(post.get("historical") or item.get("historical")))
             photo=editorial.analysis_scene(subjects)
             return editorial.render(photo,post["headline"],label=post.get("label") or "ANALYSIS",
                                     highlight=post.get("highlight"),speaker=post.get("speaker",""))

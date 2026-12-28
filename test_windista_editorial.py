@@ -56,6 +56,15 @@ class EditorialTests(unittest.TestCase):
         self.assertNotIn('<div class="quote">“</div>',head)
         self.assertIn('<div class="quote">“</div>',quote)
         self.assertIn('object-fit:contain',head)
+    def test_wrong_season_blocked_before_composing(self):
+        from windista_editorial import validate_subject_season
+        good=[{"name":"Player","season":"2026/27","season_qa":True}]
+        validate_subject_season(good,"2026/27",historical=True)
+        with self.assertRaises(ValueError):validate_subject_season(good,"2025/26",historical=True)
+        with self.assertRaises(ValueError):validate_subject_season(good,None,historical=True)
+        with self.assertRaises(ValueError):validate_subject_season(good,"1900/01")
+        good[0]["season_qa"]=False
+        with self.assertRaises(ValueError):validate_subject_season(good,"2026/27",historical=True)
     def test_analysis_rejects_missing_qc_and_unrelated_opaque_image(self):
         from windista_editorial import analysis_scene
         import tempfile

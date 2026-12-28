@@ -28,6 +28,20 @@ def canvas_size(width,height,face=None):
     _,(_,_,_,ph)=photo_geometry(width,height,face)
     return W,min(H,max(740,round(ph)+180))
 
+def validate_subject_season(subjects, story_season, historical=False):
+    """Fail closed before composing a contemporary analysis in the wrong kit."""
+    from datetime import datetime, timezone, timedelta
+    dt=datetime.now(timezone(timedelta(hours=7)))
+    year=dt.year if dt.month>=7 else dt.year-1
+    current=f"{year}/{str(year+1)[-2:]}"
+    if not story_season or not re.fullmatch(r"\d{4}/\d{2}",str(story_season)):
+        raise ValueError("Specify the exact story season (YYYY/YY) before rendering")
+    if not historical and story_season!=current:
+        raise ValueError(f"Contemporary analysis requires current season {current}, not {story_season}")
+    for subject in subjects:
+        if subject.get("season")!=story_season or not subject.get("season_qa"):
+            raise ValueError("Each actual player photograph must match the story season and pass kit/date QA")
+
 def analysis_scene(subjects):
     """Compose verified real transparent player assets into one editorial scene.
 

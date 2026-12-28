@@ -30,10 +30,10 @@ class PipelineTests(unittest.TestCase):
                 ap.render_card({'headline':'ข่าวทดสอบ'},{'source':'test'},{},{'card_style':'windista_x'})
     def test_analysis_requires_named_cutouts(self):
         page={'card_style':'windista_x'}
-        post={'headline':'ถ้าโอลิเซ่มา ใครต้องหลีกทาง?', 'label':'ANALYSIS','people':['Olise','Rodrygo']}
+        post={'headline':'ถ้าโอลิเซ่มา ใครต้องหลีกทาง?', 'label':'ANALYSIS','people':['Olise','Rodrygo'],'story_season':'2026/27','historical':True}
         with patch.object(ap,'get_photo',side_effect=AssertionError("must not fall back to unrelated photo")):
             with self.assertRaises(RuntimeError): ap.render_card(post,{'source':'test'}, {}, page)
-            post['subjects']=[{'name':'Olise'},{'name':'Rodrygo'}]
+            post['subjects']=[{'name':'Olise','season':'2026/27','season_qa':True},{'name':'Rodrygo','season':'2026/27','season_qa':True}]
             im=Image.new('RGB',(1080,610))
             with patch.object(ap.editorial,'analysis_scene',return_value=im), patch.object(ap.editorial,'render',return_value=b'ANALYSIS') as r:
                 self.assertEqual(ap.render_card(post,{'source':'test'}, {}, page),b'ANALYSIS')

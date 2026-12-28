@@ -31,7 +31,7 @@ jobs:
       - name: Verify full-photo renderer and no-crop tests
         run: |
           google-chrome --version
-          python -m unittest test_windista_editorial test_windista_pipeline
+          python -m unittest test_windista_editorial test_windista_pipeline test_tao_editorial
 
       - run: python -c "from PIL import features; print('Thai shaping (raqm):', features.check('raqm'))"
 

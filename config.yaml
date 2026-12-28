@@ -26,6 +26,7 @@ pages:
   # ---------------- เต่าติดเทอร์โบ: กระแสสังคม / การเมือง / ไวรัล ----------------
   "533904023765526":
     name: "เต่าติดเทอร์โบ"
+    tao_social_focus: true     # 28 Dec: current public-interest agenda, no filler
     quality_recovery: true
     share_story: true         # ทุกโพสต์ลงสตอรี่ด้วย (ผู้ใช้สั่ง 11 ธ.ค. เปิดกลับ 25 ธ.ค. 2569)
     card_style: thai_news     # การ์ดแบบเพจข่าวไทย: แถบดำทึบ คำสำคัญสีเหลือง ป้าย "ข่าวด่วน" แดง
@@ -47,15 +48,28 @@ pages:
     hashtags: ["#ข่าววันนี้", "#เต่าติดเทอร์โบ"]
     exclude_keywords: ["อั้ม พัชราภา", "พัชราภา", "หวานใจ", "แฟนหนุ่ม", "แฟนสาว", "เปิดตัวแฟน", "คบหา", "ควงแฟน", "รักหวาน", "ข่าวลือรัก", "หวย", "เลขเด็ด", "ดูดวง", "ดวงชะตา", "โปรโมชั่น", "รายการ", "คลิปเต็ม", "ไลฟ์สด"]
     # คัดข่าว: AI ให้คะแนนพาดหัว 1-10 ข่าวที่ต่ำกว่า min_interest ไม่โพสต์
-    min_interest: 6               # ไม่ลดเกณฑ์เพื่อฝืนเติมให้ถึงเป้า
+    min_interest: 7               # ประเด็นข่าวต้องมีผลต่อสังคมหรือความคืบหน้าจริง; ไม่ฝืนเติมเป้า
     need_photo_min: 7         # ผู้ใช้สั่ง 2026-12-13: รูปต้องหาจาก X — ฝากข่าวให้ระบบ X มากขึ้น (เดิม 8)
     recovery_editorial: >
+      Tao newsroom 28 Dec: reject routine itinerary, ceremony, promotional giveaways, daily prices,
+      traffic totals or generic agency updates unless there is a concrete NEW decision, warning,
+      deadline, accountability issue or materially changed public impact. Treat viral wording and
+      politicians' accusations as leads, not facts. A new verified response, official decision,
+      documentary evidence or meaningful consequence is a new development, not merely another angle.
+      Do not claim social popularity unless evidence in source data supports it; media coverage alone
+      is not engagement. Preserve impartial factual attribution and corrections.
       For policy, benefits, budgets or public services, the headline and first paragraph must tell
       readers what changed or what is being scrutinized and who is affected, when the source supports it.
       Clearly distinguish a proposal, an allegation, a decision and a rule that is already in force.
       Do not promote routine ceremony, spectacle or an isolated crime to a public-interest story without
       a concrete impact, public warning, or verified new development in a case of public importance.
     interest_focus: >
+      บรรณาธิการข่าวฉับไว: ให้ 9-10 เฉพาะเหตุการณ์ใหม่ที่มีเดิมพันต่อสังคมหรือการเมืองอย่างชัดเจน
+      เช่น คำสั่งศาล ผลสอบ เปิดหลักฐานงบภาษี คำตอบโต้ใหม่ สิทธิประชาชนเปลี่ยน ภัยสาธารณะ
+      ให้ 7-8 เมื่อเป็นประเด็นสาธารณะที่มีความคืบหน้าจริงและมีมุมกระทบคนอ่าน
+      ถ้าเป็นเพียงพิธี งานภาครัฐ ตารางเดินทาง ตัวเลขรายวันหรือข่าวประชาสัมพันธ์ให้ไม่เกิน 4
+      ถ้าเป็นพาดหัวแรงแต่ไม่มีข้อมูลใหม่หรือผลกระทบให้ไม่เกิน 5; ห้ามให้คะแนนจากคำว่าเดือดหรือไวรัลอย่างเดียว
+      ประเมินความสำคัญจากหลักฐานในพาดหัว/สรุป ไม่ใช่เดายอดแชร์; เรดาร์แยกจัดลำดับตามเวลาและหลายแหล่ง
       ทดลองเน้นคนอ่านเพจเต่า: ให้ 8–10 กับประกันสังคม สิทธิแรงงาน ค่าครองชีพ บริการรัฐ งบภาษี
       และการตรวจสอบรัฐ เมื่อมีข้อมูลใหม่ที่บอกได้ว่าอะไรเปลี่ยน กระทบใคร หรือประชาชนต้องทำอะไรต่อ
       คงข่าวด่วนใหญ่และข่าวผลกระทบสาธารณะจริงไว้ ไม่ให้ข่าวอาชญากรรมรายวันหรือพิธีการแซงข่าวที่กระทบคนอ่าน
@@ -89,11 +103,9 @@ pages:
       - { name: ไทยโพสต์, url: "https://www.thaipost.net/feed/" }
       - { name: ประชาชาติธุรกิจ, url: "https://www.prachachat.net/feed" }
       - { name: ไทยรัฐ, url: "https://www.thairath.co.th/rss/news" }
+      - { name: The Reporters, url: "https://www.thereporters.co/category/tw-politics/feed/" }
+      - { name: The Reporters, url: "https://www.thereporters.co/feed/" }
       - { name: ช่องวัน31, url: "https://www.one31.net/rss" }
-      - { name: ข่าวสด, url: "https://www.khaosod.co.th/crime/feed" }
-      - { name: ข่าวสด, url: "https://www.khaosod.co.th/around-thailand/feed" }
-      - { name: มติชน, url: "https://www.matichon.co.th/local/crime/feed" }
-      - { name: มติชน, url: "https://www.matichon.co.th/region/feed" }
       - { name: มติชน, url: "https://www.matichon.co.th/social/feed" }
       # เพิ่ม 25 ธ.ค. 2569: ข่าวพร้อมภาพและเนื้อข่าว ลดการพึ่ง Google News
       - { name: มติชน, url: "https://www.matichon.co.th/local/feed" }
@@ -104,7 +116,6 @@ pages:
       # ลิงก์ตรง (มีภาพ) ของสำนักที่ปกติมาทาง Google News — ข่าว Google ใช้ภาพไม่ได้ (2026-12-11 รอบเช้าโพสต์ไม่ได้เลยเพราะเหตุนี้)
       - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/news.index.xml" }
       - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/hot.news.xml" }
-      - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/news.crime.xml" }
       - { name: Sanook, url: "https://rssfeeds.sanook.com/rss/feeds/sanook/news.social.xml" }
       - { name: เดลินิวส์, url: "https://www.dailynews.co.th/news/feed/" }
       # ข่าวการเมือง ลิงก์ตรงมีภาพ (ผู้ใช้สั่ง 2026-12-11: เน้นข่าวการเมือง การเมืองกำลังเดือด)

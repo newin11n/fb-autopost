@@ -1,32 +1,121 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
+  Tao news radar: at most 5 verified news items; no forced filler.
+  Ranked 17 distinct eligible events from 58 candidates
+  New verified-stage lead retained for fact checking: ศาลฎีกาฯ รับคำร้องคดีฮั้ว สว. 77 คน ส่งผล 25 สว. ต้องหยุดปฏิบัติหน้าที
+  ตัดก่อนเขียน (ซ้ำ): เดลินิวส์ 29 ธ.ค. ศาลฎีการับฟ้องคดีฮั้วโฉ่ เชือด 25 สว. เบรก → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
+  ฝากระบบ X หาภาพแทน: ศาลฎีกาฯ รับคำร้องคดีฮั้ว สว. 77 คน ส่งผล 25 สว. ต้องหยุดปฏิ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.024, 0.985, 0.144], 'main_face_x': [0.231, 0.419], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.975], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 8}) อนุทิน ถกผู้นำลุ่มแม่โขง-ล้านช้าง ชู ทศวรรษทอง MLC
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: อนุทิน ถกผู้นำลุ่มแม่โขง-ล้านช้าง ชู ทศวรรษทอง MLC ผนึกแก้ ม
+  ฝากระบบ X หาภาพแทน: กางไทม์ไลน์คดีฮั้ว สว. จากวันรับคำร้องสู่การไต่สวนและพิพากษา
+  ฝากระบบ X หาภาพแทน: 'ภราดร' โต้ปมฮั้วสว. แฉกลับ 'กระบวนการสีแสด' วางแผนยึดประเทศ
+  ฝากระบบ X หาภาพแทน: POLITICS: สว. สำรอง ลั่นเป็นข่าวดีรับปีใหม่ ศาลฎีการับคำร้อง
+  ฝากระบบ X หาภาพแทน: ศาลรับคำร้องคดีฮั้ว สั่ง 25 สว.หยุดทำหน้าที่ กระเพื่อมแรง!!
+  ฝากระบบ X หาภาพแทน: “ไอซ์ รักชนก” แฉปมเกณฑ์ครูบุรีรัมย์ 180 คน จัดโดรนเคานต์ดาวน
+  ฝากระบบ X หาภาพแทน: "ภาคเหนือ-อีสาน" อุณหภูมิต่ำสุด 4 องศาฯ "กทม.-ปริมณฑล" อากาศ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.49], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.5, 'bottom_clear': True, 'score': 8}) ปธน.คิวบา นำม็อบประท้วงหน้าสถานทูตสหรัฐฯ ประณามโจม
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: เปิดแผน 'ตั๋วร่วม' ขนส่งสาธารณะ สนข. เตรียมรื้อโครงสร้างราคา
+  ฝากระบบ X หาภาพแทน: ทรัมป์เผยโจมตีคิวบาประสบความสำเร็จ ผู้นำคิวบาพร้อมสละชีวิต
+  ฝากระบบ X หาภาพแทน: “อนุทิน” ล่อเป้า! โพสต์ภาพนั่งร้านอาหาร รับฉายา “เช้าชุมเย็น
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.871, 0.038, 0.984, 0.138], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ข่าวดีส่งท้ายปี! พบเต่ามะเฟืองขึ้นวางไข่รังที่ 4 ห
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: “สิงคโปร์” กลายเป็นประเทศแรกดำเนินคดี Megaspeed ฐานแอบลอบส่ง
+  ฝากระบบ X หาภาพแทน: CIB ผนึกกำลังตำรวจสืบสวนบึงกาฬ ปิดเกมขบวนการขนยาบ้า 1 ล้านเม
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+
+[1] ไทยรัฐ: ปธน.คิวบา นำม็อบประท้วงหน้าสถานทูตสหรัฐฯ ประณามโจมตีดินแดนคิวบา
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1109623252095287
+  ✓ โพสต์แล้ว id=533904023765526_1036914886153616
+
+[2] ข่าวสด: ข่าวดีส่งท้ายปี! พบเต่ามะเฟืองขึ้นวางไข่รังที่ 4 หาดทุ่งดาบ จ.พังงา 94 ฟอง
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ตั้งเวลาโพสต์ 06:32
+  ✓ ลงสตอรี่แล้ว id=1661868399293676
+  ✓ โพสต์แล้ว id=1036915389486899
+
+[3] ไทยโพสต์: คิวบาตัดความสัมพันธ์ทางการทูตกับสหรัฐฯ ไม่ยอมรับการถูกโจมตี
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 06:52
+  ✓ ลงสตอรี่แล้ว id=1350513100543753
+  ✓ โพสต์แล้ว id=1036915796153525
+
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 2
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 46/60 unchanged items
-  Ranked 25 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Mbappé, trofeo a mejor jugador del año en los Globe Soccer → ⚪️ เอ็มบัปเป้: “เราจะสู้เพื่อคว้าแชมเปียนส์ลีก”
-  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
+  AI score cache: 13/60 unchanged items
+  Ranked 40 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Cristiano Ronaldo and Mbappé's meeting: "With Kylian's curre → 😂 โรนัลโด้แซวเอ็มบัปเป้ ถ้ามีความเร็วแบบนาย ผมคงเล
+  ตัดก่อนเขียน (ซ้ำ): Cristiano Ronaldo names the one Kylian Mbappe trait he would → 😂 โรนัลโด้แซวเอ็มบัปเป้ ถ้ามีความเร็วแบบนาย ผมคงเล
+  ตัดก่อนเขียน (ซ้ำ): Mbappé, Carlos Espí y Güler, premiados por LaLiga → 🏆 สรุปรางวัล LALIGA Awards 2025/26 ครบ 7 สาขา ในงา
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rodrygo ilusiona a Mourinho: el Real Madrid espera su mejor 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
+  ฝากระบบ X หาภาพแทน: El encuentro de Cristiano y Mbappé: "Kylian ganará el Balón 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Endrick's agent: Milan made big offers but Mourinho says no
-  ฝากระบบ X หาภาพแทน: Mourinho has his say as Liverpool and Chelsea monitor Real M
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid cierra la puerta a la salida de Militão
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid fans will love the dig Cristiano Ronaldo has jus
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Arsenal dice 'no' a Vinicius en enero
+  ฝากระบบ X หาภาพแทน: Arsenal reach ‘very clear’ decision on signing Vinicius Juni
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
   ฝากระบบ X หาภาพแทน: AC Milan make 'very important' bids to buy Endrick outright,
+  ฝากระบบ X หาภาพแทน: Real Madrid: Rodrygo faces Mourinho dilemma as injury return
+  ฝากระบบ X หาภาพแทน: Jose Mourinho reaches decision on selling Vinicius Junior to
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid fans see their first "Here We Go" of the winter 
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-Gemini waiting: 5 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Federico Valverde just beat natural right-backs at their own
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El peso de la renovación, otro factor clave en el rendimient
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: "Cristiano me explicó lo que significa el Real Madrid, la pr
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Fabrizio Romano frena los rumores sobre la salida de Viniciu
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid are finally seeing the exact Dean Huijsen they p
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: "A Vinicius no le llega para justificar su presencia, estatu
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Duda resuelta: Diomandé es titular por delante de Vinicius p
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Otro giro en el 'caso Vinicius': "Ni el club ni el futbolist
+  ฝากระบบ X หาภาพแทน: Mourinho changes his mind: Real Madrid set to loan out one o
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Nápoles agitaría el futuro de Mastantuono con una propues
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid prepara una revolución en defensa: dos nombre
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid espera la sanción al Manchester City para mov
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Confirman conjura entre los franceses para traer a Olise al 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: La Fiorentina se pronuncia sobre la situación de Franco Mast
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid are right to block Xabi Alonso's Chelsea move fo
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Nápoles, pendiente de Mastantuono
+  ฝากระบบ X หาภาพแทน: Mourinho agrees to Pitarque loan to Racing Santander until e
+  ฝากระบบ X หาภาพแทน: Real Madrid put Rodrygo and Militão contract extensions on h
+ข่าวใหม่ 36 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 64 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=27

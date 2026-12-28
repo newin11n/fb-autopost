@@ -1,121 +1,121 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 9/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 45/60 unchanged items
-  Group same event: Sweeping Catalan attack on Mourinho: 'A loser who is only go + 2 alternate sources
-  Group same event: Mourinho's stability is not enough, Real is unable to withst + 1 alternate sources
-  Ranked 21 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Rodrygo, otro 'problema' para Vinicius → 🔥 การคัมแบ็กของ โรดรีโก้ อาจกลายเป็นปัญหาใหญ่สำหรั
-  ตัดก่อนเขียน (ซ้ำ): El vestuario del Real Madrid respira con Mourinho tras una e → ⚪️ สถานการณ์ในลีกตอนนี้แย่กว่าปีที่แล้ว แต่ห้องแต่
-  ตัดก่อนเขียน (ซ้ำ): TEAMtalk: Contactos de intermediarios con el Arsenal por Vin → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid Hold ‘Two Concerns’ Over Potential Michael Olise → ⚪️ รายงานจาก มัตเตโอ โมเร็ตโต้ เปิดเผยว่า เรอัล มา
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-  ฝากระบบ X หาภาพแทน: Sweeping Catalan attack on Mourinho: 'A loser who is only go
-  ฝากระบบ X หาภาพแทน: Big boost for Real Madrid: Mourinho to get an unusual signin
-  ฝากระบบ X หาภาพแทน: Real Madrid’s Florentino Perez eager for Mourinho to match h
-  ฝากระบบ X หาภาพแทน: Barcelona writer says Mourinho has failed to evolve in renew
-  ฝากระบบ X หาภาพแทน: Barcelona’s attacking power leaves Mourinho’s Real Madrid ch
-  ฝากระบบ X หาภาพแทน: Real Madrid set to sign JJ Gabriel as Jose Mourinho urges ca
-  ฝากระบบ X หาภาพแทน: Mourinho agrees to let one Real Madrid player leave on loan 
-  ฝากระบบ X หาภาพแทน: No early spotlight: Mourinho maps out a different path for R
-  ฝากระบบ X หาภาพแทน: Real Madrid begin to click in one key way
-  ฝากระบบ X หาภาพแทน: Mourinho's stability is not enough, Real is unable to withst
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 3)
-
-[1] Bernabéu Digital: Cuatro madridistas optan a los Globe Soccer Awards de Dubái
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-[!] AI ผิดพลาด (พาดหัวมีประโยคภาษาต่างประเทศที่ไม่ได้แปล/มี [...] — เขียนใหม่)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] Bernabéu Digital: Camavinga resurge y Dumfries pierde peso: el efecto Mourinho en el Madrid
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
-[3] Bernabéu Digital: Trent se juega su futuro en el Real Madrid en cinco meses
-  ข้าม: editorial recovery gate (duplicate)
-
-[4] Bernabéu Digital: La hoja de ruta de Mourinho con JJ Gabriel: paciencia y protección
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-[5] Bernabéu Digital: Vinicius estaria abierto a escuchar ofertas para salir del Real Madrid
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-[6] talkSPORT: Endrick drops January transfer hint amid Arsenal interest in Real Madrid star
-  ข้าม: editorial recovery gate (duplicate)
-
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 8/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~46 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: The Reporters (HTTPSConnectionPool(host='www.thereporters.co', port=443): Read timed out. (read timeout=20))
-[!] ดึงข่าวไม่ได้: มติชน (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out. (read timeout=20))
-[!] ดึงข่าวไม่ได้: มติชน (504 Server Error: Gateway Timeout for url: https://www.matichon.co.th/local/feed)
-  AI score cache: 35/60 unchanged items
-  Group same event: เปิดชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎีกาฯ รับคำร้อ + 13 alternate sources
-  Group same event: ฉก.ควบคุมมลพิษ ลุยตรวจโรงงานไฟไหม้ปราจีนบุรี พบโลหะหนักในกาก + 1 alternate sources
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 37/60 unchanged items
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  Group same event: เปิดชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎีกาฯ รับคำร้อ + 12 alternate sources
+  Group same event: ‘ตำรวจ’ จ่อออก ‘หมายแดง’ล่าแก๊งค์ค้ามนุษย์‘เกาะเตาถ่าน‘ข้ารา + 2 alternate sources
   Ranked 27 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): เช็กชื่อ 25 ส.ว. ต้องหยุดปฏิบัติหน้าที่ จนกว่าจะมีคำพิพากษา  → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
   New verified-stage lead retained for fact checking: เปิดชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎีกาฯ รับคำร้องคดีฮั้ว ส
-  ตัดก่อนเขียน (ซ้ำ): ด่วน! ศาลฎีกาฯ มีมติรับคำร้อง กกต. สั่งให้ 25 สว. หยุดปฏิบัต → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): เปิดครบ 25 รายชื่อ สว. ถูกสั่งหยุดทำหน้าที่ หลังศาลรับคดีฮั้ → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): เปิด 25 รายชื่อ สว. ถูกสั่งหยุดปฏิบัติหน้าที่ → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): ศาลฎีกาฯ รับฟ้องคดีทุจริต สว.สั่ง 25 สว.หยุดปฏิบัติหน้าที่ทั → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): เชียงราย ผงะ ตรวจพบสารหนูในน้ำประปาชุมชน สูง 25 เท่า เฝ้าระว → ⚠️ น้ำประปาเชียงรายวิกฤตหนัก ผลตรวจชี้พบสารหนูสูงเ
-  ตัดก่อนเขียน (ซ้ำ): เปิดโฉม 25 สว. หยุดปฏิบัติหน้าที่ทันที หลังศาลฎีการับคดีฮั้ว → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): พีทีที สเตชั่น ลดราคาน้ำมันทุกชนิด 1 บาทต่อลิตร เริ่ม 30 ธ.ค → ปตท. ลดน้ำมันลิตรละบาท รับปีใหม่ 5 วัน
-  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
+  ตัดก่อนเขียน (ซ้ำ): อ่านคำสั่งฉบับเต็มศาลฎีกาสั่ง ’25 สว.’ หยุดปฏิบัติหน้าที่ ฟา → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  ตัดก่อนเขียน (ซ้ำ): บางจาก ตรึงราคาน้ำมัน 5 วันช่วงปีใหม่ 30 ธ.ค. 69 - 3 ม.ค. 70 → ปตท. ลดน้ำมันลิตรละบาท รับปีใหม่ 5 วัน
+  ตัดก่อนเขียน (ซ้ำ): เปิดรายชื่อ 25 สว. หยุดปฏิบัติหน้าทันที! ผลพวง “คดีฮั้ว สว.” → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  ตัดก่อนเขียน (ซ้ำ): สว.วิวรรธน์ ยอมรับคำสั่งพักงาน แต่ไม่ลาออกปธ.กมธ.พาณิชย์ฯ ยั → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  ตัดก่อนเขียน (ซ้ำ): วิวรรธน์ สว. ยอมรับคำสั่งพักงาน ลั่นสู้ต่อ ยันบริสุทธิ์ไม่เก → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  ตัดก่อนเขียน (ซ้ำ): ทบ.-ทอ.ลุยฟ้องส.ส. ไม่ปฏิเสธขโมยน้ำมันเครื่องบิน ยันผู้บังคั → ✈️ กองทัพอากาศเดินหน้าเอาผิด สส. หลังโพสต์ข้อความก
+  ตัดก่อนเขียน (ซ้ำ): บางจาก ประกาศไม่ปรับขึ้น ราคาน้ำมัน 5 วัน 30 ธ.ค.2569 – 3 ม. → ปตท. ลดน้ำมันลิตรละบาท รับปีใหม่ 5 วัน
+  ตัดก่อนเขียน (ซ้ำ): บางจากฯ ประกาศตรึงราคาน้ำมัน 5 วัน ช่วงเทศกาลปีใหม่ → ปตท. ลดน้ำมันลิตรละบาท รับปีใหม่ 5 วัน
+  ตัดก่อนเขียน (ซ้ำ): นายกฯ ชูทศวรรษทอง MLC แห่งการลงมือทำ ดันแก้มลพิษถึงต้นเหตุ ต → 🌫️ นายกรัฐมนตรีเตรียมเดินทางเยือนเมืองกุ้ยหลิน ประ
+  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.985, 0.083], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': True, 'score': 6}) เปิดชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎีกา
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) ศาลฎีกาฯ รับคำร้อง ‘คดีฮั้ว สว.’ สั่ง 25 สว. หยุดป
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.88, 0.36, 0.97], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) ศาลฎีการับฟ้อง "คดีโกงเลือก สว." สั่ง 25 สว. หยุดป
-  ฝากระบบ X หาภาพแทน: เปิดชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎีกาฯ รับคำร้อ
-  ฝากระบบ X หาภาพแทน: บางจาก ตรึงราคาน้ำมัน 5 วันช่วงปีใหม่ 30 ธ.ค. 69 - 3 ม.ค. 70
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.042, 0.963, 0.163], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.952], 'face_bottom': 0.902, 'bottom_clear': True, 'score': 6}) ย้อนไทม์ไลน์ คดีฮั้วสว. หลัง กกต. ส่งสำนวนให้ศาลฎี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.868, 0.041, 0.957, 0.096], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ย้อนไทม์ไลน์ คดีฮั้วสว. หลัง กกต. ส่งสำนวนให้ศาลฎี
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 14 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.07, 0.16, 0.13], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ย้อนไทม์ไลน์ คดีฮั้วสว. หลัง กกต. ส่งสำนวนให้ศาลฎี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.07, 0.16, 0.13], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ย้อนไทม์ไลน์ คดีฮั้วสว. หลัง กกต. ส่งสำนวนให้ศาลฎี
-  ฝากระบบ X หาภาพแทน: ย้อนไทม์ไลน์ คดีฮั้วสว. หลัง กกต. ส่งสำนวนให้ศาลฎีกา ฟ้อง 77
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 70, 0.17, 149], 'main_face_x': [0.47, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.95], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) ฉก.ควบคุมมลพิษ ลุยตรวจโรงงานไฟไหม้ปราจีนบุรี พบโลห
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.98, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คพ. ลุยตรวจโรงงานไฟไหม้ปราจีนบุรี เฝ้าระวังโลหะหนั
-  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.016, 0.985, 0.163], 'main_face_x': [0.378, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.763], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 9}) ‘โรม’ เผยเริ่มปีหน้า ลุยปฏิบัติการโรยเกลือ 15 เรื่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.015, 0.985, 0.103], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.982, 'bottom_clear': True, 'score': 6}) ‘โรม’ เผยเริ่มปีหน้า ลุยปฏิบัติการโรยเกลือ 15 เรื่
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.992, 0.096], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ด่วน! ศาลฎีกาฯ รับคำร้องคดีฮั้ว สว. 77 คน สะเทือน 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [444, 896, 553, 918], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0.5, 'bottom_clear': True, 'score': 8}) เปิดรายชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 8 ข่าว
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [448, 896, 552, 919], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.97], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) เปิดชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎีกา
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [448, 896, 552, 919], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.97], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) เปิดชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎีกา
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.9, 0.35, 0.99], 'main_face_x': [0.39, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.99], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 9}) ทรัมป์เผย สหรัฐฯ เปิดฉากโจมตีคิวบา เรารู้อะไรแล้วบ
   ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.985, 0.116], 'main_face_x': [0.33, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.59], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) โรม เผย เริ่มปีหน้า โรยเกลือ14-15เรื่อง ชี้สัญญาณแ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 0.103, 0.99, 0.198], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.024, 0.985], 'face_bottom': 0.457, 'bottom_clear': False, 'score': 3}) โรม เผย เริ่มปีหน้า โรยเกลือ14-15เรื่อง ชี้สัญญาณแ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) โรม เผย เริ่มปีหน้า โรยเกลือ14-15เรื่อง ชี้สัญญาณแ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.016, 0.985, 0.163], 'main_face_x': [0.378, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.763], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 9}) ‘โรม’ เผยเริ่มปีหน้า ลุยปฏิบัติการโรยเกลือ 15 เรื่
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.824, 0.033, 0.978, 0.155], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ‘โรม’ เผยเริ่มปีหน้า ลุยปฏิบัติการโรยเกลือ 15 เรื่
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.07, 0.19, 0.19], 'main_face_x': [0.39, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 4}) ‘โรม’ เผยเริ่มปีหน้า ลุยปฏิบัติการโรยเกลือ 15 เรื่
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [191, 983], 'face_bottom': 501, 'bottom_clear': False, 'score': 3}) ‘โรม’ เผยเริ่มปีหน้า ลุยปฏิบัติการโรยเกลือ 15 เรื่
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.73, 0.985, 0.134], 'main_face_x': [0.38, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.73], 'face_bottom': 0.47, 'bottom_clear': False, 'score': 6}) ด่วน! ทรัมป์ ประกาศ สหรัฐเปิดฉากโจมตีคิวบาแล้ว มุ่
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ด่วน! ทรัมป์ ประกาศ สหรัฐเปิดฉากโจมตีคิวบาแล้ว มุ่
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.73, 0.985, 0.97], 'main_face_x': [0.138, 0.383], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.948], 'face_bottom': 0.816, 'bottom_clear': True, 'score': 8}) ด่วน! ทรัมป์ ประกาศ สหรัฐเปิดฉากโจมตีคิวบาแล้ว มุ่
+  ฝากระบบ X หาภาพแทน: ด่วน! ทรัมป์ ประกาศ สหรัฐเปิดฉากโจมตีคิวบาแล้ว มุ่งถล่มเป้าห
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.34, 0.73, 0.16, 0.13], 'main_face_x': [0.46, 0.75], 'head_cut': False, 'collage': True, 'people_x': [0.24, 0.95], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 7}) ทรัมป์เผย สหรัฐฯ เปิดฉากโจมตีคิวบา ขู่ยกระดับรุนแร
+  ฝากระบบ X หาภาพแทน: ทรัมป์เผย สหรัฐฯ เปิดฉากโจมตีคิวบา ขู่ยกระดับรุนแรงกว่าเดิม 
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] THE STANDARD: ฉก.ควบคุมมลพิษ ลุยตรวจโรงงานไฟไหม้ปราจีนบุรี พบโลหะหนักในกากของเสีย เสี่ยงปนเปื้อนคลองสาธารณะ เร่งกำจัดตามกฎหมาย
+[1] BBC ไทย: ทรัมป์เผย สหรัฐฯ เปิดฉากโจมตีคิวบา เรารู้อะไรแล้วบ้าง
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1208352428256726
-  ✓ โพสต์แล้ว id=533904023765526_1036257552886016
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ✓ ลงสตอรี่แล้ว id=1220559783635477
+  ✓ โพสต์แล้ว id=533904023765526_1036283739550064
 
-[2] ไทยโพสต์: # ฉก.ควบคุมมลพิษ ชุดที่ 2 ลงพื้นที่ตรวจโรงงานไฟไหม้ปราจีนบุรี เฝ้าระวังโลหะหนักปนเปื้อนคลองสาธารณะ เร่งรัดกำจัดกากของเสียตามกฎหมาย
-  ข้าม: editorial recovery gate (duplicate)
+[2] ไทยโพสต์: ‘วิโรจน์’ ห่วงกองทัพถูกวิจารณ์เชิงลบ ฟ้อง สส.ปชน. แฉปมขโมยน้ำมันเครื่องบิน
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ข้าม: editorial recovery gate (gate unavailable)
 
-[3] BBC ไทย: ทรัมป์เผย สหรัฐฯ เปิดฉากโจมตีคิวบา เรารู้อะไรแล้วบ้าง
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Editorial reject cache: 5 unchanged sources skipped
+  AI score cache: 50/60 unchanged items
+  Group same event: Sweeping Catalan attack on Mourinho: 'A loser who is only go + 2 alternate sources
+  Group same event: Mourinho's stability is not enough, Real is unable to withst + 1 alternate sources
+  Ranked 24 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Cuatro madridistas optan a los Globe Soccer Awards de Dubái → ⚪️ เรอัล มาดริด ขนทัพเข้าชิงรางวัลใหญ่ระดับโลกเพีย
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid set to sign JJ Gabriel as Jose Mourinho urges ca → ⚪️ เจเจ กาเบรียล เซ็นได้แค่ 3 ปี ติดกฎเหล็กฟีฟ่า
+  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
+  ฝากระบบ X หาภาพแทน: "An unwritten pact": the secret agreement between Mourinho a
+  ฝากระบบ X หาภาพแทน: Kylian Mbappe and Jose Mourinho set sights on Champions Leag
+  ฝากระบบ X หาภาพแทน: Real Madrid midfielder awaits Mourinho’s approval as January
+  ฝากระบบ X หาภาพแทน: Real Madrid hopeful of Rodrygo return as Jose Mourinho weigh
+  ฝากระบบ X หาภาพแทน: Mourinho Shuts Door On Endrick Exit From Real Madrid
+  ฝากระบบ X หาภาพแทน: Antonio Nusa or Vinicius Junior transfer? Mikel Arteta told 
+ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+
+[1] Bernabéu Digital: Nico Paz, Wharton y Kees Smit: los tres centrocampistas que sigue el Real Madrid para 2027
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=2415548419243771
+  ✓ โพสต์แล้ว id=498481313357999_122214616838769030
+
+[2] Mundo Deportivo: "Intentamos fichar a Bellingham"
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ข้าม: editorial recovery gate (off_scope)
-Gemini waiting: 290 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=50, gemini-3.5-flash-lite 503=7, gemini-flash-latest network=2, gemini-flash-lite-latest 200=4, gemini-flash-lite-latest 503=2
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตั้งเวลาโพสต์ 16:40
+  ✓ ลงสตอรี่แล้ว id=1540254361499656
+  ✓ โพสต์แล้ว id=122214617654769030
+
+[3] Marca: El Madrid y Vinicius, renovación con consecuencias
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (gate unavailable)
+Gemini waiting: 419 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=25, gemini-3.5-flash-lite 503=11, gemini-flash-latest 503=7, gemini-flash-lite-latest 200=12, gemini-flash-lite-latest 503=5

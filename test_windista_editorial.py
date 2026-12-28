@@ -15,14 +15,15 @@ class EditorialTests(unittest.TestCase):
     def test_edge_to_edge_no_frame(self):
         for width,height,face in [(1500,1702,(.44,.70)),(1920,1080,(.3,.7)),(900,1500,(.5,.8))]:
             mode,(x,y,w,h)=photo_geometry(width,height,face)
-            self.assertEqual(y,0)
-            self.assertAlmostEqual(x+w,W)
+            self.assertGreaterEqual(y,0)
+            self.assertLessEqual(x+w,W+.001)
             self.assertAlmostEqual(w/h,width/height)
             markup=editorial_html("/tmp/test.jpg",width,height,"หัวข่าว",face=face)
             self.assertNotIn("box-shadow:0 2px 50px",markup)
             self.assertIn("object-fit:contain",markup)
             self.assertEqual(mode,"wide")
             self.assertIn("class=\"veil\"",markup)
+            self.assertIn("backdrop-filter:blur(27px)",markup)
     def test_markup_escape_and_line(self):
         r=_rich("<img>[มาดริด]|ลาลีกา","มาดริด")
         self.assertIn("&lt;img&gt;",r)
@@ -79,7 +80,7 @@ class EditorialTests(unittest.TestCase):
             out=analysis_scene(items)
             self.assertEqual(out.width,1080)
             self.assertGreaterEqual(out.height,610)
-            self.assertLessEqual(out.height,950)
+            self.assertEqual(out.height,1120)
             self.assertEqual(out.mode,"RGB")
             with self.assertRaises(ValueError):analysis_scene(items[:1])
             items[0]["cutout_qa"]=False

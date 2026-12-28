@@ -1,7 +1,7 @@
 """Windista editorial cards: original photo always contained, never cropped.
 Shared by the GitHub pipeline and the local manual renderer. Chromium shapes Thai
-with bundled fonts. All original photos use one full-width scene and a
-bottom gradient. Analysis composes transparent real subjects in one scene.
+with bundled fonts. All news and analysis cards use a fixed 4:5 mobile layout
+and a true translucent frosted-glass headline. Original photos are contained.
 """
 import html, io, math, os, re, shutil, subprocess, tempfile
 from pathlib import Path
@@ -9,24 +9,20 @@ from PIL import Image
 
 BASE = Path(__file__).resolve().parent
 LOGO = BASE / "logos" / "498481313357999.png"
-W, H = 1080, 2240
+W, H = 1080, 1350
 COLORS = {"focus": "#FF5959", "gold": "#FFD940"}
 
 def photo_geometry(width, height, face=None):
-    """Single-scene full original, proportional, centered, no lateral text panel.
-
-    The canvas grows with the original aspect ratio. Very tall originals are
-    contained with a soft edge extension instead of cropping the photograph.
-    """
+    """Fixed 4:5 artwork; retain every original pixel without stretch or crop."""
     if width <= 0 or height <= 0:
         raise ValueError("invalid photo")
-    scale = min(W/width, (H-180)/height)
-    pw,ph = width*scale,height*scale
-    return "wide",((W-pw)/2,0,pw,ph)
+    scale = min(W/width, 1120/height)
+    pw, ph = width*scale, height*scale
+    return "wide", ((W-pw)/2, max(0,(965-ph)/2), pw, ph)
 
 def canvas_size(width,height,face=None):
-    _,(_,_,_,ph)=photo_geometry(width,height,face)
-    return W,min(H,max(740,round(ph)+180))
+    photo_geometry(width,height,face)
+    return W,H
 
 def validate_subject_season(subjects, story_season, historical=False):
     """Fail closed before composing a contemporary analysis in the wrong kit."""
@@ -67,33 +63,47 @@ def analysis_scene(subjects):
         bbox=alpha.getbbox()
         if not bbox: raise ValueError("Empty subject cutout")
         ims.append(im.crop(bbox)) # remove empty transparent padding only; preserve all opaque pixels
-    w=1080; n=len(ims)
-    # Main subject goes in the middle (index n//2), with a wider share.
-    weights=[1.0]*n; weights[n//2]=1.40
-    slots=[]; x=0
-    for wt in weights:
-        sw=w*wt/sum(weights); slots.append((x,sw)); x+=sw
-    scaled=[]
-    for im,(_,sw) in zip(ims,slots):
-        scale=min(sw*1.12/im.width,850/im.height)
-        scaled.append(im.resize((round(im.width*scale),round(im.height*scale)),Image.LANCZOS))
-    h=max(610,max(im.height for im in scaled)+100)
+    # Mobile portrait: asymmetric layered composition instead of a small
+    # horizontal row. Preserve each cutout's full alpha bounds.
+    w,h,n=1080,1120,len(ims)
     bg=Image.new("RGB",(w,h))
     px=bg.load()
     for y in range(h):
         for x in range(w):
-            glow=max(0,1-((x-w/2)**2/650**2+(y-h*.35)**2/(h*.9)**2)**.5)
-            px[x,y]=(int(9+35*glow),int(12+46*glow),int(22+71*glow))
+            left=max(0,1-((x-200)**2/800**2+(y-320)**2/1050**2)**.5)
+            right=max(0,1-((x-920)**2/740**2+(y-380)**2/1050**2)**.5)
+            px[x,y]=(int(8+10*left+58*right),int(13+30*left+4*right),int(27+64*left+17*right))
+    d=ImageDraw.Draw(bg)
+    for k in range(4):
+        d.arc((-420,80+k*100,1500,890+k*100),15,165,fill=(36,43,66),width=3)
     scene=bg.convert("RGBA")
-    # Back-to-front, main subject last, with side subjects symmetrically aligned.
-    order=sorted(range(n),key=lambda i: -abs(i-n//2))
-    for i in order:
-        im=scaled[i]; x0,sw=slots[i]
-        x=round(x0+sw/2-im.width/2); y=h-im.height-25
-        x=max(0,min(w-im.width,x))
-        shadow=Image.new("RGBA",im.size,(0,0,0,100)); shadow.putalpha(im.getchannel("A").point(lambda a:a//3))
+    main=n//2
+    def place(i, cx, top, maxw,maxh):
+        im=ims[i]
+        scale=min(maxw/im.width,maxh/im.height)
+        im=im.resize((max(1,round(im.width*scale)),max(1,round(im.height*scale))),Image.LANCZOS)
+        x=max(0,min(w-im.width,round(cx-im.width/2)))
+        y=max(0,min(h-im.height,round(top)))
+        shadow=Image.new("RGBA",im.size,(0,0,0,0));shadow.putalpha(im.getchannel("A").point(lambda a:a//3))
         scene.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(10)),(x,y))
         scene.alpha_composite(im,(x,y))
+    others=[i for i in range(n) if i!=main]
+    if n>=4:
+        # A wide, expressive secondary pose makes a natural hero layer.
+        hero=max(others,key=lambda i:ims[i].width/ims[i].height)
+        place(hero,540,64,1020,690)
+        others.remove(hero)
+        centers=[180,900] if len(others)==2 else [135,355,930]
+        for i,cx in zip(others,centers):
+            place(i,cx,510 if cx<500 else 560,300 if len(others)==3 else 360,600)
+        place(main,590,345,450,760)
+    elif n==3:
+        for i,cx in zip(others,[190,890]):
+            place(i,cx,265,370,820)
+        place(main,540,110,470,990)
+    else:
+        place(others[0],270,175,520,930)
+        place(main,788,108,550,1000)
     return scene.convert("RGB")
 
 def _rich(text, highlights=()):
@@ -150,72 +160,46 @@ def _rich(text, highlights=()):
 
 
 def editorial_html(photo_path, width, height, headline, label="", highlight=None, speaker="", quote=False, logo_path=LOGO, face=None):
-    mode, box = photo_geometry(width, height, face)
-    x,y,pw,ph=box
-    _, canvas_h=canvas_size(width,height,face)
+    _, (x,y,pw,ph)=photo_geometry(width,height,face)
     photo_uri=Path(photo_path).resolve().as_uri()
     logo_uri=Path(logo_path).resolve().as_uri()
-    font_uri=(BASE/"fonts"/"NotoSansThai-SemiBold.ttf").as_uri()
+    font_uri=(BASE/"fonts"/"Kanit-Bold.ttf").as_uri()
     med_uri=(BASE/"fonts"/"NotoSansThai-Medium.ttf").as_uri()
-    quote_font=(BASE/"fonts"/"Kanit-Bold.ttf").as_uri()
-    head = _rich(headline, highlight)
-    who = html.escape(str(speaker or "").strip())
-    is_quote = bool(quote or who or str(label).upper()=="QUOTE")
-    label = str(label or "").strip().upper()
-    if mode=="side":
-        panel=(42,134,405,canvas_h-178); logo=(42,35,164,73); text_size=48 if not is_quote else 46
-    elif mode=="overlay_side":
-        panel=(30,98,410,canvas_h-110); logo=(30,22,136,58); text_size=38 if not is_quote else 35
-    else:
-        top=max(300,round(y+ph-145)); panel=(44,top,992,canvas_h-top-16); logo=(38,25,164,73)
-        text_size=62 if not is_quote else 52
-    # The original photo touches the edge. Soft gradients are composited on
-    # the photograph, rather than surrounding it with a rectangular frame.
-    if mode!="wide":
-        seam=max(0,x)
-        fade_end=min(460,max(seam+45,447))
-        veil=f"linear-gradient(90deg,#0e1320 0px,#0e1320 {max(0,seam-2):.1f}px,#0e1320e6 {max(seam,375):.1f}px,#0e132055 {fade_end-17:.1f}px,transparent {fade_end:.1f}px)"
-        if ph<canvas_h-1:
-            veil=f"linear-gradient(180deg,transparent {max(0,ph-96):.1f}px,#0e1320 {ph:.1f}px),"+veil
-    else:
-        veil=f"linear-gradient(180deg,transparent {max(0,ph-150):.1f}px,#0e1320cc {max(0,ph-65):.1f}px,#0e1320 {ph:.1f}px)"
-    px,py,panel_w,panel_h=panel; lx,ly,lw,lh=logo
-    # Direct quote uses decorative quotation marks only when a speaker or QUOTE
-    # metadata is present, never fabricates speech for a factual headline.
-    mark='<div class="quote">“</div>' if is_quote else (f'<div class="tag">{html.escape(label or "REPORT")}</div>')
-    attr=f'<div class="speaker"><span></span>{who}</div>' if who else ""
-    tail='<div class="echo">”</div>' if is_quote and mode!="wide" else ""
+    head=_rich(headline,highlight)
+    who=html.escape(str(speaker or "").strip())
+    is_quote=bool(quote or who or str(label).upper()=="QUOTE")
+    label=html.escape(str(label or ("QUOTE" if is_quote else "REPORT")).strip().upper())
+    quote_mark='<div class="quote">“</div>' if is_quote else ''
+    attr=f'<div class="speaker">{who}</div>' if who else ""
     return f"""<!doctype html><html lang="th"><meta charset="utf-8"><style>
-@font-face{{font-family:Thai;src:url('{font_uri}')}}@font-face{{font-family:ThaiMed;src:url('{med_uri}')}}@font-face{{font-family:Kanit;src:url('{quote_font}')}}
-*{{box-sizing:border-box}} html,body{{margin:0;width:1080px;height:{canvas_h}px;overflow:hidden}}body{{background:#0a0d17;font-family:Thai, sans-serif;color:#fff}}
-.canvas{{position:relative;width:1080px;height:{canvas_h}px;overflow:hidden;background:radial-gradient(ellipse at 10% 100%,#481c28 0%,transparent 42%),#0e1320}}
-.mesh{{position:absolute;inset:0;background:#0e1320}}
-.extension{{position:absolute;inset:0;background-image:url('{photo_uri}');background-size:cover;background-position:center top;filter:blur(34px) brightness(.48);transform:scale(1.06);opacity:{1 if pw<W-.5 else 0}}}
-.photo{{position:absolute;left:{x:.3f}px;top:{y:.3f}px;width:{pw:.3f}px;height:{ph:.3f}px;object-fit:contain;object-position:center;display:block;filter:none}}
-.veil{{position:absolute;inset:0;pointer-events:none;background:{veil}}}
-.logo{{position:absolute;left:{lx}px;top:{ly}px;width:{lw}px;height:{lh}px;object-fit:contain;z-index:4;filter:drop-shadow(0px 4px 10px #000a)}}
-.ornament{{position:absolute;left:{30 if mode!='wide' else 30}px;top:{160 if mode!='wide' else py+15}px;width:3px;height:{max(20,panel_h-30)}px;background:linear-gradient(180deg,#ff5959,transparent 42%,#ffd940 88%,transparent);opacity:.85}}
-.panel{{position:absolute;left:{px}px;top:{py}px;width:{panel_w}px;height:{panel_h}px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;z-index:2}}
-.copy{{width:100%;padding:{'0 4px 0 13px' if mode!='wide' else '0 15px'};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:{24 if mode=="side" else 9}px;position:relative}}
-.quote{{font-family:Kanit;font-size:{72 if mode=="overlay_side" else (132 if mode=="side" else 52)}px;line-height:.68;color:#FFD940;height:{45 if mode=="overlay_side" else (82 if mode=="side" else 32)}px;align-self:center;text-shadow:0 6px 14px #0006}}
-.tag{{color:#FFD940;font-family:Kanit;font-size:{23 if mode=="overlay_side" else (32 if mode=="side" else 29)}px;letter-spacing:3px;border-bottom:4px solid #FF5959;padding:0 0 7px}}
-h1{{width:100%;margin:0;line-height:1.34;font-size:{text_size}px;letter-spacing:-.45px;font-weight:600;overflow-wrap:normal;word-break:normal;text-wrap:balance;text-shadow:0 4px 14px #0008}}
-.nowrap{{display:inline-block;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}} h1 em{{color:#FFD940;font-style:normal;text-shadow:0 2px 9px #000a}} .speaker{{font-family:ThaiMed;font-size:{28 if mode=="overlay_side" else (40 if mode=="side" else 29)}px;line-height:1.3;display:flex;align-items:center;gap:13px;color:#fff;max-width:100%;white-space:normal}}
-.speaker span{{height:37px;width:4px;min-width:4px;background:#FFD940;display:inline-block}}
-.echo{{position:absolute;font-family:Kanit;font-size:286px;line-height:1;left:260px;bottom:6px;color:#ff595926;pointer-events:none}}
-</style><div class="canvas"><div class="mesh"></div><div class="extension"></div><img class="photo" src="{photo_uri}"><div class="veil"></div><div class="ornament"></div><img class="logo" src="{logo_uri}"><div class="panel"><div class="copy">{mark}<h1 id="head">{head}</h1>{attr}</div></div>{tail}</div>
+@font-face{{font-family:Kanit;src:url('{font_uri}')}}@font-face{{font-family:ThaiMed;src:url('{med_uri}')}}
+*{{box-sizing:border-box}} html,body{{margin:0;width:1080px;height:1350px;overflow:hidden}}body{{font-family:Kanit,sans-serif;color:#fff;background:#10182b}}
+.canvas{{position:relative;width:1080px;height:1350px;overflow:hidden;background:#10182b}}
+.extension{{position:absolute;inset:0;background-image:url('{photo_uri}');background-size:cover;background-position:center;filter:blur(42px) brightness(.58);transform:scale(1.12)}}
+.photo{{position:absolute;left:{x:.3f}px;top:{y:.3f}px;width:{pw:.3f}px;height:{ph:.3f}px;object-fit:contain;display:block;filter:none}}
+.veil{{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 54%,rgba(10,19,35,.12) 67%,rgba(12,18,32,.52) 100%);}}
+.logo{{position:absolute;left:38px;top:30px;width:180px;height:80px;object-fit:contain;z-index:4;filter:drop-shadow(0 4px 8px #0008)}}
+.panel{{position:absolute;left:44px;right:44px;top:968px;bottom:52px;border-radius:12px;overflow:hidden;
+  background:linear-gradient(116deg,rgba(46,72,110,.54),rgba(18,30,50,.72) 49%,rgba(89,30,53,.39));backdrop-filter:blur(27px) saturate(1.35);-webkit-backdrop-filter:blur(27px) saturate(1.35);
+  border:2px solid rgba(235,241,255,.55);box-shadow:0 8px 25px #0a102b40,inset 0 1px 2px #fff3;display:flex;align-items:center;justify-content:center;z-index:2;text-align:center}}
+.panel:after{{content:"";position:absolute;right:0;top:0;width:100px;height:87px;border-top:2px solid #e6c35a;border-right:2px solid #e6c35a;border-radius:0 10px 0 0;pointer-events:none}}
+.copy{{width:100%;padding:12px 25px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}}
+.tag{{font-family:Kanit;color:#fff;font-size:25px;letter-spacing:3.4px;display:flex;align-items:center;gap:13px;text-shadow:0 3px 8px #0008}}
+.tag:before,.tag:after{{content:"";width:52px;height:3px;background:linear-gradient(90deg,transparent,#eacb75)}}
+.tag:after{{transform:rotate(180deg)}} .quote{{font-size:42px;line-height:.65;color:#FFD940}}
+h1{{font-family:Kanit;margin:0;width:100%;line-height:1.16;font-size:{64 if is_quote else 81}px;letter-spacing:-.35px;font-weight:700;text-shadow:0 3px 12px #0008;overflow-wrap:normal;word-break:normal;text-wrap:balance}}
+.nowrap{{display:inline-block;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}} h1 em{{color:#ffe048;font-style:normal;text-shadow:0 2px 8px #0005}}
+.speaker{{font-family:ThaiMed;font-size:27px;color:#fff}}
+</style><div class="canvas"><div class="extension"></div><img class="photo" src="{photo_uri}"><div class="veil"></div><img class="logo" src="{logo_uri}"><div class="panel"><div class="copy"><div class="tag">WINDISTA {label}</div>{quote_mark}<h1 id="head">{head}</h1>{attr}</div></div></div>
 <script>
 document.fonts.ready.then(()=>{{
- const panel=document.querySelector('.panel'), copy=document.querySelector('.copy'), h=document.querySelector('h1');
+ const panel=document.querySelector('.panel'),copy=document.querySelector('.copy'),h=document.querySelector('h1');
  const units=[...h.querySelectorAll('.nowrap')];
- const bad=()=> copy.scrollHeight>panel.clientHeight-4 || h.scrollWidth>h.clientWidth+1 || units.some(u=>u.getBoundingClientRect().width>h.clientWidth+1);
+ const bad=()=>copy.scrollHeight>panel.clientHeight-6||h.scrollWidth>h.clientWidth+1||units.some(u=>u.getBoundingClientRect().width>h.clientWidth+1);
  let fs=parseFloat(getComputedStyle(h).fontSize);
  while(bad()&&fs>36){{fs--;h.style.fontSize=fs+'px';}}
  if(bad()){{document.documentElement.dataset.fit='fail';document.body.style.border='8px solid #f00';}}
- else {{
-  document.documentElement.dataset.fit='ok';
-  document.documentElement.dataset.lines=JSON.stringify(units.map(u=>[u.textContent,Math.round(u.getBoundingClientRect().top)]));
- }}
+ else {{document.documentElement.dataset.fit='ok';document.documentElement.dataset.lines=JSON.stringify(units.map(u=>[u.textContent,Math.round(u.getBoundingClientRect().top)]));}}
 }});
 </script></html>"""
 
@@ -242,5 +226,5 @@ def render(photo, headline, label="", highlight=None, speaker="", quote=False, f
         if result.returncode or not shot.is_file():
             raise RuntimeError("Windista card screenshot failed")
         im=Image.open(shot).convert("RGB")
-        im=im.resize((2048,round(ch*2048/cw)),Image.LANCZOS)
+        im=im.resize((W,H),Image.LANCZOS)
         buf=io.BytesIO();im.save(buf,"JPEG",quality=95,subsampling=0,optimize=True);return buf.getvalue()

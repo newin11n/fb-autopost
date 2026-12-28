@@ -47,8 +47,8 @@ class PipelineTests(unittest.TestCase):
         d.rectangle((1095,150,1199,360),fill=(20,220,40))
         item={'source':'test','_photo':im,'_photo_uncropped':True}
         out=Image.open(io.BytesIO(ap.render_card({'headline':'ข่าวทดสอบ'},item,{}, {'card_style':'windista_x'})))
-        self.assertEqual(out.size,(2048,1492))
-        left=out.getpixel((50,400)); right=out.getpixel((1998,400))
+        self.assertEqual(out.size,(1080,1350))
+        left=out.getpixel((45,390)); right=out.getpixel((1035,390))
         self.assertGreater(left[0],180)
         self.assertGreater(right[1],180)
 if __name__=='__main__': unittest.main()

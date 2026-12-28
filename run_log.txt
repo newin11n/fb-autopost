@@ -1,107 +1,115 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 14/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Editorial reject cache: 2 unchanged sources skipped
-  Ranked 12 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): El fichaje frustrado de Bellingham por el Bayern: “Intentamo → 🔥 อดีตบอร์ดบริหารของ บาเยิร์น มิวนิก ออกมาเปิดใจเบ
-  ตัดก่อนเขียน (ซ้ำ): Rodrygo, otro 'problema' para Vinicius → 🔥 การคัมแบ็กของ โรดรีโก้ อาจกลายเป็นปัญหาใหญ่สำหรั
-  ตัดก่อนเขียน (ซ้ำ): Vinicius Junior: Arsenal contact confirmed by second source  → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ฝากระบบ X หาภาพแทน: Otro giro en el 'caso Vinicius': "Ni el club ni el futbolist
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mbappé apunta alto en 2027: su primer Balón de Oro y su prim
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rüdiger y Güler se reencuentran con Khabib Nurmagomedov
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.02, 0.07, 0.09], 'main_face_x': [0.0, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 3, 'expressive_pose': False, 'season_match': True}) Nico Paz, Gila, Jacobo Ramón y Miguel Gutiérrez, e
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Nico Paz, Gila, Jacobo Ramón y Miguel Gutiérrez, en los 'Onc
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El 'renascimento' de Óscar Aranda: "Da rabia marcar un 'hat-
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Endrick drops January transfer hint amid Arsenal interest in
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== เต่าติดเทอร์โบ ==========
 บนเพจวันนี้มีแล้ว 13/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
+ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
   Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  Editorial reject cache: 1 unchanged sources skipped
   AI score cache: 22/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  Group same event: เปิดรายชื่อ 25 สว.หยุดปฏิบัติหน้าที่ทันที ศาลฎีกาฯ รับคำร้อง + 9 alternate sources
-  Group same event: 'เท้ง' น้อมรับฉายา ยัน ไม่ได้ 'แรงแค่เงา' ลั่น เตรียมเปิด 'ย + 1 alternate sources
-  Ranked 33 distinct eligible events from 60 candidates
+  Group same event: เปิดรายชื่อ 25 สว.หยุดปฏิบัติหน้าที่ทันที ศาลฎีกาฯ รับคำร้อง + 3 alternate sources
+  Ranked 24 distinct eligible events from 60 candidates
   New verified-stage lead retained for fact checking: เปิดรายชื่อ 25 สว.หยุดปฏิบัติหน้าที่ทันที ศาลฎีกาฯ รับคำร้อง “คดีฮั้ว 
-  ตัดก่อนเขียน (ซ้ำ): เปิดคำสั่งศาลฎีกาฉบับเต็ม คดีฮั้ว สั่ง 25 สว. หยุดปฏิบัติหน้ → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): สอน. ผนึก มข. เปิดตัวรถตัดอ้อยจำลองอัจฉริยะ ลดฝุ่น PM 2.5 → ⚡️ กระทรวงพลังงานเปิดแผนงานปี 2570 เดินหน้าปรับโคร
-  ตัดก่อนเขียน (ซ้ำ): 'เท้ง' น้อมรับฉายา ยัน ไม่ได้ 'แรงแค่เงา' ลั่น เตรียมเปิด 'ย → สื่อสภาตั้งฉายา สีน้ำเงินมาแรงจนได้บลูทูธ
-  ตัดก่อนเขียน (ซ้ำ): ศาลฎีกาฯ รับคำร้องกกต.สั่ง 25 สว.หยุดปฏิบัติหน้าที่ | จับข่า → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): “เท้ง” ยัน ไม่ได้แรงแค่เงา ชี้ปี 70 พรรคประชาชนลุยทลายระบอบส → สื่อสภาตั้งฉายา สีน้ำเงินมาแรงจนได้บลูทูธ
-  ตัดก่อนเขียน (ซ้ำ): สว.วิวรรธน์ ยอมรับคำสั่งพักงาน แต่ไม่ลาออกปธ.กมธ.พาณิชย์ฯ ยั → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): วิวรรธน์ สว. ยอมรับคำสั่งพักงาน ลั่นสู้ต่อ ยันบริสุทธิ์ไม่เก → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  ตัดก่อนเขียน (ซ้ำ): โสภณ โต้ฉายาสภา ลั่นเป็นข้อกล่าวหา ยันไม่มีพรายกระซิบ ทำงานเ → สื่อสภาตั้งฉายา สีน้ำเงินมาแรงจนได้บลูทูธ
-  ตัดก่อนเขียน (ซ้ำ): ทบ.-ทอ.ลุยฟ้องส.ส. ไม่ปฏิเสธขโมยน้ำมันเครื่องบิน ยันผู้บังคั → ✈️ กองทัพอากาศเดินหน้าเอาผิด สส. หลังโพสต์ข้อความก
-  ตัดก่อนเขียน (ซ้ำ): ทอ.แจงเอาผิดพ.ร.บ.คอมพิวเตอร์ สส.ปชน.หลังโพสต์ภาพถ่ายลักลอบข → ✈️ กองทัพอากาศเดินหน้าเอาผิด สส. หลังโพสต์ข้อความก
-  ตัดก่อนเขียน (ซ้ำ): เปิดโฉม 25 สว. หยุดปฏิบัติหน้าที่ทันที หลังศาลฎีการับคดีฮั้ว → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
-  คัดข่าวซ้ำออกก่อนเขียน 21 ข่าว
+  ตัดก่อนเขียน (ซ้ำ): เท้ง น้อมรับฉายา ยันไม่ได้ แรงแค่เงา ลั่น เดินหน้าโรยเกลือ ฟ → สื่อสภาตั้งฉายา สีน้ำเงินมาแรงจนได้บลูทูธ
+  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ใช้ข่าวเดียวกันจาก Sanook แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [444, 896, 553, 918], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0.5, 'bottom_clear': True, 'score': 8}) เปิดรายชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.07, 0.16, 0.13], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลฎีการับคำร้องคดีฮั้ว สว. สั่ง 25 สว. หยุดปฏิบัต
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.87, 0.15, 0.98, 0.28], 'main_face_x': [0.37, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.69], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ทวี จี้ กกต. แจง 2 เรื่อง ปม ‘สมเจตน์’ สส.ภูมิใจไท
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.706, 90, 0.916, 150], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลฎีกา รับคำร้องคดีฮั้ว สว. สั่ง 25 สว. หยุดปฏิบั
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.718, 0.116, 0.893, 0.198], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) เปิดรายชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.718, 0.116, 0.893, 0.198], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) เปิดรายชื่อ 25 สว. ต้องหยุดปฏิบัติหน้าที่ หลังศาลฎ
-  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read ti)
-  ฝากระบบ X หาภาพแทน: สอน. จับมือ มข. เปิดนวัตกรรมจำลองขับรถตัดอ้อย ลดต้นทุน ลดฝุ่
-  ฝากระบบ X หาภาพแทน: ศาลปค.สูงสุดเลื่อนอ่านคดี ‘ไตรรัตน์’ ละเมิดอำนาจศาลเป็น 5ม.ค
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.47], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.99], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 6}) สอน. จับมือ มข. เปิดนวัตกรรมจำลองขับรถตัดอ้อย ลดต้
+  ฝากระบบ X หาภาพแทน: “สอน. ผนึก มข. เปิดนวัตกรรมจำลองขับรถตัดอ้อยอัจฉริยะ ยกระดับ
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.98, 0.14], 'main_face_x': [0.37, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.01, 0.99], 'face_bottom': 0.61, 'bottom_clear': True, 'score': 7}) สตง.ภาค13 แฉผลตรวจ 4 จังหวัด พบ ร.ร.-อบต.-เทศบาล เ
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.83, 'bottom_clear': True, 'score': 7}) สตง.ภาค13 แฉผลตรวจ 4 จังหวัด พบ ร.ร.-อบต.-เทศบาล เ
-  ฝากระบบ X หาภาพแทน: สตง.ภาค13 แฉผลตรวจ 4 จังหวัด พบ ร.ร.-อบต.-เทศบาล เก็บและใช้เ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.716, 0.117, 0.896, 0.198], 'main_face_x': [0.404, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.173, 0.757], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) ทส. ร่วมวงประชุมผู้นำกรอบความร่วมมือแม่โขง–ล้านช้า
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.2, 0.98], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) ทส. ร่วมวงประชุมผู้นำกรอบความร่วมมือแม่โขง–ล้านช้า
-  ฝากระบบ X หาภาพแทน: ทส. ร่วมวงประชุมผู้นำกรอบความร่วมมือแม่โขง–ล้านช้าง ครั้งที่
+  ฝากระบบ X หาภาพแทน: ศาลสระแก้ว สั่งคุ้มครองชั่วคราว! ห้าม “โปรเฟสฯ” รับกากอุตสาห
+  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thereporters.co', port=443): Read timed out. (read)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.796, 0.046, 0.963, 0.144], 'main_face_x': [0.558, 0.713], 'head_cut': False, 'collage': False, 'people_x': [0.252, 0.852], 'face_bottom': 0.385, 'bottom_clear': True, 'score': 7}) ทวี จี้ กกต.แจงกรณีอดีตที่ปรึกษาอนุทิน ข้องใจไม่ดำ
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.871, 0.038, 0.985, 0.119], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สปส.เตือน ม.39 ระวังสิ้นสภาพไม่รู้ตัว! ขาดส่งเงินส
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.01, 0.23, 0.05], 'main_face_x': [0.46, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) สปส.เตือน ม.39 ระวังสิ้นสภาพไม่รู้ตัว! ขาดส่งเงินส
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.1], 'main_face_x': [0.04, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.85], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) สุริยะ สั่งยืดหนี้เกษตรกรถึงปี 70-ลุยขยายระบบน้ำกว
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.88, 0.88, 0.97, 0.94], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สุริยะ สั่งยืดหนี้เกษตรกรถึงปี 70-ลุยขยายระบบน้ำกว
-  ฝากระบบ X หาภาพแทน: สุริยะ สั่งยืดหนี้เกษตรกรถึงปี 70-ลุยขยายระบบน้ำกว่า 5 แสนไร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.88, 0.36, 0.98], 'main_face_x': [0.38, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.14, 1.0], 'face_bottom': 0.27, 'bottom_clear': True, 'score': 8}) เก็บภาษีคนโสด จูงใจให้มีลูกได้จริงไหม ประสบการณ์จา
-  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.046, 0.974, 0.163], 'main_face_x': [0.252, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.152, 0.998], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 6}) คุมตัว “เจ๊แหม่ม” สอบปากคำคดีเว็บพนัน USABET เจ้าต
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 50.0, 0.11, 74.0], 'main_face_x': [0.22, 0.44], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.78], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 6}) คุมตัว “เจ๊แหม่ม” สอบปากคำคดีเว็บพนัน USABET เจ้าต
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[0.825, 0.05, 0.985, 0.165]], 'main_face_x': [[0.31, 0.4], [0.58, 0.68]], 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.77], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) อนุทิน หารือ หลี่ เฉียง ส่งรายงาน 33 เหมือง เร่งแก
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ใช้ภาพจากข่าวเดียวกันของ ไทยรัฐ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] BBC ไทย: เก็บภาษีคนโสด จูงใจให้มีลูกได้จริงไหม ประสบการณ์จากทั่วโลกบอกว่าอะไร
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.793, 0.038, 0.957, 0.169], 'main_face_x': [0.207, 0.463], 'head_cut': False, 'collage': False, 'people_x': [0.21, 0.803], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) นายกฯ ถกผู้นำจีน ดันความร่วมมือ 5 ด้าน ส่งรายงาน 3
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.963, 0.165], 'main_face_x': [0.395, 0.635], 'head_cut': False, 'collage': False, 'people_x': [0.205, 0.803], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) นายกฯ ถกผู้นำจีน ดันความร่วมมือ 5 ด้าน ส่งรายงาน 3
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.05, 0.16, 0.13], 'main_face_x': [0.16, 0.28], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.86], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 7}) นายกฯ ถกผู้นำจีน ดันความร่วมมือ 5 ด้าน ส่งรายงาน 3
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.05, 0.16, 0.13], 'main_face_x': [0.16, 0.28], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.86], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 7}) นายกฯ ถกผู้นำจีน ดันความร่วมมือ 5 ด้าน ส่งรายงาน 3
+  ฝากระบบ X หาภาพแทน: นายกฯ ถกผู้นำจีน ดันความร่วมมือ 5 ด้าน ส่งรายงาน 33 เหมืองแร
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.39, 0.99, 0.69], 'main_face_x': [0.26, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.55], 'face_bottom': 0.45, 'bottom_clear': False, 'score': 8}) บุญจันทร์ รับคำสั่งพักงาน เตรียมหลักฐานสู้คดี ยันไ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.985, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ปภ. เกาะติดไฟป่า-ฝุ่น PM2.5 พบจุดความร้อน37จว. เร่
+  ฝากระบบ X หาภาพแทน: กลุ่ม ปตท. ร่วมกับกระทรวงพลังงานช่วยลดค่าไฟคนไทย กว่า 4,000 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[0.835, 0.052, 0.99, 0.143]], 'main_face_x': [[0.428, 0.589]], 'head_cut': False, 'collage': False, 'people_x': [0.063, 0.941], 'face_bottom': 0.812, 'bottom_clear': False, 'score': 8}) ส่องผลงาน”เอกนัฏ”ปี 69 ลดราคา-รื้อโครงสร้าง”น้ำมัน
+  ฝากระบบ X หาภาพแทน: ส่องผลงาน”เอกนัฏ”ปี 69 ลดราคา-รื้อโครงสร้าง”น้ำมัน-ค่าไฟ” ย้
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.91, 0.07, 0.98, 0.97], 'main_face_x': [0.41, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.92], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) “ศุภมาส” สั่งสคบ. คุ้มครองนักช้อปออนไลน์ เร่งไกล่เ
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
+  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.054, 0.963, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ธอส. จ่อชง ครม. เคาะ บ้านพร้อมอยู่ 5 หมื่นล. ดอกเบ
+  ฝากระบบ X หาภาพแทน: ธอส. จ่อชง ครม. เคาะ บ้านพร้อมอยู่ 5 หมื่นล. ดอกเบี้ยต่ำพิเศ
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[2] ช่องวัน31: คุมตัว “เจ๊แหม่ม” สอบปากคำคดีเว็บพนัน USABET เจ้าตัวยืนยัน ไม่เคยรับเงินจากเว็บพนัน
+[1] มติชน: อนุทิน หารือ หลี่ เฉียง ส่งรายงาน 33 เหมือง เร่งแก้มลพิษข้ามแดน ขอบคุณจีนหนุนร่วมมือไทย-เมียนมา
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=999723906319984
+  ✓ โพสต์แล้ว id=533904023765526_1036591589519279
+
+[2] มติชน: บุญจันทร์ รับคำสั่งพักงาน เตรียมหลักฐานสู้คดี ยันไม่เกี่ยวคดีฮั้ว ลาออกกมธ.กฎหมายฯ วุฒิสภาแล้ว
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
   ถอดชื่อไทยใหม่ 3 ชื่อ
-  ข้าม: editorial recovery gate (unsupported)
-Gemini waiting: 139 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=16, gemini-3.5-flash-lite 503=5, gemini-flash-lite-latest 200=11, gemini-flash-lite-latest 503=1
+  ตั้งเวลาโพสต์ 22:36
+  ✓ ลงสตอรี่แล้ว id=1175963558361876
+  ✓ โพสต์แล้ว id=1036592906185814
+
+[3] เดลินิวส์: “ศุภมาส” สั่งสคบ. คุ้มครองนักช้อปออนไลน์ เร่งไกล่เกลี่ยคืนเงินประชาชน
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  (ตรวจภาษาไม่ได้ ใช้ของเดิม: Gemini gemini-3.5-flash-lite 503: { "error": { "code": 503, "message": "This model is currently experiencing high demand)
+  ตั้งเวลาโพสต์ 22:54
+  ✓ ลงสตอรี่แล้ว id=1514036284002256
+  ✓ โพสต์แล้ว id=1036593739519064
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 14/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~39 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 48/60 unchanged items
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  Ranked 16 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Courtois no piensa en la retirada: "Me quedan tres o cuatro  → ⚪️ กูร์ตัวส์ ลั่นยังไม่คิดแขวนสตั๊ด และมั่นใจว่าร่
+  ตัดก่อนเขียน (ซ้ำ): Thibaut Courtois: "Espero seguir en el fútbol 4 ó 5 años más → ⚪️ กูร์ตัวส์ ลั่นยังไม่คิดแขวนสตั๊ด และมั่นใจว่าร่
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.02, 0.07, 0.09], 'main_face_x': [0.0, 0.28], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 3, 'expressive_pose': False, 'season_match': True}) Nico Paz, Gila, Jacobo Ramón y Miguel Gutiérrez, e
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid Defense Clicks Under Mourinho With New Duo
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Seedorf no se calla sobre Endrick: "su talento es indiscutib
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid are finally seeing the exact Dean Huijsen they p
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: "A Vinicius no le llega para justificar su presencia, estatu
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Duda resuelta: Diomandé es titular por delante de Vinicius p
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid are right to block Xabi Alonso's Chelsea move fo
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 208 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=23, gemini-3.5-flash-lite 503=7, gemini-flash-lite-latest 200=9, gemini-flash-lite-latest 503=5

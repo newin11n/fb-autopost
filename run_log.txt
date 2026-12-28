@@ -1,52 +1,14 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 4
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-คัดข่าวตามความน่าสนใจ: ผ่าน 15/60 ข่าว (เกณฑ์ 6/10)
-  10/10 รู้จัก "PM0.1" ฝุ่นจิ๋วเท่าไวรัสที่ทะลุเข้ากระแสเลือดได้ อันตรายแค่ไหน
-  9/10 ‘อนุทิน’ บินถึงกุ้ยหลิน เวทีแม่โขง-ล้านช้างครั้งที่5 นำทีมถกปธน.เมียนม
-  9/10 ปีใหม่ ปตท.ลด 1 บาทต่อลิตร จ่อชง ครม.ให้ของขวัญ ธอส.ดันบ้านพร้อมอยู่ 2
-  9/10 “วัส” จับตาศาลฎีกาฯ รับคดีฮั้ว สว. ชี้ 25 สว. อาจต้องหยุดหน้าที่ แต่ “
-  9/10 ทนายเพชร รุดเยี่ยม กัน จอมพลัง ลั่นเพิ่งรู้เรื่องลูกความพร้อมทุกคน
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ตัดก่อนเขียน (ซ้ำ): ‘อนุทิน’ บินถึงกุ้ยหลิน เวทีแม่โขง-ล้านช้างครั้งที่5 นำทีมถก → อนุทินดันสารพิษข้ามแดน ขึ้นโต๊ะกุ้ยหลิน
-  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
-  ฝากระบบ X หาภาพแทน: รู้จัก "PM0.1" ฝุ่นจิ๋วเท่าไวรัสที่ทะลุเข้ากระแสเลือดได้ อัน
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.841, 0.038, 0.985, 0.138], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.931], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ปีใหม่ ปตท.ลด 1 บาทต่อลิตร จ่อชง ครม.ให้ของขวัญ ธอ
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ฝากระบบ X หาภาพแทน: ปีใหม่ ปตท.ลด 1 บาทต่อลิตร จ่อชง ครม.ให้ของขวัญ ธอส.ดันบ้านพ
-  ฝากระบบ X หาภาพแทน: “วัส” จับตาศาลฎีกาฯ รับคดีฮั้ว สว. ชี้ 25 สว. อาจต้องหยุดหน้
-  ฝากระบบ X หาภาพแทน: ทนายเพชร รุดเยี่ยม กัน จอมพลัง ลั่นเพิ่งรู้เรื่องลูกความพร้อ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [456, 896, 536, 916], 'main_face_x': [519, 606], 'head_cut': False, 'collage': False, 'people_x': [519, 868], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 7}) ครอบครัวหนึ่งป่วยยกบ้าน 4 ชีวิต พบต้นเหตุคาดไม่ถึง
-  ฝากระบบ X หาภาพแทน: ครอบครัวหนึ่งป่วยยกบ้าน 4 ชีวิต พบต้นเหตุคาดไม่ถึง "เฟอร์นิเ
-  ฝากระบบ X หาภาพแทน: SME ติดกับดัก K-Shape ห่วงกลุ่มขาล่าง 33% 'รายได้หด-ขาดทุน'
-  ฝากระบบ X หาภาพแทน: วิกฤติเอสเอ็มอี ‘K-Shape ขาล่าง’อ่วม ‘หนี้ท่วม-กู้ยาก’ ฉุดคน
-  ฝากระบบ X หาภาพแทน: ‘คลัง’ ชงครม. เคาะ ‘THISA’ เว้นภาษีปันผล-ลงหุ้นรายตัว ดีเดย์
-  ฝากระบบ X หาภาพแทน: ส่งออกไทยโตแบบ K-Shaped ผ่าทางตันสินค้าเกษตรก้าวข้าม ‘ทรงกับ
-  ฝากระบบ X หาภาพแทน: 2570: ปีแห่งความหวัง การเยียวยา และ “การตรวจสอบ” ข้ามพรมแดน
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.04, 0.98, 0.14], 'main_face_x': [0.41, 0.58], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.98], 'face_bottom': 0.82, 'bottom_clear': False, 'score': 6}) สื่อทำเนียบตั้งฉายารัฐบาลปี69 ‘รวยไปไหนแล้วโว้ย’ อ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.07, 0.32, 0.16, 0.36], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.07, 0.76], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 3}) สื่อทำเนียบตั้งฉายารัฐบาลปี69 ‘รวยไปไหนแล้วโว้ย’ อ
-Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-flash-lite-latest 429: daily reset; no repeated request during wait
-Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-3.5-flash-lite 429: daily reset; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: สื่อทำเนียบตั้งฉายารัฐบาลปี69 ‘รวยไปไหนแล้วโว้ย’ อนุทิน เช้า
-  ฝากระบบ X หาภาพแทน: บจ.ไทยตัดจบ ‘กัมพูชา-เมียนมา’ ปิดธุรกิจไม่ ‘กำไร’ แลกโอกาสเต
-  ฝากระบบ X หาภาพแทน: เดลินิวส์ 28 ธ.ค. นายกฯหนูนิ่งสื่อให้ฉายา เช้าชุมเย็นชิม! ตั
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   Editorial reject cache: 3 unchanged sources skipped
-  AI score cache: 31/60 unchanged items
+  AI score cache: 30/60 unchanged items
 [!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
 คัดข่าวตามความน่าสนใจ: ผ่าน 0/60 ข่าว (เกณฑ์ 6/10)
   5/10 El Madrid y Vinicius, renovación con consecuencias
@@ -55,5 +17,24 @@ Gemini gemini-3.5-flash-lite 429: daily reset; no repeated request during wait
   4/10 Vinicius Junior: Arsenal contact confirmed by second source as Nusa de
   4/10 La hoja de ruta de Mourinho con JJ Gabriel: paciencia y protección
 ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 13 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=1, gemini-3.5-flash-lite 429=1, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=6, gemini-flash-lite-latest 429=1
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 0/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 27/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+คัดข่าวตามความน่าสนใจ: ผ่าน 11/60 ข่าว (เกณฑ์ 6/10)
+  9/10 ‘อนุทิน’ บินถึงกุ้ยหลิน เวทีแม่โขง-ล้านช้างครั้งที่5 นำทีมถกปธน.เมียนม
+  9/10 ปีใหม่ ปตท.ลด 1 บาทต่อลิตร จ่อชง ครม.ให้ของขวัญ ธอส.ดันบ้านพร้อมอยู่ 2
+  9/10 “วัส” จับตาศาลฎีกาฯ รับคดีฮั้ว สว. ชี้ 25 สว. อาจต้องหยุดหน้าที่ แต่ “
+  8/10 ครอบครัวหนึ่งป่วยยกบ้าน 4 ชีวิต พบต้นเหตุคาดไม่ถึง "เฟอร์นิเจอร์" ปล่อ
+  8/10 SME ติดกับดัก K-Shape ห่วงกลุ่มขาล่าง 33% 'รายได้หด-ขาดทุน'
+  (คัดข่าวซ้ำก่อนเขียนไม่ได้ ไปตรวจก่อนโพสต์แทน: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
+  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.841, 0.038, 0.985, 0.138], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.931], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ปีใหม่ ปตท.ลด 1 บาทต่อลิตร จ่อชง ครม.ให้ของขวัญ ธอ
+  (หาข่าวเดียวกันจากสำนักอื่นไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [456, 896, 536, 916], 'main_face_x': [519, 606], 'head_cut': False, 'collage': False, 'people_x': [519, 868], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 7}) ครอบครัวหนึ่งป่วยยกบ้าน 4 ชีวิต พบต้นเหตุคาดไม่ถึง
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.04, 0.98, 0.14], 'main_face_x': [0.41, 0.58], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.98], 'face_bottom': 0.82, 'bottom_clear': False, 'score': 6}) สื่อทำเนียบตั้งฉายารัฐบาลปี69 ‘รวยไปไหนแล้วโว้ย’ อ
+ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)

@@ -5,7 +5,7 @@ import autopost as ap
 
 class PipelineTests(unittest.TestCase):
     def test_get_photo_ignores_stale_portrait_and_crop(self):
-        im=Image.new('RGB',(1200,674),'red')
+        im=Image.new('RGB',(1200,820),'red')
         item={'link':'https://example.test/story','media':'https://example.test/photo.jpg','_crop':(.2,0,.8,1)}
         page={'card_style':'windista_x','photo_crop':'portrait'}
         with patch.object(ap,'fetch_article'), patch.object(ap,'download_image',return_value=im), patch.object(ap,'photo_looks_good',return_value=True), patch.object(ap,'portrait_crop',side_effect=AssertionError('crop called')):
@@ -13,17 +13,67 @@ class PipelineTests(unittest.TestCase):
         self.assertIs(actual,im)
         self.assertTrue(item['_photo_uncropped'])
     def test_cached_crop_reloaded(self):
-        im=Image.new('RGB',(1200,674),'red')
+        im=Image.new('RGB',(1200,820),'red')
         item={'link':'https://example.test/story','media':'https://example.test/photo.jpg','_photo':Image.new('RGB',(500,600))}
         with patch.object(ap,'fetch_article'), patch.object(ap,'download_image',return_value=im), patch.object(ap,'photo_looks_good',return_value=True):
             self.assertIs(ap.get_photo(item,page_cfg={'card_style':'windista_x'}),im)
     def test_render_entry_bypasses_legacy_crop(self):
-        im=Image.new('RGB',(1200,674),'blue')
+        im=Image.new('RGB',(1200,820),'blue')
         item={'source':'test','_photo':im,'_photo_uncropped':True}
         page={'card_style':'windista_x','photo_crop':'portrait'}
         with patch.object(ap,'fit_photo',side_effect=AssertionError('legacy crop')), patch.object(ap,'exact_45',side_effect=AssertionError('legacy crop')), patch.object(ap.editorial,'render',return_value=b'FULL') as r:
             self.assertEqual(ap.render_card({'headline':'ข่าวทดสอบ'},item,{},page),b'FULL')
             self.assertIs(r.call_args.args[0],im)
+    def test_portrait_preferred_without_reviewing_narrow_band(self):
+        wide=Image.new('RGB',(1920,1080),'red')
+        portrait=Image.new('RGB',(1000,1250),'green')
+        item={'link':'https://example.test/story','media':'https://example.test/wide.jpg','_imgs':['https://example.test/portrait.jpg']}
+        def download(url,ref): return portrait if 'portrait' in url else wide
+        page={'card_style':'windista_x','_photo_source_limit':1}
+        with patch.object(ap,'fetch_article'),patch.object(ap,'download_image',side_effect=download),patch.object(ap,'photo_looks_good',return_value=True) as review:
+            self.assertIs(ap.get_photo(item,page_cfg=page),portrait)
+            review.assert_called_once()
+            self.assertIs(review.call_args.args[0],portrait)
+
+    def test_narrow_band_held_when_no_approved_alternate(self):
+        im=Image.new('RGB',(1920,1080),'red')
+        item={'link':'https://example.test/story','media':'https://example.test/wide.jpg'}
+        with patch.object(ap,'fetch_article'),patch.object(ap,'download_image',return_value=im),patch.object(ap,'photo_looks_good',return_value=True) as review:
+            self.assertIsNone(ap.get_photo(item,page_cfg={'card_style':'windista_x'}))
+            review.assert_not_called()
+
+    def test_expressive_alternative_beats_neutral_studio(self):
+        neutral=Image.new('RGB',(1100,1350),'red')
+        action=Image.new('RGB',(1050,1350),'blue')
+        item={'link':'https://example.test/story','media':'https://example.test/neutral.jpg','_imgs':['https://example.test/action.jpg']}
+        def download(url,ref): return action if 'action' in url else neutral
+        def review(im,it,page):
+            it['_pose_expressive']=im is action
+            return True
+        with patch.object(ap,'fetch_article'),patch.object(ap,'download_image',side_effect=download),patch.object(ap,'photo_looks_good',side_effect=review):
+            self.assertIs(ap.get_photo(item,page_cfg={'card_style':'windista_x','_photo_source_limit':2}),action)
+
+    def test_neutral_fallback_keeps_own_verified_metadata(self):
+        neutral=Image.new('RGB',(1100,1350),'red')
+        action=Image.new('RGB',(1050,1350),'blue')
+        item={'link':'https://example.test/story','media':'https://example.test/neutral.jpg','_imgs':['https://example.test/action.jpg']}
+        def download(url,ref): return action if 'action' in url else neutral
+        def review(im,it,page):
+            it['_pose_expressive']=im is action
+            it['_face_bottom']=.3 if im is neutral else .9
+            return im is neutral
+        with patch.object(ap,'fetch_article'),patch.object(ap,'download_image',side_effect=download),patch.object(ap,'photo_looks_good',side_effect=review):
+            self.assertIs(ap.get_photo(item,page_cfg={'card_style':'windista_x','_photo_source_limit':2}),neutral)
+            self.assertEqual(item['_face_bottom'],.3)
+
+    def test_windista_requires_verified_season(self):
+        im=Image.new('RGB',(1080,1350))
+        base={'relevant':True,'photo':True,'text_overlay':False,'text_bottom':False,'watermark':False,'head_cut':False,
+              'collage':False,'bottom_clear':True,'score':8,'face_bottom':.3,'main_face_x':[.2,.5],'expressive_pose':True}
+        for flag in (False,True,None):
+            with patch.dict(ap.os.environ,{'GEMINI_API_KEY':'test'}),patch.object(ap,'vision_json',return_value=dict(base,season_match=flag)),patch.object(ap.qg,'get',return_value=None):
+                self.assertIs(ap.photo_looks_good(im,{'title':'News about Asencio','link':'https://example.test/story'}, {'card_style':'windista_x'}),flag is True)
+
     def test_no_text_fallback(self):
         with patch.object(ap,'get_photo',return_value=None):
             with self.assertRaises(RuntimeError):
@@ -41,14 +91,14 @@ class PipelineTests(unittest.TestCase):
                 self.assertIs(r.call_args.args[0],im)
     def test_real_render_preserves_both_edges(self):
         from PIL import ImageDraw
-        im=Image.new('RGB',(1200,674),(35,35,35))
+        im=Image.new('RGB',(1200,820),(35,35,35))
         d=ImageDraw.Draw(im)
         d.rectangle((0,150,105,360),fill=(230,20,20))
         d.rectangle((1095,150,1199,360),fill=(20,220,40))
         item={'source':'test','_photo':im,'_photo_uncropped':True}
         out=Image.open(io.BytesIO(ap.render_card({'headline':'ข่าวทดสอบ'},item,{}, {'card_style':'windista_x'})))
         self.assertEqual(out.size,(1080,1350))
-        left=out.getpixel((45,390)); right=out.getpixel((1035,390))
+        left=out.getpixel((45,225)); right=out.getpixel((1035,225))
         self.assertGreater(left[0],180)
         self.assertGreater(right[1],180)
 if __name__=='__main__': unittest.main()

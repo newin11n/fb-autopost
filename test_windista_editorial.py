@@ -44,13 +44,31 @@ class EditorialTests(unittest.TestCase):
     def test_highlight_inside_word_still_indivisible(self):
         r=_rich("พรีเมียร์ลีก",["ลีก"])
         self.assertEqual(r,'<span class="nowrap">พรีเมียร์<em>ลีก</em></span>')
-    def test_actual_long_headlines_render(self):
+    def test_full_photo_45_uses_entire_canvas(self):
+        from windista_editorial import photo_layout_priority, panel_top
+        self.assertEqual(photo_geometry(1080,1350)[1],(0,0,1080,1350))
+        self.assertEqual(photo_layout_priority(1080,1350),3)
+        self.assertEqual(photo_layout_priority(1200,820),2)
+        self.assertEqual(photo_layout_priority(1920,1080),0)
+        self.assertEqual(panel_top(1080,1350),842)
+        self.assertLess(panel_top(1200,820),842)
+
+    def test_new_quote_layout_with_3_semantic_lines(self):
         from PIL import Image
         from windista_editorial import render
-        h1="กามาวิงก้า ไม่ได้มีไว้ขาย ราชันชุดขาว และ มูรินโญ่ ยังคงเชื่อมั่นในตัวเขาแบบเต็มร้อย"
-        h2="ฆาโคโบ รามอน สนใจย้ายไป พรีเมียร์ลีก แต่ เรอัล มาดริด มีไพ่ตายสำคัญ"
-        for h in (h1,h2):
-            self.assertGreater(len(render(Image.new("RGB",(1500,1028)),h)),10000)
+        text="[วินิซิอุส]|ไม่มีอะไรต้องพิสูจน์|เขาจะกลับสู่ฟอร์มที่ดีที่สุด"
+        actual=render(Image.new("RGB",(1080,1350)),text,label="QUOTE",speaker="ราอูล อาเซนซิโอ")
+        self.assertGreater(len(actual),10000)
+
+    def test_long_headline_must_shorten_not_shrink_to_tiny_type(self):
+        from PIL import Image
+        from windista_editorial import render
+        text="กามาวิงก้า ไม่ได้มีไว้ขาย ราชันชุดขาว และ มูรินโญ่ ยังคงเชื่อมั่นในตัวเขาแบบเต็มร้อย"
+        with self.assertRaises(RuntimeError):
+            render(Image.new("RGB",(1080,1350)),text)
+        with self.assertRaises(RuntimeError):
+            render(Image.new("RGB",(1920,1080)),"ข่าวสั้นทดสอบ")
+
     def test_only_attributed_quote(self):
         head=editorial_html('/tmp/test.jpg',900,1500,'ข่าวทดสอบ','REPORT')
         quote=editorial_html('/tmp/test.jpg',900,1500,'คำทดสอบ','QUOTE',speaker='ผู้พูด')
@@ -66,6 +84,21 @@ class EditorialTests(unittest.TestCase):
         with self.assertRaises(ValueError):validate_subject_season(good,"1900/01")
         good[0]["season_qa"]=False
         with self.assertRaises(ValueError):validate_subject_season(good,"2026/27",historical=True)
+    def test_archive_exception_requires_current_year_date_reason_and_caption_disclosure(self):
+        from datetime import datetime
+        from windista_editorial import validate_subject_season
+        if datetime.now().year!=2026 or datetime.now().month<7:
+            self.skipTest("Concrete current-year Asencio archive regression applies in 2026/27")
+        disclosure="ภาพประกอบ ราอูล อาเซนซิโอ จาก 17 มกราคม 2026"
+        subject={"name":"ราอูล อาเซนซิโอ","season":"2025/26","season_qa":True,
+                 "photo_date":"2026-01-17","archive_qa":True,"archive_reason":"บาดเจ็บไม่มีภาพลงเล่นฤดูกาลปัจจุบัน",
+                 "archive_disclosure":disclosure}
+        validate_subject_season([subject],"2026/27",caption=disclosure)
+        with self.assertRaises(ValueError):validate_subject_season([subject],"2026/27")
+        with self.assertRaises(ValueError):validate_subject_season([dict(subject,archive_qa=False)],"2026/27",caption=disclosure)
+        with self.assertRaises(ValueError):validate_subject_season([dict(subject,photo_date="2025-01-17")],"2026/27",caption=disclosure)
+        with self.assertRaises(ValueError):validate_subject_season([dict(subject,archive_reason="")],"2026/27",caption=disclosure)
+
     def test_analysis_rejects_missing_qc_and_unrelated_opaque_image(self):
         from windista_editorial import analysis_scene
         import tempfile
@@ -76,13 +109,16 @@ class EditorialTests(unittest.TestCase):
             for i,color in enumerate(("red","green","blue")):
                 p=Path(tmp)/f"{i}.png"
                 im=Image.new("RGBA",(180,340)); ImageDraw.Draw(im).ellipse((20,10,160,340),fill=color);im.save(p)
-                items.append({"path":str(p),"name":f"player-{i}","source":"https://example.test/verified","cutout_qa":True})
+                items.append({"path":str(p),"name":f"player-{i}","source":"https://example.test/verified","cutout_qa":True,"pose_qa":True})
             out=analysis_scene(items)
             self.assertEqual(out.width,1080)
             self.assertGreaterEqual(out.height,610)
-            self.assertEqual(out.height,1120)
+            self.assertEqual(out.height,1350)
             self.assertEqual(out.mode,"RGB")
             with self.assertRaises(ValueError):analysis_scene(items[:1])
+            items[0]["pose_qa"]=False
+            with self.assertRaises(ValueError):analysis_scene(items)
+            items[0]["pose_qa"]=True
             items[0]["cutout_qa"]=False
             with self.assertRaises(ValueError):analysis_scene(items)
             items[0]["cutout_qa"]=True

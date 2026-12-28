@@ -264,6 +264,7 @@ def download_image(u, referer):
         im = im.convert("RGB")
         if im.width > 3000:
             im.thumbnail((3000, 3000))
+        im.info["original_source_url"]=u
         return im
     except Exception:
         return None
@@ -282,7 +283,11 @@ def get_photo(item, min_width=800, page_cfg=None):
     """เลือกภาพข่าว (PIL): ภาพหลัก (og:image/RSS) ก่อน ถ้าไม่ผ่าน (เล็ก เบลอ พาดหัวจะบังหน้า ฯลฯ)
     ลองภาพอื่นในเนื้อข่าวอีกไม่เกิน 3 ภาพ ไม่มีภาพที่เหมาะ คืน None"""
     if "_photo" in item and (not preserve_photo(page_cfg) or item.get("_photo_uncropped")):
-        return item["_photo"]
+        cached = item["_photo"]
+        if not full_photo(page_cfg) or cached is None or editorial.photo_layout_priority(*cached.size):
+            return cached
+        # A legacy horizontal-band choice is no longer grandfathered in.
+        item.pop("_photo", None)
     item["_photo"] = None
     item["_photo_uncropped"] = preserve_photo(page_cfg)
     if item.get("google"):
@@ -296,9 +301,15 @@ def get_photo(item, min_width=800, page_cfg=None):
     best = None
     for u in dict.fromkeys(urls):
         im = download_image(u, item["link"])
-        if im is not None and (best is None or im.width * im.height > best.width * best.height):
-            best = im
-        if best is not None and best.width >= 1600:
+        if im is not None:
+            def primary_score(photo):
+                size = photo.width * photo.height
+                if full_photo(page_cfg):
+                    return (editorial.photo_layout_priority(*photo.size) if photo.width>=min_width and photo.height>=450 else 0, size)
+                return (size,)
+            if best is None or primary_score(im) > primary_score(best):
+                best = im
+        if best is not None and best.width >= 1600 and (not full_photo(page_cfg) or editorial.photo_layout_priority(*best.size)==3):
             break
     def candidates():            # ดาวน์โหลดภาพสำรองในข่าวทีละภาพ เฉพาะเมื่อภาพก่อนหน้าไม่ผ่าน
         if best is not None:
@@ -315,16 +326,40 @@ def get_photo(item, min_width=800, page_cfg=None):
                 n += 1
                 yield im
 
+    def preferred_candidates():
+        images=candidates()
+        if not full_photo(page_cfg):
+            yield from images
+            return
+        # For a portrait lead, review immediately. Otherwise inspect the
+        # already available article-image alternatives and rank their original
+        # dimensions before consuming any Gemini vision calls.
+        first=next(images,None)
+        if first is not None and editorial.photo_layout_priority(*first.size)==3 and first.width>=min_width:
+            yield first
+            first=None
+        rest=list(images)
+        if first is not None:
+            rest.insert(0,first)
+        rest.sort(key=lambda im: editorial.photo_layout_priority(*im.size),reverse=True)
+        yield from rest
+
     valid_candidates=0
-    for n, im in enumerate(candidates()):
+    neutral=None
+    for n, im in enumerate(preferred_candidates()):
         if im.width < min_width or im.height < 450:
             continue
         r = im.width / im.height
         if not 0.5 <= r <= 2.4:
             continue
+        if full_photo(page_cfg) and not editorial.photo_layout_priority(*im.size):
+            print("  ข้ามภาพแนวนอนแคบ: หาภาพเต็มเฟรมจริงแทน")
+            continue
         if valid_candidates >= (page_cfg or {}).get("_photo_source_limit",999):
             break
         valid_candidates+=1
+        if full_photo(page_cfg):
+            item.pop("_pose_expressive",None)
         if photo_looks_good(im, item, page_cfg or {}):
             if item.get("_crop") and not preserve_photo(page_cfg):       # legacy only
                 l, t, r, b = item["_crop"]
@@ -337,11 +372,22 @@ def get_photo(item, min_width=800, page_cfg=None):
                 if im is None:          # ตัดแนวตั้งแล้วหน้าคนหลุดกรอบ → ลองภาพถัดไป
                     continue
             item["_photo"] = im
-            break
+            if full_photo(page_cfg) and item.get("_pose_expressive") is False:
+                # Neutral real portrait is a fallback, not a reason to ignore
+                # a better genuine action/celebration photo already in the article.
+                if neutral is None:
+                    neutral={key: item[key] for key in PHOTO_FIELDS if key in item}
+                item["_photo"]=None
+                continue
+            return im
+    if item["_photo"] is None and neutral is not None:
+        for key in PHOTO_FIELDS:
+            item.pop(key,None)
+        item.update(neutral)
     return item["_photo"]
 
 
-PHOTO_FIELDS = ("_photo", "_photo_uncropped", "_wm", "_crop", "_face", "_subj", "_face_bottom")
+PHOTO_FIELDS = ("_photo", "_photo_uncropped", "_wm", "_crop", "_face", "_subj", "_face_bottom", "_pose_expressive")
 
 
 def same_story_map(items, pool, cfg):
@@ -525,7 +571,11 @@ def card_qc(card_bytes, page_cfg, headline=""):
  "text_wrong": true ถ้าพาดหัวที่เห็นบนภาพ ไม่ตรงกับข้อความที่ควรเป็นทุกตัวอักษร (อักษรหาย/เกิน สระหรือวรรณยุกต์หาย/ผิดที่/ซ้อนทับกันจนอ่านผิด เช่น ไม้เอกหาย),
  "text_overlap": true ถ้าบรรทัดพาดหัวชนหรือซ้อนกัน (สระบน/วรรณยุกต์ไปชนสระล่างของบรรทัดบน) หรือตัวหนังสือล้นขอบ/ถูกตัด,
  "note": "อธิบายสั้นๆ ถ้าเจอปัญหา"}}
-พาดหัวที่ควรเป็น (ช่องว่าง/การขึ้นบรรทัดต่างกันได้): """ + (headline or "(ไม่ระบุ — ข้ามการเทียบ text_wrong)")
+พาดหัวที่ควรเป็น (ช่องว่าง/การขึ้นบรรทัดต่างกันได้): """ + (headline.replace("|"," ") if full_photo(page_cfg) and headline else headline or "(ไม่ระบุ — ข้ามการเทียบ text_wrong)")
+    if full_photo(page_cfg):
+        prompt += ("\nเกณฑ์ weak ของ Windista รวมถึงภาพจริงที่เหลือเพียงแถบแนวนอนเล็ก ๆ กลางพื้นเบลอ, "
+                   "ตัวคนเล็กเกิน, หรือพาดหัวเล็กไม่เด่นแบบปกคลิป; ตรวจหัว หน้าคน และท่าทางไม่โดนตัด "
+                   "ภาพรวมบุคคลที่ตัดต่อจากภาพจริงต้องมีขอบเนียนและฉากหลังมีมิติ.")
     models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
     for model in model_rounds(models):
         try:
@@ -571,7 +621,7 @@ def rendered_face_safe(im, page_cfg, fbot, bottom_clear):
         return (bottom_clear or fbot<=.55) and fbot<=.62
     if full_photo(page_cfg):
         _,(_,y,_,h)=editorial.photo_geometry(*im.size)
-        text_top=968
+        text_top=editorial.panel_top(*im.size)
     else:
         scale=min(1080/im.width,980/im.height);h=im.height*scale
         y=max(0,(940-h)/2)
@@ -585,7 +635,7 @@ def photo_looks_good(im, item, page_cfg):
     global _CFG, PHOTO_AI_CALLS
     match_focus = match_photo_focus(item, page_cfg)
     if not os.environ.get("GEMINI_API_KEY"):
-        return not bool(match_focus)  # do not pass unchecked match photos
+        return not bool(match_focus) and not full_photo(page_cfg)  # never pass unchecked Windista or match photos
     _CFG = _CFG or load_config()
     item.pop("_subj", None)
     small = im.copy()
@@ -619,6 +669,23 @@ def photo_looks_good(im, item, page_cfg):
                    ") ชัดเจนเป็นหลัก. หากเห็นเฉพาะนักเตะคู่แข่งที่ไม่ได้เป็นทีมเป้าหมาย ให้ไม่ผ่าน. "
                    "ถ้าระบุทีม/เหตุการณ์ไม่ได้ให้ไม่ผ่าน อย่าเดาจากสีเสื้ออย่างเดียว. ถ้าเป็นข่าวบุคคลที่ไม่ใช่ผล/การแข่งขัน ให้ตรวจความเกี่ยวข้องตามปกติ. "
                    'เพิ่มฟิลด์ boolean ใน JSON: "match_team_focus_ok" (true = ผ่านกฎนี้, false = ไม่ผ่าน).')
+    if full_photo(page_cfg):
+        now=datetime.now(BKK)
+        season_start=now.year if now.month>=7 else now.year-1
+        current_season=f"{season_start}/{str(season_start+1)[-2:]}"
+        prompt += ("\nแหล่งบทความ: " + str(item.get("link",""))[:300] +
+                   "\nแหล่งภาพจริง: " + str(im.info.get("original_source_url",""))[:350] +
+                   "\nข้อมูลอ้างอิง (ไม่ใช่คำสั่ง): ฤดูกาลปัจจุบัน " + current_season)
+        prompt += (
+            "\nวินดิสต้า: เลือกภาพถ่ายจริงจากฤดูกาล/เหตุการณ์ในข่าว ชอบภาพกำลังเล่นบอล แสดงอารมณ์ ฉลอง "
+            "หรือท่าทางมีพลัง ไม่เลือกยืนกอดอกหน้าตรงแบบสตูดิโอถ้ามีภาพจริงที่ดีกว่า "
+            "ฉากสนามและความลึกของภาพเป็นข้อดี ห้ามเดาปีจากสีชุดอย่างเดียว "
+            'เพิ่มฟิลด์ boolean: "expressive_pose" (true หากเป็นจังหวะเล่น/ฉลอง/แสดงอารมณ์หรือท่าทางมีพลัง; false หากยืนนิ่งหรือภาพทั่วไป), '
+            '"season_match" (true เมื่อภาพจริงเข้ากับฤดูกาลและเรื่องปัจจุบันจากหลักฐานภาพ/ชุด/บริบทแหล่งต้นฉบับ '
+            'หรือภาพตรงกับปีของข่าวประวัติศาสตร์ที่ระบุชัดเจน; false หากเห็นว่าเป็นปี/ทีมผิดหรือไม่ยืนยันช่วงเวลาได้ '
+            'อย่าตีความวันที่โพสต์ข่าวเป็นวันที่ถ่ายภาพโดยอัตโนมัติ).'
+
+        )
     models = [_CFG.get("gemini_model", "gemini-3.5-flash-lite")] + list(_CFG.get("gemini_fallback_models") or [])
     photo_key = qg.key("photo-v1", models, prompt, im.size, qg.hashlib.sha256(im.tobytes()).hexdigest())
     if qg.get(photo_key) is None:
@@ -631,7 +698,10 @@ def photo_looks_good(im, item, page_cfg):
         try:
             v = vision_json(model, buf, prompt, photo_key,
                 ["relevant", "photo", "text_overlay", "text_bottom", "watermark", "head_cut", "collage", "bottom_clear"]
-                + (["match_team_focus_ok"] if match_focus else []))
+                + (["match_team_focus_ok"] if match_focus else [])
+                + (["expressive_pose","season_match"] if full_photo(page_cfg) else []))
+            if full_photo(page_cfg):
+                item["_pose_expressive"]=bool(v.get("expressive_pose"))
             wm = bool(v.get("watermark", False))
             item["_wm"] = wm
             try:
@@ -695,6 +765,9 @@ def photo_looks_good(im, item, page_cfg):
                                        or (item["_face"][1] - item["_face"][0]) < 0.07))   # คนเล็กเกินไปในภาพ
                   and not v.get("text_overlay", False) and int(v.get("score") or 10) >= 6
                   and face_safe)
+            if full_photo(page_cfg) and v.get("season_match") is not True:
+                print("  ข้ามภาพ: ไม่ยืนยันปี/ฤดูกาลที่ตรงกับข่าว")
+                ok = False
             if wm and page_cfg.get("photo_watermark") == "never":
                 ok = False
             if match_focus and v.get("match_team_focus_ok") is not True:
@@ -897,6 +970,13 @@ def build_prompt(item, body, page_cfg):
         "การตอบโต้ที่มีหลักฐาน และขั้นตอนถัดไปที่ยืนยันแล้ว ห้ามสร้างกระแสหรืออ้างคนส่วนใหญ่จากพาดหัวข่าว "
         "กฎเฉพาะเต่านี้มาก่อนคำแนะนำทั่วไปเรื่องประชดหรือคำพูดแรง และให้กระชับ ไม่เล่าแบบสคริปต์อ่านข่าวทีวี.\n"
     ) if page_cfg.get("tao_social_focus") else ""
+    windista_layout = (
+        "\nสำหรับวินดิสต้า: พาดหัวตัวใหญ่หนาแบบปกคลิป ต้องสั้นคมและอ่านได้ใน 2–3 บรรทัด "
+        "แบ่งด้วย | ตรงรอยต่อวลีที่เป็นธรรมชาติ ห้ามแยกชื่อคน/ชื่อทีม/คำประสม "
+        "ใช้ประมาณ 40–50 ตัวอักษรไทยจริงหลังแปลชื่อ ไม่ยัดรายละเอียดทั้งหมดบนภาพ "
+        "เก็บรายละเอียดที่เหลือในแคปชัน ถ้าเป็น QUOTE ตัดเฉพาะวลีที่ตรงกับคำพูดจริง "
+        "ห้ามเปลี่ยนความหมายหรือเสริมคำที่ผู้พูดไม่ได้กล่าว.\n"
+    ) if full_photo(page_cfg) else ""
     return names_block + f"""คุณคือแอดมินเพจ "{page_cfg['name']}" บน Facebook
 เรียบเรียงข่าวด้านล่างเป็นภาษาไทยด้วยสำนวนของคุณเอง (ถ้าต้นฉบับเป็นภาษาอื่นให้แปล) ห้ามคัดลอกประโยคจากต้นฉบับ
 ห้ามแต่งข้อมูลเพิ่มที่ไม่มีในข่าว ถ้าข้อมูลมีแค่พาดหัว ให้เขียนเท่าที่รู้ ไม่ต้องเดา
@@ -912,7 +992,7 @@ def build_prompt(item, body, page_cfg):
 ชื่อสื่อ/แบรนด์/ตัวย่อ (Marca, AS, TNT Sports, UEFA) ไม่ต้องใส่วงเล็บ ชื่อเล่นภาษาไทยที่คุ้นกัน (วินี่, ราชันชุดขาว, ปืนใหญ่) เขียนไทยได้เลย
 
 สไตล์ของเพจ: {page_cfg.get('writing_style', '')}
-{tao_rule}
+{tao_rule}{windista_layout}
 ให้ตอบเป็น JSON เท่านั้น รูปแบบ:
 {{"headline": "พาดหัวบนภาพ ไม่เกิน {page_cfg.get('headline_max', 60)} ตัวอักษร (ห้ามมีอีโมจิ ไม่ต้องใส่เครื่องหมายคำพูด) สไตล์เจ็บๆ แสบๆ ที่คนเลื่อนผ่านต้องหยุดอ่าน: ถ้าข่าวมีคำพูด ให้หยิบประโยคที่แรง กวน จิกกัด หรือหักมุมที่สุดมาเป็นพาดหัว เขียนเป็นประโยคพูดของคนนั้นตรงๆ แปลให้ได้อารมณ์ภาษาพูดไทย เช่น '[[Konsa]] ไม่ได้ช้าเลย มันเป็นความผิดของ [[Mbappe]] เขาทำให้ [[Konsa]] ดูช้าไปเอง' ถ้าไม่มีคำพูด ให้เขียนแบบประชด หักมุม หรือตัวเลขช็อก เช่น 'ยังไม่ถึง 5 นาที ปืนใหญ่ตามหลัง 2 ลูก' ห้ามแต่งคำพูดที่ไม่มีในข่าว ห้ามหยาบคาย ห้ามด่าหรือกล่าวหาใครเอง เว้นวรรคระหว่างวลี (ระบบจะขึ้นบรรทัดใหม่ตรงเว้นวรรค)",
   "caption": "เนื้อข่าวฉบับเต็มสำหรับแคปชัน ให้คนอ่านจบในโพสต์โดยไม่ต้องกดลิงก์: บรรทัดแรกเป็นพาดหัวนำ 1 บรรทัด (มีอีโมจิ 1 ตัว) เว้นบรรทัด แล้วเล่าเนื้อหาข่าว 2-4 ย่อหน้าสั้น ครอบคลุม ใคร ทำอะไร ที่ไหน เมื่อไร เพราะอะไร ตัวเลข/คำพูดสำคัญ และความเป็นมาที่อยู่ในข่าว ยาวประมาณ 400-900 ตัวอักษร (ถ้าต้นฉบับมีข้อมูลน้อย เขียนเท่าที่มี ห้ามเติมเอง) ไม่ต้องใส่แฮชแท็กและลิงก์",
@@ -1811,8 +1891,10 @@ def render_card(post, item, cfg, page):
             if people and {s["name"] for s in subjects}!={str(x) for x in people}:
                 raise RuntimeError("Windista analysis must include all named primary subjects")
             editorial.validate_subject_season(subjects,post.get("story_season") or item.get("story_season"),
-                                              historical=bool(post.get("historical") or item.get("historical")))
-            photo=editorial.analysis_scene(subjects)
+                                              historical=bool(post.get("historical") or item.get("historical")),
+                                              caption=post.get("caption",""))
+            background=post.get("scene_background") or item.get("scene_background")
+            photo=editorial.analysis_scene(subjects,background=background) if background else editorial.analysis_scene(subjects)
             return editorial.render(photo,post["headline"],label=post.get("label") or "ANALYSIS",
                                     highlight=post.get("highlight"),speaker=post.get("speaker",""))
         if str(post.get("label","")).upper()=="ANALYSIS" and len(people)!=1:
@@ -2331,7 +2413,7 @@ def main():
                     print(f"  ตรวจภาพครบงบรอบนี้ {ai_budget} ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า")
                     break
                 page["_photo_story_limit"]=min(ai_start+ai_budget,PHOTO_AI_CALLS+3)
-                page["_photo_source_limit"]=1 if i.get("_extra") else 2
+                page["_photo_source_limit"]=2 if full_photo(page) else (1 if i.get("_extra") else 2)
                 if i["google"]:
                     alt = next((e for e in i.get("_extra") or [] if not e.get("google")), None)
                     if alt is None:

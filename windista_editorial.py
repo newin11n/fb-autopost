@@ -11,22 +11,45 @@ BASE = Path(__file__).resolve().parent
 LOGO = BASE / "logos" / "498481313357999.png"
 W, H = 1080, 1350
 COLORS = {"focus": "#FF5959", "gold": "#FFD940"}
+HEADLINE_TARGET = 94
+HEADLINE_MIN = 84
+HEADLINE_MAX_LINES = 3
+
+def photo_layout_priority(width, height):
+    """Score genuine full-photo composition, before spending vision quota.
+
+    Portraits/squares are preferred, modest landscapes may be naturally
+    top-aligned, narrow horizontal bands are held rather than stretched/cropped.
+    """
+    if width <= 0 or height <= 0:
+        return 0
+    ratio = width / height
+    if .55 <= ratio <= 1.05:
+        return 3
+    if .50 <= ratio <= 1.55:
+        return 2
+    return 0
+
+def panel_top(width, height):
+    """Keep the full genuine image high and avoid an empty blurred band."""
+    _, (_, y, _, ph) = photo_geometry(width, height)
+    return int(max(720, min(842, y + ph + 20)))
 
 def photo_geometry(width, height, face=None):
     """Fixed 4:5 artwork; retain every original pixel without stretch or crop."""
     if width <= 0 or height <= 0:
         raise ValueError("invalid photo")
-    scale = min(W/width, 1120/height)
+    scale = min(W/width, H/height)
     pw, ph = width*scale, height*scale
-    return "wide", ((W-pw)/2, max(0,(965-ph)/2), pw, ph)
+    return "wide", ((W-pw)/2, 0, pw, ph)
 
 def canvas_size(width,height,face=None):
     photo_geometry(width,height,face)
     return W,H
 
-def validate_subject_season(subjects, story_season, historical=False):
+def validate_subject_season(subjects, story_season, historical=False, caption=""):
     """Fail closed before composing a contemporary analysis in the wrong kit."""
-    from datetime import datetime, timezone, timedelta
+    from datetime import date, datetime, timezone, timedelta
     dt=datetime.now(timezone(timedelta(hours=7)))
     year=dt.year if dt.month>=7 else dt.year-1
     current=f"{year}/{str(year+1)[-2:]}"
@@ -35,16 +58,37 @@ def validate_subject_season(subjects, story_season, historical=False):
     if not historical and story_season!=current:
         raise ValueError(f"Contemporary analysis requires current season {current}, not {story_season}")
     for subject in subjects:
-        if subject.get("season")!=story_season or not subject.get("season_qa"):
-            raise ValueError("Each actual player photograph must match the story season and pass kit/date QA")
+        if subject.get("season_qa") and subject.get("season")==story_season:
+            continue
+        # An injured player may have NO current-season action photo. Archive
+        # exception is fail-closed: still current calendar year, genuine exact
+        # photo date/season, reviewed reason, and specific disclosure in caption.
+        try:
+            photo_date=date.fromisoformat(subject.get("photo_date",""))
+            photo_year=photo_date.year if photo_date.month>=7 else photo_date.year-1
+            archive_season=f"{photo_year}/{str(photo_year+1)[-2:]}"
+            disclosure=str(subject.get("archive_disclosure") or "")
+            approved=(not historical and subject.get("season_qa") is True
+                      and subject.get("archive_qa") is True and bool(subject.get("archive_reason"))
+                      and photo_date.year==dt.year and photo_date<=dt.date()
+                      and archive_season==subject.get("season") and bool(subject.get("name"))
+                      and subject["name"] in disclosure and str(photo_date.year) in disclosure
+                      and bool(re.search(r"ภาพ(?:เก็บถาวร|ประกอบ|จาก|ย้อนหลัง|เก่า)|archive",disclosure,re.I))
+                      and disclosure in caption)
+            if approved:
+                continue
+        except (ValueError,TypeError):
+            pass
+        raise ValueError("Each actual player photo must match the story season, or have a verified disclosed current-year archive exception")
 
-def analysis_scene(subjects):
+def analysis_scene(subjects, background=None):
     """Compose verified real transparent player assets into one editorial scene.
 
     Each item has path/name/source; alpha assets must already have passed
     visual cutout QA. The scene is a graphic, not a claim of a shared event.
     No content-aware cropping, no real-photo regeneration, no split panels.
     """
+    import random
     from PIL import ImageDraw, ImageFilter
     if not 2 <= len(subjects) <= 5:
         raise ValueError("Analysis requires 2–5 relevant people with verified transparent photos")
@@ -54,6 +98,8 @@ def analysis_scene(subjects):
     for s in subjects:
         if not s.get("name") or not s.get("source") or not s.get("cutout_qa"):
             raise ValueError("Every subject needs identity, source and passed cutout QA")
+        if not s.get("pose_qa"):
+            raise ValueError("Verify expressive current-season pose or confirm no better genuine action pose is available")
         with Image.open(s["path"]) as source:
             if "A" not in source.getbands(): raise ValueError("Subject must be transparent")
             im=source.convert("RGBA")
@@ -65,7 +111,7 @@ def analysis_scene(subjects):
         ims.append(im.crop(bbox)) # remove empty transparent padding only; preserve all opaque pixels
     # Mobile portrait: asymmetric layered composition instead of a small
     # horizontal row. Preserve each cutout's full alpha bounds.
-    w,h,n=1080,1120,len(ims)
+    w,h,n=W,H,len(ims)
     bg=Image.new("RGB",(w,h))
     px=bg.load()
     for y in range(h):
@@ -73,9 +119,56 @@ def analysis_scene(subjects):
             left=max(0,1-((x-200)**2/800**2+(y-320)**2/1050**2)**.5)
             right=max(0,1-((x-920)**2/740**2+(y-380)**2/1050**2)**.5)
             px[x,y]=(int(8+10*left+58*right),int(13+30*left+4*right),int(27+64*left+17*right))
-    d=ImageDraw.Draw(bg)
-    for k in range(4):
-        d.arc((-420,80+k*100,1500,890+k*100),15,165,fill=(36,43,66),width=3)
+    # Graphic stadium atmosphere, not a representation of a specific match.
+    # Optional actual stadium background is used only with source + visual QA.
+    # It is a backdrop, never the subject photo that must be kept intact.
+    if background:
+        if not background.get("source") or not background.get("background_qa"):
+            raise ValueError("Background needs real source and visual QA")
+        from PIL import ImageOps, ImageEnhance
+        with Image.open(background["path"]) as orig:
+            original=orig.convert("RGB")
+            if background.get("decorative_crop"):
+                box=background["decorative_crop"]
+                if (not background.get("crop_qa") or len(box)!=4
+                    or not (0<=box[0]<box[2]<=original.width and 0<=box[1]<box[3]<=original.height)):
+                    raise ValueError("Decorative stadium crop needs explicitly verified bounds and crop QA")
+                original=original.crop(box) # decorative texture only, never a subject photo
+            stadium=ImageOps.fit(original,(w,h),Image.Resampling.LANCZOS)
+        stadium=ImageEnhance.Brightness(stadium.filter(ImageFilter.GaussianBlur(6))).enhance(.56)
+        bg=Image.blend(bg,stadium,.62)
+    # Editorial light atmosphere layered over either the actual stadium
+    # texture or a stylized bowl. Soft beams, fine particles and curved lines
+    # create depth rather than flat dark fill or hard illustrated cones.
+    rng=random.Random(26)
+    fx=Image.new("RGBA",(w,h));d=ImageDraw.Draw(fx)
+    if not background:
+        stands=Image.new("RGBA",(w,h));sd=ImageDraw.Draw(stands)
+        for row in range(7):
+            sd.arc((-570,70+row*55,1650,760+row*65),16,164,
+                   fill=(62,87,120,35+row*3),width=5)
+            for x in range(15+row*9,w,13+row*2):
+                y=250+row*54+int(120*((x-w/2)/(w/2))**2)+rng.randint(-8,8)
+                color=(rng.randint(55,104),rng.randint(70,126),rng.randint(90,160),rng.randint(12,63))
+                sd.ellipse((x,y,x+2+row//3,y+3+row//3),fill=color)
+        bg=Image.alpha_composite(bg.convert("RGBA"),stands.filter(ImageFilter.GaussianBlur(1.8)))
+    beams=Image.new("RGBA",(w,h));bd=ImageDraw.Draw(beams)
+    for cx,cy,col in ((20,210,(89,176,255)),(1000,195,(255,109,64))):
+        for rx in (0,27,54):
+            for ry in (0,16):
+                d.ellipse((cx+rx-6,cy+ry-5,cx+rx+6,cy+ry+5),fill=(*col,155))
+        bd.polygon([(cx,cy),(cx+35,cy),(540+(cx-540)*.42,1050),
+                    (450+(cx-540)*.35,1050)],fill=(*col,45))
+    for k in range(7):
+        d.arc((-760+k*56,-210+k*35,1600-k*28,1120+k*48),202,333,
+              fill=(80,154,232,35),width=3)
+    for k in range(5):
+        d.line([(0,650+k*20),(1078,120+k*18)],fill=(242,187,78,15),width=2)
+    for k in range(130):
+        x=rng.randint(0,w-1);y=rng.randint(30,1000);r=rng.choice([1,1,2,3])
+        d.ellipse((x-r,y-r,x+r,y+r),fill=(248,186,95,rng.randint(18,92)))
+    bg=Image.alpha_composite(bg.convert("RGBA"),beams.filter(ImageFilter.GaussianBlur(36)))
+    bg=Image.alpha_composite(bg,fx.filter(ImageFilter.GaussianBlur(1.2)))
     scene=bg.convert("RGBA")
     main=n//2
     def place(i, cx, top, maxw,maxh):
@@ -102,8 +195,8 @@ def analysis_scene(subjects):
             place(i,cx,265,370,820)
         place(main,540,110,470,990)
     else:
-        place(others[0],270,175,520,930)
-        place(main,788,108,550,1000)
+        place(others[0],300,82,560,1020)
+        place(main,790,58,535,1080)
     return scene.convert("RGB")
 
 def _rich(text, highlights=()):
@@ -166,6 +259,7 @@ def editorial_html(photo_path, width, height, headline, label="", highlight=None
     font_uri=(BASE/"fonts"/"Kanit-Bold.ttf").as_uri()
     med_uri=(BASE/"fonts"/"NotoSansThai-Medium.ttf").as_uri()
     head=_rich(headline,highlight)
+    top=panel_top(width,height)
     who=html.escape(str(speaker or "").strip())
     is_quote=bool(quote or who or str(label).upper()=="QUOTE")
     label=html.escape(str(label or ("QUOTE" if is_quote else "REPORT")).strip().upper())
@@ -179,7 +273,7 @@ def editorial_html(photo_path, width, height, headline, label="", highlight=None
 .photo{{position:absolute;left:{x:.3f}px;top:{y:.3f}px;width:{pw:.3f}px;height:{ph:.3f}px;object-fit:contain;display:block;filter:none}}
 .veil{{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,transparent 54%,rgba(10,19,35,.12) 67%,rgba(12,18,32,.52) 100%);}}
 .logo{{position:absolute;left:38px;top:30px;width:180px;height:80px;object-fit:contain;z-index:4;filter:drop-shadow(0 4px 8px #0008)}}
-.panel{{position:absolute;left:44px;right:44px;top:968px;bottom:52px;border-radius:12px;overflow:hidden;
+.panel{{position:absolute;left:44px;right:44px;top:{top}px;bottom:40px;border-radius:12px;overflow:hidden;
   background:linear-gradient(116deg,rgba(46,72,110,.54),rgba(18,30,50,.72) 49%,rgba(89,30,53,.39));backdrop-filter:blur(27px) saturate(1.35);-webkit-backdrop-filter:blur(27px) saturate(1.35);
   border:2px solid rgba(235,241,255,.55);box-shadow:0 8px 25px #0a102b40,inset 0 1px 2px #fff3;display:flex;align-items:center;justify-content:center;z-index:2;text-align:center}}
 .panel:after{{content:"";position:absolute;right:0;top:0;width:100px;height:87px;border-top:2px solid #e6c35a;border-right:2px solid #e6c35a;border-radius:0 10px 0 0;pointer-events:none}}
@@ -187,17 +281,20 @@ def editorial_html(photo_path, width, height, headline, label="", highlight=None
 .tag{{font-family:Kanit;color:#fff;font-size:25px;letter-spacing:3.4px;display:flex;align-items:center;gap:13px;text-shadow:0 3px 8px #0008}}
 .tag:before,.tag:after{{content:"";width:52px;height:3px;background:linear-gradient(90deg,transparent,#eacb75)}}
 .tag:after{{transform:rotate(180deg)}} .quote{{font-size:42px;line-height:.65;color:#FFD940}}
-h1{{font-family:Kanit;margin:0;width:100%;line-height:1.16;font-size:{64 if is_quote else 81}px;letter-spacing:-.35px;font-weight:700;text-shadow:0 3px 12px #0008;overflow-wrap:normal;word-break:normal;text-wrap:balance}}
+h1{{font-family:Kanit;margin:0;width:100%;line-height:1.12;font-size:{HEADLINE_TARGET}px;letter-spacing:-.35px;font-weight:700;text-shadow:0 3px 12px #0008;overflow-wrap:normal;word-break:normal;text-wrap:balance}}
 .nowrap{{display:inline-block;white-space:nowrap;overflow-wrap:normal;word-break:keep-all}} h1 em{{color:#ffe048;font-style:normal;text-shadow:0 2px 8px #0005}}
-.speaker{{font-family:ThaiMed;font-size:27px;color:#fff}}
+.speaker{{font-family:ThaiMed;font-size:31px;color:#fff}}
 </style><div class="canvas"><div class="extension"></div><img class="photo" src="{photo_uri}"><div class="veil"></div><img class="logo" src="{logo_uri}"><div class="panel"><div class="copy"><div class="tag">WINDISTA {label}</div>{quote_mark}<h1 id="head">{head}</h1>{attr}</div></div></div>
 <script>
 document.fonts.ready.then(()=>{{
  const panel=document.querySelector('.panel'),copy=document.querySelector('.copy'),h=document.querySelector('h1');
  const units=[...h.querySelectorAll('.nowrap')];
- const bad=()=>copy.scrollHeight>panel.clientHeight-6||h.scrollWidth>h.clientWidth+1||units.some(u=>u.getBoundingClientRect().width>h.clientWidth+1);
+ const lineCount=()=>new Set(units.map(u=>Math.round(u.getBoundingClientRect().top))).size;
+ const bad=()=>!units.length||lineCount()>{HEADLINE_MAX_LINES}||copy.getBoundingClientRect().height>panel.clientHeight-6||copy.scrollHeight>panel.clientHeight-6||h.scrollWidth>h.clientWidth+1||units.some(u=>u.getBoundingClientRect().width>h.clientWidth+1);
  let fs=parseFloat(getComputedStyle(h).fontSize);
- while(bad()&&fs>36){{fs--;h.style.fontSize=fs+'px';}}
+ while(bad()&&fs>{HEADLINE_MIN}){{fs--;h.style.fontSize=fs+'px';}}
+ document.documentElement.dataset.fontSize=String(fs);
+ document.documentElement.dataset.lineCount=String(lineCount());
  if(bad()){{document.documentElement.dataset.fit='fail';document.body.style.border='8px solid #f00';}}
  else {{document.documentElement.dataset.fit='ok';document.documentElement.dataset.lines=JSON.stringify(units.map(u=>[u.textContent,Math.round(u.getBoundingClientRect().top)]));}}
 }});
@@ -211,6 +308,8 @@ def chrome_path():
 
 def render(photo, headline, label="", highlight=None, speaker="", quote=False, face=None):
     """Render exact CSS layout in isolated Chromium. No GUI / existing profile."""
+    if not photo_layout_priority(*photo.size):
+        raise RuntimeError("Windista photo is too narrow for a natural full-frame 4:5 card; seek a genuine portrait or verified composed scene")
     with tempfile.TemporaryDirectory(prefix="windista-editorial-") as tmp:
         p=Path(tmp)
         src=p/"source.png"

@@ -1,36 +1,6 @@
 [
  {
   "page": "tao",
-  "story": "CBMiU0FVX3lxTFBMX2tTeHAwUDNyYmNrcEk2djlaOURZSlB1cnlvdVVuUERuNEZwOXNEOGhQOXgxVnNibGRnZ3BPVE5WTjhkS2h0Vy1pS2NCT29EZFg0",
-  "score": 7,
-  "title": "เดลินิวส์ 28 ธ.ค. นายกฯหนูนิ่งสื่อให้ฉายา เช้าชุมเย็นชิม! ตั้งรัฐบาลรวยไปไหนแล้ว",
-  "source": "เดลินิวส์",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMX2tTeHAwUDNyYmNrcEk2djlaOURZSlB1cnlvdVVuUERuNEZwOXNEOGhQOXgxVnNibGRnZ3BPVE5WTjhkS2h0Vy1pS2NCT29EZFg0?oc=5",
-  "others": [],
-  "ts": "2026-12-28 06:19"
- },
- {
-  "page": "windista",
-  "story": "https://www.managingmadrid.com/?p=117079",
-  "score": 7,
-  "title": "Asencio: “Endrick? If Mourinho wants you to stay, I’d listen”",
-  "source": "Managing Madrid",
-  "link": "https://www.managingmadrid.com/117079/asencio-quotes-real-madrid-2026-quotes-news",
-  "others": [],
-  "ts": "2026-12-28 15:20"
- },
- {
-  "page": "tao",
-  "story": "CBMiVkFVX3lxTE1YeXdLUUdqT3A4UzVuNFFyUDNVN2ttQUdSVjBXNEc5clR2Y1d5NjRSbk1iVXNKdjhRMEhnU3Y1M3VSMmQySlN1bkVEQ2d4dW5QcS04dWJ3",
-  "score": 9,
-  "title": "ตำรวจไซเบอร์รวบ 2 สาว คดีเว็บพนัน USABET โยง ‘กัน จอมพลัง’ | The Bangkok Insight",
-  "source": "LINE TODAY",
-  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YeXdLUUdqT3A4UzVuNFFyUDNVN2ttQUdSVjBXNEc5clR2Y1d5NjRSbk1iVXNKdjhRMEhnU3Y1M3VSMmQySlN1bkVEQ2d4dW5QcS04dWJ3?oc=5",
-  "others": [],
-  "ts": "2026-12-28 15:24"
- },
- {
-  "page": "tao",
   "story": "CBMiWEFVX3lxTE1kTWN1aGItNThrX3FEaTBQQ0FockxjM2hJeFpaY05Cb3puR2kwRWpQZzZfem9iZWNlZGd6UEd4aWhHRUJ6SzE4SUEwS2lWLUt0QzhnWExmeUs",
   "score": 9,
   "title": "ตำรวจไซเบอร์รวบ 2 สาว เอี่ยวซื้อเว็บพนันคดี “กัน จอมพลัง”",
@@ -410,5 +380,35 @@
    "มติชน: ‘นัยนา’ บุก ปอศ. ตามคดี ‘ปอนด์ จักรกฤษณ์’ หอบหลักฐานเส้นเงินเพิ่ม คาใจถูกสั่งปิดสมาคม แต่ยังเปิดรับบริจาค"
   ],
   "ts": "2026-12-28 17:26"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.dailynews.co.th/?post_type=news&p=6472082",
+  "score": 8,
+  "title": "จีนควบคุมมลพิษ ปลดระวางรถเก่าเกือบ 30 ล้านคัน หนุนรถพลังงานใหม่ 40 ล้านคัน (คลิป)",
+  "source": "เดลินิวส์",
+  "link": "https://www.dailynews.co.th/news/6472082/",
+  "others": [],
+  "ts": "2026-12-28 18:20"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.matichon.co.th/?p=6029974",
+  "score": 8,
+  "title": "ทวี จี้ กกต.แจงกรณีอดีตที่ปรึกษาอนุทิน ข้องใจไม่ดำเนินคดีม.76-ได้แจงสถานะสส.ต่อศาลฎีกาหรือไม่",
+  "source": "มติชน",
+  "link": "https://www.matichon.co.th/politics/news_6029974",
+  "others": [],
+  "ts": "2026-12-28 18:20"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.bernabeudigital.com/?action=read&idnotizia=350057",
+  "score": 6,
+  "title": "Vinicius estaria abierto a escuchar ofertas para salir del Real Madrid",
+  "source": "Bernabéu Digital",
+  "link": "https://www.bernabeudigital.com/mercado/vinicius-estaria-abierto-escuchar-ofertas-salir-real-madrid-350057",
+  "others": [],
+  "ts": "2026-12-28 18:26"
  }
 ]

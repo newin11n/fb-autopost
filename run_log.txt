@@ -1,117 +1,112 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 7/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: The Reporters (HTTPSConnectionPool(host='www.thereporters.co', port=443): Read timed out. (read timeout=20))
-[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  AI score cache: 17/60 unchanged items
-  Group same event: ศาลรับฟ้อง"คดีฮั้ว สว." ปฐมบทนิติสงครามไล่ล่าสีน้ำเงิน (29/1 + 1 alternate sources
-  Group same event: ครม. เห็นชอบแผนฟื้นฟูป่าต้นน้ำ ป้องกันน้ำท่วม–ดินถล่มอย่างยั + 1 alternate sources
-  Group same event: ตร.ไซเบอร์ขยายผลเครือข่ายค้าสื่อลามกเด็กชาย รวบครูประถมจ้างผ + 1 alternate sources
-  Group same event: “รองนายกฯ ทรงศักดิ์” เห็นชอบ เดินหน้าประเมิน พ.ร.บ.สสส.รอบ 2 + 1 alternate sources
-  Group same event: TSB ขยายเวลาเดินรถ 16 เส้นทาง รับ-ส่งคืนเคานต์ดาวน์ 2570 ตรว + 1 alternate sources
-  Ranked 38 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ศาลรับฟ้อง"คดีฮั้ว สว." ปฐมบทนิติสงครามไล่ล่าสีน้ำเงิน (29/1 → 🚨 ศาลฎีกาแผนกคดีเลือกตั้งมีคำสั่งรับฟ้องคดีฮั้ว ส.
-  ตัดก่อนเขียน (ซ้ำ): ครม.เห็นชอบ แผนฟื้นป่าต้นน้ำ-ระบบเตือนภัย วงเงิน 6,528 ล้าน  → ⚡️ กระทรวงพลังงานเปิดแผนงานปี 2570 เดินหน้าปรับโคร
-  ตัดก่อนเขียน (ซ้ำ): รัฐทุ่ม 5.8 พันล้าน อุ้มค่าโดยสารรถไฟฟ้าร่วม ลดภาระเดินทางปร → ⚡️ กระทรวงพลังงานเปิดแผนงานปี 2570 เดินหน้าปรับโคร
-  ตัดก่อนเขียน (ซ้ำ): ครม. ไฟเขียวงบกลาง 5,805 ล้านบาท อุดหนุนค่าโดยสารร่วมรถไฟฟ้า → ⚡️ กระทรวงพลังงานเปิดแผนงานปี 2570 เดินหน้าปรับโคร
-  ตัดก่อนเขียน (ซ้ำ): ครม. ไฟเขียวต่ออายุใบอนุญาตทำงานแรงงาน 3 สัญชาติ ยาวถึง 13 ก → บ๊วยโขกดับฝันปืน แต้มหลุด 5 จาก 7 นัด
-  ตัดก่อนเขียน (ซ้ำ): TSB ขยายเวลาเดินรถ 16 เส้นทาง รับ-ส่งคืนเคานต์ดาวน์ 2570 ตรว → 🚆 ยอดเดินทางด้วยระบบรางวันแรกพุ่ง 1.2 ล้านคน สูงกว
-  คัดข่าวซ้ำออกก่อนเขียน 13 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 0.05, 0.995, 0.994], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.985], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับต
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.866, 0.016, 0.983, 0.103], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.057, 0.95], 'face_bottom': 0.457, 'bottom_clear': True, 'score': 3}) สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับต
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 8 ข่าว
-  ฝากระบบ X หาภาพแทน: สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับตาหลังปีใหม
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [2, 889, 357, 959], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.9, 'bottom_clear': False, 'score': 7}) 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คื
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 6}) 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คื
-  ฝากระบบ X หาภาพแทน: 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คือใคร ร้องเ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.06, 0.09, 0.16], 'main_face_x': [0.09, 0.39], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.98], 'face_bottom': 0.52, 'bottom_clear': False, 'score': 4}) พรรคประชาชน บี้ค่าแรงขั้นต่ำ-ปฏิรูปประกันสังคม ตั้
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.1, 0.35], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) พรรคประชาชน บี้ค่าแรงขั้นต่ำ-ปฏิรูปประกันสังคม ตั้
-  ฝากระบบ X หาภาพแทน: พรรคประชาชน บี้ค่าแรงขั้นต่ำ-ปฏิรูปประกันสังคม ตั้งฉายา “เชฟ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.08, 0.15], 'main_face_x': [0.42, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) “จุลพันธ์” ยันปมยอดเงินชราภาพในแอป SSO+ ลดลง ไม่กร
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.029, 0.052, 0.089, 0.178], 'main_face_x': [0.485, 0.556], 'head_cut': False, 'collage': False, 'people_x': [0.093, 0.835], 'face_bottom': 0.274, 'bottom_clear': True, 'score': 6}) ครม. เห็นชอบแผนฟื้นฟูป่าต้นน้ำ ป้องกันน้ำท่วม–ดินถ
-  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.713, 0.103, 0.908, 0.203], 'main_face_x': [0.395, 0.635], 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.781], 'face_bottom': 0.385, 'bottom_clear': True, 'score': 8}) ‘ยศชนัน’ ชี้สัญญาณดีหลังถกจีน-เมียนมา แก้ปัญหาสารพ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.73, 0.09, 0.99, 0.19], 'main_face_x': [0.02, 0.24], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.24], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 7}) ‘ยศชนัน’ ชี้สัญญาณดีหลังถกจีน-เมียนมา แก้ปัญหาสารพ
-  ฝากระบบ X หาภาพแทน: ‘ยศชนัน’ ชี้สัญญาณดีหลังถกจีน-เมียนมา แก้ปัญหาสารพิษข้ามพรมแ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] ไทยรัฐ: “จุลพันธ์” ยันปมยอดเงินชราภาพในแอป SSO+ ลดลง ไม่กระทบสิทธิ์ผู้ประกันตน ได้รับเต็มจำนวนแน่นอน
-[!] AI ผิดพลาด (Invalid control character at: line 3 column 627 (char 755))
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1459277749346078
-  ✓ โพสต์แล้ว id=533904023765526_1037300619448376
-
-[2] ไทยรัฐ: ครม. เห็นชอบแผนฟื้นฟูป่าต้นน้ำ ป้องกันน้ำท่วม–ดินถล่มอย่างยั่งยืน นำร่องเชียงใหม่–เชียงราย
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ตั้งเวลาโพสต์ 16:35
-  ✓ ลงสตอรี่แล้ว id=954435670993416
-  ✓ โพสต์แล้ว id=1037301379448300
-
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 13/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 12/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 50/60 unchanged items
+  AI score cache: 56/60 unchanged items
   Group same event: Real Madrid star leaves the door ajar for an exit but banks  + 1 alternate sources
-  Ranked 41 distinct eligible events from 60 candidates
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
+  Ranked 40 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): El Real Madrid rechaza la cesión de Militão al Manchester Un → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
+  ตัดก่อนเขียน (ซ้ำ): โรมาโน่ปัดข่าวเปแอสเชสนวินิซิอุส! ยันไร้เจรจา เรอัล มาดริดไม → ⚪️ วินิซิอุส ย้ายซบ ปารีส แซงต์ แชร์กแมง เป็นไปได้
+  ตัดก่อนเขียน (ซ้ำ): Fabrizio Romano frena los rumores sobre la salida de Viniciu → ⚪️ วินิซิอุส ย้ายซบ ปารีส แซงต์ แชร์กแมง เป็นไปได้
+  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ฝากระบบ X หาภาพแทน: Cristiano Ronaldo, sobre Mbappé: "Quiero verle ganar el Baló
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.6], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.93], 'face_bottom': 0.35, 'bottom_clear': False, 'score': 2, 'expressive_pose': False, 'season_match': True}) Mbappé es el mejor jugador y delantero del mundo y
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mbappé es el mejor jugador y delantero del mundo y Cristiano
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid fans will love the dig Cristiano Ronaldo has jus
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El encuentro de Cristiano y Mbappé: "Kylian ganará el Balón 
-  ฝากระบบ X หาภาพแทน: Alan Shearer 2027 Predictions: Arsenal will retain title, Re
   ฝากระบบ X หาภาพแทน: "A dream deal!": Rooney picks Real Madrid star to lead Manch
-  ฝากระบบ X หาภาพแทน: Wayne Rooney drops surprise Jude Bellingham prediction
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: "Cristiano me explicó lo que significa el Real Madrid, la pr
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El cuarto intento de Militao
+  ฝากระบบ X หาภาพแทน: Real Madrid Beat Arsenal as Champions League Qualification M
+  ฝากระบบ X หาภาพแทน: Real Madrid: Mourinho’s new explanation on Vinicius
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Kylian Mbappe: The ridiculous scoring records set by the Rea
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid espera la sanción al Manchester City para mov
+  ฝากระบบ X หาภาพแทน: Rodrygo ilusiona a Mourinho: el Real Madrid espera su mejor 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Federico Valverde just beat natural right-backs at their own
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid cierra la puerta a la salida de Militão
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid's Vinícius Júnior to join Barcelona? Why story i
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: ลิเวอร์พูล-เชลซี สนใจ การ์เรราส แบ็กซ้าย เรอัล มาดริด
+  ฝากระบบ X หาภาพแทน: Mourinho cambia de idea y repetirá la 'fórmula Valverde' en 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Michael Olise, la gran obsesión del Real Madrid para 2027
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Nápoles agitaría el futuro de Mastantuono con una propues
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid prepara una revolución en defensa: dos nombre
+  ฝากระบบ X หาภาพแทน: Antonio Rüdiger’s Real Madrid future: Why he could leave des
+  ฝากระบบ X หาภาพแทน: Real Madrid star leaves the door ajar for an exit but banks 
+  ฝากระบบ X หาภาพแทน: Transfer Rumours: Real Madrid suffer Haaland blow as Barcelo
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Confirman conjura entre los franceses para traer a Olise al 
+  ฝากระบบ X หาภาพแทน: El PSG mueve ficha por Kenan Yildiz: nueva competencia para 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid fans see their first "Here We Go" of the winter 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: La Fiorentina se pronuncia sobre la situación de Franco Mast
-  ฝากระบบ X หาภาพแทน: Mourinho faces packed January calendar as Real Madrid prepar
-ข่าวใหม่ 34 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 17 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=17, gemini-3.5-flash-lite 503=2, gemini-flash-latest 200=4, gemini-flash-lite-latest 200=7, gemini-flash-lite-latest 503=2
+  ฝากระบบ X หาภาพแทน: ลิเวอร์พูล-เชลซี สนคว้า การ์เรราส แบ็กซ้ายมาดริด
+  ฝากระบบ X หาภาพแทน: Real Madrid transfer news: Los Blancos 'approve' Thiago Pita
+ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: มติชน (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out. (read timeout=20))
+[!] ดึงข่าวไม่ได้: มติชน (HTTPSConnectionPool(host='www.matichon.co.th', port=443): Read timed out. (read timeout=20))
+[!] ดึงข่าวไม่ได้: แนวหน้า (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  AI score cache: 13/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+  Ranked 9 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): ครม. ไฟเขียว 6,528 ล้านบาท ป้องกันน้ำท่วม-ดินถล่ม 17 จังหวัด → 🏔️ ครม. เคาะงบ 6,528.30 ล้านบาท ดันแผนฟื้นฟูป่าต้น
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 0.05, 0.995, 0.994], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.985], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับต
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.816, 0.038, 0.985, 0.201], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.728, 0.793], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 3}) สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับต
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 4 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.88, 0.36, 0.98], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 6}) สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับต
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 7}) สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับต
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.713, 0.103, 0.908, 0.203], 'main_face_x': [0.395, 0.635], 'head_cut': False, 'collage': False, 'people_x': [0.198, 0.781], 'face_bottom': 0.385, 'bottom_clear': True, 'score': 8}) ‘ยศชนัน’ ชี้สัญญาณดีหลังถกจีน-เมียนมา แก้ปัญหาสารพ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.713, 0.094, 0.908, 0.169], 'main_face_x': [0.395, 0.601], 'head_cut': False, 'collage': False, 'people_x': [0.252, 0.751], 'face_bottom': 0.315, 'bottom_clear': True, 'score': 9}) ‘ยศชนัน’ ชี้สัญญาณดีหลังถกจีน-เมียนมา แก้ปัญหาสารพ
+  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.706, 104, 894, 219], 'main_face_x': [0.297, 0.428], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.403, 'bottom_clear': True, 'score': 9}) ‘อนุทิน’ นำถก ครม. นัดสุดท้ายก่อนหยุดยาวปีใหม่ คาด
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.787, 0.106, 0.99, 0.194], 'main_face_x': [0.435, 0.612], 'head_cut': False, 'collage': False, 'people_x': [0.287, 0.756], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ‘อนุทิน’ นำถก ครม. นัดสุดท้ายก่อนหยุดยาวปีใหม่ คาด
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ นำถก ครม. นัดสุดท้ายก่อนหยุดยาวปีใหม่ คาดรายงานผลหา
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.024, 0.915, 0.138], 'main_face_x': [0.419, 0.536], 'head_cut': False, 'collage': False, 'people_x': [0.296, 0.64], 'face_bottom': 0.334, 'bottom_clear': True, 'score': 7}) คิกออฟ 7 วันอันตราย ‘สว.อังกูร’ ชู 4 กฎเหล็ก ใช้ C
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thereporters.co', port=443): Read timed out. (read)
+  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์
+ข่าวใหม่ 5 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+
+[1] The Reporters: ‘ยศชนัน’ ชี้สัญญาณดีหลังถกจีน-เมียนมา แก้ปัญหาสารพิษข้ามพรมแดน
+  ถอดชื่อไทยใหม่ 3 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (duplicate)
+
+[2] มติชน: คิกออฟ 7 วันอันตราย ‘สว.อังกูร’ ชู 4 กฎเหล็ก ใช้ CBS เตือนภัย ตั้งเป้าลดตาย 5%
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=29298642543169612
+  ✓ โพสต์แล้ว id=533904023765526_1037345669443871
+
+[3] The Reporters: ‘สุชาติ’ เปิดผลวิเคราะห์หลักฐานวิทยาศาสตร์ ชี้เป้า 60 กลุ่มเหมืองในลาว-เมียนมา เร่งตรวจสอบต้นตอมลพิษข้ามพรมแดน
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (no usable original source text)
+Gemini waiting: 232 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=22, gemini-3.5-flash-lite 503=7, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 503=4

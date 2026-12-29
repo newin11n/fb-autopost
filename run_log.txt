@@ -1,91 +1,20 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 3/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 10
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: workpoint TODAY (502 Server Error: Bad Gateway for url: https://www.workpointtoday.com/feed/)
-  AI score cache: 30/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Group same event: ศาลฎีการับฟ้อง 77 ราย คดีฮั้วส.ว. 25 วุฒิหยุดหน้าที่ นัดพร้อ + 1 alternate sources
-  Ranked 17 distinct eligible events from 60 candidates
-  (คัดข่าวซ้ำก่อนเขียนไม่ได้ ไปตรวจก่อนโพสต์แทน: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.998, 0.147], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.835, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) ศาลฎีการับฟ้อง 77 ราย คดีฮั้วส.ว. 25 วุฒิหยุดหน้าท
-  (หาข่าวเดียวกันจากสำนักอื่นไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.39, 0.05, 0.16, 0.13], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) แหล่งข่าว ยธ. ชี้แจงปม ‘ทวี’ โพสต์คดีฮั้ว สว. เผย 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.91, 0.05, 0.98, 0.16], 'main_face_x': [0.06, 0.26], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 9}) กองทัพสหรัฐยังเฝ้าระวังสถานการณ์ขั้นสูงสุด แม้คิวบ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.913, 0.053, 0.978, 0.985], 'main_face_x': [0.435, 0.627], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.999, 'bottom_clear': False, 'score': 8}) ผู้นำคิวบาจวกสหรัฐจ้อง “ทำลายล้าง” ลั่นพร้อมปกป้อง
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.05, 0.984, 0.198], 'main_face_x': [0.354, 0.534], 'head_cut': False, 'collage': False, 'people_x': [0.218, 0.776], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 8}) เลขาธิการยูเอ็นประณามสหรัฐโจมตีคิวบา จี้เร่งลดความ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.99, 0.105], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) วันนี้วันสุดท้าย กรมอุตุนิยมวิทยา เตือน อากาศหนาวเ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.016, 0.985, 0.081], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) วันนี้วันสุดท้าย กรมอุตุนิยมวิทยา เตือน อากาศหนาวเ
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: เดลต้า ทุ่มลงทุนไทย 1.3 หมื่นล้าน ผลิตอุปกรณ์ AI-ดาต้าเซนเตอ
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] ไทยโพสต์: ผู้นำคิวบาประกาศกร้าวไม่ยอมจำนนต่อการทิ้งระเบิดของสหรัฐฯ
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
-[2] ไทยโพสต์: เหนือ-ใต้ตอนบน อุ่นขึ้นเล็กน้อยแต่ยังหนาว-เย็น
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 5
+บนเพจวันนี้มีแล้ว 11/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 6
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 46/60 unchanged items
 [!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Ranked 32 distinct eligible events from 60 candidates
-  (คัดข่าวซ้ำก่อนเขียนไม่ได้ ไปตรวจก่อนโพสต์แทน: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
-  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  (หาข่าวเดียวกันจากสำนักอื่นไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
-  ฝากระบบ X หาภาพแทน: El encuentro de Cristiano y Mbappé: "Kylian ganará el Balón 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid cierra la puerta a la salida de Militão
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid fans will love the dig Cristiano Ronaldo has jus
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Arsenal dice 'no' a Vinicius en enero
-  ฝากระบบ X หาภาพแทน: Arsenal reach ‘very clear’ decision on signing Vinicius Juni
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  ฝากระบบ X หาภาพแทน: AC Milan make 'very important' bids to buy Endrick outright,
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Federico Valverde just beat natural right-backs at their own
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El peso de la renovación, otro factor clave en el rendimient
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: "Cristiano me explicó lo que significa el Real Madrid, la pr
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid are finally seeing the exact Dean Huijsen they p
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: "A Vinicius no le llega para justificar su presencia, estatu
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Duda resuelta: Diomandé es titular por delante de Vinicius p
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Otro giro en el 'caso Vinicius': "Ni el club ni el futbolist
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Nápoles agitaría el futuro de Mastantuono con una propues
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid prepara una revolución en defensa: dos nombre
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid espera la sanción al Manchester City para mov
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Confirman conjura entre los franceses para traer a Olise al 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: La Fiorentina se pronuncia sobre la situación de Franco Mast
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid are right to block Xabi Alonso's Chelsea move fo
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Nápoles, pendiente de Mastantuono
-  ฝากระบบ X หาภาพแทน: Mourinho agrees to Pitarque loan to Racing Santander until e
-  ฝากระบบ X หาภาพแทน: Real Madrid put Rodrygo and Militão contract extensions on h
-ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 6/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~19 โพสต์ → รอบนี้โพสต์ 12
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: The Reporters (HTTPSConnectionPool(host='www.thereporters.co', port=443): Read timed out. (read timeout=20))
+[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 0 (สำรอง 0)

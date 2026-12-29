@@ -1,50 +1,60 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 52/60 unchanged items
-  Group same event: El Milan aprieta por Endrick, pero Mourinho tiene clara su p + 1 alternate sources
-  Ranked 41 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): El plan navideño de Mou: diez días de paz para dos meses de  → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
-  ตัดก่อนเขียน (ซ้ำ): Fabrizio avisa al Real Madrid: la Premier League llama a la  → ⚪️ ฆาโคโบ รามอน สนใจย้ายไป พรีเมียร์ลีก แต่ เรอัล 
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid just got handed a massive Franco Mastantuono lif → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
-  ตัดก่อนเขียน (ซ้ำ): El Nápoles contacta con el Real Madrid por Mastantuono si sa → ⚪ มาดริดจ่อถกฟิออเรนติน่า ทบทวนอนาคตของมาสตันตูโอโ
-  ตัดก่อนเขียน (ซ้ำ): Vinicius, con nuevo compañero de entrenamientos y bailes → 🔥 วันหยุดไม่ใช่เรื่องของการพักผ่อนสำหรับ วินิซิอุส
-  ตัดก่อนเขียน (ซ้ำ): Mourinho shuts January exit door on Endrick over injury fear → ⚪️ ราอูล อาเซนซิโอ ออกโรงพูดถึงมหากาพย์ข่าวของ เอ็
-  คัดข่าวซ้ำออกก่อนเขียน 13 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mourinho takes sly swipe at old rival Wenger after Real Madr
-  ฝากระบบ X หาภาพแทน: Wayne Rooney stunned by what Jude Bellingham did to him
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: “We lost points because of mano negra”: José Mourinho still 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Bombazo: Antonio Nusa es el plan B del Real Madrid si no lle
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Todo lo que se sabe del fichaje de Haaland por el Real Madri
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Ibrahima Konaté opens up about Liverpool exit and reveals hi
-ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== เต่าติดเทอร์โบ ==========
 ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-Gemini waiting: 6 s
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
+[!] ดึงข่าวไม่ได้: The Athletic (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 8/60 unchanged items
+  Ranked 40 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Thibaut Courtois just gave Real Madrid fans the update they  → ⚪️ กูร์ตัวส์ ลั่นยังไม่คิดแขวนสตั๊ด และมั่นใจว่าร่
+  ตัดก่อนเขียน (ซ้ำ): AS: Rüdiger quiere seguir una temporada más en el Real Madri → ⚪️ รือดิเกอร์อยากอยู่ต่อ แต่ไม่ปิดประตูข้อเสนออื่น
+  ตัดก่อนเขียน (ซ้ำ): El Real Madrid quiere mantener a Rodrygo y Militão más allá  → ⚪️ อัปเดตจาก AS: มาดริดยังเชื่อมั่นโรดรีโก้–มิลิเต
+  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid de Mourinho alcanza unos registros goleadores
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Jude Bellingham keeps proving he is the most complete player
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold reportedly welcomes Liverpool's inter
+  ฝากระบบ X หาภาพแทน: 'He wouldn't be happy': Robbie Keane believes Haaland is mor
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid pone precio a Álvaro Carreras y rechaza tres 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rüdiger gana peso en la planificación deportiva del Real Mad
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Liverpool register interest in €50m Real Madrid star as tran
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid's Eduardo Camavinga bet is finally starting to p
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Valencia ficha en el Real Madrid
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mocholí cambia el Real Madrid por el Valencia
+  ฝากระบบ X หาภาพแทน: The calm before the storm: Mourinho's plan ahead of two merc
+  ฝากระบบ X หาภาพแทน: Real Madrid star attracting Premier League interest
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+ข่าวใหม่ 31 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 3 s
 Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3

@@ -1,94 +1,60 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 17/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 50/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  Ranked 33 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid fans will love Cristiano Ronaldo’s bold Kylian M → 🤍 เมื่อยุคของโรนัลโด้และเมสซี่กำลังจะผ่านไป หนึ่งใ
-  ตัดก่อนเขียน (ซ้ำ): Cristiano Ronaldo, sobre Mbappé: "Quiero verle ganar el Baló → 🤍 เมื่อยุคของโรนัลโด้และเมสซี่กำลังจะผ่านไป หนึ่งใ
-  ตัดก่อนเขียน (ซ้ำ): Mourinho no da su brazo a torcer con Endrick → ⚪️ ราอูล อาเซนซิโอ ออกโรงพูดถึงมหากาพย์ข่าวของ เอ็
-  ตัดก่อนเขียน (ซ้ำ): El Milan aprieta por Endrick, pero Mourinho tiene clara su p → ⚪️ ราอูล อาเซนซิโอ ออกโรงพูดถึงมหากาพย์ข่าวของ เอ็
-  ตัดก่อนเขียน (ซ้ำ): El Real Madrid quiere mantener a Rodrygo y Militão más allá  → ⚪️ อนาคตของสองดาวเตะ เรอัล มาดริด อย่าง โรดรีโก้ แ
-  ตัดก่อนเขียน (ซ้ำ): El Milan aprieta por Endrick, pero Mourinho cierra la puerta → ⚪️ ราอูล อาเซนซิโอ ออกโรงพูดถึงมหากาพย์ข่าวของ เอ็
-  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
+  AI score cache: 13/60 unchanged items
+  Ranked 40 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): AS: Rüdiger quiere seguir una temporada más en el Real Madri → ⚪️ รือดิเกอร์อยากอยู่ต่อ แต่ไม่ปิดประตูข้อเสนออื่น
+  ตัดก่อนเขียน (ซ้ำ): Oficial: El Real Madrid cede a Thiago Pitarch → 🤍 โชคดีกับเส้นทางครั้งใหม่ ติอาโก้ ปิตาร์ช!
+  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Thiago Pitarch signs for Racing Santander on loan  → 🤍 โชคดีกับเส้นทางครั้งใหม่ ติอาโก้ ปิตาร์ช!
+  ตัดก่อนเขียน (ซ้ำ): Oficial: Thiago Pitarch, cedido al Racing de Santander hasta → 🤍 โชคดีกับเส้นทางครั้งใหม่ ติอาโก้ ปิตาร์ช!
+  ตัดก่อนเขียน (ซ้ำ): Vinicius, con nuevo compañero de entrenamientos y bailes → 🔥 วันหยุดไม่ใช่เรื่องของการพักผ่อนสำหรับ วินิซิอุส
+  คัดข่าวซ้ำออกก่อนเขียน 14 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.6], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.93], 'face_bottom': 0.35, 'bottom_clear': False, 'score': 2, 'expressive_pose': False, 'season_match': True}) Mbappé es el mejor jugador y delantero del mundo y
+  ฝากระบบ X หาภาพแทน: Blatter, al Real Madrid: "Megalomanía, dinero, vanidad"
+  ฝากระบบ X หาภาพแทน: “We lost points because of mano negra”: José Mourinho still 
+  ฝากระบบ X หาภาพแทน: "He could be the one": Rooney names Real Madrid star who cou
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Arsenal estuvo tras los pasos de Chema Andrés cuando pert
+  ฝากระบบ X หาภาพแทน: El plan navideño de Mou: diez días de paz para dos meses de 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Jude Bellingham keeps proving he is the most complete player
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Bombazo: Antonio Nusa es el plan B del Real Madrid si no lle
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid just locked down their most irreplaceable player
+  ฝากระบบ X หาภาพแทน: Todo lo que se sabe del fichaje de Haaland por el Real Madri
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid's Eduardo Camavinga bet is finally starting to p
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Liverpool register interest in €50m Real Madrid star as tran
+  ฝากระบบ X หาภาพแทน: Thiago Pitarch se marcha al Racing, Militao se queda y Belli
+  ฝากระบบ X หาภาพแทน: Mourinho shuts January exit door on Endrick over injury fear
+  ฝากระบบ X หาภาพแทน: 'He wouldn't be happy': Robbie Keane believes Haaland is mor
+  ฝากระบบ X หาภาพแทน: Real Madrid star attracting Premier League interest
+  ฝากระบบ X หาภาพแทน: Real Madrid sanction Tiago Pitarch switch after Mourinho rec
+  ฝากระบบ X หาภาพแทน: One wild stat proves Jose Mourinho has transformed Real Madr
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid just got handed a massive Franco Mastantuono lif
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Arda Guler is putting up numbers nobody at Real Madrid can t
+  ฝากระบบ X หาภาพแทน: No ordinary return: Mourinho prepares surprise test for Real
+  ฝากระบบ X หาภาพแทน: Real Madrid news: Jose Mourinho faces dressing-room test as 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 18/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: ข่าวการเมือง (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%99%20OR%20%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A2%20OR%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%20OR%20%E0%B8%AA%E0%B8%AA.%20%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%20OR%20%E0%B8%8B%E0%B8%B1%E0%B8%94%20OR%20%E0%B8%AA%E0%B8%A7%E0%B8%99%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  Editorial reject cache: 2 unchanged sources skipped
-  AI score cache: 36/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  Group same event: บุกค้นบ้าน "เจ๊แหม่ม" ยึดตู้เซฟ-สมุดบัญชี ขยายผลเว็บพนันโยงก + 2 alternate sources
-  Group same event: ทวี ยันระบบไต่สวนเปิดทางศาลฎีกาเรียกหลักฐานเพิ่ม คดีฮั้วส.ว. + 1 alternate sources
-  Ranked 18 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ค้นบ้าน เจ๊แหม่ม ศรีราชา ยึดตู้เซฟ-พาสปอร์ต-เงินเรียล แกะรอย → 🚨 ตำรวจไซเบอร์นำกำลังบุกค้นบ้านพักในอำเภอศรีราชา จ
-  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.99, 0.169], 'main_face_x': [0.485, 0.665], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.965], 'face_bottom': 0.294, 'bottom_clear': True, 'score': 8}) ตำรวจไซเบอร์ ค้นบ้าน เจ๊แหม่ม ยึดตู้เซฟ เงินเขมร ส
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.052, 0.975, 0.985], 'main_face_x': [0.478, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.97], 'face_bottom': 0.493, 'bottom_clear': True, 'score': 8}) ตำรวจไซเบอร์ ค้นบ้าน เจ๊แหม่ม ยึดตู้เซฟ เงินเขมร ส
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.985, 0.147], 'main_face_x': [0.344, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.183, 0.662], 'face_bottom': 0.444, 'bottom_clear': False, 'score': 6}) ทวี ยันระบบไต่สวนเปิดทางศาลฎีกาเรียกหลักฐานเพิ่ม ค
-  ฝากระบบ X หาภาพแทน: ทวี ยันระบบไต่สวนเปิดทางศาลฎีกาเรียกหลักฐานเพิ่ม คดีฮั้วส.ว.
-  ฝากระบบ X หาภาพแทน: “ยศชนัน” เผย 3 ประเทศขานรับแก้สารพิษ เร่งสกัดมลพิษแม่น้ำฯ | 
-  ฝากระบบ X หาภาพแทน: "ไพศาล" ชี้ คดีฮั้ว สว.2 ศาล สั่นสะเทือนพรรคน้ำเงิน | เข้มข่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.16, 0.14], 'main_face_x': [0.42, 0.52], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.86], 'face_bottom': 0.42, 'bottom_clear': True, 'score': 9}) เปิดมาตรการรัฐบาลอนุทินรับปี 2570 ลดค่าครองชีพ แก้
-  ฝากระบบ X หาภาพแทน: เปิดมาตรการรัฐบาลอนุทินรับปี 2570 ลดค่าครองชีพ แก้หนี้ เติมท
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.096, 0.985, 0.183], 'main_face_x': [0.323, 0.563], 'head_cut': False, 'collage': False, 'people_x': [0.183, 0.655], 'face_bottom': 0.522, 'bottom_clear': True, 'score': 9}) ศุภจี สวนนิ่มๆ ชู ‘แต๋มแตกต่าง’ ยกนิทาน ‘กระต่ายกั
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ฝากระบบ X หาภาพแทน: ศุภจี สวนนิ่มๆ ชู ‘แต๋มแตกต่าง’ ยกนิทาน ‘กระต่ายกับเต่า’ สอน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.985, 0.083], 'main_face_x': [0.317, 0.531], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.906], 'face_bottom': 0.601, 'bottom_clear': True, 'score': 8}) หมิว จอมพลัง รับมีเส้นเงินจากคณิชา เพราะติดต่อ ‘กั
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.033, 0.975, 0.117], 'main_face_x': [0.51, 0.91], 'head_cut': False, 'collage': True, 'people_x': [0.01, 0.99], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 6}) หมิว จอมพลัง รับมีเส้นเงินจากคณิชา เพราะติดต่อ ‘กั
-  ฝากระบบ X หาภาพแทน: หมิว จอมพลัง รับมีเส้นเงินจากคณิชา เพราะติดต่อ ‘กัน’ ไม่ได้ 
-  ฝากระบบ X หาภาพแทน: ดีเอสไอค้นบ้าน จิมมี่ ที่ราชบุรี หาหลักฐานคดี มูลนิธิกันจอมพ
-  ฝากระบบ X หาภาพแทน: ดีเอสไอค้นบ้าน จิมมี่ ที่ราชบุรี หาหลักฐานคดี มูลนิธิกันจอมพ
-  ฝากระบบ X หาภาพแทน: ซุปเปอร์เอลนีโญมา ฝุ่น PM2.5 ก็แรงขึ้นได้ แล้วสองเรื่องนี้เก
-  ฝากระบบ X หาภาพแทน: อัยการจ่อเรียก โรม ศิริโชค นรเศรษฐ์ สอบคดี Shuffle | เข้มข่า
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.97, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ป.ป.ช. ชี้มูล “อดีตผู้บริหารแบงก์อิสลาม” จ้างทำประ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.043, 0.938, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.731, 0.796], 'face_bottom': 0.492, 'bottom_clear': True, 'score': 3}) ป.ป.ช. ชี้มูล “อดีตผู้บริหารแบงก์อิสลาม” จ้างทำประ
-  ฝากระบบ X หาภาพแทน: ป.ป.ช. ชี้มูล “อดีตผู้บริหารแบงก์อิสลาม” จ้างทำประตูห้องมั่น
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.963, 0.143], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ป.ป.ส. ย้ำ 1 เม็ดคือผู้ค้า ไม่กังวลนักโทษล้นคุก เต
-  ฝากระบบ X หาภาพแทน: ป.ป.ส. ย้ำ 1 เม็ดคือผู้ค้า ไม่กังวลนักโทษล้นคุก เตรียมพร้อม 
-  ฝากระบบ X หาภาพแทน: ระทึก!กลางทะเลอันดามัน! คลื่นซัดเรือสปีดโบตแตก 23 ชีวิตลอยคอ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.99, 0.15], 'main_face_x': [0.55, 0.85], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.95], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 7}) แม่กันจอมพลัง แจงแล้วเงินหมุนเวียน 7 ล้าน มาจากไหน
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.033, 0.99, 0.169], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.324, 0.99], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) แม่กันจอมพลัง แจงแล้วเงินหมุนเวียน 7 ล้าน มาจากไหน
-  ฝากระบบ X หาภาพแทน: แม่กันจอมพลัง แจงแล้วเงินหมุนเวียน 7 ล้าน มาจากไหน ยันไม่ใช่
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.995, 0.098], 'main_face_x': [0.582, 0.665], 'head_cut': False, 'collage': True, 'people_x': [0.068, 0.916], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) 23 ชีวิต ระทึกกลางทะเลกระบี่ สปีดโบ๊ตโดนคลื่นซัด เ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 4}) 23 ชีวิต ระทึกกลางทะเลกระบี่ สปีดโบ๊ตโดนคลื่นซัด เ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 43, 0.985, 139], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.93], 'face_bottom': 0.9, 'bottom_clear': True, 'score': 6}) 23 ชีวิต ระทึกกลางทะเลกระบี่ สปีดโบ๊ตโดนคลื่นซัด เ
-  ฝากระบบ X หาภาพแทน: 23 ชีวิต ระทึกกลางทะเลกระบี่ สปีดโบ๊ตโดนคลื่นซัด เรือแตกจมดิ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.038, 0.054, 0.155, 0.117], 'main_face_x': [0.354, 0.655], 'head_cut': False, 'collage': False, 'people_x': [0.076, 0.781], 'face_bottom': 0.771, 'bottom_clear': True, 'score': 9}) ศุภจีขอใช้ผลงานตอบฉายา ‘แต๋มต้วมเตี้ยม’ ย้ำบริหารป
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.994, 0.169], 'main_face_x': [0.404, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.312, 0.669], 'face_bottom': 0.443, 'bottom_clear': False, 'score': 6}) ศุภจีขอใช้ผลงานตอบฉายา ‘แต๋มต้วมเตี้ยม’ ย้ำบริหารป
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.994, 0.169], 'main_face_x': [0.404, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.312, 0.669], 'face_bottom': 0.443, 'bottom_clear': False, 'score': 6}) ศุภจีขอใช้ผลงานตอบฉายา ‘แต๋มต้วมเตี้ยม’ ย้ำบริหารป
-  ฝากระบบ X หาภาพแทน: ศุภจีขอใช้ผลงานตอบฉายา ‘แต๋มต้วมเตี้ยม’ ย้ำบริหารประเทศต้องม
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 25 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=4, gemini-3.5-flash-lite 503=3, gemini-flash-latest network=1, gemini-flash-lite-latest 200=12, gemini-flash-lite-latest 503=2
+  ฝากระบบ X หาภาพแทน: Haaland adelanta a Olise en la lista de prioridades del Real
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Nápoles contacta con el Real Madrid por Mastantuono si sa
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Liverpool, Chelsea y Aston Villa siguen a Trent, que vería c
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El PSG presentará mañana su primera oferta formal por Yildiz
+  ฝากระบบ X หาภาพแทน: Would Real Madrid have to sell Vinicius or Mbappe to sign Ha
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3

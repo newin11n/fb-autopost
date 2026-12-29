@@ -1,118 +1,130 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 10/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 8/60 unchanged items
-  Group same event: นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ชี้ปัญหามีมา 20 กว่าปี แก้ไม่ + 1 alternate sources
-  Group same event: สรรเพชญ คุมเข้มความปลอดภัยทางน้ำ รับปีใหม่ กำชับตรวจเรือ ท่า + 1 alternate sources
-  Ranked 29 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ครม. เคาะแผน 6.5 พันล้านบาท ฟื้นฟูป่าต้นน้ำ 17 จังหวัดเหนือ  → 🏔️ ครม. เคาะงบ 6,528.30 ล้านบาท ดันแผนฟื้นฟูป่าต้น
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.985, 0.147], 'main_face_x': [0.344, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.183, 0.662], 'face_bottom': 0.444, 'bottom_clear': False, 'score': 6}) ทวี ยันระบบไต่สวนเปิดทางศาลฎีกาเรียกหลักฐานเพิ่ม ค
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
-  ฝากระบบ X หาภาพแทน: ทวี ยันระบบไต่สวนเปิดทางศาลฎีกาเรียกหลักฐานเพิ่ม คดีฮั้วส.ว.
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.87, 0.02, 0.98, 0.09], 'main_face_x': [0.38, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.84], 'face_bottom': 0.61, 'bottom_clear': True, 'score': 9}) ทวี สอดส่อง ชี้คดีฮั้วสว. บตาปม ‘ร้องสอด’ ดึงสำนวน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.016, 0.985, 0.103], 'main_face_x': [0.347, 0.609], 'head_cut': False, 'collage': False, 'people_x': [0.102, 0.865], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 8}) ทวี สอดส่อง ชี้คดีฮั้วสว. บตาปม ‘ร้องสอด’ ดึงสำนวน
-  ฝากระบบ X หาภาพแทน: ทวี สอดส่อง ชี้คดีฮั้วสว. บตาปม ‘ร้องสอด’ ดึงสำนวน 229 ราย จ
-  ฝากระบบ X หาภาพแทน: กลุ่มสวัสดีคนไทย ชี้ศาลฎีการับฟ้องฮั้ว สว. กฎแห่งกรรมเริ่มทำ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 0.05, 0.995, 0.994], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.985], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับต
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับต
-  ฝากระบบ X หาภาพแทน: สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับตาหลังปีใหม
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [2, 889, 357, 959], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.9, 'bottom_clear': False, 'score': 7}) 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คื
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 6}) 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คื
-  ฝากระบบ X หาภาพแทน: 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คือใคร ร้องเ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.041, 0.963, 0.165], 'main_face_x': [0.413, 0.597], 'head_cut': False, 'collage': False, 'people_x': [0.264, 0.763], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) “ยศชนัน” เผยสัญญาณดี หลังหรือ จีน และ เมียนมา แก้ป
-  ฝากระบบ X หาภาพแทน: “ยศชนัน” เผยสัญญาณดี หลังหรือ จีน และ เมียนมา แก้ปัญหาสารพิษ
-  ฝากระบบ X หาภาพแทน: “ศิริโชค” เปิดศึกแฉระบอบ น. EP.1! ปูดเงินทอนถนน 29 ล้าน โยง 
-  ฝากระบบ X หาภาพแทน: “โรม” เผย ม.ค.- ก.พ.2570 โรยเกลือ 14-15 เรื่อง ชี้สัญญาณแรงค
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [874, 58, 980, 114], 'main_face_x': [387, 627], 'head_cut': False, 'collage': False, 'people_x': [280, 645], 'face_bottom': 0.472, 'bottom_clear': True, 'score': 8}) ‘ธิษะณา’ แฉ ‘โรม’ ห้าม สส. เคลื่อนไหวปมปาเลสไตน์ เ
-  ฝากระบบ X หาภาพแทน: ‘ธิษะณา’ แฉ ‘โรม’ ห้าม สส. เคลื่อนไหวปมปาเลสไตน์ เหน็บ ปชน. 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 38, 0.963, 163], 'main_face_x': [0.413, 0.714], 'head_cut': False, 'collage': False, 'people_x': [0.046, 0.999], 'face_bottom': 0.449, 'bottom_clear': False, 'score': 6}) นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ชี้ปัญหามีมา 20 กว่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.98, 0.09], 'main_face_x': [0.37, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.96], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ลุยเจรจามาเลเซีย ชี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.015, 0.985, 0.104], 'main_face_x': [0.37, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ชี้ปัญหามีมา 20 กว่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.015, 0.985, 0.104], 'main_face_x': [0.37, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ชี้ปัญหามีมา 20 กว่
-  ฝากระบบ X หาภาพแทน: นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ชี้ปัญหามีมา 20 กว่าปี แก้ไม่
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.24, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': True, 'score': 8}) ‘วันนอร์’ เผยคุยสันติสุขชายแดนใต้ราบรื่น คาด ก.พ.7
-  ฝากระบบ X หาภาพแทน: ‘วันนอร์’ เผยคุยสันติสุขชายแดนใต้ราบรื่น คาด ก.พ.70 ได้ข้อยุ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.05, 0.17, 0.14], 'main_face_x': [0.58, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.12, 1.0], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ยันการเมืองมาเลเซีย
-  ฝากระบบ X หาภาพแทน: นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ยันการเมืองมาเลเซียไม่สะดุดเจ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ไทยโพสต์: หารือ 3 ประเทศแก้ปัญหาสารพิษข้ามพรมแดนคืบ ‘ยศชนัน’เตรียมบินไปสหรัฐฯ ม.ค. ผลักดันเหมืองถูกกฎหมาย เป็นวาระระดับโลก
-  ถอดชื่อไทยใหม่ 4 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 13/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~33 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 11/60 unchanged items
+  AI score cache: 44/60 unchanged items
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  Ranked 32 distinct eligible events from 60 candidates
+  Group same event: Real Madrid or Barcelona? Premier League icon explains which + 1 alternate sources
+  Ranked 30 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid just locked down their most irreplaceable player → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
+  ตัดก่อนเขียน (ซ้ำ): Desvelan los detalles de la renovación de Bellingham con el  → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
+  ตัดก่อนเขียน (ซ้ำ): One wild stat proves Jose Mourinho has transformed Real Madr → 🔥 มูรินโญ่ จัดการปัญหาแนวรับได้อย่างยอดเยี่ยมด้วยก
+  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Thiago Pitarch signs for Racing Santander on loan  → วินิซิอุส: ราชันเคยขาดไม่ได้ วันนี้ขาดแล้วไม่ตาย? 
-  ตัดก่อนเขียน (ซ้ำ): Thiago Pitarch leaves Real Madrid for Racing Santander: Tran → วินิซิอุส: ราชันเคยขาดไม่ได้ วันนี้ขาดแล้วไม่ตาย? 
-  ตัดก่อนเขียน (ซ้ำ): Kylian Mbappe and Arda Guler win two trophies each at Globe  → 🏆 สรุปรางวัล Globe Soccer Awards 2026 | เอ็มบัปเป้
-  ตัดก่อนเขียน (ซ้ำ): Mbappé, trofeo a mejor jugador del año en los Globe Soccer → 🏆 สรุปรางวัล Globe Soccer Awards 2026 | เอ็มบัปเป้
-  ตัดก่อนเขียน (ซ้ำ): Cristiano Ronaldo and Mbappé's meeting: "With Kylian's curre → 😂 โรนัลโด้แซวเอ็มบัปเป้ ถ้ามีความเร็วแบบนาย ผมคงเล
-  ตัดก่อนเขียน (ซ้ำ): Mbappé, Carlos Espí y Güler, premiados por LaLiga → 🏆 สรุปรางวัล LALIGA Awards 2025/26 ครบ 7 สาขา ในงา
-  ตัดก่อนเขียน (ซ้ำ): ลิเวอร์พูล-เชลซี สนคว้า การ์เรราส แบ็กซ้ายมาดริด → ⚪️ มูรินโญ่ คิดถูกแล้วที่ไม่ปล่อย การ์เรรัส ให้ โร
-  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 4 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Oficial: El Real Madrid cede a Thiago Pitarch
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Cristiano Ronaldo, sobre Mbappé: "Quiero verle ganar el Baló
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mbappé arrasa en los Globe Soccer Awards: mejor jugador y me
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.6], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.93], 'face_bottom': 0.35, 'bottom_clear': False, 'score': 2, 'expressive_pose': False, 'season_match': True}) Mbappé es el mejor jugador y delantero del mundo y
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mbappé es el mejor jugador y delantero del mundo y Cristiano
+  ฝากระบบ X หาภาพแทน: "A dream deal!": Rooney picks Real Madrid star to lead Manch
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Kylian Mbappe: The ridiculous scoring records set by the Rea
+  ฝากระบบ X หาภาพแทน: Real Madrid or Barcelona? Premier League icon explains which
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Alan Shearer 2027 Predictions: Arsenal will retain title, Re
-  ฝากระบบ X หาภาพแทน: Wayne Rooney drops surprise Jude Bellingham prediction
+  ฝากระบบ X หาภาพแทน: Rodrygo ilusiona a Mourinho: el Real Madrid espera su mejor 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid just locked down their most irreplaceable player
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Desvelan los detalles de la renovación de Bellingham con el 
+  ฝากระบบ X หาภาพแทน: Mourinho cambia de idea y repetirá la 'fórmula Valverde' en 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Milan aprieta por Endrick, pero Mourinho cierra la puerta
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El cuarto intento de Militao
+  ฝากระบบ X หาภาพแทน: Michael Olise, la gran obsesión del Real Madrid para 2027
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid prepara una revolución en defensa: dos nombre
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid espera la sanción al Manchester City para mov
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Federico Valverde just beat natural right-backs at their own
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid cierra la puerta a la salida de Militão
-  ฝากระบบ X หาภาพแทน: Mourinho’s Trent plan could reshape Real Madrid midfield
-  ฝากระบบ X หาภาพแทน: ลิเวอร์พูล-เชลซี สนใจ การ์เรราส แบ็กซ้าย เรอัล มาดริด
-  ฝากระบบ X หาภาพแทน: Mourinho faces packed January calendar as Real Madrid prepar
-ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 49 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=17, gemini-3.5-flash-lite 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 503=1
+  ฝากระบบ X หาภาพแทน: El madridista Pavlin marca el gol del torneo: calcó el gol d
+  ฝากระบบ X หาภาพแทน: Haaland to Barcelona? Mbappe changes the destination of the 
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 10/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 28/60 unchanged items
+  Group same event: ทวี ยันระบบไต่สวนเปิดทางศาลฎีกาเรียกหลักฐานเพิ่ม คดีฮั้วส.ว. + 2 alternate sources
+  Group same event: นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ชี้ปัญหามีมา 20 กว่าปี แก้ไม่ + 1 alternate sources
+  Group same event: นายกฯ จ่อลงพื้นที่ชายแดนใต้หลังปีใหม่ ยันการเมืองมาเลเซียไม่ + 2 alternate sources
+  Ranked 28 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): ครม.เห็นชอบ แผนฟื้นป่าต้นน้ำ-ระบบเตือนภัย วงเงิน 6,528 ล้าน  → 🏔️ ครม. เคาะงบ 6,528.30 ล้านบาท ดันแผนฟื้นฟูป่าต้น
+  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.985, 0.147], 'main_face_x': [0.344, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.183, 0.662], 'face_bottom': 0.444, 'bottom_clear': False, 'score': 6}) ทวี ยันระบบไต่สวนเปิดทางศาลฎีกาเรียกหลักฐานเพิ่ม ค
+  ใช้ภาพจากข่าวเดียวกันของ เดลินิวส์ แทน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.87, 0.02, 0.98, 0.09], 'main_face_x': [0.38, 0.66], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.84], 'face_bottom': 0.61, 'bottom_clear': True, 'score': 9}) ทวี สอดส่อง ชี้คดีฮั้วสว. บตาปม ‘ร้องสอด’ ดึงสำนวน
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.98, 0.1], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.73, 0.79], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 3}) ทวี สอดส่อง ชี้คดีฮั้วสว. บตาปม ‘ร้องสอด’ ดึงสำนวน
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 11 ข่าว
+  ใช้ภาพจากข่าวเดียวกันของ เดลินิวส์
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.16, 0.14], 'main_face_x': [0.42, 0.52], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.86], 'face_bottom': 0.42, 'bottom_clear': True, 'score': 9}) เปิดมาตรการรัฐบาลอนุทินรับปี 2570 ลดค่าครองชีพ แก้
+  ฝากระบบ X หาภาพแทน: เปิดมาตรการรัฐบาลอนุทินรับปี 2570 ลดค่าครองชีพ แก้หนี้ เติมท
+  ฝากระบบ X หาภาพแทน: ปตท. ลดราคาน้ำมัน 1 บาทต่อลิตร 5 วัน รับปีใหม่ 2570
+  ฝากระบบ X หาภาพแทน: OR ลดราคาน้ำมัน 1 บาทต่อลิตร รับปีใหม่ 2570 เริ่ม 30 ธ.ค. 69
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [2, 889, 357, 959], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.9, 'bottom_clear': False, 'score': 7}) 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คื
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 6}) 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คื
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.041, 0.963, 0.165], 'main_face_x': [0.413, 0.597], 'head_cut': False, 'collage': False, 'people_x': [0.264, 0.763], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) “ยศชนัน” เผยสัญญาณดี หลังหรือ จีน และ เมียนมา แก้ป
+  ฝากระบบ X หาภาพแทน: สำนักข่าวไอเอ็นเอ็น : innnews. . "คะแนนนายกฯ เป็นความลับ" รม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [874, 58, 980, 114], 'main_face_x': [387, 627], 'head_cut': False, 'collage': False, 'people_x': [280, 645], 'face_bottom': 0.472, 'bottom_clear': True, 'score': 8}) ‘ธิษะณา’ แฉ ‘โรม’ ห้าม สส. เคลื่อนไหวปมปาเลสไตน์ เ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 38, 0.963, 163], 'main_face_x': [0.413, 0.714], 'head_cut': False, 'collage': False, 'people_x': [0.046, 0.999], 'face_bottom': 0.449, 'bottom_clear': False, 'score': 6}) นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ชี้ปัญหามีมา 20 กว่
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.98, 0.09], 'main_face_x': [0.37, 0.73], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.96], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ลุยเจรจามาเลเซีย ชี
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.718, 0.119, 0.912, 0.169], 'main_face_x': [0.467, 0.627], 'head_cut': False, 'collage': False, 'people_x': [0.013, 1.0], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ชี้ปัญหามีมา 20 กว่
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.718, 0.119, 0.912, 0.169], 'main_face_x': [0.467, 0.627], 'head_cut': False, 'collage': False, 'people_x': [0.013, 1.0], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ชี้ปัญหามีมา 20 กว่
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.05, 0.17, 0.14], 'main_face_x': [0.58, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.12, 1.0], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ยันการเมืองมาเลเซีย
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.985, 0.143], 'main_face_x': [0.46, 0.81], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.52, 'bottom_clear': False, 'score': 8}) นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ยันการเมืองมาเลเซีย
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ มติชน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.963, 0.116], 'main_face_x': [0.468, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.985], 'face_bottom': 0.548, 'bottom_clear': False, 'score': 6}) ‘อนุทิน’ จ่อลงชายแดนใต้ ยันการเมืองมาเลย์ไม่กระทบเ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 0.05, 0.995, 0.994], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.038, 0.985], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับต
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.015, 0.985, 0.069], 'main_face_x': [0.378, 0.655], 'head_cut': False, 'collage': False, 'people_x': [0.183, 0.849], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 9}) สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับต
+  ใช้ภาพจากข่าวเดียวกันของ เดลินิวส์
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 6 | รอบนี้จะโพสต์ 5 (สำรอง 1)
+
+[1] เดลินิวส์: ‘ทวี’ ชี้ คดีฮั้ว สว. จับตาปมร้องสอด ดึงสำนวน 229 ราย จี้ เปิดหีบบัตรพิสูจน์
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (duplicate)
+
+[2] ข่าวสด: ทวี สอดส่อง ชี้คดีฮั้วสว. บตาปม ‘ร้องสอด’ ดึงสำนวน 229 ราย จี้เปิดหีบบัตรพิสูจน์
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (duplicate)
+
+[3] THE STANDARD: นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ยันการเมืองมาเลเซียไม่สะดุดเจรจาสันติสุข ‘วันนอร์’ เห็นทางสว่าง คาดกุมภาพันธ์ 2570 ได้ข้อยุติบางส่วน
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1899397674814098
+  ✓ โพสต์แล้ว id=533904023765526_1037441039434334
+
+[4] มติชน: ‘อนุทิน’ จ่อลงชายแดนใต้ ยันการเมืองมาเลย์ไม่กระทบเจรจาสันติสุข ‘วันนอร์’ คาด ก.พ. 70 ได้ข้อยุติบางส่วน
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (duplicate)
+
+[5] ข่าวสด: สว.-กกต. ลุ้นระทึก! ม.ค.-ก.พ.70 ศาลนัดชี้ชะตา จับตาหลังปีใหม่ ปมร้องสอด 229 คนคดีฮั้ว
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ตั้งเวลาโพสต์ 19:39
+  ✓ ลงสตอรี่แล้ว id=1169075946024510
+  ✓ โพสต์แล้ว id=1037441862767585
+
+[6] ข่าวสด: รัฐทุ่ม 5.8 พันล้าน อุ้มค่าโดยสารรถไฟฟ้าร่วม ลดภาระเดินทางประชาชน
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตั้งเวลาโพสต์ 19:43
+  ✓ ลงสตอรี่แล้ว id=2589732731523110
+  ✓ โพสต์แล้ว id=1037443049434133
+Gemini waiting: 274 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=37, gemini-3.5-flash-lite 503=7, gemini-flash-latest 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 503=1

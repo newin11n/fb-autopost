@@ -1,60 +1,36 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~3 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 13/60 unchanged items
-  Ranked 40 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): AS: Rüdiger quiere seguir una temporada más en el Real Madri → ⚪️ รือดิเกอร์อยากอยู่ต่อ แต่ไม่ปิดประตูข้อเสนออื่น
-  ตัดก่อนเขียน (ซ้ำ): Oficial: El Real Madrid cede a Thiago Pitarch → 🤍 โชคดีกับเส้นทางครั้งใหม่ ติอาโก้ ปิตาร์ช!
-  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Thiago Pitarch signs for Racing Santander on loan  → 🤍 โชคดีกับเส้นทางครั้งใหม่ ติอาโก้ ปิตาร์ช!
-  ตัดก่อนเขียน (ซ้ำ): Oficial: Thiago Pitarch, cedido al Racing de Santander hasta → 🤍 โชคดีกับเส้นทางครั้งใหม่ ติอาโก้ ปิตาร์ช!
-  ตัดก่อนเขียน (ซ้ำ): Vinicius, con nuevo compañero de entrenamientos y bailes → 🔥 วันหยุดไม่ใช่เรื่องของการพักผ่อนสำหรับ วินิซิอุส
+  AI score cache: 48/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+  Ranked 30 distinct eligible events from 60 candidates
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดก่อนเขียน (ซ้ำ): Thibaut Courtois just gave Real Madrid fans the update they  → ⚪️ กูร์ตัวส์ ลั่นยังไม่คิดแขวนสตั๊ด และมั่นใจว่าร่
+  ตัดก่อนเขียน (ซ้ำ): Thiago Pitarch se marcha al Racing, Militao se queda y Belli → 🤍 โชคดีกับเส้นทางครั้งใหม่ ติอาโก้ ปิตาร์ช!
+  ตัดก่อนเขียน (ซ้ำ): El Real Madrid rechaza la cesión de Militão al Manchester Un → ⚪️ รายงานจาก AS ระบุว่า แมนเชสเตอร์ ยูไนเต็ด ได้สอ
   คัดข่าวซ้ำออกก่อนเขียน 14 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: Blatter, al Real Madrid: "Megalomanía, dinero, vanidad"
-  ฝากระบบ X หาภาพแทน: “We lost points because of mano negra”: José Mourinho still 
-  ฝากระบบ X หาภาพแทน: "He could be the one": Rooney names Real Madrid star who cou
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El plan navideño de Mou: diez días de paz para dos meses de 
+  ฝากระบบ X หาภาพแทน: El Arsenal estuvo tras los pasos de Chema Andrés cuando pert
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Jude Bellingham keeps proving he is the most complete player
+  ฝากระบบ X หาภาพแทน: Mourinho faces fresh test over Endrick as Real Madrid weigh 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Liverpool register interest in €50m Real Madrid star as tran
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Bombazo: Antonio Nusa es el plan B del Real Madrid si no lle
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Todo lo que se sabe del fichaje de Haaland por el Real Madri
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid's Eduardo Camavinga bet is finally starting to p
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Thiago Pitarch se marcha al Racing, Militao se queda y Belli
-  ฝากระบบ X หาภาพแทน: Mourinho shuts January exit door on Endrick over injury fear
-  ฝากระบบ X หาภาพแทน: 'He wouldn't be happy': Robbie Keane believes Haaland is mor
-  ฝากระบบ X หาภาพแทน: Real Madrid star attracting Premier League interest
-  ฝากระบบ X หาภาพแทน: Real Madrid sanction Tiago Pitarch switch after Mourinho rec
-  ฝากระบบ X หาภาพแทน: One wild stat proves Jose Mourinho has transformed Real Madr
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid just got handed a massive Franco Mastantuono lif
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Arda Guler is putting up numbers nobody at Real Madrid can t
-  ฝากระบบ X หาภาพแทน: No ordinary return: Mourinho prepares surprise test for Real
-  ฝากระบบ X หาภาพแทน: Real Madrid news: Jose Mourinho faces dressing-room test as 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Haaland adelanta a Olise en la lista de prioridades del Real
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Nápoles contacta con el Real Madrid por Mastantuono si sa
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Liverpool, Chelsea y Aston Villa siguen a Trent, que vería c
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El PSG presentará mañana su primera oferta formal por Yildiz
-  ฝากระบบ X หาภาพแทน: Would Real Madrid have to sell Vinicius or Mbappe to sign Ha
-ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+Gemini waiting: 3 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=1, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=2

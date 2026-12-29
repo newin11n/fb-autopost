@@ -1,103 +1,114 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 15/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Ranked 32 distinct eligible events from 60 candidates
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  (คัดข่าวซ้ำก่อนเขียนไม่ได้ ไปตรวจก่อนโพสต์แทน: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generative)
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid fans will love Cristiano Ronaldo’s bold Kylian M
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Thibaut Courtois just gave Real Madrid fans the update they 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.34, 0.6], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.93], 'face_bottom': 0.35, 'bottom_clear': False, 'score': 2, 'expressive_pose': False, 'season_match': True}) Mbappé es el mejor jugador y delantero del mundo y
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Kylian Mbappe and Arda Guler win two trophies each at Globe 
+  ฝากระบบ X หาภาพแทน: "He could be the one": Rooney names Real Madrid star who cou
+  ฝากระบบ X หาภาพแทน: Rooney sees Bellingham as the driving force behind Mancheste
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Arda Guler is putting up numbers nobody at Real Madrid can t
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: One wild stat proves Jose Mourinho has transformed Real Madr
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid's Eduardo Camavinga bet is finally starting to p
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid rechaza la cesión de Militão al Manchester Un
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: No ordinary return: Mourinho prepares surprise test for Real
+  ฝากระบบ X หาภาพแทน: Mbappe and Mourinho’s secret Champions League pact at Real M
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: AS: Rüdiger quiere seguir una temporada más en el Real Madri
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid quiere mantener a Rodrygo y Militão más allá 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Liverpool, Chelsea y Aston Villa siguen a Trent, que vería c
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Milan aprieta por Endrick, pero Mourinho cierra la puerta
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: "Ese es el problema que tiene ahora Vinicius"
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mourinho faces fresh test over Endrick as Real Madrid weigh 
+  ฝากระบบ X หาภาพแทน: Real Madrid news: Jose Mourinho faces dressing-room test as 
+  ฝากระบบ X หาภาพแทน: This Premier League legend sees Haaland joining Barcelona ra
+  ฝากระบบ X หาภาพแทน: Transfer Rumours: Real Madrid suffer Haaland blow as Barcelo
+  ฝากระบบ X หาภาพแทน: Haaland to Barcelona? Mbappe changes the destination of the 
+  ฝากระบบ X หาภาพแทน: Endrick noise, lost points in La Liga: is Jose Mourinho's pe
+  ฝากระบบ X หาภาพแทน: Mourinho’s Trent plan could reshape Real Madrid midfield
+ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 13/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 16/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Editorial reject cache: 3 unchanged sources skipped
-  AI score cache: 31/60 unchanged items
+[!] ดึงข่าวไม่ได้: เนชั่นทีวี (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  Editorial reject cache: 4 unchanged sources skipped
+  AI score cache: 13/60 unchanged items
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  Ranked 23 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ปตท. ลดราคาน้ำมัน 1 บาทต่อลิตร 5 วัน รับปีใหม่ 2570 → ปตท. ลดน้ำมันลิตรละบาท รับปีใหม่ 5 วัน
-  ตัดก่อนเขียน (ซ้ำ): OR ลดราคาน้ำมัน 1 บาทต่อลิตร รับปีใหม่ 2570 เริ่ม 30 ธ.ค. 69 → ปตท. ลดน้ำมันลิตรละบาท รับปีใหม่ 5 วัน
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ลุยเจรจามาเลเซีย ชี้ปัญหาสุม  → 🇹🇭 นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ยันการเมืองมาเลเ
-  ตัดก่อนเขียน (ซ้ำ): ครม. ไฟเขียวงบกลาง 5,805 ล้านบาท อุดหนุนค่าโดยสารร่วมรถไฟฟ้า → 🚆 ครม. เคาะงบ 5,805.3788 ล้านบาท อุ้มค่าโดยสารรถไฟ
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ จ่อลงพื้นที่ชายแดนใต้หลังปีใหม่ ยันการเมืองมาเลเซียไม่ → 🇹🇭 นายกฯ จ่อลงชายแดนใต้หลังปีใหม่ ยันการเมืองมาเลเ
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
+  Group same event: ‘ทวี’ ชี้ คดีฮั้ว สว. จับตาปมร้องสอด ดึงสำนวน 229 ราย จี้ เป + 1 alternate sources
+  Ranked 16 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): เปิดครบ 25 รายชื่อ สว. ถูกสั่งหยุดทำหน้าที่ หลังศาลรับคดีฮั้ → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  ตัดก่อนเขียน (ซ้ำ): ครม.เห็นชอบ แผนฟื้นป่าต้นน้ำ-ระบบเตือนภัย วงเงิน 6,528 ล้าน  → 🏔️ ครม. เคาะงบ 6,528.30 ล้านบาท ดันแผนฟื้นฟูป่าต้น
+  ตัดก่อนเขียน (ซ้ำ): ‘สรรเพชญ‘ คุมเข้มความปลอดภัยทางน้ำปีใหม่ สั่งตรวจเรือ-ท่าเที → 🚢 สรรเพชญ สั่งคุมเข้มความปลอดภัยทางน้ำรับปีใหม่ 25
+  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ฝากระบบ X หาภาพแทน: คดีฮั้ว สว.อาจไม่จบแค่ 77 คน เมื่อมีผู้ร้องสอดดึงสำนวน 229 ค
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.16, 0.14], 'main_face_x': [0.42, 0.52], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.86], 'face_bottom': 0.42, 'bottom_clear': True, 'score': 9}) เปิดมาตรการรัฐบาลอนุทินรับปี 2570 ลดค่าครองชีพ แก้
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 5 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.985, 0.147], 'main_face_x': [0.344, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.183, 0.662], 'face_bottom': 0.444, 'bottom_clear': False, 'score': 6}) ทวี ยันระบบไต่สวนเปิดทางศาลฎีกาเรียกหลักฐานเพิ่ม ค
-  ใช้ภาพจากข่าวเดียวกันของ เดลินิวส์
-  ฝากระบบ X หาภาพแทน: ดีเอสไอค้นบ้าน จิมมี่ ที่ราชบุรี หาหลักฐานคดี มูลนิธิกันจอมพ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [2, 889, 357, 959], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.9, 'bottom_clear': False, 'score': 7}) 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คื
   ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 6}) 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คื
-  ฝากระบบ X หาภาพแทน: DSI บุกค้นบ้าน “จิมมี่” ในราชบุรี ขยายผลคดีมูลนิธิกันจอมพลัง
-  ฝากระบบ X หาภาพแทน: ตอบโจทย์ - เปิดแผน "ร้องสอด" ล้มกระดานฮั้ว สว.
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [874, 58, 980, 114], 'main_face_x': [387, 627], 'head_cut': False, 'collage': False, 'people_x': [280, 645], 'face_bottom': 0.472, 'bottom_clear': True, 'score': 8}) ‘ธิษะณา’ แฉ ‘โรม’ ห้าม สส. เคลื่อนไหวปมปาเลสไตน์ เ
-  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thereporters.co', port=443): Read timed out. (read)
-  ฝากระบบ X หาภาพแทน: ‘อัยการ-ไซเบอร์’ ลุยสอบคดี Shuffle เต็มรูปแบบ ไล่เส้นเงิน-คร
-  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thereporters.co', port=443): Read timed out. (read)
-  ฝากระบบ X หาภาพแทน: เลขาฯ กฤษฎีกา เผย จัดทำความเห็นร่างแก้ไข พ.ร.บ. 4 ฉบับ ภาษีบ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.73, 0.985, 0.134], 'main_face_x': [0.347, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.191, 0.669], 'face_bottom': 0.472, 'bottom_clear': False, 'score': 6}) 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คื
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.73, 0.985, 0.134], 'main_face_x': [0.347, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.191, 0.669], 'face_bottom': 0.472, 'bottom_clear': False, 'score': 6}) 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คื
+  ฝากระบบ X หาภาพแทน: 2 สว. ผู้ยื่นคำร้องต่อศาลฎีกา "คดีโกงเลือก สว." คือใคร ร้องเ
+  ฝากระบบ X หาภาพแทน: อัยการจ่อเรียก โรม ศิริโชค นรเศรษฐ์ สอบคดี Shuffle | เข้มข่า
+  ฝากระบบ X หาภาพแทน: ‘ทวี’ ชี้ คดีฮั้ว สว. จับตาปมร้องสอด ดึงสำนวน 229 ราย จี้ เป
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.963, 0.143], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ป.ป.ส. ย้ำ 1 เม็ดคือผู้ค้า ไม่กังวลนักโทษล้นคุก เต
+  ฝากระบบ X หาภาพแทน: ป.ป.ส. ย้ำ 1 เม็ดคือผู้ค้า ไม่กังวลนักโทษล้นคุก เตรียมพร้อม 
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.97, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ป.ป.ช. ชี้มูล “อดีตผู้บริหารแบงก์อิสลาม” จ้างทำประ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.88, 0.02, 0.98, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) ป.ป.ช. ชี้มูล “อดีตผู้บริหารแบงก์อิสลาม” จ้างทำประ
-  ฝากระบบ X หาภาพแทน: ป.ป.ช. ชี้มูล “อดีตผู้บริหารแบงก์อิสลาม” จ้างทำประตูห้องมั่น
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.041, 0.984, 0.115], 'main_face_x': [0.158, 0.323], 'head_cut': False, 'collage': True, 'people_x': [0.076, 1.0], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 7}) สรรเพชญ คุมเข้มความปลอดภัยทางน้ำ รับปีใหม่ กำชับตร
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.033, 0.99, 0.99], 'main_face_x': [0.395, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.161, 0.725], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) “รองนายกฯ ทรงศักดิ์” เห็นชอบ เดินหน้าประเมิน พ.ร.บ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [846, 42, 991, 143], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) ดีเดย์วันแรก 30 ธ.ค. ต่อใบขับขี่ออนไลน์ รอรับที่บ้
-  ใช้ภาพจากข่าวเดียวกันของ เดลินิวส์
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 70, 0.992, 977], 'main_face_x': [0.12, 0.54], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.81], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 9}) ไอซ์ ซัดกลับ สกร.บุรีรัมย์ ไม่บังคับ แต่ไม่ร่วมมีผ
-  ฝากระบบ X หาภาพแทน: ไอซ์ ซัดกลับ สกร.บุรีรัมย์ ไม่บังคับ แต่ไม่ร่วมมีผลเลื่อนขั้
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 5 (สำรอง 1)
-
-[1] มติชน: ทวี ยันระบบไต่สวนเปิดทางศาลฎีกาเรียกหลักฐานเพิ่ม คดีฮั้วส.ว. จับตาปม ร้องสอด ดึงสำนวน 229 ราย
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.86, 0.04, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [[0.08, 0.24], [0.42, 0.61], [0.77, 0.95]], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 3}) ป.ป.ช. ชี้มูล “อดีตผู้บริหารแบงก์อิสลาม” จ้างทำประ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [874, 58, 980, 114], 'main_face_x': [387, 627], 'head_cut': False, 'collage': False, 'people_x': [280, 645], 'face_bottom': 0.472, 'bottom_clear': True, 'score': 8}) ‘ธิษะณา’ แฉ ‘โรม’ ห้าม สส. เคลื่อนไหวปมปาเลสไตน์ เ
+  ฝากระบบ X หาภาพแทน: ‘ธิษะณา’ แฉ ‘โรม’ ห้าม สส. เคลื่อนไหวปมปาเลสไตน์ เหน็บ ปชน. 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.038, 0.054, 0.155, 0.117], 'main_face_x': [0.354, 0.655], 'head_cut': False, 'collage': False, 'people_x': [0.076, 0.781], 'face_bottom': 0.771, 'bottom_clear': True, 'score': 9}) ศุภจีขอใช้ผลงานตอบฉายา ‘แต๋มต้วมเตี้ยม’ ย้ำบริหารป
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.994, 0.169], 'main_face_x': [0.404, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.312, 0.669], 'face_bottom': 0.443, 'bottom_clear': False, 'score': 6}) ศุภจีขอใช้ผลงานตอบฉายา ‘แต๋มต้วมเตี้ยม’ ย้ำบริหารป
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.994, 0.169], 'main_face_x': [0.404, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.312, 0.669], 'face_bottom': 0.443, 'bottom_clear': False, 'score': 6}) ศุภจีขอใช้ผลงานตอบฉายา ‘แต๋มต้วมเตี้ยม’ ย้ำบริหารป
+  ฝากระบบ X หาภาพแทน: ศุภจีขอใช้ผลงานตอบฉายา ‘แต๋มต้วมเตี้ยม’ ย้ำบริหารประเทศต้องม
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] มติชน: สรรเพชญ คุมเข้มความปลอดภัยทางน้ำ รับปีใหม่ กำชับตรวจเรือ ท่าเรือ หากพบเสี่ยงให้ระงับบริการ
-  ✓ ลงสตอรี่แล้ว id=1879171406310726
-  ✓ โพสต์แล้ว id=533904023765526_1037488606096244
-
-[3] ไทยโพสต์: ‘สรรเพชญ‘ คุมเข้มความปลอดภัยทางน้ำปีใหม่ สั่งตรวจเรือ-ท่าเทียบเรือทั่วประเทศ
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-[4] เดลินิวส์: กาง 3 ขั้นตอนต่อใบขับขี่ออนไลน์ เริ่ม 30 ธ.ค.นี้ ไม่ต้องเสียเวลามาสำนักงานขนส่ง
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ตั้งเวลาโพสต์ 20:36
-  ✓ ลงสตอรี่แล้ว id=1239897028364141
-  ✓ โพสต์แล้ว id=1037490419429396
-
-[5] ข่าวสด: “รองนายกฯ ทรงศักดิ์” เห็นชอบ เดินหน้าประเมิน พ.ร.บ.สสส.รอบ 2 ชี้ผลงานคุ้มค่า-ไม่ช้ำซ้อน
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ตั้งเวลาโพสต์ 20:43
-  ✓ ลงสตอรี่แล้ว id=1173761708759400
-  ✓ โพสต์แล้ว id=1037491312762640
-
-[6] ช่องวัน31: ดีเดย์วันแรก 30 ธ.ค. ต่อใบขับขี่ออนไลน์ รอรับที่บ้านได้เลย
-  ถอดชื่อไทยใหม่ 6 ชื่อ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 14/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 12/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Ranked 5 distinct eligible events from 60 candidates
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 4 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 201 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=35, gemini-3.5-flash-lite 503=7, gemini-flash-latest 503=4, gemini-flash-lite-latest 200=7, gemini-flash-lite-latest 503=2
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.993, 0.165], 'main_face_x': [0.134, 0.231], 'head_cut': False, 'collage': False, 'people_x': [0.082, 0.771], 'face_bottom': 0.207, 'bottom_clear': True, 'score': 8}) ตร.ตอบข้อสงสัย “ตั้งด่านจราจรเพื่ออะไร?” ชี้อาจหยุ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.011, 0.978, 0.076], 'main_face_x': [0.395, 0.505], 'head_cut': False, 'collage': True, 'people_x': [0.038, 0.957], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 6}) ตร.ตอบข้อสงสัย “ตั้งด่านจราจรเพื่ออะไร?” ชี้อาจหยุ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.73, 0.985, 0.987], 'main_face_x': [0.792, 0.957], 'head_cut': False, 'collage': True, 'people_x': [0.045, 0.985], 'face_bottom': 0.315, 'bottom_clear': True, 'score': 6}) ตร.ตอบข้อสงสัย “ตั้งด่านจราจรเพื่ออะไร?” ชี้อาจหยุ
+  ฝากระบบ X หาภาพแทน: ตร.ตอบข้อสงสัย “ตั้งด่านจราจรเพื่ออะไร?” ชี้อาจหยุดยั้งความส
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 17 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=5, gemini-3.5-flash-lite 503=3, gemini-flash-latest network=1, gemini-flash-lite-latest 200=8, gemini-flash-lite-latest 503=2

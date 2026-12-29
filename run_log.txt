@@ -1,52 +1,97 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 2
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  Ranked 17 distinct eligible events from 60 candidates
+  ฝากระบบ X หาภาพแทน: รัฐบาลถก 3 ชาติแก้ปมมลพิษได้ผล แม่น้ำกกใสขึ้น จ่อดันเหมืองสี
+  ฝากระบบ X หาภาพแทน: “หนุ่ม กรรชัย” เคลียร์ชัดม้วนเดียวจบ! เล่าปมเบื้องหลัง “จ๊ะโ
+  ฝากระบบ X หาภาพแทน: “ไอซ์ รักชนก” แฉซ้ำปมสตาฟเคาท์ดาวน์บุรีรัมย์ อ้างถูกสั่งโพสต
+  ฝากระบบ X หาภาพแทน: “รัฐบาลสารหนู-หนูเทา” มาแรง! “พิชาย” เปิดผลวิเคราะห์ฉายาการเ
+  ฝากระบบ X หาภาพแทน: โพสต์ทั้งหมด | “ศิริโชค” เปิดศึกแฉระบอบ น. EP.1! ปูดเงินทอนถ
+  ฝากระบบ X หาภาพแทน: เป็นกลางแน่นะ!จีนขอ'ไทย-กัมพูชา'พบกันครึ่งๆ เพื่อคลี่คลายข้อ
+  ฝากระบบ X หาภาพแทน: ครม.เคาะ ต่ออายุใบอนุญาต แรงงาน 3 สัญชาติ “เมียนมา สปป.ลาว เ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.912, 0.169], 'main_face_x': [0.373, 0.598], 'head_cut': False, 'collage': False, 'people_x': [0.093, 0.999], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 8}) บุกจับลูกชาย นายก อบต. กลางปั๊มน้ำมัน พร้อมยาบ้า เ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.024, 0.985, 0.104], 'main_face_x': [0.548, 0.604], 'head_cut': False, 'collage': False, 'people_x': [0.548, 0.672], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 4}) บุกจับลูกชาย นายก อบต. กลางปั๊มน้ำมัน พร้อมยาบ้า เ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: บุกจับลูกชาย นายก อบต. กลางปั๊มน้ำมัน พร้อมยาบ้า เพื่อนร่วมแ
+  ฝากระบบ X หาภาพแทน: “รมว.ศึกษาญี่ปุ่น” ยอมลาออกหลังอื้อฉาวผลประโยชน์ทับซ้อนจัดกา
+  ฝากระบบ X หาภาพแทน: DSI บุกค้นบ้าน “จิมมี่” ในราชบุรี ขยายผลคดีมูลนิธิกันจอมพลัง
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.44, 0.86, 0.53, 0.89], 'main_face_x': [0.28, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.58], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) 8 อาหาร ผู้เชี่ยวชาญเตือน อย่าแช่ไว้ "ประตูตู้เย็น
+  ฝากระบบ X หาภาพแทน: 8 อาหาร ผู้เชี่ยวชาญเตือน อย่าแช่ไว้ "ประตูตู้เย็น" เสี่ยงเพ
+  ฝากระบบ X หาภาพแทน: "เท้ง ณัฐพงษ์" กางแผนงานสภาปี 70 ลุยแก้ รธน. - ดันกฎหมาย 60 
+  ฝากระบบ X หาภาพแทน: ‘IPO’ ปี 69 ต่ำสุดรอบ 15 ปี 5 ใน 6 บริษัท ‘ราคาร่วงต่ำจอง’ 8
+  ฝากระบบ X หาภาพแทน: S&P 500 ปิดลบต่อ อัตราผลตอบแทนพันธบัตรสหรัฐระยะยาวปรับขึ้น
+  ฝากระบบ X หาภาพแทน: ดาว ณัฐภัสสร เซอร์ไพรส์ทีมงานรับคริสต์มาส โบนัสจัดเต็มจนชาวเ
+  ฝากระบบ X หาภาพแทน: น้ำมันขยับลง-ทองคำปรับลด หุ้นสหรัฐฯปิดลบจากความกังวลเกี่ยวกั
+  ฝากระบบ X หาภาพแทน: ศรัทธา“อนุทิน”ดิ่งฮวบ ปีหน้าหนักหน่วงกว่าเดิมหลายเท่า!!
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 54/60 unchanged items
+  AI score cache: 5/60 unchanged items
   Ranked 39 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Mourinho refuses to budge on Endrick → ⚪️ ราอูล อาเซนซิโอ ออกโรงพูดถึงมหากาพย์ข่าวของ เอ็
-  ตัดก่อนเขียน (ซ้ำ): Mourinho holds firm on Endrick stance → ⚪️ ราอูล อาเซนซิโอ ออกโรงพูดถึงมหากาพย์ข่าวของ เอ็
-  ตัดก่อนเขียน (ซ้ำ): El Real Madrid ultima el fichaje de JJ Gabriel: así será el  → ⚪️ เจเจ กาเบรียล เซ็นได้แค่ 3 ปี ติดกฎเหล็กฟีฟ่า
-  ตัดก่อนเขียน (ซ้ำ): El Milan aprieta por Endrick, pero Mourinho tiene clara su p → ⚪️ ราอูล อาเซนซิโอ ออกโรงพูดถึงมหากาพย์ข่าวของ เอ็
-  ตัดก่อนเขียน (ซ้ำ): Mourinho no da su brazo a torcer con Endrick → ⚪️ ราอูล อาเซนซิโอ ออกโรงพูดถึงมหากาพย์ข่าวของ เอ็
-  คัดข่าวซ้ำออกก่อนเขียน 12 ข่าว
+  ตัดก่อนเขียน (ซ้ำ): Vinicius se plantea seriamente abandonar el Real Madrid en v → 🔥 ฟลอเรนติโน่ วางแผนสะเทือนวงการ ขาย วินิซิอุส เพื
+  ตัดก่อนเขียน (ซ้ำ): AS: Rüdiger quiere seguir una temporada más en el Real Madri → ⚪️ รือดิเกอร์อยากอยู่ต่อ แต่ไม่ปิดประตูข้อเสนออื่น
+  ตัดก่อนเขียน (ซ้ำ): Thibaut Courtois just gave Real Madrid fans the update they  → ⚪️ กูร์ตัวส์ ลั่นยังไม่คิดแขวนสตั๊ด และมั่นใจว่าร่
+  ตัดก่อนเขียน (ซ้ำ): El plan navideño de Mou: diez días de paz para dos meses de  → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
+  ตัดก่อนเขียน (ซ้ำ): Vinicius, con nuevo compañero de entrenamientos y bailes → 🔥 วันหยุดไม่ใช่เรื่องของการพักผ่อนสำหรับ วินิซิอุส
+  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Vinicius se plantea seriamente abandonar el Real Madrid en v
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Arda Guler is putting up numbers nobody at Real Madrid can t
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: Real Madrid fans will love Cristiano Ronaldo’s bold Kylian M
+  ฝากระบบ X หาภาพแทน: Mourinho takes sly swipe at old rival Wenger after Real Madr
+  ฝากระบบ X หาภาพแทน: Wayne Rooney stunned by what Jude Bellingham did to him
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Haaland adelanta a Olise en la lista de prioridades del Real
+  ฝากระบบ X หาภาพแทน: Bayern Munich make pointed Harry Kane post as Cristiano Rona
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid make final call on Vinicius's future as Mourinho
+  ฝากระบบ X หาภาพแทน: Kylian Mbappé Named Player of the Year at Globe Soccer Award
+  ฝากระบบ X หาภาพแทน: Rooney names Real Madrid star as his dream signing to lead M
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Fabrizio Romano confirma el plan del Real Madrid con Michael
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Jude Bellingham keeps proving he is the most complete player
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid just got handed a massive Franco Mastantuono lif
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Todo lo que se sabe del fichaje de Haaland por el Real Madri
+  ฝากระบบ X หาภาพแทน: The calm before the storm: Mourinho's plan ahead of two merc
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid de Mourinho alcanza unos registros goleadores
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid pone precio a Álvaro Carreras y rechaza tres 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rüdiger gana peso en la planificación deportiva del Real Mad
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El nuevo papel de Trent en el Real Madrid
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Bombazo: Antonio Nusa es el plan B del Real Madrid si no lle
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Liverpool register interest in €50m Real Madrid star as tran
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Liverpool turn to Real Madrid star to solve left-back issue 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid's Eduardo Camavinga bet is finally starting to p
+  ฝากระบบ X หาภาพแทน: Ibrahima Konaté opens up about Liverpool exit and reveals hi
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold reportedly welcomes Liverpool's inter
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold set for new Real Madrid role under Mo
   ฝากระบบ X หาภาพแทน: Would Real Madrid have to sell Vinicius or Mbappe to sign Ha
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Former FIFA president Sepp Blatter launches verbal attack on
-ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-Gemini waiting: 6 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3
+  ฝากระบบ X หาภาพแทน: Mourinho shuts January exit door on Endrick over injury fear
+  ฝากระบบ X หาภาพแทน: 'He wouldn't be happy': Robbie Keane believes Haaland is mor
+  ฝากระบบ X หาภาพแทน: ‘The only option is Barcelona’ - Erling Haaland tipped to jo
+ข่าวใหม่ 29 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 7 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=9

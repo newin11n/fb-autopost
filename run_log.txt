@@ -1,134 +1,132 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 19/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 17/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Group same event: พริษฐ์ จี้ ประธานสภา-รัฐบาล เพิ่มวันประชุม ถกกฎหมาย สส. หลัง + 1 alternate sources
-  Ranked 14 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ยศชนัน ลงตรวจ บ่อดักตะกอนอัจฉริยะ ลดสารหนู 60-70% ยันฟังเสีย → ยศชนันขอเสียงชุมชน ก่อนขยายบ่อสกัดสารหนู
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.957, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 4 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.894, 0.016, 0.985, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.957, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [[0.323, 0.65]], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.894, 0.016, 0.985, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.957, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [[0.323, 0.65]], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.054, 0.963, 0.165], 'main_face_x': [0.395, 0.435], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.98], 'face_bottom': 0.495, 'bottom_clear': False, 'score': 6}) ดีเอสไอ-ไซเบอร์-CIB ค้นบ้านสาวคนสนิท จิมมี่ แฉสับข
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.39, 0.78, 0.16, 0.12], 'main_face_x': [0.48, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.79], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 9}) ‘เปรมศักดิ์’ จี้ สว.สีน้ำเงิน ชะลอโหวตองค์กรอิสระจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.86], 'face_bottom': 0.49, 'bottom_clear': False, 'score': 5}) ‘เปรมศักดิ์’ จี้ สว.สีน้ำเงิน ชะลอโหวตองค์กรอิสระจ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.963, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 5}) เดอะมอลล์โคราชปิด กระทบลูกจ้าง 680 คน ประกันสังคมเ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.39, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.87], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) เดอะมอลล์โคราชปิด กระทบลูกจ้าง 680 คน ประกันสังคมเ
-  ฝากระบบ X หาภาพแทน: 🔥LIVE #ศาลฎีกา ขยับอีก! ฮึ่มคดีทุจริต-อัยการผนึกไซเบอร์ บี้ 
-  ฝากระบบ X หาภาพแทน: สะเทือนอาณาจักรบุรีรัมย์! ทนายอั๋นแฉ อ้างเสื้อสัญลักษณ์ “ขี้
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.99, 0.143], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) คลัง ขยับงบลงทุน 21% เพิ่มเม็ดเงินกว่า 3 หมื่นล้าน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.99, 0.134], 'main_face_x': [0.301, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.281, 0.898], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 8}) โรม ประเมินการเมืองปี 70 ยุบสภาหรืออยู่ยาว ชี้ปชช.
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.804, 0.016, 0.916, 0.096], 'main_face_x': [0.37, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.916], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) โรม ประเมินการเมืองปี 70 ยุบสภาหรืออยู่ยาว ชี้ปชช.
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.076, 0.038, 0.138, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.315, 0.655], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) โรม ประเมินการเมืองปี 70 ยุบสภาหรืออยู่ยาว ชี้ปชช.
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.804, 0.016, 0.916, 0.096], 'main_face_x': [0.37, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.916], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) โรม ประเมินการเมืองปี 70 ยุบสภาหรืออยู่ยาว ชี้ปชช.
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.076, 0.038, 0.138, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.315, 0.655], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) โรม ประเมินการเมืองปี 70 ยุบสภาหรืออยู่ยาว ชี้ปชช.
-  ฝากระบบ X หาภาพแทน: โรม ประเมินการเมืองปี 70 ยุบสภาหรืออยู่ยาว ชี้ปชช.คือสมการสำ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.044, 0.992, 0.119], 'main_face_x': [0.46, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.347, 0.702], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 8}) ทส. เตรียมหน่วยพิทักษ์สิ่งแวดล้อม รับมือเหตุฉุกเฉิ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.6, 0.75], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 8}) ทส. เตรียมหน่วยพิทักษ์สิ่งแวดล้อม รับมือเหตุฉุกเฉิ
-  ฝากระบบ X หาภาพแทน: ทส. เตรียมหน่วยพิทักษ์สิ่งแวดล้อม รับมือเหตุฉุกเฉินด้านมลพิษ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [841, 58, 984, 175], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) คดี “น้องไอซ์” พบหลักฐานใหม่ ตร.ไม่ตัดปมร่วมฆ่า-อำ
-  ฝากระบบ X หาภาพแทน: คดี “น้องไอซ์” พบหลักฐานใหม่ ตร.ไม่ตัดปมร่วมฆ่า-อำพรางคดี
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ไทยโพสต์: คนร้ายลอบวางระเบิดรถสายตรวจจราจรที่ อ.ธารโต จ.ยะลา ตำรวจเจ็บ 2 นาย
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1179455058385769
-  ✓ โพสต์แล้ว id=533904023765526_1038311029347335
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 7/60 unchanged items
-  Group same event: "เอ็มบัปเป้" เหมาคู่ "โรนัลโด้" รับถ้วยคริสตัล 992 เม็ด สรุป + 1 alternate sources
-  Ranked 43 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Bellingham signs new Real Madrid deal until 2032; announceme → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
-  ตัดก่อนเขียน (ซ้ำ): El Real Madrid vuelve al trabajo en Valdebebas → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
-  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
+  AI score cache: 52/60 unchanged items
+  Ranked 44 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): เตรียมประกาศเร็วๆ นี้!! ‘จู๊ด’ เซ็นสัญญาใหม่กับราชันชุดขาว ถ → ⚪️ สัญญาใหม่ยาวถึงปี 2033 พร้อมโบนัสบัลลงดอร์ ราชั
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
+  ฝากระบบ X หาภาพแทน: Jude Bellingham renueva con el Real Madrid hasta 2032: el lí
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Arnautovic recomienda al Real Madrid el fichaje de Declan Ri
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Jude Bellingham keeps proving he is the most complete player
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid fans will love Cristiano Ronaldo’s bold Kylian M
-  ฝากระบบ X หาภาพแทน: ส่องฟอร์มเต็งแชมป์ UCL เรอัลมาดริด ร้อนแรง ป๋าเชียร์เฮียเล่า
-  ฝากระบบ X หาภาพแทน: Real Madrid Boss Jose Mourinho Called a 'Donkey' as 18-Year 
-  ฝากระบบ X หาภาพแทน: Rooney has no doubt: This Real Madrid star would return Manc
-  ฝากระบบ X หาภาพแทน: "เอ็มบัปเป้" เหมาคู่ "โรนัลโด้" รับถ้วยคริสตัล 992 เม็ด สรุป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid toma una decisión: Nico Paz volverá al Bernab
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Fabrizio Romano confirma el plan del Real Madrid con Michael
+  ฝากระบบ X หาภาพแทน: Bellingham renovará hasta 2032 y Mbappé tiene la misión de a
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Raphinha forces Mbappé into a comeback for the ages
+  ฝากระบบ X หาภาพแทน: Arda Guler is putting up numbers nobody at Real Madrid can t
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Manchester United aparece en el horizonte de Vinicius: el
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Raphinha obliga a Mbappé a una remontada de época
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid ultima el fichaje de JJ Gabriel: así será el 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Vinicius se plantea seriamente abandonar el Real Madrid en v
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid de Mourinho alcanza unos registros goleadores
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid pone precio a Álvaro Carreras y rechaza tres 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Angelo Stiller mueve ficha de cara a 2027: el Real Madrid, a
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rayan Cherki podría agitar el mercado de fichajes de enero
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rüdiger gana peso en la planificación deportiva del Real Mad
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Fabrizio avisa al Real Madrid: la Premier League llama a la 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El nuevo papel de Trent en el Real Madrid
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Haaland adelanta a Olise en la lista de prioridades del Real
+  ฝากระบบ X หาภาพแทน: El Racing de Santander pregunta al Real Madrid por la cesión
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mourinho no da su brazo a torcer con Endrick
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid just got handed a massive Franco Mastantuono lif
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Liverpool register interest in €50m Real Madrid star as tran
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid no pierde de vista a Joane Gadou: otro talent
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Liverpool turn to Real Madrid star to solve left-back issue 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid's Eduardo Camavinga bet is finally starting to p
-  ฝากระบบ X หาภาพแทน: Mourinho Faces Challenge of Keeping Real Madrid's Star-Studd
-  ฝากระบบ X หาภาพแทน: Jose Mourinho sees 28-year-old defender as a new midfield op
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  ฝากระบบ X หาภาพแทน: Vinicius Junior’s Real Madrid future left open as Mourinho i
-  ฝากระบบ X หาภาพแทน: Transfer: Real Madrid open to selling Vinicius after falling
-  ฝากระบบ X หาภาพแทน: Real Madrid make final call on Vinicius's future as Mourinho
-  ฝากระบบ X หาภาพแทน: The calm before the storm: Mourinho's plan ahead of two rele
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Haaland, más cerca del Real Madrid que del Barcelona: el sue
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El plan navideño de Mou: diez días de paz para dos meses de 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: “He Needs to Go There” — Marko Arnautović Tells Declan Rice 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid loan Thiago Pitarch to Racing after Mourinho dro
+  ฝากระบบ X หาภาพแทน: Arsenal transfer: Declan Rice tipped to leave for Real Madri
+  ฝากระบบ X หาภาพแทน: Real Madrid snub chance to sign surprise Liverpool star as J
 ข่าวใหม่ 41 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 11 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11, gemini-3.5-flash-lite 503=1, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=6
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 20/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: Sanook (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  AI score cache: 8/60 unchanged items
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  Group same event: "คนร้ายลอบบึ้ม" แยกฆอแย อ.ธารโต จ.ยะลา รถสายตรวจจราจรเสียหาย + 1 alternate sources
+  Group same event: ชัยชนะ เดชเดโช เข้ารับทราบ 2 ข้อหา คดีกรรโชกทรัพย์ ขวางประมู + 1 alternate sources
+  Ranked 42 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): ยะลาป่วน คนร้ายลอบวางระเบิด โดนรถตำรวจสายตรวจเสียหาย เจ้าหน้ → 💥 คนร้ายลอบวางระเบิดรถสายตรวจจราจรที่แยกฆอแย อ.ธาร
+  ตัดก่อนเขียน (ซ้ำ): "คนร้ายลอบบึ้ม" แยกฆอแย อ.ธารโต จ.ยะลา รถสายตรวจจราจรเสียหาย → 💥 คนร้ายลอบวางระเบิดรถสายตรวจจราจรที่แยกฆอแย อ.ธาร
+  ตัดก่อนเขียน (ซ้ำ): ด่วน! คนร้ายลอบวางระเบิด สนั่นธารโต-ยะลา รถสายตรวจพังยับ ตร. → 💥 คนร้ายลอบวางระเบิดรถสายตรวจจราจรที่แยกฆอแย อ.ธาร
+  ตัดก่อนเขียน (ซ้ำ): รวบหนุ่มจีน Overstay กว่า 3 ปี พบหมายแดงอินเตอร์โพล พัวพันขบ → 🚨 ตม.รวบหนุ่มจีนแก๊งฟอกเงิน ซุกสมุทรสาครนานกว่า 1,
+  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กกต. แจงส่งสำนวนฮั้ว สว. 77 ราย ต่อศาลฎีกาครบถ้วน 
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 6 ข่าว
+  ฝากระบบ X หาภาพแทน: กกต. แจงส่งสำนวนฮั้ว สว. 77 ราย ต่อศาลฎีกาครบถ้วน เอกสารกว่า
+  ฝากระบบ X หาภาพแทน: สำนักงาน กกต. แจงส่งสำนวนการไต่สวน ฮั้วเลือก สว. ต่อศาลฎีกาค
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 0.05, 0.985, 0.155], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.655], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) กกต. แจง ส่งสำนวนคดีฮั้วสว. ฟ้อง 77 คน ให้ศาลฎีกาค
+  ฝากระบบ X หาภาพแทน: กกต. แจง ส่งสำนวนคดีฮั้วสว. ฟ้อง 77 คน ให้ศาลฎีกาครบถ้วน มีค
+  ฝากระบบ X หาภาพแทน: “เปรมศักดิ์” จี้ชะลอเลือกองค์กรอิสระ รอคดีฮั้ว สว.จบก่อน | จ
+  ฝากระบบ X หาภาพแทน: 'หน.ทีมต่างประเทศ สว.' แนะปม 'โรฮิงญา' ต้องยึดกติกาสากล-บาลา
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.957, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ
+  ฝากระบบ X หาภาพแทน: กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ่น ชี้มีคว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.09], 'main_face_x': [0.46, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) “ยศชนัน” ตรวจโมเดลบ่อดักตะกอนต้นแบบ ลด สารหนู 60-7
+  ฝากระบบ X หาภาพแทน: “ยศชนัน” ตรวจโมเดลบ่อดักตะกอนต้นแบบ ลด สารหนู 60-70%
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.05, 0.07, 0.2, 0.13], 'main_face_x': [0.33, 0.62], 'head_cut': False, 'collage': True, 'people_x': [0.01, 0.99], 'face_bottom': 0.61, 'bottom_clear': True, 'score': 8}) ‘ยศชนัน’ ระดมกว่า 30 หน่วยงานถกแก้ปมสารหนูภาคเหนือ
+  ฝากระบบ X หาภาพแทน: ‘ยศชนัน’ ระดมกว่า 30 หน่วยงานถกแก้ปมสารหนูภาคเหนือ ‘สิตางศุ์
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.39, 0.78, 0.16, 0.12], 'main_face_x': [0.48, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.79], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 9}) ‘เปรมศักดิ์’ จี้ สว.สีน้ำเงิน ชะลอโหวตองค์กรอิสระจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.86], 'face_bottom': 0.49, 'bottom_clear': False, 'score': 5}) ‘เปรมศักดิ์’ จี้ สว.สีน้ำเงิน ชะลอโหวตองค์กรอิสระจ
+  ฝากระบบ X หาภาพแทน: ‘เปรมศักดิ์’ จี้ สว.สีน้ำเงิน ชะลอโหวตองค์กรอิสระจนกว่าคดีฮั
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.5, 0.992, 0.111], 'main_face_x': [0.505, 0.654], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.99], 'face_bottom': 0.825, 'bottom_clear': False, 'score': 4}) รมต.คลังสหรัฐ เผยประสานไทยระงับเที่ยวบินอิหร่านที่
+  ฝากระบบ X หาภาพแทน: รมต.คลังสหรัฐ เผยประสานไทยระงับเที่ยวบินอิหร่านที่เกี่ยวข้อง
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.054, 0.963, 0.165], 'main_face_x': [0.395, 0.435], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.98], 'face_bottom': 0.495, 'bottom_clear': False, 'score': 6}) ดีเอสไอ-ไซเบอร์-CIB ค้นบ้านสาวคนสนิท จิมมี่ แฉสับข
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.015, 0.963, 0.082], 'main_face_x': [0.51, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.69], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 8}) ดีเอสไอ-ไซเบอร์-CIB ค้นบ้านสาวคนสนิท จิมมี่ แฉสับข
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.957, 0.144], 'main_face_x': [0.395, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.354, 0.732], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 8}) สปสช.โอนเงินบัตรทอง 4,080 ล้านให้ รพ.ทั่วประเทศ เร
+  ฝากระบบ X หาภาพแทน: สปสช.โอนเงินบัตรทอง 4,080 ล้านให้ รพ.ทั่วประเทศ เร่งจ่ายค่าต
+  ฝากระบบ X หาภาพแทน: ‘ชัยชนะ’ ขึ้นโรงพัก รับทราบ2ข้อหา กรรโชกทรัพย์ ขวางประมูลงาน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.73, 0.985, 0.111], 'main_face_x': [0.378, 0.574], 'head_cut': False, 'collage': False, 'people_x': [0.282, 0.748], 'face_bottom': 0.449, 'bottom_clear': True, 'score': 8}) ‘บุญยืน’ โต้ปมเอ็นจีโอใช้เงินบัตรทอง ชี้พูดแค่ สปส
+  ฝากระบบ X หาภาพแทน: ‘บุญยืน’ โต้ปมเอ็นจีโอใช้เงินบัตรทอง ชี้พูดแค่ สปสช.ให้เงินค
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.841, 0.046, 0.963, 0.117], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กฟผ.แบกหนี้ค่าไฟ 3.6 หมื่นล. เร่งหา LNG ถูกลดต้นทุ
+  ฝากระบบ X หาภาพแทน: กฟผ.แบกหนี้ค่าไฟ 3.6 หมื่นล. เร่งหา LNG ถูกลดต้นทุน รอ PDP20
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.62, 0.99, 1.0], 'main_face_x': [0.375, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.155, 0.67], 'face_bottom': 0.61, 'bottom_clear': False, 'score': 6}) ‘วัส’ ผ่าข้อกม. ‘ร้องสอด’ คดีฮั้ว สว. ชี้สว.สำรองอ
+  ฝากระบบ X หาภาพแทน: ‘วัส’ ผ่าข้อกม. ‘ร้องสอด’ คดีฮั้ว สว. ชี้สว.สำรองอาจไร้สิทธิ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.046, 0.963, 0.147], 'main_face_x': [0.339, 0.468], 'head_cut': False, 'collage': False, 'people_x': [0.288, 0.991], 'face_bottom': 0.548, 'bottom_clear': False, 'score': 6}) อัจฉรพรรณ 1 ใน 25 ส.ว. ยันไม่ผิด พร้อมหอบเอกสารแจง
+  ฝากระบบ X หาภาพแทน: อัจฉรพรรณ 1 ใน 25 ส.ว. ยันไม่ผิด พร้อมหอบเอกสารแจงศาล คดีฮั้
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 37 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] มติชน: ดีเอสไอ-ไซเบอร์-CIB ค้นบ้านสาวคนสนิท จิมมี่ แฉสับขาหลอก ปักหมุดสระแก้ว จ่อหนีไปลาว
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1732305755069948
+  ✓ โพสต์แล้ว id=533904023765526_1038357289342709
+Gemini waiting: 69 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10, gemini-3.5-flash-lite 503=4, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=12, gemini-flash-lite-latest 503=2

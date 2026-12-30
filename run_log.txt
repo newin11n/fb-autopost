@@ -1,125 +1,137 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 17/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 12
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
-  AI score cache: 23/60 unchanged items
-  Group same event: เปรมศักดิ์ ชี้ วุฒิสภา เผชิญวิกฤตครั้งใหญ่ บี้ สว.สีน้ำเงิน  + 1 alternate sources
-  Group same event: ดีเอสไอ-ตร.ไซเบอร์-CIB บุกค้นบ้านพลอย สาวคนสนิทจิมมี่ พบไม่อ + 2 alternate sources
-  Group same event: “อนุทิน” แวะทักทาย ม็อบกำนันมะโน โชว์เป่าขลุ่ย เพลงพรปีใหม่ + 1 alternate sources
-  Group same event: ลงนามแล้ว! ปลด ‘ไตรรัตน์’ ตั้ง ‘เฉลิมชัย’ รักษาการเลขาฯ กสทช + 1 alternate sources
-  Ranked 27 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ดีเอสไอ นำกำลังเข้าตรวจค้น บ้านสาวคนสนิท ‘จิมมี่’ หลังพบเส้น → 🚨 ตำรวจไซเบอร์นำกำลังบุกค้นบ้านพักในอำเภอศรีราชา จ
-  ตัดก่อนเขียน (ซ้ำ): DSIค้นบ้านสาวคนสนิท"จิมมี่" พบเส้นเงินเข้าบัญชี → 🚨 ตำรวจไซเบอร์นำกำลังบุกค้นบ้านพักในอำเภอศรีราชา จ
-  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.957, 0.098], 'main_face_x': [0.354, 0.655], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.837], 'face_bottom': 0.442, 'bottom_clear': True, 'score': 8}) เปรมศักดิ์ ชี้ วุฒิสภา เผชิญวิกฤตครั้งใหญ่ บี้ สว.
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.963, 0.144], 'main_face_x': [0.443, 0.658], 'head_cut': False, 'collage': False, 'people_x': [0.316, 0.796], 'face_bottom': 0.354, 'bottom_clear': False, 'score': 6}) หมอเปรม ชี้วุฒิสภาเผชิญวิกฤตครั้งประวัติศาสตร์ จี้
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 11 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.34, 0.77, 0.16, 1.28], 'main_face_x': [0.49, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.79], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) เปรมศักดิ์ ชี้ วุฒิสภา เผชิญวิกฤตครั้งใหญ่ บี้ สว.
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.34, 0.77, 0.16, 1.28], 'main_face_x': [0.49, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.79], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) เปรมศักดิ์ ชี้ วุฒิสภา เผชิญวิกฤตครั้งใหญ่ บี้ สว.
-  ฝากระบบ X หาภาพแทน: เปรมศักดิ์ ชี้ วุฒิสภา เผชิญวิกฤตครั้งใหญ่ บี้ สว.สีน้ำเงิน 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.07, 0.13, 0.16], 'main_face_x': [0.27, 0.44], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.62], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) “สว.เปรมศักดิ์” ชี้ “ฉายา สว.ห.ค.” วุฒิสภา เผชิญวิ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.826, 0.024, 0.978, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) ดีเอสไอ-ตร.ไซเบอร์-CIB บุกค้นบ้านพลอย สาวคนสนิทจิม
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.841, 0.57, 0.985, 0.141], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.046, 0.485], 'face_bottom': 0, 'bottom_clear': False, 'score': 4}) ดีเอสไอ-ตร.ไซเบอร์-CIB บุกค้นบ้านพลอย สาวคนสนิทจิม
-  ฝากระบบ X หาภาพแทน: ดีเอสไอ-ตร.ไซเบอร์-CIB บุกค้นบ้านพลอย สาวคนสนิทจิมมี่ พบไม่อ
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.17, 0.28, 0.25, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ประเดิมดุ! 7 วันอันตรายแค่วันแรกดับ 22 ราย
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 87, 983, 128], 'main_face_x': [387, 587], 'head_cut': False, 'collage': False, 'people_x': [249, 913], 'face_bottom': 0.479, 'bottom_clear': True, 'score': 8}) ประเดิมดุ! 7 วันอันตรายแค่วันแรกดับ 22 ราย
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 87, 983, 128], 'main_face_x': [387, 587], 'head_cut': False, 'collage': False, 'people_x': [249, 913], 'face_bottom': 0.479, 'bottom_clear': True, 'score': 8}) ประเดิมดุ! 7 วันอันตรายแค่วันแรกดับ 22 ราย
-  ฝากระบบ X หาภาพแทน: ประเดิมดุ! 7 วันอันตรายแค่วันแรกดับ 22 ราย
-  ฝากระบบ X หาภาพแทน: เปิดสถิติ 7 วันอันตรายปีใหม่ 2570 วันแรก เกิดอุบัติเหตุ 161 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.02, 0.16, 0.14], 'main_face_x': [0.53, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 9}) ‘ยศชนัน’ ตรวจโมเดล ‘SAI-CLEAR’ สกัดสารหนูก่อนเข้าน
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.21, 0.41, 0.14, 0.69], 'main_face_x': [0.53, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.5, 'bottom_clear': True, 'score': 8}) ‘ยศชนัน’ ตรวจโมเดล ‘SAI-CLEAR’ สกัดสารหนูก่อนเข้าน
-  ฝากระบบ X หาภาพแทน: ‘ยศชนัน’ ตรวจโมเดล ‘SAI-CLEAR’ สกัดสารหนูก่อนเข้านาแม่สาย 5.
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.978, 0.165], 'main_face_x': [0.697, 0.985], 'head_cut': False, 'collage': True, 'people_x': [0.354, 1.0], 'face_bottom': 0.301, 'bottom_clear': True, 'score': 6}) สว.สำรอง ชี้ช่อง กม. หาก กกต.รับรองเลือกสว.ไม่สุจร
-  ฝากระบบ X หาภาพแทน: สว.สำรอง ชี้ช่อง กม. หาก กกต.รับรองเลือกสว.ไม่สุจริต ยื่นตรง
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.957, 0.144], 'main_face_x': [0.395, 0.697], 'head_cut': False, 'collage': False, 'people_x': [0.354, 0.732], 'face_bottom': 0.443, 'bottom_clear': True, 'score': 8}) สปสช.โอนเงินบัตรทอง 4,080 ล้านให้ รพ.ทั่วประเทศ เร
-  ฝากระบบ X หาภาพแทน: สปสช.โอนเงินบัตรทอง 4,080 ล้านให้ รพ.ทั่วประเทศ เร่งจ่ายค่าต
-  ฝากระบบ X หาภาพแทน: บัตรสวัสดิการแห่งรัฐ เดือนมกราคม 2570 เงินเข้ากี่บาท
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.03, 0.15, 0.12], 'main_face_x': [0.22, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.8], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 8}) กองทัพไทย โต้ข่าวสร้างรั้วชายแดนทำเสียดินแดน 800 ไ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.985, 0.115], 'main_face_x': [0.435, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.322, 0.672], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) กองทัพไทย โต้ข่าวสร้างรั้วชายแดนทำเสียดินแดน 800 ไ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.65, 0.8], 'head_cut': False, 'collage': True, 'people_x': [0.53, 0.99], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 7}) กองทัพไทย โต้ข่าวสร้างรั้วชายแดนทำเสียดินแดน 800 ไ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.985, 0.115], 'main_face_x': [0.435, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.322, 0.672], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) กองทัพไทย โต้ข่าวสร้างรั้วชายแดนทำเสียดินแดน 800 ไ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.65, 0.8], 'head_cut': False, 'collage': True, 'people_x': [0.53, 0.99], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 7}) กองทัพไทย โต้ข่าวสร้างรั้วชายแดนทำเสียดินแดน 800 ไ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.963, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 5}) เดอะมอลล์โคราชปิด กระทบลูกจ้าง 680 คน ประกันสังคมเ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [872, 55, 981, 155], 'main_face_x': [605, 903], 'head_cut': False, 'collage': True, 'people_x': [26, 962], 'face_bottom': 0.441, 'bottom_clear': True, 'score': 6}) วิเคราะห์คดีฮั้วสว. สีน้ำเงินสั่นคลอน แสวง-กกต.ปาด
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [841, 58, 984, 175], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) คดี “น้องไอซ์” พบหลักฐานใหม่ ตร.ไม่ตัดปมร่วมฆ่า-อำ
-  ฝากระบบ X หาภาพแทน: คดี “น้องไอซ์” พบหลักฐานใหม่ ตร.ไม่ตัดปมร่วมฆ่า-อำพรางคดี
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ไทยรัฐ: “สว.เปรมศักดิ์” ชี้ “ฉายา สว.ห.ค.” วุฒิสภา เผชิญวิกฤตศรัทธา แนะเปิดทางเลือกโดยตรง
-Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-flash-lite-latest 429: daily reset; no repeated request during wait
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown)
-  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~27 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 57/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cooldown) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Ranked 43 distinct eligible events from 60 candidates
-  (คัดข่าวซ้ำก่อนเขียนไม่ได้ ไปตรวจก่อนโพสต์แทน: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  AI score cache: 51/60 unchanged items
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  Group same event: "เอ็มบัปเป้" เหมาคู่ "โรนัลโด้" รับถ้วยคริสตัล 992 เม็ด สรุป + 1 alternate sources
+  Ranked 44 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Thibaut Courtois just gave Real Madrid fans the update they  → ⚪️ กูร์ตัวส์ ลั่นยังไม่คิดแขวนสตั๊ด และมั่นใจว่าร่
+  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  (หาข่าวเดียวกันจากสำนักอื่นไม่ได้: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: Gemini gemini-flash-latest 429: cool)
-  ฝากระบบ X หาภาพแทน: Jude Bellingham keeps proving he is the most complete player
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: Jude Bellingham renueva con el Real Madrid hasta 2032: el lí
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid fans will love Cristiano Ronaldo’s bold Kylian M
-  ฝากระบบ X หาภาพแทน: Kylian Mbappé Named Player of the Year at Globe Soccer Award
-  ฝากระบบ X หาภาพแทน: Rooney names Real Madrid star as his dream signing to lead M
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Bellingham renovará hasta 2032 y Mbappé tiene la misión de a
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: ส่องฟอร์มเต็งแชมป์ UCL เรอัลมาดริด ร้อนแรง ป๋าเชียร์เฮียเล่า
+  ฝากระบบ X หาภาพแทน: Real Madrid Boss Jose Mourinho Called a 'Donkey' as 18-Year 
+  ฝากระบบ X หาภาพแทน: Rooney has no doubt: This Real Madrid star would return Manc
+  ฝากระบบ X หาภาพแทน: "เอ็มบัปเป้" เหมาคู่ "โรนัลโด้" รับถ้วยคริสตัล 992 เม็ด สรุป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Vinicius se plantea seriamente abandonar el Real Madrid en v
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid de Mourinho alcanza unos registros goleadores
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Arnautovic recomienda al Real Madrid el fichaje de Declan Ri
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid just got handed a massive Franco Mastantuono lif
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Bombazo: Antonio Nusa es el plan B del Real Madrid si no lle
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Todo lo que se sabe del fichaje de Haaland por el Real Madri
+  ฝากระบบ X หาภาพแทน: Fabrizio Romano confirma el plan del Real Madrid con Michael
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid's Eduardo Camavinga bet is finally starting to p
-  ฝากระบบ X หาภาพแทน: Real Madrid make final call on Vinicius's future as Mourinho
+  ฝากระบบ X หาภาพแทน: Raphinha forces Mbappé into a comeback for the ages
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Raphinha obliga a Mbappé a una remontada de época
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Angelo Stiller mueve ficha de cara a 2027: el Real Madrid, a
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rayan Cherki podría agitar el mercado de fichajes de enero
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Fabrizio avisa al Real Madrid: la Premier League llama a la 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El nuevo papel de Trent en el Real Madrid
+  ฝากระบบ X หาภาพแทน: El Real Madrid ultima el fichaje de JJ Gabriel: así será el 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mourinho no da su brazo a torcer con Endrick
+  ฝากระบบ X หาภาพแทน: Rüdiger gana peso en la planificación deportiva del Real Mad
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Milan aprieta por Endrick, pero Mourinho tiene clara su p
+  ฝากระบบ X หาภาพแทน: Haaland adelanta a Olise en la lista de prioridades del Real
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Liverpool turn to Real Madrid star to solve left-back issue 
-  ฝากระบบ X หาภาพแทน: Ibrahima Konaté opens up about Liverpool exit and reveals hi
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold reportedly welcomes Liverpool's inter
-ข่าวใหม่ 39 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 78 s
-Gemini actual HTTP requests: gemini-flash-lite-latest 200=15, gemini-flash-lite-latest 429=1, gemini-flash-lite-latest 503=2
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Arda Guler is putting up numbers nobody at Real Madrid can t
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mourinho Faces Challenge of Keeping Real Madrid's Star-Studd
+  ฝากระบบ X หาภาพแทน: Jose Mourinho sees 28-year-old defender as a new midfield op
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ฝากระบบ X หาภาพแทน: Vinicius Junior’s Real Madrid future left open as Mourinho i
+  ฝากระบบ X หาภาพแทน: Transfer: Real Madrid open to selling Vinicius after falling
+  ฝากระบบ X หาภาพแทน: Would Real Madrid have to sell Vinicius or Mbappe to sign Ha
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Haaland, más cerca del Real Madrid que del Barcelona: el sue
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Racing de Santander pregunta al Real Madrid por la cesión
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid no pierde de vista a Joane Gadou: otro talent
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El plan navideño de Mou: diez días de paz para dos meses de 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Arsenal estuvo tras los pasos de Chema Andrés cuando pert
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: The calm before the storm: Mourinho's plan ahead of two rele
+ข่าวใหม่ 43 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 18/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~44 โพสต์ → รอบนี้โพสต์ 12
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 14/60 unchanged items
+  Group same event: ดีเอสไอ-ไซเบอร์-CIB บุกค้นบ้านพลอย สาวคนสนิทจิมมี่ พบไม่อยู่ + 2 alternate sources
+  Group same event: เปรมศักดิ์ ชี้ วุฒิสภา เผชิญวิกฤตครั้งใหญ่ บี้ สว.สีน้ำเงิน  + 1 alternate sources
+  Group same event: กองทัพไทยโต้ข่าวสร้างรั้วทำเสียดินแดน 800 ไร่ ยันหลักเขต 52- + 1 alternate sources
+  Group same event: ‘พริษฐ์’ จี้เพิ่มวันถกกฎหมาย สส. เหตุวาระค้างอื้อ เตือนประธา + 1 alternate sources
+  Group same event: พริษฐ์ จี้ ประธานสภา-รัฐบาล เพิ่มวันประชุม ถกกฎหมาย สส. หลัง + 2 alternate sources
+  Ranked 39 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): ปธ.ศาลฎีกา ส่งสารปีใหม่ 2570 ย้ำบังคับใช้กฎหมายเข้ม เมาขับ-พ → ⚖️ นายวีระพงศ์ สุดาวงศ์ ประธานศาลฎีกา ออกสารปีใหม่
+  ตัดก่อนเขียน (ซ้ำ): ประธานศาลฎีกา ส่งสารปีใหม่70เร่งปรับเกณฑ์ลงโทษ เข้มเมาขับ-พก → ⚖️ นายวีระพงศ์ สุดาวงศ์ ประธานศาลฎีกา ออกสารปีใหม่
+  ตัดก่อนเขียน (ซ้ำ): กกต. แจง ส่งสำนวนคดีฮั้วสว. ฟ้อง 77 คน ให้ศาลฎีกาครบถ้วน มีค → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  ตัดก่อนเขียน (ซ้ำ): ‘พริษฐ์’ จี้เพิ่มวันถกกฎหมาย สส. เหตุวาระค้างอื้อ เตือนประธา → ร่างกฎหมายค้าง พริษฐ์จี้เพิ่มวันประชุม
+  ตัดก่อนเขียน (ซ้ำ): พริษฐ์ จี้ ประธานสภา-รัฐบาล เพิ่มวันประชุม ถกกฎหมาย สส. หลัง → ร่างกฎหมายค้าง พริษฐ์จี้เพิ่มวันประชุม
+  ตัดก่อนเขียน (ซ้ำ): กรมคุมประพฤติ เผยเมาขับวันแรกปีใหม่ 70 พุ่ง 275 คดี เปิดอันด → 🚨 เปิดตัวเลขอุบัติเหตุ กรมคุมประพฤติเผยสถิติคดีเมา
+  ตัดก่อนเขียน (ซ้ำ): เปิดสถิติเมาขับวันแรกปีใหม่ 2570 พุ่ง 275 คดี นครสวรรค์แชมป์ → 🚨 เปิดตัวเลขอุบัติเหตุ กรมคุมประพฤติเผยสถิติคดีเมา
+  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.054, 0.963, 0.165], 'main_face_x': [0.395, 0.435], 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.98], 'face_bottom': 0.495, 'bottom_clear': False, 'score': 6}) ดีเอสไอ-ไซเบอร์-CIB ค้นบ้านสาวคนสนิท จิมมี่ แฉสับข
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 6 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 0.046, 0.957, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ดีเอสไอ-ไซเบอร์-CIB ค้นบ้านสาวคนสนิท จิมมี่ แฉสับข
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [[881, 14, 989, 78]], 'main_face_x': [0.134, 0.222], 'head_cut': False, 'collage': False, 'people_x': [0.134, 0.941], 'face_bottom': 0.395, 'bottom_clear': True, 'score': 4}) ดีเอสไอ-ไซเบอร์-CIB ค้นบ้านสาวคนสนิท จิมมี่ แฉสับข
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 0.046, 0.957, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ดีเอสไอ-ไซเบอร์-CIB ค้นบ้านสาวคนสนิท จิมมี่ แฉสับข
+  ฝากระบบ X หาภาพแทน: ดีเอสไอ-ไซเบอร์-CIB ค้นบ้านสาวคนสนิท จิมมี่ แฉสับขาหลอก ปักห
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.957, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.894, 0.016, 0.985, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.957, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [[0.323, 0.65]], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.894, 0.016, 0.985, 0.091], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.957, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [[0.323, 0.65]], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ
+  ฝากระบบ X หาภาพแทน: กกต. ยันส่งสำนวนคดีฮั้ว สว. ครบแล้ว รวม 1.29 แสนแผ่น ชี้มีคว
+  ใช้ข่าวเดียวกันจาก ข่าวสด แทนลิงก์ Google (มีภาพ)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.826, 0.024, 0.978, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) ดีเอสไอ-ตร.ไซเบอร์-CIB บุกค้นบ้านพลอย สาวคนสนิทจิม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.39, 0.78, 0.16, 0.12], 'main_face_x': [0.48, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.79], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 9}) ‘เปรมศักดิ์’ จี้ สว.สีน้ำเงิน ชะลอโหวตองค์กรอิสระจ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.35, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.86], 'face_bottom': 0.49, 'bottom_clear': False, 'score': 5}) ‘เปรมศักดิ์’ จี้ สว.สีน้ำเงิน ชะลอโหวตองค์กรอิสระจ
+  ฝากระบบ X หาภาพแทน: ‘เปรมศักดิ์’ จี้ สว.สีน้ำเงิน ชะลอโหวตองค์กรอิสระจนกว่าคดีฮั
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.963, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 5}) เดอะมอลล์โคราชปิด กระทบลูกจ้าง 680 คน ประกันสังคมเ
+  ฝากระบบ X หาภาพแทน: เดอะมอลล์โคราชปิด กระทบลูกจ้าง 680 คน ประกันสังคมเร่งเข้าแจง
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.957, 0.098], 'main_face_x': [0.354, 0.655], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.837], 'face_bottom': 0.442, 'bottom_clear': True, 'score': 8}) เปรมศักดิ์ ชี้ วุฒิสภา เผชิญวิกฤตครั้งใหญ่ บี้ สว.
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.963, 0.144], 'main_face_x': [0.443, 0.658], 'head_cut': False, 'collage': False, 'people_x': [0.316, 0.796], 'face_bottom': 0.354, 'bottom_clear': False, 'score': 6}) หมอเปรม ชี้วุฒิสภาเผชิญวิกฤตครั้งประวัติศาสตร์ จี้
+  ฝากระบบ X หาภาพแทน: เปรมศักดิ์ ชี้ วุฒิสภา เผชิญวิกฤตครั้งใหญ่ บี้ สว.สีน้ำเงิน 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.034, 0.073, 0.155, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ฝุ่น PM2.5 คลุม 43 จังหวัดทั่วไทย กทม.-ปริมณฑล และ
+  ฝากระบบ X หาภาพแทน: ฝุ่น PM2.5 คลุม 43 จังหวัดทั่วไทย กทม.-ปริมณฑล และอีสาน แตะร
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.957, 0.141], 'main_face_x': [0.63, 0.78], 'head_cut': False, 'collage': False, 'people_x': [0.51, 0.94], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 6}) กองทัพไทย โต้ไม่จริง สร้างรั้วชายแดนทำเสียดินแดน 8
+  ฝากระบบ X หาภาพแทน: กองทัพไทยโต้ข่าวสร้างรั้วทำเสียดินแดน 800 ไร่ ยันหลักเขต 52-
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.885, 0.05, 0.985, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.89], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สหรัฐโวประสานไทยระงับบิน “มาฮานแอร์” สกัดไออาร์จีซ
+  ฝากระบบ X หาภาพแทน: สหรัฐโวประสานไทยระงับบิน “มาฮานแอร์” สกัดไออาร์จีซี สถานทูตอ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.99, 0.143], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) คลัง ขยับงบลงทุน 21% เพิ่มเม็ดเงินกว่า 3 หมื่นล้าน
+  ฝากระบบ X หาภาพแทน: คลัง ขยับงบลงทุน 21% เพิ่มเม็ดเงินกว่า 3 หมื่นล้าน ปฏิรูปการ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.05, 0.985, 0.138], 'main_face_x': [0.231, 0.297], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.505], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 6}) ยศชนัน ลงตรวจ บ่อดักตะกอนอัจฉริยะ ลดสารหนู 60-70% 
+  ฝากระบบ X หาภาพแทน: ยศชนัน ลงตรวจ บ่อดักตะกอนอัจฉริยะ ลดสารหนู 60-70% ยันฟังเสีย
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 31 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 19 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=17, gemini-3.5-flash-lite 503=2, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=1, gemini-flash-lite-latest 503=1

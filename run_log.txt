@@ -1,117 +1,121 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 15/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 19/60 unchanged items
-  Group same event: หมอเปรม ชี้วุฒิสภาเผชิญวิกฤตครั้งประวัติศาสตร์ จี้สว.สีน้ำเง + 1 alternate sources
-  Group same event: เปิดฉากนิติสงคราม? ศาลฎีการับคำร้องฮั้ว สว.! สั่งหยุดปฏิบัติ + 2 alternate sources
-  Ranked 21 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): เปิดฉากนิติสงคราม? ศาลฎีการับคำร้องฮั้ว สว.! สั่งหยุดปฏิบัติ → 🚨 ศาลฎีกาแผนกคดีเลือกตั้งมีคำสั่งรับฟ้องคดีฮั้ว ส.
-  ตัดก่อนเขียน (ซ้ำ): ไทยเพิ่มมาตรการเข้มงวดสกัด ‘โรฮีนจา’ ลักลอบเข้าเมือง เลขาฯ ส → 🚨 เลขาธิการสภาความมั่นคงแห่งชาติยืนยันไทยมีมาตรฐาน
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.963, 0.144], 'main_face_x': [0.443, 0.658], 'head_cut': False, 'collage': False, 'people_x': [0.316, 0.796], 'face_bottom': 0.354, 'bottom_clear': False, 'score': 6}) หมอเปรม ชี้วุฒิสภาเผชิญวิกฤตครั้งประวัติศาสตร์ จี้
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.033, 0.957, 0.098], 'main_face_x': [0.354, 0.655], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.837], 'face_bottom': 0.442, 'bottom_clear': True, 'score': 8}) เปรมศักดิ์ ชี้ วุฒิสภา เผชิญวิกฤตครั้งใหญ่ บี้ สว.
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-flash-latest 429: daily reset; no repeated request during wait
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [758, 3, 880, 91], 'main_face_x': [360, 657], 'head_cut': False, 'collage': False, 'people_x': [166, 839], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 8}) หมอเปรม ชี้วุฒิสภาเผชิญวิกฤตครั้งประวัติศาสตร์ จี้
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [758, 3, 880, 91], 'main_face_x': [360, 657], 'head_cut': False, 'collage': False, 'people_x': [166, 839], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 8}) หมอเปรม ชี้วุฒิสภาเผชิญวิกฤตครั้งประวัติศาสตร์ จี้
-  ฝากระบบ X หาภาพแทน: หมอเปรม ชี้วุฒิสภาเผชิญวิกฤตครั้งประวัติศาสตร์ จี้สว.สีน้ำเง
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [872, 55, 981, 155], 'main_face_x': [605, 903], 'head_cut': False, 'collage': True, 'people_x': [26, 962], 'face_bottom': 0.441, 'bottom_clear': True, 'score': 6}) วิเคราะห์คดีฮั้วสว. สีน้ำเงินสั่นคลอน แสวง-กกต.ปาด
-  ฝากระบบ X หาภาพแทน: วิเคราะห์คดีฮั้วสว. สีน้ำเงินสั่นคลอน แสวง-กกต.ปาดเหงื่อ ปฏิ
-  ฝากระบบ X หาภาพแทน: 30 จังหวัดจมฝุ่นพิษ ‘นครปฐม’ อ่วมเตือนสีแดงอันตรายต่อสุขภาพ 
-  ฝากระบบ X หาภาพแทน: ปีใหม่อ่วมฝุ่นพิษฟุ้ง 43 จังหวัด ‘กทม.-ปริมณฑล’ PM 2.5 กลืนเ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.038, 0.957, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) วิ่งฟรี มอเตอร์เวย์ 5 สาย ช่วงปีใหม่ 2570 เช็กเลยม
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.902, 0.14], 'main_face_x': [0.158, 0.419], 'head_cut': False, 'collage': False, 'people_x': [0.138, 0.999], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 3}) วิ่งฟรี มอเตอร์เวย์ 5 สาย ช่วงปีใหม่ 2570 เช็กเลยม
-  ฝากระบบ X หาภาพแทน: วิ่งฟรี มอเตอร์เวย์ 5 สาย ช่วงปีใหม่ 2570 เช็กเลยมีเส้นทางไห
-  ฝากระบบ X หาภาพแทน: 'วัชระ' ร้องประธานศาลฎีกา ขอโอนคดี 'อรรถวิชช์' จากศาลพัทลุงเ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) เอาแล้ว! อีสานโพลชู ‘อนุทิน’ นักการเมืองแห่งปีแม้ค
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.851, 0.016, 0.99, 0.104], 'main_face_x': [0.431, 0.578], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.978], 'face_bottom': 0.511, 'bottom_clear': True, 'score': 8}) เอาแล้ว! อีสานโพลชู ‘อนุทิน’ นักการเมืองแห่งปีแม้ค
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.809, 0.003, 0.992, 0.111], 'main_face_x': [0.046, 0.093], 'head_cut': False, 'collage': True, 'people_x': [0.046, 0.103], 'face_bottom': 0.902, 'bottom_clear': False, 'score': 4}) เอาแล้ว! อีสานโพลชู ‘อนุทิน’ นักการเมืองแห่งปีแม้ค
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.851, 0.016, 0.99, 0.104], 'main_face_x': [0.431, 0.578], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.978], 'face_bottom': 0.511, 'bottom_clear': True, 'score': 8}) เอาแล้ว! อีสานโพลชู ‘อนุทิน’ นักการเมืองแห่งปีแม้ค
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.809, 0.003, 0.992, 0.111], 'main_face_x': [0.046, 0.093], 'head_cut': False, 'collage': True, 'people_x': [0.046, 0.103], 'face_bottom': 0.902, 'bottom_clear': False, 'score': 4}) เอาแล้ว! อีสานโพลชู ‘อนุทิน’ นักการเมืองแห่งปีแม้ค
-  ฝากระบบ X หาภาพแทน: เอาแล้ว! อีสานโพลชู ‘อนุทิน’ นักการเมืองแห่งปีแม้คะแนนนิยมลด
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.963, 0.116], 'main_face_x': [0.342, 0.601], 'head_cut': False, 'collage': False, 'people_x': [0.203, 0.999], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 6}) อีสานโพล เปิดรางวัลแห่งปีของคนอีสาน 2569 ยก ‘อนุทิ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.003, 0.99, 0.113], 'main_face_x': [0.046, 0.093], 'head_cut': False, 'collage': False, 'people_x': [0.046, 0.1], 'face_bottom': 0.932, 'bottom_clear': False, 'score': 6}) อีสานโพล เปิดรางวัลแห่งปีของคนอีสาน 2569 ยก ‘อนุทิ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.47, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 7}) อีสานโพล เปิดรางวัลแห่งปีของคนอีสาน 2569 ยก ‘อนุทิ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.857, 0.016, 0.993, 0.088], 'main_face_x': [0.413, 0.584], 'head_cut': False, 'collage': False, 'people_x': [0.117, 0.992], 'face_bottom': 0.528, 'bottom_clear': True, 'score': 9}) อีสานโพล เปิดรางวัลแห่งปีของคนอีสาน 2569 ยก ‘อนุทิ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.003, 0.99, 0.113], 'main_face_x': [0.046, 0.093], 'head_cut': False, 'collage': False, 'people_x': [0.046, 0.1], 'face_bottom': 0.932, 'bottom_clear': False, 'score': 6}) อีสานโพล เปิดรางวัลแห่งปีของคนอีสาน 2569 ยก ‘อนุทิ
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.77], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) ‘มท.3‘ลุยจุดชาร์จ EV ฉุกเฉิน 6 จังหวัด พร้อมบริการ
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.41, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 8}) ‘มท.3‘ลุยจุดชาร์จ EV ฉุกเฉิน 6 จังหวัด พร้อมบริการ
-  ฝากระบบ X หาภาพแทน: ‘มท.3‘ลุยจุดชาร์จ EV ฉุกเฉิน 6 จังหวัด พร้อมบริการน้ำดื่ม ฟร
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 14 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+ควรมีถึงตอนนี้ ~23 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 57/60 unchanged items
-  Group same event: The calm before the storm: Mourinho's plan ahead of two rele + 1 alternate sources
-  Ranked 39 distinct eligible events from 60 candidates
-  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
-  ฝากระบบ X หาภาพแทน: Mourinho takes sly swipe at old rival Wenger after Real Madr
+  AI score cache: 1/60 unchanged items
+  Ranked 44 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Fabrizio Romano confirma el plan del Real Madrid con Michael → 🔥 รายงานระบุ โอลิเซ่ อาจย้ายซบ เรอัล มาดริด ในอนาค
+  ตัดก่อนเขียน (ซ้ำ): El Real Madrid ultima el fichaje de JJ Gabriel: así será el  → ⚪️ แผนเด็ด เรอัล มาดริด กับ เจเจ กาเบรียล แนวรุกดา
+  ตัดก่อนเขียน (ซ้ำ): Rüdiger gana peso en la planificación deportiva del Real Mad → ⚪️ รือดิเกอร์อยากอยู่ต่อ แต่ไม่ปิดประตูข้อเสนออื่น
+  ตัดก่อนเขียน (ซ้ำ): AS: Rüdiger quiere seguir una temporada más en el Real Madri → ⚪️ รือดิเกอร์อยากอยู่ต่อ แต่ไม่ปิดประตูข้อเสนออื่น
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ฝากระบบ X หาภาพแทน: El Real Madrid de Mourinho alcanza unos registros goleadores
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: ส่องฟอร์มเต็งแชมป์ UCL เรอัลมาดริด ร้อนแรง ป๋าเชียร์เฮียเล่า
+  ฝากระบบ X หาภาพแทน: Real Madrid Boss Jose Mourinho Called a 'Donkey' as 18-Year 
+  ฝากระบบ X หาภาพแทน: Rooney has no doubt: This Real Madrid star would return Manc
+  ฝากระบบ X หาภาพแทน: "เอ็มบัปเป้" เหมาคู่ "โรนัลโด้" รับถ้วยคริสตัล 992 เม็ด สรุป
+  ฝากระบบ X หาภาพแทน: Wayne Rooney stunned by what Jude Bellingham did to him
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: 🧐 Vini Jr. to Barca? Why story isn't what it seems
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Jude Bellingham keeps proving he is the most complete player
+  ฝากระบบ X หาภาพแทน: Raphinha forces Mbappé into a comeback for the ages
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid fans will love Cristiano Ronaldo’s bold Kylian M
-  ฝากระบบ X หาภาพแทน: Real Madrid make final call on Vinicius's future as Mourinho
-  ฝากระบบ X หาภาพแทน: Kylian Mbappé Named Player of the Year at Globe Soccer Award
-  ฝากระบบ X หาภาพแทน: Rooney names Real Madrid star as his dream signing to lead M
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Fabrizio Romano confirma el plan del Real Madrid con Michael
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El nuevo papel de Trent en el Real Madrid
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid just got handed a massive Franco Mastantuono lif
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Bombazo: Antonio Nusa es el plan B del Real Madrid si no lle
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Todo lo que se sabe del fichaje de Haaland por el Real Madri
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid's Eduardo Camavinga bet is finally starting to p
-  ฝากระบบ X หาภาพแทน: Ibrahima Konaté opens up about Liverpool exit and reveals hi
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold reportedly welcomes Liverpool's inter
-  ฝากระบบ X หาภาพแทน: Former FIFA president Sepp Blatter launches verbal attack on
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold set for new Real Madrid role under Mo
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Vinicius se plantea seriamente abandonar el Real Madrid en v
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid pone precio a Álvaro Carreras y rechaza tres 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Angelo Stiller mueve ficha de cara a 2027: el Real Madrid, a
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rayan Cherki podría agitar el mercado de fichajes de enero
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Arnautovic recomienda al Real Madrid el fichaje de Declan Ri
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Fabrizio avisa al Real Madrid: la Premier League llama a la 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mourinho no da su brazo a torcer con Endrick
+  ฝากระบบ X หาภาพแทน: Raphinha obliga a Mbappé a una remontada de época
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Milan aprieta por Endrick, pero Mourinho tiene clara su p
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Haaland adelanta a Olise en la lista de prioridades del Real
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Liverpool turn to Real Madrid star to solve left-back issue 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Vinicius, con nuevo compañero de entrenamientos y bailes
-ข่าวใหม่ 33 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 44 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=12, gemini-3.5-flash-lite 503=2, gemini-flash-latest 429=1, gemini-flash-lite-latest 200=6, gemini-flash-lite-latest 503=1
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Arda Guler is putting up numbers nobody at Real Madrid can t
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Vinicius Junior’s Real Madrid future left open as Mourinho i
+  ฝากระบบ X หาภาพแทน: Transfer: Real Madrid open to selling Vinicius after falling
+  ฝากระบบ X หาภาพแทน: Would Real Madrid have to sell Vinicius or Mbappe to sign Ha
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Racing de Santander pregunta al Real Madrid por la cesión
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid no pierde de vista a Joane Gadou: otro talent
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El plan navideño de Mou: diez días de paz para dos meses de 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Arsenal estuvo tras los pasos de Chema Andrés cuando pert
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: The calm before the storm: Mourinho's plan ahead of two rele
+ข่าวใหม่ 40 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 16/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 12
+  Tao news radar: at most 5 verified news items; no forced filler.
+  AI score cache: 9/60 unchanged items
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  Group same event: หมอเปรม ชี้วุฒิสภาเผชิญวิกฤตครั้งประวัติศาสตร์ จี้สว.สีน้ำเง + 1 alternate sources
+  Group same event: “นายกฯ” ยังไม่เห็นอีสานโพลยกเป็นอันดับ 1 นักการเมืองแห่งปี ข + 1 alternate sources
+  Ranked 22 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): หมอเปรม ชี้วุฒิสภาเผชิญวิกฤตครั้งประวัติศาสตร์ จี้สว.สีน้ำเง → สื่อสภาตั้งฉายา สีน้ำเงินมาแรงจนได้บลูทูธ
+  ตัดก่อนเขียน (ซ้ำ): ‘เปรมศักดิ์’ จี้ สว.สีน้ำเงิน ชะลอโหวตองค์กรอิสระจนกว่าคดีฮั → สื่อสภาตั้งฉายา สีน้ำเงินมาแรงจนได้บลูทูธ
+  ตัดก่อนเขียน (ซ้ำ): ‘เปรมศักดิ์’ รับวุฒิสภาเผชิญวิกฤตครั้งประวัติศาสตร์ → สื่อสภาตั้งฉายา สีน้ำเงินมาแรงจนได้บลูทูธ
+  ตัดก่อนเขียน (ซ้ำ): วิกฤตสภาสูงหลัง 25 สว. หยุดปฏิบัติหน้าที่! "สว.เปรมศักดิ์" เ → ⚖️ ศาลฎีกาแผนกคดีเลือกตั้งนัดเปิดห้องพิจารณาคดีเพื
+  ตัดก่อนเขียน (ซ้ำ): กองทัพไทย โต้ข่าว สร้างรั้วชายแดน ทำเสียดินแดน 800 ไร่ไม่จริ → 🚗 เปิด 150 จุดบริการทั่วประเทศ ตรวจรถฟรี - ซ่อมเบื
+  ตัดก่อนเขียน (ซ้ำ): กองทัพไทย โต้ไม่จริง สร้างรั้วชายแดนทำเสียดินแดน 800 ไร่ ยัน → 🚗 เปิด 150 จุดบริการทั่วประเทศ ตรวจรถฟรี - ซ่อมเบื
+  ตัดก่อนเขียน (ซ้ำ): กทท. ขานรับ ‘พิพัฒน์’ไม่ย้ายท่าเรือกรุงเทพ เร่งศึกษาทิศทางกา → ท่าเรือกรุงเทพยังอยู่ ขีดหกเดือนทำแผนใหม่
+  ตัดก่อนเขียน (ซ้ำ): พิพัฒน์สั่งชัด! ไม่ย้ายท่าเรือคลองเตย กทท. เด้งรับลุยศึกษาแผ → ท่าเรือกรุงเทพยังอยู่ ขีดหกเดือนทำแผนใหม่
+  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ฝากระบบ X หาภาพแทน: ฝุ่น PM 2.5 มาแล้ว ปี 2570 คนกรุงเทพฯ เสี่ยงจมฝุ่นพิษลากยาว 
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [872, 55, 981, 155], 'main_face_x': [605, 903], 'head_cut': False, 'collage': True, 'people_x': [26, 962], 'face_bottom': 0.441, 'bottom_clear': True, 'score': 6}) วิเคราะห์คดีฮั้วสว. สีน้ำเงินสั่นคลอน แสวง-กกต.ปาด
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
+  ฝากระบบ X หาภาพแทน: วิเคราะห์คดีฮั้วสว. สีน้ำเงินสั่นคลอน แสวง-กกต.ปาดเหงื่อ ปฏิ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.034, 0.073, 0.155, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ฝุ่น PM2.5 คลุม 43 จังหวัดทั่วไทย กทม.-ปริมณฑล และ
+  ฝากระบบ X หาภาพแทน: ฝุ่น PM2.5 คลุม 43 จังหวัดทั่วไทย กทม.-ปริมณฑล และอีสาน แตะร
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.05, 0.06, 0.08, 0.14], 'main_face_x': [0.73, 1.0], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 6}) เปิดประวัติ 25 สว. ถูกศาลสั่งหยุดปฏิบัติหน้าที่ เห
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.0, 1.0], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 4}) เปิดประวัติ 25 สว. ถูกศาลสั่งหยุดปฏิบัติหน้าที่ เห
+  ฝากระบบ X หาภาพแทน: เปิดประวัติ 25 สว. ถูกศาลสั่งหยุดปฏิบัติหน้าที่ เหตุโยงคดีฮั
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.041, 0.963, 0.147], 'main_face_x': [0.457, 0.551], 'head_cut': False, 'collage': False, 'people_x': [0.378, 0.642], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 9}) ปธ.ศาลฎีกา ออกสารปีใหม่2570 บังคับใช้ กม.เข้มงวด 4
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.963, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 5}) เดอะมอลล์โคราชปิด กระทบลูกจ้าง 680 คน ประกันสังคมเ
+  ฝากระบบ X หาภาพแทน: เดอะมอลล์โคราชปิด กระทบลูกจ้าง 680 คน ประกันสังคมเร่งเข้าแจง
+  ฝากระบบ X หาภาพแทน: “สมชัย” เปิด 3 ด่านพิฆาต! แฉ 2 สว.อำนาจเจริญ ขายหมู-ขายก๋วยเ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.03, 0.15, 0.12], 'main_face_x': [0.22, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.8], 'face_bottom': 0.63, 'bottom_clear': True, 'score': 8}) กองทัพไทย โต้ข่าวสร้างรั้วชายแดนทำเสียดินแดน 800 ไ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.985, 0.115], 'main_face_x': [0.435, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.322, 0.672], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) กองทัพไทย โต้ข่าวสร้างรั้วชายแดนทำเสียดินแดน 800 ไ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.65, 0.8], 'head_cut': False, 'collage': True, 'people_x': [0.53, 0.99], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 7}) กองทัพไทย โต้ข่าวสร้างรั้วชายแดนทำเสียดินแดน 800 ไ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.985, 0.115], 'main_face_x': [0.435, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.322, 0.672], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) กองทัพไทย โต้ข่าวสร้างรั้วชายแดนทำเสียดินแดน 800 ไ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.65, 0.8], 'head_cut': False, 'collage': True, 'people_x': [0.53, 0.99], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 7}) กองทัพไทย โต้ข่าวสร้างรั้วชายแดนทำเสียดินแดน 800 ไ
+  ฝากระบบ X หาภาพแทน: กองทัพไทย โต้ข่าวสร้างรั้วชายแดนทำเสียดินแดน 800 ไร่ ยึดหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 56, 137, 126], 'main_face_x': [0.35, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.85, 'bottom_clear': False, 'score': 6}) “นายกฯ” ยังไม่เห็นอีสานโพลยกเป็นอันดับ 1 นักการเมื
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.9, 'bottom_clear': True, 'score': 8}) “นายกฯ” ยังไม่เห็นอีสานโพลยกเป็นอันดับ 1 นักการเมื
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.016, 0.985, 0.082], 'main_face_x': [0.384, 0.609], 'head_cut': False, 'collage': False, 'people_x': [0.264, 0.793], 'face_bottom': 0.518, 'bottom_clear': True, 'score': 9}) “นายกฯ” ยังไม่เห็นอีสานโพลยกเป็นอันดับ 1 นักการเมื
+  ฝากระบบ X หาภาพแทน: “นายกฯ” ยังไม่เห็นอีสานโพลยกเป็นอันดับ 1 นักการเมืองแห่งปี ข
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] มติชน: ปธ.ศาลฎีกา ออกสารปีใหม่2570 บังคับใช้ กม.เข้มงวด 4 คดีหลัก เมาขับ-พกปืน-มลพิษ-ทุจริต
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-3.5-flash-lite 429: daily reset; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=1175015305421934
+  ✓ โพสต์แล้ว id=533904023765526_1038191386025966
+Gemini waiting: 28 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=18, gemini-3.5-flash-lite 429=1, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 503=1

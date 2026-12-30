@@ -1,87 +1,65 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 42/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Ranked 28 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Thiago: "Mi salida del Real Madrid era lo mejor para las dos → 🤍 โชคดีกับเส้นทางครั้งใหม่ ติอาโก้ ปิตาร์ช!
-  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
+  AI score cache: 16/60 unchanged items
+  Group same event: Ferdinand urges Arsenal to look beyond the "expected deal":  + 1 alternate sources
+  Group same event: วินิซิอุส จูเนียร์ ตัดสินใจแล้วอำลา เรอัล มาดริด หรือไม่หลัง + 1 alternate sources
+  Ranked 37 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Transfer Centre LIVE! 'Bellingham signs Real Madrid contract → ⚪️ รายงานล่าสุด: จู๊ด เบลลิงแฮม เซ็นสัญญาใหม่ถึงปี
+  ตัดก่อนเขียน (ซ้ำ): 'Jude is the leader': Bellingham 'signs' new Real Madrid dea → ⚪️ รายงานล่าสุด: จู๊ด เบลลิงแฮม เซ็นสัญญาใหม่ถึงปี
+  ตัดก่อนเขียน (ซ้ำ): El Real Madrid vuelve al trabajo en Valdebebas → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
+  ตัดก่อนเขียน (ซ้ำ): มาดริด ตามหลัง บาร์ซ่า มากขึ้น แต่ในทีมกลับสงบสุขกว่าเดิม → ⚪️ สถานการณ์ในลีกตอนนี้แย่กว่าปีที่แล้ว แต่ห้องแต่
+  ตัดก่อนเขียน (ซ้ำ): Thiago Pitarch: “Salir cedido era lo mejor para el Real Madr → 🗣️ ปิตาร์ชเปิดใจหลังย้ายไปราซิ่ง: เพื่อกลับมาเป็นน
+  ตัดก่อนเขียน (ซ้ำ): Thiago Pitarch: "Mi salida era lo mejor para las dos partes" → 🗣️ ปิตาร์ชเปิดใจหลังย้ายไปราซิ่ง: เพื่อกลับมาเป็นน
+  คัดข่าวซ้ำออกก่อนเขียน 11 ข่าว
+  ฝากระบบ X หาภาพแทน: Ferdinand urges Arsenal to look beyond the "expected deal": 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Jude Bellingham sees rare goal in crazy game as contract dec
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid acerca posturas con Cristiano Ronaldo
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Con Vinicius camino de la salida, el Real Madrid prepara la 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid contactará con el entorno de Bastoni para abo
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Nico Paz volverá al Real Madrid en 2027 y el Manchester Unit
-  ฝากระบบ X หาภาพแทน: Jose Mourinho Ignores Jurgen Klopp Warning With ‘New Trent A
-  ฝากระบบ X หาภาพแทน: Jose Mourinho blocks Alvaro Carreras exit amid Chelsea, Live
+  ฝากระบบ X หาภาพแทน: Mourinho cambia de estrategia para afrontar el tramo decisiv
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 29/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 30/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  Group same event: สะเทือน 229 ราย! ศาลฎีการับคำร้องรื้อคดีฮั้ว สว.- สอบมติ กกต + 8 alternate sources
-  Ranked 19 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ‘สมชัย’ เปิดไทม์ไลน์ 3 คดี ‘แดง-สมพาน’ สว.อำนาจเจริญ ปมสมัคร → ⚖️ สว. และ กกต. ลุ้นระทึกช่วงต้นปี 2570 หลัง นายสม
-  ตัดก่อนเขียน (ซ้ำ): ครอบครัว อั๋ว-มายด์-บอล ยื่นประกันคดี 112 เสนอเงื่อนไขติดกำไ → ยื่นประกันอั๋ว มายด์ บอล เสนอติดกำไล
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ใช้ข่าวเดียวกันจาก THE STANDARD แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.07, 0.13, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลฎีการับคำร้อง สว. สำรอง ปมมติ กกต. คดีฮั้วเลือก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.862, 0.033, 0.985, 0.133], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลฎีการับคำร้องไต่สวนคดี “อัครวัฒน์” เพิกถอนมติ ก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) สะเทือน 229 ราย! ศาลฎีกาฯ รับคำร้อง รื้อคดีฮั้ว สว
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.957, 0.147], 'main_face_x': [0.395, 0.536], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.999], 'face_bottom': 0.457, 'bottom_clear': False, 'score': 6}) ศาลฎีการับคำร้อง สว. สำรอง ปมมติ กกต. คดีฮั้วเลือก
-  ฝากระบบ X หาภาพแทน: กกต.หนาวรับปีใหม่ ต้องตอบศาลทำไมคดีฮั้ว สว.229 เหลือแค่ 77
-  ฝากระบบ X หาภาพแทน: ตำรวจภาค 8 แจ้งข้อหา "ชัยชนะ เดชเดโช" ปมฮั้วประมูล-กรรโชกทรั
-  ฝากระบบ X หาภาพแทน: ครัวเรือนไทย ‘หนี้ลด’แต่เงินไม่เหลือ พบกว่า 8 ใน 10 มีเงินสำ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 35, 950, 138], 'main_face_x': [0.18, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.93], 'face_bottom': 0.94, 'bottom_clear': False, 'score': 7}) ชัยชนะ โพสต์ยันความบริสุทธิ์ หลังพบตร. รับทราบข้อห
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.963, 0.144], 'main_face_x': [0.413, 0.603], 'head_cut': False, 'collage': False, 'people_x': [0.024, 0.999], 'face_bottom': 0.457, 'bottom_clear': True, 'score': 8}) ธนเดช ปชน. โดนฟ้องหมิ่น อภิปรายตรวจสอบงบซ่อมอากาศย
-  ฝากระบบ X หาภาพแทน: ธนเดช ปชน. โดนฟ้องหมิ่น อภิปรายตรวจสอบงบซ่อมอากาศยาน กองบินต
-  ฝากระบบ X หาภาพแทน: “ไอซ์-รักชนก” แฉอีก อ้างเด็กเล็กถูกเกณฑ์ปรบมือเชียร์ งานบุรี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.0, 0.05, 0.18, 0.13], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สถานทูตอิหร่านชี้แจงปมผู้โดยสารตกค้างที่ภูเก็ต ชี้
-  ฝากระบบ X หาภาพแทน: สถานทูตอิหร่านชี้แจงปมผู้โดยสารตกค้างที่ภูเก็ต ชี้ผลกระทบจาก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.48, 0.985, 0.11], 'main_face_x': [0.375, 0.665], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.68], 'face_bottom': 0.44, 'bottom_clear': False, 'score': 8}) ‘จุลพันธ์’ กำชับดูแลสิทธิลูกจ้างเดอะมอลล์โคราช 680
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.72, 0.963, 0.187], 'main_face_x': [0.373, 0.647], 'head_cut': False, 'collage': False, 'people_x': [0.278, 0.759], 'face_bottom': 0.407, 'bottom_clear': False, 'score': 8}) ไตรรัตน์ ยก 6 เหตุผลค้านมติตั้ง เฉลิมชัย นั่งรักษา
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.078, 0.985, 0.984], 'main_face_x': [0.435, 0.603], 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.828], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) ไตรรัตน์ ยก 6 เหตุผลค้านมติตั้ง เฉลิมชัย นั่งรักษา
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.038, 0.978, 0.165], 'main_face_x': [0.093, 0.354], 'head_cut': False, 'collage': True, 'people_x': [0.063, 0.963], 'face_bottom': 0.536, 'bottom_clear': True, 'score': 7}) ไตรรัตน์ ยก 6 เหตุผลค้านมติตั้ง เฉลิมชัย นั่งรักษา
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ไตรรัตน์ ยก 6 เหตุผลค้านมติตั้ง เฉลิมชัย นั่งรักษา
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.812, 0.038, 0.963, 0.178], 'main_face_x': [0.081, 0.394], 'head_cut': False, 'collage': True, 'people_x': [0.038, 0.985], 'face_bottom': 0.811, 'bottom_clear': True, 'score': 8}) เซ็นคำสั่งปลด ‘ไตรรัตน์’ พ้นรักษาการเลขาฯ กสทช. ตั
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 0.046, 0.99, 0.984], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) เซ็นคำสั่งปลด ‘ไตรรัตน์’ พ้นรักษาการเลขาฯ กสทช. ตั
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.057, 0.985, 0.147], 'main_face_x': [0.638, 0.835], 'head_cut': False, 'collage': True, 'people_x': [0.076, 0.932], 'face_bottom': 0.329, 'bottom_clear': False, 'score': 6}) เซ็นคำสั่งปลด ‘ไตรรัตน์’ พ้นรักษาการเลขาฯ กสทช. ตั
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.063, 0.98, 0.984], 'main_face_x': [0.428, 0.606], 'head_cut': False, 'collage': False, 'people_x': [0.259, 0.828], 'face_bottom': 0.355, 'bottom_clear': True, 'score': 8}) เซ็นคำสั่งปลด ‘ไตรรัตน์’ พ้นรักษาการเลขาฯ กสทช. ตั
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.033, 0.985, 0.096], 'main_face_x': [0.513, 0.927], 'head_cut': False, 'collage': True, 'people_x': [0.513, 0.941], 'face_bottom': 0.775, 'bottom_clear': True, 'score': 8}) เกาหลีเหนือ “ขโมยสินทรัพย์ดิจิทัล” มูลค่า 2.3 แสนล
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.15], 'main_face_x': [0.41, 0.71], 'head_cut': False, 'collage': False, 'people_x': [0.13, 0.72], 'face_bottom': 0.68, 'bottom_clear': True, 'score': 3}) เกาหลีเหนือ “ขโมยสินทรัพย์ดิจิทัล” มูลค่า 2.3 แสนล
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 74 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=7, gemini-3.5-flash-lite 503=3, gemini-flash-latest network=1, gemini-flash-lite-latest 200=9, gemini-flash-lite-latest 503=3
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: วินิซิอุส จูเนียร์ ตัดสินใจแล้วอำลา เรอัล มาดริด หรือไม่หลัง
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Liverpool: Real Madrid reach decision on selling Alvaro Carr
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Bayern mueve ficha por Olise ante la amenaza del Real Mad
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: "Si Olise no renueva con el Bayern en verano, el Real Madrid
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Haaland, más cerca del Real Madrid que del Barcelona: el sue
+  ฝากระบบ X หาภาพแทน: Vinicius Jr to Arsenal state of play after strong Antonio Nu
+  ฝากระบบ X หาภาพแทน: €80m Man Utd and Arsenal target shocked Jose Mourinho with t
+  ฝากระบบ X หาภาพแทน: Jose Mourinho sacrifices Real Madrid midfielder for Trent Al
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 2 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3

@@ -1,71 +1,98 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 53/60 unchanged items
-  Ranked 39 distinct eligible events from 60 candidates
-  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Arda Guler is putting up numbers nobody at Real Madrid can t
-  ฝากระบบ X หาภาพแทน: Wayne Rooney stunned by what Jude Bellingham did to him
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Raphinha obliga a Mbappé a una remontada de época
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Haaland adelanta a Olise en la lista de prioridades del Real
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 29 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 6
+บนเพจวันนี้มีแล้ว 3/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 10
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 19/60 unchanged items
-  Ranked 11 distinct eligible events from 60 candidates
+  AI score cache: 24/60 unchanged items
+  Ranked 15 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): เช็กเกณฑ์สินเชื่อ BNPL ซื้อก่อนจ่ายทีหลัง สกัดคนรุ่นใหม่สร้า → 💳 แบงก์ชาติคุมเข้ม “ซื้อก่อน จ่ายทีหลัง” ดอกเบี้ยแ
+  ตัดก่อนเขียน (ซ้ำ): เริ่มแล้ว! วิ่งฟรีมอเตอร์เวย์ 5 สายถึง 4 ม.ค.นี้ → 🚗 เริ่มแล้ว! มอเตอร์เวย์ 3 สาย วิ่งฟรี 6 วัน รับปี
+  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: รัฐบาลถก 3 ชาติแก้ปมมลพิษได้ผล แม่น้ำกกใสขึ้น จ่อดันเหมืองสี
-  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.prachachat.net', port=443): Read timed out. (read )
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.375, 0.641], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.728, 'bottom_clear': True, 'score': 6}) วาระเดือดการเมืองปีแพะ ปีแห่งคดี-เขย่าระบอบสีน้ำเง
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.41, 0.985, 0.117], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) กทม.ฝุ่น PM2.5 พุ่งเกินมาตรฐาน อยู่ในเกณฑ์ เริ่มมี
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กทม.ฝุ่น PM2.5 พุ่งเกินมาตรฐาน อยู่ในเกณฑ์ เริ่มมี
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: วาระเดือดการเมืองปีแพะ ปีแห่งคดี-เขย่าระบอบสีน้ำเงิน
-  ฝากระบบ X หาภาพแทน: “หนุ่ม กรรชัย” เคลียร์ชัดม้วนเดียวจบ! เล่าปมเบื้องหลัง “จ๊ะโ
-  ฝากระบบ X หาภาพแทน: “ไอซ์ รักชนก” แฉซ้ำปมสตาฟเคาท์ดาวน์บุรีรัมย์ อ้างถูกสั่งโพสต
-  ฝากระบบ X หาภาพแทน: “รัฐบาลสารหนู-หนูเทา” มาแรง! “พิชาย” เปิดผลวิเคราะห์ฉายาการเ
-  ฝากระบบ X หาภาพแทน: ทุบสถิติ 31 ปี? "เดวิด ทิต" ลูกครึ่งไทย-สวีเดน อนาคตใหม่วงกา
-  ฝากระบบ X หาภาพแทน: ช็อก! โจรทาสยาแอบขโมยหมุดรถยึดรางรถไฟ 61 ตัว โชคดีเจ้าหน้าที
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.44, 0.86, 0.53, 0.89], 'main_face_x': [0.28, 0.48], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.58], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) 8 อาหาร ผู้เชี่ยวชาญเตือน อย่าแช่ไว้ "ประตูตู้เย็น
-  ฝากระบบ X หาภาพแทน: 8 อาหาร ผู้เชี่ยวชาญเตือน อย่าแช่ไว้ "ประตูตู้เย็น" เสี่ยงเพ
+  ฝากระบบ X หาภาพแทน: กทม.ฝุ่น PM2.5 พุ่งเกินมาตรฐาน อยู่ในเกณฑ์ เริ่มมีผลกระทบต่อ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.375, 0.641], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.728, 'bottom_clear': True, 'score': 6}) วาระเดือดการเมืองปีแพะ ปีแห่งคดี-เขย่าระบอบสีน้ำเง
+  ฝากระบบ X หาภาพแทน: งามไส้! จับ ‘ลูกชายนายก อบต.’ เมืองศรีสะเกษ เอเย่นต์ค้ายาบ้า
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.73, 0.09, 0.91, 0.16], 'main_face_x': [0.39, 0.55], 'head_cut': False, 'collage': True, 'people_x': [0.33, 0.7], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 6}) อ.ลอย กาง 6 ข้อ ตอบคำถาม คดีฮั้ว ส.ว. จาก 229 เหลื
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) อ.ลอย กาง 6 ข้อ ตอบคำถาม คดีฮั้ว ส.ว. จาก 229 เหลื
+  ฝากระบบ X หาภาพแทน: อ.ลอย กาง 6 ข้อ ตอบคำถาม คดีฮั้ว ส.ว. จาก 229 เหลือ 77 ราย อ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.41, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ‘วัส’ ผ่าปมร้องสอดคดีฮั้วของ สว.สำรอง
+  ฝากระบบ X หาภาพแทน: ‘วัส’ ผ่าปมร้องสอดคดีฮั้วของ สว.สำรอง
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.91, 0.07, 0.98, 0.19], 'main_face_x': [0.43, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.26, 0.79], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 9}) เกาหลีเหนือประณามสหรัฐโจมตีคิวบา ชี้ละเมิดอธิปไตยร
+  ฝากระบบ X หาภาพแทน: เกาหลีเหนือประณามสหรัฐโจมตีคิวบา ชี้ละเมิดอธิปไตยร้ายแรงที่ส
+  ฝากระบบ X หาภาพแทน: ไฟป่าฮาวายลามกว่า 2,530 ไร่ สั่งอพยพประชาชนหลายร้อยคน ยังไร้
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.896, 0.061, 0.985, 0.158], 'main_face_x': [0.272, 0.643], 'head_cut': False, 'collage': False, 'people_x': [0.101, 1.0], 'face_bottom': 0.849, 'bottom_clear': False, 'score': 8}) เปิดเบื้องหลังสหรัฐโจมตีคิวบา ปมข่าวกรองอิสราเอลเร
+  ฝากระบบ X หาภาพแทน: เปิดเบื้องหลังสหรัฐโจมตีคิวบา ปมข่าวกรองอิสราเอลเรื่องโดรน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.435, 0.91, 0.548, 0.938], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) "ห้องนอน" เปิดประตู vs ปิดประตู แบบไหนปลอดภัยกว่าเ
+  ฝากระบบ X หาภาพแทน: "ห้องนอน" เปิดประตู vs ปิดประตู แบบไหนปลอดภัยกว่าเมื่อไฟไหม้
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 4}) ความมั่นคงของมนุษย์:โจทย์ใหญ่ของประเทศไทยในปี 2570
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.5, 0.9], 'face_bottom': 0.6, 'bottom_clear': True, 'score': 3}) ความมั่นคงของมนุษย์:โจทย์ใหญ่ของประเทศไทยในปี 2570
-  ฝากระบบ X หาภาพแทน: ความมั่นคงของมนุษย์:โจทย์ใหญ่ของประเทศไทยในปี 2570
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.985, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) พรึบ ‘ของขวัญปีใหม่’ 16 กระทรวงมอบปชช. ลดราคาสินค้
-  ฝากระบบ X หาภาพแทน: พรึบ ‘ของขวัญปีใหม่’ 16 กระทรวงมอบปชช. ลดราคาสินค้า-ชาร์จรถอ
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
 
-[1] ไทยโพสต์: เปิด 150 จุดบริการทั่วประเทศ ‘ตรวจรถฟรี – ซ่อมเบื้องต้น’ รับปีใหม่ 2570
-  ✓ ลงสตอรี่แล้ว id=1923458612009832
-  ✓ โพสต์แล้ว id=533904023765526_1037954642716307
-Gemini waiting: 23 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=14, gemini-flash-latest 200=1
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 7/60 unchanged items
+  Ranked 36 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): El Real Madrid ultima el fichaje de JJ Gabriel: así será el  → ⚪️ เจเจ กาเบรียล เซ็นได้แค่ 3 ปี ติดกฎเหล็กฟีฟ่า
+  ตัดก่อนเขียน (ซ้ำ): AS: Rüdiger quiere seguir una temporada más en el Real Madri → ⚪️ รือดิเกอร์อยากอยู่ต่อ แต่ไม่ปิดประตูข้อเสนออื่น
+  ตัดก่อนเขียน (ซ้ำ): Thibaut Courtois just gave Real Madrid fans the update they  → ⚪️ กูร์ตัวส์ ลั่นยังไม่คิดแขวนสตั๊ด และมั่นใจว่าร่
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: Vinicius se plantea seriamente abandonar el Real Madrid en v
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid fans will love Cristiano Ronaldo’s bold Kylian M
+  ฝากระบบ X หาภาพแทน: Mourinho takes sly swipe at old rival Wenger after Real Madr
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Fabrizio Romano confirma el plan del Real Madrid con Michael
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Jude Bellingham keeps proving he is the most complete player
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid make final call on Vinicius's future as Mourinho
+  ฝากระบบ X หาภาพแทน: Kylian Mbappé Named Player of the Year at Globe Soccer Award
+  ฝากระบบ X หาภาพแทน: Rooney names Real Madrid star as his dream signing to lead M
+  ฝากระบบ X หาภาพแทน: The calm before the storm: Mourinho's plan ahead of two merc
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mourinho no da su brazo a torcer con Endrick
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Milan aprieta por Endrick, pero Mourinho tiene clara su p
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Todo lo que se sabe del fichaje de Haaland por el Real Madri
+  ฝากระบบ X หาภาพแทน: Mourinho refuses to budge on Endrick
+  ฝากระบบ X หาภาพแทน: Mourinho holds firm on Endrick stance
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Arnautovic recomienda al Real Madrid el fichaje de Declan Ri
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rüdiger gana peso en la planificación deportiva del Real Mad
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El nuevo papel de Trent en el Real Madrid
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El plan navideño de Mou: diez días de paz para dos meses de 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid just got handed a massive Franco Mastantuono lif
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Bombazo: Antonio Nusa es el plan B del Real Madrid si no lle
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid's Eduardo Camavinga bet is finally starting to p
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Vinicius, con nuevo compañero de entrenamientos y bailes
+  ฝากระบบ X หาภาพแทน: Ibrahima Konaté opens up about Liverpool exit and reveals hi
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold set for new Real Madrid role under Mo
+  ฝากระบบ X หาภาพแทน: 'He wouldn't be happy': Robbie Keane believes Haaland is mor
+  ฝากระบบ X หาภาพแทน: ‘The only option is Barcelona’ - Erling Haaland tipped to jo
+ข่าวใหม่ 33 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 18 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=14

@@ -1,97 +1,86 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 29/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~75 โพสต์ → รอบนี้โพสต์ 12
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 43/60 unchanged items
-  Ranked 11 distinct eligible events from 60 candidates
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ราชกิจจาฯ เผยแพร่ 15 ข้อคำแนะนำปธ.ศาลฎีกา เปิดทางผ
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.739, 0.041, 0.985, 0.163], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) มิตรแท้-ไทยไพบูลย์ ยกเว้นค่าเสียหายส่วนแรก คนขับไร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.02, 0.31, 0.04], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) มิตรแท้-ไทยไพบูลย์ ยกเว้นค่าเสียหายส่วนแรก คนขับไร
-  ฝากระบบ X หาภาพแทน: มิตรแท้-ไทยไพบูลย์ ยกเว้นค่าเสียหายส่วนแรก คนขับไร้ชื่อในกรม
-  ฝากระบบ X หาภาพแทน: ฐานข้อมูลแก้มลพิษ Archives
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.985, 0.169], 'main_face_x': [0.076, 0.395], 'head_cut': False, 'collage': True, 'people_x': [0.076, 0.924], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 7}) ทอ.เล็งยืดผูกพันงบ 10 ปี ซื้อกริพเพน 8 ลำ กว่า 6 ห
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.97, 0.095], 'main_face_x': [0.13, 0.38], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.99], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) ทอ.เล็งยืดผูกพันงบ 10 ปี ซื้อกริพเพน 8 ลำ กว่า 6 ห
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.033, 0.985, 0.094], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ทอ.เล็งยืดผูกพันงบ 10 ปี ซื้อกริพเพน 8 ลำ กว่า 6 ห
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.97, 0.095], 'main_face_x': [0.13, 0.38], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.99], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) ทอ.เล็งยืดผูกพันงบ 10 ปี ซื้อกริพเพน 8 ลำ กว่า 6 ห
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.033, 0.985, 0.094], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ทอ.เล็งยืดผูกพันงบ 10 ปี ซื้อกริพเพน 8 ลำ กว่า 6 ห
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.963, 0.14], 'main_face_x': [0.143, 0.36], 'head_cut': False, 'collage': True, 'people_x': [0.125, 0.978], 'face_bottom': 0.493, 'bottom_clear': True, 'score': 6}) ทอ. ลุยจัดหา กริพเพน 8 ลำ วงเงิน 6 หมื่นล้าน ขยายง
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.914, 0.013, 0.985, 0.076], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.46, 0.505], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ทอ. ลุยจัดหา กริพเพน 8 ลำ วงเงิน 6 หมื่นล้าน ขยายง
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.01, 0.98, 0.11], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) ทอ. ลุยจัดหา กริพเพน 8 ลำ วงเงิน 6 หมื่นล้าน ขยายง
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.824, 0.038, 0.978, 0.158], 'main_face_x': [0.108, 0.375], 'head_cut': False, 'collage': True, 'people_x': [0.032, 0.985], 'face_bottom': 0.536, 'bottom_clear': False, 'score': 6}) ทอ. ลุยจัดหา กริพเพน 8 ลำ วงเงิน 6 หมื่นล้าน ขยายง
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.78], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) ‘ทวี’ ลงนาม 3 คำสั่งปรับโครงสร้างพรรคประชาชาติ ตั้
-  ฝากระบบ X หาภาพแทน: ‘ทวี’ ลงนาม 3 คำสั่งปรับโครงสร้างพรรคประชาชาติ ตั้ง 11 กก.บห
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.041, 0.95, 0.111], 'main_face_x': [0.395, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.301, 0.732], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 6}) ‘ศุภจี’ ส่งท้ายปี เปิดใจงานพาณิชย์ไม่ง่าย ชวนทบทวน
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ไทยโพสต์: ทอ. เล็งขยายเวลาผูกพันงบ 10 ปี ซื้อเครื่องบิน ‘กริพเพน’ 8 ลำ กว่า 6 หมื่นล้านบาท
-  ถอดชื่อไทยใหม่ 5 ชื่อ
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1974615227251317
-  ✓ โพสต์แล้ว id=533904023765526_1039692335875871
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~39 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Pundits (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Henry%20OR%20Carragher%20OR%20Ferdinand%20OR%20Neville%20OR%20Rooney%20OR%20Keane%20OR%20Hargreaves%20OR%20Owen%20OR%20Richards%20OR%20Scholes%20OR%20Shearer%20OR%20Lineker%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Mourinho (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mourinho%20%22Real%20Madrid%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Leyendas (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20%28Guti%20OR%20Arbeloa%20OR%20Valdano%20OR%20%22Roberto%20Carlos%22%20OR%20Casillas%20OR%20Ramos%20OR%20Marcelo%20OR%20Kaka%20OR%20Ronaldo%20OR%20Zidane%29%20elogia%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: Google News ไทย (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%20%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94%22%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: The Athletic (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Anytimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: AS English (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
+[!] ดึงข่าวไม่ได้: Relevo (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Arelevo.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 52/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  AI score cache: 7/45 unchanged items
   Group same event: Alarma en el Real Madrid: Courtois se lesiona en el último e + 1 alternate sources
-  Group same event: Alarm at Real Madrid: Thibaut Courtois forced out of trainin + 1 alternate sources
-  Group same event: La Liga title race: Jose Mourinho convinced Real Madrid can  + 1 alternate sources
-  Ranked 40 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Courtois out three weeks with ankle sprain → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
-  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Courtois out three weeks with ankle sprain → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
-  ตัดก่อนเขียน (ซ้ำ): Cristiano Ronaldo just handed Real Madrid's Arda Guler the u → 🤍 เมื่อยุคของโรนัลโด้และเมสซี่กำลังจะผ่านไป หนึ่งใ
-  ตัดก่อนเขียน (ซ้ำ): Rodrygo: “Me veo muy motivado para volver y ser el Rodrygo q → 🤍 ราชันปิดท้ายปี 2026 ด้วยรอยยิ้มของแฟนบอล
-  ตัดก่อนเขียน (ซ้ำ): El Madrid se llena de optimismo para 2027: "Va a ser un año  → 🤍 ราชันปิดท้ายปี 2026 ด้วยรอยยิ้มของแฟนบอล
-  ตัดก่อนเขียน (ซ้ำ): El Madrid celebra su tradicional entrenamiento navideño con  → 🤍 ราชันปิดท้ายปี 2026 ด้วยรอยยิ้มของแฟนบอล
-  ตัดก่อนเขียน (ซ้ำ): El Madrid celebra su tradicional entrenamiento navideño con  → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
-  ตัดก่อนเขียน (ซ้ำ): El Madrid celebra su tradicional entrenamiento navideño con  → 🚨 สื่อสเปนรายงาน กูร์ตัวส์ถอนตัวจากการซ้อม รอตรวจอ
-  ตัดก่อนเขียน (ซ้ำ): Thiago Pitarch explains his decision to leave Real Madrid on → 🗣️ ปิตาร์ชเปิดใจหลังย้ายไปราซิ่ง: เพื่อกลับมาเป็นน
-  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
+  Ranked 27 distinct eligible events from 45 candidates
+  ตัดก่อนเขียน (ซ้ำ): Sources: Real Madrid's Courtois out 3 weeks with ankle injur → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
+  ตัดก่อนเขียน (ซ้ำ): Se confirma el alcance de la lesión de Courtois: contratiemp → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
+  ตัดก่อนเขียน (ซ้ำ): Courtois gets injured in the open training session! → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
+  ตัดก่อนเขียน (ซ้ำ): Alarma en el Real Madrid: Courtois se lesiona en el último e → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
+  ตัดก่อนเขียน (ซ้ำ): Courtois se retira del entrenamiento navideño del Real Madri → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid agree deal with Man Utd to sign 16-year-old JJ G → ⚪️ เจเจ กาเบรียล เซ็นได้แค่ 3 ปี ติดกฎเหล็กฟีฟ่า
+  ตัดก่อนเขียน (ซ้ำ): Sources: Real Madrid and Man United agree deal for JJ Gabrie → ⚪️ เจเจ กาเบรียล เซ็นได้แค่ 3 ปี ติดกฎเหล็กฟีฟ่า
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid have finalised the signing of JJ Gabriel → ⚪️ เจเจ กาเบรียล เซ็นได้แค่ 3 ปี ติดกฎเหล็กฟีฟ่า
+  ตัดก่อนเขียน (ซ้ำ): El Real Madrid cierra el fichaje de JJ Gabriel → ⚪️ เจเจ กาเบรียล เซ็นได้แค่ 3 ปี ติดกฎเหล็กฟีฟ่า
+  ตัดก่อนเขียน (ซ้ำ): ไม่พลิกโผ เจเจ กาเบรียล อดีตแข้งเทพ แมนยู เซ็นร่วมทัพ เรอัล  → ⚪️ เจเจ กาเบรียล เซ็นได้แค่ 3 ปี ติดกฎเหล็กฟีฟ่า
+  คัดข่าวซ้ำออกก่อนเขียน 15 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
-  ฝากระบบ X หาภาพแทน: Rodrygo entusiasma al madridismo con su último mensaje
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Ferdinand urges Arsenal to sign Vinicius: “Take a risk and y
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rodrygo: "Me veo motivado para volver a ser el jugador que c
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 5 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Vinicius: "A 2027 le pido títulos para el Madrid, que es lo 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Un susto, muchos golazos, un taconazo y una promesa: "Hay qu
+  ฝากระบบ X หาภาพแทน: Rodrygo sends a passionate message ahead of his Real Madrid 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid must stay cautious with Thibaut Courtois after f
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid players see Jude Bellingham as the leader they b
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Una hora con Bellingham: así se ejerce de líder y se gana a 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Vinícius set for the Real Madrid exit door? The Brazilian is
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Two absurd stats prove Real Madrid rely on Jude Bellingham, 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Nico Paz rechazó al Real Madrid con una llamada a Mourinho: 
-  ฝากระบบ X หาภาพแทน: Real Madrid youngster opens up on exit - 'Mourinho told me h
+  ฝากระบบ X หาภาพแทน: Trent Alexander Arnold ‘set for shock full-time position cha
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 20 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6, gemini-3.5-flash-lite 503=3, gemini-flash-latest 200=1, gemini-flash-lite-latest 200=13
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 30/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athairath.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: อมรินทร์ทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aamarintv.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: PPTV (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apptvhd36.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ช่อง 3 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Ach3plus.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: เดลินิวส์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adailynews.co.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: Sanook (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asanook.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: Thai PBS (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athaipbs.or.th%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: TNN (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Atnnthailand.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: เนชั่นทีวี (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anationtv.tv%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: workpoint TODAY (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: กรุงเทพธุรกิจ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abangkokbiznews.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ช่องวัน31 (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aone31.net%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ผู้จัดการออนไลน์ (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amgronline.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: แนวหน้า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anaewna.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ข่าวการเมือง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%84%E0%B9%89%E0%B8%B2%E0%B8%99%20OR%20%E0%B8%AD%E0%B8%A0%E0%B8%B4%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A2%20OR%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AF%20OR%20%E0%B8%AA%E0%B8%AA.%20%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%20OR%20%E0%B8%8B%E0%B8%B1%E0%B8%94%20OR%20%E0%B8%AA%E0%B8%A7%E0%B8%99%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ข่าวดราม่า (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%94%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2%20OR%20%E0%B9%84%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%A5%20OR%20%E0%B9%81%E0%B8%89%20OR%20%E0%B8%97%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8C%E0%B8%A5%E0%B8%87%20OR%20%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%99%E0%B9%87%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+[!] ดึงข่าวไม่ได้: ข่าวคดีดัง (503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%B8%E0%B8%A1%20OR%20%E0%B8%A8%E0%B8%B2%E0%B8%A5%20OR%20%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%AD%E0%B8%AA%E0%B9%84%E0%B8%AD%20OR%20%E0%B8%9F%E0%B8%AD%E0%B8%81%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%20OR%20%E0%B8%97%E0%B8%B8%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%95%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  AI score cache: 11/45 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+  Ranked 2 distinct eligible events from 45 candidates
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.739, 0.041, 0.985, 0.163], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) มิตรแท้-ไทยไพบูลย์ ยกเว้นค่าเสียหายส่วนแรก คนขับไร
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.02, 0.31, 0.04], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) มิตรแท้-ไทยไพบูลย์ ยกเว้นค่าเสียหายส่วนแรก คนขับไร
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/6479294/)
+ข่าวใหม่ 2 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6

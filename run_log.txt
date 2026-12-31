@@ -1,126 +1,74 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~33 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 46/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 54 (char 53)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Group same event: Alarma en el Real Madrid: Courtois se lesiona en el último e + 1 alternate sources
-  Ranked 35 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): El Madrid celebra su tradicional entrenamiento navideño con  → 🚨 สื่อสเปนรายงาน กูร์ตัวส์ถอนตัวจากการซ้อม รอตรวจอ
-  ตัดก่อนเขียน (ซ้ำ): El último entrenamiento del Real Madrid en 2026, foto a foto → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
-  ตัดก่อนเขียน (ซ้ำ): En directo: entrenamiento del Real Madrid a puertas abiertas → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid return to training after the Christmas break → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
-  ตัดก่อนเขียน (ซ้ำ): El Real Madrid despedirá el año con un entrenamiento ante su → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid were absolutely right to block Man Utd's Eder Mi → 🚨 แมนยูไม่ได้ถามแค่มิลิเตา! รายงานล่าสุดเผยสอบถามร
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid resume training as Mourinho steps up preparation → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
-  ตัดก่อนเขียน (ซ้ำ): Thiago Pitarch explains his decision to leave Real Madrid on → 🗣️ ปิตาร์ชเปิดใจหลังย้ายไปราซิ่ง: เพื่อกลับมาเป็นน
-  ตัดก่อนเขียน (ซ้ำ): El Real Madrid recibe propuestas por el "nuevo" Nico Paz y F → ⚪️ รายงานล่าสุด: จู๊ด เบลลิงแฮม เซ็นสัญญาใหม่ถึงปี
-  คัดข่าวซ้ำออกก่อนเขียน 13 ข่าว
-  ฝากระบบ X หาภาพแทน: สื่อสเปนเผยราชันชุดขาว ต่อสัญญาใหม่เบลลิงแฮมแล้ว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 26/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 28/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 24/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  (ให้คะแนนข่าวไม่ได้ ลองใหม่: Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionP)
-  Ranked 23 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ทบ.ซัดกัมพูชาหยุดเฟกนิวส์ ไทยสูญเสียทั้งทหาร-พลเรือน ค้านจัด → 🚨 กองทัพบกออกโรงโต้เดือด! ไม่เห็นด้วยกับการที่ศูนย
-  ตัดก่อนเขียน (ซ้ำ): ทอ. เล็งขยายเวลาผูกพันงบ 10 ปี ซื้อเครื่องบิน ‘กริพเพน’ 8 ลำ → สีหศักดิ์จ่อเชิญทูตอิหร่าน คุยปมระงับบิน
-  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
+  AI score cache: 19/60 unchanged items
+  Group same event: ‘กองทัพอากาศ’จ่อขอขยายเวลาผูกผันงบ 10 ปี ซื้อ‘กริฟเพน’ 8 ลำ  + 1 alternate sources
+  Ranked 12 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): วางกำลังตำรวจ 2,220 นาย คุมเข้มความปลอดภัย Central World Cou → ระดมกำลัง 2,220 นาย รับเคานต์ดาวน์เซ็นทรัลเวิลด์
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ 1 ม.ค. 2570 เบนซิน-ดีเซล-แก๊สโซฮอล์ ลิตรล
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ (1 ม.ค. 70) เบนซิน-ดีเซล อัปเดตล่าสุด ปตท
-  ฝากระบบ X หาภาพแทน: ทบ.ไม่เห็นด้วยกัมพูชาจัดแสดงซากอาวุธที่อ้างเป็นของไทย
-  ฝากระบบ X หาภาพแทน: คดีการเมืองหล่นทับ “รัฐบาลอนุทิน” ปี 2570 ร้อนแน่ | NEWSROOM
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.057, 0.963, 0.165], 'main_face_x': [0.183, 0.347], 'head_cut': False, 'collage': False, 'people_x': [0.077, 0.825], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 7}) เอกราช ท้า รมว.กลาโหมฟ้องเอง ปมซักฟอกทุจริตน้ำมัน 
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ฝากระบบ X หาภาพแทน: เอกราช ท้า รมว.กลาโหมฟ้องเอง ปมซักฟอกทุจริตน้ำมัน เลิกหลบหลั
-  ฝากระบบ X หาภาพแทน: โจทย์ใหญ่ไทยเข้า OECD! สงครามล่า "ทุนสีเทา-อาชญากรรมภาษี" เม
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ราชกิจจาฯ เผยแพร่ 15 ข้อคำแนะนำปธ.ศาลฎีกา เปิดทางผ
-  ฝากระบบ X หาภาพแทน: ราชกิจจาฯ เผยแพร่ 15 ข้อคำแนะนำปธ.ศาลฎีกา เปิดทางผู้เสียหายฟ
-  ฝากระบบ X หาภาพแทน: “เท้ง” ส่งสารปีใหม่ 2570 ยังเห็นแสงแห่งความหวัง ร่วมเดินหน้า
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.984, 0.115], 'main_face_x': [0.163, 0.493], 'head_cut': False, 'collage': True, 'people_x': [0.038, 0.983], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) หมาแก่ โชว์หมายศาล เผยเป็นเกียรติยิ่งเป็นจำเลยร่วม
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.735, 0.992, 0.925], 'main_face_x': [0.117, 0.264], 'head_cut': False, 'collage': True, 'people_x': [0.117, 0.322], 'face_bottom': 0.547, 'bottom_clear': True, 'score': 4}) หมาแก่ โชว์หมายศาล เผยเป็นเกียรติยิ่งเป็นจำเลยร่วม
-  ฝากระบบ X หาภาพแทน: หมาแก่ โชว์หมายศาล เผยเป็นเกียรติยิ่งเป็นจำเลยร่วม ธนเดช โดน
-  ฝากระบบ X หาภาพแทน: เดือดสนั่น สส.หญิงสวนกลับ สว. เสนอเก็บภาษีคนโสด ลั่นมดลูกไม่
-  ฝากระบบ X หาภาพแทน: ราชกิจจาฯ เผยแพร่ คำแนะนำของประธานศาลฎีกา 15 ข้อ ต่อการดำเนิ
+  ใช้ข่าวเดียวกันจาก เดลินิวส์ แทนลิงก์ Google (มีภาพ)
+  ฝากระบบ X หาภาพแทน: เสริมสร้างความรับผิดชอบขององค์กรพรรคในการป้องกันและปราบปรามก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.985, 0.169], 'main_face_x': [0.076, 0.395], 'head_cut': False, 'collage': True, 'people_x': [0.076, 0.924], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 7}) ทอ.เล็งยืดผูกพันงบ 10 ปี ซื้อกริพเพน 8 ลำ กว่า 6 ห
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: ทอ.เล็งยืดผูกพันงบ 10 ปี ซื้อกริพเพน 8 ลำ กว่า 6 หมื่นล้าน ท
+  ฝากระบบ X หาภาพแทน: สมเด็จพระสังฆราช ประทานพระคติธรรมเนื่องในวันขึ้นปีใหม่ 2570
+  ฝากระบบ X หาภาพแทน: 🔥LIVE เอาแล้ว! ศาลฎีการับไต่สวนคำร้อง “อัครวัฒน์” รื้อคดีฮั้
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.643, 0.063, 0.985, 0.138], 'main_face_x': [0.623, 0.915], 'head_cut': False, 'collage': True, 'people_x': [0.623, 1.0], 'face_bottom': 0.435, 'bottom_clear': True, 'score': 7}) ‘วัส’ ผ่าคดีฮั้วสว. 229 ราย ชี้ 2 ประเด็นชี้ชะตา อ
-  ฝากระบบ X หาภาพแทน: ‘วัส’ ผ่าคดีฮั้วสว. 229 ราย ชี้ 2 ประเด็นชี้ชะตา อำนาจศาลฎีก
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.015, 0.99, 0.093], 'main_face_x': [[0.065, 0.301]], 'head_cut': False, 'collage': True, 'people_x': [0.065, 0.301], 'face_bottom': 0.814, 'bottom_clear': True, 'score': 6}) เลขาฯ นายก ทน.โคราช เผย ควันปิ้งย่างฉลองปีใหม่ เป็
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.871, 0.016, 0.993, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.548, 0.672], 'face_bottom': 0.514, 'bottom_clear': True, 'score': 4}) เลขาฯ นายก ทน.โคราช เผย ควันปิ้งย่างฉลองปีใหม่ เป็
-  ฝากระบบ X หาภาพแทน: เลขาฯ นายก ทน.โคราช เผย ควันปิ้งย่างฉลองปีใหม่ เป็นเหตุ ทำค่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.051, 0.965, 0.144], 'main_face_x': [0.669, 0.769], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.829], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 6}) วิกฤตงบฯปี70! ราชทัณฑ์ ถูกหั่นค่าเวรผู้คุม เหลือ 2
-  ฝากระบบ X หาภาพแทน: วิกฤตงบฯปี70! ราชทัณฑ์ ถูกหั่นค่าเวรผู้คุม เหลือ 200 บาท ผู้
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.81, 0.05, 0.9, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.55, 0.69], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) ด่วน! เกิดเหตุรถบรรทุกน้ำมันระเบิด พบผู้เสียชีวิต 
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.015, 0.994, 0.144], 'main_face_x': [0.165, 0.323], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.991], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) ด่วน! เกิดเหตุรถบรรทุกน้ำมันระเบิด พบผู้เสียชีวิต 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.69, 0.978, 1.0], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ด่วน! เกิดเหตุรถบรรทุกน้ำมันระเบิด พบผู้เสียชีวิต 
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ใช้ภาพจากข่าวเดียวกันของ มติชน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.34, 0.07, 0.16, 0.13], 'main_face_x': [0.32, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.16, 1.0], 'face_bottom': 0.82, 'bottom_clear': True, 'score': 9}) ทรัมป์ลงนามเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่ม
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.8], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 4}) ทรัมป์ลงนามเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่ม
-  ฝากระบบ X หาภาพแทน: ทรัมป์ลงนามเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่ม 1 ม.ค. 20
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': True, 'score': 8}) คืนนี้รถไฟฟ้าวิ่งถึงตี 2 “ขร.” กำชับผู้ให้บริการ ร
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.79], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 7}) คืนนี้รถไฟฟ้าวิ่งถึงตี 2 “ขร.” กำชับผู้ให้บริการ ร
-  ฝากระบบ X หาภาพแทน: คืนนี้รถไฟฟ้าวิ่งถึงตี 2 “ขร.” กำชับผู้ให้บริการ รับมือคนแห่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[0.908, 0.94, 0.978, 0.175]], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ทางหลวงเปิดช่องทางพิเศษระบายรถกว่า 6.8 แสนคัน M6 ช
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.899, 0.05, 0.985, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.548, 0.704], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ตุรกีย้ายขีปนาวุธ “เอส-400” ออกจากประเทศ หวังสหรัฐ
-  ฝากระบบ X หาภาพแทน: ตุรกีย้ายขีปนาวุธ “เอส-400” ออกจากประเทศ หวังสหรัฐยกเลิกคว่ำ
-ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 4 (สำรอง 0)
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.024, 0.985, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 4}) เลขาฯ นายก ทน.โคราช เผย ควันปิ้งย่างฉลองปีใหม่ เป็
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
 [1] เดลินิวส์: ‘กองทัพอากาศ’ จ่อขอขยายเวลาผูกพันงบ 10 ปี ซื้อ ‘กริพเพน’ 8 ลำ กว่า 6 หมื่นล้าน
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าว Ch7HD NEWS บนไมโครโฟน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนไมโครโฟน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
 
-[2] ข่าวสด: ด่วน! เกิดเหตุรถบรรทุกน้ำมันระเบิด พบผู้เสียชีวิต 1 ราย เจ้าหน้าที่เร่งเข้าควบคุมสถานการณ์
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1759106199174515
-  ✓ โพสต์แล้ว id=533904023765526_1039510302560741
-
-[3] ไทยโพสต์: ‘เท้ง’ ส่งสารปีใหม่ 2570 เดินหน้าสู่ปีที่อำนาจเป็นของประชาชน
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
-[4] เดลินิวส์: ทางหลวงเปิดช่องทางพิเศษระบายรถกว่า 6.8 แสนคัน M6 ช่วยแบ่งเบารถมิตรภาพ 47% ช่วงปีใหม่
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ตั้งเวลาโพสต์ 19:36
-  ✓ ลงสตอรี่แล้ว id=2608824186195382
-  ✓ โพสต์แล้ว id=1039511499227288
-Gemini waiting: 42 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=28, gemini-3.5-flash-lite 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=3, gemini-flash-lite-latest 503=1
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 39/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+  Group same event: Alarma en el Real Madrid: Courtois se lesiona en el último e + 1 alternate sources
+  Ranked 28 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s Thibaut Courtois injured: What injury does he  → 🚨 สื่อสเปนรายงาน กูร์ตัวส์ถอนตัวจากการซ้อม รอตรวจอ
+  ตัดก่อนเขียน (ซ้ำ): สื่อสเปนเผยราชันชุดขาว ต่อสัญญาใหม่เบลลิงแฮมแล้ว → ⚪️ รายงานล่าสุด: จู๊ด เบลลิงแฮม เซ็นสัญญาใหม่ถึงปี
+  คัดข่าวซ้ำออกก่อนเขียน 12 ข่าว
+  ฝากระบบ X หาภาพแทน: Ferdinand urges Arsenal to sign Vinicius: “Take a risk and y
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: Vinicius: "A 2027 le pido títulos para el Madrid, que es lo 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Un susto, muchos golazos, un taconazo y una promesa: "Hay qu
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Nico Paz rechazó al Real Madrid con una llamada a Mourinho: 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Fabrizio Romano avanza la posible salida de Rüdiger del Real
+  ฝากระบบ X หาภาพแทน: Vinícius set for the Real Madrid exit door? The Brazilian is
+  ฝากระบบ X หาภาพแทน: Former Real Madrid academy star rejected summer reunion desp
+  ฝากระบบ X หาภาพแทน: Jose Mourinho's coaching staff convinced Real Madrid can cha
+  ฝากระบบ X หาภาพแทน: Real Madrid youngster opens up on exit - 'Mourinho told me h
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: The year of Bellingham's resurrection
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: 2026, el año de la resurrección de Bellingham
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Ibrahima Konate's brutal honesty makes his Real Madrid form 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Ibrahima Konate sets huge personal objective at Real Madrid
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Si sancionan al Manchester City, Bouaddi vuelve a ser una op
+ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 15 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10, gemini-flash-latest 200=1

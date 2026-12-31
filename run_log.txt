@@ -1,89 +1,143 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 4/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Ranked 1 distinct eligible events from 60 candidates
-  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
-ข่าวใหม่ 0 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 21/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 22/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~57 โพสต์ → รอบนี้โพสต์ 12
   Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยโพสต์ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read timeout=20))
-  AI score cache: 18/60 unchanged items
-  Group same event: ทบ.ค้านกัมพูชาจัดแสดงซากอาวุธอ้างว่าเป็นของไทยกลางกรุงพนมเปญ + 1 alternate sources
-  Group same event: ‘วัส’ ผ่าคดีฮั้วสว. 229 ราย ชี้ 2 ประเด็นชี้ชะตา อำนาจศาลฎีก + 2 alternate sources
-  Ranked 32 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ทบ.ค้านกัมพูชาจัดแสดงซากอาวุธอ้างว่าเป็นของไทยกลางกรุงพนมเปญ → 🚨 กองทัพบกออกโรงโต้เดือด! ไม่เห็นด้วยกับการที่ศูนย
-  ตัดก่อนเขียน (ซ้ำ): ตร.เจอจุดมือปืน ซุ่มลั่นไกใส่ ‘สจ.ชัย’ คาเวทีงานปีใหม่ เร่งค → 🚨 เกิดเหตุอุกอาจมือปืนซุ่มยิง นายฐิติพันธ์ จางศิริ
-  ตัดก่อนเขียน (ซ้ำ): ทบ.ซัดกัมพูชาหยุดเฟกนิวส์ ไทยสูญเสียทั้งทหาร-พลเรือน ค้านจัด → 🚨 กองทัพบกออกโรงโต้เดือด! ไม่เห็นด้วยกับการที่ศูนย
-  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 26/60 unchanged items
+  Ranked 29 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): "สีหศักดิ์" ลั่นทูตอิหร่านพูดไม่หมดปมระงับเที่ยวบิน เตรียมเช → สีหศักดิ์จ่อเชิญทูตอิหร่าน คุยปมระงับบิน
+  ตัดก่อนเขียน (ซ้ำ): นายกเทศบาลเมืองชุมเห็ด สวน “ไอซ์ รักชนก” ไม่เคยบริหารงานใหญ่ → นายกเทศบาลโต้รักชนก ยันช่วยงานโดรนสมัครใจ
+  ตัดก่อนเขียน (ซ้ำ): สีหศักดิ์แจงระงับเที่ยวบินอิหร่านเป็นเรื่องของความปลอดภัย ยั → สีหศักดิ์จ่อเชิญทูตอิหร่าน คุยปมระงับบิน
+  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: ค่าฝุ่น PM2.5 วันนี้ กทม. เกินมาตรฐานทุกเขต ยานนาวาพุ่งสูงสุ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.03, 0.08, 0.11], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.49], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) ราคาน้ำมันพรุ่งนี้ 1 มกราคม 2570 อัปเดตล่าสุด "เบน
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ 1 ม.ค. 2570 เบนซิน-ดีเซล-แก๊สโซฮอล์ ลิตรล
-  ฝากระบบ X หาภาพแทน: คดีการเมืองหล่นทับ “รัฐบาลอนุทิน” ปี 2570 ร้อนแน่ | NEWSROOM
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.057, 0.963, 0.165], 'main_face_x': [0.183, 0.347], 'head_cut': False, 'collage': False, 'people_x': [0.077, 0.825], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 7}) เอกราช ท้า รมว.กลาโหมฟ้องเอง ปมซักฟอกทุจริตน้ำมัน 
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ฝากระบบ X หาภาพแทน: เอกราช ท้า รมว.กลาโหมฟ้องเอง ปมซักฟอกทุจริตน้ำมัน เลิกหลบหลั
-  ฝากระบบ X หาภาพแทน: POLITICS: ‘รุทธพล’ คาดยอดความเสียหายคดี ‘กัน จอมพลัง’ อาจเกิ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ราชกิจจาฯ เผยแพร่ 15 ข้อคำแนะนำปธ.ศาลฎีกา เปิดทางผ
+  ฝากระบบ X หาภาพแทน: ราชกิจจาฯ เผยแพร่ 15 ข้อคำแนะนำปธ.ศาลฎีกา เปิดทางผู้เสียหายฟ
+  ฝากระบบ X หาภาพแทน: “พริษฐ์” ลุยแก้ รธน. ดัน ส.ส.ร. เลือกตั้งตรง 100% ย้ำไม่ให้ 
+  ฝากระบบ X หาภาพแทน: โจทย์ใหญ่ไทยเข้า OECD! สงครามล่า "ทุนสีเทา-อาชญากรรมภาษี" เม
+  ฝากระบบ X หาภาพแทน: เดือดสนั่น สส.หญิงสวนกลับ สว. เสนอเก็บภาษีคนโสด ลั่นมดลูกไม่
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.984, 0.115], 'main_face_x': [0.163, 0.493], 'head_cut': False, 'collage': True, 'people_x': [0.038, 0.983], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) หมาแก่ โชว์หมายศาล เผยเป็นเกียรติยิ่งเป็นจำเลยร่วม
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.735, 0.992, 0.925], 'main_face_x': [0.117, 0.264], 'head_cut': False, 'collage': True, 'people_x': [0.117, 0.322], 'face_bottom': 0.547, 'bottom_clear': True, 'score': 4}) หมาแก่ โชว์หมายศาล เผยเป็นเกียรติยิ่งเป็นจำเลยร่วม
-  ฝากระบบ X หาภาพแทน: หมาแก่ โชว์หมายศาล เผยเป็นเกียรติยิ่งเป็นจำเลยร่วม ธนเดช โดน
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.643, 0.063, 0.985, 0.138], 'main_face_x': [0.623, 0.915], 'head_cut': False, 'collage': True, 'people_x': [0.623, 1.0], 'face_bottom': 0.435, 'bottom_clear': True, 'score': 7}) ‘วัส’ ผ่าคดีฮั้วสว. 229 ราย ชี้ 2 ประเด็นชี้ชะตา อ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.875, 0.041, 0.963, 0.144], 'main_face_x': [0.34, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.266, 0.744], 'face_bottom': 0.522, 'bottom_clear': True, 'score': 6}) ณัฐพงษ์ จับตาคดีฮั้วส.ว. ลามถึงกก.บห.ภูมิใจไทย เสี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.05, 0.05, 0.16, 0.12], 'main_face_x': [0.39, 0.6], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.78], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) ‘ณัฐพงษ์’ จับตาคดีทุจริตเลือก สว. ชี้หากขยายผลกระท
-  ฝากระบบ X หาภาพแทน: ‘วัส’ ผ่าคดีฮั้วสว. 229 ราย ชี้ 2 ประเด็นชี้ชะตา อำนาจศาลฎีก
-  ฝากระบบ X หาภาพแทน: 'สว.สำรอง' ลุยเปิดแผล กกต. ตัดตอนคดี สว. | Highlight เปิดโต๊
-  ฝากระบบ X หาภาพแทน: ฟังเสียงประเทศไทย Table Talk - เมนูไม่เอาขยะพิษปราจีนบุรี
-  ฝากระบบ X หาภาพแทน: “สมชัย” เปิด 3 ด่านพิฆาต! แฉ 2 สว.อำนาจเจริญ ขายหมู-ขายก๋วยเ
-  ฝากระบบ X หาภาพแทน: ปอศ.สอบปากคำ "พลอยลดา" ภรรยาจิมมี่ กว่า 1 ชม. ส่งต่อไซเบอร์ค
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.739, 0.041, 0.916, 0.147], 'main_face_x': [0.231, 0.781], 'head_cut': False, 'collage': False, 'people_x': [0.183, 1.0], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 6}) “พลอยลดา” เมียจิมมี่ รับเคยไปกัมพูชาเล่นพนัน ยันไม
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.015, 0.99, 0.093], 'main_face_x': [[0.065, 0.301]], 'head_cut': False, 'collage': True, 'people_x': [0.065, 0.301], 'face_bottom': 0.814, 'bottom_clear': True, 'score': 6}) เลขาฯ นายก ทน.โคราช เผย ควันปิ้งย่างฉลองปีใหม่ เป็
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.024, 0.985, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 4}) เลขาฯ นายก ทน.โคราช เผย ควันปิ้งย่างฉลองปีใหม่ เป็
-  ฝากระบบ X หาภาพแทน: เลขาฯ นายก ทน.โคราช เผย ควันปิ้งย่างฉลองปีใหม่ เป็นเหตุ ทำค่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.13, 0.16], 'main_face_x': [0.38, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.76], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ปลัด มท. สั่งศูนย์ดำรงธรรมสแตนด์บายปีใหม่ ช่วยเหลื
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.7], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) ปลัด มท. สั่งศูนย์ดำรงธรรมสแตนด์บายปีใหม่ ช่วยเหลื
-  ฝากระบบ X หาภาพแทน: ปลัด มท. สั่งศูนย์ดำรงธรรมสแตนด์บายปีใหม่ ช่วยเหลือประชาชนไม
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [839, 58, 964, 152], 'main_face_x': [340, 627], 'head_cut': False, 'collage': False, 'people_x': [310, 650], 'face_bottom': 0.697, 'bottom_clear': False, 'score': 4}) กก.4 บก.ปอศ. ระดมกำลังพลิกแผ่นดินล่า “จิมมี่” แย้ม
-  ฝากระบบ X หาภาพแทน: กก.4 บก.ปอศ. ระดมกำลังพลิกแผ่นดินล่า “จิมมี่” แย้ม รู้พิกัด 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.07, 0.03, 0.12, 0.15], 'main_face_x': [0.43, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.99], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 8}) ผลโพลชี้คนโหวต “ไอซ์ รักชนก” นักการเมืองที่สุดแห่ง
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.16, 0.95], 'face_bottom': 1.0, 'bottom_clear': True, 'score': 9}) ผลโพลชี้คนโหวต “ไอซ์ รักชนก” นักการเมืองที่สุดแห่ง
-  ฝากระบบ X หาภาพแทน: ผลโพลชี้คนโหวต “ไอซ์ รักชนก” นักการเมืองที่สุดแห่งปี-“อนุทิน
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.051, 0.965, 0.144], 'main_face_x': [0.669, 0.769], 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.829], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 6}) วิกฤตงบฯปี70! ราชทัณฑ์ ถูกหั่นค่าเวรผู้คุม เหลือ 2
-  ฝากระบบ X หาภาพแทน: วิกฤตงบฯปี70! ราชทัณฑ์ ถูกหั่นค่าเวรผู้คุม เหลือ 200 บาท ผู้
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 0.057, 0.957, 0.117], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สปส.ย้ำสิทธิปีใหม่ ผู้ประกันตนเจ็บป่วยฉุกเฉินวิกฤต
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.38, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.37, 0.88], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) สปส.ย้ำสิทธิปีใหม่ ผู้ประกันตนเจ็บป่วยฉุกเฉินวิกฤต
-  ฝากระบบ X หาภาพแทน: สปส.ย้ำสิทธิปีใหม่ ผู้ประกันตนเจ็บป่วยฉุกเฉินวิกฤต เข้า รพ.ใ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.04, 0.07, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) "7 วันอันตราย" สะสม 2 วัน อุบัติเหตุ 341 ครั้ง มาก
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: “ทรัมป์” ขึ้นภาษีนำเข้าทองแดง 15% เริ่ม 1 ม.ค. 2027
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.05, 0.09, 0.16], 'main_face_x': [0.76, 0.95], 'head_cut': False, 'collage': True, 'people_x': [0.76, 0.95], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 7}) เตือนฉลองปีใหม่ ห้ามยิงปืนขึ้นฟ้า ผิดกฎหมาย โทษหนั
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.81, 0.05, 0.9, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.55, 0.69], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 8}) ด่วน! เกิดเหตุรถบรรทุกน้ำมันระเบิด พบผู้เสียชีวิต 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.015, 0.994, 0.144], 'main_face_x': [0.165, 0.323], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.991], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 3}) ด่วน! เกิดเหตุรถบรรทุกน้ำมันระเบิด พบผู้เสียชีวิต 
+  ฝากระบบ X หาภาพแทน: ด่วน! เกิดเหตุรถบรรทุกน้ำมันระเบิด พบผู้เสียชีวิต 1 ราย เจ้า
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.72], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.82], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 8}) ขยะพลาสติก 2.94 ล้านตัน รีไซเคิลแค่ 25% จี้รัฐเร่ง
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.91, 0.05, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) ขยะพลาสติก 2.94 ล้านตัน รีไซเคิลแค่ 25% จี้รัฐเร่ง
+  ฝากระบบ X หาภาพแทน: ขยะพลาสติก 2.94 ล้านตัน รีไซเคิลแค่ 25% จี้รัฐเร่งกฎหมาย EPR
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [839, 58, 964, 152], 'main_face_x': [340, 627], 'head_cut': False, 'collage': False, 'people_x': [310, 650], 'face_bottom': 0.697, 'bottom_clear': False, 'score': 4}) กก.4 บก.ปอศ. ระดมกำลังพลิกแผ่นดินล่า “จิมมี่” แย้ม
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': True, 'score': 8}) คืนนี้รถไฟฟ้าวิ่งถึงตี 2 “ขร.” กำชับผู้ให้บริการ ร
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.28, 0.79], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 7}) คืนนี้รถไฟฟ้าวิ่งถึงตี 2 “ขร.” กำชับผู้ให้บริการ ร
+  ฝากระบบ X หาภาพแทน: คืนนี้รถไฟฟ้าวิ่งถึงตี 2 “ขร.” กำชับผู้ให้บริการ รับมือคนแห่
   ฝากระบบ X หาภาพแทน: เตือนฉลองปีใหม่ ห้ามยิงปืนขึ้นฟ้า ผิดกฎหมาย โทษหนักจำคุกสูงส
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.34, 0.07, 0.16, 0.13], 'main_face_x': [0.32, 0.67], 'head_cut': False, 'collage': False, 'people_x': [0.16, 1.0], 'face_bottom': 0.82, 'bottom_clear': True, 'score': 9}) ทรัมป์ลงนามเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่ม
+Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.8], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 4}) ทรัมป์ลงนามเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่ม
+  ฝากระบบ X หาภาพแทน: ทรัมป์ลงนามเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่ม 1 ม.ค. 20
+Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-flash-lite-latest 429: cooldown; no repeated request during wait
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.899, 0.05, 0.985, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.548, 0.704], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ตุรกีย้ายขีปนาวุธ “เอส-400” ออกจากประเทศ หวังสหรัฐ
+  ฝากระบบ X หาภาพแทน: ตุรกีย้ายขีปนาวุธ “เอส-400” ออกจากประเทศ หวังสหรัฐยกเลิกคว่ำ
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ไทยรัฐ: ราคาน้ำมันพรุ่งนี้ 1 มกราคม 2570 อัปเดตล่าสุด "เบนซิน-ดีเซล" ลิตรละกี่บาท
+[1] ข่าวสด: กฟผ.เร่งลงทุนโครงข่ายไฟอัจฉริยะ รับดาต้าเซ็นเตอร์ ซื้อขายไฟตรง คุมต้นทุนค่าไฟ
+  ✓ ลงสตอรี่แล้ว id=1501597571296685
+  ✓ โพสต์แล้ว id=533904023765526_1039454289233009
+
+[2] ไทยโพสต์: ‘นันทเดช’ ชี้ ‘หนูร่าเริง’ ไม่เกี่ยวโอเลี้ยง อัดพรรคส้มพลาดเอง เจ็บแล้วต้องจำ
+  ถอดชื่อไทยใหม่ 1 ชื่อ
   ข้าม: editorial recovery gate (stale)
 
-[2] ข่าวสด: “พลอยลดา” เมียจิมมี่ รับเคยไปกัมพูชาเล่นพนัน ยันไม่ได้เอี่ยวเว็บพนัน ไม่รู้ ‘จิมมี่’ อยู่ไหน
-  ข้าม: editorial recovery gate (duplicate)
-
-[3] ไทยรัฐ: "7 วันอันตราย" สะสม 2 วัน อุบัติเหตุ 341 ครั้ง มากสุด "น่าน" ยอดดับพุ่ง 60 ราย
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-Gemini waiting: 109 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=22, gemini-3.5-flash-lite 503=3, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=4, gemini-flash-lite-latest 503=2
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 6/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~32 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 4/60 unchanged items
+  Group same event: Alarma en el Real Madrid: Courtois se lesiona en el último e + 1 alternate sources
+  Ranked 45 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Courtois gets injured in the open training session! → 🚨 สื่อสเปนรายงาน กูร์ตัวส์ถอนตัวจากการซ้อม รอตรวจอ
+  ตัดก่อนเขียน (ซ้ำ): Alarma en el Real Madrid: Courtois se lesiona en el último e → 🚨 สื่อสเปนรายงาน กูร์ตัวส์ถอนตัวจากการซ้อม รอตรวจอ
+  ตัดก่อนเขียน (ซ้ำ): Courtois se retira del entrenamiento navideño del Real Madri → 🚨 สื่อสเปนรายงาน กูร์ตัวส์ถอนตัวจากการซ้อม รอตรวจอ
+  ตัดก่อนเขียน (ซ้ำ): Endrick encuentra un nuevo argumento (y potente) para pedir  → 🚨 เอ็นดริกหวั่นโอกาสลงสนามจะยิ่งน้อยลง หากโรดรีโก้
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid must admit Endrick has a point about Rodrygo's r → 🚨 เอ็นดริกหวั่นโอกาสลงสนามจะยิ่งน้อยลง หากโรดรีโก้
+  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: El Madrid celebra su tradicional entrenamiento navideño con 
+  ฝากระบบ X หาภาพแทน: Real Madrid’s Thibaut Courtois injured: What injury does he 
+  ฝากระบบ X หาภาพแทน: Ferdinand urges Arsenal to sign Vinicius: “Take a risk and y
+  ฝากระบบ X หาภาพแทน: Ferdinand says Vinicius Junior signing could take Arsenal to
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El último entrenamiento del Real Madrid en 2026, foto a foto
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: En directo: entrenamiento del Real Madrid a puertas abiertas
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid despedirá el año con un entrenamiento ante su
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid entrenará ante sus socios en el Di Stéfano
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mourinho no se opone a la salida de Vinicius, pero pone una 
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ฝากระบบ X หาภาพแทน: Real Madrid resume training as Mourinho steps up preparation
+  ฝากระบบ X หาภาพแทน: Mourinho stands firm as Manchester United probe Real Madrid 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Vinicius: "A 2027 le pido títulos para el Madrid, que es lo 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Un susto, muchos golazos, un taconazo y una promesa: "Hay qu
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Nico Paz rechazó al Real Madrid con una llamada a Mourinho: 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid recibe propuestas por el "nuevo" Nico Paz y F
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Fabrizio Romano avanza la posible salida de Rüdiger del Real
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Como encuentra a su 'nuevo Nico Paz' en el propio Real Ma
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mijatovic pone precio a Vinicius y lanza un aviso al Real Ma
+  ฝากระบบ X หาภาพแทน: Vinícius set for the Real Madrid exit door? The Brazilian is
+  ฝากระบบ X หาภาพแทน: Former Real Madrid academy star rejected summer reunion desp
+  ฝากระบบ X หาภาพแทน: Jose Mourinho's coaching staff convinced Real Madrid can cha
+  ฝากระบบ X หาภาพแทน: Real Madrid youngster opens up on exit - 'Mourinho told me h
+  ฝากระบบ X หาภาพแทน: ตลาดนักเตะ 31 ธ.ค. 69 แมนยูเล็ง 2 แนวรับมาดริด การ์นาโช่เนื้
+  ฝากระบบ X หาภาพแทน: Mourinho couldn't believe it! Romano reveals how Nico Paz tu
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: The year of Bellingham's resurrection
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: 2026, el año de la resurrección de Bellingham
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Ibrahima Konate's brutal honesty makes his Real Madrid form 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Ibrahima Konate sets huge personal objective at Real Madrid
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Si sancionan al Manchester City, Bouaddi vuelve a ser una op
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid ve al Barcelona con ventaja en la carrera por
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Milan no se rinde por Endrick y esperará hasta el último 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Konaté, a perfect signing
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Konaté, un fichaje redondo
+  ฝากระบบ X หาภาพแทน: Real Madrid review of 2026: Three coaches, no trophies but r
+ข่าวใหม่ 35 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 69 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=25, gemini-3.5-flash-lite 429=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=1, gemini-flash-lite-latest 429=1

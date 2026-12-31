@@ -1,105 +1,5 @@
 [
  {
-  "page": "windista",
-  "story": "https://www.bernabeudigital.com/?action=read&idnotizia=350150",
-  "score": 7,
-  "title": "Fabrizio Romano avanza la posible salida de Rüdiger del Real Madrid",
-  "source": "Bernabéu Digital",
-  "link": "https://www.bernabeudigital.com/noticias/fabrizio-romano-avanza-salida-rudiger-real-madrid-350150",
-  "others": [],
-  "ts": "2026-12-31 08:21"
- },
- {
-  "page": "windista",
-  "story": "CBMiYEFVX3lxTFBZWGt4c2FzWVNtZng2S2FRYUYxeU42S2dqSkJLOXJ2NTN6QW9nY3k1MVlCc2lCcFBkeDV5aUdBcm5kSXlXdWJhUTBZWFlmNUx0eGhZUDl6clhiS0Z0V1dZQg",
-  "score": 6,
-  "title": "Real Madrid Transfer News 🚩",
-  "source": "Tribuna.com",
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZWGt4c2FzWVNtZng2S2FRYUYxeU42S2dqSkJLOXJ2NTN6QW9nY3k1MVlCc2lCcFBkeDV5aUdBcm5kSXlXdWJhUTBZWFlmNUx0eGhZUDl6clhiS0Z0V1dZQg?oc=5",
-  "others": [],
-  "ts": "2026-12-31 09:18"
- },
- {
-  "page": "tao",
-  "story": "https://www.thaipost.net/?p=1138385",
-  "score": 9,
-  "title": "รวบเมีย ‘จิมมี่’ คนสนิท ‘กัน จอมพลัง’ หนีซุกที่สุราษฎร์ คดีเว็บพนัน-ฟอกเงิน",
-  "source": "ไทยโพสต์",
-  "link": "https://www.thaipost.net/criminality-news/1138385/",
-  "others": [],
-  "ts": "2026-12-31 09:20"
- },
- {
-  "page": "tao",
-  "story": "https://www.dailynews.co.th/?post_type=news&p=6477564",
-  "score": 9,
-  "title": "เช้านี้’ยานนาวา’ ค่าฝุ่นสูงอยู่ในเกณฑ์สีแดงมีผลกระทบต่อสุขภาพ งดทำกิจกรรมกลางแกล้ง ขณะที่เขตอื่นสูงเกินมาตรฐานทุกพื้นที่",
-  "source": "เดลินิวส์",
-  "link": "https://www.dailynews.co.th/news/6477564/",
-  "others": [],
-  "ts": "2026-12-31 09:21"
- },
- {
-  "page": "tao",
-  "story": "https://www.khaosod.co.th/?p=10518031",
-  "score": 8,
-  "title": "ปภ. เปิดชื่อจังหวัด-อำเภอ เฝ้าระวังน้ำทะเลหนุนสูง 5–17 ม.ค.70 กทม.เสี่ยงด้วย",
-  "source": "ข่าวสด",
-  "link": "https://www.khaosod.co.th/around-thailand/news_10518031",
-  "others": [],
-  "ts": "2026-12-31 09:21"
- },
- {
-  "page": "tao",
-  "story": "https://www.matichon.co.th/?p=6032029",
-  "score": 8,
-  "title": "อีสานโพล ชูสาขาการเมือง ‘อนุทิน’ ที่สุดแห่งปี กกต.ชี้ส่งสำนวนฮั้วส.ว.ครบ ยันพ่วงความเห็นอนุคณะ 26",
-  "source": "มติชน",
-  "link": "https://www.matichon.co.th/politics/news_6032029",
-  "others": [],
-  "ts": "2026-12-31 09:21"
- },
- {
-  "page": "tao",
-  "story": "https://www.dailynews.co.th/?post_type=news&p=6476626",
-  "score": 8,
-  "title": "เช็กด่วน รถEV REEV รุ่นไหนนำเข้า..ราคาปรับขึ้น?",
-  "source": "เดลินิวส์",
-  "link": "https://www.dailynews.co.th/news/6476626/",
-  "others": [],
-  "ts": "2026-12-31 09:21"
- },
- {
-  "page": "tao",
-  "story": "https://www.thaipost.net/?p=1138397",
-  "score": 7,
-  "title": "กางโทษกฎหมาย ‘ยิงปืนขึ้นฟ้า’ คืนเคานต์ดาวน์ปีใหม่ คุกสูงสุด 5-10 ปี พร้อมชดใช้ทางแพ่ง",
-  "source": "ไทยโพสต์",
-  "link": "https://www.thaipost.net/general-news/1138397/",
-  "others": [],
-  "ts": "2026-12-31 09:22"
- },
- {
-  "page": "tao",
-  "story": "https://www.matichon.co.th/?p=6032246",
-  "score": 7,
-  "title": "ระทึก รถทัวร์พุ่งชนหมวดทางหลวงปากช่อง 1 บาดเจ็บอื้อ จนท.เร่งเข้าช่วยเหลือ",
-  "source": "มติชน",
-  "link": "https://www.matichon.co.th/local/news_6032246",
-  "others": [],
-  "ts": "2026-12-31 09:22"
- },
- {
-  "page": "tao",
-  "story": "CBMiWkFVX3lxTE5jXzB3bmJyb2R1ZDQ0QjhaSXF5X1NKUXJrbmIxbVpFUnd6NEltRkdOcHpycGJlMjhlX2llX1VqckZ6al9ONDY1Z2Jxa1BCNUtMSTEybUk4T2swZw",
-  "score": 9,
-  "title": "ฝุ่น PM2.5 กทม. เช้าวันส่งท้ายปี \"ปทุมวัน\" สูงสุด 75.3 มคก./ลบ.ม.",
-  "source": "Thai PBS",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jXzB3bmJyb2R1ZDQ0QjhaSXF5X1NKUXJrbmIxbVpFUnd6NEltRkdOcHpycGJlMjhlX2llX1VqckZ6al9ONDY1Z2Jxa1BCNUtMSTEybUk4T2swZw?oc=5",
-  "others": [],
-  "ts": "2026-12-31 10:19"
- },
- {
   "page": "tao",
   "story": "CBMiYkFVX3lxTFAxMXFYRmJURThDTXZQbFhUdHpsUU8yX0s2TjZyUk0xRXhPUkJvS2hEX1ZUenVyTEVJdEZrZzA5M1A1RE9LaFo5cV9WZGZlVjRCb2pTbUg5enJpTko1dzlqemdR",
   "score": 8,
@@ -400,5 +300,107 @@
   "link": "https://www.bernabeudigital.com/noticias/vinicius-camino-salida-real-madrid-prepara-renovacion-rodrygo-350136",
   "others": [],
   "ts": "2026-12-31 10:24"
+ },
+ {
+  "page": "windista",
+  "story": "CBMiogFBVV95cUxNNGY1bUJYWVBrSUZHQTE5NHJJcTh6WmY2Nllaa2R2cUlYRlRHSzdLWjdnckxraVBPVHVNQnRPdGJHZ0JrcjU5ZkxxcTRlNVdlVkg2ekZJZkowRWloeXBFR214UEtLRFRVWUszOWNZLVRKU1pvaTB3anN3S1U5bWdwTUM4X2M2enhubHF6NXcxYkJJd2NaQ21ITGstOHh6OFEyQUE",
+  "score": 9,
+  "title": "Ferdinand says Vinicius Junior signing could take Arsenal to another level",
+  "source": "AfricaSoccer.com",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGY1bUJYWVBrSUZHQTE5NHJJcTh6WmY2Nllaa2R2cUlYRlRHSzdLWjdnckxraVBPVHVNQnRPdGJHZ0JrcjU5ZkxxcTRlNVdlVkg2ekZJZkowRWloeXBFR214UEtLRFRVWUszOWNZLVRKU1pvaTB3anN3S1U5bWdwTUM4X2M2enhubHF6NXcxYkJJd2NaQ21ITGstOHh6OFEyQUE?oc=5",
+  "others": [],
+  "ts": "2026-12-31 11:18"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.khaosod.co.th/?p=10517956",
+  "score": 7,
+  "title": "วินิซิอุส จูเนียร์ ตัดสินใจแล้วอำลา เรอัล มาดริด หรือไม่หลังจบซีซั่นนี้",
+  "source": "ข่าวสด",
+  "link": "https://www.khaosod.co.th/sports/news_10517956",
+  "others": [],
+  "ts": "2026-12-31 11:18"
+ },
+ {
+  "page": "windista",
+  "story": "CBMiYEFVX3lxTFBZWGt4c2FzWVNtZng2S2FRYUYxeU42S2dqSkJLOXJ2NTN6QW9nY3k1MVlCc2lCcFBkeDV5aUdBcm5kSXlXdWJhUTBZWFlmNUx0eGhZUDl6clhiS0Z0V1dZQg",
+  "score": 6,
+  "title": "Real Madrid Transfer News 🚩",
+  "source": "Tribuna.com",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZWGt4c2FzWVNtZng2S2FRYUYxeU42S2dqSkJLOXJ2NTN6QW9nY3k1MVlCc2lCcFBkeDV5aUdBcm5kSXlXdWJhUTBZWFlmNUx0eGhZUDl6clhiS0Z0V1dZQg?oc=5",
+  "others": [],
+  "ts": "2026-12-31 11:18"
+ },
+ {
+  "page": "tao",
+  "story": "https://thestandard.co/?p=1294581",
+  "score": 9,
+  "title": "กทม. ส่ง Cell Broadcast เตือนภัยด่วน ยานนาวาฝุ่น PM2.5 พุ่งแตะระดับสีแดง อีก 49 เขตคลุมสีส้ม",
+  "source": "THE STANDARD",
+  "link": "https://thestandard.co/bma-cell-broadcast-yannawa-pm25-red/",
+  "others": [],
+  "ts": "2026-12-31 11:20"
+ },
+ {
+  "page": "tao",
+  "story": "CBMiWEFVX3lxTE16QlV1a2c4MTlxMGpwUWpqWGJkcG9mdlBIMGd1QXVyRk0tak1OTjg4d2JPV2xhaG4wYnpOS2NnU3czSHk1TlFPV1puQkVBREZST2FfRGdPanQ",
+  "score": 8,
+  "title": "\"กรมคุมประพฤติ\" เผยสถิติคดีปีใหม่ 2570 วันที่ 2 เมาแล้วขับ พุ่งกระฉูด 1,278 คดี",
+  "source": "ไทยรัฐ",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16QlV1a2c4MTlxMGpwUWpqWGJkcG9mdlBIMGd1QXVyRk0tak1OTjg4d2JPV2xhaG4wYnpOS2NnU3czSHk1TlFPV1puQkVBREZST2FfRGdPanQ?oc=5",
+  "others": [],
+  "ts": "2026-12-31 11:20"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.matichon.co.th/?p=6032221",
+  "score": 9,
+  "title": "จมฝุ่น PM2.5 ส่งท้ายปี กทม. พุ่งเกินมาตรฐานทุกพื้นที่ ‘ปทุมวัน’ ระดับสีแดง เตือนผลกระทบสุขภาพ",
+  "source": "มติชน",
+  "link": "https://www.matichon.co.th/local/news_6032221",
+  "others": [],
+  "ts": "2026-12-31 11:20"
+ },
+ {
+  "page": "tao",
+  "story": "CBMiY0FVX3lxTFBiaW5BaU9ONVhkejdzY1F2RUpNVE1YMC1Pd1c0azNDTE43RHV2cUNNcktEVUh1UmFDU1BsV2dUWGNoSWVnYlVhT0hyTlFuSEd1ZWp3azdGS2ljUV9rckV6ZEVHaw",
+  "score": 8,
+  "title": "ข่าวในพระราชสำนัก ประจำวันที่ 30 ธันวาคม 2569",
+  "source": "ช่อง 3",
+  "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiaW5BaU9ONVhkejdzY1F2RUpNVE1YMC1Pd1c0azNDTE43RHV2cUNNcktEVUh1UmFDU1BsV2dUWGNoSWVnYlVhT0hyTlFuSEd1ZWp3azdGS2ljUV9rckV6ZEVHaw?oc=5",
+  "others": [],
+  "ts": "2026-12-31 11:20"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.khaosod.co.th/?p=10518123",
+  "score": 8,
+  "title": "สุวัจน์ เตือน นายกฯ ระวังอุบัติเหตุการเมือง แนะเร่งฟื้นความเชื่อมั่น-แก้เศรษฐกิจ",
+  "source": "ข่าวสด",
+  "link": "https://www.khaosod.co.th/politics/news_10518123",
+  "others": [],
+  "ts": "2026-12-31 11:20"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.khaosod.co.th/?p=10518108",
+  "score": 8,
+  "title": "เร่งล่า 4 แอดมินเว็บพนัน USABET หลังศาลออกหมายจับ ล็อตเดียวกับ ‘พลอย’ เมียจิมมี่",
+  "source": "ข่าวสด",
+  "link": "https://www.khaosod.co.th/crime/news_10518108",
+  "others": [
+   "LINE TODAY: เร่งล่า 4 แอดมินเว็บพนัน USABET หลังศาลออกหมายจับ ล็อตเดียวกับ 'พลอย' เมียจิมมี่ | Khaosod"
+  ],
+  "ts": "2026-12-31 11:20"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.khaosod.co.th/?p=10518103",
+  "score": 8,
+  "title": "นายกฯ ถกแผนดูแลความปลอดภัยช่วงปีใหม่ เตือนคนใช้รถ EV เช็กแบตฯก่อนเดินทาง",
+  "source": "ข่าวสด",
+  "link": "https://www.khaosod.co.th/politics/news_10518103",
+  "others": [],
+  "ts": "2026-12-31 11:21"
  }
 ]

@@ -1,33 +1,106 @@
 [
  {
   "page": "tao",
-  "story": "CBMiXkFVX3lxTFBta3VXdzJXOGhhaTNRcDdFeDRRbHdSV3VvTTNELXNsYW14dWFCU3hCM2RIcjVRS2thblpyeGVweDBMbU10NUJ2WDdRQnB6eWRKMGxneGc1UWxtR2dqY1E",
+  "story": "senate-election:hearing-announced:2026-12-31",
   "score": 8,
-  "title": "ดีเอสไอพบพิรุธ ทรัพย์สิน “กัน จอมพลัง” มีน้อยกว่าที่ควร ขัดแย้งการใช้ชีวิต",
-  "source": "ช่อง 3",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBta3VXdzJXOGhhaTNRcDdFeDRRbHdSV3VvTTNELXNsYW14dWFCU3hCM2RIcjVRS2thblpyeGVweDBMbU10NUJ2WDdRQnB6eWRKMGxneGc1UWxtR2dqY1E?oc=5",
-  "others": [],
-  "ts": "2026-12-31 14:20"
- },
- {
-  "page": "tao",
-  "story": "https://www.dailynews.co.th/?post_type=news&p=6477430",
-  "score": 8,
-  "title": "เขย่าโครงสร้างพลังงาน-ยานยนต์ รัฐบาลพลิกเกมดีทรอยต์ยุคใหม่",
-  "source": "เดลินิวส์",
-  "link": "https://www.dailynews.co.th/news/6477430/",
-  "others": [],
-  "ts": "2026-12-31 14:20"
- },
- {
-  "page": "tao",
-  "story": "https://www.matichon.co.th/?p=6032602",
-  "score": 8,
-  "title": "EXIM BANK จัดขวัญปีใหม่ 70 ลดดอกเบี้ย 0.27% ช่วยผู้ประกอบการลดต้นทุน",
+  "title": "‘วัส’ ผ่าคดีฮั้วสว. 229 ราย ชี้ 2 ประเด็นชี้ชะตา อำนาจศาลฎีกา-สิทธิฟ้องของ สว.สำรอง จับตา 2 ก.พ.70",
   "source": "มติชน",
-  "link": "https://www.matichon.co.th/economy/news_6032602",
+  "link": "https://www.matichon.co.th/politics/news_6032720",
+  "others": [
+   "มติชน: ณัฐพงษ์ จับตาคดีฮั้วส.ว. ลามถึงกก.บห.ภูมิใจไทย เสี่ยงถูกยุบพรรค บ้านใหญ่ส่อแตกรัง",
+   "THE STANDARD: ‘ณัฐพงษ์’ จับตาคดีทุจริตเลือก สว. ชี้หากขยายผลกระทบ ‘ภูมิใจไทย’ แนะ ‘ปกรณ์’ สอบถามศาลผ่านหนังสือ"
+  ],
+  "ts": "2026-12-31 16:19"
+ },
+ {
+  "page": "tao",
+  "story": "CBMiXkFVX3lxTFB4bHBabEtvZEtEZ1BlbkNjWXR2WjBQb1hmWm9kWGo0Vk5kMHdrRVhTdVlVLWtHdDBySTJvNHlXVzN6M1ZTMFFpSnBWaFotNENyVElsbno5ejRnZTJ0R1E",
+  "score": 8,
+  "title": "คดีการเมืองหล่นทับ “รัฐบาลอนุทิน” ปี 2570 ร้อนแน่ | NEWSROOM Highlight",
+  "source": "Thairath.co.th",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4bHBabEtvZEtEZ1BlbkNjWXR2WjBQb1hmWm9kWGo0Vk5kMHdrRVhTdVlVLWtHdDBySTJvNHlXVzN6M1ZTMFFpSnBWaFotNENyVElsbno5ejRnZTJ0R1E?oc=5",
   "others": [],
-  "ts": "2026-12-31 14:20"
+  "ts": "2026-12-31 16:19"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.matichon.co.th/?p=6032548",
+  "score": 8,
+  "title": "เอกราช ท้า รมว.กลาโหมฟ้องเอง ปมซักฟอกทุจริตน้ำมัน เลิกหลบหลังกองทัพ ลั่นไม่สง่า-บั่นทอนระบบตรวจสอบ",
+  "source": "มติชน",
+  "link": "https://www.matichon.co.th/politics/news_6032548",
+  "others": [],
+  "ts": "2026-12-31 16:19"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.matichon.co.th/?p=6032543",
+  "score": 8,
+  "title": "วิกฤตงบฯปี70! ราชทัณฑ์ ถูกหั่นค่าเวรผู้คุม เหลือ 200 บาท ผู้คุมโอด ค่าแรงต่ำกว่า รปภ.เอกชน",
+  "source": "มติชน",
+  "link": "https://www.matichon.co.th/local/crime/news_6032543",
+  "others": [],
+  "ts": "2026-12-31 16:19"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.dailynews.co.th/?post_type=news&p=6478767",
+  "score": 8,
+  "title": "รวบแม่วัยใสทำร้ายลูกน้อยวัย 8 เดือน เหวี่ยงกระแทกพื้นเลือดคั่งในสมอง ก่อนทิ้งไว้ รพ.ไม่เหลียวแล",
+  "source": "เดลินิวส์",
+  "link": "https://www.dailynews.co.th/news/6478767/",
+  "others": [],
+  "ts": "2026-12-31 16:19"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.one31.net/81079",
+  "score": 8,
+  "title": "กก.4 บก.ปอศ. ระดมกำลังพลิกแผ่นดินล่า “จิมมี่” แย้ม รู้พิกัด ทราบแล้วใครอยู่ด้วยคนสุดท้าย",
+  "source": "ช่องวัน31",
+  "link": "https://www.one31.net/news/detail/81079",
+  "others": [],
+  "ts": "2026-12-31 16:19"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.matichon.co.th/?p=6032724",
+  "score": 8,
+  "title": "พลอยลดา ปัด ไม่รู้ จิมมี่ เอี่ยวพนัน-หนีซุกไหน รับแค่ควงไปเล่นที่เขมร 3 ปีก่อน ตัดขาดแล้ว",
+  "source": "มติชน",
+  "link": "https://www.matichon.co.th/local/crime/news_6032724",
+  "others": [],
+  "ts": "2026-12-31 16:19"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.dailynews.co.th/?post_type=news&p=6478625",
+  "score": 8,
+  "title": "ไซเบอร์รับตัวเมีย ‘จิมมี่’ สอบขยายผลเว็บพนัน เผยแยกกันอยู่เกือบเดือน-ไร้แจ้งหลบซ่อนที่ไหน",
+  "source": "เดลินิวส์",
+  "link": "https://www.dailynews.co.th/news/6478625/",
+  "others": [],
+  "ts": "2026-12-31 16:19"
+ },
+ {
+  "page": "tao",
+  "story": "CBMiYkFVX3lxTE1salZUdVZvQzNMZVpjaFFROWRuSGh6ei1Pa3haemlQVno5ajl6RHNvQTlocjZIYjIwNHY3Q0hLTFVISkEwdWRlYmh1cFYwempDN01VNnVCWjcwS21xenlxbkt3",
+  "score": 7,
+  "title": "ทบ.ฟาดกลับ “กัมพูชา” จัดแสดงซากอาวุธอ้างว่าเป็นของไทย",
+  "source": "เนชั่นทีวี",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1salZUdVZvQzNMZVpjaFFROWRuSGh6ei1Pa3haemlQVno5ajl6RHNvQTlocjZIYjIwNHY3Q0hLTFVISkEwdWRlYmh1cFYwempDN01VNnVCWjcwS21xenlxbkt3?oc=5",
+  "others": [],
+  "ts": "2026-12-31 16:20"
+ },
+ {
+  "page": "tao",
+  "story": "https://www.khaosod.co.th/?p=10518375",
+  "score": 7,
+  "title": "ทบ.ซัดกัมพูชาหยุดเฟกนิวส์ ไทยสูญเสียทั้งทหาร-พลเรือน ค้านจัดแสดงซากอาวุธอ้างของไทย",
+  "source": "ข่าวสด",
+  "link": "https://www.khaosod.co.th/politics/news_10518375",
+  "others": [],
+  "ts": "2026-12-31 16:20"
  },
  {
   "page": "windista",
@@ -37,67 +110,37 @@
   "source": "AfricaSoccer.com",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGY1bUJYWVBrSUZHQTE5NHJJcTh6WmY2Nllaa2R2cUlYRlRHSzdLWjdnckxraVBPVHVNQnRPdGJHZ0JrcjU5ZkxxcTRlNVdlVkg2ekZJZkowRWloeXBFR214UEtLRFRVWUszOWNZLVRKU1pvaTB3anN3S1U5bWdwTUM4X2M2enhubHF6NXcxYkJJd2NaQ21ITGstOHh6OFEyQUE?oc=5",
   "others": [],
-  "ts": "2026-12-31 14:22"
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
-  "story": "CBMivwFBVV95cUxQeDZoR24yaHEwc1VNeHVqcWV0WkJrSmViNmRXVGRIQm1YNk1ESENpV3RqZW5ZdGhCRENuTWFlbUt2S2tSMHlIalJFOVRvX0hUTXlZNnpaZVpnTi0yWnpVTGh2eE0zVEZxMWpIQW9reUpOazRkeDFLd2FwN1NLUkFsaVNUZU91dHFIaVhNa2kzckRGU0Z4Ujh1QVNMT051bXliS0FzUDJXd3l0ZW1kcEpfQW14eEhGaFRMNmxzNm9lMA",
-  "score": 8,
-  "title": "Jose Mourinho's coaching staff convinced Real Madrid can chase Barcelona in La Liga title race",
-  "source": "Madrid Universal",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDZoR24yaHEwc1VNeHVqcWV0WkJrSmViNmRXVGRIQm1YNk1ESENpV3RqZW5ZdGhCRENuTWFlbUt2S2tSMHlIalJFOVRvX0hUTXlZNnpaZVpnTi0yWnpVTGh2eE0zVEZxMWpIQW9reUpOazRkeDFLd2FwN1NLUkFsaVNUZU91dHFIaVhNa2kzckRGU0Z4Ujh1QVNMT051bXliS0FzUDJXd3l0ZW1kcEpfQW14eEhGaFRMNmxzNm9lMA?oc=5",
+  "story": "CBMiigFBVV95cUxPT2hoSzZTQXgzWlJUVzJ2VHZFWHp4akZmQWFyelJ0WHVrajE2NzNrSlA2V2V5b3JlTmtuU3hkdzNaSXlueWRZdHNpSmJXYjlWOGVndTZqd1dzRkliX1lKSlF2OFRCTUplZk4zTUh0NWNwdFN5VDJBVDEtUnBxWU1kYnhycVFXWjdhS1E",
+  "score": 9,
+  "title": "Rio Ferdinand: I'd risk it, Vinicius can help Arsenal win everything",
+  "source": "AllFootball",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT2hoSzZTQXgzWlJUVzJ2VHZFWHp4akZmQWFyelJ0WHVrajE2NzNrSlA2V2V5b3JlTmtuU3hkdzNaSXlueWRZdHNpSmJXYjlWOGVndTZqd1dzRkliX1lKSlF2OFRCTUplZk4zTUh0NWNwdFN5VDJBVDEtUnBxWU1kYnhycVFXWjdhS1E?oc=5",
   "others": [],
-  "ts": "2026-12-31 14:22"
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
-  "story": "CBMi9AFBVV95cUxQWlVJdWRoZjBjcHFsWWxtMEgxWWpUV2xhek42czAzQWRUenk4T0c2cFVQV0tqeWxZN0k1ZDdzU2VlcmxIOU9GNlJGMnNTd09WZmhYY2NscktfRV9iM3FPYzIwcFdjLTYxQk1sc3Q0TEtVRF9ybnFIUkNKaWtQd1RDcmh5ODh1ZHZORjdCTGZIMjhaZ3dybE0tX3Rabm15MkpqZGRiZUd4aE1PejB2cHFORXh4R3hJSXFfYUUtcFRxOWJ3ZHFreWMxV0ItX05ZNlpQTWdMbk04V3p5Q1FhYzlaZUVCN3pRTVAxZWpmOERxNEtTYm5u",
-  "score": 8,
-  "title": "Real Madrid youngster opens up on exit - 'Mourinho told me he regretted my departure\"",
-  "source": "Sports Mole",
-  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWlVJdWRoZjBjcHFsWWxtMEgxWWpUV2xhek42czAzQWRUenk4T0c2cFVQV0tqeWxZN0k1ZDdzU2VlcmxIOU9GNlJGMnNTd09WZmhYY2NscktfRV9iM3FPYzIwcFdjLTYxQk1sc3Q0TEtVRF9ybnFIUkNKaWtQd1RDcmh5ODh1ZHZORjdCTGZIMjhaZ3dybE0tX3Rabm15MkpqZGRiZUd4aE1PejB2cHFORXh4R3hJSXFfYUUtcFRxOWJ3ZHFreWMxV0ItX05ZNlpQTWdMbk04V3p5Q1FhYzlaZUVCN3pRTVAxZWpmOERxNEtTYm5u?oc=5",
+  "story": "CBMiTEFVX3lxTE5XOWVCdU9mUFhhSzhOcWwwMmY0a3hWNWgxcGFIY1p6N25acmE1Tk5WR0hmT3JiRk95cUFIOG1OTGRVNlBGX09qdXZUbHE",
+  "score": 9,
+  "title": "Rio Ferdinand tells Arsenal he would gamble on Vinicius Junior",
+  "source": "jadwallive.com",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5XOWVCdU9mUFhhSzhOcWwwMmY0a3hWNWgxcGFIY1p6N25acmE1Tk5WR0hmT3JiRk95cUFIOG1OTGRVNlBGX09qdXZUbHE?oc=5",
   "others": [],
-  "ts": "2026-12-31 14:22"
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
-  "story": "https://www.football365.com/?p=939266",
-  "score": 6,
-  "title": "Man Utd in ‘behind the scenes’ talks at Real Madrid to sign Vinicius Junior ahead of Arsenal",
-  "source": "Football365",
-  "link": "https://www.football365.com/news/man-utd-behind-scenes-talks-vinicius-junior-real-madrid-arsenal",
-  "others": [],
-  "ts": "2026-12-31 14:22"
- },
- {
-  "page": "windista",
-  "story": "https://www.khaosod.co.th/?p=10517956",
-  "score": 6,
-  "title": "วินิซิอุส จูเนียร์ ตัดสินใจแล้วอำลา เรอัล มาดริด หรือไม่หลังจบซีซั่นนี้",
-  "source": "ข่าวสด",
-  "link": "https://www.khaosod.co.th/sports/news_10517956",
-  "others": [],
-  "ts": "2026-12-31 14:22"
- },
- {
-  "page": "windista",
-  "story": "CBMiwAFBVV95cUxOS2VLbUxGQ2kyLXhfa1N0aXBpTXJvdGpnbXJCeGdJSEFOVjd0QUxCYjhQWG5JM3V3Ylhrak5Uc1hVZGVZdTc4T0lGTzBqTWFRVjJob0F3Nl9GNDFKR1NCU0tpMkF0ajdhSFB2SVpCQk8wYUx5cld2VnpkNGlta2JFTk1DR2FHUmJWNHROcVI0elp5a18taDVDR1NQcFlfWE9vc191aUw3R3BVUlhkeXVOb0wwNUNaOXFibktqYVU0Rm3SAcYBQVVfeXFMTmNqV0tMcjNiQkFRajI1NFduQ2h2WEFXM1FJcXAweldEclJQeXVTTkQ3SGNmd05MSjFnYUp4b0diZmFUeHdhMFhfWmpyTDg3bFdhRG43dGl1U0RlaEVUQmtubFgzdUUtNUdNajFGX0RFMHBlVkI0Ykdmb21XSEc5Z3k1VVkzVFRGRXNZejQ3WE9VdzcycHpiV3ZWVElRU0FiOW90cHZZUHUyd1I5ZDJRUGZrMEZncWxYQUkyaXVxMWU0NVg2a1p3",
-  "score": 6,
-  "title": "Mourinho assigns Sami Khedira special role in Camavinga's development at Real Madrid",
+  "story": "CBMiyAFBVV95cUxNN1hoMkV3WDRNUng1d2NXemJoTmNuOVhsUTBWZTVXdHJGVnhkWGZQOVZNQ2VKNWxrTE51ODdoSktPUDJEanFxdFVMbHRQWjNuZThaakx3clFKWWcxZldsbmpGMWp4NmtRMW5BRTNac1REb1V6Ukx3d2ROOF9OM3pDaVJCZ1pJOWY0OGJNQW1IOU9sSEwtdnA0UVRWXy1Sd3JWUlg0R21RRkU5eDczSUxtSDdkSm5nMHdacjIxSExzc05fU2pZT1YtdtIBzgFBVV95cUxPdUhJcFhfYmU5TWg3V3FJUWh5b3FJbmpHTkJLWi1QNTJ2bVkybE1YRUk3akFnc3JCYnJWUXpua1JiUHZka1NZRi1ISWNaMlJvVjRsTGRoRG1jeGN2SDFCUzF3VFV4WUk0bTE1UUZEQVAtVHdoM2M3STVUN0U3ZTBqOU1OMFU2NTJkWmdTZG00YVlnV1RfckpMeXUyaVY4OWhQOHdPdEd6aUlHbzR4TWJQZTdEZ0hJWUdzQTZUTDB4STlKdmppd2JERE1Lcm5zdw",
+  "score": 9,
+  "title": "'They could win everything’: Rio Ferdinand urges Arsenal to gamble on Vinicius Jr over Antonio Nusa",
   "source": "Tribuna.com",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2VLbUxGQ2kyLXhfa1N0aXBpTXJvdGpnbXJCeGdJSEFOVjd0QUxCYjhQWG5JM3V3Ylhrak5Uc1hVZGVZdTc4T0lGTzBqTWFRVjJob0F3Nl9GNDFKR1NCU0tpMkF0ajdhSFB2SVpCQk8wYUx5cld2VnpkNGlta2JFTk1DR2FHUmJWNHROcVI0elp5a18taDVDR1NQcFlfWE9vc191aUw3R3BVUlhkeXVOb0wwNUNaOXFibktqYVU0Rm3SAcYBQVVfeXFMTmNqV0tMcjNiQkFRajI1NFduQ2h2WEFXM1FJcXAweldEclJQeXVTTkQ3SGNmd05MSjFnYUp4b0diZmFUeHdhMFhfWmpyTDg3bFdhRG43dGl1U0RlaEVUQmtubFgzdUUtNUdNajFGX0RFMHBlVkI0Ykdmb21XSEc5Z3k1VVkzVFRGRXNZejQ3WE9VdzcycHpiV3ZWVElRU0FiOW90cHZZUHUyd1I5ZDJRUGZrMEZncWxYQUkyaXVxMWU0NVg2a1p3?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN1hoMkV3WDRNUng1d2NXemJoTmNuOVhsUTBWZTVXdHJGVnhkWGZQOVZNQ2VKNWxrTE51ODdoSktPUDJEanFxdFVMbHRQWjNuZThaakx3clFKWWcxZldsbmpGMWp4NmtRMW5BRTNac1REb1V6Ukx3d2ROOF9OM3pDaVJCZ1pJOWY0OGJNQW1IOU9sSEwtdnA0UVRWXy1Sd3JWUlg0R21RRkU5eDczSUxtSDdkSm5nMHdacjIxSExzc05fU2pZT1YtdtIBzgFBVV95cUxPdUhJcFhfYmU5TWg3V3FJUWh5b3FJbmpHTkJLWi1QNTJ2bVkybE1YRUk3akFnc3JCYnJWUXpua1JiUHZka1NZRi1ISWNaMlJvVjRsTGRoRG1jeGN2SDFCUzF3VFV4WUk0bTE1UUZEQVAtVHdoM2M3STVUN0U3ZTBqOU1OMFU2NTJkWmdTZG00YVlnV1RfckpMeXUyaVY4OWhQOHdPdEd6aUlHbzR4TWJQZTdEZ0hJWUdzQTZUTDB4STlKdmppd2JERE1Lcm5zdw?oc=5",
   "others": [],
-  "ts": "2026-12-31 14:22"
- },
- {
-  "page": "windista",
-  "story": "CBMinAFBVV95cUxPd3dtMDh5cURaajhRYTdOcVRjNkpHUEFJbkNxd1drMENYaWt1YjN0R2NIQ2k1SkNGRjQ2MzV5bDNvaHk2VS1SM0pUWk9wX3BNNjJ1bDhSTDRIOF8yaEtxMVpUandGOExqNk9FY0pkbGtTRy1DbzVDNEI1cjhsaDlWV2NTV2g5VGF0cG9PZlhab0lkbTRuMFVWUXB2MXrSAaIBQVVfeXFMTmVjZWpNTm5wV09jaDY2bW5Eb3NsSjRSdGFJakpCTEdaS3AzMlkzOXRXTHkyanhXUXRvYzhELXN3LWZaWXFXcnpvN3dkUUctLU93MnhrdGp1X0ZhRDFGQkN2RnpIVTVtZUxWUXI4dS12d3Z5Z2F2UGtLdUhHM0JRdlhOT0JxNDhyMzlhOVhTcU5Nbjc4YU11SEZkQzJFcWg4enNR",
-  "score": 6,
-  "title": "Nico Paz stuns Mourinho with Real Madrid decision - Romano",
-  "source": "Tribuna.com",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd3dtMDh5cURaajhRYTdOcVRjNkpHUEFJbkNxd1drMENYaWt1YjN0R2NIQ2k1SkNGRjQ2MzV5bDNvaHk2VS1SM0pUWk9wX3BNNjJ1bDhSTDRIOF8yaEtxMVpUandGOExqNk9FY0pkbGtTRy1DbzVDNEI1cjhsaDlWV2NTV2g5VGF0cG9PZlhab0lkbTRuMFVWUXB2MXrSAaIBQVVfeXFMTmVjZWpNTm5wV09jaDY2bW5Eb3NsSjRSdGFJakpCTEdaS3AzMlkzOXRXTHkyanhXUXRvYzhELXN3LWZaWXFXcnpvN3dkUUctLU93MnhrdGp1X0ZhRDFGQkN2RnpIVTVtZUxWUXI4dS12d3Z5Z2F2UGtLdUhHM0JRdlhOT0JxNDhyMzlhOVhTcU5Nbjc4YU11SEZkQzJFcWg4enNR?oc=5",
-  "others": [],
-  "ts": "2026-12-31 14:22"
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -107,7 +150,17 @@
   "source": "The Real Champs",
   "link": "https://therealchamps.com/ibrahima-konate-s-brutal-honesty-makes-his-real-madrid-form-even-better-01mb4q03h98n?utm_source=RSS",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.bernabeudigital.com/?action=read&idnotizia=350151",
+  "score": 8,
+  "title": "El Real Madrid despedirá el año con un entrenamiento ante sus socios",
+  "source": "Bernabéu Digital",
+  "link": "https://www.bernabeudigital.com/noticias/real-madrid-despedira-ano-entrenamiento-socios-350151",
+  "others": [],
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -117,7 +170,7 @@
   "source": "Marca",
   "link": "https://www.marca.com/en/football/spanish-football/2026/12/30/konate-perfect-signing.html",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -127,7 +180,17 @@
   "source": "Marca",
   "link": "https://www.marca.com/futbol/real-madrid/2026/12/30/konate-fichaje-redondo.html",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268467/real-madrid-entrenara-socios-di-stefano.html",
+  "score": 8,
+  "title": "El Real Madrid entrenará ante sus socios en el Di Stéfano",
+  "source": "Mundo Deportivo",
+  "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268467/real-madrid-entrenara-socios-di-stefano.html",
+  "others": [],
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -139,7 +202,47 @@
   "others": [
    "Football365: Fabrizio Romano reveals Real Madrid decision on selling ex-Chelsea star to Man Utd after ‘surprise talks’"
   ],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
+ },
+ {
+  "page": "windista",
+  "story": "CBMiT0FVX3lxTE5IQlRBcGthUlZoQW00TlZORGpRNTFpdlE0YlJLaXMyb1BhODljQi1IdWRndDFIUDMwZWhQcVYwU3dwMmtQM1NtNUNXY2p1QzA",
+  "score": 8,
+  "title": "Salah: Victory over Aston Villa important step before facing Real Madrid, Manchester City",
+  "source": "وكالة سبأ",
+  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IQlRBcGthUlZoQW00TlZORGpRNTFpdlE0YlJLaXMyb1BhODljQi1IdWRndDFIUDMwZWhQcVYwU3dwMmtQM1NtNUNXY2p1QzA?oc=5",
+  "others": [],
+  "ts": "2026-12-31 16:22"
+ },
+ {
+  "page": "windista",
+  "story": "CBMivwFBVV95cUxPbWh5Z0FNbTBQb1Z6eWh5eExicTBvWEtuZUpRQnZtQkVjejNiaEl4ODc2VlU3NVV5b2RmV3pUVGpuRlREWW1jVFdHTkljaXZ0THQzUjBZc1pOMXdyVlVYTHdWUWktMlhuR3V0UEVMdlRkeUZMZk84MlVxZ1JSV3ZxWGk2NjZQQ2hmTndmbGo3MU5YekhaX3V5QTZmNV9HZy12RXpIUVNVZkRTaUFHMXk4V3EwZXExVU5vVmxCNnV1TdIB0wFBVV95cUxNTU5Hc04wSWNmNU5ib1BsMnNIUDdiUUxKQzlHMWtOaHhheHV1eUE5OUVSZDhhQ2tJR0tGekNXRXk4UXB6YlJsaFpaUFdCR041bTRqVWNSQl8yRlVTSjhPamt3Z29KbmFoRDV6ckpCYzJ6S2hpZnNpZmpFdzgxNWN4MFlwT2JIaHl0TmgyLTRMZ0kyQTlGOTFXeDhiTEZOS3NMbGhMNUkwT0FfU1NlOEE2T2g5VHVzX3dWWE5ZT3RvUEdNZ0tQOEp2a191clRJYjBZTm1J",
+  "score": 8,
+  "title": "Real Madrid return from Christmas break: When is their next game and who is unavailable?",
+  "source": "AS English",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWh5Z0FNbTBQb1Z6eWh5eExicTBvWEtuZUpRQnZtQkVjejNiaEl4ODc2VlU3NVV5b2RmV3pUVGpuRlREWW1jVFdHTkljaXZ0THQzUjBZc1pOMXdyVlVYTHdWUWktMlhuR3V0UEVMdlRkeUZMZk84MlVxZ1JSV3ZxWGk2NjZQQ2hmTndmbGo3MU5YekhaX3V5QTZmNV9HZy12RXpIUVNVZkRTaUFHMXk4V3EwZXExVU5vVmxCNnV1TdIB0wFBVV95cUxNTU5Hc04wSWNmNU5ib1BsMnNIUDdiUUxKQzlHMWtOaHhheHV1eUE5OUVSZDhhQ2tJR0tGekNXRXk4UXB6YlJsaFpaUFdCR041bTRqVWNSQl8yRlVTSjhPamt3Z29KbmFoRDV6ckpCYzJ6S2hpZnNpZmpFdzgxNWN4MFlwT2JIaHl0TmgyLTRMZ0kyQTlGOTFXeDhiTEZOS3NMbGhMNUkwT0FfU1NlOEE2T2g5VHVzX3dWWE5ZT3RvUEdNZ0tQOEp2a191clRJYjBZTm1J?oc=5",
+  "others": [],
+  "ts": "2026-12-31 16:22"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.bernabeudigital.com/?action=read&idnotizia=350150",
+  "score": 7,
+  "title": "Fabrizio Romano avanza la posible salida de Rüdiger del Real Madrid",
+  "source": "Bernabéu Digital",
+  "link": "https://www.bernabeudigital.com/noticias/fabrizio-romano-avanza-salida-rudiger-real-madrid-350150",
+  "others": [],
+  "ts": "2026-12-31 16:22"
+ },
+ {
+  "page": "windista",
+  "story": "01mb424cc5na",
+  "score": 7,
+  "title": "Jose Mourinho wasn't ready for Nico Paz's brutal Real Madrid honesty",
+  "source": "The Real Champs",
+  "link": "https://therealchamps.com/jose-mourinho-wasn-t-ready-for-nico-paz-s-brutal-real-madrid-honesty-01mb424cc5na?utm_source=RSS",
+  "others": [],
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -149,7 +252,37 @@
   "source": "Bernabéu Digital",
   "link": "https://www.bernabeudigital.com/noticias/mourinho-opone-salida-vinicius-pone-condicion-350144",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.teamtalk.com/?p=2505317",
+  "score": 7,
+  "title": "Arsenal get huge Vinicius Junior boost as report drops Real Madrid bombshell",
+  "source": "TEAMtalk",
+  "link": "https://www.teamtalk.com/arsenal/vinicius-junior-transfer-news-boost-real-madrid-exit-bombshell",
+  "others": [],
+  "ts": "2026-12-31 16:22"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.football365.com/?p=939266",
+  "score": 7,
+  "title": "Man Utd in ‘behind the scenes’ talks at Real Madrid to sign Vinicius Junior ahead of Arsenal",
+  "source": "Football365",
+  "link": "https://www.football365.com/news/man-utd-behind-scenes-talks-vinicius-junior-real-madrid-arsenal",
+  "others": [],
+  "ts": "2026-12-31 16:22"
+ },
+ {
+  "page": "windista",
+  "story": "CBMiuwFBVV95cUxOdUFScm95S2FFbjJBb0F1Q1lvUTRUZkFoQ2tjd01taVVZUEJETWZ3UkdDc2dYcjNiWFNycEU1YW5kaEkwU1F1ZGdKb1VKVlRNRjVNVmduNkJ6THJzZnAyTFI2YmdhQnBEMGY3QnJyQnd6X1hVd3dnYnJKeXZWRGhzV0YxRXlvNkp6N1VxUjdOR0N0VFlnbUhuSHF6elZBaEFnQ1I4WVRHX2lZMFVDQ1VIWGZZNUhxUjIxc1Zv",
+  "score": 7,
+  "title": "Transfer: Liverpool battles Chelsea for important member of Mourinho's Real Madrid squad",
+  "source": "Daily Post Nigeria",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUFScm95S2FFbjJBb0F1Q1lvUTRUZkFoQ2tjd01taVVZUEJETWZ3UkdDc2dYcjNiWFNycEU1YW5kaEkwU1F1ZGdKb1VKVlRNRjVNVmduNkJ6THJzZnAyTFI2YmdhQnBEMGY3QnJyQnd6X1hVd3dnYnJKeXZWRGhzV0YxRXlvNkp6N1VxUjdOR0N0VFlnbUhuSHF6elZBaEFnQ1I4WVRHX2lZMFVDQ1VIWGZZNUhxUjIxc1Zv?oc=5",
+  "others": [],
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -159,7 +292,7 @@
   "source": "The Real Champs",
   "link": "https://therealchamps.com/ibrahima-konate-sets-huge-personal-objective-at-real-madrid-01mb4hrpms1f?utm_source=RSS",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -169,7 +302,7 @@
   "source": "Bernabéu Digital",
   "link": "https://www.bernabeudigital.com/noticias/sancionan-manchester-city-bouaddi-vuelve-opcion-real-real-madrid-350152",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -179,7 +312,7 @@
   "source": "Bernabéu Digital",
   "link": "https://www.bernabeudigital.com/mercado/real-madrid-ve-barcelona-ventaja-carrera-haaland-350148",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -189,7 +322,7 @@
   "source": "Bernabéu Digital",
   "link": "https://www.bernabeudigital.com/mercado/milan-rinde-endrick-esperara-350147",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -199,7 +332,7 @@
   "source": "Bernabéu Digital",
   "link": "https://www.bernabeudigital.com/mercado/nico-paz-real-madrid-350146",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -209,7 +342,17 @@
   "source": "Bernabéu Digital",
   "link": "https://www.bernabeudigital.com/noticias/mijatovic-pone-precio-vinicius-lanza-aviso-real-madrid-350145",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
+ },
+ {
+  "page": "windista",
+  "story": "https://www.khaosod.co.th/?p=10517956",
+  "score": 6,
+  "title": "วินิซิอุส จูเนียร์ ตัดสินใจแล้วอำลา เรอัล มาดริด หรือไม่หลังจบซีซั่นนี้",
+  "source": "ข่าวสด",
+  "link": "https://www.khaosod.co.th/sports/news_10517956",
+  "others": [],
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -219,7 +362,7 @@
   "source": "Bernabéu Digital",
   "link": "https://www.bernabeudigital.com/noticias/mourinho-cambia-estrategia-afrontar-tramo-decisivo-temporada-350140",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:22"
  },
  {
   "page": "windista",
@@ -229,7 +372,7 @@
   "source": "TEAMtalk",
   "link": "https://www.teamtalk.com/liverpool/transfer-news-alvaro-carreras-real-madrid-reach-decision-january-sale-e50-million",
   "others": [],
-  "ts": "2026-12-31 15:18"
+  "ts": "2026-12-31 16:23"
  },
  {
   "page": "windista",
@@ -239,37 +382,17 @@
   "source": "Bernabéu Digital",
   "link": "https://www.bernabeudigital.com/mercado/bayern-mueve-ficha-olise-amenaza-real-madrid-350139",
   "others": [],
-  "ts": "2026-12-31 15:18"
- },
- {
-  "page": "windista",
-  "story": "https://www.bernabeudigital.com/?action=read&idnotizia=350138",
-  "score": 6,
-  "title": "El Real Madrid pediría al menos 30 millones por Trent si decide salir en verano",
-  "source": "Bernabéu Digital",
-  "link": "https://www.bernabeudigital.com/mercado/real-madrid-pediria-30-millones-trent-decide-salir-verano-350138",
-  "others": [],
-  "ts": "2026-12-31 15:19"
+  "ts": "2026-12-31 16:23"
  },
  {
   "page": "windista",
   "story": "CBMimgFBVV95cUxQbUtIQi1pT0ZKekoySzZZOGxRNU1TMkRsSzRLTlE2eGl4VWNYT2IxS1p5VWdMN0dLRlhrTG5ORUdDQkgyVlNhU2dKbExNNzFnYXIxTHNkWVhnQTRvYnRWX0lhVlpDNWxWLTczRVFuMVI5VjFUeGY0dEctakJKdHVYeHFlMUZvVzFQeUI2UVVIMVg5VjhSTS0zVTB3",
   "score": 6,
   "title": "Real Madrid review of 2026: Three coaches, no trophies but renewed hope under Mourinho",
-  "source": "The New York Times",
+  "source": "The Athletic",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbUtIQi1pT0ZKekoySzZZOGxRNU1TMkRsSzRLTlE2eGl4VWNYT2IxS1p5VWdMN0dLRlhrTG5ORUdDQkgyVlNhU2dKbExNNzFnYXIxTHNkWVhnQTRvYnRWX0lhVlpDNWxWLTczRVFuMVI5VjFUeGY0dEctakJKdHVYeHFlMUZvVzFQeUI2UVVIMVg5VjhSTS0zVTB3?oc=5",
   "others": [],
-  "ts": "2026-12-31 15:19"
- },
- {
-  "page": "windista",
-  "story": "CBMiqgFBVV95cUxOVEszdjBpWUxpdmg3WnZqV3JxSndMVUt5bmtzLUM5anlyX195OFdCT2hxQXZLNEJ0aGxQVkU5YWUtOXdHRzM5LVV1bVBCRTdRcFBweWx3ZEcwcm9wS0FQQmZwSmlmZkdIc0dxbVBWaElnMW1fdWNnRDdlMEtuZ2RBZWM5N1FFeXRqMUdraktab1VuNUwwOUZOYlZjWHhvclFiNlJ5cDJ4eVJxUQ",
-  "score": 6,
-  "title": "After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fitness Ahead Of Arsenal Test",
-  "source": "LEADERSHIP Newspapers",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVEszdjBpWUxpdmg3WnZqV3JxSndMVUt5bmtzLUM5anlyX195OFdCT2hxQXZLNEJ0aGxQVkU5YWUtOXdHRzM5LVV1bVBCRTdRcFBweWx3ZEcwcm9wS0FQQmZwSmlmZkdIc0dxbVBWaElnMW1fdWNnRDdlMEtuZ2RBZWM5N1FFeXRqMUdraktab1VuNUwwOUZOYlZjWHhvclFiNlJ5cDJ4eVJxUQ?oc=5",
-  "others": [],
-  "ts": "2026-12-31 15:19"
+  "ts": "2026-12-31 16:23"
  },
  {
   "page": "windista",
@@ -279,126 +402,6 @@
   "source": "Siamsport",
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GX1JxbTZsOG8wV3AyVlE5azJJVGNyZHFRRWRBdzUxTHVVMV9fWTVPUVY1NjJ3NThWRl90Y0lVMGxVU25sQ3R6RE5zRGUyMHJOSXpKcmc1MGdqY01uNTlhc3B6d0tlbnN6MTVaZGloeE50YjFqUEJjYzc0UEU?oc=5",
   "others": [],
-  "ts": "2026-12-31 15:19"
- },
- {
-  "page": "tao",
-  "story": "CBMi5wZBVV95cUxQbjYwWW1ERmxSWllPSHV3Um8wLVFYcHdRa19lM2xocjJtWGY0aVcxeEplN2ZzR0NDand3aW1SSU9Td056N1d4V2d6X1h3YlNMXzJDM0c4ZXVwV0NETnB0bm5JcDczSUN1RkRUdzM4Z1FUNU1ob0VGU29IdUczRTc1bFZXRTdEQXpFMFJ3YWl1b2d6eXYtOWZ4NUxhM0k3VUNraEVZNVRlXzNwVU9ET25SM0dXRmFKRkN6cEhjSmZDT0RQSUdqQ3RPOEQ5c2l4OU9BRGNoYXo5N2RPRzJDM2xZNnZhZnM3cU1MRHMzbURmandtbW9DVUpzd2oxaldpRVVLQVpETS1ZMjZpUk1CR2luaXFtUjJJMjNJNjFuTXdyOXpxMmR1djdQeDVxQlBUdlJpVlI0TjV2SUg0azJTaVNHUy1HbEJud29wbWNVdlFIYllvSlBBaWFyeTF3cF9ENHBMbmRuYXRwRkliY0lIc2t0NlBNeDNqM05QajBKd1VkX3RBSzMtN0MzRzNaOGhQV0FFTDROVDlrejhGSHh2bDQ1NHJNdkFDZFJmRnlFYktzWGdwXzFONl9fRi1JWUNPVWNaczhJNGlrYlJOeXg5eGxnUThOVmR1Tk04Unl4cXNBcHRiSW56aXQzMGZ4dUY1SDdEeHU2NmlndVZtZXNQamE3blc0MHdLbnNKeDl1N1N1U3dJcXFaV05taGExY1hOVEdsN19FNUlTdWx4TzVOX05iWl9HY0dCcy16SThsMnNkUWlWX2dXc0NudzZhcFREUU1JMHpHTlMtOGppMHBhQmwtbVNPYnpOMlVhSnN4T3MxMHFldXZRNTZJWDBDRHEwX0wzbzJVdGxudTI4d3pUS3pweHpKc0R1SGFnVXB4S3BJWERzblBSaG9Eb1hZd2lJM01lbHNuWFpnankzUUU5SkY0a2x0ZGlrcFlwR3lwM2dPWWpRN3hqSC1SWnhvVGFmNFZCTDBKWlA1LWRUd19wM2p5UkVHZ1RsUE1SdTdjejc5cmJwU0tfeWNsaEpLYm1GYklhYm1mZS13YnIteE5sOEJ4N25CbUZzZmI1WDZrTmJ5NUV3T2FrM1hOZ0ZNMGo5Mlh4VTk3cmlqYk92LVBXNV9FYjk1ZEp2bmtwWXZwNVIxaWFVTVBCampz",
-  "score": 8,
-  "title": "POLITICS: ‘รุทธพล’ คาดยอดความเสียหายคดี ‘กัน จอมพลัง’ อาจเกิน 490 ล้านบาท เร่งตรวจเส้นเงินผู้เกี่ยวข้อง ย้ำหากพบร่วมกระทำผิดต้องถูกดำเนินคดี ชี้ ตร.ขยายผลจนรวบภรรยา ‘จิมมี่’ ที่ จ.สุราษฎร์ธานี ยันยังไ",
-  "source": "Facebook",
-  "link": "https://news.google.com/rss/articles/CBMi5wZBVV95cUxQbjYwWW1ERmxSWllPSHV3Um8wLVFYcHdRa19lM2xocjJtWGY0aVcxeEplN2ZzR0NDand3aW1SSU9Td056N1d4V2d6X1h3YlNMXzJDM0c4ZXVwV0NETnB0bm5JcDczSUN1RkRUdzM4Z1FUNU1ob0VGU29IdUczRTc1bFZXRTdEQXpFMFJ3YWl1b2d6eXYtOWZ4NUxhM0k3VUNraEVZNVRlXzNwVU9ET25SM0dXRmFKRkN6cEhjSmZDT0RQSUdqQ3RPOEQ5c2l4OU9BRGNoYXo5N2RPRzJDM2xZNnZhZnM3cU1MRHMzbURmandtbW9DVUpzd2oxaldpRVVLQVpETS1ZMjZpUk1CR2luaXFtUjJJMjNJNjFuTXdyOXpxMmR1djdQeDVxQlBUdlJpVlI0TjV2SUg0azJTaVNHUy1HbEJud29wbWNVdlFIYllvSlBBaWFyeTF3cF9ENHBMbmRuYXRwRkliY0lIc2t0NlBNeDNqM05QajBKd1VkX3RBSzMtN0MzRzNaOGhQV0FFTDROVDlrejhGSHh2bDQ1NHJNdkFDZFJmRnlFYktzWGdwXzFONl9fRi1JWUNPVWNaczhJNGlrYlJOeXg5eGxnUThOVmR1Tk04Unl4cXNBcHRiSW56aXQzMGZ4dUY1SDdEeHU2NmlndVZtZXNQamE3blc0MHdLbnNKeDl1N1N1U3dJcXFaV05taGExY1hOVEdsN19FNUlTdWx4TzVOX05iWl9HY0dCcy16SThsMnNkUWlWX2dXc0NudzZhcFREUU1JMHpHTlMtOGppMHBhQmwtbVNPYnpOMlVhSnN4T3MxMHFldXZRNTZJWDBDRHEwX0wzbzJVdGxudTI4d3pUS3pweHpKc0R1SGFnVXB4S3BJWERzblBSaG9Eb1hZd2lJM01lbHNuWFpnankzUUU5SkY0a2x0ZGlrcFlwR3lwM2dPWWpRN3hqSC1SWnhvVGFmNFZCTDBKWlA1LWRUd19wM2p5UkVHZ1RsUE1SdTdjejc5cmJwU0tfeWNsaEpLYm1GYklhYm1mZS13YnIteE5sOEJ4N25CbUZzZmI1WDZrTmJ5NUV3T2FrM1hOZ0ZNMGo5Mlh4VTk3cmlqYk92LVBXNV9FYjk1ZEp2bmtwWXZwNVIxaWFVTVBCampz?oc=5",
-  "others": [],
-  "ts": "2026-12-31 15:20"
- },
- {
-  "page": "tao",
-  "story": "https://thestandard.co/?p=1294581",
-  "score": 9,
-  "title": "กทม. ส่ง Cell Broadcast เตือนภัยด่วน ยานนาวาฝุ่น PM2.5 พุ่งแตะระดับสีแดง อีก 49 เขตคลุมสีส้ม",
-  "source": "THE STANDARD",
-  "link": "https://thestandard.co/bma-cell-broadcast-yannawa-pm25-red/",
-  "others": [],
-  "ts": "2026-12-31 15:20"
- },
- {
-  "page": "tao",
-  "story": "CBMiW0FVX3lxTE00a1QzZV9KbTlDaWdCSzkwTkxxZ0ZDbUZxaFNveU1WWlhYVmVLOFB6MmxnaFVfdWtWamVvZF9HM2FLbExhVXRGSmx6dmlSQ2NDcXU0TzlXNnY5TVU",
-  "score": 8,
-  "title": "สส.ปชน.ท้า รมว.กลาโหม อย่าหลบหลัง ทอ. ปมฟ้องซักฟอกทุจริตน้ำมัน",
-  "source": "กรุงเทพธุรกิจ",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00a1QzZV9KbTlDaWdCSzkwTkxxZ0ZDbUZxaFNveU1WWlhYVmVLOFB6MmxnaFVfdWtWamVvZF9HM2FLbExhVXRGSmx6dmlSQ2NDcXU0TzlXNnY5TVU?oc=5",
-  "others": [],
-  "ts": "2026-12-31 15:20"
- },
- {
-  "page": "tao",
-  "story": "https://www.khaosod.co.th/?p=10518367",
-  "score": 8,
-  "title": "เลขาฯ นายก ทน.โคราช เผย ควันปิ้งย่างฉลองปีใหม่ เป็นเหตุ ทำค่า PM2.5 พุ่ง รอบลานย่าโม",
-  "source": "ข่าวสด",
-  "link": "https://www.khaosod.co.th/around-thailand/news_10518367",
-  "others": [],
-  "ts": "2026-12-31 15:21"
- },
- {
-  "page": "tao",
-  "story": "CBMiU0FVX3lxTFBIenhNWGNSbjctbjM2Ri1NVlo0M2hERFoxYllBRlh2OENsYmdhdUw2UnFFS0IzQzVoLURLN1lPMUwtaWE2VUl6cnlXMWlJTl95bUlF",
-  "score": 7,
-  "title": "“ทรัมป์” ขึ้นภาษีนำเข้าทองแดง 15% เริ่ม 1 ม.ค. 2027",
-  "source": "TNN",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIenhNWGNSbjctbjM2Ri1NVlo0M2hERFoxYllBRlh2OENsYmdhdUw2UnFFS0IzQzVoLURLN1lPMUwtaWE2VUl6cnlXMWlJTl95bUlF?oc=5",
-  "others": [],
-  "ts": "2026-12-31 15:21"
- },
- {
-  "page": "tao",
-  "story": "CBMiVEFVX3lxTFA1X1VwX0xEVVBsV1F2d2JVZXdITVh2OVR6UzBqZnozeEJManp4YXkxa2RtYzFtZkF1WFVhZUNtVy1aRDRRZHhESDZ6QVpGSG92ckNTUQ",
-  "score": 7,
-  "title": "ไอซ์ เปิดเอกสารแฉ เกณฑ์ นร. 1,400 คน เชียร์มาราธอนข้ามคืน| เที่ยงทันข่าว | 31 ธ.ค. 69",
-  "source": "PPTV",
-  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1X1VwX0xEVVBsV1F2d2JVZXdITVh2OVR6UzBqZnozeEJManp4YXkxa2RtYzFtZkF1WFVhZUNtVy1aRDRRZHhESDZ6QVpGSG92ckNTUQ?oc=5",
-  "others": [],
-  "ts": "2026-12-31 15:21"
- },
- {
-  "page": "tao",
-  "story": "https://www.matichon.co.th/?p=6032419",
-  "score": 8,
-  "title": "สปส.ย้ำสิทธิปีใหม่ ผู้ประกันตนเจ็บป่วยฉุกเฉินวิกฤต เข้า รพ.ใกล้ที่สุดได้ทุกแห่ง ไม่ต้องสำรองจ่าย",
-  "source": "มติชน",
-  "link": "https://www.matichon.co.th/local/quality-life/news_6032419",
-  "others": [],
-  "ts": "2026-12-31 15:21"
- },
- {
-  "page": "tao",
-  "story": "CBMiX0FVX3lxTE9JU1dtVmtKX3BvdEZsWUR5cFhMaUV3QVd2OWlXOS1KMk9qc3JfejY3Zy04clZNSW5Pd2dfODhBaFFVcFZZeDZ2bURUdndBM0NiQUFTZlFnbUJtOF9hN0Vj",
-  "score": 7,
-  "title": "แก้กฏหมายบัตรทอง จับตาปรับโครงสร้างบริหาร หลังนายกฯ ”ไม่เลิก-ไม่ร่วมจ่าย“",
-  "source": "Thai PBS",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JU1dtVmtKX3BvdEZsWUR5cFhMaUV3QVd2OWlXOS1KMk9qc3JfejY3Zy04clZNSW5Pd2dfODhBaFFVcFZZeDZ2bURUdndBM0NiQUFTZlFnbUJtOF9hN0Vj?oc=5",
-  "others": [],
-  "ts": "2026-12-31 15:21"
- },
- {
-  "page": "tao",
-  "story": "CBMiZEFVX3lxTE1YU0FibFJ6SGZBblF4d0JzSlNWMHFLNE5RR2U1YWtzNVdkdmFlSVJlbF9LT0F1Z1RuR2VSbjV1QlhreDJNX1oyaDlwNXJDUTVMeVJQVjlyYS1yUThwcTlKYUJzMkg",
-  "score": 7,
-  "title": "ทรัมป์ขึ้นภาษีนำเข้า 'ทองแดง' 1 ม.ค. นี้ ประเดิมอัตรา 15% ดันราคาทองแดงโลกพุ่ง",
-  "source": "กรุงเทพธุรกิจ",
-  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YU0FibFJ6SGZBblF4d0JzSlNWMHFLNE5RR2U1YWtzNVdkdmFlSVJlbF9LT0F1Z1RuR2VSbjV1QlhreDJNX1oyaDlwNXJDUTVMeVJQVjlyYS1yUThwcTlKYUJzMkg?oc=5",
-  "others": [],
-  "ts": "2026-12-31 15:21"
- },
- {
-  "page": "tao",
-  "story": "https://www.matichon.co.th/?p=6032413",
-  "score": 7,
-  "title": "ทรัมป์ลงนามห้ามนำเข้ารถยนต์จีน เก็บภาษีทองแดงถลุงแล้ว 15%",
-  "source": "มติชน",
-  "link": "https://www.matichon.co.th/foreign/news_6032413",
-  "others": [],
-  "ts": "2026-12-31 15:21"
- },
- {
-  "page": "tao",
-  "story": "https://www.matichon.co.th/?p=6032305",
-  "score": 7,
-  "title": "ปภ. เตือน 6 จังหวัดภาคกลาง น้ำทะเลหนุนสูง 5 ม.ค-17 ม.ค.70 เฝ้าระวังน้ำท่วม-ล้นตลิ่ง",
-  "source": "มติชน",
-  "link": "https://www.matichon.co.th/local/news_6032305",
-  "others": [],
-  "ts": "2026-12-31 15:21"
- },
- {
-  "page": "tao",
-  "story": "https://www.matichon.co.th/?p=6032199",
-  "score": 7,
-  "title": "ไหนว่าเป็นคำสั่งประชาชน? ย้อนเส้นทางขรุขระ ‘รธน.ใหม่’ หมดปี’69 แล้ว ก็ยัง(เริ่ม)แก้ไม่ได้",
-  "source": "มติชน",
-  "link": "https://www.matichon.co.th/politics/news_6032199",
-  "others": [],
-  "ts": "2026-12-31 15:21"
+  "ts": "2026-12-31 16:23"
  }
 ]

@@ -1,100 +1,103 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 58/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Expecting property name enclosed in double quotes: line 6 column 7 (char 56)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Group same event: Fabrizio Romano reveals shock Man Utd talks for Real Madrid  + 1 alternate sources
-  Ranked 34 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid return to training after the Christmas break → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
-  ตัดก่อนเขียน (ซ้ำ): Intensa sesión en la vuelta al trabajo del Real Madrid → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid return from Christmas break: When is their next  → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
-  ตัดก่อนเขียน (ซ้ำ): Así fue la conversación entre Thiago y Mourinho → 🗣️ ปิตาร์ชเปิดใจหลังย้ายไปราซิ่ง: เพื่อกลับมาเป็นน
-  คัดข่าวซ้ำออกก่อนเขียน 17 ข่าว
-  ฝากระบบ X หาภาพแทน: Ferdinand says Vinicius Junior signing could take Arsenal to
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: วินิซิอุส จูเนียร์ ตัดสินใจแล้วอำลา เรอัล มาดริด หรือไม่หลัง
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid Transfer News 🚩
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 4/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 6/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (HTTPSConnectionPool(host='www.dailynews.co.th', port=443): Read timed out. (read timeout=20))
-  AI score cache: 13/60 unchanged items
-  Group same event: รวบเมีย 'จิมมี่' คนสนิท 'กัน จอมพลัง' หนีซุกที่สุราษฎร์ คดีเ + 1 alternate sources
+  AI score cache: 16/60 unchanged items
   Group same event: รวบแล้วภรรยา “จิมมี่” คนสนิท “กัน จอมพลัง” หนีหมายจับคดีเว็บ + 1 alternate sources
-  Group same event: เร่งล่า 4 แอดมินเว็บพนัน USABET หลังศาลออกหมายจับ ล็อตเดียวก + 1 alternate sources
-  Ranked 35 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): รวบภรรยา “จิมมี่” คนสนิท "กัน จอมพลัง" หนีหมายจับคดีเว็บพนัน → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
-  ตัดก่อนเขียน (ซ้ำ): รวบ “พลอยลดา” ภรรยา “จิมมี่” หนีหมายจับคดีเว็บพนัน “USABET” → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
-  ตัดก่อนเขียน (ซ้ำ): รวบเมีย 'จิมมี่' คนสนิท 'กัน จอมพลัง' หนีซุกที่สุราษฎร์ คดีเ → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
+  Group same event: ณัฐพงษ์ จับตาคดีฮั้วส.ว. ลามถึงกก.บห.ภูมิใจไทย เสี่ยงถูกยุบพ + 1 alternate sources
+  Group same event: รมว.ยธ. ยัน จิมมี่ ยังไม่เผ่นนอกประเทศ เผย ปปง. ลุยสอบเส้นเง + 1 alternate sources
+  Ranked 42 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): ตำรวจจับ "พลอยลดา" ภรรยาจิมมี่ หลังพบหลักฐานเชื่อมโยงเว็บพนั → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
   ตัดก่อนเขียน (ซ้ำ): รวบแล้วภรรยา “จิมมี่” คนสนิท “กัน จอมพลัง” หนีหมายจับคดีเว็บ → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
-  ตัดก่อนเขียน (ซ้ำ): ดีเอสไอบุกบ้านภรรยา ‘จิมมี่’ ยึดเงินสด-ทองคำแท่ง เร่งล่าคนสน → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
-  ตัดก่อนเขียน (ซ้ำ): เร่งคุมตัว “พลอย” ภรรยาจิมมี่ คนสนิทกัน จอมพลัง ส่งสอบเข้มที → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
-  คัดข่าวซ้ำออกก่อนเขียน 8 ข่าว
+  ตัดก่อนเขียน (ซ้ำ): ด่วน! รวบ "พลอยลดา" ภรรยาจิมมี่ คนสนิทกัน จอมพลัง คาโรงแรมสุ → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
+  ตัดก่อนเขียน (ซ้ำ): รวบแล้ว! ภรรยาจิมมี่ คนสนิท กัน จอมพลัง หนีซ่อนตัวที่ จ.สุรา → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
+  ตัดก่อนเขียน (ซ้ำ): ‘รุทธพล’ เผย ตร.ขยายผลจนรวบภรรยา ‘จิมมี่’ ที่สุราษฎร์ธานี ชี → คัดห้าร้อยห้าโครงการ ชงงบเหนือหกพันล้าน
+  ตัดก่อนเขียน (ซ้ำ): เปิดเส้นเงิน “พลอยลดา” เมียจิมมี่ โอนเงินกว่า 28 ล้าน พบข้อม → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
+  ตัดก่อนเขียน (ซ้ำ): สุวัจน์ เตือน นายกฯ ระวังอุบัติเหตุการเมือง แนะเร่งฟื้นความเ → ⚠️ การเมืองปี 70 เดือด สุวัจน์ ลิปตพัลลภ ประธานพรร
+  คัดข่าวซ้ำออกก่อนเขียน 12 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.16, 0.13], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กทม. ส่ง Cell Broadcast เตือนภัยด่วน ยานนาวาฝุ่น P
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 5 ข่าว
-  ฝากระบบ X หาภาพแทน: กทม. ส่ง Cell Broadcast เตือนภัยด่วน ยานนาวาฝุ่น PM2.5 พุ่งแ
-  ฝากระบบ X หาภาพแทน: "กรมคุมประพฤติ" เผยสถิติคดีปีใหม่ 2570 วันที่ 2 เมาแล้วขับ พ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.846, 0.73, 0.957, 0.939], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) จมฝุ่น PM2.5 ส่งท้ายปี กทม. พุ่งเกินมาตรฐานทุกพื้น
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) จมฝุ่น PM2.5 ส่งท้ายปี กทม. พุ่งเกินมาตรฐานทุกพื้น
-  ฝากระบบ X หาภาพแทน: จมฝุ่น PM2.5 ส่งท้ายปี กทม. พุ่งเกินมาตรฐานทุกพื้นที่ ‘ปทุมว
-  ฝากระบบ X หาภาพแทน: ข่าวในพระราชสำนัก ประจำวันที่ 30 ธันวาคม 2569
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.09], 'main_face_x': [0.05, 0.43], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.98], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 4}) สุวัจน์ เตือน นายกฯ ระวังอุบัติเหตุการเมือง แนะเร่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.09], 'main_face_x': [0.41, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.86], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) สุวัจน์ เตือน นายกฯ ระวังอุบัติเหตุการเมือง แนะเร่
-  ฝากระบบ X หาภาพแทน: สุวัจน์ เตือน นายกฯ ระวังอุบัติเหตุการเมือง แนะเร่งฟื้นความเ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.015, 0.992, 0.347], 'main_face_x': [0.354, 0.627], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.522, 'bottom_clear': True, 'score': 6}) เร่งล่า 4 แอดมินเว็บพนัน USABET หลังศาลออกหมายจับ 
-  ฝากระบบ X หาภาพแทน: เร่งล่า 4 แอดมินเว็บพนัน USABET หลังศาลออกหมายจับ ล็อตเดียวก
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.56, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.91], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 6}) นายกฯ สั่งหน่วยงานชี้แจงข้อเท็จจริง พร้อมดำเนินคดี
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.37, 0.985, 0.147], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.373, 0.518], 'face_bottom': 0.5, 'bottom_clear': True, 'score': 6}) ปภ. เตือน 6 จังหวัดภาคกลาง น้ำทะเลหนุนสูง 5 ม.ค-17
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.895, 0.64, 0.963, 0.13], 'main_face_x': [0.399, 0.627], 'head_cut': False, 'collage': False, 'people_x': [0.342, 0.975], 'face_bottom': 0.499, 'bottom_clear': True, 'score': 8}) สุวัจน์ ชี้การเมืองปี70 เข้มข้น เตือน รัฐบาลอนุทิน
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 14 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.97, 0.13], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) กทม. ส่ง Cell Broadcast เตือนภัยด่วน ยานนาวาฝุ่น P
   ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.033, 0.912, 0.161], 'main_face_x': [0.375, 0.665], 'head_cut': False, 'collage': False, 'people_x': [0.168, 0.732], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) นายกฯ ถกแผนดูแลความปลอดภัยช่วงปีใหม่ เตือนคนใช้รถ 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.038, 0.985, 0.988], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) นายกฯ ถกแผนดูแลความปลอดภัยช่วงปีใหม่ เตือนคนใช้รถ 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.57, 0.985, 0.14], 'main_face_x': [0.395, 0.625], 'head_cut': False, 'collage': False, 'people_x': [0.315, 0.805], 'face_bottom': 0.457, 'bottom_clear': True, 'score': 6}) นายกฯ ถกแผนดูแลความปลอดภัยช่วงปีใหม่ เตือนคนใช้รถ 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.57, 0.985, 0.14], 'main_face_x': [0.395, 0.625], 'head_cut': False, 'collage': False, 'people_x': [0.315, 0.805], 'face_bottom': 0.457, 'bottom_clear': True, 'score': 6}) นายกฯ ถกแผนดูแลความปลอดภัยช่วงปีใหม่ เตือนคนใช้รถ 
-  ฝากระบบ X หาภาพแทน: นายกฯ ถกแผนดูแลความปลอดภัยช่วงปีใหม่ เตือนคนใช้รถ EV เช็กแบต
+  ใช้ภาพจากข่าวเดียวกันของ มติชน
+  ฝากระบบ X หาภาพแทน: แฉเส้นเงิน! "พลอยลดา" เมีย "จิมมี่" ฟอกเงินเว็บพนันกว่า 28 ล
+  ฝากระบบ X หาภาพแทน: กทม. ส่ง Cell Broadcast เตือนฝุ่น PM2.5 ยานนาวาพุ่งระดับสีแด
+  ฝากระบบ X หาภาพแทน: แฉเส้นเงิน “พลอยลดา” เปิดบัญชีรับเงินหน้าเว็บพนัน USABET มาก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.42, 0.96, 0.93], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) กทม. ส่ง Cell Broadcast เตือนฝุ่น คาด 1-2 วัน ยังไ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.875, 0.041, 0.963, 0.144], 'main_face_x': [0.34, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.266, 0.744], 'face_bottom': 0.522, 'bottom_clear': True, 'score': 6}) ณัฐพงษ์ จับตาคดีฮั้วส.ว. ลามถึงกก.บห.ภูมิใจไทย เสี
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.05, 0.08, 0.19, 0.19], 'main_face_x': [0.38, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.78], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) ณัฐพงษ์ จับตาคดีฮั้วส.ว. ลามถึงกก.บห.ภูมิใจไทย เสี
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.05, 0.08, 0.19, 0.19], 'main_face_x': [0.38, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.78], 'face_bottom': 0.58, 'bottom_clear': True, 'score': 8}) ณัฐพงษ์ จับตาคดีฮั้วส.ว. ลามถึงกก.บห.ภูมิใจไทย เสี
+  ฝากระบบ X หาภาพแทน: ณัฐพงษ์ จับตาคดีฮั้วส.ว. ลามถึงกก.บห.ภูมิใจไทย เสี่ยงถูกยุบพ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.016, 0.98, 0.088], 'main_face_x': [0.384, 0.672], 'head_cut': False, 'collage': False, 'people_x': [0.316, 0.884], 'face_bottom': 0.635, 'bottom_clear': True, 'score': 8}) ‘เท้ง’ มองศาลเดินหน้าพิจารณาคดีโกงเลือก สว.ปี 70 ป
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.038, 0.978, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.465, 0.505], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ‘เท้ง’ มองศาลเดินหน้าพิจารณาคดีโกงเลือก สว.ปี 70 ป
+  ฝากระบบ X หาภาพแทน: ‘เท้ง’ มองศาลเดินหน้าพิจารณาคดีโกงเลือก สว.ปี 70 ปล่อยให้เป็
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.781, 0.016, 0.985, 0.16], 'main_face_x': [0.418, 0.852], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.99, 'bottom_clear': False, 'score': 5}) รมว.ยธ. ยัน จิมมี่ ยังไม่เผ่นนอกประเทศ เผย ปปง. ลุ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.816, 0.033, 0.985, 0.133], 'main_face_x': [0.323, 0.609], 'head_cut': False, 'collage': False, 'people_x': [0.099, 0.978], 'face_bottom': 0.947, 'bottom_clear': True, 'score': 8}) รมว.ยุติธรรม เผย ปปง.ลุยสอบเส้นเงินเครือข่าย กัน จ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.16, 0.13], 'main_face_x': [0.39, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': False, 'score': 6}) รมว.ยธ. ยัน จิมมี่ ยังไม่เผ่นนอกประเทศ เผย ปปง. ลุ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.16, 0.13], 'main_face_x': [0.39, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': False, 'score': 6}) รมว.ยธ. ยัน จิมมี่ ยังไม่เผ่นนอกประเทศ เผย ปปง. ลุ
+  ฝากระบบ X หาภาพแทน: รมว.ยธ. ยัน จิมมี่ ยังไม่เผ่นนอกประเทศ เผย ปปง. ลุยสอบเส้นเง
+Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
+Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.41, 0.985, 0.85], 'main_face_x': [0.551, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.024, 0.893], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 8}) ทรัมป์ลงนามห้ามนำเข้ารถยนต์จีน เก็บภาษีทองแดงถลุงแ
+  ฝากระบบ X หาภาพแทน: ทรัมป์ลงนามห้ามนำเข้ารถยนต์จีน เก็บภาษีทองแดงถลุงแล้ว 15%
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 27 ข่าว | วันนี้โพสต์แล้ว 2 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] ไทยโพสต์: กต. แจงระงับเที่ยวบินอิหร่าน พบข้อบกพร่องทางเทคนิค ความเสี่ยงถูกคว่ำบาตร
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-Gemini quota dimension: generaterequestsperdayperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-flash-latest 429: daily reset; no repeated request during wait
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (ghost_text — มีเงาตัวหนังสือจางๆ จากภาพต้นฉบับซ้อนอยู่หลังพาดหัวข่าว) — ไม่โพสต์ ใช้ข่าวสำรองแทน
+[1] THE STANDARD: กทม. ส่ง Cell Broadcast เตือนภัยด่วน ยานนาวาฝุ่น PM2.5 พุ่งแตะระดับสีแดง อีก 49 เขตคลุมสีส้ม
+  ข้าม: editorial recovery gate (duplicate)
 
-[2] มติชน: สุวัจน์ ชี้การเมืองปี70 เข้มข้น เตือน รัฐบาลอนุทิน ระวังอุบัติเหตุนอกสภาฯ- จี้เร่งแก้เศรษฐกิจ
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=3062057524135724
-  ✓ โพสต์แล้ว id=533904023765526_1039141319264306
-Gemini waiting: 40 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=28, gemini-flash-latest 429=1
+[2] มติชน: กทม. ส่ง Cell Broadcast เตือนฝุ่น คาด 1-2 วัน ยังไม่ดีขึ้น ‘ยานนาวา’ พุ่งระดับสีแดง 49 เขตสีส้ม
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ✓ ลงสตอรี่แล้ว id=1188771930552054
+  ✓ โพสต์แล้ว id=533904023765526_1039184569259981
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 54/60 unchanged items
+  Group same event: Fabrizio Romano reveals shock Man Utd talks for Real Madrid  + 1 alternate sources
+  Ranked 34 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Fabrizio Romano reveals shock Man Utd talks for Real Madrid  → 🚨 แมนยูไม่ได้ถามแค่มิลิเตา! รายงานล่าสุดเผยสอบถามร
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid resume training as Mourinho steps up preparation → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
+  ตัดก่อนเขียน (ซ้ำ): Mourinho stands firm as Manchester United probe Real Madrid  → 🚨 แมนยูไม่ได้ถามแค่มิลิเตา! รายงานล่าสุดเผยสอบถามร
+  คัดข่าวซ้ำออกก่อนเขียน 14 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: El consejo de Rio Ferdinand al Arsenal: "Yo asumiría el ries
+  ฝากระบบ X หาภาพแทน: Mourinho couldn't believe it! Romano reveals how Nico Paz tu
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid review of 2026: Three coaches, no trophies but r
+  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
+  ฝากระบบ X หาภาพแทน: No concessions and no excuses: Mourinho sets strict rules in
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Arsenal get huge Vinicius Junior boost as report drops Real 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Fabrizio Romano avanza la posible salida de Rüdiger del Real
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+ข่าวใหม่ 20 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 131 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=21, gemini-3.5-flash-lite 429=1, gemini-3.5-flash-lite 503=2, gemini-flash-lite-latest 200=4

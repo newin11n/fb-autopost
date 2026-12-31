@@ -1,74 +1,108 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 9/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~37 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  Group same event: Alarma en el Real Madrid: Courtois se lesiona en el último e + 1 alternate sources
+  Group same event: Alarm at Real Madrid: Thibaut Courtois forced out of trainin + 1 alternate sources
+  Group same event: La Liga title race: Jose Mourinho convinced Real Madrid can  + 1 alternate sources
+  Ranked 39 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid must stay cautious with Thibaut Courtois after f → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
+  ตัดก่อนเขียน (ซ้ำ): Se confirma el alcance de la lesión de Courtois: contratiemp → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
+  ตัดก่อนเขียน (ซ้ำ): Courtois gets injured in the open training session! → 🚨 สื่อสเปนรายงาน กูร์ตัวส์ถอนตัวจากการซ้อม รอตรวจอ
+  ตัดก่อนเขียน (ซ้ำ): Alarma en el Real Madrid: Courtois se lesiona en el último e → 🚨 สื่อสเปนรายงาน กูร์ตัวส์ถอนตัวจากการซ้อม รอตรวจอ
+  ตัดก่อนเขียน (ซ้ำ): Courtois se retira del entrenamiento navideño del Real Madri → 🚨 สื่อสเปนรายงาน กูร์ตัวส์ถอนตัวจากการซ้อม รอตรวจอ
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s Thibaut Courtois expected to miss around three → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
+  ตัดก่อนเขียน (ซ้ำ): Alarm at Real Madrid: Thibaut Courtois forced out of trainin → 🚨 สื่อสเปนรายงาน กูร์ตัวส์ถอนตัวจากการซ้อม รอตรวจอ
+  ตัดก่อนเขียน (ซ้ำ): El Manchester United pregunta por Rüdiger y Militão, pero el → 🚨 แมนยูไม่ได้ถามแค่มิลิเตา! รายงานล่าสุดเผยสอบถามร
+  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
+  ฝากระบบ X หาภาพแทน: Cristiano Ronaldo just handed Real Madrid's Arda Guler the u
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid players see Jude Bellingham as the leader they b
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid winger Yan Diomande just left all of Europe behi
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rodrygo: “Me veo muy motivado para volver y ser el Rodrygo q
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Madrid se llena de optimismo para 2027: "Va a ser un año 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Una hora con Bellingham: así se ejerce de líder y se gana a 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Madrid celebra su tradicional entrenamiento navideño con 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El último entrenamiento del Real Madrid en 2026, foto a foto
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Endrick y Trent, únicas ausencias en la fiesta del Di Stéfan
+  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/videos/en-directo-ent)
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: En directo: entrenamiento del Real Madrid a puertas abiertas
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid return to training after the Christmas break
+  ฝากระบบ X หาภาพแทน: La Liga title race: Jose Mourinho convinced Real Madrid can 
+  ฝากระบบ X หาภาพแทน: Arsenal Urged To Pursue Vinicius Jr
+  ฝากระบบ X หาภาพแทน: Jose Mourinho’s coaching staff is convinced that Real Madrid
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mourinho rechaza a Joe Gomez: el Real Madrid descarta fichar
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid's battle with Bayern Munich for Michael Olise ha
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Thiago Pitarch explains his decision to leave Real Madrid on
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid recibe propuestas por el "nuevo" Nico Paz y F
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: La nueva vida de Carlos Espí
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid's Eder Militao reality is far worse than anyone 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid review of 2026: Three coaches, no trophies but r
+ข่าวใหม่ 30 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 28/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 29/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~71 โพสต์ → รอบนี้โพสต์ 12
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 19/60 unchanged items
-  Group same event: ‘กองทัพอากาศ’จ่อขอขยายเวลาผูกผันงบ 10 ปี ซื้อ‘กริฟเพน’ 8 ลำ  + 1 alternate sources
-  Ranked 12 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): วางกำลังตำรวจ 2,220 นาย คุมเข้มความปลอดภัย Central World Cou → ระดมกำลัง 2,220 นาย รับเคานต์ดาวน์เซ็นทรัลเวิลด์
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+[!] ดึงข่าวไม่ได้: workpoint TODAY (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aworkpointtoday.com%20when%3A1d&hl=th&gl=TH&ceid=TH:th)
+  AI score cache: 24/60 unchanged items
+  Ranked 10 distinct eligible events from 60 candidates
+  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ใช้ข่าวเดียวกันจาก เดลินิวส์ แทนลิงก์ Google (มีภาพ)
-  ฝากระบบ X หาภาพแทน: เสริมสร้างความรับผิดชอบขององค์กรพรรคในการป้องกันและปราบปรามก
+  ฝากระบบ X หาภาพแทน: ปีใหม่อากาศนิ่ง ฝุ่นสะสม! เช็ก 53 จังหวัดจม PM2.5 กทม. พุ่งท
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ราชกิจจาฯ เผยแพร่ 15 ข้อคำแนะนำปธ.ศาลฎีกา เปิดทางผ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
+  ฝากระบบ X หาภาพแทน: ราชกิจจาฯ เผยแพร่ 15 ข้อคำแนะนำปธ.ศาลฎีกา เปิดทางผู้เสียหายฟ
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.985, 0.169], 'main_face_x': [0.076, 0.395], 'head_cut': False, 'collage': True, 'people_x': [0.076, 0.924], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 7}) ทอ.เล็งยืดผูกพันงบ 10 ปี ซื้อกริพเพน 8 ลำ กว่า 6 ห
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read ti)
   ฝากระบบ X หาภาพแทน: ทอ.เล็งยืดผูกพันงบ 10 ปี ซื้อกริพเพน 8 ลำ กว่า 6 หมื่นล้าน ท
-  ฝากระบบ X หาภาพแทน: สมเด็จพระสังฆราช ประทานพระคติธรรมเนื่องในวันขึ้นปีใหม่ 2570
-  ฝากระบบ X หาภาพแทน: 🔥LIVE เอาแล้ว! ศาลฎีการับไต่สวนคำร้อง “อัครวัฒน์” รื้อคดีฮั้
+  ฝากระบบ X หาภาพแทน: กรมการปกครอง ย้ำ “ยิงปืนขึ้นฟ้า” ผิดกฎหมาย-ดำเนินคดีเด็ดขาด
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.643, 0.063, 0.985, 0.138], 'main_face_x': [0.623, 0.915], 'head_cut': False, 'collage': True, 'people_x': [0.623, 1.0], 'face_bottom': 0.435, 'bottom_clear': True, 'score': 7}) ‘วัส’ ผ่าคดีฮั้วสว. 229 ราย ชี้ 2 ประเด็นชี้ชะตา อ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.015, 0.99, 0.093], 'main_face_x': [[0.065, 0.301]], 'head_cut': False, 'collage': True, 'people_x': [0.065, 0.301], 'face_bottom': 0.814, 'bottom_clear': True, 'score': 6}) เลขาฯ นายก ทน.โคราช เผย ควันปิ้งย่างฉลองปีใหม่ เป็
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.024, 0.985, 0.098], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 4}) เลขาฯ นายก ทน.โคราช เผย ควันปิ้งย่างฉลองปีใหม่ เป็
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] เดลินิวส์: ‘กองทัพอากาศ’ จ่อขอขยายเวลาผูกพันงบ 10 ปี ซื้อ ‘กริพเพน’ 8 ลำ กว่า 6 หมื่นล้าน
-  ✗ ตรวจการ์ดก่อนโพสต์ไม่ผ่าน (other_logo — พบโลโก้สำนักข่าวบนไมโครโฟน) — ไม่โพสต์ ใช้ข่าวสำรองแทน
-
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 39/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Group same event: Alarma en el Real Madrid: Courtois se lesiona en el último e + 1 alternate sources
-  Ranked 28 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s Thibaut Courtois injured: What injury does he  → 🚨 สื่อสเปนรายงาน กูร์ตัวส์ถอนตัวจากการซ้อม รอตรวจอ
-  ตัดก่อนเขียน (ซ้ำ): สื่อสเปนเผยราชันชุดขาว ต่อสัญญาใหม่เบลลิงแฮมแล้ว → ⚪️ รายงานล่าสุด: จู๊ด เบลลิงแฮม เซ็นสัญญาใหม่ถึงปี
-  คัดข่าวซ้ำออกก่อนเขียน 12 ข่าว
-  ฝากระบบ X หาภาพแทน: Ferdinand urges Arsenal to sign Vinicius: “Take a risk and y
-  ฝากระบบ X หาภาพแทน: After Mourinho’s Gamble, Real Madrid Sweat Over Mbappé’s Fit
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ฝากระบบ X หาภาพแทน: Vinicius: "A 2027 le pido títulos para el Madrid, que es lo 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Un susto, muchos golazos, un taconazo y una promesa: "Hay qu
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Nico Paz rechazó al Real Madrid con una llamada a Mourinho: 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Fabrizio Romano avanza la posible salida de Rüdiger del Real
-  ฝากระบบ X หาภาพแทน: Vinícius set for the Real Madrid exit door? The Brazilian is
-  ฝากระบบ X หาภาพแทน: Former Real Madrid academy star rejected summer reunion desp
-  ฝากระบบ X หาภาพแทน: Jose Mourinho's coaching staff convinced Real Madrid can cha
-  ฝากระบบ X หาภาพแทน: Real Madrid youngster opens up on exit - 'Mourinho told me h
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: The year of Bellingham's resurrection
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: 2026, el año de la resurrección de Bellingham
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Ibrahima Konate's brutal honesty makes his Real Madrid form 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Ibrahima Konate sets huge personal objective at Real Madrid
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Si sancionan al Manchester City, Bouaddi vuelve a ser una op
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 15 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10, gemini-flash-latest 200=1
+  ฝากระบบ X หาภาพแทน: ‘วัส’ ผ่าคดีฮั้วสว. 229 ราย ชี้ 2 ประเด็นชี้ชะตา อำนาจศาลฎีก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.963, 0.14], 'main_face_x': [0.143, 0.36], 'head_cut': False, 'collage': True, 'people_x': [0.125, 0.978], 'face_bottom': 0.493, 'bottom_clear': True, 'score': 6}) ทอ. ลุยจัดหา กริพเพน 8 ลำ วงเงิน 6 หมื่นล้าน ขยายง
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.024, 0.978, 0.108], 'main_face_x': [0.638, 0.871], 'head_cut': False, 'collage': False, 'people_x': [0.015, 0.975], 'face_bottom': 0.324, 'bottom_clear': True, 'score': 4}) ทอ. ลุยจัดหา กริพเพน 8 ลำ วงเงิน 6 หมื่นล้าน ขยายง
+  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read ti)
+  ฝากระบบ X หาภาพแทน: ทอ. ลุยจัดหา กริพเพน 8 ลำ วงเงิน 6 หมื่นล้าน ขยายงบผูกพัน 10
+  ฝากระบบ X หาภาพแทน: สว.สีน้ำเงินโดนอีกคน! อดีตคนขับรถปู่ชัย สมัครกลุ่มนักกีฬา
+  ฝากระบบ X หาภาพแทน: ‘กองทัพอากาศ’ จ่อขอขยายเวลาผูกพันงบ 10 ปี ซื้อ ‘กริพเพน’ 8 ล
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.041, 0.95, 0.111], 'main_face_x': [0.395, 0.638], 'head_cut': False, 'collage': False, 'people_x': [0.301, 0.732], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 6}) ‘ศุภจี’ ส่งท้ายปี เปิดใจงานพาณิชย์ไม่ง่าย ชวนทบทวน
+  ฝากระบบ X หาภาพแทน: ‘ศุภจี’ ส่งท้ายปี เปิดใจงานพาณิชย์ไม่ง่าย ชวนทบทวนบทเรียนสู่
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 10 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=9

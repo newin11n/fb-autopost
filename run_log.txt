@@ -1,47 +1,21 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 11
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: เดลินิวส์ (403 Client Error: Forbidden for url: https://www.dailynews.co.th/news/feed/)
-  AI score cache: 9/60 unchanged items
-  Group same event: รวบแล้วภรรยา “จิมมี่” คนสนิท “กัน จอมพลัง” หนีหมายจับคดีเว็บ + 1 alternate sources
-  Group same event: ‘วัส ติงสมิตร’ ผ่าปมร้อน ศาลฎีการับคำร้อง รื้อคดีฮั้ว สว. 22 + 1 alternate sources
-  Ranked 15 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): จมฝุ่น PM2.5 ส่งท้ายปี กทม. พุ่งเกินมาตรฐานทุกพื้นที่ ‘ปทุมว → 🌫️ ฝุ่นพิษ PM 2.5 พุ่งสูงเกินมาตรฐานใน 49 พื้นที่ท
-  ตัดก่อนเขียน (ซ้ำ): รวบแล้วภรรยา “จิมมี่” คนสนิท “กัน จอมพลัง” หนีหมายจับคดีเว็บ → 🚨 ดีเอสไอ - ไซเบอร์ - CIB บุกค้นบ้านสาวคนสนิท ธานี
-  ตัดก่อนเขียน (ซ้ำ): ดีเอสไอบุกบ้านภรรยา ‘จิมมี่’ ยึดเงินสด-ทองคำแท่ง เร่งล่าคนสน → 🚨 ดีเอสไอ - ไซเบอร์ - CIB บุกค้นบ้านสาวคนสนิท ธานี
-  ตัดก่อนเขียน (ซ้ำ): คนกรุงอ่วมหนัก ฝุ่น PM 2.5 พุ่งเกินมาตรฐานทุกพื้นที่ อยู่ในร → 🌫️ ฝุ่นพิษ PM 2.5 พุ่งสูงเกินมาตรฐานใน 49 พื้นที่ท
-  ตัดก่อนเขียน (ซ้ำ): ฝุ่น PM2.5 กทม. เช้าวันส่งท้ายปี "ปทุมวัน" สูงสุด 75.3 มคก./ → 🌫️ ฝุ่นพิษ PM 2.5 พุ่งสูงเกินมาตรฐานใน 49 พื้นที่ท
-  ตัดก่อนเขียน (ซ้ำ): “ยศชนัน” ประชุมอนุฯแก้สารพิษข้ามแดน จ่อเพิ่มบัญชีควบคุมสารเค → ชงคุมสารเคมีเหมืองเพิ่มสี่รายการ
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.86], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 9}) ‘วัส ติงสมิตร’ ผ่าปมร้อน ศาลฎีการับคำร้อง รื้อคดีฮ
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: เปิดด่านฟื้นขุมทรัพย์กาสิโน! พล.ท.กนกแฉผู้มีอำนาจมีผลประโยชน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.784, 0.35, 0.985, 0.11], 'main_face_x': [0.37, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.78], 'face_bottom': 0.45, 'bottom_clear': False, 'score': 7}) อีสานโพล ชูสาขาการเมือง ‘อนุทิน’ ที่สุดแห่งปี กกต.
-  ฝากระบบ X หาภาพแทน: “วิโรจน์” แนะ สส. ถูกนิติสงครามให้ฟ้องกลับทันที ทั้งอาญา-แพ่
-  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read ti)
-  ฝากระบบ X หาภาพแทน: ราชกิจจาฯ แพร่คำแนะนำประธานศาลฎีกา 15 ข้อ เปิดช่องประชาชนฟ้อ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[878, 64, 988, 303]], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คลัง ทุ่มงบลงทุนเพิ่ม 3 หมื่นล้าน แผนฉบับใหม่เริ่ม
-ข่าวใหม่ 8 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 24/60 unchanged items
-  Ranked 38 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Bellingham’s contract extension with Real Madrid is imminent → ⚪️ รายงานล่าสุด: จู๊ด เบลลิงแฮม เซ็นสัญญาใหม่ถึงปี
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid resume training as Mourinho steps up preparation → ⚪️ ราชันกลับมาซ้อมคืนนี้! เตรียมเปิดปีใหม่กับเคตาเ
-  ตัดก่อนเขียน (ซ้ำ): Endrick encuentra un nuevo argumento (y potente) para pedir  → 🚨 เอ็นดริกหวั่นโอกาสลงสนามจะยิ่งน้อยลง หากโรดรีโก้
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid must admit Endrick has a point about Rodrygo's r → 🚨 เอ็นดริกหวั่นโอกาสลงสนามจะยิ่งน้อยลง หากโรดรีโก้
-  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
-  ฝากระบบ X หาภาพแทน: Mourinho couldn't believe it! Romano reveals how Nico Paz tu
-  ฝากระบบ X หาภาพแทน: Ferdinand says Vinicius Junior signing could take Arsenal to
-  ฝากระบบ X หาภาพแทน: No let-up and no excuses: Mourinho lays down the law in Real
+  AI score cache: 57/60 unchanged items
+  Ranked 39 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): ¿Dónde ver el Europa - Real Madrid? Fecha, hora y TV del pró → ⚪ ยืนยันวันเตะบอลถ้วย! มาดริดบุกเยือน ซีอี ยูโรปา 
+  ตัดก่อนเขียน (ซ้ำ): No let-up and no excuses: Mourinho lays down the law in Real → ⚪️ มูรินโญ่ เผย 6 กฎเหล็กเปลี่ยน เรอัล มาดริด แกร่
+  ตัดก่อนเขียน (ซ้ำ): El consejo de Rio Ferdinand al Arsenal: "Yo asumiría el ries → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
+  ตัดก่อนเขียน (ซ้ำ): Mourinho stands firm as Manchester United probe Real Madrid  → 🚨 แมนยูไม่ได้ถามแค่มิลิเตา! รายงานล่าสุดเผยสอบถามร
+  ตัดก่อนเขียน (ซ้ำ): No concessions and no excuses: Mourinho sets strict rules in → ⚪️ มูรินโญ่ เผย 6 กฎเหล็กเปลี่ยน เรอัล มาดริด แกร่
+  ตัดก่อนเขียน (ซ้ำ): Fabrizio Romano avanza la posible salida de Rüdiger del Real → 🚨 แมนยูไม่ได้ถามแค่มิลิเตา! รายงานล่าสุดเผยสอบถามร
+  ตัดก่อนเขียน (ซ้ำ): Arsenal get huge Vinicius Junior boost as report drops Real  → ⚪️ อาร์เซนอล เล็งยืม วินิซิอุส จูเนียร์ เสริมทัพ ท
+  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
@@ -53,20 +27,6 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: วินิซิอุส จูเนียร์ ตัดสินใจแล้วอำลา เรอัล มาดริด หรือไม่หลัง
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Bayern mueve ficha por Olise ante la amenaza del Real Mad
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mourinho stands firm as Manchester United probe Real Madrid 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Ibrahima Konate's brutal honesty makes his Real Madrid form 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Fabrizio Romano avanza la posible salida de Rüdiger del Real
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
@@ -76,6 +36,58 @@ token ใช้ได้: วินดิสต้า - windista (49848131335799
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 29 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 2 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=6
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid Transfer News 🚩
+ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 12
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 30/60 unchanged items
+  Group same event: ไม่รอด!! "ตร.ทางหลวง" ตามรวบภรรยา "จิมมี่" คนสนิท "กันจอมพลั + 2 alternate sources
+  Group same event: ‘วัส ติงสมิตร’ ผ่าปมร้อน ศาลฎีการับคำร้อง รื้อคดีฮั้ว สว. 22 + 1 alternate sources
+  Group same event: รวบแล้ว! ภรรยาจิมมี่ คนสนิท กัน จอมพลัง หนีซ่อนตัวที่ จ.สุรา + 1 alternate sources
+  Ranked 20 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): สระแก้วเร่งพิสูจน์ปมขยะพิษ! “สรวงศ์” ย้ำต้องมีผลตรวจเป็นเอกส → สรวงศ์ชงเปิดผลตรวจปมขยะโรงงาน
+  ตัดก่อนเขียน (ซ้ำ): ไม่รอด!! "ตร.ทางหลวง" ตามรวบภรรยา "จิมมี่" คนสนิท "กันจอมพลั → 🚨 ดีเอสไอ - ไซเบอร์ - CIB บุกค้นบ้านสาวคนสนิท ธานี
+  ตัดก่อนเขียน (ซ้ำ): ด่วน! ตำรวจบุกรวบเมีย ‘จิมมี่’ คนสนิท ‘กัน จอมพลัง’ หลังหนีห → 🚨 ดีเอสไอ - ไซเบอร์ - CIB บุกค้นบ้านสาวคนสนิท ธานี
+  ตัดก่อนเขียน (ซ้ำ): รวบแล้ว! ภรรยาจิมมี่ คนสนิท กัน จอมพลัง หนีซ่อนตัวที่ จ.สุรา → 🚨 ดีเอสไอ - ไซเบอร์ - CIB บุกค้นบ้านสาวคนสนิท ธานี
+  ตัดก่อนเขียน (ซ้ำ): รถทัวร์กรุงเทพฯ-สกลนคร เสียหลักชน พุ่งชนอาคารหมวดทางหลวง เจ็ → เอฟเวอร์ตันยันเจ๊า เรือใบยังตามปืนสามแต้ม
+  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read ti)
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 92, 977, 169], 'main_face_x': [0.178, 0.443], 'head_cut': False, 'collage': False, 'people_x': [0.178, 0.898], 'face_bottom': 0.285, 'bottom_clear': True, 'score': 8}) รวบเมีย ‘จิมมี่’ คนสนิท ‘กัน จอมพลัง’ หนีซุกที่สุร
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.16], 'main_face_x': [0.06, 0.39], 'head_cut': False, 'collage': True, 'people_x': [0.06, 0.98], 'face_bottom': 0.68, 'bottom_clear': True, 'score': 6}) รวบเมีย ‘จิมมี่’ คนสนิท ‘กัน จอมพลัง’ หนีซุกที่สุร
+  ฝากระบบ X หาภาพแทน: รวบเมีย ‘จิมมี่’ คนสนิท ‘กัน จอมพลัง’ หนีซุกที่สุราษฎร์ คดีเ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เช้านี้’ยานนาวา’ ค่าฝุ่นสูงอยู่ในเกณฑ์สีแดงมีผลกระ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.054, 0.957, 0.163], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เช้านี้’ยานนาวา’ ค่าฝุ่นสูงอยู่ในเกณฑ์สีแดงมีผลกระ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.842, 0.054, 0.957, 0.163], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เช้านี้’ยานนาวา’ ค่าฝุ่นสูงอยู่ในเกณฑ์สีแดงมีผลกระ
+  ฝากระบบ X หาภาพแทน: เช้านี้’ยานนาวา’ ค่าฝุ่นสูงอยู่ในเกณฑ์สีแดงมีผลกระทบต่อสุขภา
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.86], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 9}) ‘วัส ติงสมิตร’ ผ่าปมร้อน ศาลฎีการับคำร้อง รื้อคดีฮ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.019, 0.99, 0.985], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ปภ. เปิดชื่อจังหวัด-อำเภอ เฝ้าระวังน้ำทะเลหนุนสูง 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.906, 0.932, 0.98, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ปภ. เปิดชื่อจังหวัด-อำเภอ เฝ้าระวังน้ำทะเลหนุนสูง 
+  ฝากระบบ X หาภาพแทน: ปภ. เปิดชื่อจังหวัด-อำเภอ เฝ้าระวังน้ำทะเลหนุนสูง 5–17 ม.ค.7
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.784, 0.35, 0.985, 0.11], 'main_face_x': [0.37, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.78], 'face_bottom': 0.45, 'bottom_clear': False, 'score': 7}) อีสานโพล ชูสาขาการเมือง ‘อนุทิน’ ที่สุดแห่งปี กกต.
+  ฝากระบบ X หาภาพแทน: อีสานโพล ชูสาขาการเมือง ‘อนุทิน’ ที่สุดแห่งปี กกต.ชี้ส่งสำนว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.05, 0.985, 0.983], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.824, 0.898], 'face_bottom': 0.522, 'bottom_clear': True, 'score': 9}) เช็กด่วน รถEV REEV รุ่นไหนนำเข้า..ราคาปรับขึ้น?
+  ฝากระบบ X หาภาพแทน: เช็กด่วน รถEV REEV รุ่นไหนนำเข้า..ราคาปรับขึ้น?
+  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read ti)
+  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read ti)
+  ฝากระบบ X หาภาพแทน: กางโทษกฎหมาย ‘ยิงปืนขึ้นฟ้า’ คืนเคานต์ดาวน์ปีใหม่ คุกสูงสุด 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.69, 0.985, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.53], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 7}) ระทึก รถทัวร์พุ่งชนหมวดทางหลวงปากช่อง 1 บาดเจ็บอื้
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.02, 0.97, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.46], 'face_bottom': 0.82, 'bottom_clear': True, 'score': 6}) ระทึก รถทัวร์พุ่งชนหมวดทางหลวงปากช่อง 1 บาดเจ็บอื้
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.038, 0.963, 0.088], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.279, 0.73], 'face_bottom': 0, 'bottom_clear': True, 'score': 1}) ระทึก รถทัวร์พุ่งชนหมวดทางหลวงปากช่อง 1 บาดเจ็บอื้
+  ฝากระบบ X หาภาพแทน: ระทึก รถทัวร์พุ่งชนหมวดทางหลวงปากช่อง 1 บาดเจ็บอื้อ จนท.เร่ง
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[878, 64, 988, 303]], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คลัง ทุ่มงบลงทุนเพิ่ม 3 หมื่นล้าน แผนฉบับใหม่เริ่ม
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 16 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11, gemini-3.5-flash-lite 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=5, gemini-flash-lite-latest 503=1

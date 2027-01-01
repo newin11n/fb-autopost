@@ -1,29 +1,25 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~5 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~7 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 52/60 unchanged items
+  AI score cache: 50/60 unchanged items
   Ranked 19 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Mourinho sends message of confidence to Real Madrid goalkeep → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
-  ตัดก่อนเขียน (ซ้ำ): El mensaje de Mourinho a Lunin tras la lesión de Courtois: c → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
-  ตัดก่อนเขียน (ซ้ำ): Mourinho instils complete confidence in Lunin following Cour → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
-  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
-  ฝากระบบ X หาภาพแทน: เปิดแผน เรอัล มาดริด ปั้น 'เจเจ กาเบรียล' หลังดึงตัวจาก แมนฯ
-  ฝากระบบ X หาภาพแทน: Behind the scenes revealed: How Real Madrid convinced Mourin
-  ฝากระบบ X หาภาพแทน: Once coached by Mourinho: Real Madrid identify Endrick repla
-  ฝากระบบ X หาภาพแทน: Real Madrid planning to sign a new striker in January after 
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  ฝากระบบ X หาภาพแทน: Real Madrid star stuns Mourinho: 'I won't go back to sit on 
+  ฝากระบบ X หาภาพแทน: JJ Gabriel showcases surprising Spanish-speaking ability in 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: El Real Madrid estudia rescindir el contrato de Ferland Mend
+  ฝากระบบ X หาภาพแทน: El Real Madrid convencido del regreso de Jacobo Ramón
+  ฝากระบบ X หาภาพแทน: ตามรายงานของ AS ผู้บริหารเรอัล มาดริดแนะนำ JJ-กาเบรียล ให้โช
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mastantuono could return to Real Madrid from Fiorentina loan
-ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 1 s
+  ฝากระบบ X หาภาพแทน: Ballon d'Or 2027 odds: Kylian Mbappé favourite
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+Gemini waiting: 2 s
 Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3

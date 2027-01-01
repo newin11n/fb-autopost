@@ -1,94 +1,71 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 11
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 23/60 unchanged items
+  Ranked 20 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): ‘เท้ง’ ชี้ ศาลวินิจฉัยคดีฮั้ว สว. อาจนำไปสู่การยุบพรรคภูมิใจ → ณัฐพงษ์ชี้ คดีฮั้วเลือกวุฒิสภาอาจขยายผล
+  ตัดก่อนเขียน (ซ้ำ): นายกฯ สั่งเตรียมรับมือจราจรขากลับ → อนุทินสั่งรับมือรถขากลับ สองมกราคม
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.908, 0.041, 0.982, 0.207], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ทรัมป์ขึ้นภาษีรถแคนาดาเป็น 35% จุดชนวนสงครามการค้า
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: ทรัมป์ขึ้นภาษีรถแคนาดาเป็น 35% จุดชนวนสงครามการค้ารอบใหม่
+  ฝากระบบ X หาภาพแทน: ตึงเครียดรับปีใหม่! อิหร่านประกาศลั่น "พร้อมทำสงคราม" หลังสะ
+  ฝากระบบ X หาภาพแทน: ราคาน้ำมันดิบพุ่งขึ้นปี 2026 แรงสุดในรอบ 5 ปี จับตาโจมตีอิหร
+  ฝากระบบ X หาภาพแทน: อุตุฯ เผยไทยตอนบน เตรียมรับมือลมหนาวระลอกใหม่ 2-5 ม.ค. แต่กา
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.913, 0.05, 0.993, 0.991], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.312, 0.347], 'face_bottom': 0.741, 'bottom_clear': True, 'score': 6}) ทรัมป์ยืนยันได้รับข่าวกรองอิสราเอล โดรนคิวบาจ่อโจม
+  ฝากระบบ X หาภาพแทน: ทรัมป์ยืนยันได้รับข่าวกรองอิสราเอล โดรนคิวบาจ่อโจมตีเป้าหมาย
+  ฝากระบบ X หาภาพแทน: ศูนย์ต่อต้านการฉ้อโกงออนไลน์ ปฏิบัติการ “สกัดม้าขนทองคำ ตัดว
+  ฝากระบบ X หาภาพแทน: ‘สภาพัฒน์’เปิดลิสต์ความเสี่ยงเศรษฐกิจปี 70 ชี้ภัยไซเบอร์ – A
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.057, 0.99, 0.117], 'main_face_x': [0.395, 0.623], 'head_cut': False, 'collage': False, 'people_x': [0.207, 0.757], 'face_bottom': 0.622, 'bottom_clear': False, 'score': 6}) ‘จุลพันธ์’ กางแผนแรงงานปี 70 ปั้นคนตรงตลาด ดัน AI-
+  ฝากระบบ X หาภาพแทน: ‘จุลพันธ์’ กางแผนแรงงานปี 70 ปั้นคนตรงตลาด ดัน AI-โซลาร์-แพล
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.045, 0.99, 0.165], 'main_face_x': [0.472, 0.514], 'head_cut': False, 'collage': False, 'people_x': [0.45, 0.53], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) หนาว รับปีใหม่ 2-5 ม.ค.อุณหภูมิลดลงอีก 1-2 เซลเซีย
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.17, 0.07], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) หนาว รับปีใหม่ 2-5 ม.ค.อุณหภูมิลดลงอีก 1-2 เซลเซีย
+  ฝากระบบ X หาภาพแทน: หนาว รับปีใหม่ 2-5 ม.ค.อุณหภูมิลดลงอีก 1-2 เซลเซียส ระวังสุข
+  ฝากระบบ X หาภาพแทน: 'กองทัพไทย' กางหลักฐาน 117 ปี แจงปมรอบหัก 239 เมตร หลักเขต 5
+  ฝากระบบ X หาภาพแทน: นักลงทุนจับตาปี 2027 ‘สงคราม-การโจมตีทางไซเบอร์ - AI’ ส่อกระ
+  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read ti)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[835, 33, 977, 98]], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สภาพอากาศวันนี้ กรมอุตุฯ เตรียมรับมือ ลมหนาวระลอกใ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สภาพอากาศวันนี้ กรมอุตุฯ เตรียมรับมือ ลมหนาวระลอกใ
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 57/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 41)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
   Group same event: Oficial: JJ Gabriel, al Real Madrid + 2 alternate sources
   Group same event: Real Madrid agree to sign Gabriel, 16, on three-year deal + 1 alternate sources
   Group same event: Wonderkid JJ Gabriel completes controversial move to Real Ma + 1 alternate sources
   Group same event: Rodrygo: "Me veo motivado para volver a ser el jugador que c + 1 alternate sources
-  Ranked 36 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Man United finally agree SEVEN-FIGURE deal with Real Madrid  → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Endrick out four months with foot fracture → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
-  ตัดก่อนเขียน (ซ้ำ): Oficial: Endrick tendrá que operarse del metatarso y estará  → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
-  ตัดก่อนเขียน (ซ้ำ): Endrick's awful luck continues with major Real Madrid injury → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
-  ตัดก่อนเขียน (ซ้ำ): Oficial: el Real Madrid incorpora a JJ Gabriel, la joya de l → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Oficial: JJ Gabriel, al Real Madrid → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): JJ Gabriel ANNOUNCED by Real Madrid as wonderkid, 16, comple → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid agree to sign Gabriel, 16, on three-year deal → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Man Utd: Romano reveals ‘here we go’ for first 2027 transfer → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid have finalised the signing of JJ Gabriel → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): ไม่พลิกโผ เจเจ กาเบรียล อดีตแข้งเทพ แมนยู เซ็นร่วมทัพ เรอัล  → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Courtois out three weeks with ankle sprain → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
-  ตัดก่อนเขียน (ซ้ำ): Cristiano Ronaldo just handed Real Madrid's Arda Guler the u → 🤍 เมื่อยุคของโรนัลโด้และเมสซี่กำลังจะผ่านไป หนึ่งใ
-  ตัดก่อนเขียน (ซ้ำ): Oficial: se confirma el alcance de la lesión de Courtois → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
-  ตัดก่อนเขียน (ซ้ำ): เรอัล มาดริด คว้า เจเจ กาเบรียล ดาวรุ่งแมนยูร่วมทีมทางการ → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): JJ Gabriel seals Real Madrid move as Manchester United get f → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid's new signing JJ Gabriel is already winning over → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Wonderkid JJ Gabriel completes controversial move to Real Ma → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s Endrick facing up to five months out with foot → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid confirm JJ Gabriel signing: How long is his cont → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  คัดข่าวซ้ำออกก่อนเขียน 20 ข่าว
+  Ranked 34 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Man Utd make contact to sign Real Madrid’s Antonio Rudiger → 🚨 แมนยูไม่ได้ถามแค่มิลิเตา! รายงานล่าสุดเผยสอบถามร
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid must stay cautious with Thibaut Courtois after f → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
+  คัดข่าวซ้ำออกก่อนเขียน 22 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ฝากระบบ X หาภาพแทน: มูรินโญปรับทัพ! เตรียมขยับ เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ สว
-  ฝากระบบ X หาภาพแทน: Jose Mourinho sets six non-negotiable rules for his Real Mad
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Vinicius no descarta por completo su salida del Real Madrid 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rodrygo entusiasma al madridismo con su último mensaje
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rodrygo: "Me veo motivado para volver a ser el jugador que c
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mourinho rechaza a Joe Gomez: el Real Madrid descarta fichar
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid's battle with Bayern Munich for Michael Olise ha
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mourinho opens door to summer exit for Real Madrid star
-  ฝากระบบ X หาภาพแทน: Mourinho's decree: Real Madrid weigh an important decision a
-  ฝากระบบ X หาภาพแทน: Man Utd make contact to sign Real Madrid’s Antonio Rudiger
-  ฝากระบบ X หาภาพแทน: Free transfer turning into €45M asset: Mourinho's Real Madri
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 6
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Ranked 20 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): รวบผู้ต้องหา“พลอยลดา” คนใกล้ชิด “กัน จอมพลัง คดีเว็บพนัน → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
-  ตัดก่อนเขียน (ซ้ำ): ‘ณัฐพงษ์’ ชี้ให้เป็นไปตามกระบวนการ ปมศาลเดินหน้าพิจารณาคดีโก → ณัฐพงษ์ชี้ คดีฮั้วเลือกวุฒิสภาอาจขยายผล
-  ตัดก่อนเขียน (ซ้ำ): ‘ไอซ์’ เปิดเอกสารเกณฑ์นักเรียน 1,400 คน เชียร์ ‘บุรีรัมย์ มา → รักชนกจี้แจง เด็กเชียร์มาราธอนข้ามคืน
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: “ศิริโชค” เปิดศึกแฉระบอบ น. EP.1! ปูดเงินทอนถนน 29 ล้าน โยง 
-  ฝากระบบ X หาภาพแทน: เตือนไทย ซูเปอร์เอลนีโญ 2570 ร้อนตับแตก-ฝุ่นพุ่ง ก่อนเสี่ยงพ
-  ฝากระบบ X หาภาพแทน: ประกันสังคม มกราคม 2570 หักเงินสมทบกี่บาท ม.33 ม.39 ม.40 ต้อ
-  ฝากระบบ X หาภาพแทน: แลหน้าการเมือง 2570 : ปีคมดาบยุติธรรม
-  ฝากระบบ X หาภาพแทน: สวนดุสิตโพล เผยที่สุดแห่งปี 69 ‘ไอซ์ รักชนก’ นักการเมืองที่ส
-  ฝากระบบ X หาภาพแทน: ข่าวร้ายรับปีใหม่!ซีอีโอไมโครซอฟต์เตือน มนุษย์เสี่ยงสูญเสียค
-  ฝากระบบ X หาภาพแทน: พ.ศ. เปลี่ยน แต่วิกฤตไม่เคยจบ 4 วิกฤตสิ่งแวดล้อมที่สุดแห่งปี
-  ฝากระบบ X หาภาพแทน: รถไฟฟ้า 17-45 บาท ใช้ได้กี่โมง? เปิดเงื่อนไขเดินทางประหยัดตล
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) ขึ้นปีแพะ ทั่วไทยอากาศเย็นในตอนเช้า 2-5 ม.ค.อุณหภู
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: ขึ้นปีแพะ ทั่วไทยอากาศเย็นในตอนเช้า 2-5 ม.ค.อุณหภูมิลดลง ภาค
-  ฝากระบบ X หาภาพแทน: สภาพอากาศวันนี้ ไทยตอนบนเย็น มีหมอกตอนเช้า 2-5 ม.ค.อีสานอุณห
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[835, 33, 977, 98]], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สภาพอากาศวันนี้ กรมอุตุฯ เตรียมรับมือ ลมหนาวระลอกใ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สภาพอากาศวันนี้ กรมอุตุฯ เตรียมรับมือ ลมหนาวระลอกใ
-  ฝากระบบ X หาภาพแทน: สภาพอากาศวันนี้ กรมอุตุฯ เตรียมรับมือ ลมหนาวระลอกใหม่ จัดเต็
-  ฝากระบบ X หาภาพแทน: "เหนือ-อีสาน" มีหมอกหนาบางพื้นที่ "กทม.-ปริมณฑล" อุณหภูมิจะส
-  ฝากระบบ X หาภาพแทน: 'คมนาคม' กางโปรเจกต์ลงทุนปี 70 เร่งโครงสร้างพื้นฐาน 2.2 แสนล
-  ฝากระบบ X หาภาพแทน: ศูนย์ต่อต้านการฉ้อโกงออนไลน์ ปฏิบัติการ “สกัดม้าขนทองคำ ตัดว
-  ฝากระบบ X หาภาพแทน: ‘เท้ง’ ส่งสารปีใหม่ 70 ชี้ ปี 69 เผชิญสารพัดวิกฤติแต่ยังเห็น
-  ฝากระบบ X หาภาพแทน: พิษปมตรวจซัลเฟอร์ ฉุดราคาลำไย เร่งเจรจาจีน- หาวิธีรมใหม่
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] เดลินิวส์: ‘นายกฯอนุทิน’อวยพรปีใหม่คนไทยเป็นปีแห่งโอกาส ประเทศไทยก้าวไปข้างหน้า
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (stale)
-Gemini waiting: 18 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=13, gemini-flash-latest 503=1
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 19 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11

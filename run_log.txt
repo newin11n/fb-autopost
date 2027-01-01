@@ -1,85 +1,44 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 0/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~2 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 50/60 unchanged items
+  AI score cache: 51/60 unchanged items
   Group same event: Mourinho Plans to Move Alexander-Arnold Into Real Madrid Mid + 1 alternate sources
   Group same event: Jose Mourinho in major Trent Alexander-Arnold U-turn after g + 1 alternate sources
-  Group same event: Jose Mourinho ready to pull COMPLETE U-turn on Trent Alexand + 1 alternate sources
   Group same event: Report reveals how Real Madrid obtained Mourinho’s approval  + 1 alternate sources
-  Ranked 36 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Man United finally agree SEVEN-FIGURE deal with Real Madrid  → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Man United finally agree SEVEN-FIGURE deal with Real Madrid  → ⚪️ เจเจ กาเบรียล เซ็นได้แค่ 3 ปี ติดกฎเหล็กฟีฟ่า
-  คัดข่าวซ้ำออกก่อนเขียน 14 ข่าว
-  ฝากระบบ X หาภาพแทน: Mourinho Plans to Move Alexander-Arnold Into Real Madrid Mid
-  ฝากระบบ X หาภาพแทน: Jose Mourinho in major Trent Alexander-Arnold U-turn after g
-  ฝากระบบ X หาภาพแทน: Mourinho lines up a new role for Trent: from full-back to mi
-  ฝากระบบ X หาภาพแทน: Champions League: Gary Neville names three Real Madrid playe
-  ฝากระบบ X หาภาพแทน: “We can’t let this opportunity pass”: How Real Madrid convin
-  ฝากระบบ X หาภาพแทน: The magic words behind Mourinho's change of heart over the J
-  ฝากระบบ X หาภาพแทน: Real Madrid’s 18-Word Summary of JJ Gabriel That Convinced J
-  ฝากระบบ X หาภาพแทน: Report reveals how Real Madrid obtained Mourinho’s approval 
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  Ranked 35 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): JJ Gabriel ‘fulfilling a dream’ with Real Madrid move → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): “We can’t let this opportunity pass”: How Real Madrid convin → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): ตามรายงานของ AS ผู้บริหารเรอัล มาดริดแนะนำ JJ-กาเบรียล ให้โช → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid react after being ‘offered’ Man Utd winger Amad  → มิลานเล็งอาหมัด ดิยัลโล หลังดีลเอ็นดริกชะงัก
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s 18-Word Summary of JJ Gabriel That Convinced J → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Report reveals how Real Madrid obtained Mourinho’s approval  → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Transfer: Details of Gabriel's move to Real Madrid revealed → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid superstar steps up fitness work to win over Mour → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  คัดข่าวซ้ำออกก่อนเขียน 17 ข่าว
+  ฝากระบบ X หาภาพแทน: Jose Mourinho ready to pull COMPLETE U-turn on Trent Alexand
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold: Jose Mourinho makes COMPLETE U-turn 
+  ฝากระบบ X หาภาพแทน: Manchester United legend urges Arsenal to sign Real Madrid s
+  ฝากระบบ X หาภาพแทน: Jose Mourinho has new Trent Alexander-Arnold plan as options
+  ฝากระบบ X หาภาพแทน: Mourinho believes Real Madrid are still in the title race
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: La lesión de Endrick abre la puerta al regreso de Mastantuon
+  ฝากระบบ X หาภาพแทน: Once coached by Mourinho: Real Madrid identify Endrick repla
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 49/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~80 โพสต์ → รอบนี้โพสต์ 12
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 17/60 unchanged items
-  Group same event: ‘มายด์-อั๋ว-บอล’ นอนคุกข้ามปี! ศาลอุทธรณ์ยกคำร้องประกันตัว ค + 1 alternate sources
-  Group same event: ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ คดีทุจริต + 2 alternate sources
-  Ranked 23 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): เริ่มใช้แล้ว อัตราภาษีใหม่ เก็บรถ EV นำเข้า 35% Tesla ปรับรา → เทสลา โมเดล 3 ขึ้นราคา รุ่นท็อปแพงขึ้น 9.4 แสน
-  ตัดก่อนเขียน (ซ้ำ): ‘มายด์-อั๋ว-บอล’ นอนคุกข้ามปี! ศาลอุทธรณ์ยกคำร้องประกันตัว ค → ศาลอุทธรณ์ไม่ให้ประกัน มายด์ อั๋ว บอล
-  ตัดก่อนเขียน (ซ้ำ): ศิริโชคซัด! รักบุรีรัมย์ด้วยภาษีคนทั้งประเทศ MotoGP เกือบ 4  → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
-  ตัดก่อนเขียน (ซ้ำ): ถนนสายเอเชียขาเข้ากรุงเทพฯ รถแน่นเต็มทุกช่องทาง แนะใช้สาย 34 → 🚗 สายเอเชียรถแน่นเต็มทุกช่องทาง ประชาชนแห่เดินทางก
-  ตัดก่อนเขียน (ซ้ำ): รัฐนิวยอร์กเริ่มใช้กฎหมายคุมเอไอ ผู้พัฒนารายใหญ่ต้องแจ้งเหตุ → นิวยอร์กบีบค่ายเอไอ แจ้งเหตุใน 72 ชม.
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ 2 มกราคม 2570 อัปเดตล่าสุด "เบนซิน-ดีเซล"
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ 2 ม.ค. 70 ราคาน้ำมันล่าสุด แก๊สโซฮอล์ ดีเ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.99, 0.146], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ คดีทุจ
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.04, 0.97, 0.16], 'main_face_x': [0.37, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.83], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 0.015, 0.99, 0.088], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ
-  ฝากระบบ X หาภาพแทน: ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ คดีทุจริต
-  ฝากระบบ X หาภาพแทน: ตามจับยกแก๊ง 10 รายปา 'ระเบิดปิงปอง' ใส่รถพยาบาล พ่อ-แม่เตรี
-  ฝากระบบ X หาภาพแทน: ด่วน! อดีตนายอำเภอ ถูกศาลสั่งจำคุก 5 ปี แฉพฤติการณ์สุดฉาว เป
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.024, 0.963, 0.116], 'main_face_x': [0.785, 0.828], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.985], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) ได้ตัวครบยกแก๊ง 10 โจ๋คะนอง ปาประทัดใส่รถพยาบาลไปส
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.55, 0.992, 0.117], 'main_face_x': [0.435, 0.635], 'head_cut': False, 'collage': False, 'people_x': [0.288, 0.732], 'face_bottom': 0.339, 'bottom_clear': True, 'score': 7}) อานนท์ เขียนจดหมาย สวัสดีปีใหม่ ย้ำ ปัจจุบันต้องเข
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.25, 0.75], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) อานนท์ เขียนจดหมาย สวัสดีปีใหม่ ย้ำ ปัจจุบันต้องเข
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.957, 0.141], 'main_face_x': [0.589, 0.849], 'head_cut': False, 'collage': True, 'people_x': [0.061, 0.958], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 6}) พรรคประชาชาติ จี้รบ.แจงให้ชัด ใช้กม.ใดระงับเที่ยวบ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.842, 0.024, 0.963, 0.098], 'main_face_x': [0.287, 0.505], 'head_cut': False, 'collage': False, 'people_x': [0.194, 0.817], 'face_bottom': 0.536, 'bottom_clear': False, 'score': 4}) รัฐบาลต้องพิสูจน์ความเป็นกลาง ยึดหลักกฎหมายระหว่าง
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) รัฐบาลต้องพิสูจน์ความเป็นกลาง ยึดหลักกฎหมายระหว่าง
-  ฝากระบบ X หาภาพแทน: รัฐบาลต้องพิสูจน์ความเป็นกลาง ยึดหลักกฎหมายระหว่างประเทศ เหต
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.602, 0.024, 0.898, 0.089], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) กสิกรไทย ชี้ภาษีสหรัฐฯ ตัวแปรชี้ทิศทางเศรษฐกิจอาเซ
-  ฝากระบบ X หาภาพแทน: ราชกิจจาฯ เผยแพร่ 15 ข้อคำแนะนำประธานศาลฎีกา เปิดช่องประชาชน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.41, 0.985, 0.953], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) M6-มิตรภาพ รถเพิ่มต่อเนื่อง สีคิ้วชะลอตัว ประชาชนเ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.99, 0.174], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) หนาวยังไม่จบ กรมอุตุนิยมวิทยา เตือนหนาวระลอกใหม่ อ
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 13 | รอบนี้จะโพสต์ 2 (สำรอง 0)
-
-[1] ข่าวสด: ได้ตัวครบยกแก๊ง 10 โจ๋คะนอง ปาประทัดใส่รถพยาบาลไปส่งผู้ป่วย ผู้การฯสั่งเอาผิดผู้ปกครองด้วย
-  ✓ ลงสตอรี่แล้ว id=1411575357588861
-  ✓ โพสต์แล้ว id=533904023765526_1041006222411149
-
-[2] มติชน: M6-มิตรภาพ รถเพิ่มต่อเนื่อง สีคิ้วชะลอตัว ประชาชนเริ่มทยอยกลับกรุง หลังฉลองปีใหม่
-  ตั้งเวลาโพสต์ 23:34
-  ✓ ลงสตอรี่แล้ว id=1222211203613217
-  ✓ โพสต์แล้ว id=1041006645744440
-Gemini waiting: 36 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=20, gemini-flash-latest network=1
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Nico Paz: Fabrizio Romano Reveals Why He Rejected Real Madri
+ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 0 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3

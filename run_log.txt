@@ -1,114 +1,94 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~33 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 50/60 unchanged items
-  Group same event: Real Madrid agree to sign Gabriel, 16, on three-year deal + 1 alternate sources
-  Ranked 43 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Oficial: JJ Gabriel, al Real Madrid → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid start 2027 without Courtois and Endrick after tr → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
-  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Real Madrid complete deal for J.J Gabriel → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): El Real Madrid cierra el fichaje de JJ Gabriel → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  คัดข่าวซ้ำออกก่อนเขียน 20 ข่าว
-  ฝากระบบ X หาภาพแทน: Wayne Rooney Says Jude Bellingham Could Leave Real Madrid fo
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ฝากระบบ X หาภาพแทน: El Getafe no estará solo en el Bernabéu: la afición azulona 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Vinicius no descarta por completo su salida del Real Madrid 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/jose-alberto-thiago-p)
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rodrygo entusiasma al madridismo con su último mensaje
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid superstar steps up fitness work to win over Mour
-  ฝากระบบ X หาภาพแทน: Manchester United legend urges Arsenal to sign Real Madrid s
-  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold U-turn as Jose Mourinho goes back on 
-  ฝากระบบ X หาภาพแทน: “We can’t let this opportunity pass”: How Real Madrid convin
-  ฝากระบบ X หาภาพแทน: Dominic Calvert-Lewin Makes Claim on Real Madrid Star Jude B
-  ฝากระบบ X หาภาพแทน: Three words and a touching gesture: Real Madrid star steals 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Objetivo primordial de 2027 en el Real Madrid: Michael Olise
-  ฝากระบบ X หาภาพแทน: Real Madrid Duo Injured After Mourinho Intensifies Training
-  ฝากระบบ X หาภาพแทน: The magic words behind Mourinho's change of heart over the J
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid pone a Luka Vušković en su lista de centrales
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 23 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 36/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 12
+บนเพจวันนี้มีแล้ว 40/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 12
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: workpoint TODAY (HTTPSConnectionPool(host='www.workpointtoday.com', port=443): Read timed out. (read timeout=20))
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 37/60 unchanged items
-  Group same event: ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ คดีทุจริต + 1 alternate sources
-  Ranked 22 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ฟัน 4 ข้อหา! เอกชนฝ่าฝืนปล่อยโคมลอยคืนเคานต์ดาวน์แม่ออน จ.เช → 🚨 ฟัน 3 คดี 7 ข้อหา ฝ่าฝืนปล่อยโคมลอยและจุดพลุช่วง
-  ตัดก่อนเขียน (ซ้ำ): ปลัดอำเภอแม่ออน แจ้งความ "บริษัทออแกไนซ์เซอร์" ฝ่าฝืนปล่อยโค → 🚨 ฟัน 3 คดี 7 ข้อหา ฝ่าฝืนปล่อยโคมลอยและจุดพลุช่วง
-  ตัดก่อนเขียน (ซ้ำ): อำเภอแม่ออนแจ้งความเอาผิดออแกไนซ์เซอร์ ปล่อยโคมลอย-จุดพลุปีใ → 🚨 ฟัน 3 คดี 7 ข้อหา ฝ่าฝืนปล่อยโคมลอยและจุดพลุช่วง
-  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: ฝุ่น PM2.5 เย็นนี้พุ่ง 49 จังหวัด กทม. อ่วมเกินมาตรฐานทุกพื้
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.99, 0.146], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ คดีทุจ
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 4 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.04, 0.97, 0.16], 'main_face_x': [0.37, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.83], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 0.015, 0.99, 0.088], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ
-  ฝากระบบ X หาภาพแทน: ศาลสั่งจำคุก 5 ปี ‘อดีตนายอำเภอวังวิเศษ’ ทุจริตเงินรายได้สวน
-  ฝากระบบ X หาภาพแทน: ราชกิจจาฯ เผยแพร่ 15 ข้อคำแนะนำประธานศาลฎีกา เปิดช่องประชาชน
-  ฝากระบบ X หาภาพแทน: ‘เนวิน’ ประกาศกร้าว ‘กูมาด้วยใจ’ ตอกกลับดราม่า ‘ไอซ์-รักชนก’
-  ฝากระบบ X หาภาพแทน: “อภิสิทธิ์” ชี้ ระบอบ น. เริ่มเสื่อม จ่อฟ้องคดีเขากระโดง-เว็
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ 2 ม.ค. 2570 เบนซิน-ดีเซล-แก๊สโซฮอล์ ลิตรล
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 63, 0.985, 196], 'main_face_x': [0.413, 0.627], 'head_cut': False, 'collage': False, 'people_x': [0.384, 0.871], 'face_bottom': 0.385, 'bottom_clear': True, 'score': 7}) นายกฯ ควงเนวิน ร่วมพิธีปิดทองเบิกฟ้า ตั้งเป้าปี70 
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.99, 0.174], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) หนาวยังไม่จบ กรมอุตุนิยมวิทยา เตือนหนาวระลอกใหม่ อ
-  ฝากระบบ X หาภาพแทน: หนาวยังไม่จบ กรมอุตุนิยมวิทยา เตือนหนาวระลอกใหม่ อุณหภูมิลดอ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.05, 0.98, 0.16], 'main_face_x': [0.59, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.83], 'face_bottom': 0.8, 'bottom_clear': False, 'score': 6}) ร้านปิ้งย่างโคราช ลงทุนซื้อเตาไร้ควันลดฝุ่น หลังเต
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.024, 0.957, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.245, 0.272], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ร้านปิ้งย่างโคราช ลงทุนซื้อเตาไร้ควันลดฝุ่น หลังเต
-  ฝากระบบ X หาภาพแทน: ร้านปิ้งย่างโคราช ลงทุนซื้อเตาไร้ควันลดฝุ่น หลังเตาถ่านแบบเด
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.35, 0.65], 'face_bottom': 0.6, 'bottom_clear': True, 'score': 5}) กรมอุตุฯ พยากรณ์อากาศช่วงปีใหม่ ลมหนาว 2 ระลอกใหม่
-  ฝากระบบ X หาภาพแทน: กรมอุตุฯ พยากรณ์อากาศช่วงปีใหม่ ลมหนาว 2 ระลอกใหม่จ่อคิว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.814, 0.038, 0.985, 0.114], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สายเอเชียรถแน่นเต็มทุกช่องทาง ประชาชนแห่เดินทางกลั
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.41, 0.984, 0.477], 'main_face_x': [0.4, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.84], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 9}) พริษฐ์ เชื่อผลงานในสภา เรียกความเชื่อมั่นเพิ่มได้ 
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.867, 0.046, 0.963, 0.103], 'main_face_x': [0.505, 0.923], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.999], 'face_bottom': 0.493, 'bottom_clear': True, 'score': 6}) พริษฐ์ เชื่อผลงานในสภา เรียกความเชื่อมั่นเพิ่มได้ 
-  ฝากระบบ X หาภาพแทน: พริษฐ์ เชื่อผลงานในสภา เรียกความเชื่อมั่นเพิ่มได้ ย้ำจุดยืนฝ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.6, 0.85], 'head_cut': False, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 6}) ‘เนวิน’ ลั่นไม่ว่าอะไรจะเกิดอะไรขอให้ ‘คนบุรีรัมย์
-  ฝากระบบ X หาภาพแทน: ‘เนวิน’ ลั่นไม่ว่าอะไรจะเกิดอะไรขอให้ ‘คนบุรีรัมย์‘ หนักแน่น
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.901, 0.024, 0.985, 0.104], 'main_face_x': [0.638, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.089, 0.771], 'face_bottom': 0.231, 'bottom_clear': True, 'score': 6}) ยิงปะทะเดือด ขบวนการลำเลียงยาเสพติด ชายแดนฝาง ยึดไ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 9 | รอบนี้จะโพสต์ 3 (สำรอง 0)
-
-[1] มติชน: นายกฯ ควงเนวิน ร่วมพิธีปิดทองเบิกฟ้า ตั้งเป้าปี70 สร้างความมั่นคง พาไทยฝ่าโลกผันผวน
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ข้าม: editorial recovery gate (duplicate)
-
-[2] ข่าวสด: สายเอเชียรถแน่นเต็มทุกช่องทาง ประชาชนแห่เดินทางกลับเข้ากรุงเทพฯ มีอุบัติเหตุชนท้ายทำชะลอตัว
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  AI score cache: 30/60 unchanged items
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1858626152939807
-  ✓ โพสต์แล้ว id=533904023765526_1040789599099478
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  Group same event: ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ คดีทุจริต + 1 alternate sources
+  Group same event: ศาลอุทธรณ์ ยกคำร้องประกัน มายด์-อั๋ว-บอล หลังยื่น 30 ธ.ค. ระ + 1 alternate sources
+  Group same event: ราคาน้ำมันพรุ่งนี้ 2 มกราคม 2570 อัปเดตล่าสุด "เบนซิน-ดีเซล" + 1 alternate sources
+  Ranked 20 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): ‘มายด์-อั๋ว-บอล’ นอนคุกข้ามปี! ศาลอุทธรณ์ยกคำร้องประกันตัว ค → ยื่นประกันอั๋ว มายด์ บอล เสนอติดกำไล
+  ตัดก่อนเขียน (ซ้ำ): ศาลอุทธรณ์ ยกคำร้องประกัน มายด์-อั๋ว-บอล หลังยื่น 30 ธ.ค. ระ → ยื่นประกันอั๋ว มายด์ บอล เสนอติดกำไล
+  ตัดก่อนเขียน (ซ้ำ): นายอำเภอแม่ออน สั่งแจ้งความบริษัทจัดงาน 3 คดี หลังฝ่าฝืนจุดพ → 🚨 ฟัน 3 คดี 7 ข้อหา ฝ่าฝืนปล่อยโคมลอยและจุดพลุช่วง
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.99, 0.146], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ คดีทุจ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.04, 0.97, 0.16], 'main_face_x': [0.37, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.18, 0.83], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 7}) ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.898, 0.015, 0.99, 0.088], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ
+  ฝากระบบ X หาภาพแทน: ศาลสั่งคุก 5 ปี ไม่รอการลงโทษ อดีตนายอำเภอวังวิเศษ คดีทุจริต
+  ฝากระบบ X หาภาพแทน: TEI เผยผลสำรวจปี 2569 น้ำท่วม-สารพิษ-PM2.5 ขึ้นแท่น 3 วิกฤติ
+  ฝากระบบ X หาภาพแทน: ด่วน! อดีตนายอำเภอ ถูกศาลสั่งจำคุก 5 ปี แฉพฤติการณ์สุดฉาว เป
+  ฝากระบบ X หาภาพแทน: “สมชัย” เปิด 3 ด่านพิฆาต! แฉ 2 สว.อำนาจเจริญ ขายหมู-ขายก๋วยเ
+  ฝากระบบ X หาภาพแทน: #ทุนเทา หนุนหลัง โกง สว. ? นับเป็นคดีความมั่นคง-อธิปไตยไทยเส
+  ฝากระบบ X หาภาพแทน: #ทุนเทา หนุนหลัง โกง สว. ? นับเป็นคดีความมั่นคง-อธิปไตยไทยเส
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.99, 0.174], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) หนาวยังไม่จบ กรมอุตุนิยมวิทยา เตือนหนาวระลอกใหม่ อ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.05, 0.98, 0.16], 'main_face_x': [0.59, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.83], 'face_bottom': 0.8, 'bottom_clear': False, 'score': 6}) ร้านปิ้งย่างโคราช ลงทุนซื้อเตาไร้ควันลดฝุ่น หลังเต
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.781, 0.016, 0.99, 0.106], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.589, 0.603], 'face_bottom': 0.771, 'bottom_clear': True, 'score': 4}) ร้านปิ้งย่างโคราช ลงทุนซื้อเตาไร้ควันลดฝุ่น หลังเต
+  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ 2 มกราคม 2570 อัปเดตล่าสุด "เบนซิน-ดีเซล"
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.44, 0.9, 0.55, 0.94], 'main_face_x': [0.16, 0.89], 'head_cut': False, 'collage': True, 'people_x': [0.15, 0.89], 'face_bottom': 0.61, 'bottom_clear': False, 'score': 6}) เปิด 7 ประเทศ ที่ประชากรมีความหลากหลาย "น้อยที่สุด
+  ฝากระบบ X หาภาพแทน: เปิด 7 ประเทศ ที่ประชากรมีความหลากหลาย "น้อยที่สุดในโลก" อัน
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.35, 0.65], 'face_bottom': 0.6, 'bottom_clear': True, 'score': 5}) กรมอุตุฯ พยากรณ์อากาศช่วงปีใหม่ ลมหนาว 2 ระลอกใหม่
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) กรมอุตุฯ พยากรณ์อากาศช่วงปีใหม่ ลมหนาว 2 ระลอกใหม่
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.901, 0.024, 0.985, 0.104], 'main_face_x': [0.638, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.089, 0.771], 'face_bottom': 0.231, 'bottom_clear': True, 'score': 6}) ยิงปะทะเดือด ขบวนการลำเลียงยาเสพติด ชายแดนฝาง ยึดไ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 1 (สำรอง 0)
 
-[3] ข่าวสด: ยิงปะทะเดือด ขบวนการลำเลียงยาเสพติด ชายแดนฝาง ยึดไอซ์220กิโล มูลค่า220ล้าน
+[1] ข่าวสด: ยิงปะทะเดือด ขบวนการลำเลียงยาเสพติด ชายแดนฝาง ยึดไอซ์220กิโล มูลค่า220ล้าน
 [!] AI ผิดพลาด (AI ใช้คำหยาบ — เขียนใหม่)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
 [!] AI ผิดพลาด (AI ใช้คำหยาบ — เขียนใหม่)
 [!] AI ผิดพลาด (AI ใช้คำหยาบ — เขียนใหม่)
   ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
-Gemini waiting: 99 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=24, gemini-3.5-flash-lite 503=3, gemini-flash-latest network=1, gemini-flash-lite-latest 200=3, gemini-flash-lite-latest 503=1
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 14/60 unchanged items
+  Group same event: Real Madrid agree to sign Gabriel, 16, on three-year deal + 1 alternate sources
+  Ranked 37 distinct eligible events from 60 candidates
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Endrick out four months with foot fracture → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
+  ตัดก่อนเขียน (ซ้ำ): Oficial: Endrick tendrá que operarse del metatarso y estará  → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
+  ตัดก่อนเขียน (ซ้ำ): Oficial: el Real Madrid incorpora a JJ Gabriel, la joya de l → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): JJ Gabriel ANNOUNCED by Real Madrid as wonderkid, 16, comple → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Man Utd: Romano reveals ‘here we go’ for first 2027 transfer → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): ไม่พลิกโผ เจเจ กาเบรียล อดีตแข้งเทพ แมนยู เซ็นร่วมทัพ เรอัล  → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Endrick's awful luck continues with major Real Madrid injury → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid agree to sign Gabriel, 16, on three-year deal → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid have finalised the signing of JJ Gabriel → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Transfer: Details of Gabriel's move to Real Madrid revealed → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Fichaje de fin de año en el Madrid → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  คัดข่าวซ้ำออกก่อนเขียน 18 ข่าว
+  ฝากระบบ X หาภาพแทน: Champions League: Gary Neville names three Real Madrid playe
+  ฝากระบบ X หาภาพแทน: Mourinho sends message of confidence to Real Madrid goalkeep
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rodrygo sends a passionate message ahead of his Real Madrid 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Trent Alexander Arnold ‘set for shock full-time position cha
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid’s 18-Word Summary of JJ Gabriel That Convinced J
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold: Jose Mourinho makes COMPLETE U-turn 
+  ฝากระบบ X หาภาพแทน: Report reveals how Real Madrid obtained Mourinho’s approval 
+  ฝากระบบ X หาภาพแทน: Jose Mourinho has new Trent Alexander-Arnold plan as options
+  ฝากระบบ X หาภาพแทน: Mourinho believes Real Madrid are still in the title race
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid ya tiene claro dónde ve a JJ Gabriel: extremo
+  ฝากระบบ X หาภาพแทน: How Real Madrid sold the JJ Gabriel signing to Mourinho
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 34 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10, gemini-3.5-flash-lite 503=2, gemini-flash-latest 503=1, gemini-flash-lite-latest 200=2, gemini-flash-lite-latest 503=1

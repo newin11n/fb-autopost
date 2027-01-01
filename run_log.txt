@@ -1,70 +1,95 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 56/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 60)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Group same event: Oficial: JJ Gabriel, al Real Madrid + 2 alternate sources
-  Group same event: Real Madrid agree to sign Gabriel, 16, on three-year deal + 1 alternate sources
-  Group same event: Rodrygo: "Me veo motivado para volver a ser el jugador que c + 1 alternate sources
-  Group same event: Wonderkid JJ Gabriel completes controversial move to Real Ma + 1 alternate sources
-  Ranked 32 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Man United finally agree SEVEN-FIGURE deal with Real Madrid  → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): แมนยู ฟังไว้ เจเจ กาเบรียล พูดตรงๆหลังย้ายซบ เรอัลมาดริด → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid's new signing JJ Gabriel is already winning over → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Trent Alexander Arnold ‘set for shock full-time position cha → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
-  ตัดก่อนเขียน (ซ้ำ): Cristiano Ronaldo just handed Real Madrid's Arda Guler the u → 🤍 เมื่อยุคของโรนัลโด้และเมสซี่กำลังจะผ่านไป หนึ่งใ
-  ตัดก่อนเขียน (ซ้ำ): มูรินโญปรับทัพ! เตรียมขยับ เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ สว → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
-  คัดข่าวซ้ำออกก่อนเขียน 25 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 15/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 11
+บนเพจวันนี้มีแล้ว 16/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~31 โพสต์ → รอบนี้โพสต์ 12
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
   AI score cache: 25/60 unchanged items
+  Group same event: เท้ง อวยพรปีใหม่ ขอทุกคนมีความหวัง ลุยยุทธการโรยเกลือ เช็กบิ + 1 alternate sources
   Group same event: เริ่มวันนี้ เปิดระบบ แจ้งส่งออกกัญชาออนไลน์ เปิดโทษใครลักลอบ + 1 alternate sources
-  Ranked 23 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): “บขส.” พร้อมรับประชาชนกลับ กทม. จัดชัตเติ้ลบัสฟรี 6 คัน เชื่ → 🚌 คาด 2-5 ม.ค. คนเดินทางวันละ 1 แสนคน บีเคเอส จัด 
-  คัดข่าวซ้ำออกก่อนเขียน 12 ข่าว
+  Ranked 25 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): DSI-ตำรวจไซเบอร์ บุกค้นบ้านพักของภรรยา ‘จิมมี่’ ขยายผลคดีเว็ → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
+  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.801, 0.046, 0.985, 0.143], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ฝุ่น PM2.5 รับปีใหม่หนองคาย สมุทรปราการ สีม่วง อัน
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 4 ข่าว
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.15, 0.12], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ฝุ่น PM2.5 รับปีใหม่หนองคาย สมุทรปราการ สีม่วง อัน
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.15, 0.12], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ฝุ่น PM2.5 รับปีใหม่หนองคาย สมุทรปราการ สีม่วง อัน
-  ฝากระบบ X หาภาพแทน: เตือนปีแพะไฟ รัฐบาลยางแตก สุวัจน์ ห่วงการเมือง เท้งชี้ฮั้วสว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.046, 0.69, 0.158, 139], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ก.พ.ร. เร่งปรับโครงสร้างราชการปี 70 ยุบสำนักงบฯ เข
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.08, 0.995, 0.99], 'main_face_x': [0.24, 0.44], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.93], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 3}) เปิดโพลที่สุดแห่งปี 69 คนไทยยกศึกซักฟอก 27% สูสีเล
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.28, 0.06], 'main_face_x': [0.68, 0.78], 'head_cut': False, 'collage': True, 'people_x': [0.61, 0.83], 'face_bottom': 0.12, 'bottom_clear': True, 'score': 4}) เปิดโพลที่สุดแห่งปี 69 คนไทยยกศึกซักฟอก 27% สูสีเล
+  ฝากระบบ X หาภาพแทน: เปิดโพลที่สุดแห่งปี 69 คนไทยยกศึกซักฟอก 27% สูสีเลือกตั้ง ส.
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.1], 'main_face_x': [0.18, 0.43], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.99], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 6}) คนไทยยก ‘ศึกซักฟอก’ เหตุการณ์สำคัญที่สุดแห่งปี69 ช
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.01, 0.26, 0.06], 'main_face_x': [0.68, 0.78], 'head_cut': False, 'collage': True, 'people_x': [0.61, 0.79], 'face_bottom': 0.12, 'bottom_clear': True, 'score': 6}) คนไทยยก ‘ศึกซักฟอก’ เหตุการณ์สำคัญที่สุดแห่งปี69 ช
+  ฝากระบบ X หาภาพแทน: คนไทยยก ‘ศึกซักฟอก’ เหตุการณ์สำคัญที่สุดแห่งปี69 ชี้ราคาสินค
+  ฝากระบบ X หาภาพแทน: ไทม์ไลน์วิกฤตชีวิต ‘บุ๋ม ปนัดดา’ จากปมร้าวในครอบครัว สู่คดีเ
+  ฝากระบบ X หาภาพแทน: คดีการเมือง 2570 ตุลาการเปิดเพดาน ฝ่ายค้านเขย่าอำนาจสีน้ำเงิ
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.917, 0.83, 0.992, 0.99], 'main_face_x': [0.75, 0.99], 'head_cut': False, 'collage': False, 'people_x': [0.43, 0.99], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) เริ่มแล้ว วันนี้ “ประกันรถยนต์ระบุชื่อผู้ขับขี่” ส
-  ฝากระบบ X หาภาพแทน: เริ่มแล้ว วันนี้ “ประกันรถยนต์ระบุชื่อผู้ขับขี่” ส่งผลอะไรต่
-  ฝากระบบ X หาภาพแทน: เมาแล้วขับปีใหม่ 3 วัน สะสม 3,148 คดี เชียงใหม่ยอดคุมประพฤติ
-  ฝากระบบ X หาภาพแทน: กลัวที่ไหน! อิหร่านกร้าวพร้อมทำสงครามกับสหรัฐฯ 'ยิ่งกว่าครั้
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.038, 0.985, 0.131], 'main_face_x': [0.413, 0.587], 'head_cut': False, 'collage': False, 'people_x': [0.231, 0.722], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 7}) น้ำมันพุ่ง 7% หลังทรัมป์ขู่อาจถล่มอิหร่านซ้ำ เตหะร
-  ฝากระบบ X หาภาพแทน: น้ำมันพุ่ง 7% หลังทรัมป์ขู่อาจถล่มอิหร่านซ้ำ เตหะรานกร้าว พร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.98, 0.98, 0.999], 'main_face_x': [0.392, 0.692], 'head_cut': False, 'collage': False, 'people_x': [0.354, 0.978], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 8}) ทรัมป์ยันยังไม่มีแผนโจมตีอิหร่านช่วงนี้ แต่เตือนยั
-  ฝากระบบ X หาภาพแทน: ทรัมป์ยันยังไม่มีแผนโจมตีอิหร่านช่วงนี้ แต่เตือนยังมีพฤติกรร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.97, 0.16], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': False, 'score': 6}) หลายคนยังทำอยู่! หมอโอ๊ค เตือนความดันสูง ไม่อยากไต
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.875, 0.032, 0.985, 0.134], 'main_face_x': [0.15, 0.32], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.87], 'face_bottom': 0.4, 'bottom_clear': True, 'score': 2}) หลายคนยังทำอยู่! หมอโอ๊ค เตือนความดันสูง ไม่อยากไต
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.15, 0.13], 'main_face_x': [0.46, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.72], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 8}) สำรวจวิกฤตคนทำงานไทยในปีแห่งการเปลี่ยนผ่าน เมื่อคว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.03, 0.14, 0.08], 'main_face_x': [0.11, 0.35], 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.52], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 8}) สำรวจวิกฤตคนทำงานไทยในปีแห่งการเปลี่ยนผ่าน เมื่อคว
-  ฝากระบบ X หาภาพแทน: สำรวจวิกฤตคนทำงานไทยในปีแห่งการเปลี่ยนผ่าน เมื่อความมั่นคงใน
-ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 10 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11
+  ฝากระบบ X หาภาพแทน: "หยางหยาง" เจอดราม่าเช็ดปากหลังถ่ายฉากจูบ เฉินตูหลิง แฟนคลับ
+  ฝากระบบ X หาภาพแทน: ฝุ่น PM2.5 กทม. เช้าปีใหม่พุ่ง ยานนาวาสูงสุด 86 | โชว์ข่าวเช
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 53, 983, 138], 'main_face_x': [354, 627], 'head_cut': False, 'collage': False, 'people_x': [290, 796], 'face_bottom': 0.65, 'bottom_clear': False, 'score': 8}) เท้ง อวยพรปีใหม่ ขอทุกคนมีความหวัง ลุยยุทธการโรยเก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.867, 0.038, 0.985, 0.134], 'main_face_x': [0.478, 0.643], 'head_cut': False, 'collage': False, 'people_x': [0.246, 0.757], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) ณัฐพงษ์ อวยพรปีใหม่ ชี้ การเมืองไทยมีทางออกเสมอ ลุ
+  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.046, 0.69, 0.158, 139], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ก.พ.ร. เร่งปรับโครงสร้างราชการปี 70 ยุบสำนักงบฯ เข
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [804, 829, 137, 985], 'main_face_x': [116, 219], 'head_cut': False, 'collage': True, 'people_x': [0.03, 0.69], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 5}) พยากรณ์เศรษฐกิจไทยปี’70 ลุ้นผลบุญ พ.ร.ก.กู้ 4 แสนล
+  ฝากระบบ X หาภาพแทน: พยากรณ์เศรษฐกิจไทยปี’70 ลุ้นผลบุญ พ.ร.ก.กู้ 4 แสนล้าน เดิมพั
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.97, 0.15], 'main_face_x': [0.51, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.99], 'face_bottom': 0.62, 'bottom_clear': True, 'score': 7}) ผาชะนะไดคึกคักรับแสงแรกปี 2570 ท่ามกลางหมอกจางและอ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.05, 0.95], 'face_bottom': 0.81, 'bottom_clear': False, 'score': 6}) ผาชะนะไดคึกคักรับแสงแรกปี 2570 ท่ามกลางหมอกจางและอ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.015, 0.985, 0.105], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 1.0, 'bottom_clear': False, 'score': 6}) ผาชะนะไดคึกคักรับแสงแรกปี 2570 ท่ามกลางหมอกจางและอ
+  ฝากระบบ X หาภาพแทน: ผาชะนะไดคึกคักรับแสงแรกปี 2570 ท่ามกลางหมอกจางและอากาศเย็น 1
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.019, 0.985, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.82], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) เชื่อ AI จนเป็นเรื่อง! เด็กเกาหลีใต้โทรแจ้งตำรวจ ห
+  ฝากระบบ X หาภาพแทน: เชื่อ AI จนเป็นเรื่อง! เด็กเกาหลีใต้โทรแจ้งตำรวจ หลังถูกแม่บ
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] มติชน: เท้ง อวยพรปีใหม่ ขอทุกคนมีความหวัง ลุยยุทธการโรยเกลือ เช็กบิลศึกซักฟอก ม.ค.นี้
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (duplicate)
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 55/60 unchanged items
+  Group same event: SCOUTING REPORT: JJ Gabriel—Real Madrid’s latest acquisition + 1 alternate sources
+  Group same event: Oficial: JJ Gabriel, al Real Madrid + 2 alternate sources
+  Group same event: Real Madrid agree to sign Gabriel, 16, on three-year deal + 1 alternate sources
+  Group same event: Rodrygo: "Me veo motivado para volver a ser el jugador que c + 1 alternate sources
+  Ranked 36 distinct eligible events from 60 candidates
+  คัดข่าวซ้ำออกก่อนเขียน 24 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 5 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: SCOUTING REPORT: JJ Gabriel—Real Madrid’s latest acquisition
+  ฝากระบบ X หาภาพแทน: Jose Mourinho Has New Trent Alexander-Arnold Plan at Real Ma
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.91], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9, 'expressive_pose': False, 'season_match': True}) HAPPY NEW YEAR: 01 Jan. 2027
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: HAPPY NEW YEAR: 01 Jan. 2027
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rodrygo sends a passionate message ahead of his Real Madrid 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rodrygo entusiasma al madridismo con su último mensaje
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rodrygo: "Me veo motivado para volver a ser el jugador que c
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mourinho opens door to summer exit for Real Madrid star
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid players see Jude Bellingham as the leader they b
+  ฝากระบบ X หาภาพแทน: Carreras’ Real Madrid future in doubt as Cucurella secures M
+ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 35 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=22, gemini-flash-latest 503=1

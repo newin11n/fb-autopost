@@ -1,89 +1,123 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 27/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 12
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 23/60 unchanged items
-  Group same event: กูรักเมืองกู! ‘เนวิน’ โต้เดือด ปมเกณฑ์ครู-นักเรียน ช่วยงานบุ + 1 alternate sources
-  Ranked 22 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ศิริโชค ซัด เนวิน รักบุรีรัมย์ แต่ใช้ภาษีทั้งประเทศอุ้ม จี้  → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
-  ตัดก่อนเขียน (ซ้ำ): ฟันไม่เลี้ยง!ผู้ว่าฯเชียงใหม่ลั่นบังคับใช้ กม.เด็ดขาดเอกชนท้ → 🚨 ศรีสุวรรณ จรรยา ร่อนคำร้องด่วนจี้ผู้ว่าราชการจัง
-  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.991, 0.141], 'main_face_x': [0.285, 0.463], 'head_cut': False, 'collage': False, 'people_x': [0.048, 0.999], 'face_bottom': 0.509, 'bottom_clear': True, 'score': 7}) ปักกิ่งยันตอบโต้ หลังมะกันห้ามจำหน่ายรถยนต์จีน ทรั
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 5 ข่าว
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.833, 0.995, 0.181], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ปักกิ่งยันตอบโต้ หลังมะกันห้ามจำหน่ายรถยนต์จีน ทรั
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.05, 0.98, 0.16], 'main_face_x': [0.59, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.83], 'face_bottom': 0.8, 'bottom_clear': False, 'score': 6}) ร้านปิ้งย่างโคราช ลงทุนซื้อเตาไร้ควันลดฝุ่น หลังเต
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.781, 0.015, 0.99, 0.093], 'main_face_x': [0.414, 0.575], 'head_cut': False, 'collage': False, 'people_x': [0.304, 0.627], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 4}) ร้านปิ้งย่างโคราช ลงทุนซื้อเตาไร้ควันลดฝุ่น หลังเต
-  ฝากระบบ X หาภาพแทน: นาทีปิดล้อมจับกุมผู้ต้องหา คดีฆ่าตัดคอ จ.สุรินทร์
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 9}) โดนแล้ว! อ.แม่ออน แจ้งความเอาผิดผู้จัดงานปล่อยโคมล
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 5}) โดนแล้ว! อ.แม่ออน แจ้งความเอาผิดผู้จัดงานปล่อยโคมล
-  ฝากระบบ X หาภาพแทน: โดนแล้ว! อ.แม่ออน แจ้งความเอาผิดผู้จัดงานปล่อยโคมลอย 4 ข้อหา
-  ฝากระบบ X หาภาพแทน: ล่าวัยรุ่นเล่นพิเรนทร์ ปาประทัดใส่รถพยาบาล รวบแล้ว 3 เหลืออี
-  ฝากระบบ X หาภาพแทน: "ส.กีฬาทางน้ำ" กางโรดแมป 8 ปี ตั้งเป้าคว้าเหรียญเอเชียนเกมส์
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.855, 0.033, 0.957, 0.088], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.288], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) ระทึกเคานต์ดาวน์ กระสุนปืน ตกทะลุหลังคาบ้าน ร่วงห่
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.39, 0.985, 0.111], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0, 1], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ก.พ.ร. เร่งปรับโครงสร้างราชการปี 70 ยุบสำนักงบฯ 18
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.69, 0.985, 0.198], 'main_face_x': [0.485, 0.598], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.385, 'bottom_clear': True, 'score': 8}) ตลาดนักเตะเปิดแล้ว!สื่อดังเปิดโผแข้งดังส่อย้ายทีมม
-  ฝากระบบ X หาภาพแทน: ตลาดนักเตะเปิดแล้ว!สื่อดังเปิดโผแข้งดังส่อย้ายทีมม.ค.นี้
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.913, 0.73, 0.985, 0.198], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': False, 'score': 4}) บึ้มสนั่นตลาดนัด! พ่อค้าจุดประทัดโชว์เด็ก สะเก็ดไฟ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.814, 0.51, 0.985, 0.134], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': False, 'score': 4}) บึ้มสนั่นตลาดนัด! พ่อค้าจุดประทัดโชว์เด็ก สะเก็ดไฟ
-  ฝากระบบ X หาภาพแทน: บึ้มสนั่นตลาดนัด! พ่อค้าจุดประทัดโชว์เด็ก สะเก็ดไฟปลิวว่อนใส
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.08, 0.995, 0.99], 'main_face_x': [0.24, 0.44], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.93], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 3}) เปิดโพลที่สุดแห่งปี 69 คนไทยยกศึกซักฟอก 27% สูสีเล
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.28, 0.06], 'main_face_x': [0.68, 0.78], 'head_cut': False, 'collage': True, 'people_x': [0.61, 0.83], 'face_bottom': 0.12, 'bottom_clear': True, 'score': 4}) เปิดโพลที่สุดแห่งปี 69 คนไทยยกศึกซักฟอก 27% สูสีเล
-  ฝากระบบ X หาภาพแทน: เปิดโพลที่สุดแห่งปี 69 คนไทยยกศึกซักฟอก 27% สูสีเลือกตั้ง ส.
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.43], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.7], 'face_bottom': 0.96, 'bottom_clear': True, 'score': 7}) รฟท.เสริม 3 ขบวนรถรับคนกลับกรุง กำชับเข้มดูแลผู้โด
-  ฝากระบบ X หาภาพแทน: รฟท.เสริม 3 ขบวนรถรับคนกลับกรุง กำชับเข้มดูแลผู้โดยสารไร้ตกค
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.89, 0.04, 0.99, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) RWS แจกโบนัสสนั่น! ธันวาคมเดือนเดียว แจกยอดพุ่ง 5.
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.892, 0.57, 0.985, 0.73], 'main_face_x': [0.203, 0.378], 'head_cut': False, 'collage': False, 'people_x': [0.119, 0.92], 'face_bottom': 0.362, 'bottom_clear': True, 'score': 8}) RWS แจกโบนัสสนั่น! ธันวาคมเดือนเดียว แจกยอดพุ่ง 5.
-  ฝากระบบ X หาภาพแทน: RWS แจกโบนัสสนั่น! ธันวาคมเดือนเดียว แจกยอดพุ่ง 5.2 ล้านบาท
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 16 ข่าว | วันนี้โพสต์แล้ว 7 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ข่าวสด: ระทึกเคานต์ดาวน์ กระสุนปืน ตกทะลุหลังคาบ้าน ร่วงห่างสังสรรค์ 2 เมตร โชคดีไร้ผู้บาดเจ็บ-เสียชีวิต
-  ✓ ลงสตอรี่แล้ว id=2303296443899402
-  ✓ โพสต์แล้ว id=533904023765526_1040643632447408
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 52/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
   Group same event: Oficial: JJ Gabriel, al Real Madrid + 2 alternate sources
   Group same event: Real Madrid agree to sign Gabriel, 16, on three-year deal + 1 alternate sources
-  Ranked 34 distinct eligible events from 60 candidates
-  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
+  Ranked 37 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): El extremo que ficharía inminentemente el Real Madrid tras l → มิลานเล็งอาหมัด ดิยัลโล หลังดีลเอ็นดริกชะงัก
+  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Endrick out four months with foot fracture → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
+  ตัดก่อนเขียน (ซ้ำ): Oficial: Endrick tendrá que operarse del metatarso y estará  → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
+  ตัดก่อนเขียน (ซ้ำ): Endrick's awful luck continues with major Real Madrid injury → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
+  ตัดก่อนเขียน (ซ้ำ): Oficial: el Real Madrid incorpora a JJ Gabriel, la joya de l → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Fichaje de fin de año en el Madrid → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Oficial: JJ Gabriel, al Real Madrid → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): JJ Gabriel ANNOUNCED by Real Madrid as wonderkid, 16, comple → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid agree to sign Gabriel, 16, on three-year deal → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Man Utd: Romano reveals ‘here we go’ for first 2027 transfer → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid have finalised the signing of JJ Gabriel → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): ไม่พลิกโผ เจเจ กาเบรียล อดีตแข้งเทพ แมนยู เซ็นร่วมทัพ เรอัล  → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Courtois out three weeks with ankle sprain → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
+  คัดข่าวซ้ำออกก่อนเขียน 13 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rodrygo: "Me veo motivado para volver a ser el jugador que c
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.28, 0.91], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.65, 'bottom_clear': True, 'score': 9, 'expressive_pose': False, 'season_match': True}) HAPPY NEW YEAR: 01 Jan. 2027
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: HAPPY NEW YEAR: 01 Jan. 2027
+  ฝากระบบ X หาภาพแทน: Cristiano Ronaldo just handed Real Madrid's Arda Guler the u
+  ฝากระบบ X หาภาพแทน: Mourinho sends message of confidence to Real Madrid goalkeep
+  ฝากระบบ X หาภาพแทน: Wayne Rooney Says Jude Bellingham Could Leave Real Madrid fo
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rodrygo sends a passionate message ahead of his Real Madrid 
+  ฝากระบบ X หาภาพแทน: SCOUTING REPORT: JJ Gabriel—Real Madrid’s latest acquisition
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/primera-rfef/oficial-)
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Man United finally agree SEVEN-FIGURE deal with Real Madrid 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   [!] อ่านหน้าข่าวไม่ได้ (403 Client Error: Forbidden for url: https://as.com/futbol/jose-alberto-thiago-p)
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mourinho opens door to summer exit for Real Madrid star
+  ฝากระบบ X หาภาพแทน: Rodrygo entusiasma al madridismo con su último mensaje
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Vinicius no descarta por completo su salida del Real Madrid 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mourinho rechaza a Joe Gomez: el Real Madrid descarta fichar
-  ฝากระบบ X หาภาพแทน: Carreras’ Real Madrid future in doubt as Cucurella secures M
-ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 14 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=14, gemini-3.5-flash-lite 503=3, gemini-flash-latest network=1, gemini-flash-lite-latest 200=7, gemini-flash-lite-latest 503=1
+  ฝากระบบ X หาภาพแทน: Real Madrid react after being ‘offered’ Man Utd winger Amad 
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold U-turn as Jose Mourinho goes back on 
+  ฝากระบบ X หาภาพแทน: The magic words behind Mourinho's change of heart over the J
+  ฝากระบบ X หาภาพแทน: Dominic Calvert-Lewin Makes Claim on Real Madrid Star Jude B
+  ฝากระบบ X หาภาพแทน: Real Madrid’s Endrick suffers serious injury: How long will 
+  ฝากระบบ X หาภาพแทน: สมหวังดังใจปอง! "เจเจ กาเบรียล" โพสต์ฝันที่เป็นจริง ได้ย้ายซ
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Objetivo primordial de 2027 en el Real Madrid: Michael Olise
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid Duo Injured After Mourinho Intensifies Training
+ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 32/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 12
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 12/60 unchanged items
+  Ranked 22 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): ทรัมป์ขึ้นภาษีรถแคนาดา 35% แบนรถจีน 15 ปี กระทบการผลิต-ผู้บร → จีนจ่อตอบโต้ สหรัฐฯ กันรถจีนอย่างน้อย 15 ปี
+  ตัดก่อนเขียน (ซ้ำ): ทรัมป์ขึ้นภาษีรถแคนาดา 35% แบนรถจีน 15 ปี กระทบการผลิต-ผู้บร → 🚗 สงครามการค้าระอุ โดนัลด์ ทรัมป์ สั่งรีดภาษีรถยนต
+  ตัดก่อนเขียน (ซ้ำ): โดนแล้ว! อ.แม่ออน แจ้งความเอาผิดผู้จัดงานปล่อยโคมลอย 4 ข้อหา → 🚨 ศรีสุวรรณ จรรยา ร่อนคำร้องด่วนจี้ผู้ว่าราชการจัง
+  ตัดก่อนเขียน (ซ้ำ): ‘เอกนิติ’ เตรียมชง THISA เข้า ครม. หลังปีใหม่ เปิดทางลดหย่อน → คลังชงบัญชีออมวงเงินล้าน ยังรอ ครม.
+  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.038, 0.963, 0.165], 'main_face_x': [0.395, 0.556], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.442, 'bottom_clear': True, 'score': 9}) ‘เนวิน’ ประกาศกร้าว ‘กูมาด้วยใจ’ ตอกกลับดราม่า ‘ไอ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.04, 0.98, 0.23], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ‘เนวิน’ ประกาศกร้าว ‘กูมาด้วยใจ’ ตอกกลับดราม่า ‘ไอ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.038, 0.963, 0.165], 'main_face_x': [0.395, 0.556], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.442, 'bottom_clear': True, 'score': 9}) ‘เนวิน’ ประกาศกร้าว ‘กูมาด้วยใจ’ ตอกกลับดราม่า ‘ไอ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.04, 0.98, 0.23], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) ‘เนวิน’ ประกาศกร้าว ‘กูมาด้วยใจ’ ตอกกลับดราม่า ‘ไอ
+  ฝากระบบ X หาภาพแทน: ‘เนวิน’ ประกาศกร้าว ‘กูมาด้วยใจ’ ตอกกลับดราม่า ‘ไอซ์-รักชนก’
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.5, 0.985, 0.12], 'main_face_x': [0.04, 0.51], 'head_cut': False, 'collage': True, 'people_x': [0.04, 0.875], 'face_bottom': 0.52, 'bottom_clear': False, 'score': 6}) ไอซ์ สวนแรง เนวิน ชิดชอบ ลั่น เพราะคนอย่างคุณมีอำน
+  ฝากระบบ X หาภาพแทน: ไอซ์ สวนแรง เนวิน ชิดชอบ ลั่น เพราะคนอย่างคุณมีอำนาจ บ้านเมื
+  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ 2 ม.ค. 2570 เบนซิน-ดีเซล-แก๊สโซฮอล์ ลิตรล
+  ฝากระบบ X หาภาพแทน: #ทุนเทา หนุนหลัง โกง สว. ? นับเป็นคดีความมั่นคง-อธิปไตยไทยเส
+  ฝากระบบ X หาภาพแทน: ดีเดย์ค่าโดยสาร "รถไฟฟ้า" 17-45 บาท ถึงสิ้นปี 70
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.05, 0.98, 0.16], 'main_face_x': [0.59, 0.75], 'head_cut': False, 'collage': False, 'people_x': [0.03, 0.83], 'face_bottom': 0.8, 'bottom_clear': False, 'score': 6}) ร้านปิ้งย่างโคราช ลงทุนซื้อเตาไร้ควันลดฝุ่น หลังเต
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.86, 0.18, 0.97, 0.3], 'main_face_x': [0.57, 0.76], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 4}) ร้านปิ้งย่างโคราช ลงทุนซื้อเตาไร้ควันลดฝุ่น หลังเต
+  ฝากระบบ X หาภาพแทน: ร้านปิ้งย่างโคราช ลงทุนซื้อเตาไร้ควันลดฝุ่น หลังเตาถ่านแบบเด
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.044, 0.993, 0.134], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.625, 1.0], 'face_bottom': 0.081, 'bottom_clear': False, 'score': 4}) นายอำเภอแม่ออน สั่งแจ้งความบริษัทจัดงาน 3 คดี หลัง
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.991, 0.141], 'main_face_x': [0.285, 0.463], 'head_cut': False, 'collage': False, 'people_x': [0.048, 0.999], 'face_bottom': 0.509, 'bottom_clear': True, 'score': 7}) ปักกิ่งยันตอบโต้ หลังมะกันห้ามจำหน่ายรถยนต์จีน ทรั
+  ฝากระบบ X หาภาพแทน: ปักกิ่งยันตอบโต้ หลังมะกันห้ามจำหน่ายรถยนต์จีน ทรัมป์ขึ้นภาษ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.046, 0.963, 0.144], 'main_face_x': [0.697, 0.793], 'head_cut': False, 'collage': False, 'people_x': [0.148, 0.835], 'face_bottom': 0.222, 'bottom_clear': True, 'score': 7}) ปะทะเดือดตั้งแต่วันแรกของปี สกัดขนยาเสพติดข้ามแดน 
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.052, 0.99, 0.163], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) 1 ม.ค. “Tesla” ปรับขึ้นราคาสูงสุดเกือบล้าน
+  ฝากระบบ X หาภาพแทน: 1 ม.ค. “Tesla” ปรับขึ้นราคาสูงสุดเกือบล้าน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [823, 856, 137, 981], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ดีเดย์วันนี้ ประกันภัยรถยนต์ต้องระบุผู้ขับขี่ คปภ.
+  ฝากระบบ X หาภาพแทน: ดีเดย์วันนี้ ประกันภัยรถยนต์ต้องระบุผู้ขับขี่ คปภ. แจง คนอื่
+  ฝากระบบ X หาภาพแทน: ประธานศาลฎีกา ปราศรัยในวันขึ้นปีใหม่ 2570 ขับเคลื่อน 3 แนวทา
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.08, 0.995, 0.99], 'main_face_x': [0.24, 0.44], 'head_cut': False, 'collage': False, 'people_x': [0.1, 0.93], 'face_bottom': 0.38, 'bottom_clear': False, 'score': 3}) เปิดโพลที่สุดแห่งปี 69 คนไทยยกศึกซักฟอก 27% สูสีเล
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.28, 0.06], 'main_face_x': [0.68, 0.78], 'head_cut': False, 'collage': True, 'people_x': [0.61, 0.83], 'face_bottom': 0.12, 'bottom_clear': True, 'score': 4}) เปิดโพลที่สุดแห่งปี 69 คนไทยยกศึกซักฟอก 27% สูสีเล
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.41, 0.984, 0.477], 'main_face_x': [0.4, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.84], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 9}) พริษฐ์ เชื่อผลงานในสภา เรียกความเชื่อมั่นเพิ่มได้ 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.865, 0.033, 0.993, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) พริษฐ์ เชื่อผลงานในสภา เรียกความเชื่อมั่นเพิ่มได้ 
+  ฝากระบบ X หาภาพแทน: พริษฐ์ เชื่อผลงานในสภา เรียกความเชื่อมั่นเพิ่มได้ ย้ำจุดยืนฝ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.39, 0.985, 0.111], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0, 1], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ก.พ.ร. เร่งปรับโครงสร้างราชการปี 70 ยุบสำนักงบฯ 18
+  ฝากระบบ X หาภาพแทน: ก.พ.ร. เร่งปรับโครงสร้างราชการปี 70 ยุบสำนักงบฯ 18 เขต ชี้ ‘
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.1], 'main_face_x': [0.18, 0.43], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.99], 'face_bottom': 0.98, 'bottom_clear': False, 'score': 6}) คนไทยยก ‘ศึกซักฟอก’ เหตุการณ์สำคัญที่สุดแห่งปี69 ช
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.01, 0.26, 0.06], 'main_face_x': [0.68, 0.78], 'head_cut': False, 'collage': True, 'people_x': [0.61, 0.79], 'face_bottom': 0.12, 'bottom_clear': True, 'score': 6}) คนไทยยก ‘ศึกซักฟอก’ เหตุการณ์สำคัญที่สุดแห่งปี69 ช
+  ฝากระบบ X หาภาพแทน: คนไทยยก ‘ศึกซักฟอก’ เหตุการณ์สำคัญที่สุดแห่งปี69 ชี้ราคาสินค
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.893, 0.103, 0.963, 0.19], 'main_face_x': [0.41, 0.78], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.78], 'face_bottom': 0.49, 'bottom_clear': False, 'score': 7}) เหยียบมิดมีหนาว! ตำรวจลุยใช้กล้องตรวจจับความเร็ว เ
+  ฝากระบบ X หาภาพแทน: เหยียบมิดมีหนาว! ตำรวจลุยใช้กล้องตรวจจับความเร็ว เตือน ‘ขับซ
+ข่าวใหม่ 18 ข่าว | วันนี้โพสต์แล้ว 8 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+
+[1] มติชน: นายอำเภอแม่ออน สั่งแจ้งความบริษัทจัดงาน 3 คดี หลังฝ่าฝืนจุดพลุ-ปล่อยโคม
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (duplicate)
+
+[2] มติชน: ปะทะเดือดตั้งแต่วันแรกของปี สกัดขนยาเสพติดข้ามแดน ยึดไอซ์ล็อตใหญ่ 220 กิโล
+[!] AI ผิดพลาด (AI ใช้คำหยาบ — เขียนใหม่)
+  ถอดชื่อไทยใหม่ 12 ชื่อ
+[!] AI ผิดพลาด (AI ใช้คำหยาบ — เขียนใหม่)
+[!] AI ผิดพลาด (AI ใช้คำหยาบ — เขียนใหม่)
+  ข้าม: AI เขียนเนื้อข่าวไม่ได้ ไม่โพสต์แค่พาดหัว
+Gemini waiting: 30 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=26, gemini-flash-latest network=1

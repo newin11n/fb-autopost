@@ -1,64 +1,37 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~8 โพสต์ → รอบนี้โพสต์ 1
+ควรมีถึงตอนนี้ ~10 โพสต์ → รอบนี้โพสต์ 1
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 8/60 unchanged items
+  AI score cache: 53/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
   Group same event: Mourinho Plans to Move Alexander-Arnold Into Real Madrid Mid + 1 alternate sources
   Group same event: Jose Mourinho ready to pull COMPLETE U-turn on Trent Alexand + 1 alternate sources
-  Ranked 37 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Vinicius se llevó a su preparador de vacaciones para recuper → ⚪️ วินิซิอุส ไม่ยอมพักแม้แต่ในช่วงวันหยุดคริสต์มาส
-  ตัดก่อนเขียน (ซ้ำ): Lunin, enero y un dilema 'resuelto' → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
-  คัดข่าวซ้ำออกก่อนเขียน 2 ข่าว
+  Ranked 31 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Trent still isn't training and Mourinho's absences are pilin → 🔍 บทวิเคราะห์ Windista | มาดริดครึ่งฤดูกาล: ทีมเก่
+  ตัดก่อนเขียน (ซ้ำ): Trent sigue sin entrenarse y a Mou se le disparan las bajas → 🔍 บทวิเคราะห์ Windista | มาดริดครึ่งฤดูกาล: ทีมเก่
+  ตัดก่อนเขียน (ซ้ำ): Andriy Lunin has never been more important to Real Madrid → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
+  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Trent still isn't training and Mourinho's absences are pilin
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Champions League: Gary Neville names three Real Madrid playe
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Trent sigue sin entrenarse y a Mou se le disparan las bajas
-  ฝากระบบ X หาภาพแทน: Mourinho sends message of confidence to Real Madrid goalkeep
-  ฝากระบบ X หาภาพแทน: Mourinho instils complete confidence in Lunin following Cour
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: La Bundesliga alucina con Miguel Gutiérrez: «Está cerca de l
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid start 2027 without Courtois and Endrick after tr
-  ฝากระบบ X หาภาพแทน: Injury nightmare unsettles Real Madrid: fresh blow for Mouri
-  ฝากระบบ X หาภาพแทน: Real Madrid hit by fresh injury setbacks: Trent, Courtois an
-  ฝากระบบ X หาภาพแทน: Mourinho Plans to Move Alexander-Arnold Into Real Madrid Mid
-  ฝากระบบ X หาภาพแทน: Jose Mourinho in major Trent Alexander-Arnold U-turn after g
-  ฝากระบบ X หาภาพแทน: Jose Mourinho ready to pull COMPLETE U-turn on Trent Alexand
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: La lesión de Endrick aplaza un problema para el Real Madrid 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: As JJ Gabriel joins Real Madrid, how have other rising teen 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Why Real Madrid wanted Man United's 16-year-old wonderkid JJ
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid podría utilizar la lesión de Endrick para fic
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid ya tiene claro dónde ve a JJ Gabriel: extremo
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El extremo que ficharía inminentemente el Real Madrid tras l
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Andriy Lunin has never been more important to Real Madrid
+  ฝากระบบ X หาภาพแทน: Real Madrid’s 18-Word Summary of JJ Gabriel That Convinced J
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: SCOUTING REPORT: JJ Gabriel—Real Madrid’s latest acquisition
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Man United finally agree SEVEN-FIGURE deal with Real Madrid 
-  ฝากระบบ X หาภาพแทน: Once coached by Mourinho: Real Madrid identify Endrick repla
-  ฝากระบบ X หาภาพแทน: JJ Gabriel’s desire to win Ballon d’Or behind Real Madrid mo
-  ฝากระบบ X หาภาพแทน: Transfer: Details of Gabriel's move to Real Madrid revealed
-  ฝากระบบ X หาภาพแทน: Real Madrid superstar steps up fitness work to win over Mour
-ข่าวใหม่ 35 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 2 s
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+ข่าวใหม่ 26 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+ช่วงดึก (00:00–06:00) เพจนี้ไม่โพสต์ — ข้าม
+Gemini waiting: 4 s
 Gemini actual HTTP requests: gemini-3.5-flash-lite 200=3

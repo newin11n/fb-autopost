@@ -1,122 +1,70 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 9/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 12
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-[!] ดึงข่าวไม่ได้: The Reporters (HTTPSConnectionPool(host='www.thereporters.co', port=443): Read timed out. (read timeout=20))
-  AI score cache: 23/60 unchanged items
-  Group same event: เริ่มวันนี้ เปิดระบบ แจ้งส่งออกกัญชาออนไลน์ เปิดโทษใครลักลอบ + 1 alternate sources
-  Ranked 22 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): กทม. รับปีใหม่ 2570 ฝุ่น PM2.5 เกินมาตรฐาน 70 พื้นที่ ระดับส → 🚨 กทม ส่งข้อความเตือนภัยผ่านระบบ Cell Broadcast แล
-  ตัดก่อนเขียน (ซ้ำ): คนกรุงอ่วม! กทม. เปิด 12 พื้นที่ ฝุ่น PM 2.5 เกินค่ามาตรฐาน  → 🚨 กทม ส่งข้อความเตือนภัยผ่านระบบ Cell Broadcast แล
-  ตัดก่อนเขียน (ซ้ำ): ค่าฝุ่น PM 2.5 กทม.เกินมาตรฐานระดับสีแดง 8 พื้นที่ - สีส้ม 6 → 🚨 กทม ส่งข้อความเตือนภัยผ่านระบบ Cell Broadcast แล
-  ตัดก่อนเขียน (ซ้ำ): ฝุ่น PM2.5 พุ่งรับปีใหม่! กทม. เกินมาตรฐานทุกพื้นที่ เขตยานน → 🚨 กทม ส่งข้อความเตือนภัยผ่านระบบ Cell Broadcast แล
-  ตัดก่อนเขียน (ซ้ำ): PM2.5 กรุงเทพฯอ่วมรับปีใหม่ ค่าฝุ่นพุ่งทั้งเมือง เปิดรายชื่อ → 🚨 กทม ส่งข้อความเตือนภัยผ่านระบบ Cell Broadcast แล
-  ตัดก่อนเขียน (ซ้ำ): คนกรุงอ่วม! รับปีแพะ ฝุ่น PM 2.5 มีแนวโน้มเพิ่มขึ้น เกินค่าม → 🚨 กทม ส่งข้อความเตือนภัยผ่านระบบ Cell Broadcast แล
-  ตัดก่อนเขียน (ซ้ำ): เริ่ม 1 ม.ค.70 เปิดระบบแจ้งส่งออกกัญชาออนไลน์ เตือนลักลอบโทษ → 🌿 เริ่มแล้ววันนี้! รัฐบาลเปิดระบบแจ้งส่งออกกัญชาออ
-  ตัดก่อนเขียน (ซ้ำ): ดีเดย์ 1 ม.ค.'รัฐบาล' เปิดระบบแจ้งส่งออกกัญชาออนไลน์ เตือน โ → 🌿 เริ่มแล้ววันนี้! รัฐบาลเปิดระบบแจ้งส่งออกกัญชาออ
-  ตัดก่อนเขียน (ซ้ำ): เริ่มวันนี้ เปิดระบบ แจ้งส่งออกกัญชาออนไลน์ เปิดโทษใครลักลอบ → 🌿 เริ่มแล้ววันนี้! รัฐบาลเปิดระบบแจ้งส่งออกกัญชาออ
-  ตัดก่อนเขียน (ซ้ำ): เปิดระบบแจ้งส่งออกกัญชาออนไลน์วันนี้ ลักลอบเจอโทษจำคุก 10 ปี → 🌿 เริ่มแล้ววันนี้! รัฐบาลเปิดระบบแจ้งส่งออกกัญชาออ
-  ตัดก่อนเขียน (ซ้ำ): เริ่มวันนี้ 1 ม.ค. 70 เปิดระบบแจ้งส่งออกกัญชาออนไลน์ สกัดปลอ → 🌿 เริ่มแล้ววันนี้! รัฐบาลเปิดระบบแจ้งส่งออกกัญชาออ
-  ตัดก่อนเขียน (ซ้ำ): ผบ.ตร. สั่งเช็ก ปั่นคอนเทนต์เท็จ แพร่คลิปAI ตั้งจุดตรวจแอลกอ → อนุทินสั่งตรวจสอบภาพด่านทางด่วน ยังไม่ยืนยันเป็น A
-  คัดข่าวซ้ำออกก่อนเขียน 12 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.801, 0.046, 0.985, 0.143], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ฝุ่น PM2.5 รับปีใหม่หนองคาย สมุทรปราการ สีม่วง อัน
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.15, 0.12], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ฝุ่น PM2.5 รับปีใหม่หนองคาย สมุทรปราการ สีม่วง อัน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.15, 0.12], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ฝุ่น PM2.5 รับปีใหม่หนองคาย สมุทรปราการ สีม่วง อัน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.046, 0.69, 0.158, 139], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ก.พ.ร. เร่งปรับโครงสร้างราชการปี 70 ยุบสำนักงบฯ เข
-  ฝากระบบ X หาภาพแทน: ก.พ.ร. เร่งปรับโครงสร้างราชการปี 70 ยุบสำนักงบฯ เขตทั้ง 18 แ
-  ฝากระบบ X หาภาพแทน: 'นายกฯ' ส่งคำปราศรัยปีใหม่ เร่งสร้างความมั่นคง ลงทุนเพื่ออนา
-  ฝากระบบ X หาภาพแทน: นักข่าวจีนแฉปักกิ่งแทรกแซงไทย สกัดเดินทางไปขอลี้ภัยประเทศที่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 0.057, 0.978, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.264, 0.41], 'face_bottom': 0, 'bottom_clear': False, 'score': 4}) ระทึก ไฟไหม้อาคารสูง 10 ชั้น โกดังเก็บสินค้า ย่านเ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 0.41, 0.991, 0.87], 'main_face_x': [0.575, 0.643], 'head_cut': False, 'collage': False, 'people_x': [0.165, 0.994], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 7}) คาด 2-5ม.ค.เดินทางวันละ 1 แสนคน BKS จัด Shuttle Bu
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.97, 0.16], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': False, 'score': 6}) หลายคนยังทำอยู่! หมอโอ๊ค เตือนความดันสูง ไม่อยากไต
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.875, 0.032, 0.985, 0.134], 'main_face_x': [0.15, 0.32], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.87], 'face_bottom': 0.4, 'bottom_clear': True, 'score': 2}) หลายคนยังทำอยู่! หมอโอ๊ค เตือนความดันสูง ไม่อยากไต
-  ฝากระบบ X หาภาพแทน: หลายคนยังทำอยู่! หมอโอ๊ค เตือนความดันสูง ไม่อยากไตวาย ฟอกไต-
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.844, 0.73, 0.902, 0.106], 'main_face_x': [0.412, 0.548], 'head_cut': False, 'collage': False, 'people_x': [0.334, 0.638], 'face_bottom': 0.324, 'bottom_clear': True, 'score': 8}) นายกฯ สวัสดีปีใหม่ 2570 ขอบคุณคนไทยฝ่าวิกฤตปี 69 ช
-Gemini quota dimension: generaterequestsperminuteperprojectpermodel-freetier generativelanguage.googleapis.com/generate_content_free_tier_requests
-Gemini gemini-3.5-flash-lite 429: cooldown; no repeated request during wait
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.34, 0.05, 0.15, 0.13], 'main_face_x': [0.45, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.36, 0.65], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) นายกฯ สวัสดีปีใหม่ 2570 ขอบคุณคนไทยฝ่าวิกฤตปี 69 ช
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.34, 0.05, 0.15, 0.13], 'main_face_x': [0.45, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.36, 0.65], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) นายกฯ สวัสดีปีใหม่ 2570 ขอบคุณคนไทยฝ่าวิกฤตปี 69 ช
-  ฝากระบบ X หาภาพแทน: นายกฯ สวัสดีปีใหม่ 2570 ขอบคุณคนไทยฝ่าวิกฤตปี 69 ชูศก.โต-ชุด
-ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 3 (สำรอง 0)
-
-[1] ไทยโพสต์: หยุดปีใหม่ประชาชนยังร้องทุกข์ได้ ศูนย์ดำรงธรรมเปิดสายด่วน 1567 ตลอด 24 ชั่วโมง
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ✓ ลงสตอรี่แล้ว id=1200910572642072
-  ✓ โพสต์แล้ว id=533904023765526_1040343785810726
-
-[2] ข่าวสด: ระทึก ไฟไหม้อาคารสูง 10 ชั้น โกดังเก็บสินค้า ย่านเทียนทะเล
-  ตั้งเวลาโพสต์ 10:35
-  ✓ ลงสตอรี่แล้ว id=1488077176836837
-  ✓ โพสต์แล้ว id=1040344369144001
-
-[3] มติชน: คาด 2-5ม.ค.เดินทางวันละ 1 แสนคน BKS จัด Shuttle Bus ฟรี เชื่อมหมอชิต 2 – BTS หมอชิต
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ตั้งเวลาโพสต์ 10:53
-  ✓ ลงสตอรี่แล้ว id=1818122805947300
-  ✓ โพสต์แล้ว id=1040344905810614
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~19 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 3/60 unchanged items
+  AI score cache: 56/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 60)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
   Group same event: Oficial: JJ Gabriel, al Real Madrid + 2 alternate sources
   Group same event: Real Madrid agree to sign Gabriel, 16, on three-year deal + 1 alternate sources
   Group same event: Rodrygo: "Me veo motivado para volver a ser el jugador que c + 1 alternate sources
   Group same event: Wonderkid JJ Gabriel completes controversial move to Real Ma + 1 alternate sources
-  Ranked 36 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Endrick out four months with foot fracture → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
-  ตัดก่อนเขียน (ซ้ำ): Oficial: Endrick tendrá que operarse del metatarso y estará  → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
-  ตัดก่อนเขียน (ซ้ำ): Endrick's awful luck continues with major Real Madrid injury → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
-  ตัดก่อนเขียน (ซ้ำ): Oficial: el Real Madrid incorpora a JJ Gabriel, la joya de l → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Fichaje de fin de año en el Madrid → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Oficial: JJ Gabriel, al Real Madrid → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): JJ Gabriel ANNOUNCED by Real Madrid as wonderkid, 16, comple → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid agree to sign Gabriel, 16, on three-year deal → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Man Utd: Romano reveals ‘here we go’ for first 2027 transfer → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid have finalised the signing of JJ Gabriel → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): ไม่พลิกโผ เจเจ กาเบรียล อดีตแข้งเทพ แมนยู เซ็นร่วมทัพ เรอัล  → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): OFFICIAL: Courtois out three weeks with ankle sprain → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid must stay cautious with Thibaut Courtois after f → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
-  ตัดก่อนเขียน (ซ้ำ): Oficial: se confirma el alcance de la lesión de Courtois → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
-  ตัดก่อนเขียน (ซ้ำ): ทางการ! เรอัล มาดริด คว้า เจเจ กาเบรียล ดาวรุ่งแมนยูร่วมทัพ → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): JJ Gabriel seals Real Madrid move as Manchester United get f → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Wonderkid JJ Gabriel completes controversial move to Real Ma → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid’s Endrick facing up to five months out with foot → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid confirm JJ Gabriel signing: How long is his cont → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  คัดข่าวซ้ำออกก่อนเขียน 21 ข่าว
+  Ranked 32 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Man United finally agree SEVEN-FIGURE deal with Real Madrid  → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): แมนยู ฟังไว้ เจเจ กาเบรียล พูดตรงๆหลังย้ายซบ เรอัลมาดริด → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid's new signing JJ Gabriel is already winning over → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
+  ตัดก่อนเขียน (ซ้ำ): Trent Alexander Arnold ‘set for shock full-time position cha → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  ตัดก่อนเขียน (ซ้ำ): Cristiano Ronaldo just handed Real Madrid's Arda Guler the u → 🤍 เมื่อยุคของโรนัลโด้และเมสซี่กำลังจะผ่านไป หนึ่งใ
+  ตัดก่อนเขียน (ซ้ำ): มูรินโญปรับทัพ! เตรียมขยับ เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ สว → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  คัดข่าวซ้ำออกก่อนเขียน 25 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Man United finally agree SEVEN-FIGURE deal with Real Madrid 
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 3 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid celebra su tradicional entrenamiento navideño
-  ฝากระบบ X หาภาพแทน: แมนยู ฟังไว้ เจเจ กาเบรียล พูดตรงๆหลังย้ายซบ เรอัลมาดริด
-  ฝากระบบ X หาภาพแทน: Real Madrid's new signing JJ Gabriel is already winning over
-  ฝากระบบ X หาภาพแทน: Jose Mourinho sets six non-negotiable rules for his Real Mad
-  ฝากระบบ X หาภาพแทน: Mourinho's decree: Real Madrid weigh an important decision a
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Trent Alexander Arnold ‘set for shock full-time position cha
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Cristiano Ronaldo just handed Real Madrid's Arda Guler the u
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 91 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=27, gemini-3.5-flash-lite 429=1, gemini-3.5-flash-lite 503=1, gemini-flash-latest 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=3
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+ข่าวใหม่ 7 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 15/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 11
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 25/60 unchanged items
+  Group same event: เริ่มวันนี้ เปิดระบบ แจ้งส่งออกกัญชาออนไลน์ เปิดโทษใครลักลอบ + 1 alternate sources
+  Ranked 23 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): “บขส.” พร้อมรับประชาชนกลับ กทม. จัดชัตเติ้ลบัสฟรี 6 คัน เชื่ → 🚌 คาด 2-5 ม.ค. คนเดินทางวันละ 1 แสนคน บีเคเอส จัด 
+  คัดข่าวซ้ำออกก่อนเขียน 12 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.801, 0.046, 0.985, 0.143], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ฝุ่น PM2.5 รับปีใหม่หนองคาย สมุทรปราการ สีม่วง อัน
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.15, 0.12], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ฝุ่น PM2.5 รับปีใหม่หนองคาย สมุทรปราการ สีม่วง อัน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.05, 0.15, 0.12], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ฝุ่น PM2.5 รับปีใหม่หนองคาย สมุทรปราการ สีม่วง อัน
+  ฝากระบบ X หาภาพแทน: เตือนปีแพะไฟ รัฐบาลยางแตก สุวัจน์ ห่วงการเมือง เท้งชี้ฮั้วสว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.046, 0.69, 0.158, 139], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ก.พ.ร. เร่งปรับโครงสร้างราชการปี 70 ยุบสำนักงบฯ เข
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.917, 0.83, 0.992, 0.99], 'main_face_x': [0.75, 0.99], 'head_cut': False, 'collage': False, 'people_x': [0.43, 0.99], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 9}) เริ่มแล้ว วันนี้ “ประกันรถยนต์ระบุชื่อผู้ขับขี่” ส
+  ฝากระบบ X หาภาพแทน: เริ่มแล้ว วันนี้ “ประกันรถยนต์ระบุชื่อผู้ขับขี่” ส่งผลอะไรต่
+  ฝากระบบ X หาภาพแทน: เมาแล้วขับปีใหม่ 3 วัน สะสม 3,148 คดี เชียงใหม่ยอดคุมประพฤติ
+  ฝากระบบ X หาภาพแทน: กลัวที่ไหน! อิหร่านกร้าวพร้อมทำสงครามกับสหรัฐฯ 'ยิ่งกว่าครั้
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.038, 0.985, 0.131], 'main_face_x': [0.413, 0.587], 'head_cut': False, 'collage': False, 'people_x': [0.231, 0.722], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 7}) น้ำมันพุ่ง 7% หลังทรัมป์ขู่อาจถล่มอิหร่านซ้ำ เตหะร
+  ฝากระบบ X หาภาพแทน: น้ำมันพุ่ง 7% หลังทรัมป์ขู่อาจถล่มอิหร่านซ้ำ เตหะรานกร้าว พร
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.98, 0.98, 0.999], 'main_face_x': [0.392, 0.692], 'head_cut': False, 'collage': False, 'people_x': [0.354, 0.978], 'face_bottom': 0.655, 'bottom_clear': True, 'score': 8}) ทรัมป์ยันยังไม่มีแผนโจมตีอิหร่านช่วงนี้ แต่เตือนยั
+  ฝากระบบ X หาภาพแทน: ทรัมป์ยันยังไม่มีแผนโจมตีอิหร่านช่วงนี้ แต่เตือนยังมีพฤติกรร
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.97, 0.16], 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': False, 'score': 6}) หลายคนยังทำอยู่! หมอโอ๊ค เตือนความดันสูง ไม่อยากไต
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.875, 0.032, 0.985, 0.134], 'main_face_x': [0.15, 0.32], 'head_cut': False, 'collage': True, 'people_x': [0.05, 0.87], 'face_bottom': 0.4, 'bottom_clear': True, 'score': 2}) หลายคนยังทำอยู่! หมอโอ๊ค เตือนความดันสูง ไม่อยากไต
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.08, 0.15, 0.13], 'main_face_x': [0.46, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.72], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 8}) สำรวจวิกฤตคนทำงานไทยในปีแห่งการเปลี่ยนผ่าน เมื่อคว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.03, 0.14, 0.08], 'main_face_x': [0.11, 0.35], 'head_cut': True, 'collage': False, 'people_x': [0.0, 0.52], 'face_bottom': 0.23, 'bottom_clear': True, 'score': 8}) สำรวจวิกฤตคนทำงานไทยในปีแห่งการเปลี่ยนผ่าน เมื่อคว
+  ฝากระบบ X หาภาพแทน: สำรวจวิกฤตคนทำงานไทยในปีแห่งการเปลี่ยนผ่าน เมื่อความมั่นคงใน
+ข่าวใหม่ 11 ข่าว | วันนี้โพสต์แล้ว 4 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 10 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11

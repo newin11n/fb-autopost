@@ -1,71 +1,74 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 2/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 11
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 23/60 unchanged items
-  Ranked 20 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ‘เท้ง’ ชี้ ศาลวินิจฉัยคดีฮั้ว สว. อาจนำไปสู่การยุบพรรคภูมิใจ → ณัฐพงษ์ชี้ คดีฮั้วเลือกวุฒิสภาอาจขยายผล
-  ตัดก่อนเขียน (ซ้ำ): นายกฯ สั่งเตรียมรับมือจราจรขากลับ → อนุทินสั่งรับมือรถขากลับ สองมกราคม
-  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.908, 0.041, 0.982, 0.207], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ทรัมป์ขึ้นภาษีรถแคนาดาเป็น 35% จุดชนวนสงครามการค้า
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: ทรัมป์ขึ้นภาษีรถแคนาดาเป็น 35% จุดชนวนสงครามการค้ารอบใหม่
-  ฝากระบบ X หาภาพแทน: ตึงเครียดรับปีใหม่! อิหร่านประกาศลั่น "พร้อมทำสงคราม" หลังสะ
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันดิบพุ่งขึ้นปี 2026 แรงสุดในรอบ 5 ปี จับตาโจมตีอิหร
-  ฝากระบบ X หาภาพแทน: อุตุฯ เผยไทยตอนบน เตรียมรับมือลมหนาวระลอกใหม่ 2-5 ม.ค. แต่กา
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.913, 0.05, 0.993, 0.991], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.312, 0.347], 'face_bottom': 0.741, 'bottom_clear': True, 'score': 6}) ทรัมป์ยืนยันได้รับข่าวกรองอิสราเอล โดรนคิวบาจ่อโจม
-  ฝากระบบ X หาภาพแทน: ทรัมป์ยืนยันได้รับข่าวกรองอิสราเอล โดรนคิวบาจ่อโจมตีเป้าหมาย
-  ฝากระบบ X หาภาพแทน: ศูนย์ต่อต้านการฉ้อโกงออนไลน์ ปฏิบัติการ “สกัดม้าขนทองคำ ตัดว
-  ฝากระบบ X หาภาพแทน: ‘สภาพัฒน์’เปิดลิสต์ความเสี่ยงเศรษฐกิจปี 70 ชี้ภัยไซเบอร์ – A
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.057, 0.99, 0.117], 'main_face_x': [0.395, 0.623], 'head_cut': False, 'collage': False, 'people_x': [0.207, 0.757], 'face_bottom': 0.622, 'bottom_clear': False, 'score': 6}) ‘จุลพันธ์’ กางแผนแรงงานปี 70 ปั้นคนตรงตลาด ดัน AI-
-  ฝากระบบ X หาภาพแทน: ‘จุลพันธ์’ กางแผนแรงงานปี 70 ปั้นคนตรงตลาด ดัน AI-โซลาร์-แพล
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.045, 0.99, 0.165], 'main_face_x': [0.472, 0.514], 'head_cut': False, 'collage': False, 'people_x': [0.45, 0.53], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) หนาว รับปีใหม่ 2-5 ม.ค.อุณหภูมิลดลงอีก 1-2 เซลเซีย
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.17, 0.07], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) หนาว รับปีใหม่ 2-5 ม.ค.อุณหภูมิลดลงอีก 1-2 เซลเซีย
-  ฝากระบบ X หาภาพแทน: หนาว รับปีใหม่ 2-5 ม.ค.อุณหภูมิลดลงอีก 1-2 เซลเซียส ระวังสุข
-  ฝากระบบ X หาภาพแทน: 'กองทัพไทย' กางหลักฐาน 117 ปี แจงปมรอบหัก 239 เมตร หลักเขต 5
-  ฝากระบบ X หาภาพแทน: นักลงทุนจับตาปี 2027 ‘สงคราม-การโจมตีทางไซเบอร์ - AI’ ส่อกระ
-  [!] อ่านหน้าข่าวไม่ได้ (HTTPSConnectionPool(host='www.thaipost.net', port=443): Read timed out. (read ti)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [[835, 33, 977, 98]], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) สภาพอากาศวันนี้ กรมอุตุฯ เตรียมรับมือ ลมหนาวระลอกใ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สภาพอากาศวันนี้ กรมอุตุฯ เตรียมรับมือ ลมหนาวระลอกใ
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Express (403 Client Error: Forbidden for url: https://www.express.co.uk/posts/rss/78/football)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
   AI score cache: 57/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 41)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
   Group same event: Oficial: JJ Gabriel, al Real Madrid + 2 alternate sources
   Group same event: Real Madrid agree to sign Gabriel, 16, on three-year deal + 1 alternate sources
   Group same event: Wonderkid JJ Gabriel completes controversial move to Real Ma + 1 alternate sources
   Group same event: Rodrygo: "Me veo motivado para volver a ser el jugador que c + 1 alternate sources
-  Ranked 34 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Man Utd make contact to sign Real Madrid’s Antonio Rudiger → 🚨 แมนยูไม่ได้ถามแค่มิลิเตา! รายงานล่าสุดเผยสอบถามร
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid must stay cautious with Thibaut Courtois after f → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
-  คัดข่าวซ้ำออกก่อนเขียน 22 ข่าว
+  Ranked 37 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): มูรินโญปรับทัพ! เตรียมขยับ เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ สว → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  ตัดก่อนเขียน (ซ้ำ): Jose Mourinho Has New Trent Alexander-Arnold Plan at Real Ma → 🔥 เทรนต์ อเล็กซานเดอร์-อาร์โนลด์ ไม่ขอพักผ่อนช่วงว
+  คัดข่าวซ้ำออกก่อนเขียน 24 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: Mourinho opens door to summer exit for Real Madrid star
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rodrygo sends a passionate message ahead of his Real Madrid 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rodrygo entusiasma al madridismo con su último mensaje
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rodrygo: "Me veo motivado para volver a ser el jugador que c
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mourinho rechaza a Joe Gomez: el Real Madrid descarta fichar
+  ฝากระบบ X หาภาพแทน: Real Madrid players see Jude Bellingham as the leader they b
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid's battle with Bayern Munich for Michael Olise ha
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 19 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=11
+  ฝากระบบ X หาภาพแทน: Una hora con Bellingham: así se ejerce de líder y se gana a 
+  ฝากระบบ X หาภาพแทน: Carreras’ Real Madrid future in doubt as Cucurella secures M
+ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 6/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 11
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 24/60 unchanged items
+  Group same event: เริ่มวันนี้ เปิดระบบ แจ้งส่งออกกัญชาออนไลน์ เปิดโทษใครลักลอบ + 1 alternate sources
+  Ranked 25 distinct eligible events from 60 candidates
+  คัดข่าวซ้ำออกก่อนเขียน 1 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ฝากระบบ X หาภาพแทน: ฝุ่น PM2.5 พุ่งรับปีใหม่! กทม. เกินมาตรฐานทุกพื้นที่ เขตยานน
+  ฝากระบบ X หาภาพแทน: ฝุ่น PM 2.5 กทม. เช้าวันปีใหม่ พุ่งเกินค่าทุกพื้นที่ เผย 12 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.02, 0.98, 0.1], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) PM2.5 กรุงเทพฯอ่วมรับปีใหม่ ค่าฝุ่นพุ่งทั้งเมือง เ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.045, 0.043, 0.183, 0.076], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) PM2.5 กรุงเทพฯอ่วมรับปีใหม่ ค่าฝุ่นพุ่งทั้งเมือง เ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 5 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.046, 0.039, 0.16, 0.081], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) PM2.5 กรุงเทพฯอ่วมรับปีใหม่ ค่าฝุ่นพุ่งทั้งเมือง เ
+  ฝากระบบ X หาภาพแทน: PM2.5 กรุงเทพฯอ่วมรับปีใหม่ ค่าฝุ่นพุ่งทั้งเมือง เปิดรายชื่อ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.19, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) คนกรุงอ่วม! รับปีแพะ ฝุ่น PM 2.5 มีแนวโน้มเพิ่มขึ้
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.89, 0.01, 0.99, 0.07], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) คนกรุงอ่วม! รับปีแพะ ฝุ่น PM 2.5 มีแนวโน้มเพิ่มขึ้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) คนกรุงอ่วม! รับปีแพะ ฝุ่น PM 2.5 มีแนวโน้มเพิ่มขึ้
+  ฝากระบบ X หาภาพแทน: คนกรุงอ่วม! รับปีแพะ ฝุ่น PM 2.5 มีแนวโน้มเพิ่มขึ้น เกินค่าม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.801, 0.046, 0.985, 0.143], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ฝุ่น PM2.5 รับปีใหม่หนองคาย สมุทรปราการ สีม่วง อัน
+  ฝากระบบ X หาภาพแทน: ฝุ่น PM2.5 รับปีใหม่หนองคาย สมุทรปราการ สีม่วง อันตรายต่อการ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.69, 0.985, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่น กทม.รับปีใหม่เกินมาตรฐานทุกพื้นที่ แดง 8 จ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.04, 0.03, 0.16, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': True, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ค่าฝุ่น กทม.รับปีใหม่เกินมาตรฐานทุกพื้นที่ แดง 8 จ
+  ฝากระบบ X หาภาพแทน: ค่าฝุ่น กทม.รับปีใหม่เกินมาตรฐานทุกพื้นที่ แดง 8 จุดยานนาวาพ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.054, 0.963, 0.147], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เริ่มวันนี้! เปิดระบบแจ้งส่งออกกัญชาออนไลน์ รัฐบาล
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.864, 0.033, 0.957, 0.973], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) เริ่มวันนี้! เปิดระบบแจ้งส่งออกกัญชาออนไลน์ รัฐบาล
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ใช้ภาพจากข่าวเดียวกันของ ข่าวสด
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] มติชน: เริ่มวันนี้! เปิดระบบแจ้งส่งออกกัญชาออนไลน์ รัฐบาล เตือนลักลอบส่งออก จำคุก 10 ปี ปรับ ก.ก.ละ 30,000 บาท
+  ✓ ลงสตอรี่แล้ว id=1745221350646077
+  ✓ โพสต์แล้ว id=533904023765526_1040287139149724
+Gemini waiting: 44 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=22, gemini-flash-latest network=1

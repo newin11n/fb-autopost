@@ -1,112 +1,112 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~30 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 42/60 unchanged items
+  Group same event: "I don't know much about him": Jose Mourinho speaks publicly + 1 alternate sources
+  Ranked 26 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): El Madrid estudia una alternativa para Endrick con sello de  → หากเอ็นดริกพักยาว มาดริดอาจใช้กฎลาลีกาลงทะเบียนตัว
+  ตัดก่อนเขียน (ซ้ำ): Courtois working to recover in time for the Spanish Supercup → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
+  ตัดก่อนเขียน (ซ้ำ): Arsenal tipped to sign Vinicius Junior from Real Madrid on s → 🔍 บทวิเคราะห์ Windista | วินิซิอุส จากคนที่ทีมขาดไ
+  ตัดก่อนเขียน (ซ้ำ): Courtois, la prioridad del Madrid de cara a la Supercopa de  → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
+  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: Mourinho: "Lo de la 'mano negra' no me gustó"
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mourinho: "No me gustó mi expresión de la mano negra, fueron
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mourinho explains JJ Gabriel's path at Real Madrid
+  ฝากระบบ X หาภาพแทน: "I don't know much about him": Jose Mourinho speaks publicly
+  ฝากระบบ X หาภาพแทน: Mourinho drops “black hand” for “decisive refereeing errors”
+  ฝากระบบ X หาภาพแทน: Mourinho: “This squad is enough for me, I’m not going to ask
+  ฝากระบบ X หาภาพแทน: Mourinho: Real Madrid player is 'devastated' and this is our
+  ฝากระบบ X หาภาพแทน: Mourinho: "Every match we lost was down to referee or VAR er
+  ฝากระบบ X หาภาพแทน: Mourinho talks Endrick, Trent, Rodrygo, JJ Gabriel, Cestero,
+  ฝากระบบ X หาภาพแทน: 'What matters is their potential and their behavior on the p
+  ฝากระบบ X หาภาพแทน: Mourinho: 'Winning this match would give us a good feeling t
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: SPORTS: ยังไม่เคยลงเกมทางการให้ทีมชุดใหญ่ ทำไม "เรอัล มาดริด
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El regreso de Rodrygo coincide con un cambio de planes en el
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rodrygo vuelve a un Madrid que ya no es el suyo
+ข่าวใหม่ 19 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 52/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~48 โพสต์ → รอบนี้โพสต์ 0
+บนเพจวันนี้มีแล้ว 53/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~53 โพสต์ → รอบนี้โพสต์ 0
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 16/60 unchanged items
+  AI score cache: 20/60 unchanged items
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  Group same event: สีหศักดิ์ ยันคนไทยปลอดภัย หลังสหรัฐฯ-อิสราเอลโจมตีอิหร่าน + 1 alternate sources
+  Group same event: จุลพันธ์ เตือนแรงงานไทยในอิสราเอลเตรียมพร้อมฉุกเฉินขั้นสูงสุ + 1 alternate sources
   Group same event: ศาลอาญาไม่ให้ประกัน “พลอยลดา” คดีเว็บพนัน-ฟอกเงิน ส่งเข้าเรื + 1 alternate sources
-  Ranked 19 distinct eligible events from 60 candidates
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ตัดก่อนเขียน (ซ้ำ): สีหศักดิ์ ยันคนไทยปลอดภัย หลังสหรัฐฯ-อิสราเอลโจมตีอิหร่าน → ⚠️ สีหศักดิ์ห่วงสถานการณ์ตะวันออกกลางยืดเยื้อ เผยน
-  ตัดก่อนเขียน (ซ้ำ): สีหศักดิ์ เผยคนไทยยังปลอดภัย หลัง สหรัฐฯ-อิสราเอล เปิดฉากโจม → ⚠️ สีหศักดิ์ห่วงสถานการณ์ตะวันออกกลางยืดเยื้อ เผยน
-  ตัดก่อนเขียน (ซ้ำ): ศาลอาญาไม่ให้ประกัน “พลอยลดา” คดีเว็บพนัน-ฟอกเงิน ส่งเข้าเรื → 🚨 ตำรวจ บก.สอท.1 คุมตัว น.ส.พลอยลดา อายุ 34 ปี หญิ
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
+  Ranked 28 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): ส.ส.บุรีรัมย์ ไล่ ‘ไอซ์’ ลุ้นคดี112 ปมแฉเกณฑ์เด็กเชียร์วิ่ง  → รักชนกจี้แจง เด็กเชียร์มาราธอนข้ามคืน
+  ตัดก่อนเขียน (ซ้ำ): สีหศักดิ์ ยันคนไทยปลอดภัย หลังสหรัฐฯ-อิสราเอลโจมตีอิหร่านรอบ → ⚠️ สีหศักดิ์ห่วงสถานการณ์ตะวันออกกลางยืดเยื้อ เผยน
+  ตัดก่อนเขียน (ซ้ำ): กต. ตั้งวอร์รูมเกาะติดสหรัฐโจมตีอิหร่านรอบใหม่ ย้ำจุดยืนไทยไ → ⚠️ สีหศักดิ์ห่วงสถานการณ์ตะวันออกกลางยืดเยื้อ เผยน
+  ตัดก่อนเขียน (ซ้ำ): โฆษกรัฐบาล โต้ปมวิจารณ์งบ MotoGP บอกความจริงแค่เสี้ยว แต่ทำค → 🚨 สิริโชค โสภา เปิดข้อมูล MotoGP ปั่นตัวเลขผู้ชมทะ
+  ตัดก่อนเขียน (ซ้ำ): ศาลไม่ให้ประกัน ‘เมียจิมมี่’ เงินผ่านบัญชี 90 ล้านจากเว็บพนั → 🚨 ตำรวจ บก.สอท.1 คุมตัว น.ส.พลอยลดา อายุ 34 ปี หญิ
+  ตัดก่อนเขียน (ซ้ำ): "พลอยลดา" เมียจิมมี่วืดประกัน พบมีเงิน 90 ล้านผ่านบัญชี โยงเ → 🚨 ตำรวจ บก.สอท.1 คุมตัว น.ส.พลอยลดา อายุ 34 ปี หญิ
+  ตัดก่อนเขียน (ซ้ำ): ศาลไม่ให้ประกัน "พลอยลดา" ภรรยาจิมมี่ หวั่นหลบหนี ส่งตัวเข้า → 🚨 ตำรวจ บก.สอท.1 คุมตัว น.ส.พลอยลดา อายุ 34 ปี หญิ
+  ตัดก่อนเขียน (ซ้ำ): วืดประกัน! ศาลอาญายกคำร้องขอประกันตัว "พลอยลดา" ภรรยา "จิมมี → 🚨 ตำรวจ บก.สอท.1 คุมตัว น.ส.พลอยลดา อายุ 34 ปี หญิ
+  ตัดก่อนเขียน (ซ้ำ): ‘โฆษกรัฐบาล’ โต้วิจารณ์งบ ‘โมโตจีพี บุรีรัมย์’ ซัดความจริงแค → 🚨 สิริโชค โสภา เปิดข้อมูล MotoGP ปั่นตัวเลขผู้ชมทะ
+  ตัดก่อนเขียน (ซ้ำ): ศาลอาญายกคำร้องขอประกันตัว “พลอยลดา” เหตุกลัวหลบหนี เข้าเรือ → 🚨 ตำรวจ บก.สอท.1 คุมตัว น.ส.พลอยลดา อายุ 34 ปี หญิ
+  ตัดก่อนเขียน (ซ้ำ): โฆษกรบ. ป้อง โมโตจีพี บุรีรัมย์ ชี้เก็บตั๋วคืนกกท. สนามก็ให้ → 🚨 สิริโชค โสภา เปิดข้อมูล MotoGP ปั่นตัวเลขผู้ชมทะ
+  คัดข่าวซ้ำออกก่อนเขียน 13 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: สส.สีน้ำเงิน ฟาดแรง ‘ไอซ์’เห็นข่าวบุรีรัมย์ก็โดดงับแล้ว เอาต
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.046, 0.99, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) รุมค้านแก้ พ.ร.บ.บัตรทอง ชงร่วมจ่ายฉบับสว ยอดพุ่ง 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.016, 0.985, 0.104], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) รุมค้านแก้ พ.ร.บ.บัตรทอง ชงร่วมจ่ายฉบับสว ยอดพุ่ง 
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 6 ข่าว
-  ฝากระบบ X หาภาพแทน: รุมค้านแก้ พ.ร.บ.บัตรทอง ชงร่วมจ่ายฉบับสว ยอดพุ่ง 63.35% สภา
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.026, 0.083, 0.156, 0.138], 'main_face_x': [0.354, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.339, 'bottom_clear': True, 'score': 8}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอลเตรียมพร้อมฉุกเฉิ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.041, 0.99, 0.106], 'main_face_x': [0.413, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.264, 0.739], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 8}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอล รับสถานการณ์ฉุกเ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.044, 0.993, 0.984], 'main_face_x': [0.414, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.264, 0.739], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 9}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอลเตรียมพร้อมฉุกเฉิ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.044, 0.993, 0.984], 'main_face_x': [0.414, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.264, 0.739], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 9}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอลเตรียมพร้อมฉุกเฉิ
+  ฝากระบบ X หาภาพแทน: จุลพันธ์ เตือนแรงงานไทยในอิสราเอลเตรียมพร้อมฉุกเฉินขั้นสูงสุ
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.88, 0.35, 0.98], 'main_face_x': [0.07, 0.19], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.92], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 7}) สหรัฐฯ – อิสราเอลเปิดฉากโจมตีอิหร่านรอบใหม่ เรารู้
+  ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.83, 0.98], 'face_bottom': 0.95, 'bottom_clear': False, 'score': 4}) สถานทูตฯ เตือนคนไทยในอิสราเอล-ตอ.กลาง เฝ้าระวังสูง
   ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) สถานทูตฯ เตือนคนไทยในอิสราเอล-ตอ.กลาง เฝ้าระวังสูง
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.91, 0.09, 0.97, 0.96], 'main_face_x': [0.39, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.14, 0.85], 'face_bottom': 0.33, 'bottom_clear': True, 'score': 8}) สถานทูตฯ เตือนคนไทยในอิสราเอล-ตอ.กลาง เฝ้าระวังสูง
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.963, 0.97], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ตลาดจับตา สหรัฐโจมตีอิหร่านระลอกใหม่ สร้างกดดันราค
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.05, 0.95], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.99], 'face_bottom': 0.53, 'bottom_clear': False, 'score': 6}) ส.ส.บุรีรัมย์ ไล่ ‘ไอซ์’ ลุ้นคดี112 ปมแฉเกณฑ์เด็กเ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.88, 0.05, 0.98, 0.11], 'main_face_x': [0.66, 0.82], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.96], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) ส.ส.บุรีรัมย์ ไล่ ‘ไอซ์’ ลุ้นคดี112 ปมแฉเกณฑ์เด็กเ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.887, 0.024, 0.978, 0.071], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': False, 'score': 4}) ส.ส.บุรีรัมย์ ไล่ ‘ไอซ์’ ลุ้นคดี112 ปมแฉเกณฑ์เด็กเ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.88, 0.05, 0.98, 0.11], 'main_face_x': [0.66, 0.82], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.96], 'face_bottom': 0.54, 'bottom_clear': False, 'score': 6}) ส.ส.บุรีรัมย์ ไล่ ‘ไอซ์’ ลุ้นคดี112 ปมแฉเกณฑ์เด็กเ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.887, 0.024, 0.978, 0.071], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': False, 'score': 4}) ส.ส.บุรีรัมย์ ไล่ ‘ไอซ์’ ลุ้นคดี112 ปมแฉเกณฑ์เด็กเ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.08, 0.16, 0.14], 'main_face_x': [0.22, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.69], 'face_bottom': 1.0, 'bottom_clear': False, 'score': 6}) PM2.5 กทม. เช้านี้ภาพรวมเริ่มกระทบสุขภาพ เขตปทุมวั
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.015, 0.985, 0.082], 'main_face_x': [0.51, 0.7], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.7], 'face_bottom': 0.916, 'bottom_clear': True, 'score': 8}) PM2.5 กทม. เช้านี้ภาพรวมเริ่มกระทบสุขภาพ เขตปทุมวั
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.22, 0.53], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.88, 'bottom_clear': True, 'score': 6}) กต. ตั้งวอร์รูมเกาะติดสหรัฐโจมตีอิหร่านรอบใหม่ ย้ำ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.038, 0.075, 0.957, 0.207], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': False, 'score': 3}) กต. ตั้งวอร์รูมเกาะติดสหรัฐโจมตีอิหร่านรอบใหม่ ย้ำ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.887, 0.051, 0.978, 0.106], 'main_face_x': [0.375, 0.589], 'head_cut': False, 'collage': False, 'people_x': [0.282, 0.84], 'face_bottom': 0.508, 'bottom_clear': True, 'score': 8}) กต. ตั้งวอร์รูมเกาะติดสหรัฐโจมตีอิหร่านรอบใหม่ ย้ำ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.038, 0.985, 0.098], 'main_face_x': [0.428, 0.551], 'head_cut': False, 'collage': False, 'people_x': [0.278, 0.686], 'face_bottom': 0.205, 'bottom_clear': True, 'score': 4}) กต. ตั้งวอร์รูมเกาะติดสหรัฐโจมตีอิหร่านรอบใหม่ ย้ำ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.852, 0.046, 0.963, 0.147], 'main_face_x': [0.395, 0.771], 'head_cut': False, 'collage': False, 'people_x': [0.395, 1.0], 'face_bottom': 0.655, 'bottom_clear': False, 'score': 6}) ทรัมป์ลั่น โอกาส 50-50 ผู้นำสูงสุดอิหร่าน-ผบ.กองกำ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.73, 0.97, 0.91], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.95], 'face_bottom': 0.72, 'bottom_clear': False, 'score': 6}) ศิริโชค เปิดข้อมูล ปั่นตัวเลขผู้ชมโมโตจีพี ทุ่มภาษ
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.73, 0.02, 0.83, 0.09], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.29, 0.72], 'face_bottom': 0.61, 'bottom_clear': True, 'score': 3}) ศิริโชค เปิดข้อมูล ปั่นตัวเลขผู้ชมโมโตจีพี ทุ่มภาษ
-  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์
+  ฝากระบบ X หาภาพแทน: สถานทูตฯ เตือนคนไทยในอิสราเอล-ตอ.กลาง เฝ้าระวังสูงสุด รับมือ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.865, 0.046, 0.99, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) รุมค้านแก้ พ.ร.บ.บัตรทอง ชงร่วมจ่ายฉบับสว ยอดพุ่ง 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.038, 0.963, 0.985], 'main_face_x': [0.609, 0.819], 'head_cut': False, 'collage': True, 'people_x': [0.519, 0.947], 'face_bottom': 0.354, 'bottom_clear': True, 'score': 6}) รุมค้านแก้ พ.ร.บ.บัตรทอง ชงร่วมจ่ายฉบับสว ยอดพุ่ง 
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [903, 58, 983, 175], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) สหรัฐระงับหนุนความปลอดภัยเรือผ่านฮอร์มุซ หลังเปิดฉ
+  ฝากระบบ X หาภาพแทน: สหรัฐระงับหนุนความปลอดภัยเรือผ่านฮอร์มุซ หลังเปิดฉากโจมตีอิห
+  ฝากระบบ X หาภาพแทน: เดือดรับศักราชใหม่! ซัดระบบเลือก สว. บกพร่องหนักจนโจรเข้ามาโ
+  ฝากระบบ X หาภาพแทน: เคลียร์ข้อสงสัย #คดีรัฐธรรมนูญคดีแบบใดต้อง "หยุดปฏิบัติหน้าท
+  ฝากระบบ X หาภาพแทน: หนี้ครัวเรือนไทยลดต่อเนื่อง ต่ำสุดรอบ 7 ปี แต่คนไทยยังแบกหนี
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ตอบโต้! อิหร่าน ยิงขีปนาวุธ-โดรน ถล่มชาติอาหรับ ซั
+  ใช้ภาพอื่นในข่าว (ภาพที่ 4) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.038, 0.985, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ตลาดจับตา สหรัฐโจมตีอิหร่านระลอกใหม่ สร้างแรงกดดัน
+  ฝากระบบ X หาภาพแทน: ตลาดจับตา สหรัฐโจมตีอิหร่านระลอกใหม่ สร้างแรงกดดันราคาน้ำมัน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [824, 35, 984, 96], 'main_face_x': [298, 394], 'head_cut': False, 'collage': False, 'people_x': [113, 444], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 7}) เปิดใจ ลูกจ้างพิพัฒน์กิจเท็กซ์ไทล์ ตกงานรับปีใหม่ 
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 10 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 15 ข่าว | วันนี้โพสต์แล้ว 11 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] มติชน: ตลาดจับตา สหรัฐโจมตีอิหร่านระลอกใหม่ สร้างกดดันราคาน้ำมันพุ่ง WTI ดีดเกือบ 8%
-  ถอดชื่อไทยใหม่ 2 ชื่อ
+[1] BBC ไทย: สหรัฐฯ – อิสราเอลเปิดฉากโจมตีอิหร่านรอบใหม่ เรารู้อะไรบ้าง ?
 Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
   ข้าม: editorial recovery gate (duplicate)
 
-[2] มติชน: ศิริโชค เปิดข้อมูล ปั่นตัวเลขผู้ชมโมโตจีพี ทุ่มภาษี 4 พันล้าน ให้คนได้หน้า แต่ปชช.แบกภาระ
+[2] มติชน: ตอบโต้! อิหร่าน ยิงขีปนาวุธ-โดรน ถล่มชาติอาหรับ ซัดมะกัน-ยิวจุดไฟรบ ที่จะลุกลามไร้พรมแดน
 Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
 Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
-[!] AI ผิดพลาด (Gemini gemini-flash-latest เชื่อมต่อไม่ได้: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeo)
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ถอดชื่อไทยใหม่ 2 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=2043174946640305
-  ✓ โพสต์แล้ว id=533904023765526_1041683045676800
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ข้าม: editorial recovery gate (duplicate)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 8/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~29 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 41/60 unchanged items
-  Ranked 25 distinct eligible events from 60 candidates
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ตัดก่อนเขียน (ซ้ำ): El mensaje de Mourinho a Lunin tras la lesión de Courtois: c → สื่อเผย โชเซ่ มูรินโญ่ ส่งกำลังใจให้ อันดรีย์ ลูนิ
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-  ฝากระบบ X หาภาพแทน: 'I will not ask the club anything': Mourinho rules out Janua
-  ฝากระบบ X หาภาพแทน: ‘I see a big gap’: Casillas gives honest verdict on Real Mad
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Arsenal tipped to sign Vinicius Junior from Real Madrid on s
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Lunin, enero y un dilema 'resuelto'
-  ฝากระบบ X หาภาพแทน: Real Madrid hit by fresh injury setbacks: Trent, Courtois an
-  ฝากระบบ X หาภาพแทน: Real Madrid goalkeeper Courtois sets comeback date after tra
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Courtois, la prioridad del Madrid de cara a la Supercopa de 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Mourinho despeja un problemón
-  ฝากระบบ X หาภาพแทน: JJ Gabriel’s Real Madrid move branded an ‘absolute f****** d
-  ฝากระบบ X หาภาพแทน: Uncovered Backstage: How Real Madrid I convinced Mourinho of
-  ฝากระบบ X หาภาพแทน: Will Thibaut Courtois return in time for the Spanish Super C
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Romano desvela los planes del Madrid para el mercado de fich
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: LaLiga: Mourinho asked to play Real Madrid star
-  ฝากระบบ X หาภาพแทน: Thiago Pitarch hints at interesting Jude Bellingham's upgrad
-  ฝากระบบ X หาภาพแทน: Injury nightmare unsettles Real Madrid: fresh blow for Mouri
-ข่าวใหม่ 21 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 211 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=12, gemini-3.5-flash-lite 503=6, gemini-flash-latest 200=6, gemini-flash-latest 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=9, gemini-flash-lite-latest 503=4
+[3] มติชน: เปิดใจ ลูกจ้างพิพัฒน์กิจเท็กซ์ไทล์ ตกงานรับปีใหม่ ในวัย 49 ชีวิตยังไร้ทิศทาง เผยหางานใหม่ยาก
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=958384230598695
+  ✓ โพสต์แล้ว id=533904023765526_1041722555672849
+Gemini waiting: 95 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=21, gemini-3.5-flash-lite 503=3, gemini-flash-latest 503=2, gemini-flash-latest network=1, gemini-flash-lite-latest 200=9, gemini-flash-lite-latest 503=2

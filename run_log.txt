@@ -1,128 +1,97 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 3/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~20 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 55/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+  Group same event: Mourinho Plans to Move Alexander-Arnold Into Real Madrid Mid + 1 alternate sources
+  Ranked 34 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): El Real Madrid estudia rescindir el contrato de Ferland Mend → สื่อเผย มาดริดอาจคุยยุติสัญญาแฟร์ล็อง เมนดี้ก่อนกำ
+  คัดข่าวซ้ำออกก่อนเขียน 6 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: “He’s a different player”: Real Madrid’s recruitment pitch t
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Behind the scenes revealed: How Real Madrid convinced Mourin
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 26/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~22 โพสต์ → รอบนี้โพสต์ 0
+บนเพจวันนี้มีแล้ว 32/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~26 โพสต์ → รอบนี้โพสต์ 0
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
   AI score cache: 16/60 unchanged items
-  Group same event: สหรัฐฯ – อิสราเอลเปิดฉากโจมตีเต็มรูปแบบต่ออิหร่านรอบใหม่ เรา + 1 alternate sources
-  Group same event: โฆษก ปชป. แนะ ทร. พิสูจน์เรือฟริเกตลำแรกให้โปร่งใสก่อนอยากได + 1 alternate sources
-  Ranked 38 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): สหรัฐฯ – อิสราเอลเปิดฉากโจมตีเต็มรูปแบบต่ออิหร่านรอบใหม่ เรา → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
-  ตัดก่อนเขียน (ซ้ำ): ที่ปรึกษาผู้นำสูงสุดอิหร่าน พร้อมลูกเมีย ถูกปลิดชีพแล้ว หลัง → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
-  ตัดก่อนเขียน (ซ้ำ): สหรัฐฯ-อิสราเอล เปิดฉากโจมตีอิหร่านครั้งใหญ่รับปีใหม่ เปิด 3 → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
-  ตัดก่อนเขียน (ซ้ำ): สหรัฐฯ-อิสราเอล เปิดฉากโจมตีอิหร่าน ทรัมป์ขู่ทำลายเศรษฐกิจหา → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
-  ตัดก่อนเขียน (ซ้ำ): อิหร่านยัน “ซาอีด จาลิลี” แกนนำอาวุโส เสียชีวิตจากการโจมตีขอ → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
-  ตัดก่อนเขียน (ซ้ำ): โฆษก ปชป. แนะ ทร. พิสูจน์เรือฟริเกตลำแรกให้โปร่งใสก่อนอยากได → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
-  ตัดก่อนเขียน (ซ้ำ): ปชป. จี้ทัพเรือพิสูจน์เรือฟริเกต 1.7 หมื่นล้านให้โปร่งใส ก่อ → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
-  ตัดก่อนเขียน (ซ้ำ): ฝากขัง พลอยลดา เมียจิมมี่ เผย เริ่มพบเบาะแสเส้นทางหนีฝ่ายชาย → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
-  ตัดก่อนเขียน (ซ้ำ): ตร.คุมพลอยลดา ฝากขัง ปฏิเสธทุกข้อกล่าวหา ตร.เจอเส้นทางจิมมี่ → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
+  Group same event: โดนแล้ว! หนุ่มสร้างคลิป AI ด่านตรวจเมาปลอม ยอดชมทะลุ 1.1 ล้า + 1 alternate sources
+  Ranked 41 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): สหรัฐฯ-อิสราเอลเปิดฉากโจมตีอิหร่านรอบใหม่ หลังมีสัญญาณตั้งแต → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
+  ตัดก่อนเขียน (ซ้ำ): สหรัฐ-อิสราเอล ถล่มอิหร่านระลอกใหญ่ พุ่งเป้าโจมตีผู้นำระดับส → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
+  ตัดก่อนเขียน (ซ้ำ): สหรัฐ-อิสราเอลเปิดฉากโจมตีอิหร่านระลอกใหม่ มุ่งสังหารผู้นำ → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
+  ตัดก่อนเขียน (ซ้ำ): สหรัฐฯ - อิสราเอลผนึกกำลังเปิดฉากโจมตีถล่มอิหร่านครั้งใหญ่ระ → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
+  ตัดก่อนเขียน (ซ้ำ): คุมตัว "พลอยลดา" ฝากขัง 3 ข้อหา ตร.พบเบาะแสเส้นทาง "จิมมี่"  → 🚨 ตำรวจ บก.สอท.1 คุมตัว น.ส.พลอยลดา อายุ 34 ปี หญิ
+  ตัดก่อนเขียน (ซ้ำ): ศิริโชค เปิดข้อมูล ปั่นตัวเลขผู้ชมโมโตจีพี ทุ่มภาษี 4 พันล้า → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
+  ตัดก่อนเขียน (ซ้ำ): โฆษกปชป. ถาม ผบ.ทร. อยากได้เรือฟริเกตเพิ่ม4ลำ จี้พิสูจน์ลำแร → คปภ. คุมเข้มขายประกัน เช็กบัญชีก่อนจ่ายเบี้ย
+  ตัดก่อนเขียน (ซ้ำ): ชลณัฏฐ์ ซัด MotoGP รายได้ลด จี้สอบความคุ้มค่า งบ 4 พันล้าน ร → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
   คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: รัฐบาลเดินหน้าแก้สารหนู ใช้ระบบตามรอยแร่ข้ามแดน คาดเห็นผล 6-
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.33, 0.05, 0.16, 0.13], 'main_face_x': [0.38, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.99], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 8}) ‘ยศชนัน’ หารือธนาคารโลก พัฒนาระบบตรวจสอบย้อนกลับแร
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.59], 'head_cut': False, 'collage': False, 'people_x': [0.27, 0.76], 'face_bottom': 0.44, 'bottom_clear': True, 'score': 8}) ‘ยศชนัน’ หารือธนาคารโลก พัฒนาระบบตรวจสอบย้อนกลับแร
-  ฝากระบบ X หาภาพแทน: ‘ยศชนัน’ หารือธนาคารโลก พัฒนาระบบตรวจสอบย้อนกลับแร่สืบต้นตอส
-  ฝากระบบ X หาภาพแทน: TEI เผยผลสำรวจปี 2569 น้ำท่วม-สารพิษ-PM2.5 ขึ้นแท่น 3 วิกฤติ
+  ฝากระบบ X หาภาพแทน: 'รัฐบาล'ผนึก'ธนาคารโลก'ไล่บี้ต้นตอสารพิษเหมืองข้ามแดน คาดเห็
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.034, 0.063, 0.158, 0.127], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.417, 0.598], 'face_bottom': 0.283, 'bottom_clear': True, 'score': 7}) กต. เปิดศูนย์ฉุกเฉินออนไลน์ หลังสหรัฐฯ-อิสราเอลโจม
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 8 ข่าว
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.47, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.39, 0.65], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 9}) กต. เปิดศูนย์ฉุกเฉินออนไลน์ หลังสหรัฐฯ-อิสราเอลโจม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.803, 0.044, 0.985, 0.116], 'main_face_x': [0.33, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.84], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 8}) กต. เปิดศูนย์ฉุกเฉินออนไลน์ หลังสหรัฐฯ-อิสราเอลโจม
+  ฝากระบบ X หาภาพแทน: กต. เปิดศูนย์ฉุกเฉินออนไลน์ หลังสหรัฐฯ-อิสราเอลโจมตีอิหร่าน 
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.835, 0.62, 0.985, 0.96], 'main_face_x': [0.33, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.83], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 8}) อิหร่านยิงขีปนาวุธโต้สหรัฐฯ-อิสราเอล ปิดน่านฟ้าแล้
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.47, 0.55], 'head_cut': False, 'collage': False, 'people_x': [0.39, 0.65], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 9}) อิหร่านยิงขีปนาวุธโต้สหรัฐฯ-อิสราเอล ปิดน่านฟ้าแล้
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.038, 0.068, 0.155, 0.133], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) อิหร่านยิงขีปนาวุธโต้สหรัฐฯ-อิสราเอล ปิดน่านฟ้าแล้
   ฝากระบบ X หาภาพแทน: อิหร่านยิงขีปนาวุธโต้สหรัฐฯ-อิสราเอล ปิดน่านฟ้าแล้ว กต.เปิดศ
-  ฝากระบบ X หาภาพแทน: ฝุ่น PM 2.5 กทม. เช้านี้ เกินมาตรฐาน 50 เขต ปทุมวัน หนักสุดแ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.916, 0.69, 0.992, 0.994], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) ค่าฝุ่น กทม.ยังจมฝุ่นค่าPM2.5 สูงเกินมาตรฐาน 70 พื
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 9}) ค่าฝุ่น กทม.ยังจมฝุ่นค่าPM2.5 สูงเกินมาตรฐาน 70 พื
-  ฝากระบบ X หาภาพแทน: ค่าฝุ่น กทม.ยังจมฝุ่นค่าPM2.5 สูงเกินมาตรฐาน 70 พื้นที่ คุณภ
-  ฝากระบบ X หาภาพแทน: ฝุ่น PM 2.5 พุ่ง กทม.เกินมาตรฐานทุกพื้นที่ | ทันข่าวสุดสัปดา
+  ฝากระบบ X หาภาพแทน: กต. เปิดศูนย์ฉุกเฉินออนไลน์ เตือนคนไทยในอิหร่าน-อิสราเอล เฝ้
+  ฝากระบบ X หาภาพแทน: กต.เปิดศูนย์ฉุกเฉินดูแลคนไทย-รับมือตะวันออกกลางเดือด ยกระดับ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.33, 0.05, 0.16, 0.13], 'main_face_x': [0.38, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.99], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 8}) ‘ยศชนัน’ หารือธนาคารโลก พัฒนาระบบตรวจสอบย้อนกลับแร
+  ฝากระบบ X หาภาพแทน: ‘ยศชนัน’ หารือธนาคารโลก พัฒนาระบบตรวจสอบย้อนกลับแร่สืบต้นตอส
+  [!] อ่านหน้าข่าวไม่ได้ (Exceeded 30 redirects.)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.038, 0.985, 0.133], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ทัพมะกัน หย่อนระเบิด MOAB มารดาแห่งระเบิดทั้งปวง โ
+  ฝากระบบ X หาภาพแทน: ทัพมะกัน หย่อนระเบิด MOAB มารดาแห่งระเบิดทั้งปวง โจมตีอิหร่า
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.14], 'main_face_x': [0.38, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.67], 'face_bottom': 0.63, 'bottom_clear': False, 'score': 6}) พร้อมพงศ์ ยกพระปกเกล้าโพล สะท้อนปัญหาปากท้อง จี้ อ
+  ฝากระบบ X หาภาพแทน: พร้อมพงศ์ ยกพระปกเกล้าโพล สะท้อนปัญหาปากท้อง จี้ อนุทิน เร่ง
+  ฝากระบบ X หาภาพแทน: 'พร้อมพงศ์'ยก พระปกเกล้าโพล สะท้อน คนไทย ยังเผชิญภาวะ ค่าครอ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.038, 0.05, 0.169, 0.128], 'main_face_x': [0.312, 0.476], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.73], 'face_bottom': 0.448, 'bottom_clear': True, 'score': 9}) โฆษก ปชป. ตั้งคำถาม ผบ.ทร. กรณีเล็งซื้อเรือฟริเกตเ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.044, 0.938, 0.115], 'main_face_x': [0.222, 0.465], 'head_cut': False, 'collage': True, 'people_x': [0.078, 0.748], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 7}) โฆษก ปชป. ตั้งคำถาม ผบ.ทร. กรณีเล็งซื้อเรือฟริเกตเ
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.044, 0.938, 0.115], 'main_face_x': [0.222, 0.465], 'head_cut': False, 'collage': True, 'people_x': [0.078, 0.748], 'face_bottom': 0.54, 'bottom_clear': True, 'score': 7}) โฆษก ปชป. ตั้งคำถาม ผบ.ทร. กรณีเล็งซื้อเรือฟริเกตเ
+  ฝากระบบ X หาภาพแทน: โฆษก ปชป. ตั้งคำถาม ผบ.ทร. กรณีเล็งซื้อเรือฟริเกตเพิ่ม 4 ลำ 
+  ฝากระบบ X หาภาพแทน: โฆษก ปชป. แนะ ทร. พิสูจน์เรือฟริเกตลำแรกให้โปร่งใสก่อนอยากได
+  ฝากระบบ X หาภาพแทน: ปชป. จี้ ผบ.ทร. พิสูจน์เรือฟริเกตโปร่งใส ก่อนซื้อเพิ่ม 4 ลำ 
   ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.45, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.33, 0.85], 'face_bottom': 0.45, 'bottom_clear': True, 'score': 6}) สะดวกขึ้นรับปี 70 สรรพากรรวมบริการบริจาคออนไลน์-คื
   ฝากระบบ X หาภาพแทน: สะดวกขึ้นรับปี 70 สรรพากรรวมบริการบริจาคออนไลน์-คืนภาษีผ่านร
-  ฝากระบบ X หาภาพแทน: ฝุ่นพิษยังคลุมกรุง! PM2.5 สีส้ม 70 พื้นที่ “ปทุมวัน” จ่อแตะส
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.15], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นวันนี้ PM2.5 เปิดรายชื่อ 12 เขตกรุงเทพฯ ค่า
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.04, 0.04, 0.16, 0.08], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ค่าฝุ่นวันนี้ PM2.5 เปิดรายชื่อ 12 เขตกรุงเทพฯ ค่า
-  ฝากระบบ X หาภาพแทน: ค่าฝุ่นวันนี้ PM2.5 เปิดรายชื่อ 12 เขตกรุงเทพฯ ค่าฝุ่นพิษพุ่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.913, 0.041, 0.976, 0.972], 'main_face_x': [0.584, 0.685], 'head_cut': False, 'collage': False, 'people_x': [0.194, 0.785], 'face_bottom': 0.228, 'bottom_clear': True, 'score': 9}) อิสราเอลเตรียมรบยืดเยื้อกับอิหร่าน ลั่นต้องทำลายขี
-  ฝากระบบ X หาภาพแทน: อิสราเอลเตรียมรบยืดเยื้อกับอิหร่าน ลั่นต้องทำลายขีดความสามาร
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.057, 0.985, 0.165], 'main_face_x': [0.23, 0.41], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.98], 'face_bottom': 0.74, 'bottom_clear': False, 'score': 5}) คุมตัว ‘พลอยลดา’ ฝากขังศาลอาญา 3 ข้อหาหนัก สีหน้าเ
-  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.866, 0.49, 0.963, 1.0], 'main_face_x': [0.417, 0.505], 'head_cut': False, 'collage': False, 'people_x': [0.323, 0.598], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 7}) รองโฆษก ปชป.ท้า พิพัฒน์ ลองใช้ขนส่งสาธารณะ นั่งรถเ
+  ฝากระบบ X หาภาพแทน: รองโฆษก ปชป.ท้า พิพัฒน์ ลองใช้ขนส่งสาธารณะ นั่งรถเมล์-ต่อเรื
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 22 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 2 (สำรอง 0)
+ข่าวใหม่ 25 ข่าว | วันนี้โพสต์แล้ว 3 | รอบนี้จะโพสต์ 2 (สำรอง 0)
 
-[1] เดลินิวส์: ‘สุวัจน์’ห่วง ศก.ปี 70 ทรุดต่ำ หลังตัวช่วยการคลังไม่เหลือ ขอ ‘รัฐบาล’ กระตุ้นเศรษฐกิจ 8 เรื่อง มองถึงเวลาปรับ ‘ทีมเศรษฐกิจ’
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=30137887755816803
-  ✓ โพสต์แล้ว id=533904023765526_1041428419035596
+[1] ไทยโพสต์: รัฐบาลเดินหน้าสารพิษเหมืองข้ามแดน จับมือธนาคารโลกใช้เทคโนโลยีสืบต้นตอ ฟื้นฟูน้ำเหนือ
+  ข้าม: editorial recovery gate (duplicate)
 
-[2] เดลินิวส์: คุมตัว ‘พลอยลดา’ ฝากขังศาลอาญา 3 ข้อหาหนัก สีหน้าเรียบเฉย ไม่ตอบปมสัมพันธ์ ‘จิมมี่’
-  ถอดชื่อไทยใหม่ 3 ชื่อ
-  ตั้งเวลาโพสต์ 10:34
-  ✓ ลงสตอรี่แล้ว id=2360327464812575
-  ✓ โพสต์แล้ว id=1041429509035487
-
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~19 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Group same event: Mourinho Plans to Move Alexander-Arnold Into Real Madrid Mid + 1 alternate sources
-  Ranked 37 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): Vinicius se llevó a su preparador de vacaciones para recuper → ⚪️ วินิซิอุส ไม่ยอมพักแม้แต่ในช่วงวันหยุดคริสต์มาส
-  ตัดก่อนเขียน (ซ้ำ): Andriy Lunin has never been more important to Real Madrid → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
-  ตัดก่อนเขียน (ซ้ำ): El Real Madrid podría utilizar la lesión de Endrick para fic → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid react after being ‘offered’ Man Utd winger Amad  → มิลานเล็งอาหมัด ดิยัลโล หลังดีลเอ็นดริกชะงัก
-  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ฝากระบบ X หาภาพแทน: Lunin, enero y un dilema 'resuelto'
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El mensaje de Mourinho a Lunin tras la lesión de Courtois: c
-  ฝากระบบ X หาภาพแทน: Mourinho sends message of confidence to Real Madrid goalkeep
-  ฝากระบบ X หาภาพแทน: Mourinho Plans to Move Alexander-Arnold Into Real Madrid Mid
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Courtois marca en rojo la fecha de su vuelta: una cita clave
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid ya tiene claro dónde ve a JJ Gabriel: extremo
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Objetivo primordial de 2027 en el Real Madrid: Michael Olise
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: SCOUTING REPORT: JJ Gabriel—Real Madrid’s latest acquisition
-  ฝากระบบ X หาภาพแทน: Injury nightmare unsettles Real Madrid: fresh blow for Mouri
-  ฝากระบบ X หาภาพแทน: Real Madrid hit by fresh injury setbacks: Trent, Courtois an
-  ฝากระบบ X หาภาพแทน: Real Madrid star stuns Mourinho: 'I won't go back to sit on 
-  ฝากระบบ X หาภาพแทน: เปิดแผน เรอัล มาดริด ปั้น 'เจเจ กาเบรียล' หลังดึงตัวจาก แมนฯ
-  ฝากระบบ X หาภาพแทน: แข้งวัย 16 กับลิสต์เงื่อนไขสุดอื้อฉาว! เจาะลึกดีล 'เจเจ กาเบ
-  ฝากระบบ X หาภาพแทน: Mbappé tops Champions League scoring charts ahead of Harry K
-  ฝากระบบ X หาภาพแทน: Once coached by Mourinho: Real Madrid identify Endrick repla
-  ฝากระบบ X หาภาพแทน: Nico Paz: Fabrizio Romano Reveals Why He Rejected Real Madri
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Rüdiger ya puede negociar libremente su salida del Real Madr
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid convencido del regreso de Jacobo Ramón
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid estudia rescindir el contrato de Ferland Mend
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: La lesión de Endrick abre la puerta al regreso de Mastantuon
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: La lesión de Endrick aplaza un problema para el Real Madrid 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid estudia fichar a Vitinha: una cláusula de 90 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid entra en la carrera por Mac Allister, con el 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid pone a Luka Vušković en su lista de centrales
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: La maldición de la Nochevieja en el Real Madrid: Mbappé, el 
-  ฝากระบบ X หาภาพแทน: Real Madrid choose between Marcus Rashford and Liverpool for
-  ฝากระบบ X หาภาพแทน: วินิซิอุส จูเนียร์ ตัดสินใจแล้วอำลา เรอัล มาดริด หรือไม่หลัง
-  ฝากระบบ X หาภาพแทน: Man United forward and £17m defender could both benefit from
-  ฝากระบบ X หาภาพแทน: Thiago Pitarch hints at interesting Jude Bellingham's upgrad
-ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 40 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=20, gemini-3.5-flash-lite 503=1, gemini-flash-latest network=1, gemini-flash-lite-latest 200=8
+[2] ไทยโพสต์: อิหร่าน โวย! สหรัฐ-อิสราเอล โจมตีมีผู้เสียชีวิต 4 ราย 1 ในนั้นเป็นทารก
+  ข้าม: editorial recovery gate (duplicate)
+Gemini waiting: 41 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=22, gemini-flash-latest 200=2

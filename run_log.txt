@@ -1,106 +1,121 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 4/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~23 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 55/60 unchanged items
-[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
-  Ranked 35 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): El mensaje de Mourinho a Lunin tras la lesión de Courtois: c → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
-  ตัดก่อนเขียน (ซ้ำ): Mourinho sends message of confidence to Real Madrid goalkeep → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
-  ตัดก่อนเขียน (ซ้ำ): El Real Madrid estudia rescindir el contrato de Ferland Mend → สื่อเผย มาดริดอาจคุยยุติสัญญาแฟร์ล็อง เมนดี้ก่อนกำ
-  ตัดก่อนเขียน (ซ้ำ): Vinicius se llevó a su preparador de vacaciones para recuper → ⚪️ วินิซิอุส ไม่ยอมพักแม้แต่ในช่วงวันหยุดคริสต์มาส
-  ตัดก่อนเขียน (ซ้ำ): Real Madrid react after being ‘offered’ Man Utd winger Amad  → มิลานเล็งอาหมัด ดิยัลโล หลังดีลเอ็นดริกชะงัก
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
-  ฝากระบบ X หาภาพแทน: “He’s a different player”: Real Madrid’s recruitment pitch t
-  ฝากระบบ X หาภาพแทน: Behind the scenes revealed: How Real Madrid convinced Mourin
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 42/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 0
+บนเพจวันนี้มีแล้ว 44/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~40 โพสต์ → รอบนี้โพสต์ 0
   Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 13/60 unchanged items
-  Group same event: เจเศรษฐ์ สั่งจัด 6 จุดบริการชาร์จรถ EV ฉุกเฉิน บนถนนสายหลัก  + 1 alternate sources
-  Ranked 40 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): รุมค้านแก้ พ.ร.บ.บัตรทอง ชงร่วมจ่ายฉบับสว ยอดพุ่ง 63.35% สภา → แคลิฟอร์เนียเบรกนายจ้าง สอดส่องลูกจ้างถึงห้องน้ำ
-  ตัดก่อนเขียน (ซ้ำ): ‘ประชาชน’ รุมค้านแก้ ‘กม.บัตรทอง’ พุ่ง 63.35% สภาเปิดรับฟังต → แคลิฟอร์เนียเบรกนายจ้าง สอดส่องลูกจ้างถึงห้องน้ำ
-  ตัดก่อนเขียน (ซ้ำ): กต.เปิดศูนย์ฉุกเฉินออนไลน์ พร้อมช่วยคนไทยหลังสหรัฐ-อิสราเอลห → 🚨 ตำรวจ บก.สอท.1 คุมตัว น.ส.พลอยลดา อายุ 34 ปี หญิ
-  ตัดก่อนเขียน (ซ้ำ): กต. เปิดศูนย์ฉุกเฉินออนไลน์ หลังสหรัฐฯ-อิสราเอลโจมตีอิหร่าน  → 🚨 ตำรวจ บก.สอท.1 คุมตัว น.ส.พลอยลดา อายุ 34 ปี หญิ
-  ตัดก่อนเขียน (ซ้ำ): “ศิริโชค” แฉ MotoGP ปั่นยอดผู้ชมซ้ำ ดันมูลค่าเศรษฐกิจ 2.8 หม → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
-  ตัดก่อนเขียน (ซ้ำ): "ศิริโชค" แฉพิรุธ MotoGP นับจำนวนผู้ชมซ้ำ ปั่นมูลค่าเศรษฐกิจ → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
-  ตัดก่อนเขียน (ซ้ำ): สว.นพดล ชี้ทิศทางไทย-กัมพูชาปี 70 จับตาผลพิจารณากฎหมายทะเล ย → 🇹🇭 นพดล อินนา หัวหน้าทีมต่างประเทศ สว. ระบุว่า ปัญ
-  ตัดก่อนเขียน (ซ้ำ): “สว.นพดล” ชี้ชายแดนไทย–กัมพูชาปี 70 ต้องยึดกติกา UNCLOS กำหน → 🇹🇭 นพดล อินนา หัวหน้าทีมต่างประเทศ สว. ระบุว่า ปัญ
-  ตัดก่อนเขียน (ซ้ำ): ศิริโชค เปิดข้อมูล ปั่นตัวเลขผู้ชมโมโตจีพี ทุ่มภาษี 4 พันล้า → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
-  ตัดก่อนเขียน (ซ้ำ): โฆษก ปชป. ตั้งคำถาม ผบ.ทร. กรณีเล็งซื้อเรือฟริเกตเพิ่ม 4 ลำ  → สี่มกรา รัฐมีเอกสารแล้ว ห้ามขอซ้ำ
-  ตัดก่อนเขียน (ซ้ำ): ปชป. จี้ทัพเรือพิสูจน์เรือฟริเกต 1.7 หมื่นล้านให้โปร่งใส ก่อ → สี่มกรา รัฐมีเอกสารแล้ว ห้ามขอซ้ำ
-  ตัดก่อนเขียน (ซ้ำ): โฆษกปชป. ถาม ผบ.ทร. อยากได้เรือฟริเกตเพิ่ม4ลำ จี้พิสูจน์ลำแร → สี่มกรา รัฐมีเอกสารแล้ว ห้ามขอซ้ำ
-  ตัดก่อนเขียน (ซ้ำ): ค่าฝุ่นวันนี้ PM2.5 เปิดรายชื่อ 12 เขตกรุงเทพฯ ค่าฝุ่นพิษพุ่ → ฝุ่นกรุงเกินเกณฑ์ 79 จุด สามย่านแตะ 101
-  คัดข่าวซ้ำออกก่อนเขียน 16 ข่าว
+  Editorial reject cache: 1 unchanged sources skipped
+  AI score cache: 15/60 unchanged items
+  Group same event: อิหร่านขู่ยิงเรือบรรทุกน้ำมัน ลั่นเป็นเป้าหมายถ้าฝืนคำสั่งห้ + 1 alternate sources
+  Group same event: 7 วันอันตรายปีใหม่ สะสม 4 วัน เกิดอุบัติเหตุ 762 ครั้ง เสียช + 1 alternate sources
+  Ranked 39 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): ประชาชนรุมค้านแก้ กม.บัตรทอง' พุ่ง 63.35% สภารับฟังต่ออีก 5  → แคลิฟอร์เนียเข้าร่วมโครงการทุนเรียนของทรัมป์
+  ตัดก่อนเขียน (ซ้ำ): ‘ศิริโชค’ แฉ MotoGP 4 พันล้าน จับพิรุธนับผู้ชมซ้ำ-ปั้นตัวเลข → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
+  ตัดก่อนเขียน (ซ้ำ): ปชช. รุมค้านแก้ กม.บัตรทอง พุ่ง 63.35% สภารับฟังต่ออีก 5วัน → แคลิฟอร์เนียเข้าร่วมโครงการทุนเรียนของทรัมป์
+  ตัดก่อนเขียน (ซ้ำ): ‘ศิริโชค’ ชำแหละยิบงบ MotoGP เกือบ 4 พันล้าน จี้พิสูจน์ตัวเล → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
+  ตัดก่อนเขียน (ซ้ำ): ‘ยศชนัน’ หารือธนาคารโลก พัฒนาระบบตรวจสอบย้อนกลับแร่สืบต้นตอส → ยศชนันขอเสียงชุมชน ก่อนขยายบ่อสกัดสารหนู
+  ตัดก่อนเขียน (ซ้ำ): ‘ประชาชน’ รุมค้านแก้ ‘ก.ม.บัตรทอง’ พุ่ง 63.35% สภาเปิดรับฟัง → แคลิฟอร์เนียเข้าร่วมโครงการทุนเรียนของทรัมป์
+  ตัดก่อนเขียน (ซ้ำ): รัฐบาลสั่ง บขส. จัดรถฟรีเชื่อมหมอชิต 2 - BTS หมอชิต รับคนกลั → 🚌 คาด 2-5 ม.ค. คนเดินทางวันละ 1 แสนคน บีเคเอส จัด 
+  คัดข่าวซ้ำออกก่อนเขียน 15 ข่าว
   (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.99], 'face_bottom': 0.95, 'bottom_clear': True, 'score': 8}) รุมค้านแก้กฎหมาย ‘บัตรทอง’ พุ่ง 63.35% สภาฯรับฟังต
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 6 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.957, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) รุมค้านแก้กฎหมาย ‘บัตรทอง’ พุ่ง 63.35% สภาฯรับฟังต
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.957, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) รุมค้านแก้กฎหมาย ‘บัตรทอง’ พุ่ง 63.35% สภาฯรับฟังต
+  ฝากระบบ X หาภาพแทน: รุมค้านแก้กฎหมาย ‘บัตรทอง’ พุ่ง 63.35% สภาฯรับฟังต่ออีก 5 วั
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.37, 0.64, 0.187, 1.56], 'main_face_x': [0.42, 0.61], 'head_cut': False, 'collage': False, 'people_x': [0.25, 0.75], 'face_bottom': 0.55, 'bottom_clear': True, 'score': 8}) สหรัฐฯ-อิสราเอลเปิดฉากโจมตีอิหร่านรอบใหม่ หลังมีสั
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 5 ข่าว
-  ฝากระบบ X หาภาพแทน: สหรัฐฯ-อิสราเอลเปิดฉากโจมตีอิหร่านรอบใหม่ หลังมีสัญญาณตั้งแต
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [875, 87, 988, 128], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) ปชช. รุมค้านแก้ กม.บัตรทอง พุ่ง 63.35% สภารับฟังต่
-  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) ปชช. รุมค้านแก้ กม.บัตรทอง พุ่ง 63.35% สภารับฟังต่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.84, 0.04, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ปชช. รุมค้านแก้ กม.บัตรทอง พุ่ง 63.35% สภารับฟังต่
-  ฝากระบบ X หาภาพแทน: ปชช. รุมค้านแก้ กม.บัตรทอง พุ่ง 63.35% สภารับฟังต่ออีก 5วัน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.88, 0.37, 0.98], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) สหรัฐฯ – อิสราเอลเปิดฉากโจมตีเต็มรูปแบบต่ออิหร่านร
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.01, 0.9, 0.38, 0.99], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สหรัฐฯ-อิสราเอลเปิดฉากโจมตีอิหร่านรอบใหม่ หลังมีสั
   ใช้ภาพอื่นในข่าว (ภาพที่ 3) แทนภาพหลัก
-  ฝากระบบ X หาภาพแทน: สำนักข่าวไอเอ็นเอ็น : innnews. . ผ่าขบวนการ "ขยะพิษ" ปี69 สถ
-  ฝากระบบ X หาภาพแทน: ผ่าขบวนการ "ขยะพิษ" ปี69 สถิติพุ่งจับกุมสูงสุดในรอบ 5 ปี
+  ใช้ภาพจากข่าวเดียวกันของ BBC ไทย
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.057, 0.957, 0.165], 'main_face_x': [0.34, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.15, 0.85], 'face_bottom': 0.612, 'bottom_clear': False, 'score': 6}) อัทธ์ ชี้ไทยเผชิญ 5 เสี่ยง หลังสหรัฐโจมตีอิหร่านรอ
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.35, 0.963, 0.97], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ตลาดจับตา สหรัฐโจมตีอิหร่านระลอกใหม่ สร้างกดดันราค
+  ฝากระบบ X หาภาพแทน: ตลาดจับตา สหรัฐโจมตีอิหร่านระลอกใหม่ สร้างกดดันราคาน้ำมันพุ่
   ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.05, 0.95], 'head_cut': False, 'collage': True, 'people_x': [0.02, 0.99], 'face_bottom': 0.53, 'bottom_clear': False, 'score': 6}) ส.ส.บุรีรัมย์ ไล่ ‘ไอซ์’ ลุ้นคดี112 ปมแฉเกณฑ์เด็กเ
-  ฝากระบบ X หาภาพแทน: ส.ส.บุรีรัมย์ ไล่ ‘ไอซ์’ ลุ้นคดี112 ปมแฉเกณฑ์เด็กเชียร์วิ่ง 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.91, 0.11, 0.99, 0.98], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ศึกอิหร่านปะทุรอบใหม่ ดันราคาน้ำมันโลกเสี่ยงพุ่งอี
-  ฝากระบบ X หาภาพแทน: ศึกอิหร่านปะทุรอบใหม่ ดันราคาน้ำมันโลกเสี่ยงพุ่งอีกระลอก
-  ฝากระบบ X หาภาพแทน: "อัครวัฒน์" สว. สำรองทะลวงฟัน ร้อง กกต. สว. โยงคดีโกงฮั้วไม่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.08, 0.16, 0.14], 'main_face_x': [0.22, 0.41], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.69], 'face_bottom': 1.0, 'bottom_clear': False, 'score': 6}) PM2.5 กทม. เช้านี้ภาพรวมเริ่มกระทบสุขภาพ เขตปทุมวั
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.893, 0.015, 0.985, 0.082], 'main_face_x': [0.51, 0.7], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.7], 'face_bottom': 0.916, 'bottom_clear': True, 'score': 8}) PM2.5 กทม. เช้านี้ภาพรวมเริ่มกระทบสุขภาพ เขตปทุมวั
-  ฝากระบบ X หาภาพแทน: PM2.5 กทม. เช้านี้ภาพรวมเริ่มกระทบสุขภาพ เขตปทุมวันสูงสุด แน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.58, 0.985, 0.916], 'main_face_x': [0.5, 0.706], 'head_cut': False, 'collage': False, 'people_x': [0.067, 0.963], 'face_bottom': 0.449, 'bottom_clear': False, 'score': 6}) ทรัมป์ลั่น สหรัฐมีหน้าที่โจมตีอิหร่าน อ้างเหตุมีแผ
-  ฝากระบบ X หาภาพแทน: ทรัมป์ลั่น สหรัฐมีหน้าที่โจมตีอิหร่าน อ้างเหตุมีแผนลอบสังหาร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.806, 0.038, 0.985, 0.133], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ทัพมะกัน หย่อนระเบิด MOAB มารดาแห่งระเบิดทั้งปวง โ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.16, 0.25], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.93, 0.97], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ทัพมะกัน หย่อนระเบิด MOAB มารดาแห่งระเบิดทั้งปวง โ
-  ฝากระบบ X หาภาพแทน: ทัพมะกัน หย่อนระเบิด MOAB มารดาแห่งระเบิดทั้งปวง โจมตีอิหร่า
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.33, 0.05, 0.16, 0.13], 'main_face_x': [0.38, 0.62], 'head_cut': False, 'collage': False, 'people_x': [0.12, 0.99], 'face_bottom': 0.88, 'bottom_clear': False, 'score': 8}) ‘ยศชนัน’ หารือธนาคารโลก พัฒนาระบบตรวจสอบย้อนกลับแร
-  ฝากระบบ X หาภาพแทน: ‘ยศชนัน’ หารือธนาคารโลก พัฒนาระบบตรวจสอบย้อนกลับแร่สืบต้นตอส
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.912, 60, 980, 97], 'main_face_x': [0.384, 0.552], 'head_cut': False, 'collage': False, 'people_x': [0.261, 0.767], 'face_bottom': 0.328, 'bottom_clear': True, 'score': 8}) จับตา 5 เสี่ยงเศรษฐกิจไทย-โลก หลังสงครามสหรัฐ – อิ
-  ฝากระบบ X หาภาพแทน: จับตา 5 เสี่ยงเศรษฐกิจไทย-โลก หลังสงครามสหรัฐ – อิหร่านปะทุใ
-  ฝากระบบ X หาภาพแทน: โฆษก ปชป. จี้ ผบ.ทร. พิสูจน์เรือฟริเกตลำแรก 1.7 หมื่นล้านโปร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.85, 0.05, 0.98, 0.14], 'main_face_x': [0.38, 0.65], 'head_cut': False, 'collage': False, 'people_x': [0.32, 0.67], 'face_bottom': 0.63, 'bottom_clear': False, 'score': 6}) พร้อมพงศ์ ยกพระปกเกล้าโพล สะท้อนปัญหาปากท้อง จี้ อ
-  ฝากระบบ X หาภาพแทน: พร้อมพงศ์ ยกพระปกเกล้าโพล สะท้อนปัญหาปากท้อง จี้ อนุทิน เร่ง
-  ฝากระบบ X หาภาพแทน: ร้ายกาจแค่ไหน! ส่องอานุภาพ MOAB "มารดาแห่งระเบิด" ที่สหรัฐฯ 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.89, 0.04, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.09, 0.85], 'face_bottom': 0.47, 'bottom_clear': True, 'score': 8}) เปิดเนื้อหาแก้ พ.ร.บ.ระเบียบข้าราชการตุลาการ จับตา
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.854, 0.038, 0.99, 0.117], 'main_face_x': [0.785, 0.916], 'head_cut': False, 'collage': True, 'people_x': [0.076, 0.939], 'face_bottom': 0.941, 'bottom_clear': True, 'score': 3}) เปิดเนื้อหาแก้ พ.ร.บ.ระเบียบข้าราชการตุลาการ จับตา
-  ฝากระบบ X หาภาพแทน: เปิดเนื้อหาแก้ พ.ร.บ.ระเบียบข้าราชการตุลาการ จับตาเปลี่ยนเงื
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.03, 0.09, 0.16], 'main_face_x': [0.57, 0.8], 'head_cut': False, 'collage': False, 'people_x': [0.4, 0.86], 'face_bottom': 0.38, 'bottom_clear': True, 'score': 8}) รัฐบาลจับมือธนาคารโลก พัฒนาระบบตามรอยแร่ข้ามแดน สก
+  ใช้ภาพอื่นในข่าว (ภาพที่ 2) แทนภาพหลัก
+  ฝากระบบ X หาภาพแทน: คุมตัว “พลอยลดา” ฝากขัง คดีเว็บพนัน จ่อล่า “จิมมี่” ปม “กัน 
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.09, 0.984, 0.981], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 3}) อิหร่านขู่ยิงเรือบรรทุกน้ำมัน ลั่นเป็นเป้าหมายถ้าฝ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.02, 0.07, 0.08, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) อิหร่านขู่โจมตีเรือบรรทุกน้ำมันทุกลำที่เข้าเทียบท่
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.09, 0.13], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) อิหร่านขู่ยิงเรือบรรทุกน้ำมัน ลั่นเป็นเป้าหมายถ้าฝ
+  ฝากระบบ X หาภาพแทน: อิหร่านขู่ยิงเรือบรรทุกน้ำมัน ลั่นเป็นเป้าหมายถ้าฝืนคำสั่งห้
   ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 5 | รอบนี้จะโพสต์ 3 (สำรอง 0)
 
-[1] BBC ไทย: สหรัฐฯ – อิสราเอลเปิดฉากโจมตีเต็มรูปแบบต่ออิหร่านรอบใหม่ เรารู้อะไรบ้าง ?
+[1] THE STANDARD: สหรัฐฯ-อิสราเอลเปิดฉากโจมตีอิหร่านรอบใหม่ หลังมีสัญญาณตั้งแต่สิ้นปี ดันราคาน้ำมันปี 2026 พุ่งแรงสุดในรอบ 5 ปี
+  ถอดชื่อไทยใหม่ 2 ชื่อ
 Gemini gemini-flash-latest 503: cooldown; no repeated request during wait
-  ข้าม: editorial recovery gate (duplicate)
-Gemini waiting: 28 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=21, gemini-flash-latest 503=1
+  ✓ ลงสตอรี่แล้ว id=1871150154002677
+  ✓ โพสต์แล้ว id=533904023765526_1041587892352982
+
+[2] มติชน: อัทธ์ ชี้ไทยเผชิญ 5 เสี่ยง หลังสหรัฐโจมตีอิหร่านรอบใหม่ ป่วน ‘น้ำมัน-ค่าครองชีพ’
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ตั้งเวลาโพสต์ 14:33
+  ✓ ลงสตอรี่แล้ว id=1636515845185115
+  ✓ โพสต์แล้ว id=1041588345686270
+
+[3] ไทยรัฐ: รัฐบาลจับมือธนาคารโลก พัฒนาระบบตามรอยแร่ข้ามแดน สกัดมลพิษต้นทาง คาดเห็นผล 6-8 เดือน
+  ถอดชื่อไทยใหม่ 1 ชื่อ
+  ตั้งเวลาโพสต์ 14:53
+  ✓ ลงสตอรี่แล้ว id=1732949098187956
+  ✓ โพสต์แล้ว id=1041589765686128
+
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 5/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~25 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 50/60 unchanged items
+  Ranked 38 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Lunin, enero y un dilema 'resuelto' → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
+  ตัดก่อนเขียน (ซ้ำ): Arsenal tipped to sign Vinicius Junior from Real Madrid on s → 🔍 บทวิเคราะห์ Windista | วินิซิอุส จากคนที่ทีมขาดไ
+  ตัดก่อนเขียน (ซ้ำ): Trent sigue sin entrenarse y a Mou se le disparan las bajas → 🔍 บทวิเคราะห์ Windista | รูดิเกอร์ อีกหนึ่งปี หรือ
+  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
+  ฝากระบบ X หาภาพแทน: ‘I see a big gap’: Casillas gives honest verdict on Real Mad
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: Mourinho despeja un problemón
+  ฝากระบบ X หาภาพแทน: LaLiga: Mourinho asked to play Real Madrid star
+  ฝากระบบ X หาภาพแทน: Real Madrid hit by fresh injury setbacks: Trent, Courtois an
+  ฝากระบบ X หาภาพแทน: Mbappé tops Champions League scoring charts ahead of Harry K
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Courtois marca en rojo la fecha de su vuelta: una cita clave
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: La lesión de Endrick abre la puerta al regreso de Mastantuon
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: La lesión de Endrick aplaza un problema para el Real Madrid 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: As JJ Gabriel joins Real Madrid, how have other rising teen 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Why Real Madrid wanted Man United's 16-year-old wonderkid JJ
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid ya tiene claro dónde ve a JJ Gabriel: extremo
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Objetivo primordial de 2027 en el Real Madrid: Michael Olise
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid start 2027 without Courtois and Endrick after tr
+  ฝากระบบ X หาภาพแทน: วินิซิอุส จูเนียร์ ตัดสินใจแล้วอำลา เรอัล มาดริด หรือไม่หลัง
+  ฝากระบบ X หาภาพแทน: Injury nightmare unsettles Real Madrid: fresh blow for Mouri
+  ฝากระบบ X หาภาพแทน: Real Madrid star stuns Mourinho: 'I won't go back to sit on 
+  ฝากระบบ X หาภาพแทน: เปิดแผน เรอัล มาดริด ปั้น 'เจเจ กาเบรียล' หลังดึงตัวจาก แมนฯ
+  ฝากระบบ X หาภาพแทน: แข้งวัย 16 กับลิสต์เงื่อนไขสุดอื้อฉาว! เจาะลึกดีล 'เจเจ กาเบ
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: La Bundesliga alucina con Miguel Gutiérrez: «Está cerca de l
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid convencido del regreso de Jacobo Ramón
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Trent still isn't training and Mourinho's absences are pilin
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid estudia fichar a Vitinha: una cláusula de 90 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid entra en la carrera por Mac Allister, con el 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid pone a Luka Vušković en su lista de centrales
+  ฝากระบบ X หาภาพแทน: Real Madrid choose between Marcus Rashford and Liverpool for
+  ฝากระบบ X หาภาพแทน: Old footage reveals new Real Madrid signing JJ Gabriel was a
+  ฝากระบบ X หาภาพแทน: Man United forward and £17m defender could both benefit from
+ข่าวใหม่ 28 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 55 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=33, gemini-flash-latest 503=1, gemini-flash-latest network=1

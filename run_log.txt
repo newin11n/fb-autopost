@@ -1,84 +1,63 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== วินดิสต้า - windista ==========
+บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 8
+[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
+[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 56/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 5 column 4 (char 41)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
+  Group same event: Mourinho Plans to Move Alexander-Arnold Into Real Madrid Mid + 1 alternate sources
+  Ranked 34 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Courtois marca en rojo la fecha de su vuelta: una cita clave → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
+  ตัดก่อนเขียน (ซ้ำ): Lunin, enero y un dilema 'resuelto' → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
+  ตัดก่อนเขียน (ซ้ำ): El Real Madrid podría utilizar la lesión de Endrick para fic → หากเอ็นดริกพักยาว มาดริดอาจใช้กฎลาลีกาลงทะเบียนตัว
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid react after being ‘offered’ Man Utd winger Amad  → มิลานเล็งอาหมัด ดิยัลโล หลังดีลเอ็นดริกชะงัก
+  คัดข่าวซ้ำออกก่อนเขียน 10 ข่าว
+  ฝากระบบ X หาภาพแทน: Mourinho Plans to Move Alexander-Arnold Into Real Madrid Mid
+  ฝากระบบ X หาภาพแทน: Jose Mourinho ready to pull COMPLETE U-turn on Trent Alexand
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid ya tiene claro dónde ve a JJ Gabriel: extremo
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Real Madrid start 2027 without Courtois and Endrick after tr
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: SCOUTING REPORT: JJ Gabriel—Real Madrid’s latest acquisition
+  ฝากระบบ X หาภาพแทน: JJ Gabriel’s desire to win Ballon d’Or behind Real Madrid mo
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: La lesión de Endrick aplaza un problema para el Real Madrid 
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Once coached by Mourinho: Real Madrid identify Endrick repla
+ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
 ========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 16/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~4 โพสต์ → รอบนี้โพสต์ 0
+บนเพจวันนี้มีแล้ว 20/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~9 โพสต์ → รอบนี้โพสต์ 0
   Tao news radar: at most 5 verified news items; no forced filler.
 [!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Ranked 14 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): แบงก์ชาติออกกฎ คุมเข้มสินเชื่อ BNPL สกัดหนี้เกินตัว เริ่ม 1  → ซื้อก่อนจ่ายทีหลัง คุมดอกและค่าธรรมเนียม
-  ตัดก่อนเขียน (ซ้ำ): ‘ไอซ์’ อัด ‘เนวิน’ ไม่สำนึก หลังยืนยันในงานเคาต์ดาวน์ คนบุรี → นายกเทศบาลโต้รักชนก ยันช่วยงานโดรนสมัครใจ
-  ตัดก่อนเขียน (ซ้ำ): “ชลณัฏฐ์” จี้สอบความคุ้มค่า MotoGP งบ 4 พันล้าน รัฐแบก 85% ร → ศิริโชคจี้เนวิน เปิดตัวเลขงบโมโตจีพี
-  ตัดก่อนเขียน (ซ้ำ): เรียบร้อยดี! รถไฟฟ้า 17–45 บาทวันแรก ย้ำจ่ายเต็มก่อนคืนให้ใน → รถไฟฟ้า 45 บาท เริ่มวันนี้ จ่ายก่อนคืนทีหลัง
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-  ฝากระบบ X หาภาพแทน: ‘เท้ง’ เดินหน้ายุทธการโรยเกลือ ม.ค.นี้ เช็กบิลหลังศึกซักฟอก 
-  ฝากระบบ X หาภาพแทน: ที่สุดแห่งปี 69 คนไทยยกให้ข่าวน้ำมันขึ้น 6 บาท-ศึกซักฟอกรัฐบ
+  AI score cache: 31/60 unchanged items
+  Ranked 16 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): อะไรก็เกิดขึ้นได้! “สุวัจน์” เตือน “นายกฯ” ระวังอุบัติเหตุกา → ⚠️ การเมืองปี 70 เดือด สุวัจน์ ลิปตพัลลภ ประธานพรร
+  คัดข่าวซ้ำออกก่อนเขียน 3 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.05, 0.05, 0.18, 0.13], 'main_face_x': [0.37, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.73], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 7}) สหรัฐ-อิสราเอลมุ่งถล่มเมืองใหญ่อันดับสองอิหร่าน หว
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  ฝากระบบ X หาภาพแทน: สหรัฐ-อิสราเอลมุ่งถล่มเมืองใหญ่อันดับสองอิหร่าน หวังสังหาร “
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.05, 0.98, 0.169], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 7}) สหรัฐ-อิสราเอลเปิดฉากโจมตีอิหร่าน ทรัมป์กล่าวหาเตห
+  ฝากระบบ X หาภาพแทน: สหรัฐ-อิสราเอลเปิดฉากโจมตีอิหร่าน ทรัมป์กล่าวหาเตหะรานเตรียม
   ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.046, 0.91, 0.941], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.063, 1.0], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 8}) กรุงไทย แจงวุ่น โอนเงินปีใหม่ป่วน ธปท.เข้ม 5 ข้อ ส
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: กรุงไทย แจงวุ่น โอนเงินปีใหม่ป่วน ธปท.เข้ม 5 ข้อ สกัดบัญชีม้
-  ฝากระบบ X หาภาพแทน: เดลินิวส์ 2 ม.ค. ‘ไอซ์’ เปิดศึกบ้านใหญ่ ‘เท้ง’ ขู่เปิดแผลรัฐ
-  ฝากระบบ X หาภาพแทน: ‘5 ร้านอร่อย’ ในดวงใจ ‘หมูหวานชวนชิม’ ประจำปี 2569 คัดมาแล้ว
-  ฝากระบบ X หาภาพแทน: 6 โครงข่ายใยแมงมุมสายใหม่ 'คมนาคม' เร่งขยายรถไฟฟ้าทั่วกรุง
-  ฝากระบบ X หาภาพแทน: ‘เอกนิติ’ ถกค่ายรถญี่ปุ่น-ยุโรป ดันน้ำมัน ‘B30-E50’ หนุนเชื้
-  ฝากระบบ X หาภาพแทน: สมาคมกุ้ง จี้รัฐแก้ปัญหามาเลย์แบนกุ้งไทย หวั่นกระทบห่วงโซ่- 
-  ฝากระบบ X หาภาพแทน: “หมอม็อด” เปิดข้อมูลใหม่สถาบันกวดวิชาด่าเด็ก พบเครือข่ายโฮมส
-  ฝากระบบ X หาภาพแทน: ชี้ "ครม." ไฟเขียวร่าง Landing Rights “กสทช.” ย้ำไม่ต้องออกป
-ข่าวใหม่ 10 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 1/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~12 โพสต์ → รอบนี้โพสต์ 8
-[!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: Mirror (403 Client Error: Forbidden for url: https://www.mirror.co.uk/sport/football/?service=rss)
-[!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  Group same event: Mourinho Plans to Move Alexander-Arnold Into Real Madrid Mid + 1 alternate sources
-  Ranked 38 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): El mensaje de Mourinho a Lunin tras la lesión de Courtois: c → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
-  ตัดก่อนเขียน (ซ้ำ): Mourinho sends message of confidence to Real Madrid goalkeep → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
-  ตัดก่อนเขียน (ซ้ำ): Mourinho instils complete confidence in Lunin following Cour → 🚨 อัปเดตล่าสุด มาดริดอาจต้องเสียผู้รักษาประตูมือหน
-  ตัดก่อนเขียน (ซ้ำ): Man United finally agree SEVEN-FIGURE deal with Real Madrid  → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
-  ฝากระบบ X หาภาพแทน: Behind the scenes revealed: How Real Madrid convinced Mourin
-  ฝากระบบ X หาภาพแทน: Jose Mourinho in major Trent Alexander-Arnold U-turn after g
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: Courtois marca en rojo la fecha de su vuelta: una cita clave
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid convencido del regreso de Jacobo Ramón
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Objetivo primordial de 2027 en el Real Madrid: Michael Olise
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: “He’s a different player”: Real Madrid’s recruitment pitch t
-  ฝากระบบ X หาภาพแทน: เปิดแผน เรอัล มาดริด ปั้น 'เจเจ กาเบรียล' หลังดึงตัวจาก แมนฯ
-  ฝากระบบ X หาภาพแทน: ตามรายงานของ AS ผู้บริหารเรอัล มาดริดแนะนำ JJ-กาเบรียล ให้โช
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid estudia rescindir el contrato de Ferland Mend
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Lunin, enero y un dilema 'resuelto'
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: La lesión de Endrick abre la puerta al regreso de Mastantuon
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid estudia fichar a Vitinha: una cláusula de 90 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid entra en la carrera por Mac Allister, con el 
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: El Real Madrid pone a Luka Vušković en su lista de centrales
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Real Madrid react after being ‘offered’ Man Utd winger Amad 
-  ฝากระบบ X หาภาพแทน: Real Madrid choose between Marcus Rashford and Liverpool for
-  ฝากระบบ X หาภาพแทน: Injury nightmare unsettles Real Madrid: fresh blow for Mouri
-  ฝากระบบ X หาภาพแทน: Real Madrid hit by fresh injury setbacks: Trent, Courtois an
-  ฝากระบบ X หาภาพแทน: Man United forward and £17m defender could both benefit from
-  ฝากระบบ X หาภาพแทน: Nico Paz: Fabrizio Romano Reveals Why He Rejected Real Madri
-  ฝากระบบ X หาภาพแทน: Real Madrid planning to sign a new striker in January after 
-ข่าวใหม่ 31 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 1 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=7
+  ฝากระบบ X หาภาพแทน: ‘อนุทิน’ สักการะศาลเสด็จเตี่ย แวะเยี่ยม "ม็อบกำนันมะโน" เป่า
+  ฝากระบบ X หาภาพแทน: “น้ำเงิน”ขาลง คะแนนนิยมรัฐบาลดิ่ง บททดสอบอยู่รอด?
+  ฝากระบบ X หาภาพแทน: ทช. แนะ 4 เส้นทางเลี่ยงรถติด วางแผนก่อนเดินทางกลับจากเทศกาลป
+  ฝากระบบ X หาภาพแทน: อิสราเอลโจมตีฉนวนกาซารับปีใหม่ คร่าชีวิตชาวปาเลสไตน์ 18 ศพ เ
+ข่าวใหม่ 13 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 7 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=8

@@ -1,85 +1,71 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 22/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~13 โพสต์ → รอบนี้โพสต์ 0
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  AI score cache: 25/60 unchanged items
-  Ranked 28 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): ฝุ่น PM 2.5 กทม. เช้านี้ เกินมาตรฐาน 50 เขต ปทุมวัน หนักสุดแ → ฝุ่นกรุงเกินเกณฑ์ 79 จุด สามย่านแตะ 101
-  ตัดก่อนเขียน (ซ้ำ): ฝุ่น PM 2.5 กทม.เกินมาตรฐานทุกพื้นที่ "เขตปทุมวัน" มากสุด → ฝุ่นกรุงเกินเกณฑ์ 79 จุด สามย่านแตะ 101
-  ตัดก่อนเขียน (ซ้ำ): ค่าฝุ่นวันนี้ PM2.5 เปิดรายชื่อ 12 เขตกรุงเทพฯ ค่าฝุ่นพิษพุ่ → ฝุ่นกรุงเกินเกณฑ์ 79 จุด สามย่านแตะ 101
-  คัดข่าวซ้ำออกก่อนเขียน 4 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันวันนี้ 2 ม.ค.70 อัปเดตทุกปั๊ม ราคาดีเซล เบนซิน แก๊
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันวันนี้ 2/1/70 ล่าสุดน้ำมัน "เบนซิน-ดีเซล-แก๊สโซฮอล
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.046, 0.985, 0.957], 'main_face_x': [0.371, 0.518], 'head_cut': False, 'collage': False, 'people_x': [0.274, 0.603], 'face_bottom': 0.384, 'bottom_clear': True, 'score': 9}) เดโมแครตจ่อใช้เสียงข้างมากสกัดทรัมป์ ลุยถอดถอนปมสง
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 2 ข่าว
-  ฝากระบบ X หาภาพแทน: เดโมแครตจ่อใช้เสียงข้างมากสกัดทรัมป์ ลุยถอดถอนปมสงครามอิหร่า
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.041, 0.914, 0.117], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สหรัฐ-อิสราเอล ถล่มอิหร่านระลอกใหญ่ เล็งเด็ดหัวผู้
-  ฝากระบบ X หาภาพแทน: สหรัฐ-อิสราเอล ถล่มอิหร่านระลอกใหญ่ เล็งเด็ดหัวผู้นำระดับสูง
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [105, 87, 980, 160], 'main_face_x': [374, 438], 'head_cut': False, 'collage': False, 'people_x': [261, 998], 'face_bottom': 0.444, 'bottom_clear': True, 'score': 7}) สหรัฐขยายเป้าโจมตีอิหร่าน คาดปฏิบัติการยืดเยื้อหลา
-  ฝากระบบ X หาภาพแทน: สหรัฐขยายเป้าโจมตีอิหร่าน คาดปฏิบัติการยืดเยื้อหลายวัน ซาอุฯ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.885, 0.05, 0.99, 0.21], 'main_face_x': [0.07, 0.95], 'head_cut': False, 'collage': True, 'people_x': [0.07, 0.95], 'face_bottom': 0.53, 'bottom_clear': True, 'score': 6}) ‘เท้ง’ ลั่นปี 70 ขับเคี่ยวและต่อสู้ทางการเมืองเข้ม
-  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.43, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.35, 0.65], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 6}) ‘เท้ง’ ลั่นปี 70 ขับเคี่ยวและต่อสู้ทางการเมืองเข้ม
-  ฝากระบบ X หาภาพแทน: ‘เท้ง’ ลั่นปี 70 ขับเคี่ยวและต่อสู้ทางการเมืองเข้มข้น ‘ไอซ์’
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.69, 0.985, 0.183], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) อิสราเอลปิดน่านฟ้า ระงับเที่ยวบินทั่วประเทศ รับมือ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.85, 0.963, 0.99], 'main_face_x': [0.366, 0.587], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.99], 'face_bottom': 0.588, 'bottom_clear': True, 'score': 7}) อิสราเอลปิดน่านฟ้า ระงับเที่ยวบินทั่วประเทศ รับมือ
-  ฝากระบบ X หาภาพแทน: อิสราเอลปิดน่านฟ้า ระงับเที่ยวบินทั่วประเทศ รับมืออิหร่านยิง
-  ฝากระบบ X หาภาพแทน: สหรัฐ-อิสราเอลเปิดฉากโจมตีอิหร่าน ทรัมป์กล่าวหาเตหะรานเตรียม
-  ฝากระบบ X หาภาพแทน: เดือดรับปี2027!USและอิสราเอลโจมตีอิหร่านรอบใหม่ตามคำสั่งทรัม
-  ฝากระบบ X หาภาพแทน: สถิติใหม่! ตัดอ้อยสด 98.24% กระทรวงอุตสาหกรรมคุมอ้อยเผาลด PM
-  ฝากระบบ X หาภาพแทน: ลมหนาวระลอกใหม่มาแล้ว! ไทยตอนบนเย็น อีสานอุณหภูมิลด 1-3 องศา
-  ฝากระบบ X หาภาพแทน: สภาพอากาศวันนี้ ไทยตอนบนเย็น ลมแรง ภาคอีสานอุณหภูมิลดลง 1-3 
-  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.91], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 9}) ‘ปรเมศวร์’ โพสต์สวน ‘เนวิน’ คนบุรีรัมย์แท้ๆ นามสกุ
-  ฝากระบบ X หาภาพแทน: ‘ปรเมศวร์’ โพสต์สวน ‘เนวิน’ คนบุรีรัมย์แท้ๆ นามสกุลลงท้าย ‘ร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.05, 0.05, 0.18, 0.13], 'main_face_x': [0.37, 0.58], 'head_cut': False, 'collage': False, 'people_x': [0.24, 0.73], 'face_bottom': 0.67, 'bottom_clear': True, 'score': 7}) สหรัฐ-อิสราเอลมุ่งถล่มเมืองใหญ่อันดับสองอิหร่าน หว
-  ฝากระบบ X หาภาพแทน: “ไพศาล” จี้ผู้ตรวจการแผ่นดินถอดถอนรัฐบาล ปมแบนเครื่องบินอิหร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.046, 0.91, 0.941], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.063, 1.0], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 8}) กรุงไทย แจงวุ่น โอนเงินปีใหม่ป่วน ธปท.เข้ม 5 ข้อ ส
-  ฝากระบบ X หาภาพแทน: กรุงไทย แจงวุ่น โอนเงินปีใหม่ป่วน ธปท.เข้ม 5 ข้อ สกัดบัญชีม้
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.443, 0.871, 0.548, 0.893], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.395, 0.505], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สภาพอากาศวันนี้ ลมหนาวมาแล้ว! เหนือ-อีสาน-กลาง-ตะว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.17, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) สภาพอากาศวันนี้ ลมหนาวมาแล้ว! เหนือ-อีสาน-กลาง-ตะว
-  ฝากระบบ X หาภาพแทน: สภาพอากาศวันนี้ ลมหนาวมาแล้ว! เหนือ-อีสาน-กลาง-ตะวันออก เย็น
-  ฝากระบบ X หาภาพแทน: อุตุฯ เผยมวลอากาศเย็นระลอกใหม่ แผ่ปกคลุมไทยตอนบนแล้ว อากาศหน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.05, 0.985, 0.155], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.7, 0.72], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ลมพัดแรงขึ้น แนวโน้มฝุ่นเริ่มจาง เหนือ-อีสานอุณภูม
-  ฝากระบบ X หาภาพแทน: ลมพัดแรงขึ้น แนวโน้มฝุ่นเริ่มจาง เหนือ-อีสานอุณภูมิลดลง ใต้ฝ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 1 (สำรอง 0)
-
-[1] ไทยโพสต์: เปิดศึกรอบใหม่ สหรัฐฯผนึกกำลังอิสราเอลโจมตีเตหะราน อิหร่านสู้กลับยิงคืน
-  ถอดชื่อไทยใหม่ 1 ชื่อ
-  ✓ ลงสตอรี่แล้ว id=1155152470668621
-  ✓ โพสต์แล้ว id=533904023765526_1041346382377133
-
 ========== วินดิสต้า - windista ==========
 บนเพจวันนี้มีแล้ว 2/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~15 โพสต์ → รอบนี้โพสต์ 8
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
-[!] ดึงข่าวไม่ได้: AS English (429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Real%20Madrid%22%20site%3Aen.as.com%20when%3A1d&hl=en-US&gl=US&ceid=US:en)
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
+  AI score cache: 53/60 unchanged items
+[!] ให้คะแนนข่าวไม่ได้ (Extra data: line 1 column 26 (char 25)) — ไม่ใช้ข่าวที่ยังไม่ได้คัด
   Group same event: Mourinho Plans to Move Alexander-Arnold Into Real Madrid Mid + 1 alternate sources
-  Group same event: Jose Mourinho ready to pull COMPLETE U-turn on Trent Alexand + 1 alternate sources
-  Ranked 17 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): El mensaje de Mourinho a Lunin tras la lesión de Courtois: c → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
-  ตัดก่อนเขียน (ซ้ำ): Vinicius se llevó a su preparador de vacaciones para recuper → ⚪️ วินิซิอุส ไม่ยอมพักแม้แต่ในช่วงวันหยุดคริสต์มาส
-  ตัดก่อนเขียน (ซ้ำ): เปิดแผน เรอัล มาดริด ปั้น 'เจเจ กาเบรียล' หลังดึงตัวจาก แมนฯ → ราชันปิดดีลดาวรุ่ง! เจเจ กาเบรียล ย้ายจากแมนยูสู่ม
-  ตัดก่อนเขียน (ซ้ำ): Mourinho sends message of confidence to Real Madrid goalkeep → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
-  ตัดก่อนเขียน (ซ้ำ): Mourinho instils complete confidence in Lunin following Cour → 🔍 บทวิเคราะห์ Windista | ถึงเวลาของลูนิน ด่านสุดท้
+  Ranked 14 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): Real Madrid start 2027 without Courtois and Endrick after tr → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
   คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
   หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
-  ฝากระบบ X หาภาพแทน: El Real Madrid convencido del regreso de Jacobo Ramón
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: “He’s a different player”: Real Madrid’s recruitment pitch t
-  ฝากระบบ X หาภาพแทน: Behind the scenes revealed: How Real Madrid convinced Mourin
-  ฝากระบบ X หาภาพแทน: ตามรายงานของ AS ผู้บริหารเรอัล มาดริดแนะนำ JJ-กาเบรียล ให้โช
-  ฝากระบบ X หาภาพแทน: Jose Mourinho in major Trent Alexander-Arnold U-turn after g
-  ฝากระบบ X หาภาพแทน: Real Madrid’s 18-Word Summary of JJ Gabriel That Convinced J
-ข่าวใหม่ 12 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 33 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=22, gemini-flash-latest 200=1
+ข่าวใหม่ 9 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 26/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~17 โพสต์ → รอบนี้โพสต์ 0
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+  AI score cache: 20/60 unchanged items
+  Ranked 31 distinct eligible events from 60 candidates
+  ตัดก่อนเขียน (ซ้ำ): น่าห่วง! PM 2.5 กรุงเทพฯ ระดับส้ม-แดง หลายพื้นที่มีค่าฝุ่นเก → ฝุ่นกรุงเกินเกณฑ์ 79 จุด สามย่านแตะ 101
+  ตัดก่อนเขียน (ซ้ำ): กทม.จมฝุ่นพิษ! PM2.5 พุ่ง 57 เกินมาตรฐาน ปทุมวันหนักสุด 77.6 → ฝุ่นกรุงเกินเกณฑ์ 79 จุด สามย่านแตะ 101
+  ตัดก่อนเขียน (ซ้ำ): ฝุ่น PM 2.5 กทม.เกินมาตรฐานทุกพื้นที่ "เขตปทุมวัน" มากสุด → ฝุ่นกรุงเกินเกณฑ์ 79 จุด สามย่านแตะ 101
+  ตัดก่อนเขียน (ซ้ำ): รัฐบาลเดินหน้าสารพิษเหมืองข้ามแดน จับมือธนาคารโลกใช้เทคโนโลย → อนุทินจี้หยุดเหมือง สกัดพิษข้ามแดน
+  ตัดก่อนเขียน (ซ้ำ): 'รัฐบาล'ผนึก'ธนาคารโลก'ไล่บี้ต้นตอสารพิษเหมืองข้ามแดน คาดเห็ → อนุทินจี้หยุดเหมือง สกัดพิษข้ามแดน
+  ตัดก่อนเขียน (ซ้ำ): เดือดรับปี 2027! สหรัฐฯ-อิสราเอล เปิดฉากถล่มอิหร่านระลอกใหม่ → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
+  ตัดก่อนเขียน (ซ้ำ): วิกฤตฝุ่น PM 2.5 วันนี้ กทม. พุ่งระดับสีแดง! ปทุมวันนำโด่ง 7 → ฝุ่นกรุงเกินเกณฑ์ 79 จุด สามย่านแตะ 101
+  ตัดก่อนเขียน (ซ้ำ): สหรัฐฯ – อิสราเอลเปิดฉากโจมตีเต็มรูปแบบต่ออิหร่านรอบใหม่ เรา → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
+  ตัดก่อนเขียน (ซ้ำ): สหรัฐ-อิสราเอล ถล่มอิหร่านระลอกใหญ่ เล็งเด็ดหัวผู้นำระดับสูง → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
+  ตัดก่อนเขียน (ซ้ำ): สหรัฐฯ-อิสราเอลเปิดฉากถล่มอิหร่าน พุ่งเป้าลอบสังหาร “ผู้นำสู → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
+  ตัดก่อนเขียน (ซ้ำ): แหล่งข่าวเผยสหรัฐงัดระเบิดใหญ่ที่สุดในคลังแสง ถล่มเป้าหมายใน → ⚡️ สหรัฐอเมริกาและอิสราเอลเปิดปฏิบัติการโจมตีทางอา
+  ตัดก่อนเขียน (ซ้ำ): LIVE : นำตัว "พลอยลดา" เมีย "จิมมี่" ฝากขัง คดี "กันจอมพลัง" → 🚨 ทนายเดชาเผย รวบภรรยา จิมมี่ คนสนิท กัน จอมพลัง ห
+  คัดข่าวซ้ำออกก่อนเขียน 14 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ฝากระบบ X หาภาพแทน: วิกฤต "สารพิษ" ในแม่น้ำ มรดกจากเหมืองแร่ คนไทยเสี่ยงตายผ่อนส
+  ฝากระบบ X หาภาพแทน: ปีใหม่ฝุ่นยังหนัก! เปิดพิกัด 12 เขต กทม. ค่าฝุ่น PM2.5 สูงสุ
+  ฝากระบบ X หาภาพแทน: อัปเดตสวัสดิการแห่งรัฐ มกราคม 2570 จ่ายอะไรบ้าง
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.804, 0.93, 0.902, 0.165], 'main_face_x': None, 'head_cut': True, 'collage': True, 'people_x': [0.0, 1.0], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) แม่ช็อก ลูกป.2 ช้ำ ถูกครูใช้ไม้กลองหวด ทำโทษหาโน้ต
+  ข้ามภาพ (ภาพไม่สวย/ไม่ชัด: {'relevant': True, 'photo': False, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': None, 'head_cut': True, 'collage': False, 'people_x': [0.22, 0.73], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) แม่ช็อก ลูกป.2 ช้ำ ถูกครูใช้ไม้กลองหวด ทำโทษหาโน้ต
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 1 ข่าว
+  ฝากระบบ X หาภาพแทน: แม่ช็อก ลูกป.2 ช้ำ ถูกครูใช้ไม้กลองหวด ทำโทษหาโน้ตเพลงไม่เจอ
+  ข้ามภาพ (มีตัวหนังสือทับ: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.37, 0.63], 'head_cut': False, 'collage': False, 'people_x': [0.17, 0.87], 'face_bottom': 0.49, 'bottom_clear': True, 'score': 8}) ‘วัส ติงสมิตร’ ผ่าปมร้อนเปิดศักราช 2570 กสทช. ปั่น
+  ฝากระบบ X หาภาพแทน: ‘วัส ติงสมิตร’ ผ่าปมร้อนเปิดศักราช 2570 กสทช. ปั่นป่วน ปมศึก
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.87, 0.28, 0.97, 0.41], 'main_face_x': [0.69, 0.88], 'head_cut': False, 'collage': True, 'people_x': [0.0, 0.98], 'face_bottom': 0.35, 'bottom_clear': True, 'score': 8}) แกะรอยวิกฤติการศึกษาชิลีสู่แอฟริกาใต้และบทเรียนถึง
+  ฝากระบบ X หาภาพแทน: แกะรอยวิกฤติการศึกษาชิลีสู่แอฟริกาใต้และบทเรียนถึงไทย มีเรื่
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.445, 0.893, 0.548, 0.923], 'main_face_x': [0.207, 0.316], 'head_cut': False, 'collage': False, 'people_x': [0.111, 0.354], 'face_bottom': 0.245, 'bottom_clear': False, 'score': 7}) เปิด 5 อาชีพเสี่ยงถูก AI กระทบหนักในปี 2027 ยังไม่
+  ฝากระบบ X หาภาพแทน: เปิด 5 อาชีพเสี่ยงถูก AI กระทบหนักในปี 2027 ยังไม่ตกงาน แต่อ
+  ข้ามภาพ (พาดหัวจะบังหน้า/ท่าทางคน: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.31, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.23, 0.91], 'face_bottom': 0.81, 'bottom_clear': True, 'score': 9}) ‘ปรเมศวร์’ โพสต์สวน ‘เนวิน’ คนบุรีรัมย์แท้ๆ นามสกุ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.443, 0.871, 0.548, 0.893], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.395, 0.505], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สภาพอากาศวันนี้ ลมหนาวมาแล้ว! เหนือ-อีสาน-กลาง-ตะว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.17, 0.17], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) สภาพอากาศวันนี้ ลมหนาวมาแล้ว! เหนือ-อีสาน-กลาง-ตะว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.914, 0.024, 0.978, 0.089], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สภาพอากาศวันนี้ ลมหนาวมาแล้ว! เหนือ-อีสาน-กลาง-ตะว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.06], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สภาพอากาศวันนี้ ลมหนาวมาแล้ว! เหนือ-อีสาน-กลาง-ตะว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.05, 0.985, 0.155], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.7, 0.72], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) ลมพัดแรงขึ้น แนวโน้มฝุ่นเริ่มจาง เหนือ-อีสานอุณภูม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.0, 0.0, 0.18, 0.07], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) ลมพัดแรงขึ้น แนวโน้มฝุ่นเริ่มจาง เหนือ-อีสานอุณภูม
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.834, 0.046, 0.91, 0.941], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.063, 1.0], 'face_bottom': 0.584, 'bottom_clear': True, 'score': 8}) กรุงไทย แจงวุ่น โอนเงินปีใหม่ป่วน ธปท.เข้ม 5 ข้อ ส
+ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 1 | รอบนี้จะโพสต์ 1 (สำรอง 0)
+
+[1] ไทยโพสต์: ‘จักรภพ’ เตือนรัฐบาลถอยห่างเงื่อนเวลาการเมืองสหรัฐ ช่วงเปลี่ยนขั้วสภาฯ 4 ม.ค.
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ข้าม: editorial recovery gate (duplicate)
+Gemini waiting: 22 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=17, gemini-3.5-flash-lite 503=1, gemini-flash-latest 200=1, gemini-flash-lite-latest 200=1

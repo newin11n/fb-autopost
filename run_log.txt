@@ -1,121 +1,159 @@
 token ใช้ได้: เต่าติดเทอร์โบ (533904023765526)
 token ใช้ได้: วินดิสต้า - windista (498481313357999)
 
+========== เต่าติดเทอร์โบ ==========
+บนเพจวันนี้มีแล้ว 58/80 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~66 โพสต์ → รอบนี้โพสต์ 8
+  Tao news radar: at most 5 verified news items; no forced filler.
+[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
+[!] ดึงข่าวไม่ได้: ข่าวสด (Exceeded 30 redirects.)
+  AI score cache: 26/60 unchanged items
+  Group same event: จุลพันธ์ เตือนแรงงานไทยในอิสราเอล เตรียมพร้อมฉุกเฉินขั้นสูงส + 1 alternate sources
+  Group same event: ไทย ร่อนแถลง กังวลเหตุ สหรัฐโจมตีอิหร่าน บั่นทอนเสถียรภาพโลก + 1 alternate sources
+  Ranked 31 distinct eligible events from 60 candidates
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดก่อนเขียน (ซ้ำ): จุลพันธ์ เตือนแรงงานไทยในอิสราเอล รับสถานการณ์ฉุกเฉินขั้นสูง → ประกันสังคมหักเงินทุกเดือน
+  ตัดก่อนเขียน (ซ้ำ): "จุลพันธ์" เตือนแรงงานไทยในอิสราเอล งดออกนอกที่พัก-จัดกระเป๋ → ประกันสังคมหักเงินทุกเดือน
+  ตัดก่อนเขียน (ซ้ำ): ถนนมิตรภาพ ช่วงสีคิ้ว เย็นนี้รถยังหนาแน่น ประชาชนทยอยเดินทาง → 🚗 ปริมาณรถพุ่งต่อเนื่อง มอเตอร์เวย์ M6 และถนนมิตรภ
+  ตัดก่อนเขียน (ซ้ำ): คุมพลอยลดา เข้าเรือนจำ ศาลอาญาไม่ให้ประกันตัว ชี้เงินเว็บพนั → 🚨 ตำรวจ บก.สอท.1 คุมตัว น.ส.พลอยลดา อายุ 34 ปี หญิ
+  ตัดก่อนเขียน (ซ้ำ): โฆษกรัฐบาลแจงปมโมโตจีพี บุรีรัมย์ ยัน 4,000 ล้านบาทเป็นค่าลิ → แคลิฟอร์เนียเข้าร่วมโครงการทุนเรียนของทรัมป์
+  คัดข่าวซ้ำออกก่อนเขียน 7 ข่าว
+  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.046, 0.985, 0.147], 'main_face_x': [0.344, 0.642], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.941], 'face_bottom': 0.763, 'bottom_clear': True, 'score': 8}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอล เตรียมพร้อมฉุกเฉ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.026, 0.083, 0.156, 0.138], 'main_face_x': [0.354, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.339, 'bottom_clear': True, 'score': 8}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอลเตรียมพร้อมฉุกเฉิ
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 8 ข่าว
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.16, 0.14], 'main_face_x': [0.35, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 9}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอล เตรียมพร้อมฉุกเฉ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.16, 0.14], 'main_face_x': [0.35, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 9}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอล เตรียมพร้อมฉุกเฉ
+  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ 3 มกราคม 2570 อัปเดตล่าสุด "เบนซิน-ดีเซล"
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.898, 0.065, 0.992, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) โดรนโจมตีสถานทูตสหรัฐ 3 ประเทศตะวันออกกลาง หลังเปิ
+  ฝากระบบ X หาภาพแทน: โดรนโจมตีสถานทูตสหรัฐ 3 ประเทศตะวันออกกลาง หลังเปิดศึกโจมตีอ
+  ฝากระบบ X หาภาพแทน: กพท.จับตาตะวันออกกลางตึงเครียด ‘Emirates–Etihad’ยกเลิก 8 เที
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.044, 0.993, 0.116], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 6}) สถานทูตสหรัฐ หลายชาติในตะวันออกกลาง ถูกโดรนโจมตี เ
+Gemini gemini-flash-lite-latest 503: cooldown; no repeated request during wait
+  ข้ามภาพ: AI ตรวจภาพไม่ได้ (เช่น โควตาหมด) — ไม่ใช้ภาพที่ยังไม่ได้ตรวจ
+  ฝากระบบ X หาภาพแทน: สถานทูตสหรัฐ หลายชาติในตะวันออกกลาง ถูกโดรนโจมตี เผยภาพ ควัน
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.963, 0.117], 'main_face_x': [0.285, 0.509], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.98], 'face_bottom': 0.697, 'bottom_clear': False, 'score': 6}) สส.ปชน. อัพเดตปัญหา กลิ่นโรงขยะประเวศ ปลุกกทม.กล้า
+  ฝากระบบ X หาภาพแทน: สส.ปชน. อัพเดตปัญหา กลิ่นโรงขยะประเวศ ปลุกกทม.กล้าหาญเอาจริง
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.834, 0.024, 0.985, 0.115], 'main_face_x': [0.518, 0.695], 'head_cut': False, 'collage': True, 'people_x': [0.439, 0.83], 'face_bottom': 0.362, 'bottom_clear': False, 'score': 6}) นักวิชาการ หวั่นสงครามอิหร่าน ดันราคาพลังงาน-น้ำมั
+  ฝากระบบ X หาภาพแทน: กต.ออกแถลงการณ์ห่วงสถานการณ์ในตะวันออกกลาง-เรียกร้องกลับสู่โ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.046, 0.984, 0.169], 'main_face_x': [0.54, 0.686], 'head_cut': False, 'collage': False, 'people_x': [0.207, 0.835], 'face_bottom': 0.285, 'bottom_clear': True, 'score': 8}) โฆษกรัฐบาล ป้อง motoGP บุรีรัมย์ ซัดการเมืองพูดควา
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.892, 0.015, 0.99, 0.089], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) โฆษกรัฐบาล ป้อง motoGP บุรีรัมย์ ซัดการเมืองพูดควา
+  ใช้ภาพจากข่าวเดียวกันของ ไทยโพสต์
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.41, 0.86], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) โฆษกรัฐบาล ยืนยัน งบ MotoGP 4 พันล้าน ไม่ใช่แค่ปีเ
+  ข้ามภาพ (ภาพไม่ตรงกับข่าว: {'relevant': False, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': False, 'watermark_box': None, 'main_face_x': [0.53, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.41, 0.86], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) โฆษกรัฐบาล ยืนยัน งบ MotoGP 4 พันล้าน ไม่ใช่แค่ปีเ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.34, 0.07, 0.16, 0.12], 'main_face_x': [0.53, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.83], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 8}) โฆษกรัฐบาล ยืนยัน งบ MotoGP 4 พันล้าน ไม่ใช่แค่ปีเ
+  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.34, 0.07, 0.16, 0.12], 'main_face_x': [0.53, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.22, 0.83], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 8}) โฆษกรัฐบาล ยืนยัน งบ MotoGP 4 พันล้าน ไม่ใช่แค่ปีเ
+  ฝากระบบ X หาภาพแทน: โฆษกรัฐบาล ยืนยัน งบ MotoGP 4 พันล้าน ไม่ใช่แค่ปีเดียว วอนอย
+  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
+ข่าวใหม่ 24 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 3 (สำรอง 0)
+
+[1] เดลินิวส์: ปิดน่านฟ้าตะวันออกกลาง กระทบเที่ยวบินเข้า-ออก “สุวรรณภูมิ” 18 เที่ยวบิน “ดอนเมือง” บินปกติ
+  ถอดชื่อไทยใหม่ 4 ชื่อ
+  ✓ ลงสตอรี่แล้ว id=1672589520764262
+  ✓ โพสต์แล้ว id=533904023765526_1041864518991986
+
+[2] มติชน: โปเช็ตติโน่ขอบคุณป๊อกบาให้กำลังใจแข้งแมนยูหลังตำนานสโมสรรุมจวก
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ข้าม: editorial recovery gate (off_scope)
+
+[3] ข่าวสด: โฆษกรัฐบาล ป้อง motoGP บุรีรัมย์ ซัดการเมืองพูดความจริงแค่เสี้ยว ทำคนเสียโอกาส
+  ถอดชื่อไทยใหม่ 2 ชื่อ
+  ตั้งเวลาโพสต์ 20:34
+  ✓ ลงสตอรี่แล้ว id=3136123460072923
+  ✓ โพสต์แล้ว id=1041865735658531
+
 ========== วินดิสต้า - windista ==========
-บนเพจวันนี้มีแล้ว 9/40 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~33 โพสต์ → รอบนี้โพสต์ 8
+บนเพจวันนี้มีแล้ว 10/40 โพสต์ (รวมทุกระบบ)
+ควรมีถึงตอนนี้ ~35 โพสต์ → รอบนี้โพสต์ 8
 [!] ดึงข่าวไม่ได้: Madrid Universal (('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))
 [!] ดึงข่าวไม่ได้: The Guardian (403 Client Error: Forbidden for url: https://www.theguardian.com/football/realmadrid/rss)
-  AI score cache: 29/60 unchanged items
+  AI score cache: 23/60 unchanged items
+  Group same event: Vinicius Junior Won't Leave Real Madrid In January, Says Jos + 1 alternate sources
   Ranked 41 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): El mensaje de Mourinho a Lunin tras la lesión de Courtois: c → สื่อเผย โชเซ่ มูรินโญ่ ส่งกำลังใจให้ อันดรีย์ ลูนิ
-  ตัดก่อนเขียน (ซ้ำ): Courtois working to recover in time for the Spanish Supercup → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
-  ตัดก่อนเขียน (ซ้ำ): Courtois marca en rojo la fecha de su vuelta: una cita clave → 🚨 ทางการ! เรอัล มาดริด ยืนยันว่า ติโบต์ กูร์ตัวส์ 
-  ตัดก่อนเขียน (ซ้ำ): Mourinho: “Endrick's departure in January would never have h → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
-  ตัดก่อนเขียน (ซ้ำ): Trent sigue sin entrenarse y a Mou se le disparan las bajas → ⚪️ รายงานล่าสุด: จู๊ด เบลลิงแฮม เซ็นสัญญาใหม่ถึงปี
-  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
+Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
+  ตัดก่อนเขียน (ซ้ำ): El Madrid confirma la lesión de Trent: este es el tiempo que → 🚨 OFFICIAL | เทรนต์เจ็บน่องซ้าย ยังไม่มีกำหนดคืนสน
+  ตัดก่อนเขียน (ซ้ำ): Mourinho desvela la intrahistoria de la lesión de Endrick → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
+  ตัดก่อนเขียน (ซ้ำ): Mourinho confirms Endrick’s season is over after foot injury → อยากย้ายแต่ได้เจ็บ! บักหรรมเอ็นดริกคาดพักยาว 4 เดื
+  คัดข่าวซ้ำออกก่อนเขียน 5 ข่าว
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 0 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 5 ข่าว
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Jose Mourinho reaches decision on selling Vinicius Junior to
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El dolor de Endrick y el consejo de Mourinho: "Hay que inten
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Oficial: Trent sufre una sobrecarga muscular y estará tres s
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Trent, lesión en el sóleo izquierdo
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Jose Mourinho admits he 'doesn't know much' about JJ Gabriel
+  ฝากระบบ X หาภาพแทน: Trent Alexander-Arnold suffers injury setback as Real Madrid
+  ฝากระบบ X หาภาพแทน: Vinicius Junior Won't Leave Real Madrid In January, Says Jos
+  ฝากระบบ X หาภาพแทน: Mourinho sends Vini Jr warning as Real Madrid transfer stanc
+  ฝากระบบ X หาภาพแทน: New year, same José Mourinho: Referees are to blame for all 
+  ฝากระบบ X หาภาพแทน: Blow for Arsenal! Jose Mourinho SLAMS the door shut on Vinic
+  ฝากระบบ X หาภาพแทน: LaLiga: His season is over - Mourinho reveals Real Madrid st
+  ฝากระบบ X หาภาพแทน: Mourinho 'closes the door' on Vinicius Real Madrid exit
   ฝากระบบ X หาภาพแทน: Jose Mourinho makes surprise JJ Gabriel promise ahead of Rea
   ฝากระบบ X หาภาพแทน: 'He will be a great talent, that's for sure': Jose Mourinho 
-  ฝากระบบ X หาภาพแทน: Mourinho responds to Vinicius Arsenal move talk and names Mb
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ฝากระบบ X หาภาพแทน: Mourinho echa el freno: "Rodrygo no está aún para jugar"
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El fichaje de invierno de Mourinho: "Es un buen jugador y ti
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mourinho avisa a navegantes: "Si es mejor que Vinicius o Dio
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ฝากระบบ X หาภาพแทน: Mourinho: "Lo de la 'mano negra' no me gustó"
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ฝากระบบ X หาภาพแทน: Mourinho: "No me gustó mi expresión de la mano negra, fueron
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ฝากระบบ X หาภาพแทน: Arsenal tipped to sign Vinicius Junior from Real Madrid on s
-  ฝากระบบ X หาภาพแทน: Jose Mourinho rules out Vinicius Junior move from Real Madri
+  ฝากระบบ X หาภาพแทน: Andriy Lunin has Mourinho’s backing as Real Madrid face a de
+  ฝากระบบ X หาภาพแทน: 'We try to prepare young players for Real Madrid’s level...'
   ฝากระบบ X หาภาพแทน: Mourinho announced in front of the cameras the shocking deci
-  ฝากระบบ X หาภาพแทน: Mourinho Closes Real Madrid Transfer Window After Endrick In
-  ฝากระบบ X หาภาพแทน: "Never" – Mourinho makes surprising statement on Endrick's i
-  ฝากระบบ X หาภาพแทน: Mourinho confirms Endrick’s season is over after foot injury
-  ฝากระบบ X หาภาพแทน: Arsenal tipped to sign Real Madrid superstar Vinicius Junior
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ฝากระบบ X หาภาพแทน: Liverpool interest in Real Madrid star is ‘real’ and he’ll ‘
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid se libra de una ronda extra en Champions y Mo
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ฝากระบบ X หาภาพแทน: El regreso de Rodrygo coincide con un cambio de planes en el
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ฝากระบบ X หาภาพแทน: El Madrid estudia una alternativa para Endrick con sello de 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  ฝากระบบ X หาภาพแทน: Endrick's €70m AC Milan Dream Shattered! How Good Is the Inj
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ฝากระบบ X หาภาพแทน: El Real Madrid tiene un especialista en crear ocasiones: los
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ฝากระบบ X หาภาพแทน: Rueda de prensa de Mourinho, en directo | Última hora del Re
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ฝากระบบ X หาภาพแทน: Courtois, la prioridad del Madrid de cara a la Supercopa de 
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Mourinho despeja un problemón
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Rüdiger ya puede negociar libremente su salida del Real Madr
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
   ฝากระบบ X หาภาพแทน: Rodrygo vuelve a un Madrid que ya no es el suyo
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: El Real Madrid convencido del regreso de Jacobo Ramón
   QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
-ข่าวใหม่ 32 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-
-========== เต่าติดเทอร์โบ ==========
-บนเพจวันนี้มีแล้ว 55/80 โพสต์ (รวมทุกระบบ)
-ควรมีถึงตอนนี้ ~62 โพสต์ → รอบนี้โพสต์ 7
-  Tao news radar: at most 5 verified news items; no forced filler.
-[!] ดึงข่าวไม่ได้: ไทยรัฐ (403 Client Error: Forbidden for url: https://www.thairath.co.th/rss/news)
-  Editorial reject cache: 1 unchanged sources skipped
-  AI score cache: 18/60 unchanged items
-Gemini gemini-3.5-flash-lite 503: cooldown; no repeated request during wait
-  Group same event: จุลพันธ์ เตือนแรงงานไทยในอิสราเอล เตรียมพร้อมฉุกเฉินขั้นสูงส + 1 alternate sources
-  Group same event: ไทย ร่อนแถลง กังวลเหตุ สหรัฐโจมตีอิหร่าน บั่นทอนเสถียรภาพโลก + 1 alternate sources
-  Ranked 26 distinct eligible events from 60 candidates
-  ตัดก่อนเขียน (ซ้ำ): จุลพันธ์ เตือนแรงงานไทยในอิสราเอล รับสถานการณ์ฉุกเฉินขั้นสูง → คนไข้ไม่ได้อยากเป็นลูกค้า
-  ตัดก่อนเขียน (ซ้ำ): สีหศักดิ์ ยันคนไทยปลอดภัย หลังสหรัฐฯ-อิสราเอลโจมตีอิหร่านรอบ → ⚠️ สีหศักดิ์ห่วงสถานการณ์ตะวันออกกลางยืดเยื้อ เผยน
-  ตัดก่อนเขียน (ซ้ำ): สถานทูตย้ำคนไทยในตะวันออกกลางเฝ้าระวังภัยสู้รบ เลี่ยงพื้นที่ → ⚠️ สีหศักดิ์ห่วงสถานการณ์ตะวันออกกลางยืดเยื้อ เผยน
-  ตัดก่อนเขียน (ซ้ำ): กต. ออกแถลงการณ์กังวลตะวันออกกลาง บั่นทอนเสถียรภาพโลก → ⚠️ สีหศักดิ์ห่วงสถานการณ์ตะวันออกกลางยืดเยื้อ เผยน
-  ตัดก่อนเขียน (ซ้ำ): กต.เตือนคนไทยในตะวันออกกลาง เลี่ยงเป้าหมายทางทหาร รีบออกจากพ → ⚠️ สีหศักดิ์ห่วงสถานการณ์ตะวันออกกลางยืดเยื้อ เผยน
-  คัดข่าวซ้ำออกก่อนเขียน 9 ข่าว
-  (Air4Thai ใช้ไม่ได้รอบนี้: SSLError)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.046, 0.985, 0.147], 'main_face_x': [0.344, 0.642], 'head_cut': False, 'collage': False, 'people_x': [0.0, 0.941], 'face_bottom': 0.763, 'bottom_clear': True, 'score': 8}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอล เตรียมพร้อมฉุกเฉ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.026, 0.083, 0.156, 0.138], 'main_face_x': [0.354, 0.573], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.339, 'bottom_clear': True, 'score': 8}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอลเตรียมพร้อมฉุกเฉิ
-  หาข่าวเดียวกันจากสำนักอื่นไว้ยืมภาพ: เจอ 5 ข่าว
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.16, 0.14], 'main_face_x': [0.35, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 9}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอล เตรียมพร้อมฉุกเฉ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.04, 0.16, 0.14], 'main_face_x': [0.35, 0.57], 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.52, 'bottom_clear': True, 'score': 9}) จุลพันธ์ เตือนแรงงานไทยในอิสราเอล เตรียมพร้อมฉุกเฉ
-  ฝากระบบ X หาภาพแทน: จุลพันธ์ เตือนแรงงานไทยในอิสราเอล เตรียมพร้อมฉุกเฉินขั้นสูงส
-  ฝากระบบ X หาภาพแทน: “อภิสิทธิ์” ประกาศปี 70 ลุยฟ้องเว็บพนัน–เขากระโดง จี้ปราบทุน
-  ฝากระบบ X หาภาพแทน: PM2.5 เย็นนี้ พุ่งเกินมาตรฐาน 18 จังหวัด กทม.ยังจมฝุ่น เขตบา
-  ฝากระบบ X หาภาพแทน: สำนักข่าวไอเอ็นเอ็น : innnews. . 6 เรื่องร้อน "สีน้ำเงิน"ต้อ
-  ฝากระบบ X หาภาพแทน: ทำไมต้องแก้กฎหมาย และรื้อบอร์ด สปสช. ชำแหละปมเบิกจ่ายบัตรทอง
-  ฝากระบบ X หาภาพแทน: “โฆษกรัฐบาล” ป้องโมโตจีพีบุรีรัมย์ ซัดการเมืองพูดความจริงแค่
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.05, 0.978, 0.985], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สงครามอิหร่านรอบใหม่ป่วนการบินตะวันออกกลาง หลายประ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.057, 0.99, 0.165], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) สงครามอิหร่านรอบใหม่ป่วนการบินตะวันออกกลาง หลายประ
-  ฝากระบบ X หาภาพแทน: สงครามอิหร่านรอบใหม่ป่วนการบินตะวันออกกลาง หลายประเทศปิดน่าน
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.03, 0.07, 0.15, 0.12], 'main_face_x': [0.54, 0.69], 'head_cut': False, 'collage': False, 'people_x': [0.42, 0.83], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 8}) โฆษกรัฐบาลแจงปมโมโตจีพี บุรีรัมย์ ยัน 4,000 ล้านบา
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.038, 0.963, 0.144], 'main_face_x': [0.54, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.41, 0.82], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 7}) โฆษกรัฐบาลแจงปมโมโตจีพี บุรีรัมย์ ยัน 4,000 ล้านบา
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.87, 0.05, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) โฆษกรัฐบาลแจงปมโมโตจีพี บุรีรัมย์ ยัน 4,000 ล้านบา
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.852, 0.038, 0.963, 0.144], 'main_face_x': [0.54, 0.68], 'head_cut': False, 'collage': False, 'people_x': [0.41, 0.82], 'face_bottom': 0.29, 'bottom_clear': True, 'score': 7}) โฆษกรัฐบาลแจงปมโมโตจีพี บุรีรัมย์ ยัน 4,000 ล้านบา
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.87, 0.05, 0.98, 0.16], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 4}) โฆษกรัฐบาลแจงปมโมโตจีพี บุรีรัมย์ ยัน 4,000 ล้านบา
-  ฝากระบบ X หาภาพแทน: โฆษกรัฐบาลแจงปมโมโตจีพี บุรีรัมย์ ยัน 4,000 ล้านบาทเป็นค่าลิ
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.978, 0.158], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.0, 1.0], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 8}) การบินตอ.กลางป่วน! สายการบินแห่ยกเลิกเที่ยวบิน อิร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.916, 0.05, 0.988, 0.18], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.3, 0.7], 'face_bottom': 0, 'bottom_clear': True, 'score': 8}) การบินตอ.กลางป่วน! สายการบินแห่ยกเลิกเที่ยวบิน อิร
-  ฝากระบบ X หาภาพแทน: การบินตอ.กลางป่วน! สายการบินแห่ยกเลิกเที่ยวบิน อิรักปิดน่านฟ
-  ฝากระบบ X หาภาพแทน: “เอกภาพ” แจงปม 4,000 ล้าน จัด MotoGP ซัดการเมืองพูดความจริงแ
-  ฝากระบบ X หาภาพแทน: ราคาน้ำมันพรุ่งนี้ 3 ม.ค. 70 เบนซิน แก๊สโซฮอล์ ดีเซล อัปเดตจ
-  ข้ามภาพ (ภาพต่อกัน/แบ่งครึ่ง: {'relevant': True, 'photo': False, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.806, 0.046, 0.957, 0.117], 'main_face_x': [0.514, 0.697], 'head_cut': False, 'collage': True, 'people_x': [0.412, 0.825], 'face_bottom': 0.28, 'bottom_clear': True, 'score': 6}) นักวิชาการ หวั่นสงครามอิหร่าน ดันราคาพลังงาน-น้ำมั
-  ฝากระบบ X หาภาพแทน: นักวิชาการ หวั่นสงครามอิหร่าน ดันราคาพลังงาน-น้ำมันพุ่ง จี้ร
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': False, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.91, 0.052, 0.99, 0.14], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.052, 0.612], 'face_bottom': 0.0, 'bottom_clear': True, 'score': 6}) สงครามอิหร่านลามถึงท่าเรือพลังงาน กาตาร์สั่งเรือออ
-  ฝากระบบ X หาภาพแทน: สงครามอิหร่านลามถึงท่าเรือพลังงาน กาตาร์สั่งเรือออกจากพื้นที
-  ใช้ข่าวเดียวกันจาก มติชน แทนลิงก์ Google (มีภาพ)
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.854, 0.046, 0.963, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.395, 0.867], 'face_bottom': 0.542, 'bottom_clear': True, 'score': 7}) ไทย ร่อนแถลง กังวลเหตุ สหรัฐโจมตีอิหร่าน ขอทุกฝ่าย
-  ฝากระบบ X หาภาพแทน: ประธานศาลฎีกาส่งสารรับปี 70! ท่ามกลางปัญหาทุจริต–สิ่งแวดล้อม
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': False, 'watermark': True, 'watermark_box': [0.02, 0.06, 0.16, 0.14], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.66, 0.8], 'face_bottom': 0.69, 'bottom_clear': True, 'score': 8}) ผบ.ตร. แนะหลัก 4 ต. ก่อนขับรถกลับหลังปีใหม่ คาด 3 
-  ข้ามภาพ (มีลายน้ำ/โลโก้ตัดออกไม่ได้: {'relevant': True, 'photo': True, 'text_overlay': True, 'text_bottom': True, 'watermark': True, 'watermark_box': [0.835, 0.046, 0.963, 0.144], 'main_face_x': None, 'head_cut': False, 'collage': False, 'people_x': [0.407, 0.704], 'face_bottom': 0, 'bottom_clear': False, 'score': 5}) ผบ.ตร. แนะหลัก 4 ต. ก่อนขับรถกลับหลังปีใหม่ คาด 3 
-  ฝากระบบ X หาภาพแทน: ผบ.ตร. แนะหลัก 4 ต. ก่อนขับรถกลับหลังปีใหม่ คาด 3 ม.ค. พีคสุ
-  ตรวจภาพครบงบรอบนี้ 12 ครั้งแล้ว (ประหยัดโควตา AI) ข่าวที่เหลือรอรอบหน้า
-ข่าวใหม่ 17 ข่าว | วันนี้โพสต์แล้ว 12 | รอบนี้จะโพสต์ 0 (สำรอง 0)
-Gemini waiting: 30 s
-Gemini actual HTTP requests: gemini-3.5-flash-lite 200=10, gemini-3.5-flash-lite 503=1, gemini-flash-lite-latest 200=8
+  ฝากระบบ X หาภาพแทน: El Real Madrid estudia rescindir el contrato de Ferland Mend
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  QC HOLD: ภาพไม่เต็ม 4:5 ทั้งสองมิติ >=94%; หาภาพจริงแทน ไม่ครอป
+  ฝากระบบ X หาภาพแทน: Lunin, enero y un dilema 'resuelto'
+ข่าวใหม่ 36 ข่าว | วันนี้โพสต์แล้ว 0 | รอบนี้จะโพสต์ 0 (สำรอง 0)
+Gemini waiting: 82 s
+Gemini actual HTTP requests: gemini-3.5-flash-lite 200=18, gemini-3.5-flash-lite 503=4, gemini-flash-latest network=1, gemini-flash-lite-latest 200=13, gemini-flash-lite-latest 503=1
